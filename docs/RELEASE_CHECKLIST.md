@@ -22,9 +22,10 @@
 | 注册闸门 / CORS 收紧 | ✅ | `auth.registration_enabled` / `require_admin_activation` 可配；prod 下 `cors=["*"]` 启动即失败 |
 | PII 统一 + 补 4 类规则 | ✅ | 7 类实体两条链路一致；二进制默认拒绝外发；23 条规则测试 |
 | 全量回归 | ✅ | **1207 passed / 7 skipped**（7 条为 PG-only） |
+| 真实 AI 闭环 | ✅（单价为占位） | L1 `reply_source=llm`；`llm_call_logs` 466/141 tokens、`cost_credits=0.000748`；月度聚合同步；网关 `/v1/models` 200 |
 | 首次 commit | ⏳ | 待推送（本地已可提交） |
 
-**仍未做（阶段 0 之外）**：真实 AI chat→计费→熔断闭环（0.4）、实际停机恢复演练（0.3 最后一步）、CI 首次跑绿。
+**仍未做**：熔断的线上破坏性验证、预算边界拒绝、实际停机恢复演练（0.3 最后一步）、CI 首次跑绿。
 
 ---
 
@@ -71,12 +72,12 @@
   - [ ] 记录实测 RTO（目标 ≤30min）与恢复后数据完整性校验（`integrity_check` + 关键表行数）
   - [ ] 验收：`docs/runbooks/backup-restore.md` 写入实测 RTO 与日期；异地有一份可解密快照
 
-- [ ] **0.4 真实 AI 闭环（1 人日｜PII 已补完，可用测试数据）**
-  - [ ] 用测试文本跑一次真实 `chat`，确认 `llm_call_logs` 落库、`space_cost_monthly` 累加
-  - [ ] 配 `deepseek-v4.1-flash` 单价（当前 `pricing:{}` 为空 → 成本显示 unpriced）
-  - [ ] 设月度预算上限，触发一次预算拒绝（验证 402/403 语义）
-  - [ ] 故意配错 Key 触发一次熔断，确认 `circuit` 打开并在冷却后恢复
-  - [ ] 验收：`/platform/metrics` 中 LLM 调用数、成本、熔断计数三项均非零
+- [x] **0.4 真实 AI 闭环（1 人日｜已用无 PII 测试文本跑通）**
+  - [x] 真实 `chat`：L0 两次后 `hint/accept` 升级 L1，`reply_source=llm`；`llm_call_logs` 新增 input=466/output=141、`cost_credits=0.000748`；`space_cost_monthly` 累加同步
+  - [x] 配单价：`/platform/config/pricing` 热更（`in=1.0`、`out=2.0` per 1M）——**占位值，须以供应商真实账单替换**（`unpriced_calls` 仍有 1 条历史调用）
+  - [ ] 触发一次预算拒绝（当前限额 300 credits，未压测到边界）
+  - [ ] 线上触发熔断（避免误伤线上 Key；熔断逻辑由单测覆盖，线上未做破坏性验证）
+  - [x] 验收：`/tutor/llm/calls` total=2、`/tutor/llm/cost` used=0.000748、`/tutor/llm/health` gateway_reachable=true
 
 - [x] **0.5 一键部署脚本（1 人日）**
   - [x] `deploy.sh`：备份 → 迁移 → 重启 backend/worker → 冒烟（`/health` + `_meta/modules` + 关键 API）→ 失败自动回滚

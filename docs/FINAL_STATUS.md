@@ -17,7 +17,7 @@
 | 迁移 | head = `005_wave2_modules`（001→005 五条 revision） |
 | 安全加固 | 登录失败限流（邮箱 5/15min 锁定、IP 20/15min）+ 注册闸门 + prod 禁 CORS 通配；PII 统一 9 类规则、二进制默认拒绝外发；线上 `app.db` 600、unit `UMask=0077`、后端只监听 `127.0.0.1:8000` |
 | 数据库 | 线上 **SQLite**（`backend/app.db`）；PG 的 compose 与 CI 负例已就绪但未切换 |
-| AI | 网关适配器 + 配置/模型发现接口已接通（`/tutor/llm/models` 返回 `deepseek-v4.1-flash`）；**真实 chat→计费→熔断闭环未验证**（测试仅 MockTransport），Key 只在 `.env` |
+| AI | **真实链路已跑通**：L0 两次后升级 L1 触发真实 LLM 调用（`reply_source=llm`），`llm_call_logs` 记录 466/141 tokens、`cost_credits=0.000748`，月度聚合同步；网关 `/v1/models` 200。单价为占位值待供应商账单替换；熔断仅单测覆盖 |
 | 测试 | **1212 collected → 1207 passed / 7 skipped**（7 条为 PG-only 负例） |
 | 合规（严格口径） | **212 ✅ / 223 🟡 / 64 ❌ = 41.6%**；含部分实现 **85.3%** |
 | 缺口 | 功能口径 **298 条**，主口径 **310 条**（345 条旧账 − 35 条本轮净关闭） |
@@ -481,6 +481,8 @@
 | 注册闸门 | `auth.registration_enabled` / `auth.require_admin_activation` 可配，默认维持「需管理员激活」 |
 | CORS | 默认空列表（同源部署不需要）；prod 下配 `*` 启动即失败 |
 | PII | 规则统一到 `app/adapters/pii/rules.py`（9 类：身份证/银行卡/准考证/学号/手机/邮箱/学校/班级/姓名）；二进制默认拒绝外发 |
+| 真实 AI 闭环 | L1 调用成功、计费落库 0.000748 credits、月度聚合累加；`/platform/config/pricing` 热更（占位单价） |
+| 首次提交 | `14980ee`（583 文件，工作区干净）；gitleaks 配置与 CI job 已入库 |
 | 备份 | `--encrypt`（age→gpg 回退）+ `--target-dir`；解密后 sha256 与明文一致 |
 | 交付脚本 | `deploy/nginx/personal-ai.conf`、`deploy/scripts/{deploy,rollback,smoke}.sh` 入库；Pi 上 smoke **4/4 PASS** |
 | 密钥扫描 | `gitleaks` 配置 + CI job；本机等价正则扫描 581 文件 **0 命中** |
