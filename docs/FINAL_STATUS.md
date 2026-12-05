@@ -487,6 +487,11 @@
 | 交付脚本 | `deploy/nginx/personal-ai.conf`、`deploy/scripts/{deploy,rollback,smoke}.sh` 入库；Pi 上 smoke **4/4 PASS** |
 | 密钥扫描 | `gitleaks` 配置 + CI job；本机等价正则扫描 581 文件 **0 命中** |
 
+| 恢复演练 | 备份 `--no-dry-run` 恢复到 `/tmp`：`integrity=ok`、61 表、**218ms**；未占用生产停机窗口 |
+| 备份单元 | 发现一次性真实故障：`app.db` 收紧到 600 后，备份单元（原 `personal-ai` 用户）读不到库 → 改 `User=post`、`backups/` 归 `post:post 700`、unit 加 `UMask=0077`；现 `kept=7`、`integrity=ok` |
+
+> **运维教训**：收紧文件权限会连带打断以其他用户身份运行的定时任务。改权限后必须立刻手动触发一次备份/巡检，不能等到第二天定时器才发现。
+
 > 注意：本轮 `alembic upgrade head` 曾在 `backend/` 下误建 `dev.db`（因为 `.env` 在仓库根、alembic 默认读 CWD），已删除；线上 `data/app.db` 未被触碰，仍为 005 / 61 表。**后续在 Pi 上跑迁移必须显式 `export APP_DATABASE_URL=sqlite+aiosqlite:////opt/personal-ai-learning/data/app.db`。**
 
 ---

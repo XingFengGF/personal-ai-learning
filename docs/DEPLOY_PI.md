@@ -41,6 +41,9 @@
 | CORS | 默认 `[]`；prod 禁 `*` | `grep APP_CORS_ORIGINS .env` |
 | 部署/回滚/冒烟 | `deploy/scripts/*.sh`（Pi 上 `chmod +x`） | `bash deploy/scripts/smoke.sh` |
 
+| 备份单元用户 | `User=post` / `Group=post`、`backups/` 为 `post:post 700`、unit `UMask=0077` | `systemctl cat personal-ai-backup.service \| grep User` |
+| 恢复演练 | 备份 `--no-dry-run` 恢复到临时路径：`integrity=ok`、61 表、约 0.2s | `python -m scripts.backup restore --from … --to /tmp/x.db --no-dry-run` |
+
 > **迁移必须显式指定库**：`.env` 在仓库根，而 alembic 默认读 CWD，直接在 `backend/` 下跑 `alembic upgrade head` 会新建 `backend/dev.db`。正确做法：
 > ```bash
 > cd /opt/personal-ai-learning/backend

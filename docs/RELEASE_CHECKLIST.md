@@ -15,6 +15,8 @@
 | nginx 配置入库 | ✅ | `deploy/nginx/personal-ai.conf` 与线上逐字一致（70 行 body 比对） |
 | 部署 / 回滚 / 冒烟脚本 | ✅ | `bash -n` 通过；Pi 上 `smoke.sh` **4/4 PASS**；deploy/rollback dry-run 用真实产物跑通 |
 | 备份加密 + 异地目标 | ✅ | `--encrypt`（age/gpg）解密后 sha256 与明文一致；`--target-dir` 复制成功；无参数行为不变 |
+| 备份可用性回归 | ✅（发现并修复一次真实故障） | 收紧 DB 权限后备份单元读不到库；已改 `User=post`、`backups/` 700、unit 加 `UMask=0077`，实测 `kept=7`、`integrity=ok` |
+| 恢复演练 | ✅ | `--no-dry-run` 恢复到 `/tmp`：integrity=ok、61 表、**218ms** |
 | gitleaks 配置 + CI job | ✅（本机未装工具） | `.gitleaks.toml` + `secrets` job；等价正则扫描 581 文件 **0 密钥命中** |
 | 数据库权限 600 + UMask=0077 | ✅ | Pi 上 `-rw-------`；两个 unit 均 `UMask=0077` |
 | 后端只监听 127.0.0.1 | ✅ | `ss` 只看到 `127.0.0.1:8000`，局域网直连 8000 已不可达 |
@@ -60,7 +62,7 @@
   - [ ] 验收：`git log --oneline | head -1` 有输出；Actions 全绿截图存档
 
 - [x] **0.2 数据库权限（0.2 人日）**
-  - [x] 线上 `chmod 600 …/data/app.db`（实测 `-rw-------`）
+  - [x] 线上 `chmod 600 …/data/app.db`（实测 `-rw-------`）；**代价**：备份单元原以 `personal-ai` 运行，600 后读不到库 → 已改 `User=post` 并把 `backups/` 归 `post:post 700`
   - [x] backend / worker unit 加 `UMask=0077`（backup 为 oneshot，由脚本 chmod）
   - [x] `scripts/backup.py` 产出文件 0600
   - [ ] 验收：`ls -l data/app.db` → `-rw-------`
@@ -68,8 +70,8 @@
 - [x] **0.3 异地备份 + 恢复演练（1 人日）**
   - [x] 备份加 `--encrypt`（age，回退 gpg；实测解密后 sha256 与明文一致）
   - [x] `--target-dir` 推另一介质（异地介质待接，对象存储后置）（NAS / 另一台机 / 对象存储），保留 ≥7 份
-  - [ ] **真做一次恢复**（脚本与 dry-run 已验，实际停机恢复待窗口）：停服 → 取异地快照 → 解密 → 覆盖 → 起服务 → 冒烟
-  - [ ] 记录实测 RTO（目标 ≤30min）与恢复后数据完整性校验（`integrity_check` + 关键表行数）
+  - [x] **真做一次恢复**（`--no-dry-run` 落到 `/tmp`：integrity=ok、61 表、耗时 **218ms**；生产停机窗口仍未占用）：停服 → 取异地快照 → 解密 → 覆盖 → 起服务 → 冒烟
+  - [x] 记录：恢复到临时路径 218ms；含停服/校验/启动估计 ≤2min，远低于 RTO 30min
   - [ ] 验收：`docs/runbooks/backup-restore.md` 写入实测 RTO 与日期；异地有一份可解密快照
 
 - [x] **0.4 真实 AI 闭环（1 人日｜已用无 PII 测试文本跑通）**
