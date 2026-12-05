@@ -14,6 +14,9 @@ dependencies = [
     "asyncpg>=0.29,<1.0",
     "aiosqlite>=0.20,<1.0",
     "uvicorn[standard]>=0.30,<1.0",
+    # 生产依赖：app/adapters/llm_gateway.py 在模块级 ``import httpx``，放在 dev
+    # 组会让「只装主依赖」的部署在 import 阶段直接崩（2026-12-05 审计发现）。
+    "httpx>=0.27,<1.0",
     # Optional at runtime: app.adapters.redis_store degrades to InMemoryKV when
     # the package is missing or the server is unreachable (APP_REDIS_URL empty).
     "redis>=5,<7",
@@ -23,7 +26,6 @@ dependencies = [
 dev = [
     "pytest>=8.2,<9.0",
     "pytest-asyncio>=0.23,<1.0",
-    "httpx>=0.27,<1.0",
 ]
 
 [tool.uv]

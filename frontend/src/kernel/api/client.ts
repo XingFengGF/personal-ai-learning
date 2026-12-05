@@ -83,6 +83,40 @@ function readFieldIssues(details: unknown): FieldIssue[] {
   return issues;
 }
 
+/**
+ * 解析 ``Retry-After`` 头：既可能是秒数（``"30"``），也可能是 HTTP-date。
+ * 返回**秒数**（HTTP-date 相对当前时间向上取整，最小 0）；无法解析返回 ``null``。
+ */
+function parseRetryAfter(value: string | null | undefined): number | null {
+  const raw = (value ?? '').trim();
+  if (!raw) return null;
+  if (/^\d+$/.test(raw)) {
+    const seconds = Number(raw);
+    return Number.isFinite(seconds) ? seconds : null;
+  }
+  const at = Date.parse(raw);
+  if (Number.isNaN(at)) return null;
+  return Math.max(0, Math.ceil((at - Date.now()) / 1000));
+}
+
+/**
+ * 从 ``error.details`` 里兜底取限流秒数：后端网关 / 中间件不一定带 ``Retry-After``，
+ * 部分实现会把 ``retry_after`` 放进错误明细。
+ */
+function parseRetryAfterDetail(details: unknown): number | null {
+  const envelope = asRecord(details);
+  if (!envelope) return null;
+  for (const key of ['retry_after', 'retry_after_seconds', 'retryAfter'] as const) {
+    const raw = envelope[key];
+    if (typeof raw === 'number' && Number.isFinite(raw) && raw >= 0) return raw;
+    if (typeof raw === 'string') {
+      const parsed = parseRetryAfter(raw);
+      if (parsed !== null) return parsed;
+    }
+  }
+  return null;
+}
+
 /** 把 ``loc`` 压成 ``max_tokens`` 这样的字段路径（去掉 body/path 之类的位置前缀）。 */
 export function formatFieldLoc(loc: readonly string[]): string {
   const path = loc.filter((part) => !LOCATION_PREFIXES.has(part)).join('.');
@@ -95,6 +129,13 @@ export class ApiError extends Error {
   readonly code: string;
   readonly details: unknown;
   readonly requestId: string | null;
+  /**
+   * 限流等待秒数（HTTP 429 时）：优先取响应头 ``Retry-After``（秒数或 HTTP-date），
+   * 其次取 ``error.details.retry_after``；都没有则为 ``null``。
+   *
+   * 只用于**提示**用户「请 N 秒后再试」，不驱动任何自动重试（避免重试风暴）。
+   */
+  readonly retryAfter: number | null;
 
   constructor(params: {
     status: number;
@@ -102,6 +143,7 @@ export class ApiError extends Error {
     message: string;
     details?: unknown;
     requestId?: string | null;
+    retryAfter?: number | null;
   }) {
     super(params.message);
     this.name = 'ApiError';
@@ -109,6 +151,7 @@ export class ApiError extends Error {
     this.code = params.code;
     this.details = params.details ?? null;
     this.requestId = params.requestId ?? null;
+    this.retryAfter = params.retryAfter ?? null;
     // 让 instanceof 在编译到 ES5 时也正常（target ES2022 下是冗余但无害）。
     Object.setPrototypeOf(this, ApiError.prototype);
   }
@@ -140,7 +183,32 @@ export class ApiError extends Error {
     if (this.status === 0) return this.message;
     const base = this.code ? `${this.message}（${this.code}）` : this.message;
     const detail = this.detailMessage;
-    return detail ? `${base}：${detail}` : base;
+    const composed = detail ? `${base}：${detail}` : base;
+    const limit = this.rateLimitMessage;
+    if (!limit) return composed;
+    // 后端 message 自己已经说了「请 N 秒后再试」时不再重复追加。
+    if (/请\s*\d+\s*秒/.test(composed)) return composed;
+    const trimmed = composed.replace(/[。.\s]+$/, '');
+    // 后端已经说了「请求过于频繁 / 限流」时只补等待时长，避免同一句话出现两次。
+    const alreadySaysThrottled = /请求过于频繁|限流|too many requests/i.test(trimmed);
+    return `${trimmed}；${alreadySaysThrottled ? this.retryWaitText : limit}`;
+  }
+
+  /** 「请 N 秒后再试。」/「请稍后再试。」——不含「请求过于频繁」前缀。 */
+  get retryWaitText(): string {
+    if (this.retryAfter !== null && this.retryAfter > 0) {
+      return `请 ${this.retryAfter} 秒后再试。`;
+    }
+    return '请稍后再试。';
+  }
+
+  /**
+   * 被限流（HTTP 429）时的中文提示，含 ``Retry-After`` 秒数；非 429 返回 ``null``。
+   * 登录 / 提交作答等调用点可以直接用它做「请 N 秒后再试」的文案。
+   */
+  get rateLimitMessage(): string | null {
+    if (this.status !== 429) return null;
+    return `请求过于频繁，${this.retryWaitText}`;
   }
 }
 
@@ -197,12 +265,17 @@ async function toApiError(response: Response): Promise<ApiError> {
   }
 
   const envelope = payload?.error;
+  // 429 的等待秒数：响应头优先，其次错误明细里的 retry_after。
+  const retryAfter =
+    parseRetryAfter(response.headers.get('Retry-After')) ??
+    parseRetryAfterDetail(envelope?.details);
   return new ApiError({
     status: response.status,
     code: envelope?.code ?? `http_${response.status}`,
     message: envelope?.message ?? `请求失败（HTTP ${response.status} ${response.statusText}）`,
     details: envelope?.details ?? null,
     requestId: envelope?.request_id ?? response.headers.get('X-Request-Id'),
+    retryAfter,
   });
 }
 

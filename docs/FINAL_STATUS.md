@@ -25,6 +25,16 @@
 | 剩余人日 | ≈475–515 人日（630 − 115~155，减法非重估） |
 | 一句话结论 | **框架与主链路已真实跑通并上线；项目书没有全部实现，剩余约 300 条主要是 V2/V3 与外部条件（真实供应商、生产 PG、真实数据）。** |
 
+### 0.1 体验与开源能力审计（2026-12-05 夜，三份只读报告）
+
+| 审计 | 结论 | 报告 |
+|---|---|---|
+| 新用户旅程 / UI bug | **P0×2、P1×5、P2×10**：注册后无激活入口、无 space 时无「建空间」入口（空库死锁）；练习页选择题只渲染字母、拍照只建文档不解析、登出不吊销 refresh、邀请无落地页、429 不读 `Retry-After` | [docs/audits/ux-bugs.md](audits/ux-bugs.md) |
+| 学段选择 | **新用户不能选学段**：注册无学段、建空间入口被 admin 闸门挡住、改学段前端零入口；学段有**两个真相源**；换学段后旧 section 残留（半新半旧配置） | [docs/audits/stage-selection.md](audits/stage-selection.md) |
+| 开源能力使用度 | **满血 2 / 半血 8 / 空转 8**：真正在生产跑的只有网关 `chat` 与模型发现；taxonomy 图谱是 10 条手写 seed（`source_ref` 却写上游版本）、PyEdmine `convert()` 零调用、pgvector 无写入者、Redis 未连 | [docs/audits/oss-utilization.md](audits/oss-utilization.md) |
+
+**修复进展（当轮已修）**：空库死锁/学段自选（前端建空间表单 + 学段下拉）、激活页、选择题选项文本、拍照后入队解析、登出吊销 refresh、429 提示、学段白名单校验、换学段清旧 section、`/platform/config/stage_tag` 500、`httpx` 生产依赖。**未修**：邀请落地页、导航角色过滤、nav 顺序撞号、`ingestion/documents` 无 `total`、taxonomy 真实数据、pgvector 写入者。
+
 ---
 
 ## 1. 已完成（含实现方式）

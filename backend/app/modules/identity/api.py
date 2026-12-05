@@ -29,6 +29,7 @@ from app.modules.identity.schemas import (
     InvitationOut,
     InviteRequest,
     LoginRequest,
+    LogoutRequest,
     MeOut,
     MemberOut,
     MembershipOut,
@@ -112,6 +113,23 @@ async def refresh(payload: RefreshRequest, request: Request) -> TokenOut:
     service = get_identity_service(request)
     pair = await service.refresh(payload.refresh_token)
     return _token_out(pair)
+
+
+@router.post(
+    "/auth/logout",
+    status_code=status.HTTP_204_NO_CONTENT,
+    summary="登出（吊销 refresh；access 15 分钟内自然过期）",
+)
+async def logout(payload: LogoutRequest, request: Request) -> Response:
+    """登出。幂等：非法/过期 refresh 同样返回 204，不泄漏 token 有效性。
+
+    无 space 要求：``/api/v1/identity`` 在 ``EXEMPT_PREFIXES`` 里，
+    与 login 同级，因此「还没选 space」或 token 已过期时也能调。
+    """
+
+    service = get_identity_service(request)
+    await service.logout(refresh_token=payload.refresh_token)
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
 @router.get("/auth/me", response_model=MeOut, summary="当前用户 + 所属空间")

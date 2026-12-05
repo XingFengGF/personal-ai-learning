@@ -53,7 +53,7 @@ export default function RegisterPage(): ReactElement {
         ...(displayName.trim() ? { display_name: displayName.trim() } : {}),
       });
       setCreatedEmail(user.email);
-      toast.success('注册成功，等待管理员激活');
+      toast.success('账号已创建，需管理员激活');
     } catch (error) {
       setFormError(error instanceof ApiError ? error.displayMessage : '注册失败');
     } finally {
@@ -68,13 +68,19 @@ export default function RegisterPage(): ReactElement {
           <span className="auth-card__glyph" aria-hidden="true">
             ✅
           </span>
-          <h1 className="auth-card__title">注册成功</h1>
+          <h1 className="auth-card__title">账号已创建</h1>
           <p className="muted">
-            <strong>{createdEmail}</strong> 已创建，但账号默认 <code>is_active=false</code>，
-            需要管理员手动激活后才能登录。
+            <strong>{createdEmail}</strong> 账号已创建，需管理员激活；激活后登录可创建学习空间并选择学段。
           </p>
           <div className="notice">
-            <p>下一步：联系空间 owner / 平台管理员激活账号，然后回来登录。</p>
+            <p>
+              账号默认 <code>is_active=false</code>，激活前登录会返回{' '}
+              <code>account_inactive</code>。
+            </p>
+            <p className="muted">
+              下一步：请平台管理员在「管理 → 用户激活」里激活这个账号；激活后回到登录页登录，
+              首次进入会引导你创建学习空间并选择学段。
+            </p>
           </div>
           <Link to="/login" className="btn btn--primary btn--block">
             去登录

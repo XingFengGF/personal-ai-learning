@@ -91,6 +91,35 @@ export function createIngestionDocument(input: CreateDocumentInput): Promise<Ing
   });
 }
 
+/**
+ * ``POST /ingestion/documents/{document_id}/parse`` 的响应（后端 ``ParseSubmitOut``，202）。
+ * ``status`` 是解析任务当前状态（新建任务通常是 ``queued``）。
+ */
+export interface ParseSubmitResult {
+  task_id: string;
+  channel: string;
+  status: string;
+}
+
+/**
+ * 让解析管线真正跑起来。
+ *
+ * ``POST /ingestion/documents`` 只落一条 ``source_documents`` 记录、**不入队**
+ * （``backend/app/modules/ingestion/api.py::create_document``）；只有
+ * ``POST /ingestion/documents/{id}/parse``（202）才会 ``enqueue`` 一条 parse task
+ * 并在后台推进。所以「上传照片」必须紧跟这一次调用，否则文档永远停在 ``pending``。
+ *
+ * 请求体是 ``ParseRequest``（``extra="forbid"``）：``parse_generation`` / ``profile``
+ * 都可省略，这里传 ``{}``，让后端按 space 级 ``ingestion.parse_profile`` 决定解析档位。
+ */
+export function submitDocumentParse(documentId: string): Promise<ParseSubmitResult> {
+  return api.post<ParseSubmitResult>(
+    `/ingestion/documents/${encodeURIComponent(documentId)}/parse`,
+    {},
+    { timeoutMs: 60_000 },
+  );
+}
+
 /** 客户端幂等键：同一作答只入账一次（``UNIQUE(space_id,user_id,client_attempt_id)``）。 */
 export function newClientAttemptId(): string {
   return createUuid();

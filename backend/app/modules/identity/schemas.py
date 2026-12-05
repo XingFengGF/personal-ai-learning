@@ -170,6 +170,14 @@ class RefreshRequest(BaseModel):
     refresh_token: str = Field(min_length=1)
 
 
+class LogoutRequest(BaseModel):
+    """登出：只带 refresh token，服务端据此吊销对应的 ``refresh_tokens`` 行。"""
+
+    model_config = ConfigDict(extra="forbid")
+
+    refresh_token: str = Field(min_length=1)
+
+
 class SwitchSpaceRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
@@ -213,6 +221,7 @@ __all__ = [
     "InvitationOut",
     "InviteRequest",
     "LoginRequest",
+    "LogoutRequest",
     "MeOut",
     "MemberOut",
     "MembershipOut",

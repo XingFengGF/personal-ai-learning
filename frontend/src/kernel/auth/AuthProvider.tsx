@@ -13,7 +13,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactElement, ReactNode } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 
-import { ApiError } from '../api/client';
+import { ApiError, api } from '../api/client';
 import * as identityApi from '../api/identity';
 import {
   clearSession,
@@ -58,6 +58,23 @@ function syntheticDevUser(identity: DevIdentity): User {
     is_active: true,
     platform_role: 'dev',
   };
+}
+
+/**
+ * 服务端吊销 refresh token：``POST /identity/auth/logout``（body ``{refresh_token}``，成功 204）。
+ *
+ * 幂等接口：refresh 已过期 / 已吊销也返回 204，不泄漏 token 有效性；``/api/v1/identity``
+ * 在 space 豁免前缀里，因此「还没选 space」「access 已过期」时同样能调。
+ * 超时压到 5 秒：登出不能被一次慢网络卡住（本地清理必须尽快完成）。
+ */
+const LOGOUT_TIMEOUT_MS = 5_000;
+
+async function revokeRefreshToken(refreshToken: string): Promise<void> {
+  await api.post<void>(
+    '/identity/auth/logout',
+    { refresh_token: refreshToken },
+    { skipAuthRefresh: true, timeoutMs: LOGOUT_TIMEOUT_MS },
+  );
 }
 
 export function AuthProvider({ children }: { children: ReactNode }): ReactElement {
@@ -182,11 +199,27 @@ export function AuthProvider({ children }: { children: ReactNode }): ReactElemen
     [],
   );
 
-  const logout = useCallback((): void => {
+  /**
+   * 登出：**先**让服务端吊销 refresh token，**再**清本地并跳登录页。
+   *
+   * 顺序很重要：本地 token 是吊销请求的唯一凭据，先清就再也吊销不掉了。
+   * 吊销失败（网络 / 限流 / 后端未部署该路由）**不阻断**本地清理——否则用户点登出
+   * 却退不出去，比「令牌在服务端多活一会儿」更糟；失败原因用 toast 说明，不吞异常。
+   */
+  const logout = useCallback(async (): Promise<void> => {
+    const refreshToken = getSession()?.refreshToken ?? null;
+    if (refreshToken) {
+      try {
+        await revokeRefreshToken(refreshToken);
+      } catch (error) {
+        const reason = error instanceof ApiError ? error.displayMessage : '服务端不可达';
+        toast.push(`已在本机退出，但服务端吊销令牌失败：${reason}`, 'error');
+      }
+    }
     clearSession();
     setState(ANONYMOUS);
     navigate('/login', { replace: true });
-  }, [navigate]);
+  }, [navigate, toast]);
 
   const switchSpace = useCallback(
     async (spaceId: string): Promise<void> => {

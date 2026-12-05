@@ -14,6 +14,7 @@
  * ``request()``，因为 ``api`` 只封装了 get/post。
  */
 import { api, request } from '../../kernel/api/client';
+import type { Space } from '../../kernel/api/types';
 
 export interface ModelEntry {
   id: string;
@@ -111,3 +112,28 @@ export const SAVE_WARNINGS: Record<string, string> = {
   gateway_no_models_validation_skipped:
     '网关可用但没有返回模型列表：已跳过模型名校验直接保存。',
 };
+
+// -------------------------------------------------------------- 空间自身设置
+
+/** ``PATCH /identity/spaces/{id}`` 的 body（后端 ``SpacePatchRequest``）。 */
+export interface SpacePatchPayload {
+  name?: string;
+  /** 只传变更后的学段；不传 = 不动学段（也就不会重算 settings）。 */
+  stage_tag?: string;
+}
+
+/**
+ * `PATCH /identity/spaces/{id}` —— 改空间名 / 学段（仅 owner/admin）。
+ *
+ * 关键后端语义（``identity/service.py::update_space``）：
+ * - ``stage_tag`` 真的变了且没同时给 ``settings`` 时，后端会用**新学段的默认配置
+ *   整体覆盖** ``spaces.settings``，因此前端必须二次确认后再发；
+ * - 学段变化后 ``ConfigRegistry`` 会按新 settings 重新同步，旧学段下生成的
+ *   题目/知识图谱沿用旧 ``stage_tag``，在新学段的列表里可能不可见。
+ */
+export function patchSpace(spaceId: string, payload: SpacePatchPayload): Promise<Space> {
+  return request<Space>(`/identity/spaces/${encodeURIComponent(spaceId)}`, {
+    method: 'PATCH',
+    json: payload,
+  });
+}

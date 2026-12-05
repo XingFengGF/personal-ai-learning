@@ -40,6 +40,8 @@ import type { PracticeSource } from './evidence';
 import { judgeAnswer } from './judge';
 import { describeQueueError, shouldQueueOffline, submitAttemptCompat, useOfflineSync } from './offline';
 import { OfflineStatusBar } from './OfflineStatusBar';
+import { normalizePracticeOptions } from './options';
+import type { PracticeOption } from './options';
 import { PhotoCapture } from './PhotoCapture';
 import './practice.css';
 
@@ -423,21 +425,15 @@ function PracticeRunner({
     !submitting &&
     !locked;
 
-  const optionKeys = useMemo(() => {
-    if (!question) return [];
-    const raw = question.options;
-    if (Array.isArray(raw)) {
-      return raw.map((item, index) => {
-        const key =
-          typeof item === 'object' && item !== null && 'key' in item
-            ? String((item as Record<string, unknown>)['key'])
-            : String.fromCharCode(65 + index);
-        return key;
-      });
-    }
-    if (typeof raw === 'object' && raw !== null) return Object.keys(raw);
-    return [];
-  }, [question]);
+  /**
+   * 选项归一化：``options`` 是后端声明为 ``Any`` 的字段。
+   * 之前这里只取 ``key`` 就渲染成按钮，选项文本整段丢失（选择题没法作答）；
+   * 现在拿到 ``{key,label}``，按钮同时显示字母与文本，点击仍只提交 ``key``。
+   */
+  const options = useMemo<PracticeOption[]>(
+    () => (question ? normalizePracticeOptions(question.options) : []),
+    [question],
+  );
 
   const handleSubmit = async (event: FormEvent<HTMLFormElement>): Promise<void> => {
     event.preventDefault();
@@ -491,6 +487,12 @@ function PracticeRunner({
             `网络不可用，且离线保存失败：${describeQueueError(queueError)}。答案仍保留在输入框，请勿关闭页面。`,
           );
         }
+        return;
+      }
+      // 429 限流不是「断网」：不进离线队列（队列会把 429 当可重试并反复重放），
+      // 直接把后端 Retry-After 说清楚，让用户等 N 秒再手动提交。
+      if (error instanceof ApiError && error.status === 429) {
+        toast.error(error.rateLimitMessage ?? '请求过于频繁，请稍后再试。');
         return;
       }
       toast.error(error instanceof ApiError ? error.displayMessage : '提交作答失败');
@@ -591,21 +593,29 @@ function PracticeRunner({
             </div>
             <h2 className="practice-stem">{question.stem}</h2>
 
-            {optionKeys.length > 0 ? (
+            {options.length > 0 ? (
               <div className="practice-options">
-                <span className="muted">可选答案（点击填入）</span>
-                <div className="row">
-                  {optionKeys.map((key) => (
-                    <button
-                      key={key}
-                      type="button"
-                      className={`chip${responseText.trim() === key ? ' chip--active' : ''}`}
-                      disabled={locked}
-                      onClick={() => setResponseText(key)}
-                    >
-                      {key}
-                    </button>
-                  ))}
+                <span className="muted">可选答案（点击选项填入对应字母）</span>
+                <div className="practice-options__list">
+                  {options.map((option) => {
+                    const active = responseText.trim() === option.key;
+                    return (
+                      <button
+                        key={option.key}
+                        type="button"
+                        className={`chip practice-option${active ? ' chip--active' : ''}`}
+                        aria-pressed={active}
+                        disabled={locked}
+                        title={`选择 ${option.key}`}
+                        onClick={() => setResponseText(option.key)}
+                      >
+                        <span className="practice-option__key">{option.key}</span>
+                        {option.label && option.label !== option.key ? (
+                          <span className="practice-option__label">{option.label}</span>
+                        ) : null}
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
             ) : null}

@@ -1,5 +1,11 @@
 /**
- * 拍题入口：把「拍照 / 从相册选图」变成 ``POST /ingestion/documents`` 的一条图文材料。
+ * 拍题入口：把「拍照 / 从相册选图」变成一条图文材料，并**立刻提交解析**。
+ *
+ * 两步（缺一不可，见 ``backend/app/modules/ingestion/api.py``）：
+ * 1. ``POST /ingestion/documents`` 落一条 ``source_documents``（**不入队**）；
+ * 2. ``POST /ingestion/documents/{id}/parse``（202）才会 ``enqueue`` parse task、
+ *    由后台 ``_advance`` 推进。只做第 1 步的话文档会永远停在 ``pending``，
+ *    知识库里既没有正文也没有切片。
  *
  * 只做系统相机/相册（``<input type="file" accept="image/*" capture="environment">``），
  * 不做 ``getUserMedia`` 实时预览：手机浏览器里 ``capture`` 已经能直接调起后置相机，
@@ -15,7 +21,7 @@
  * 离线时直接提示「拍照上传需要联网」。
  */
 import { ApiError } from '../../kernel/api/client';
-import { createIngestionDocument } from './api';
+import { createIngestionDocument, submitDocumentParse } from './api';
 import type { IngestionDocument } from './api';
 
 /** 与后端 ``DEFAULT_MAX_UPLOAD_BYTES`` 对齐：20 MB。 */
@@ -134,10 +140,49 @@ export async function preparePhoto(file: File): Promise<PhotoPayload> {
   };
 }
 
-/** 把照片上传成图文材料（创建 ``source_documents`` 记录，解析任务由知识库侧发起）。 */
-export async function uploadPhoto(file: File): Promise<IngestionDocument> {
+/**
+ * 解析提交的结果。
+ *
+ * - ``queued``：后端已建 parse task（202），后台会解析；
+ * - ``failed``：图片已落库，但解析**没有**入队（网络 / 限流 / 接口未挂载等），
+ *   此时文档停在 ``pending``，必须让用户知道，而不是假装「解析中」。
+ */
+export type PhotoParseResult =
+  | { state: 'queued'; taskId: string; channel: string; status: string }
+  | { state: 'failed'; message: string };
+
+/** 一次拍题上传的完整结果：文档 + 解析提交结果。 */
+export interface PhotoUploadResult {
+  document: IngestionDocument;
+  parse: PhotoParseResult;
+}
+
+/** 解析任务里「已完成」的状态值（不同通道命名不完全一致，统一按小写比对）。 */
+const PARSE_DONE_STATUSES = new Set(['succeeded', 'success', 'completed', 'done', 'parsed']);
+
+/** 上传成功后立刻提交解析；失败**不回滚**已上传的文档，只把原因带回界面。 */
+async function enqueueParse(documentId: string): Promise<PhotoParseResult> {
+  try {
+    const task = await submitDocumentParse(documentId);
+    return { state: 'queued', taskId: task.task_id, channel: task.channel, status: task.status };
+  } catch (error) {
+    return { state: 'failed', message: describePhotoParseError(error) };
+  }
+}
+
+/** 上传过程中的进度回调（界面据此区分「上传中」和「提交解析中」）。 */
+export interface PhotoUploadCallbacks {
+  /** 文档已落库、即将提交解析时回调一次。 */
+  onDocumentCreated?: (document: IngestionDocument) => void;
+}
+
+/** 把照片上传成图文材料，并接着提交解析任务（两步都成功才算「可去知识库查看」）。 */
+export async function uploadPhoto(
+  file: File,
+  callbacks: PhotoUploadCallbacks = {},
+): Promise<PhotoUploadResult> {
   const payload = await preparePhoto(file);
-  return createIngestionDocument({
+  const document = await createIngestionDocument({
     name: payload.name,
     mime: payload.mime,
     content_base64: payload.content_base64,
@@ -147,6 +192,60 @@ export async function uploadPhoto(file: File): Promise<IngestionDocument> {
       captured_at: new Date().toISOString(),
     },
   });
+  callbacks.onDocumentCreated?.(document);
+  const parse = await enqueueParse(document.id);
+  return { document, parse };
+}
+
+/** 解析提交失败的用户可读文案（与上传失败的文案分开，避免「图片没传上去」的误解）。 */
+export function describePhotoParseError(error: unknown): string {
+  if (error instanceof ApiError) {
+    if (error.status === 429) {
+      return error.rateLimitMessage ?? '请求过于频繁，解析任务没有入队，请稍后重试。';
+    }
+    if (error.status === 0) {
+      return '网络中断，解析任务没有入队（图片已保存到知识库）。联网后可到知识库手动重新解析。';
+    }
+    if (error.status === 401 || error.status === 403) {
+      return '登录状态已失效，解析任务没有入队（图片已保存到知识库）。重新登录后可到知识库手动解析。';
+    }
+    if (error.status === 404) {
+      return `后端没有接受这次解析请求（HTTP 404 ${error.code}）：图片已保存，但解析未入队。可能是解析接口未挂载或该文档不在当前 space。`;
+    }
+    return error.displayMessage;
+  }
+  if (error instanceof Error && error.message) return error.message;
+  return '解析任务提交失败，图片已保存到知识库。';
+}
+
+/** 拍题结果的提示文案与 tone（供 toast / 内联状态使用）。 */
+export interface PhotoParseFeedback {
+  tone: 'success' | 'info' | 'error';
+  message: string;
+}
+
+/** 把解析结果翻成一句人话：成功 / 排队中 / 失败三种文案。 */
+export function describePhotoParseFeedback(
+  result: PhotoParseResult,
+  document: IngestionDocument,
+): PhotoParseFeedback {
+  const reusedNote = document.reused ? '（按 sha256 命中去重，未重复落库）' : '';
+  if (result.state === 'failed') {
+    return {
+      tone: 'error',
+      message: `图片已上传${reusedNote}，但解析任务没有入队：${result.message}`,
+    };
+  }
+  if (PARSE_DONE_STATUSES.has(result.status.toLowerCase())) {
+    return {
+      tone: 'success',
+      message: `已上传${reusedNote}，解析已完成，可在知识库查看。`,
+    };
+  }
+  return {
+    tone: 'info',
+    message: `已上传${reusedNote}，解析任务已排队（${result.channel}，任务 ${result.taskId}），完成后可在知识库查看。`,
+  };
 }
 
 /**

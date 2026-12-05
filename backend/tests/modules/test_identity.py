@@ -93,6 +93,10 @@ def _login_access(client: TestClient, email: str) -> str:
     return response.json()["access_token"]
 
 
+def _logout(client: TestClient, refresh_token: str):
+    return client.post(f"{BASE}/auth/logout", json={"refresh_token": refresh_token})
+
+
 def _new_space(client: TestClient, app, token: str, name: str = "我的空间") -> dict[str, Any]:
     tag, _scale = _stage_tag_and_scale(app)
     response = client.post(
@@ -296,6 +300,85 @@ def test_login_token_has_no_space_but_me_works(client, app) -> None:
         space["space_id"]
     ]
     assert me_after["spaces"][0]["role"] == "owner"
+
+
+# --------------------------------------------------------------------- logout
+
+
+def test_logout_revokes_refresh_token(client, app) -> None:
+    """登出后同一枚 refresh 不能再续期（服务端已置 revoked_at）。"""
+
+    _create_active_user(client, app, "logout1@example.com")
+    refresh_token = _login(client, "logout1@example.com").json()["refresh_token"]
+
+    response = _logout(client, refresh_token)
+    assert response.status_code == 204, response.text
+    assert response.content == b""
+
+    refreshed = client.post(
+        f"{BASE}/auth/refresh", json={"refresh_token": refresh_token}
+    )
+    assert refreshed.status_code == 401
+    assert _error_code(refreshed) == "invalid_refresh_token"
+
+
+def test_logout_is_idempotent(client, app) -> None:
+    """同一枚 refresh 重复登出仍然 204：已撤销当作已登出，不报错。"""
+
+    _create_active_user(client, app, "logout2@example.com")
+    refresh_token = _login(client, "logout2@example.com").json()["refresh_token"]
+
+    assert _logout(client, refresh_token).status_code == 204
+    again = _logout(client, refresh_token)
+    assert again.status_code == 204, again.text
+    assert again.content == b""
+
+    # 幂等不等于「又撤了一次」：refresh 仍然不可用。
+    refreshed = client.post(
+        f"{BASE}/auth/refresh", json={"refresh_token": refresh_token}
+    )
+    assert refreshed.status_code == 401
+
+
+def test_logout_with_invalid_refresh_token_is_204(client, app) -> None:
+    """非法 refresh 也 204：登出永远成功，且不泄漏 token 是否有效。"""
+
+    response = _logout(client, "garbage")
+    assert response.status_code == 204, response.text
+    assert response.content == b""
+
+    # 与「真实已撤销 refresh」的响应完全一致，无法据此区分 token 真伪。
+    _create_active_user(client, app, "logout3@example.com")
+    real = _login(client, "logout3@example.com").json()["refresh_token"]
+    assert _logout(client, real).status_code == 204
+    assert _logout(client, real).status_code == 204
+
+    # 空 refresh 由 pydantic 拦成 422（契约要求 min_length=1），不是 401。
+    assert client.post(f"{BASE}/auth/logout", json={"refresh_token": ""}).status_code == 422
+
+
+def test_access_token_survives_logout_by_design(client, app) -> None:
+    """设计取舍：登出不撤销 access，15 分钟内旧 access 仍能访问 /auth/me。
+
+    无状态 JWT 没有吊销表；若为登出逐请求查库，鉴权就不再无状态。
+    前端登出后立即丢弃 access，窗口内残留风险由 15 分钟 TTL 兜底。
+    """
+
+    _create_active_user(client, app, "logout4@example.com")
+    tokens = _login(client, "logout4@example.com").json()
+
+    assert _logout(client, tokens["refresh_token"]).status_code == 204
+
+    # refresh 已死，access 仍活 —— 这就是「不撤销 access」的可见后果。
+    assert (
+        client.post(
+            f"{BASE}/auth/refresh", json={"refresh_token": tokens["refresh_token"]}
+        ).status_code
+        == 401
+    )
+    me = client.get(f"{BASE}/auth/me", headers=_bearer(tokens["access_token"]))
+    assert me.status_code == 200, me.text
+    assert me.json()["user"]["email"] == "logout4@example.com"
 
 
 # --------------------------------------------------------------------- spaces

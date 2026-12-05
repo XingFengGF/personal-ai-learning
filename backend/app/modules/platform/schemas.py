@@ -10,21 +10,23 @@ from pydantic import BaseModel, Field
 
 
 class ConfigPutRequest(BaseModel):
-    value: dict[str, Any] = Field(default_factory=dict)
+    # 配置段可能是 dict（stage_profiles）也可能是标量（stage_tag="middle"），
+    # 因此不能把类型钉成 dict——钉死会让 GET /platform/config/stage_tag 直接 500。
+    value: Any = None
     note: str | None = Field(default=None, max_length=500)
 
 
 class ConfigSectionResponse(BaseModel):
     section: str
     space_id: str | None
-    value: dict[str, Any]
+    value: Any = None
     registry_version: int
 
 
 class ConfigPublishResponse(BaseModel):
     section: str
     space_id: str | None
-    value: dict[str, Any]
+    value: Any = None
     registry_version: int
     config_version_rows: int
 

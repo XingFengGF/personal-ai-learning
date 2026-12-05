@@ -17,6 +17,7 @@ import {
 } from './api';
 import type { AiConfigOverview, AiConfigPayload } from './api';
 import { SpacePolicySection } from './SpacePolicySection';
+import { SpaceSettingsSection } from './SpaceSettingsSection';
 import './settings.css';
 
 interface FormState {
@@ -532,6 +533,10 @@ APP_GATEWAY_MODELS_TTL_S=60`}</pre>
           </form>
         ) : null}
       </section>
+
+      {/* 空间设置（名称 / 学段）：owner 改学段会按新学段重算该空间的默认配置，
+          所以放在「当前空间配置」之后、空间策略之前。 */}
+      <SpaceSettingsSection />
 
       {/* 空间策略（platform 配置热更：tutor / aqse / capacity / parse_routing /
           external_egress 五段 + 版本历史回滚）。放在只读运行状态之前，让"能改的

@@ -16,6 +16,7 @@ import {
   rejectConfirmation,
 } from './api';
 import { AdminGate } from './AdminGate';
+import { AdminSpaceGate } from './AdminSpaceGate';
 import {
   confirmationKindLabel,
   describePayload,
@@ -330,7 +331,9 @@ function AdminOverviewContent(): ReactElement {
 export default function AdminOverviewPage(): ReactElement {
   return (
     <AdminGate>
-      <AdminOverviewContent />
+      <AdminSpaceGate>
+        <AdminOverviewContent />
+      </AdminSpaceGate>
     </AdminGate>
   );
 }

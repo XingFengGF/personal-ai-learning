@@ -126,6 +126,8 @@ class SqlIdentityService(IdentityService):
         self._hasher = hasher or PasswordHasher()
         self._tokens = TokenManager(self._settings)
         self._throttle = login_throttle
+        # space_id(str) -> 上次同步进 ConfigRegistry 的 section 集合
+        self._synced_sections: dict[str, set[str]] = {}
 
     # ------------------------------------------------------------------ contract
 
@@ -330,6 +332,40 @@ class SqlIdentityService(IdentityService):
             row.replaced_by_jti = new_jti_value
             return pair
 
+    async def logout(self, *, refresh_token: str) -> None:
+        """登出：把这一枚 refresh token 对应的行置为已撤销。
+
+        幂等且**永不报错**：非法 JWT、过期、已撤销、库里没有该 ``jti``
+        一律静默返回。登出如果会失败，前端在 token 过期时就清不掉本地状态，
+        用户会被卡在「登出失败、还退不出去」的死角；同时统一 204 也不泄漏
+        某个 refresh token 是否真实有效。
+
+        取舍（刻意为之）：
+
+        * **不撤销 access token**：access 是无状态 JWT，服务端没有吊销表；
+          为登出逐个请求查库会把无状态鉴权改成有状态。代价是登出后旧 access
+          在剩余有效期（15 分钟）内仍然可用——前端已丢弃它，攻击者得先拿到
+          该 token 才能利用；
+        * 只吊销这一枚 refresh，不动其它设备/会话的行，也不删 user。
+        """
+
+        try:
+            payload = self._tokens.decode_refresh(refresh_token)
+        except Unauthorized:
+            # 登出永远成功：过期/伪造的 token 当作「已经登出」处理。
+            return
+        jti = payload.get("jti")
+        if not isinstance(jti, str) or not jti:
+            return
+        now = utcnow()
+        async with self._db.session() as session:
+            row = await session.scalar(
+                select(RefreshToken).where(RefreshToken.jti == jti)
+            )
+            if row is None or row.revoked_at is not None:
+                return
+            row.revoked_at = now
+
     async def switch_space(
         self, ctx: RequestContext, space_id: UUID
     ) -> TokenPair:
@@ -386,6 +422,7 @@ class SqlIdentityService(IdentityService):
         actor = self._require_user_id(ctx)
         cleaned_name = validate_space_name(name)
         tag = validate_stage_tag(stage_tag)
+        self._assert_known_stage(tag)
         if kind not in SPACE_KINDS:
             raise ValidationFailed("invalid_kind", "kind 只能是 individual/class/mixed")
         merged = deep_merge(
@@ -456,6 +493,7 @@ class SqlIdentityService(IdentityService):
             stage_changed = False
             if stage_tag is not None:
                 tag = validate_stage_tag(stage_tag)
+                self._assert_known_stage(tag)
                 if tag != space.stage_tag:
                     stage_changed = True
                     space.stage_tag = tag
@@ -811,6 +849,37 @@ class SqlIdentityService(IdentityService):
         raw = self._config.get(None, "stage_profiles")
         return raw if isinstance(raw, dict) else {}
 
+    def _assert_known_stage(self, tag: str) -> str:
+        """校验学段是否在 ``stage_profiles`` 里，未知学段直接 422。
+
+        为什么不用 ``validate_stage_tag`` 一起做：那里是纯格式校验，拿不到配置。
+        不校验的后果是 ``stage_tag=middel`` 静默回落 middle，而题库按
+        ``stage_tag`` 精确过滤，用户会得到「空间建好了但一道题都没有」。
+        配置读取失败时放行（宁可不拦，也不能因为读不到配置就拒绝建空间）。
+        """
+
+        try:
+            profiles = self._stage_profiles()
+        except Exception:  # noqa: BLE001 - 配置不可用时不做业务拦截
+            logger.warning("读取 stage_profiles 失败，跳过学段白名单校验", exc_info=True)
+            return tag
+        if not profiles or tag in profiles:
+            return tag
+        # ``mixed`` 这类「跨学段空间」不是真实学段，但必须允许：由配置声明，
+        # 不写死在代码里。
+        try:
+            aliases = self._config.get(None, "stage_aliases", []) if self._config else []
+        except Exception:  # noqa: BLE001
+            aliases = []
+        if isinstance(aliases, list) and tag in aliases:
+            return tag
+        allowed = "、".join(sorted(profiles))
+        raise ValidationFailed(
+            "unknown_stage_tag",
+            f"未知学段 {tag!r}，可选：{allowed}",
+            details={"allowed": sorted(profiles)},
+        )
+
     def _stage_defaults(self, stage_tag: str) -> dict[str, Any]:
         profiles = self._stage_profiles()
         profile = profiles.get(stage_tag)
@@ -865,17 +934,36 @@ class SqlIdentityService(IdentityService):
                 "config 适配器不支持 set_override，跳过 space=%s 的配置同步", space_id
             )
             return
+        key = str(space_id)
+        incoming: set[str] = set()
         for section, value in settings.items():
             if not isinstance(section, str) or section.startswith(
                 self._CONFIG_SKIP_PREFIX
             ):
                 continue
+            incoming.add(section)
             try:
                 setter(space_id, section, copy.deepcopy(value))
             except (TypeError, ValueError):
                 logger.warning(
                     "配置同步失败: space=%s section=%s", space_id, section, exc_info=True
                 )
+
+        # 换学段时 ``spaces.settings`` 被整体替换，但 ConfigRegistry 里的旧 section
+        # 不会自动消失——不清掉就会出现「scheduler 是新学段、capacity 还是旧学段」
+        # 的半新半旧配置（2026-12-05 审计实测）。这里按「上次同步过、这次没有」
+        # 求差集逐个清除。
+        stale = self._synced_sections.get(key, set()) - incoming
+        clear = getattr(self._config, "clear_override", None)
+        if stale and clear is not None:
+            for section in sorted(stale):
+                try:
+                    clear(space_id, section)
+                except Exception:  # noqa: BLE001 - 清理失败不应阻塞写入
+                    logger.warning(
+                        "配置清理失败: space=%s section=%s", space_id, section, exc_info=True
+                    )
+        self._synced_sections[key] = incoming
 
     @staticmethod
     def _require_user_id(ctx: RequestContext) -> UUID:

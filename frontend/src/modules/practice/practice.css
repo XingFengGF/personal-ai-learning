@@ -87,6 +87,45 @@
   margin: 10px 0 14px;
 }
 
+/* 选项按钮：左侧固定宽度放字母，右侧放选项文本（文本可换行）。 */
+.practice-options__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chip.practice-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  text-align: left;
+  font-weight: 500;
+  line-height: 1.55;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.practice-option__key {
+  flex: 0 0 auto;
+  min-width: 1.4em;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.practice-option__label {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.chip--active .practice-option__key,
+.chip--active .practice-option__label {
+  color: #fff;
+}
+
 .chip {
   min-width: 44px;
   min-height: 34px;
@@ -376,6 +415,23 @@
   max-width: 30ch;
   font-size: 0.72rem;
   line-height: 1.4;
+}
+
+/* 拍题后的解析状态（排队中 / 已完成） */
+.practice-photo__status {
+  flex: 1 0 100%;
+  margin: 4px 0 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--text-soft);
+}
+
+.practice-photo__status--info {
+  color: var(--text-soft);
+}
+
+.practice-photo__status--success {
+  color: var(--success);
 }
 
 .practice-photo-footer {

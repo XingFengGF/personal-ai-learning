@@ -14,7 +14,8 @@
  * | 移除成员        | `DELETE /identity/spaces/{id}/members/{user_id}` |
  * | 待确认列表      | `GET  /platform/confirmations?status=pending` |
  * | 接受 / 拒绝     | `POST /platform/confirmations/{id}/accept|reject` |
- * | 平台管理员列表  | `GET  /identity/admin/users`（仅用于把 contributor_user_id 渲染成人名）|
+ * | 平台管理员列表  | `GET  /identity/admin/users`（渲染贡献人姓名 + 用户激活页）|
+ * | 激活账号        | `POST /identity/admin/users/{user_id}/activate` |
  *
  * 角色来自 `GET /identity/auth/me` 的 `user.platform_role`，由 kernel 的
  * ``AuthProvider`` 在启动/登录时拉取并缓存在 ``useAuth().user`` 中（本模块不重复请求）。
@@ -232,4 +233,18 @@ export function rejectConfirmation(
  */
 export function listAdminUsers(limit = 200): Promise<User[]> {
   return api.get<User[]>(`${IDENTITY}/admin/users`, { query: { limit, offset: 0 } });
+}
+
+/**
+ * `POST /identity/admin/users/{user_id}/activate` —— 仅平台管理员。
+ *
+ * 注册出来的账号默认 ``is_active=false``（登录返回 403 ``account_inactive``），
+ * 由平台管理员在这里激活；返回更新后的 ``UserOut``。
+ * 反向接口 ``/deactivate`` 也存在，但停用会吊销 refresh token，风险更高，
+ * 本页刻意不暴露「一键停用」，只在列表里标识状态。
+ */
+export function activateUser(userId: string): Promise<User> {
+  return api.post<User>(
+    `${IDENTITY}/admin/users/${encodeURIComponent(userId)}/activate`,
+  );
 }
