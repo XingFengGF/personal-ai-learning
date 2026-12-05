@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "policy": "deny-by-default",
+  "allowed": [
+    "MIT",
+    "MIT-0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "Apache-2.0",
+    "ISC",
+    "PSF"
+  ],
+  "denied": [
+    "GPL-2.0",
+    "GPL-3.0",
+    "AGPL-3.0",
+    "LGPL-3.0"
+  ],
+  "notes": [
+    "deny-by-default：allowed 之外的 SPDX 名称（含 UNKNOWN / 空值 / 未识别别名）一律失败。",
+    "allowed 的顺序与大小写不作为契约；门禁比较前会统一做 SPDX 标准化（大小写、常见别名、PSF/Python-2.0）。",
+    "PSF 同时覆盖 Python-2.0 / PSF-2.0 写法（同一许可的常见拼法）。",
+    "GPL 家族（含 LGPL）显式列入 denied：与私有部署 + 闭源分发的产品模式冲突，命中即失败。",
+    "denied 只是把失败原因说清楚；即使删掉 denied，GPL/AGPL 也会因不在 allowed 里被拒绝。",
+    "本文件只登记许可证名称，不复制任何 LICENSE 原文。原文归档与 TODO 见 README.md 与 inventory.md。",
+    "新增别名时必须同步更新 backend/tests/kernel/test_license_gate.py 的别名测试。"
+  ]
+}

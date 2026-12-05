@@ -1,0 +1,211 @@
+/* auth 模块：登录/注册页。不套 Layout，自己负责整屏布局。 */
+
+.auth {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  background: var(--bg);
+}
+
+.auth--single {
+  grid-template-columns: minmax(0, 1fr);
+  place-items: center;
+  padding: 24px;
+}
+
+.auth__aside {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  padding: 56px clamp(28px, 6vw, 80px);
+  background: radial-gradient(circle at 90% 8%, #e6ebff 0%, transparent 55%),
+    radial-gradient(circle at 10% 90%, #e2f6ff 0%, transparent 50%),
+    linear-gradient(160deg, #ffffff 0%, #f4f6ff 100%);
+  border-right: 1px solid var(--border);
+}
+
+.auth__mark {
+  display: inline-grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.auth__headline {
+  font-size: clamp(1.7rem, 2.6vw, 2.35rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.auth__lede {
+  max-width: 46ch;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+
+.auth__points {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 48ch;
+}
+
+.auth__points li {
+  position: relative;
+  padding-left: 22px;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.auth__points li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.auth__panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 40px clamp(20px, 5vw, 64px);
+}
+
+.auth-card {
+  width: min(420px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 26px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.auth-card__header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.auth-card__title {
+  font-size: 1.35rem;
+}
+
+.auth-card__glyph {
+  font-size: 1.8rem;
+}
+
+.auth-card__error {
+  padding: 9px 11px;
+  border-radius: 8px;
+  background: var(--danger-soft);
+  border: 1px solid #f3cdd0;
+  color: #7d1a1f;
+  font-size: 0.85rem;
+}
+
+.auth-card__foot {
+  text-align: center;
+  color: var(--text-soft);
+  font-size: 0.85rem;
+}
+
+.auth__legal {
+  color: var(--muted);
+  font-size: 0.78rem;
+  text-align: center;
+  max-width: 44ch;
+}
+
+.link-btn {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* 开发者登录面板 */
+
+.dev-panel {
+  width: min(420px, 100%);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.6);
+  overflow: hidden;
+}
+
+.dev-panel__toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 0;
+  background: var(--surface-2);
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.dev-panel__toggle:hover {
+  background: var(--surface-3);
+}
+
+.dev-panel__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+}
+
+.dev-panel__hint {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.dev-panel__hint code {
+  background: var(--surface-2);
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+
+@media (max-width: 900px) {
+  .auth {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth__aside {
+    padding: 36px 22px 20px;
+    border-right: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .auth__points {
+    display: none;
+  }
+
+  .auth__panel {
+    padding: 24px 18px 40px;
+  }
+}

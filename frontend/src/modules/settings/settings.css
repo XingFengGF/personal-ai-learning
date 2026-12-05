@@ -1,0 +1,373 @@
+/* settings 模块样式（只用业务特定类；通用组件样式在 index.css）。 */
+
+.settings-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.settings-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 只读键值表：左边是环境变量/字段名，右边是当前值。 */
+.settings-kv {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+
+.settings-kv > div {
+  display: grid;
+  grid-template-columns: minmax(180px, 280px) minmax(0, 1fr);
+  gap: 8px 16px;
+  align-items: center;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.settings-kv dt {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.settings-kv dd {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  word-break: break-all;
+}
+
+/* 「如何配置」区块：明确告诉用户 Key 只从 env 读取。 */
+.settings-howto {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.settings-howto__title {
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+
+.settings-code {
+  margin: 0;
+  padding: 10px 12px;
+  overflow-x: auto;
+  border-radius: var(--radius-sm);
+  background: #10142a;
+  color: #e6e9ff;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+/* 模型选择：可点击卡片网格。 */
+.settings-models {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.settings-model {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+}
+
+.settings-model:hover {
+  border-color: var(--accent-border);
+  background: #fbfbff;
+}
+
+.settings-model--active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  box-shadow: var(--shadow-xs);
+}
+
+.settings-model__id {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 600;
+  word-break: break-all;
+}
+
+.settings-model__meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 0.74rem;
+}
+
+/* 配置表单：两列，窄屏一列。 */
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.settings-form__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+}
+
+.settings-form__checkbox {
+  align-items: center;
+}
+
+@media (max-width: 760px) {
+  .settings-form__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .settings-kv > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+  }
+}
+
+/* ---------------------------------------------------------------- 空间策略 */
+/* 一个卡片管 5 个 platform 配置段；每段一个「小卡片」，右上是它的 PUT 路径。 */
+
+.settings-policy {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* 标题旁有一段说明 + 右侧徽章/折叠按钮：顶部对齐比垂直居中更好读。 */
+.settings-policy > .card__header {
+  align-items: flex-start;
+}
+
+.settings-policy__lead {
+  margin: 2px 0 0;
+  max-width: 78ch;
+  line-height: 1.6;
+}
+
+.settings-policy__body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings-policy__block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.settings-policy__block-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.settings-policy__title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.settings-policy__title code {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.settings-policy__actions {
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* 本地校验（不发请求就能看出来的问题）与后端 422 明细，样式刻意区分大小声。 */
+.settings-policy__problems {
+  margin: 0;
+  padding: 9px 12px 9px 28px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.settings-policy__issues {
+  margin: 6px 0 0;
+  padding-left: 20px;
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+.settings-policy__fields {
+  margin: 6px 0 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  word-break: break-all;
+}
+
+.settings-policy__fields code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.settings-policy__issues code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+/* 只读子块（parse_routing / allow_list）：虚线框 + 灰色底，暗示不可编辑。 */
+.settings-policy__readonly {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.settings-policy__readonly-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.84rem;
+  color: var(--text-soft);
+}
+
+.settings-policy__allow {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  font-size: 0.8rem;
+}
+
+.settings-policy__allow > li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.settings-policy__switch {
+  align-items: flex-start;
+  line-height: 1.6;
+}
+
+/* JSON 折叠块：与 questions 模块的 .fold 同款观感。 */
+.settings-policy__json {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.settings-policy__json > summary,
+.settings-version__detail > summary {
+  padding: 10px 13px;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-soft);
+  user-select: none;
+}
+
+.settings-policy__json[open] > summary,
+.settings-version__detail[open] > summary {
+  border-bottom: 1px solid var(--border);
+}
+
+.settings-policy__json .settings-code {
+  border-radius: 0;
+  max-height: 420px;
+  overflow: auto;
+}
+
+/* 版本历史列表。 */
+.settings-policy__versions {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+.settings-version {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.settings-version__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 9px 12px;
+  font-size: 0.8rem;
+}
+
+.settings-version__head code {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.settings-version__head > .btn {
+  margin-left: auto;
+}
+
+.settings-version__detail {
+  border-top: 1px dashed var(--border);
+  background: var(--surface-2);
+}
+
+.settings-version__detail .settings-code {
+  margin: 0;
+  border-radius: 0;
+  max-height: 360px;
+  overflow: auto;
+}

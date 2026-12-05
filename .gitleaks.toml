@@ -1,0 +1,48 @@
+# =============================================================================
+# gitleaks 配置 —— 版本与交付治理的「密钥不进 git」闸门
+#
+# 对应 CI：.github/workflows/ci.yml 的 `secrets` job（gitleaks/gitleaks-action@v2）。
+# 本地等价命令（装了 gitleaks 时）：
+#   gitleaks detect --source . --config .gitleaks.toml --redact --no-banner
+# 未装 gitleaks 时的最低限度替代（只查高置信度模式，不等于全量扫描）：
+#   grep -rInE 'AKIA[0-9A-Z]{16}|ghp_[A-Za-z0-9]{36}|-----BEGIN [A-Z ]*PRIVATE KEY-----' \
+#     --exclude-dir=.git --exclude-dir=node_modules .
+#
+# 原则：**默认规则全开**（useDefault），只把「确定不是密钥」的路径/占位符排除。
+# 排除项越少越好——每加一条都要写清为什么，否则闸门会慢慢变成装饰。
+# =============================================================================
+title = "personal-ai-learning gitleaks config"
+
+[extend]
+# 继承 gitleaks 内置规则集（AWS/GCP/GitHub/Slack/私钥/JWT/通用 api-key 等）。
+useDefault = true
+
+[[allowlists]]
+description = "交付物与文档：含示例命令、测试占位符，但不会是真实生产密钥"
+# 1) docs/、项目书/：验收文档里到处是 `export APP_JWT_SECRET=...` 这类示例，
+#    它们是说明文字；真实密钥不该出现在文档里，历史上出现的已按 issue 轮换。
+# 2) backend/tests/：假 Key 是测试数据（test_ai_config / test_cloud_parse 里那些
+#    以 sk- 开头的测试常量），删掉测试就没法验证「日志不得泄漏 Key」这类断言。
+# 3) *.example / .env.example：模板文件的占位值（形如 sk-<your-key-here>）。
+# 注意：**不**放行 backend/app/、scripts/、deploy/、.github/ —— 那才是会出事的路径。
+paths = [
+  '''^docs/''',
+  '''^项目书/''',
+  '''^backend/tests/''',
+  '''(^|/)\.env\.example$''',
+  '''(^|/)[^/]*\.example$''',
+]
+
+[[allowlists]]
+description = "CI/部署文件里写死的假口令与明确的文档示例值（低价值，命中也无风险）"
+# 只放「明显假值」且**不在**上面路径放行范围内的地方：
+#   * ci.yml 的 APP_JWT_SECRET: ci-only-secret-...（CI 临时值，任何环境都不复用）
+#   * docker-compose.yml 的 ${APP_JWT_SECRET:-dev-insecure-secret-change-me...}
+#   * AWS 官方文档里的经典示例 AccessKey（AKIAIOSFODNN7EXAMPLE）
+# backend/tests/ 里的假 Key 由上面的路径放行覆盖，这里不再逐条列字符串——
+# 越少列字符串，越不会出现「放行了一条本该报警的真 Key」。
+regexes = [
+  '''ci-only-secret-at-least-32-bytes-long''',
+  '''dev-insecure-secret-change-me''',
+  '''AKIAIOSFODNN7EXAMPLE''',
+]

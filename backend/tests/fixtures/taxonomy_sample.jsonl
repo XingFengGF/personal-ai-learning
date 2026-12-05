@@ -1,0 +1,25 @@
+{"kind": "meta", "meta": {"dataset": "int-taxonomy importer fixture (jsonl)", "note": "手工构造的 12 节点 / 12 边极小样本，只用于测试导入器；不是 cn-math-taxonomy，也不是任何真实上游数据。", "source_ref": "fixture-taxonomy@v0.0.1", "license": "fixture-only: hand-written sample, not upstream data", "version": "fixture-2026.01", "fixture": true}}
+{"code": "fixture.math.n01", "name": "有理数基础（fixture）", "description": "fixture 样本节点：数轴、相反数与绝对值。", "ordinal": 10, "metadata": {"fixture": true}}
+{"code": "fixture.math.n02", "name": "整式运算（fixture）", "description": "fixture 样本节点：单项式与多项式的加减。", "ordinal": 20, "metadata": {"fixture": true}}
+{"code": "fixture.math.n03", "name": "一元一次方程（fixture）", "description": "fixture 样本节点：等式性质与解法。", "ordinal": 30, "metadata": {"fixture": true}}
+{"code": "fixture.math.n04", "name": "二元一次方程组（fixture）", "description": "fixture 样本节点：代入消元与加减消元。", "parent": "fixture.math.n03", "ordinal": 40, "metadata": {"fixture": true}}
+{"code": "fixture.math.n05", "name": "不等式与不等式组（fixture）", "description": "fixture 样本节点：解集与数轴表示。", "parent": "fixture.math.n03", "ordinal": 50, "metadata": {"fixture": true}}
+{"code": "fixture.math.n06", "name": "平面直角坐标系（fixture）", "description": "fixture 样本节点：点的坐标与象限。", "ordinal": 60, "metadata": {"fixture": true}}
+{"code": "fixture.math.n07", "name": "一次函数（fixture）", "description": "fixture 样本节点：图象、性质与简单建模。", "ordinal": 70, "metadata": {"fixture": true}}
+{"code": "fixture.math.n08", "name": "整式乘法（fixture）", "description": "fixture 样本节点：幂的运算与乘法公式。", "ordinal": 80, "metadata": {"fixture": true}}
+{"code": "fixture.math.n09", "name": "因式分解（fixture）", "description": "fixture 样本节点：提公因式与公式法。", "ordinal": 90, "metadata": {"fixture": true}}
+{"code": "fixture.math.n10", "name": "一元二次方程（fixture）", "description": "fixture 样本节点：配方法、公式法与判别式。", "ordinal": 100, "metadata": {"fixture": true}}
+{"code": "fixture.math.n11", "name": "二次函数（fixture）", "description": "fixture 样本节点：图象、最值与建模。", "ordinal": 110, "metadata": {"fixture": true}}
+{"code": "fixture.math.n12", "name": "函数综合（fixture）", "description": "fixture 样本节点：一次函数与二次函数的综合应用。", "ordinal": 120, "metadata": {"fixture": true}}
+{"from": "fixture.math.n01", "to": "fixture.math.n03", "weight": 1.0}
+{"from": "fixture.math.n02", "to": "fixture.math.n03", "weight": 1.0}
+{"from": "fixture.math.n03", "to": "fixture.math.n04", "weight": 0.8}
+{"from": "fixture.math.n03", "to": "fixture.math.n05", "weight": 0.8}
+{"from": "fixture.math.n01", "to": "fixture.math.n06", "weight": 1.0}
+{"from": "fixture.math.n06", "to": "fixture.math.n07", "weight": 1.0}
+{"from": "fixture.math.n02", "to": "fixture.math.n08", "weight": 1.0}
+{"from": "fixture.math.n08", "to": "fixture.math.n09", "weight": 1.0}
+{"from": "fixture.math.n09", "to": "fixture.math.n10", "weight": 1.0}
+{"from": "fixture.math.n03", "to": "fixture.math.n07", "weight": 0.5}
+{"from": "fixture.math.n07", "to": "fixture.math.n11", "weight": 1.0}
+{"from": "fixture.math.n10", "to": "fixture.math.n11", "weight": 1.0}

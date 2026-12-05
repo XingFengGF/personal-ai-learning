@@ -1,0 +1,1 @@
+"""Adapter-level tests (hermetic: MockTransport only, no sockets, no server)."""

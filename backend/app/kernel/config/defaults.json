@@ -1,0 +1,500 @@
+{
+  "stage_tag": "middle",
+  "scheduler": {
+    "intervals_days": [1, 3, 7, 14, 30, 60],
+    "interval_scale": 0.8,
+    "half_life_days": 45,
+    "prereq_gap_threshold": 0.15,
+    "max_interval_days": 60,
+    "scheduler_algorithm": "fixed_interval",
+    "scheduler_version": "v1"
+  },
+  "scheduler_poc": {
+    "desired_retention": 0.85,
+    "enabled": false,
+    "note": "FSRS 仅离线 PoC，不进入 V1 生产链路"
+  },
+  "tutor": {
+    "max_hint_level": 2,
+    "policy": "adaptive_L0L3",
+    "solution_view": "after_attempt",
+    "l0_l4_thresholds": {
+      "L1": 1,
+      "L2": 2,
+      "L3": 3,
+      "L4": 4
+    },
+    "intervention_experiment": {
+      "enabled": false,
+      "split": "within_user_random"
+    }
+  },
+  "aqse": {
+    "difficulty_range": [0.2, 0.7],
+    "weights": {
+      "mastery_gap": 0.4,
+      "difficulty_fit": 0.25,
+      "novelty": 0.15,
+      "cost": 0.2,
+      "prereq_readiness": 0.0,
+      "review_urgency": 0.0,
+      "diversity": 0.0,
+      "exam_proximity": 0.0
+    },
+    "max_per_knowledge_point": 3,
+    "cooldown_days": 0,
+    "review_urgency_days": 7,
+    "exam_horizon_days": 30,
+    "prereq_reference_gap": 0.35,
+    "exam_off_scope_factor": 0.5,
+    "task_profiles": {
+      "new": {
+        "difficulty_range": [0.2, 0.7],
+        "max_per_kp": 2,
+        "exclude_recent_days": 0,
+        "quality_floor": "B"
+      },
+      "review": {
+        "difficulty_range": [0.2, 0.7],
+        "max_per_kp": 3,
+        "exclude_recent_days": 0,
+        "quality_floor": "C"
+      },
+      "ability": {
+        "difficulty_range": [0.45, 0.85],
+        "max_per_kp": 2,
+        "exclude_recent_days": 0,
+        "quality_floor": "B"
+      },
+      "exam_prep": {
+        "difficulty_range": [0.3, 0.8],
+        "max_per_kp": 2,
+        "exclude_recent_days": 0,
+        "quality_floor": "B"
+      },
+      "retest": {
+        "difficulty_range": [0.2, 0.6],
+        "max_per_kp": 1,
+        "exclude_recent_days": 0,
+        "quality_floor": "B"
+      },
+      "diagnosis": {
+        "difficulty_range": [0.1, 0.9],
+        "max_per_kp": 5,
+        "exclude_recent_days": 0,
+        "quality_floor": "C"
+      }
+    }
+  },
+  "question_types": ["choice", "fill", "simple_calc"],
+  "llm": {
+    "model_alias": "tutor_economy",
+    "fallback_alias": "tutor_lite",
+    "max_tokens": 800,
+    "temperature": 0.3,
+    "embedding": {
+      "model_alias": "embed",
+      "dim": 1024,
+      "batch_size": 100
+    },
+    "latency_budget_ms": 8000
+  },
+  "parse_profile": "textbook",
+  "capacity": {
+    "daily_new_max": 15,
+    "daily_review_max": 40,
+    "daily_other_max": 10,
+    "ability_min_per_week": 2,
+    "exam_prep_max_ratio": 0.4
+  },
+  "load": {
+    "enabled": true,
+    "low_completion_threshold": 0.6,
+    "low_streak_days": 3,
+    "high_streak_days": 3,
+    "reduce_ratio": 0.1,
+    "min_daily_minutes": 30,
+    "window_days": 7,
+    "accountability_days": 7
+  },
+  "parse_routing": {
+    "k12": {
+      "primary": "edu_mark_agent",
+      "fallback": "cn_doc_parse",
+      "min_confidence": 0.75,
+      "max_pages": 100,
+      "allow_handwriting": true
+    },
+    "exam_scan": {
+      "primary": "cn_doc_parse",
+      "fallback": "general_vl",
+      "min_confidence": 0.70,
+      "max_pages": 300
+    },
+    "college": {
+      "primary": "cn_doc_parse",
+      "fallback": "academic_latex",
+      "min_confidence": 0.70,
+      "latex_heavy": true
+    },
+    "page_type_overrides": {
+      "text": {
+        "primary": "cn_doc_parse",
+        "fallback": "text_passthrough"
+      },
+      "scan": {
+        "primary": "general_vl",
+        "fallback": "cn_doc_parse"
+      },
+      "photo": {
+        "primary": "general_vl",
+        "fallback": "cn_doc_parse"
+      },
+      "mixed": {
+        "primary": "general_vl",
+        "fallback": "cn_doc_parse"
+      }
+    }
+  },
+  "budget": {
+    "monthly_credits": {
+      "text": 300,
+      "vision": 200,
+      "embedding": 20,
+      "parse": 100
+    },
+    "on_exceed": "degrade_to_free_tier",
+    "warn_at": 0.8,
+    "per_doc_max_credits": 2.0
+  },
+  "pii_policy": {
+    "allow_external_raw": false,
+    "scrub_required": true
+  },
+  "mastery_mapping": {
+    "proficient_min_independent": 4,
+    "proficient_min_lower": 0.6,
+    "basic_min_independent": 3,
+    "basic_min_prob": 0.7,
+    "basic_min_lower": 0.5,
+    "preliminary_min_prob": 0.4,
+    "transfer_window_days": 60,
+    "failure_buffer_levels": 1
+  },
+  "external_egress": {
+    "allow_list": [
+      {
+        "channel": "llm_text",
+        "pii_policy": "scrub_required",
+        "purpose": [
+          "tutor",
+          "classify",
+          "report",
+          "tutor_main",
+          "tutor_economy",
+          "tutor_quality",
+          "question_gen",
+          "question_validate",
+          "summarize"
+        ]
+      },
+      {
+        "channel": "llm_vision",
+        "pii_policy": "scrub_required",
+        "purpose": [
+          "parse_fallback",
+          "handwriting",
+          "tutor_main",
+          "tutor_economy",
+          "tutor_quality"
+        ]
+      },
+      {
+        "channel": "doc_parse",
+        "pii_policy": "scrub_required",
+        "purpose": [
+          "import",
+          "exam_scan",
+          "textbook",
+          "academic_latex"
+        ]
+      },
+      {
+        "channel": "embedding",
+        "pii_policy": "scrub_required",
+        "purpose": [
+          "index",
+          "embed",
+          "document",
+          "query"
+        ]
+      }
+    ],
+    "deny_by_default": true,
+    "retention_external_days": 0,
+    "audit_every_call": true
+  },
+  "pricing": {},
+  "parse_providers": {
+    "edu_mark_agent": {
+      "adapter": "adapters.parse.edu",
+      "enabled": false,
+      "live": false,
+      "base_url": "",
+      "api_key_env": "EDU_MARK_AGENT_PARSE_API_KEY",
+      "auth_scheme": "bearer",
+      "auth_header_name": "Authorization",
+      "submit_path": "/tasks",
+      "poll_path": "/tasks/{external_task_id}",
+      "timeout_s": 30,
+      "max_polls": 20,
+      "submit_body_template": {
+        "content": "{content}",
+        "mime": "{mime}"
+      },
+      "response_map": {
+        "external_id": "$.data.task_id",
+        "status": "$.data.status",
+        "content": "$.data.result.markdown",
+        "confidence": "$.data.result.confidence",
+        "cost_credits": "$.data.usage.credits",
+        "error": "$.error.message"
+      },
+      "status_map": {
+        "queued": "queued",
+        "running": "polling",
+        "done": "succeeded",
+        "error": "failed"
+      }
+    },
+    "cn_doc_parse": {
+      "adapter": "adapters.parse.cn",
+      "enabled": false,
+      "live": false,
+      "base_url": "",
+      "api_key_env": "CN_DOC_PARSE_API_KEY",
+      "auth_scheme": "bearer",
+      "auth_header_name": "Authorization",
+      "submit_path": "/tasks",
+      "poll_path": "/tasks/{external_task_id}",
+      "timeout_s": 30,
+      "max_polls": 20,
+      "submit_body_template": {
+        "content": "{content}",
+        "mime": "{mime}"
+      },
+      "response_map": {
+        "external_id": "$.data.task_id",
+        "status": "$.data.status",
+        "content": "$.data.result.markdown",
+        "confidence": "$.data.result.confidence",
+        "cost_credits": "$.data.usage.credits",
+        "error": "$.error.message"
+      },
+      "status_map": {
+        "queued": "queued",
+        "running": "polling",
+        "done": "succeeded",
+        "error": "failed"
+      }
+    },
+    "general_vl": {
+      "adapter": "adapters.parse.vision",
+      "enabled": false,
+      "live": false,
+      "base_url": "",
+      "api_key_env": "GENERAL_VL_PARSE_API_KEY",
+      "auth_scheme": "bearer",
+      "auth_header_name": "Authorization",
+      "submit_path": "/tasks",
+      "poll_path": "/tasks/{external_task_id}",
+      "timeout_s": 30,
+      "max_polls": 20,
+      "submit_body_template": {
+        "file_url": "{file_url}",
+        "mime": "{mime}",
+        "page_type": "{page_type}"
+      },
+      "response_map": {
+        "external_id": "$.data.task_id",
+        "status": "$.data.status",
+        "content": "$.data.result.markdown",
+        "confidence": "$.data.result.confidence",
+        "cost_credits": "$.data.usage.credits",
+        "error": "$.error.message"
+      },
+      "status_map": {
+        "queued": "queued",
+        "running": "polling",
+        "done": "succeeded",
+        "error": "failed"
+      }
+    },
+    "academic_latex": {
+      "adapter": "adapters.parse.latex",
+      "enabled": false,
+      "live": false,
+      "base_url": "",
+      "api_key_env": "ACADEMIC_LATEX_PARSE_API_KEY",
+      "auth_scheme": "bearer",
+      "auth_header_name": "Authorization",
+      "submit_path": "/tasks",
+      "poll_path": "/tasks/{external_task_id}",
+      "timeout_s": 30,
+      "max_polls": 20,
+      "submit_body_template": {
+        "content": "{content}",
+        "mime": "{mime}"
+      },
+      "response_map": {
+        "external_id": "$.data.task_id",
+        "status": "$.data.status",
+        "content": "$.data.result.markdown",
+        "confidence": "$.data.result.confidence",
+        "cost_credits": "$.data.usage.credits",
+        "error": "$.error.message"
+      },
+      "status_map": {
+        "queued": "queued",
+        "running": "polling",
+        "done": "succeeded",
+        "error": "failed"
+      }
+    }
+  },
+  "killswitch": {
+    "all_writes": false
+  },
+  "stage_profiles": {
+    "middle": {
+      "scheduler": {"intervals_days": [1, 3, 7, 14, 30, 60], "interval_scale": 0.8},
+      "scheduler_poc": {"desired_retention": 0.85},
+      "tutor": {"max_hint_level": 2, "policy": "adaptive_L0L3", "solution_view": "after_attempt"},
+      "aqse": {"difficulty_range": [0.2, 0.7]},
+      "question_types": ["choice", "fill", "simple_calc"],
+      "llm": {"model_alias": "tutor_economy", "max_tokens": 800},
+      "parse_profile": "textbook",
+      "capacity": {"daily_new_max": 15, "daily_review_max": 40, "daily_other_max": 10, "ability_min_per_week": 2, "exam_prep_max_ratio": 0.4}
+    },
+    "high": {
+      "scheduler": {"intervals_days": [1, 3, 7, 14, 30, 60], "interval_scale": 0.9},
+      "tutor": {"max_hint_level": 3, "policy": "adaptive_L0L3", "solution_view": "after_attempt"},
+      "aqse": {"difficulty_range": [0.3, 0.85]},
+      "question_types": ["choice", "fill", "simple_calc", "proof"],
+      "llm": {"model_alias": "tutor_main", "max_tokens": 1200},
+      "parse_profile": "textbook"
+    },
+    "college": {
+      "scheduler": {"intervals_days": [1, 3, 7, 14, 30, 60], "interval_scale": 1.0},
+      "scheduler_poc": {"desired_retention": 0.92},
+      "tutor": {"max_hint_level": 4, "policy": "adaptive_L0L3", "solution_view": "on_request"},
+      "aqse": {"difficulty_range": [0.5, 0.95]},
+      "question_types": ["choice", "proof", "essay", "complex_calc"],
+      "llm": {"model_alias": "tutor_quality", "max_tokens": 2000},
+      "parse_profile": "academic_latex",
+      "capacity": {"daily_new_max": 8, "daily_review_max": 25, "daily_other_max": 10, "ability_min_per_week": 2, "exam_prep_max_ratio": 0.4}
+    },
+    "vocational": {
+      "_note": "占位：待产品确认，沿用 nearest stage",
+      "scheduler": {"intervals_days": [1, 3, 7, 14, 30, 60], "interval_scale": 0.8},
+      "scheduler_poc": {"desired_retention": 0.85},
+      "tutor": {"max_hint_level": 2, "policy": "adaptive_L0L3", "solution_view": "after_attempt"},
+      "aqse": {"difficulty_range": [0.2, 0.7]},
+      "question_types": ["choice", "fill", "simple_calc"],
+      "llm": {"model_alias": "tutor_economy", "max_tokens": 800},
+      "parse_profile": "textbook",
+      "capacity": {"daily_new_max": 15, "daily_review_max": 40, "daily_other_max": 10, "ability_min_per_week": 2, "exam_prep_max_ratio": 0.4}
+    },
+    "adult": {
+      "_note": "占位：待产品确认，沿用 nearest stage",
+      "scheduler": {"intervals_days": [1, 3, 7, 14, 30, 60], "interval_scale": 1.0},
+      "scheduler_poc": {"desired_retention": 0.92},
+      "tutor": {"max_hint_level": 4, "policy": "adaptive_L0L3", "solution_view": "on_request"},
+      "aqse": {"difficulty_range": [0.5, 0.95]},
+      "question_types": ["choice", "proof", "essay", "complex_calc"],
+      "llm": {"model_alias": "tutor_quality", "max_tokens": 2000},
+      "parse_profile": "academic_latex",
+      "capacity": {"daily_new_max": 8, "daily_review_max": 25, "daily_other_max": 10, "ability_min_per_week": 2, "exam_prep_max_ratio": 0.4}
+    }
+  },
+  "parse_polling": {
+    "max_attempts": 5,
+    "backoff_seconds": [5, 10, 20, 40, 60],
+    "max_total_seconds": 1800,
+    "max_task_age_hours": 24,
+    "worker_batch_size": 50
+  },
+  "parse_upload": {
+    "max_bytes": 20971520,
+    "mime_whitelist": ["application/pdf", "image/png", "image/jpeg"]
+  },
+  "parse_storage": {
+    "backend": "local",
+    "local_root": "/opt/personal-ai-learning/data/objects",
+    "s3": {
+      "bucket": "",
+      "prefix": "objects",
+      "region": "",
+      "endpoint_url": "",
+      "access_key_env": "",
+      "secret_key_env": ""
+    }
+  },
+  "parse_page_type": {
+    "default": "mixed",
+    "allowed": ["text", "scan", "photo", "mixed"],
+    "mime_defaults": {
+      "application/pdf": "scan",
+      "image/png": "photo",
+      "image/jpeg": "photo",
+      "image/jpg": "photo"
+    },
+    "mime_prefix_defaults": {
+      "text/": "text",
+      "image/": "photo"
+    },
+    "format_defaults": {
+      "pdf": "scan",
+      "png": "photo",
+      "jpeg": "photo"
+    },
+    "filename_hints": {
+      "scan": "scan",
+      "扫描": "scan",
+      "ocr": "scan",
+      "拍照": "photo",
+      "手机": "photo",
+      "photo": "photo",
+      "screenshot": "photo",
+      "截图": "photo",
+      "digital": "text",
+      "电子": "text",
+      "文字版": "text"
+    }
+  },
+  "auth": {
+    "registration_enabled": true,
+    "require_admin_activation": true,
+    "login_max_failures": 5,
+    "login_window_seconds": 900,
+    "lockout_seconds": 900,
+    "ip_max_failures": 20,
+    "ip_window_seconds": 900
+  },
+  "chunking": {
+    "max_chars": 800,
+    "overlap_chars": 80,
+    "latex_chunk_type": "latex_heavy"
+  },
+  "retrieval": {
+    "rrf_k": 60,
+    "route_weights": {"keyword": 1.0, "vector": 1.0, "metadata": 0.5},
+    "keyword_limit": 50,
+    "vector_limit": 50,
+    "metadata_limit": 50,
+    "prompt_version": "v1",
+    "cache_size": 128,
+    "vector_enabled": true,
+    "min_query_chars": 1
+  }
+}

@@ -1,0 +1,386 @@
+/* library 模块：知识库布局、上传表单、文档行、解析进度、检索结果。 */
+
+.lib-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+/* ------------------------------------------------------------------ 上传区 */
+
+.lib-upload {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.lib-modes {
+  display: inline-flex;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  margin-bottom: 14px;
+  align-self: flex-start;
+}
+
+.lib-mode {
+  min-height: 32px;
+  padding: 0 14px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.lib-mode:hover {
+  color: var(--accent-strong);
+}
+
+.lib-mode--active {
+  background: var(--surface);
+  border-color: var(--border);
+  color: var(--accent-strong);
+  box-shadow: var(--shadow-xs);
+}
+
+.lib-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lib-textarea {
+  min-height: 190px;
+}
+
+.lib-file {
+  padding: 7px 10px;
+  height: auto;
+  font-size: 0.86rem;
+}
+
+.lib-file::file-selector-button {
+  margin-right: 10px;
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text-soft);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lib-filemeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  overflow: hidden;
+}
+
+.lib-filemeta > :first-child {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.lib-form__hint {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.lib-form__hint code {
+  background: var(--surface-2);
+  border-radius: 4px;
+  padding: 1px 4px;
+}
+
+/* ------------------------------------------------------------------ 文档区 */
+
+.lib-docs__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 18px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.86rem;
+  color: var(--text-soft);
+}
+
+.lib-docs__state {
+  padding: 14px 18px;
+}
+
+.lib-doclist {
+  list-style: none;
+}
+
+.lib-doc {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.14s ease;
+}
+
+.lib-doc:last-child {
+  border-bottom: 0;
+}
+
+.lib-doc:hover {
+  background: #fbfbff;
+}
+
+.lib-doc__main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.lib-doc__name {
+  max-width: 46ch;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lib-doc__meta {
+  color: var(--muted);
+  font-size: 0.76rem;
+  word-break: break-word;
+}
+
+.lib-doc__actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+}
+
+/* ---------------------------------------------------------------- 解析进度 */
+
+.lib-task {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lib-task__doc {
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 500;
+  max-width: 46ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lib-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+  margin: 0;
+}
+
+.lib-facts > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  min-width: 0;
+}
+
+.lib-facts dt {
+  color: var(--muted);
+  font-size: 0.74rem;
+}
+
+.lib-facts dd {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-soft);
+  word-break: break-all;
+}
+
+.lib-poll {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-soft);
+  font-size: 0.86rem;
+}
+
+.lib-failure,
+.lib-success {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lib-failure__actions,
+.lib-success__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.lib-summary {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  font-size: 0.85rem;
+}
+
+.lib-summary strong {
+  color: var(--text);
+}
+
+/* ------------------------------------------------------------------ 检索页 */
+
+.lib-searchbar {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 14px;
+}
+
+.lib-searchbar__field {
+  flex: 1 1 320px;
+  min-width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lib-searchbar__topk {
+  flex: 0 0 auto;
+  width: auto;
+  min-width: 130px;
+}
+
+.lib-results {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lib-results__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 0.86rem;
+  color: var(--text-soft);
+  padding: 0 2px;
+}
+
+.lib-hitlist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.lib-hit {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 18px;
+}
+
+.lib-hit__head {
+  gap: 8px;
+}
+
+.lib-hit__score {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--accent-strong);
+  white-space: nowrap;
+}
+
+.lib-hit__content {
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  word-break: break-word;
+  display: -webkit-box;
+  -webkit-line-clamp: 6;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.lib-hit__meta {
+  color: var(--muted);
+  font-size: 0.74rem;
+  word-break: break-all;
+}
+
+/* ------------------------------------------------------------------ 响应式 */
+
+@media (max-width: 1024px) {
+  .lib-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .lib-doc {
+    flex-direction: column;
+  }
+
+  .lib-doc__actions {
+    align-self: flex-end;
+  }
+
+  .lib-doc__name {
+    max-width: 100%;
+  }
+
+  .lib-searchbar__field,
+  .lib-searchbar__topk {
+    flex: 1 1 100%;
+    width: 100%;
+  }
+
+  .lib-hit__head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .lib-hit__score {
+    align-self: flex-end;
+  }
+
+  .lib-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

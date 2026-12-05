@@ -1,0 +1,43 @@
+# 构建上下文 = backend/。只留运行必需的东西，别把 .venv / 测试 / 本地库塞进镜像。
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# 本地数据库与测试产物：容器里由 Alembic 迁移建表，不复制开发数据
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+_mig.db
+_autogen.db
+
+# 环境变量与密钥：一律运行时注入
+.env
+.env.*
+*.pem
+*.key
+
+# 测试代码不进生产镜像（CI 用 checkout 跑，镜像不需要）
+tests/
+
+# 离线 PoC 代码与离线依赖清单不进镜像：Dockerfile 的 `COPY . .` 会被本文件过滤，
+# 镜像里既不存在 offline/，也不存在 requirements-*.txt（torch 只在离线 venv）。
+offline/
+requirements-*.txt
+
+# 编辑器/系统噪音
+.vscode/
+.idea/
+.DS_Store
+*.log
+
+# Docker 自身
+Dockerfile
+.dockerignore

@@ -1,0 +1,35 @@
+/* 模板模块样式。生成后文件名与类名前缀都会被替换成真实模块名。 */
+
+.__module_name__-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.__module_name__-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 11px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-size: 0.9rem;
+}
+
+.__module_name__steps {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+
+.__module_name__steps code {
+  background: var(--surface-2);
+  border-radius: 4px;
+  padding: 1px 4px;
+}

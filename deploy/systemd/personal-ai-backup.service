@@ -1,0 +1,43 @@
+[Unit]
+# 每日数据库快照（项目书 16.4「备份与恢复」/ P0-14）。
+#
+# 由 personal-ai-backup.timer 触发；也可以手工 `systemctl start personal-ai-backup`
+# 做一次即时备份。脚本本身负责：VACUUM INTO 快照 → integrity_check 校验 →
+# 轮转保留 14 份 → 写状态文件（/metrics 的 platform_backup_last_success_* 读它）。
+Description=Personal AI Learning System - daily database backup
+Documentation=file:///opt/personal-ai-learning/docs/runbooks/backup-restore.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=personal-ai
+Group=personal-ai
+WorkingDirectory=/opt/personal-ai-learning/backend
+EnvironmentFile=/opt/personal-ai-learning/.env
+# APP_DATABASE_URL / APP_BACKUP_DIR 来自 EnvironmentFile；保留 14 份是本项目的
+# 交付口径（两周日备），改保留数只改这里。
+# 状态文件放在 /opt/personal-ai-learning/backups（目录 0755、状态文件 0644），
+# 后端进程（User=post / personal-ai）只读这一份 JSON，就能让 /metrics 报出
+# platform_backup_last_success_timestamp_seconds 与 platform_backup_kept_files。
+Environment=APP_BACKUP_DIR=/opt/personal-ai-learning/backups
+Environment=APP_BACKUP_STATE_FILE=/opt/personal-ai-learning/backups/.last_backup.json
+ExecStart=/opt/personal-ai-learning/backend/.venv/bin/python -m scripts.backup run --keep 14
+# 备份失败必须让 systemd 记成 failed（`systemctl --failed` / 告警能看见），
+# 不要用 `-` 前缀忽略退出码。
+SuccessExitStatus=0
+TimeoutStartSec=600
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/personal-ai-learning
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=personal-ai-backup
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,85 @@
+# ---------------------------------------------------------------------------
+# 仓库级 .gitignore（Git for Windows / macOS / Linux 通用）
+#
+# 刻意**不**忽略：docs/、项目书/、backend/migrations/、backend/alembic/versions/
+# 这些是交付物，必须入库。
+# ---------------------------------------------------------------------------
+
+# ---- Python -------------------------------------------------------------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# 测试与静态检查产物
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.benchmarks/
+
+# 本地数据库（Alembic 迁移生成的文件、测试临时库、知识 seed 的产物）
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+backend/dev.db
+backend/_mig.db
+backend/_autogen.db
+
+# ---- 环境变量 / 密钥 -----------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- 前端（Node / Vite） -------------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---- 编辑器 / 系统 -------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 运行时 --------------------------------------------------------------
+*.log
+logs/
+tmp/
+.tmp/
+
+# ---- 交付治理：本地数据 / 备份 / 构建快照（运行时产物，禁止入库） --------
+#
+# 为什么单独列：这些路径是**线上机器的真实运行产物**（SQLite 库、每日备份、
+# 部署前的 dist/backend 快照），入库会同时带来两个问题：
+#   1) 隐私与合规——库里是真实用户学习数据，不该进 git 历史（历史难清除）；
+#   2) 体积膨胀——tar.gz 每次部署 +1 份，git 无法压缩二进制。
+# 维护口径：部署脚本（deploy/scripts/*.sh）产生的快照一律用这些后缀命名，
+# 因此新增部署产物时**先在这里加规则**，再由脚本落盘。
+data/
+backups/
+*.db.bak-*
+dist.bak-*
+dist.old-*
+dist.new/
+*.tar.gz
+*.age
+.gitleaks-report.json

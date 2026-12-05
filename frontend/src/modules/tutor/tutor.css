@@ -1,0 +1,536 @@
+/* tutor 模块：选题页、会话页（等级阶梯 / 对话 / 进度 / 解析 / rubric）。 */
+
+/* ------------------------------------------------------------------ 选题页 */
+
+.tutor-home {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.55fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.tutor-home__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tutor-home__section-head {
+  padding: 16px 18px 0;
+  margin-bottom: 0;
+}
+
+.tutor-home__state {
+  padding: 14px 18px;
+}
+
+.tutor-picker {
+  list-style: none;
+}
+
+.tutor-picker__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 13px 18px;
+  border-top: 1px solid var(--border);
+  transition: background 0.14s ease;
+}
+
+.tutor-picker__row:hover {
+  background: #fbfbff;
+}
+
+.tutor-picker__main {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.tutor-picker__stem {
+  font-size: 0.92rem;
+  font-weight: 550;
+  color: var(--text-soft);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 58ch;
+}
+
+.tutor-free-ask {
+  min-height: 96px;
+}
+
+.tutor-levels-intro {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 12px;
+  font-size: 0.86rem;
+  color: var(--text-soft);
+}
+
+.tutor-levels-intro li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.tutor-levels-intro .badge {
+  flex: 0 0 auto;
+  min-width: 34px;
+  justify-content: center;
+}
+
+.tutor-resume summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+.tutor-resume__form {
+  margin-top: 12px;
+}
+
+/* --------------------------------------------------------------- 通用小件 */
+
+.tutor-note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+.tutor-back {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.tutor-back:hover {
+  color: var(--accent);
+}
+
+.tutor-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 12px 0 0;
+  font-size: 0.86rem;
+}
+
+.tutor-facts > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tutor-facts dt {
+  color: var(--muted);
+  flex: 0 0 auto;
+}
+
+.tutor-facts dd {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.tutor-facts--rubric {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+
+/* --------------------------------------------------------------- 等级阶梯 */
+
+.tutor-levels {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tutor-levels .card__header {
+  margin-bottom: 0;
+}
+
+.tutor-ladder {
+  list-style: none;
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.tutor-ladder__step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 108px;
+  flex: 1 1 108px;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.tutor-ladder__code {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-soft);
+}
+
+.tutor-ladder__label {
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+.tutor-ladder__lock {
+  font-size: 0.7rem;
+  color: var(--muted);
+  opacity: 0.9;
+}
+
+.tutor-ladder__step--active {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  box-shadow: var(--shadow-xs);
+}
+
+.tutor-ladder__step--active .tutor-ladder__code,
+.tutor-ladder__step--active .tutor-ladder__label {
+  color: var(--accent-strong);
+}
+
+.tutor-ladder__step--locked {
+  background: var(--surface-2);
+  border-style: dashed;
+  opacity: 0.72;
+}
+
+.tutor-ladder__meta {
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------- 会话两栏 */
+
+.tutor-session {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(320px, 0.7fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.tutor-session__main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.tutor-session__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 16px;
+}
+
+/* ------------------------------------------------------------------ 对话 */
+
+.tutor-thread__head {
+  padding: 16px 18px 12px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.tutor-thread__head .muted {
+  font-size: 0.76rem;
+  max-width: 46ch;
+  text-align: right;
+}
+
+.tutor-thread {
+  max-height: min(52vh, 560px);
+  min-height: 156px;
+  overflow-y: auto;
+  padding: 14px 16px 16px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(99, 102, 241, 0.06), transparent 46%),
+    var(--surface);
+}
+
+.tutor-thread__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tutor-msg {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-2);
+  font-size: 0.9rem;
+}
+
+.tutor-msg--learner {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  margin-left: 12%;
+}
+
+.tutor-msg--tutor {
+  margin-right: 6%;
+}
+
+.tutor-msg--failed {
+  border-color: #f3cdd0;
+  background: var(--danger-soft);
+}
+
+.tutor-msg__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.tutor-msg__who {
+  font-weight: 700;
+  color: var(--text-soft);
+}
+
+.tutor-msg__time {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+.tutor-msg__body {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.62;
+  color: var(--text);
+}
+
+.tutor-msg__meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+/* ------------------------------------------------------------ 升级邀请条 */
+
+.tutor-offer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 13px 16px;
+  border: 1px solid var(--accent-border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+}
+
+.tutor-offer__title {
+  font-weight: 650;
+  color: var(--accent-strong);
+}
+
+.tutor-offer__text .muted {
+  display: block;
+  margin-top: 2px;
+}
+
+/* ------------------------------------------------------------------ 输入 */
+
+.tutor-composer {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tutor-composer__input {
+  min-height: 92px;
+}
+
+.tutor-clues {
+  border-top: 1px dashed var(--border);
+  padding-top: 10px;
+}
+
+.tutor-clues summary {
+  cursor: pointer;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+.tutor-clues__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0 10px;
+}
+
+/* -------------------------------------------------------------- 进度面板 */
+
+.tutor-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.tutor-metrics .stat {
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.tutor-metrics__level {
+  font-size: 0.98rem;
+  line-height: 1.3;
+}
+
+.tutor-criteria {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tutor-criteria__item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-size: 0.82rem;
+}
+
+.tutor-criteria__item--last {
+  background: var(--warn-soft);
+  color: #6b4200;
+  font-weight: 600;
+}
+
+.tutor-criteria__label {
+  min-width: 0;
+}
+
+/* ------------------------------------------------------------------ 解析 */
+
+.tutor-solution {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 0.85rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 320px;
+  overflow: auto;
+}
+
+.tutor-rubric__input {
+  min-height: 84px;
+}
+
+/* --------------------------------------------------------------- 响应式 */
+
+@media (max-width: 1120px) {
+  .tutor-home,
+  .tutor-session {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tutor-home__aside,
+  .tutor-session__aside {
+    position: static;
+  }
+
+  .tutor-ladder__meta {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .tutor-thread {
+    max-height: none;
+  }
+
+  .tutor-msg--learner {
+    margin-left: 6%;
+  }
+
+  .tutor-msg--tutor {
+    margin-right: 0;
+  }
+
+  .tutor-clues__grid,
+  .tutor-metrics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .tutor-offer {
+    align-items: flex-start;
+  }
+
+  .tutor-ladder__step {
+    min-width: 92px;
+    flex-basis: 92px;
+  }
+
+  .tutor-picker__row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .tutor-picker__stem {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .tutor-thread__head .muted {
+    text-align: left;
+  }
+}

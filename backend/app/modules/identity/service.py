@@ -1,0 +1,999 @@
+"""``SqlIdentityService``：identity 模块的唯一实现。
+
+* 实现 ``contracts.IdentityService`` 的 4 个跨模块方法；
+* 另提供 auth / space / membership / admin 等 HTTP 用例所需的应用服务方法；
+* 每个方法自己 ``async with db.session()``，不依赖 FastAPI request；
+* 学段差异只读 ``ConfigRegistry.get(space_id, section)``，代码里没有学段分支；
+* 创建/更新 space 后把 ``settings`` 逐 section 同步进 ``ConfigRegistry``。
+"""
+
+from __future__ import annotations
+
+import copy
+import logging
+import secrets
+from dataclasses import dataclass
+from datetime import datetime, timedelta
+from typing import Any
+from uuid import UUID
+
+from sqlalchemy import select, update
+from sqlalchemy.exc import IntegrityError, SQLAlchemyError
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.kernel.config.registry import ConfigRegistry
+from app.kernel.config.settings import Settings
+from app.kernel.contracts.context import RequestContext
+from app.kernel.db.database import Database
+from app.kernel.errors import (
+    Conflict,
+    Forbidden,
+    NotFound,
+    Unauthorized,
+    ValidationFailed,
+)
+from app.modules.identity.contracts import (
+    IdentityService,
+    MembershipInfo,
+    SpaceInfo,
+    UserInfo,
+)
+from app.modules.identity.models import (
+    MEMBERSHIP_ROLES,
+    SPACE_KINDS,
+    RefreshToken,
+    Space,
+    SpaceInvitation,
+    SpaceMembership,
+    User,
+)
+from app.modules.identity.security import (
+    PasswordHasher,
+    TokenManager,
+    TokenPair,
+    new_jti,
+)
+from app.modules.identity.throttle import login_throttle
+from app.modules.identity.utils import (
+    as_aware,
+    deep_merge,
+    ensure_mapping,
+    normalize_email,
+    sha256_hex,
+    utcnow,
+    validate_password_strength,
+    validate_space_name,
+    validate_stage_tag,
+)
+
+logger = logging.getLogger(__name__)
+
+ROLE_OWNER = "owner"
+ROLE_TEACHER = "teacher"
+ROLE_STUDENT = "student"
+ADMIN_ROLE = "admin"
+NO_SPACE_ROLE = "member"
+
+INVITE_TTL_DAYS = 7
+
+
+@dataclass(frozen=True, slots=True)
+class SpaceAccess:
+    """space + 当前用户在该 space 的角色（GET /spaces 用）。"""
+
+    space: SpaceInfo
+    role: str
+
+
+@dataclass(frozen=True, slots=True)
+class MemberRecord:
+    """成员列表行：membership + 账号基础资料（不含密码）。"""
+
+    space_id: UUID
+    user_id: UUID
+    role: str
+    status: str
+    email: str
+    display_name: str | None
+    joined_at: datetime | None
+
+
+@dataclass(frozen=True, slots=True)
+class InvitationRecord:
+    """邀请创建结果；``token`` 明文只在此处出现一次。"""
+
+    token: str
+    space_id: UUID
+    email: str
+    role: str
+    expires_at: datetime
+
+
+class SqlIdentityService(IdentityService):
+    """SQLAlchemy 实现；模块 startup 时注册到 ``ctx.services``。"""
+
+    def __init__(
+        self,
+        database: Database,
+        *,
+        settings: Settings | None = None,
+        config: ConfigRegistry | None = None,
+        hasher: PasswordHasher | None = None,
+    ) -> None:
+        self._db = database
+        self._settings = settings or Settings()
+        self._config = config
+        self._hasher = hasher or PasswordHasher()
+        self._tokens = TokenManager(self._settings)
+        self._throttle = login_throttle
+
+    # ------------------------------------------------------------------ contract
+
+    async def get_user(self, ctx: RequestContext, user_id: UUID) -> UserInfo:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            user = await session.get(User, user_id)
+            if user is None:
+                raise NotFound("user_not_found", "用户不存在")
+            if actor != user_id and not await self._is_platform_admin(session, actor):
+                await self._assert_same_space_reader(session, ctx, actor, user_id)
+            return _user_info(user)
+
+    async def get_space(self, ctx: RequestContext, space_id: UUID) -> SpaceInfo:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            space = await self._load_active_space(session, space_id)
+            if not await self._is_platform_admin(session, actor):
+                await self._assert_active_member(session, space_id, actor)
+            return _space_info(space)
+
+    async def get_membership(
+        self, ctx: RequestContext, space_id: UUID, user_id: UUID
+    ) -> MembershipInfo | None:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            if actor != user_id and not await self._is_platform_admin(session, actor):
+                await self._assert_active_member(session, space_id, actor)
+            membership = await session.get(SpaceMembership, (space_id, user_id))
+            return _membership_info(membership) if membership is not None else None
+
+    async def ensure_member(
+        self,
+        ctx: RequestContext,
+        space_id: UUID | None = None,
+        *,
+        roles: tuple[str, ...] = (),
+    ) -> MembershipInfo:
+        actor = self._require_user_id(ctx)
+        target_space = space_id if space_id is not None else ctx.space_id
+        if target_space is None:
+            raise Forbidden(
+                "space_required", "当前令牌不含 space_id，请先 POST /auth/switch-space"
+            )
+        async with self._db.session() as session:
+            membership = await self._assert_active_member(session, target_space, actor)
+            if roles and membership.role not in roles:
+                raise Forbidden(
+                    "role_forbidden",
+                    "当前角色无权执行该操作",
+                    details={
+                        "required_roles": list(roles),
+                        "actual_role": membership.role,
+                    },
+                )
+            return _membership_info(membership)
+
+    # ---------------------------------------------------------------------- auth
+
+    async def register(
+        self, *, email: str, password: str, display_name: str | None = None
+    ) -> UserInfo:
+        if not self._auth_flag("registration_enabled", True):
+            raise Forbidden("registration_disabled", "当前未开放注册，请联系管理员")
+        normalized = normalize_email(email)
+        validate_password_strength(password)
+        label = (display_name or "").strip() or None
+        if label is not None and len(label) > 120:
+            raise ValidationFailed("invalid_display_name", "昵称最长 120 个字符")
+        async with self._db.session() as session:
+            exists = await session.scalar(
+                select(User.id).where(User.email == normalized)
+            )
+            if exists is not None:
+                raise Conflict("email_taken", "该邮箱已注册")
+            user = User(
+                email=normalized,
+                password_hash=self._hasher.hash(password),
+                display_name=label,
+                # 内部小团队可把 ``auth.require_admin_activation`` 设为 false，
+                # 注册即激活，省去管理员逐个点「激活」。默认仍为 true。
+                is_active=not self._auth_flag("require_admin_activation", True),
+                platform_role=ROLE_STUDENT,
+            )
+            session.add(user)
+            try:
+                await session.flush()
+            except IntegrityError as exc:  # 并发注册撞唯一索引
+                raise Conflict("email_taken", "该邮箱已注册") from exc
+            return _user_info(user)
+
+    async def login(
+        self, *, email: str, password: str, ip: str | None = None
+    ) -> TokenPair:
+        """登录。失败会计入限流窗口，成功则清空该邮箱计数。
+
+        限流在**校验密码之前**做，避免锁定期间仍然消耗 bcrypt CPU；
+        账号不存在与密码错误走同一条失败计数路径，防止邮箱枚举。
+        """
+
+        normalized = (email or "").strip().lower()
+        self._throttle.check(
+            email=normalized, ip=ip, config=self._config, space_id=None
+        )
+        async with self._db.session() as session:
+            user = await session.scalar(
+                select(User).where(User.email == normalized)
+            )
+            if user is None:
+                # 账号不存在也跑一次 bcrypt，响应时间与「密码错误」一致。
+                self._hasher.verify_dummy(password)
+                self._record_login_failure(normalized, ip)
+                raise Unauthorized("invalid_credentials", "邮箱或密码错误")
+            if not self._hasher.verify(password, user.password_hash):
+                self._record_login_failure(normalized, ip)
+                raise Unauthorized("invalid_credentials", "邮箱或密码错误")
+            if not user.is_active:
+                # 密码正确但未激活：不算密码失败，避免管理员忘记激活时
+                # 把用户锁死；但仍计入 IP 维度以防暴力探测。
+                self._throttle.record_failure(
+                    email=f"__inactive__:{normalized}",
+                    ip=ip,
+                    config=self._config,
+                    space_id=None,
+                )
+                raise Forbidden("account_inactive", "账号尚未激活，请联系管理员")
+            user.last_login_at = utcnow()
+            await session.flush()
+            pair, _ = self._issue_tokens(
+                session, user_id=user.id, space_id=None, role=NO_SPACE_ROLE
+            )
+        self._throttle.record_success(email=normalized)
+        return pair
+
+    def _record_login_failure(self, email: str, ip: str | None) -> None:
+        """记一次登录失败（邮箱 + IP 双维度）。"""
+
+        self._throttle.record_failure(
+            email=email, ip=ip, config=self._config, space_id=None
+        )
+
+    def _auth_flag(self, key: str, default: bool) -> bool:
+        """读 ``auth`` 段里的布尔开关；读不到或类型不对就用默认值。
+
+        注册相关开关是**平台级**的，因此 ``space_id`` 传 ``None`` 走默认段；
+        与限流阈值一样，全部可在 ``defaults.json`` / space 覆盖里调整。
+        """
+
+        if self._config is None:
+            return default
+        try:
+            section = self._config.get(None, "auth", {}) or {}
+        except Exception:  # pragma: no cover - 自定义适配器
+            return default
+        if not isinstance(section, dict):
+            return default
+        value = section.get(key, default)
+        if isinstance(value, bool):
+            return value
+        if isinstance(value, str):
+            return value.strip().lower() in {"1", "true", "yes", "on"}
+        return default
+
+    async def refresh(self, refresh_token: str) -> TokenPair:
+        payload = self._tokens.decode_refresh(refresh_token)
+        jti = payload.get("jti")
+        if not isinstance(jti, str) or not jti:
+            raise Unauthorized("invalid_refresh_token", "刷新令牌无效")
+        now = utcnow()
+        async with self._db.session() as session:
+            row = await session.scalar(
+                select(RefreshToken).where(RefreshToken.jti == jti)
+            )
+            if (
+                row is None
+                or row.revoked_at is not None
+                or (as_aware(row.expires_at) or now) <= now
+            ):
+                raise Unauthorized("invalid_refresh_token", "刷新令牌无效或已使用")
+            user = await session.get(User, row.user_id)
+            if user is None:
+                raise Unauthorized("invalid_refresh_token", "刷新令牌无效")
+            if not user.is_active:
+                raise Forbidden("account_inactive", "账号尚未激活，请联系管理员")
+
+            space_id = row.space_id
+            role = row.role
+            if space_id is not None:
+                membership = await self._get_active_membership(
+                    session, space_id, user.id
+                )
+                if membership is None:
+                    # 成员资格已撤销：降级为「无 space」令牌，不阻断续期。
+                    space_id, role = None, NO_SPACE_ROLE
+                else:
+                    role = membership.role
+
+            pair, new_jti_value = self._issue_tokens(
+                session, user_id=user.id, space_id=space_id, role=role
+            )
+            row.revoked_at = now
+            row.replaced_by_jti = new_jti_value
+            return pair
+
+    async def switch_space(
+        self, ctx: RequestContext, space_id: UUID
+    ) -> TokenPair:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            # 先判成员资格：不存在与非成员统一 403，避免按 UUID 探测空间是否存在。
+            membership = await self._get_active_membership(session, space_id, actor)
+            if membership is None:
+                raise Forbidden("not_a_member", "当前用户不是该空间的 active 成员")
+            space = await self._load_active_space(session, space_id)
+            return self._issue_tokens(
+                session, user_id=actor, space_id=space.id, role=membership.role
+            )[0]
+
+    async def me(self, ctx: RequestContext) -> tuple[UserInfo, list[SpaceAccess]]:
+        actor = self._require_user_id(ctx)
+        user = await self.get_user(ctx, actor)
+        return user, await self.list_spaces_with_roles(ctx)
+
+    # -------------------------------------------------------------------- spaces
+
+    async def list_spaces_with_roles(self, ctx: RequestContext) -> list[SpaceAccess]:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            rows = (
+                await session.execute(
+                    select(Space, SpaceMembership.role)
+                    .join(
+                        SpaceMembership,
+                        (SpaceMembership.space_id == Space.id)
+                        & (SpaceMembership.user_id == actor),
+                    )
+                    .where(
+                        SpaceMembership.status == "active",
+                        Space.status == "active",
+                    )
+                    .order_by(Space.created_at)
+                )
+            ).all()
+            return [
+                SpaceAccess(space=_space_info(space), role=role)
+                for space, role in rows
+            ]
+
+    async def create_space(
+        self,
+        ctx: RequestContext,
+        *,
+        name: str,
+        stage_tag: str,
+        kind: str = "individual",
+        settings: dict[str, Any] | None = None,
+    ) -> SpaceInfo:
+        actor = self._require_user_id(ctx)
+        cleaned_name = validate_space_name(name)
+        tag = validate_stage_tag(stage_tag)
+        if kind not in SPACE_KINDS:
+            raise ValidationFailed("invalid_kind", "kind 只能是 individual/class/mixed")
+        merged = deep_merge(
+            self._stage_defaults(tag), ensure_mapping(settings, field="settings")
+        )
+        # CONTRACTS §12 的 spaces.settings 形状始终带 stage_tag；显式传入的值优先，
+        # 没传时与 spaces.stage_tag 对齐（config.get(space_id,"stage_tag") 才能拿到）。
+        merged.setdefault("stage_tag", tag)
+
+        async with self._db.session() as session:
+            space = Space(
+                name=cleaned_name,
+                stage_tag=tag,
+                kind=kind,
+                owner_user_id=actor,
+                settings=merged,
+                status="active",
+            )
+            session.add(space)
+            await session.flush()
+            session.add(
+                SpaceMembership(
+                    space_id=space.id,
+                    user_id=actor,
+                    role=ROLE_OWNER,
+                    status="active",
+                    joined_at=utcnow(),
+                )
+            )
+            await session.flush()
+            info = _space_info(space)
+
+        self._sync_space_settings(info.space_id, merged)
+        logger.info("space 已创建: space_id=%s owner=%s", info.space_id, actor)
+        return info
+
+    async def update_space(
+        self,
+        ctx: RequestContext,
+        space_id: UUID,
+        *,
+        name: str | None = None,
+        stage_tag: str | None = None,
+        kind: str | None = None,
+        settings: dict[str, Any] | None = None,
+        status: str | None = None,
+    ) -> SpaceInfo:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            space = await self._load_active_space(session, space_id)
+            await self._assert_owner_or_admin(session, space, actor)
+
+            if name is not None:
+                space.name = validate_space_name(name)
+            if kind is not None:
+                if kind not in SPACE_KINDS:
+                    raise ValidationFailed(
+                        "invalid_kind", "kind 只能是 individual/class/mixed"
+                    )
+                space.kind = kind
+            if status is not None:
+                if status not in ("active", "archived"):
+                    raise ValidationFailed(
+                        "invalid_status", "status 只能是 active/archived"
+                    )
+                space.status = status
+
+            stage_changed = False
+            if stage_tag is not None:
+                tag = validate_stage_tag(stage_tag)
+                if tag != space.stage_tag:
+                    stage_changed = True
+                    space.stage_tag = tag
+
+            if settings is not None:
+                space.settings = deep_merge(
+                    space.settings or {},
+                    ensure_mapping(settings, field="settings"),
+                )
+            elif stage_changed:
+                # 换学段且未显式给 settings：按新学段配置重算默认值。
+                space.settings = self._stage_defaults(space.stage_tag)
+
+            # 历史行/换学段后可能缺 stage_tag，补齐后再同步进 ConfigRegistry。
+            normalized_settings = copy.deepcopy(space.settings or {})
+            normalized_settings.setdefault("stage_tag", space.stage_tag)
+            space.settings = normalized_settings
+
+            await session.flush()
+            info = _space_info(space)
+            merged_settings = copy.deepcopy(normalized_settings)
+
+        self._sync_space_settings(info.space_id, merged_settings)
+        return info
+
+    async def list_members(
+        self, ctx: RequestContext, space_id: UUID, *, status: str | None = "active"
+    ) -> list[MemberRecord]:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            await self._load_active_space(session, space_id)
+            if not await self._is_platform_admin(session, actor):
+                membership = await self._assert_active_member(session, space_id, actor)
+                if membership.role not in (ROLE_OWNER, ROLE_TEACHER):
+                    raise Forbidden(
+                        "role_forbidden",
+                        "只有 owner/teacher 可以查看成员列表",
+                        details={"required_roles": [ROLE_OWNER, ROLE_TEACHER]},
+                    )
+            stmt = (
+                select(SpaceMembership, User)
+                .join(User, User.id == SpaceMembership.user_id)
+                .where(SpaceMembership.space_id == space_id)
+                .order_by(SpaceMembership.joined_at)
+            )
+            if status:
+                stmt = stmt.where(SpaceMembership.status == status)
+            rows = (await session.execute(stmt)).all()
+            return [
+                MemberRecord(
+                    space_id=membership.space_id,
+                    user_id=membership.user_id,
+                    role=membership.role,
+                    status=membership.status,
+                    email=user.email,
+                    display_name=user.display_name,
+                    joined_at=as_aware(membership.joined_at),
+                )
+                for membership, user in rows
+            ]
+
+    # ------------------------------------------------------------------ invites
+
+    async def invite(
+        self,
+        ctx: RequestContext,
+        space_id: UUID,
+        *,
+        email: str,
+        role: str = ROLE_STUDENT,
+    ) -> InvitationRecord:
+        actor = self._require_user_id(ctx)
+        target_email = normalize_email(email)
+        if role not in MEMBERSHIP_ROLES:
+            raise ValidationFailed(
+                "invalid_role", "role 只能是 owner/teacher/student"
+            )
+        now = utcnow()
+        async with self._db.session() as session:
+            space = await self._load_active_space(session, space_id)
+            is_admin = await self._is_platform_admin(session, actor)
+            membership = None
+            if not is_admin:
+                membership = await self._assert_active_member(
+                    session, space_id, actor
+                )
+                if membership.role not in (ROLE_OWNER, ROLE_TEACHER):
+                    raise Forbidden(
+                        "role_forbidden",
+                        "只有 owner/teacher 可以邀请成员",
+                        details={"required_roles": [ROLE_OWNER, ROLE_TEACHER]},
+                    )
+                if role == ROLE_OWNER and membership.role != ROLE_OWNER:
+                    raise Forbidden(
+                        "role_forbidden", "只有 space owner 可以邀请 owner"
+                    )
+
+            existing_user = await session.scalar(
+                select(User).where(User.email == target_email)
+            )
+            if existing_user is not None:
+                existing_membership = await session.get(
+                    SpaceMembership, (space_id, existing_user.id)
+                )
+                if (
+                    existing_membership is not None
+                    and existing_membership.status == "active"
+                ):
+                    raise Conflict("already_member", "该用户已是空间成员")
+
+            # 同一 (space,email) 只保留一个 pending 邀请。
+            await session.execute(
+                update(SpaceInvitation)
+                .where(
+                    SpaceInvitation.space_id == space_id,
+                    SpaceInvitation.email == target_email,
+                    SpaceInvitation.status == "pending",
+                )
+                .values(status="revoked")
+            )
+
+            # 邀请有效期：项目书未定义，按 refresh 同量级取 7 天。
+            valid_until = now + timedelta(days=INVITE_TTL_DAYS)
+            raw_token = secrets.token_urlsafe(32)
+            session.add(
+                SpaceInvitation(
+                    space_id=space_id,
+                    email=target_email,
+                    role=role,
+                    token_hash=sha256_hex(raw_token),
+                    status="pending",
+                    invited_by_user_id=actor,
+                    expires_at=valid_until,
+                )
+            )
+            await session.flush()
+            logger.info(
+                "邀请已创建: space_id=%s email=%s role=%s", space_id, target_email, role
+            )
+            return InvitationRecord(
+                token=raw_token,
+                space_id=space.id,
+                email=target_email,
+                role=role,
+                expires_at=valid_until,
+            )
+
+    async def accept_invitation(
+        self, ctx: RequestContext, token: str
+    ) -> MembershipInfo:
+        actor = self._require_user_id(ctx)
+        if not token or not token.strip():
+            raise ValidationFailed("invalid_token", "邀请 token 不能为空")
+        token_hash = sha256_hex(token.strip())
+        now = utcnow()
+        async with self._db.session() as session:
+            invitation = await session.scalar(
+                select(SpaceInvitation).where(
+                    SpaceInvitation.token_hash == token_hash
+                )
+            )
+            if invitation is None or invitation.status != "pending":
+                raise NotFound("invitation_not_found", "邀请不存在或已失效")
+            if (as_aware(invitation.expires_at) or now) <= now:
+                invitation.status = "revoked"
+                raise NotFound("invitation_expired", "邀请已过期")
+
+            user = await session.get(User, actor)
+            if user is None:
+                raise NotFound("user_not_found", "用户不存在")
+            if not user.is_active:
+                raise Forbidden("account_inactive", "账号尚未激活，请联系管理员")
+            if user.email != invitation.email:
+                raise Forbidden(
+                    "invite_email_mismatch", "邀请邮箱与当前账号不一致"
+                )
+
+            space = await self._load_active_space(session, invitation.space_id)
+            membership = await session.get(
+                SpaceMembership, (space.id, actor)
+            )
+            if membership is None:
+                membership = SpaceMembership(
+                    space_id=space.id,
+                    user_id=actor,
+                    role=invitation.role,
+                    status="active",
+                    joined_at=now,
+                )
+                session.add(membership)
+            else:
+                membership.role = invitation.role
+                membership.status = "active"
+                membership.joined_at = now
+
+            invitation.status = "accepted"
+            invitation.accepted_by_user_id = actor
+            invitation.accepted_at = now
+            await session.flush()
+            return _membership_info(membership)
+
+    async def remove_member(
+        self, ctx: RequestContext, space_id: UUID, user_id: UUID
+    ) -> MembershipInfo:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            space = await self._load_active_space(session, space_id)
+            membership = await session.get(SpaceMembership, (space_id, user_id))
+            if membership is None or membership.status != "active":
+                raise NotFound("membership_not_found", "该用户不是该空间的 active 成员")
+
+            is_self = actor == user_id
+            is_admin = await self._is_platform_admin(session, actor)
+            if is_self:
+                if space.owner_user_id == actor:
+                    raise Forbidden(
+                        "owner_cannot_leave", "空间所有者不能退出自己的空间"
+                    )
+                membership.status = "left"
+            else:
+                if not is_admin:
+                    actor_membership = await self._assert_active_member(
+                        session, space_id, actor
+                    )
+                    if actor_membership.role != ROLE_OWNER:
+                        raise Forbidden(
+                            "role_forbidden", "只有 owner 可以移除其他成员"
+                        )
+                if membership.role == ROLE_OWNER:
+                    raise Forbidden("role_forbidden", "不能移除空间所有者")
+                membership.status = "removed"
+
+            await session.flush()
+            # 退出/移除只改 status：个人画像、错题、作答历史仍归本人（8.2）。
+            return _membership_info(membership)
+
+    # -------------------------------------------------------------------- admin
+
+    async def is_platform_admin(self, ctx: RequestContext) -> bool:
+        actor = ctx.user_id
+        if actor is None:
+            return False
+        async with self._db.session() as session:
+            return await self._is_platform_admin(session, actor)
+
+    async def list_users(
+        self, ctx: RequestContext, *, limit: int = 50, offset: int = 0
+    ) -> list[UserInfo]:
+        actor = self._require_user_id(ctx)
+        async with self._db.session() as session:
+            if not await self._is_platform_admin(session, actor):
+                raise Forbidden("admin_required", "仅平台管理员可访问")
+            rows = (
+                await session.scalars(
+                    select(User)
+                    .order_by(User.created_at)
+                    .limit(max(1, min(limit, 200)))
+                    .offset(max(0, offset))
+                )
+            ).all()
+            return [_user_info(user) for user in rows]
+
+    async def set_user_active(
+        self, ctx: RequestContext, user_id: UUID, *, active: bool
+    ) -> UserInfo:
+        actor = self._require_user_id(ctx)
+        now = utcnow()
+        async with self._db.session() as session:
+            if not await self._is_platform_admin(session, actor):
+                raise Forbidden("admin_required", "仅平台管理员可访问")
+            user = await session.get(User, user_id)
+            if user is None:
+                raise NotFound("user_not_found", "用户不存在")
+            if not active and user.id == actor:
+                raise Forbidden("cannot_deactivate_self", "管理员不能停用自己")
+            user.is_active = active
+            if not active:
+                await session.execute(
+                    update(RefreshToken)
+                    .where(
+                        RefreshToken.user_id == user_id,
+                        RefreshToken.revoked_at.is_(None),
+                    )
+                    .values(revoked_at=now)
+                )
+            await session.flush()
+            return _user_info(user)
+
+    # --------------------------------------------------------- config sync
+
+    async def sync_all_space_settings(self) -> int:
+        """启动时把已有 spaces 的 settings 逐 section 灌进 ConfigRegistry。
+
+        所有 JSON 段都会同步（dict 深合并、标量/列表整体替换）；``_`` 前缀的
+        内部占位键跳过。历史行缺 ``stage_tag`` 时用列值补齐，保证
+        ``config.get(space_id, "stage_tag")`` 与 ``spaces.stage_tag`` 一致。
+        """
+
+        if self._config is None:
+            return 0
+        try:
+            async with self._db.session() as session:
+                rows = (
+                    await session.execute(
+                        select(Space.id, Space.stage_tag, Space.settings)
+                    )
+                ).all()
+        except SQLAlchemyError:  # 迁移尚未执行时不能让整个应用起不来
+            logger.warning(
+                "读取 spaces 失败，跳过启动期配置同步（是否还没跑迁移？）",
+                exc_info=True,
+            )
+            return 0
+        count = 0
+        for space_id, stage_tag, settings in rows:
+            payload = copy.deepcopy(settings) if isinstance(settings, dict) else {}
+            payload.setdefault("stage_tag", stage_tag)
+            self._sync_space_settings(space_id, payload)
+            count += 1
+        logger.info("启动期配置同步完成: %s 个 space", count)
+        return count
+
+    # --------------------------------------------------------------- internals
+
+    def _issue_tokens(
+        self,
+        session: AsyncSession,
+        *,
+        user_id: UUID,
+        space_id: UUID | None,
+        role: str,
+    ) -> tuple[TokenPair, str]:
+        """签发一对 token 并落 refresh 记录；返回 (pair, refresh jti)。"""
+
+        jti = new_jti()
+        pair = self._tokens.issue_pair(
+            user_id=user_id, space_id=space_id, role=role, refresh_jti=jti
+        )
+        session.add(
+            RefreshToken(
+                jti=jti,
+                user_id=user_id,
+                space_id=space_id,
+                role=role,
+                expires_at=self._tokens.refresh_expires_at(),
+            )
+        )
+        return pair, jti
+
+    def _stage_profiles(self) -> dict[str, Any]:
+        if self._config is None:
+            return {}
+        raw = self._config.get(None, "stage_profiles")
+        return raw if isinstance(raw, dict) else {}
+
+    def _stage_defaults(self, stage_tag: str) -> dict[str, Any]:
+        profiles = self._stage_profiles()
+        profile = profiles.get(stage_tag)
+        if isinstance(profile, dict) and profile:
+            return copy.deepcopy(profile)
+        # 配置里没有该学段（如 ``mixed`` 或未来新增标签）：回落到配置的默认学段。
+        # 不写任何学段字面量分支，新增 stage profile 会自动生效。
+        fallback_key = self._default_stage_key(profiles)
+        fallback = profiles.get(fallback_key) if fallback_key else None
+        if isinstance(fallback, dict):
+            logger.info(
+                "stage_tag=%s 无 stage_profiles 配置，回落到 %s 的默认配置",
+                stage_tag,
+                fallback_key,
+            )
+            return copy.deepcopy(fallback)
+        return {}
+
+    def _default_stage_key(self, profiles: dict[str, Any]) -> str | None:
+        if self._config is not None:
+            raw = self._config.get(None, "stage_tag")
+            if isinstance(raw, str) and raw in profiles:
+                return raw
+            if isinstance(raw, dict):
+                candidate = raw.get("stage_tag")
+                if isinstance(candidate, str) and candidate in profiles:
+                    return candidate
+        for key, value in profiles.items():
+            if isinstance(value, dict):
+                return key
+        return None
+
+    # 只跳过 ``_`` 前缀的内部占位键（如 stage_profiles 里的 ``_note``），
+    # 不按值类型丢用户配置。
+    _CONFIG_SKIP_PREFIX = "_"
+
+    def _sync_space_settings(
+        self, space_id: UUID, settings: dict[str, Any]
+    ) -> None:
+        """把 ``spaces.settings`` 的每个 JSON 段同步进 ``ConfigRegistry``。
+
+        内核 ``set_override`` 已支持任意 JSON 值：dict 深合并、标量/列表整体
+        替换，因此 ``stage_tag`` / ``question_types`` / ``parse_profile`` 也会
+        同步，下游 ``config.get(space_id, "question_types")`` 能拿到空间值。
+        """
+
+        if self._config is None:
+            return
+        setter = getattr(self._config, "set_override", None)
+        if setter is None:
+            logger.warning(
+                "config 适配器不支持 set_override，跳过 space=%s 的配置同步", space_id
+            )
+            return
+        for section, value in settings.items():
+            if not isinstance(section, str) or section.startswith(
+                self._CONFIG_SKIP_PREFIX
+            ):
+                continue
+            try:
+                setter(space_id, section, copy.deepcopy(value))
+            except (TypeError, ValueError):
+                logger.warning(
+                    "配置同步失败: space=%s section=%s", space_id, section, exc_info=True
+                )
+
+    @staticmethod
+    def _require_user_id(ctx: RequestContext) -> UUID:
+        if ctx.user_id is None:
+            raise Unauthorized("missing_token", "缺少用户身份，请先登录")
+        return ctx.user_id
+
+    @staticmethod
+    async def _is_platform_admin(
+        session: AsyncSession, user_id: UUID | None
+    ) -> bool:
+        if user_id is None:
+            return False
+        role = await session.scalar(
+            select(User.platform_role).where(User.id == user_id)
+        )
+        return role == ADMIN_ROLE
+
+    @staticmethod
+    async def _get_active_membership(
+        session: AsyncSession, space_id: UUID | None, user_id: UUID
+    ) -> SpaceMembership | None:
+        if space_id is None:
+            return None
+        membership = await session.get(SpaceMembership, (space_id, user_id))
+        if membership is None or membership.status != "active":
+            return None
+        return membership
+
+    async def _assert_active_member(
+        self, session: AsyncSession, space_id: UUID, user_id: UUID
+    ) -> SpaceMembership:
+        membership = await self._get_active_membership(session, space_id, user_id)
+        if membership is None:
+            raise Forbidden(
+                "not_a_member",
+                "当前用户不是该空间的 active 成员",
+                details={"space_id": str(space_id)},
+            )
+        return membership
+
+    async def _assert_same_space_reader(
+        self,
+        session: AsyncSession,
+        ctx: RequestContext,
+        actor: UUID,
+        target: UUID,
+    ) -> None:
+        if ctx.space_id is None:
+            raise Forbidden("user_forbidden", "无权读取其他用户资料")
+        await self._assert_active_member(session, ctx.space_id, actor)
+        target_membership = await self._get_active_membership(
+            session, ctx.space_id, target
+        )
+        if target_membership is None:
+            raise Forbidden("user_forbidden", "该用户不在当前 space 内")
+
+    async def _assert_owner_or_admin(
+        self, session: AsyncSession, space: Space, actor: UUID
+    ) -> None:
+        if await self._is_platform_admin(session, actor):
+            return
+        membership = await self._get_active_membership(session, space.id, actor)
+        if membership is None:
+            raise Forbidden(
+                "not_a_member",
+                "当前用户不是该空间的 active 成员",
+                details={"space_id": str(space.id)},
+            )
+        if membership.role != ROLE_OWNER:
+            raise Forbidden(
+                "role_forbidden",
+                "只有 space owner 或平台管理员可以修改空间",
+                details={"required_roles": [ROLE_OWNER]},
+            )
+
+    @staticmethod
+    async def _load_active_space(
+        session: AsyncSession, space_id: UUID
+    ) -> Space:
+        space = await session.get(Space, space_id)
+        if space is None or space.status != "active":
+            raise NotFound("space_not_found", "空间不存在或已归档")
+        return space
+
+
+def _user_info(user: User) -> UserInfo:
+    return UserInfo(
+        user_id=user.id,
+        email=user.email,
+        display_name=user.display_name,
+        is_active=user.is_active,
+        platform_role=user.platform_role,
+    )
+
+
+def _space_info(space: Space) -> SpaceInfo:
+    return SpaceInfo(
+        space_id=space.id,
+        name=space.name,
+        stage_tag=space.stage_tag,
+        kind=space.kind,
+        owner_user_id=space.owner_user_id,
+    )
+
+
+def _membership_info(membership: SpaceMembership) -> MembershipInfo:
+    return MembershipInfo(
+        space_id=membership.space_id,
+        user_id=membership.user_id,
+        role=membership.role,
+        status=membership.status,
+    )
+
+
+__all__ = [
+    "InvitationRecord",
+    "MemberRecord",
+    "SpaceAccess",
+    "SqlIdentityService",
+]

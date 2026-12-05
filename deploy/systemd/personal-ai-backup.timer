@@ -1,0 +1,18 @@
+[Unit]
+# 每日 03:00（本机时区）触发一次备份。用 timer 而不是 cron：
+#   * `systemctl list-timers` 能看到下次触发时间；
+#   * Persistent=true：服务器在 03:00 停机，开机后会补跑一次；
+#   * `journalctl -u personal-ai-backup` 与 service 共用一套日志检索。
+Description=Personal AI Learning System - daily backup timer (03:00)
+Documentation=file:///opt/personal-ai-learning/docs/runbooks/backup-restore.md
+
+[Timer]
+OnCalendar=*-*-* 03:00:00
+# 同一时刻只跑一个；随机延迟 5 分钟避免与其他定时任务抢 IO。
+AccuracySec=1min
+RandomizedDelaySec=5min
+Persistent=true
+Unit=personal-ai-backup.service
+
+[Install]
+WantedBy=timers.target

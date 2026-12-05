@@ -1,0 +1,90 @@
+# `tutor` — AI 导师与 LLM 客户端
+
+项目书 2.1-B / 7.1 / 14.x；DOMAIN_MAP §6；CONTRACTS §1、§13。
+
+本模块是全系统**唯一**允许出现供应商协议细节的业务模块：协议细节被压在
+`app/adapters/llm_gateway.py`，业务侧只依赖内核契约
+`app.kernel.contracts.llm.LLMClient`。
+
+## 注册的服务
+
+| 契约 | 实现 | 位置 |
+|---|---|---|
+| `app.kernel.contracts.llm.LLMClient` | `SqlLLMClient` | `llm_client.py` |
+| `app.modules.tutor.contracts.TutorService` | `DefaultTutorService` | `service.py` |
+
+其他模块只能 import `app.modules.tutor.contracts`。
+
+## 目录
+
+| 文件 | 职责 |
+|---|---|
+| `llm_client.py` | PII → 缓存 → 预算 → 熔断 → 适配器 → 记账（同事务） |
+| `billing.py` | 单价表（元/百万 token，兼容 per-1k）、预算门禁、月度聚合 |
+| `circuit.py` | 供应商级熔断状态机 + `CircuitStore`（内存 / Redis 双写） |
+| `progress.py` | `ProgressDetector`：三条确定性「无进展」判据，**不调 LLM** |
+| `ladder.py` | L0–L4 纯函数升降级（策略 / 上限 / 同意 / 降级） |
+| `rubric.py` | 「清晰理解」结构化 rubric；失败即保守未满足 |
+| `prompts.py` | 版本化提示词（`PROMPT_VERSION`），**永不把答案放进提示词** |
+| `pii.py` | 脱敏前置闸门（优先 platform.PiiScrubber，缺失用内置保守正则） |
+| `service.py` / `api.py` / `schemas.py` | 导师会话、回合、解析、成本、健康检查 |
+| `models.py` | 6 张表（见下） |
+
+## 数据表
+
+`llm_call_logs`（space+created 索引）、`space_llm_config`（space 唯一）、
+`space_cost_monthly`（space+month+cost_class 复合 PK）、`tutor_sessions`、
+`tutor_turns`、`tutor_progress_events`。
+
+为满足 12.3 防呆字段与确定性判定，另加了少量必要列，均向后兼容：
+
+- `llm_call_logs.prompt_version / circuit_state / status / error_code`
+  （项目书 1277–1300 要求；`circuit_state` 是判断「网关问题还是我们问题」的唯一依据）
+- `space_cost_monthly.unpriced_calls`（项目书 1319 要求单列「未计价」）
+- `tutor_turns.error_type / step_records / duration_ms / expected_duration_ms /
+  turn_index`（判据 1、2、3 重启后仍需可复现；`turn_index` 规避 SQLite 秒级时间戳排序歧义）
+- `tutor_sessions.no_progress_streak / hint_offered / hint_declined / auto_hint /
+  attempt_submitted / viewed_solution_before_answer / force_e3 / l4_consumed`
+
+## 关键规则落点
+
+- **L0 是默认起点**，L0 回合不调用 LLM（只发确定性引导语，零成本）。
+- **连续 2 次「无进展」= 一次升级**；升级/询问后 streak 归零，下次重新累计。
+- **L0→L1** 默认只「询问」；`auto_hint` 打开才自动升。**L1→L2** 需
+  `policy=adaptive_L0L3` 且 `max_hint_level>=2`。**L2→L3** 需用户同意。
+  **L3 及其后强制 E3**。**L4** 仅显式请求、`max_hint_level>=4`、单次生效。
+- **降级**：rubric 双条件满足 → L0；L1/L2/L3 上重新自主推进 → L1。
+- **`solution_view` 与 `max_hint_level` 分离**：`on_request` / `after_attempt` /
+  `after_hint_ladder`；查看解析即 `viewed_solution_before_answer=true`，
+  该次作答 E3，并调 `planning.LearningTaskService.create_retest_task(reason="E3")`；
+  planning 缺失或失败时降级发 `attempt.e3` 事件。
+- **rubric 只是「L3 后直接讲解还是继续追问」的开关**，不是查看解析的锁。
+- **不写 `attempt_events`**：回合响应直接给 `evidence_type` / `e3_required`，
+  由 attempts 模块落事件。
+
+## 扩展点
+
+1. **换网关 / 换供应商**：只改 `app/adapters/llm_gateway.py` 的路径与解析
+   （`GatewayConfig` + `provider_headers` / `model_headers`）。业务侧零改动。
+2. **加模型档（经济/均衡/高质量）**：`space_llm_config` 一行 + 管理接口
+   `PUT /api/v1/tutor/llm/config`；价格写 `config_registry.pricing`（热更）。
+3. **开 Redis 熔断**：设置 `APP_REDIS_URL` 且安装 `redis`，`try_redis_store`
+   自动接管；多 worker 共享、重启不清零。未安装时退回进程内并 warning。
+4. **语义缓存（V2）**：`CachePolicy.SEMANTIC` 目前固定降级为 EXACT（隐私评审
+   未过）；实现时必须在同 space 分片内检索，并保留 `space_id` + `prompt_version`。
+5. **对照实验**：`tutor.experiment.assignment`（块→臂，落 `spaces.settings`）
+   与 `docs/experiments/tutor_ladder_v1.md` 预注册属阶段 2，V1 仅读
+   `tutor.policy`。
+
+## 已知缺口（V1 有意为之）
+
+- 兜底脱敏只覆盖手机号/身份证/邮箱/银行卡；姓名与地址依赖 `platform`
+  的映射表（启动时若 platform 未注册会 warning）。
+- 提示词版本通过 `config.llm.prompt_version`（默认 `PROMPT_VERSION`）注入；
+  内核契约 `LLMClient.chat` 没有 `prompt_version` 形参，故 rubric 的
+  `RUBRIC_PROMPT_VERSION` 只体现在提示词常量与日志的父版本上。
+- 熔断按「响应回传的 provider」记录；网关不回传 provider 时按别名聚合，
+  此时**不能**声称已实现真正的供应商级熔断（项目书 1309–1312 的阶段 0 阻塞项）。
+- `llm_call_logs` 单表 + 索引，未做 PostgreSQL 月分区（Alembic 阶段补）。
+- 导师回合一旦拿到 LLM 回复，记账失败只记日志不阻塞用户（避免已付费的答案丢失）；
+  代价是极端情况下月度成本会少记，需靠网关账单对账。

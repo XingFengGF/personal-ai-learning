@@ -1,0 +1,160 @@
+# =============================================================================
+# 个人 AI 学习与成长系统 —— 三容器本地/单机部署（+ 可选备份任务）
+#
+#   docker compose --env-file .env up -d --build
+#     postgres  pgvector/pgvector:pg16（已内置 vector 扩展）
+#     redis     redis:7-alpine（AOF 持久化）
+#     backend   FastAPI + Alembic（启动时 upgrade head）
+#   docker compose --profile tools run --rm backup   # 立即做一次数据库快照
+#
+# 两种运行形态（不要混用同一个库）：
+#   * **本文件（生产/单机）**：PostgreSQL 16 + pgvector，`APP_DATABASE_URL` 指向
+#     服务名 `postgres`。4 个触发器、复合外键、trgm 索引只在 PG 上生效
+#     （见 backend/migrations/sql/ 与 CI 的 pg-smoke job）。
+#   * **SQLite 开发**：不启 compose，直接在本机跑
+#         cd backend
+#         APP_DATABASE_URL=sqlite+aiosqlite:///./dev.db uv run alembic upgrade head
+#         uv run uvicorn app.main:app --reload
+#     SQLite 下 002 迁移整段 no-op（触发器/复合外键不生效），**只适合开发与
+#     pytest**；不要拿它当生产库（项目书 16.3 的触发器兜底在 SQLite 上不成立）。
+#
+# 说明：
+#   * **交付物，不在本机部署**：按用户要求，本机不执行 compose、不起任何常驻服务。
+#     本机也没有 Docker，此文件只做了 YAML 解析 + 静态字段校验（CI compose-lint）。
+#   * 本文件用于用户自己的服务器/开发机；首次部署请先 `docker compose config`。
+#   * 不用 `version:` 字段：Compose V2 已废弃，加了反而告警。
+#   * .env 可选：所有插值都给了默认值，裸 `docker compose up` 也能起。
+# =============================================================================
+
+name: personal-ai-learning
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: pal-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-app}
+      POSTGRES_DB: ${POSTGRES_DB:-learning}
+      # 排序规则固定，保证跨机器 UUID/文本比较一致
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-app} -d ${POSTGRES_DB:-learning}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+  redis:
+    image: redis:7-alpine
+    container_name: pal-redis
+    restart: unless-stopped
+    # AOF：项目书 17.1「Redis 成为新的单点依赖」的缓解措施之一；
+    # 真源仍在数据库，Redis 只是缓存/镜像，丢了能重建。
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+      - --appendfsync
+      - everysec
+      - --maxmemory-policy
+      - allkeys-lru
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: pal-backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      # 容器内一律用服务名，不用 localhost
+      APP_ENV: ${APP_ENV:-prod}
+      APP_DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-app}:${POSTGRES_PASSWORD:-app}@postgres:5432/${POSTGRES_DB:-learning}
+      APP_REDIS_URL: redis://redis:6379/0
+      APP_JWT_SECRET: ${APP_JWT_SECRET:-dev-insecure-secret-change-me-32bytes-min}
+      APP_JWT_ALGORITHM: ${APP_JWT_ALGORITHM:-HS256}
+      APP_ACCESS_MIN: ${APP_ACCESS_MIN:-15}
+      APP_REFRESH_DAYS: ${APP_REFRESH_DAYS:-7}
+      APP_GATEWAY_BASE_URL: ${APP_GATEWAY_BASE_URL:-http://host.docker.internal:8001}
+      APP_GATEWAY_API_KEY: ${APP_GATEWAY_API_KEY:-}
+      APP_DEV_AUTH_ENABLED: ${APP_DEV_AUTH_ENABLED:-false}
+      APP_CORS_ORIGINS: ${APP_CORS_ORIGINS:-["http://localhost:5173","http://127.0.0.1:5173"]}
+      # /metrics 里的 platform_backup_* 指标读这个状态文件（由 backup 服务写）；
+      # 只读挂载，backend 本身永不写备份目录。
+      APP_BACKUP_STATE_FILE: /app/backups/.last_backup.json
+    ports:
+      - "${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - backups:/app/backups:ro
+    healthcheck:
+      # slim 镜像没有 curl，用 Python 标准库探 /api/v1/health
+      test:
+        - CMD
+        - python
+        - -c
+        - |
+          import json, sys, urllib.request
+          try:
+              with urllib.request.urlopen("http://127.0.0.1:8000/api/v1/health", timeout=3) as r:
+                  body = json.loads(r.read().decode("utf-8"))
+          except Exception as exc:  # noqa: BLE001
+              print(f"healthcheck failed: {exc}")
+              sys.exit(1)
+          # /api/v1/health 在 DB 不可用时返回 200 + status=degraded；
+          # 这里要求 ok，让 `docker compose ps` 能看出「服务起来了但库断了」。
+          sys.exit(0 if body.get("status") == "ok" else 1)
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    # 迁移在镜像入口执行（见 backend/Dockerfile 的 CMD），失败即启动失败，
+    # 不会出现「容器活着但表没建」的半死状态。
+
+  # 一次性备份任务（默认不随 `up -d` 启动；用 --profile tools 显式运行）：
+  #   docker compose --profile tools run --rm backup
+  # 快照落在 backups 卷；轮转保留 14 份；状态文件供 /metrics 读取。
+  # 真正的每日定时请用宿主机 systemd（deploy/systemd/personal-ai-backup.timer），
+  # 而不是在 compose 里跑 cron 容器。
+  backup:
+    profiles: ["tools"]
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    image: personal-ai-learning-backend:latest
+    container_name: pal-backup
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      APP_DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-app}:${POSTGRES_PASSWORD:-app}@postgres:5432/${POSTGRES_DB:-learning}
+      APP_BACKUP_DIR: /app/backups
+      APP_BACKUP_STATE_FILE: /app/backups/.last_backup.json
+    volumes:
+      - backups:/app/backups
+    # 覆盖镜像默认的「迁移 + 起服务」入口，只跑一次备份。
+    entrypoint: ["python", "-m", "scripts.backup", "run", "--keep", "14"]
+    restart: "no"
+
+volumes:
+  pgdata:
+  redisdata:
+  backups:

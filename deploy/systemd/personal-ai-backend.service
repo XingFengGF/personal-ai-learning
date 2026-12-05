@@ -1,0 +1,36 @@
+[Unit]
+Description=Personal AI Learning System - API backend (reference copy)
+Documentation=file:///opt/personal-ai-learning/docs/DEPLOY_PI.md
+After=network-online.target postgresql.service redis-server.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=personal-ai
+Group=personal-ai
+WorkingDirectory=/opt/personal-ai-learning/backend
+EnvironmentFile=/opt/personal-ai-learning/.env
+# P0-14 备份指标接线：/platform/metrics 的 platform_backup_last_success_* 读这个
+# 状态文件（由 personal-ai-backup.service 写入）。以前只在 backup unit 里写，
+# 后端进程拿不到 → 指标恒为 0；现在后端也显式拿到同一条路径。
+# 线上以 .env 的 APP_BACKUP_STATE_FILE 为准，这里固定成同一值防止漂移。
+Environment=APP_BACKUP_STATE_FILE=/opt/personal-ai-learning/backups/.last_backup.json
+# Reference unit: the container image runs "alembic upgrade head" in its CMD.
+# For a bare-metal service keep migrations in a separate one-shot unit (or run
+# them manually) so two API workers never race the same revision.
+ExecStartPre=/opt/personal-ai-learning/backend/.venv/bin/python -m scripts.check_boundaries
+ExecStart=/opt/personal-ai-learning/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/personal-ai-learning
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=personal-ai-backend
+
+[Install]
+WantedBy=multi-user.target

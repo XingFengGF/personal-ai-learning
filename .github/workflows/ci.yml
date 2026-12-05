@@ -1,0 +1,363 @@
+# =============================================================================
+# CI —— 六道闸门，全部在本机/CI 可复现（命令见各 step 与 README「测试与门禁」）
+#
+#   job1 backend           : uv sync → pytest → 边界门禁 → compileall
+#   job2 frontend          : 前端未落地时**整体跳过**（if [ -f package.json ]）
+#   job3 migration-smoke   : 临时 SQLite 上 upgrade head → downgrade base
+#   job4 pg-smoke          : 真 pgvector/pg16 → upgrade head → 3 条负例必须被触发器拒绝
+#   job5 compose-lint      : docker-compose.yml 的 YAML 结构断言
+#   job6 secrets           : gitleaks 全历史扫描（密钥不得进 git）
+#
+# 为什么还要 SQLite 迁移冒烟：SQLite 是开发/测试路径，必须继续可迁移；而
+# 001 之外的全部加固（复合外键、4 个触发器、pg_trgm 索引）在 SQLite 下是
+# no-op，只有 job4 能证明它们真的生效（项目书 16.3「触发器拦截率 100%」）。
+#
+# 为什么 secrets 要 fetch-depth: 0：gitleaks 扫的是 git 历史（不只是工作区）。
+# 浅克隆只看最后一个 commit，历史上曾经提交过的密钥会静默漏掉——而历史才是
+# 密钥泄漏真正难清除的地方。
+# =============================================================================
+
+name: ci
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.12"
+  NODE_VERSION: "20"
+  # 测试与迁移冒烟都用临时 SQLite；不要指向 dev.db
+  APP_ENV: test
+  APP_JWT_SECRET: ci-only-secret-at-least-32-bytes-long
+
+jobs:
+  backend:
+    name: backend (pytest + boundaries)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.9.x"
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Install Python
+        run: uv python install ${{ env.PYTHON_VERSION }}
+
+      - name: Sync dependencies (frozen)
+        run: uv sync --frozen --no-install-project
+
+      - name: pytest
+        run: uv run pytest -q
+
+      - name: Architecture boundary gate
+        run: uv run python -m scripts.check_boundaries
+
+      # 许可证门禁：离线、deny-by-default，读 docs/licenses/inventory.json +
+      # allowlist.json。故意**不加** --include-optional：requirements-eval.txt /
+      # requirements-offline.txt 不是生产安装面，且 PyEdmine 目前是 UNKNOWN，
+      # 加了必然红（见 scripts/license_check.py 文档串）。
+      # 注意本 job 的 defaults.run.working-directory 已经是 backend/，故不再 cd。
+      - name: License gate
+        run: uv run python -m scripts.license_check --json
+
+      # 依赖漏洞审计：advisory only，不阻塞主干。
+      # 原因：1) requirements-pi.txt（树莓派部署清单）尚未落地，文件不存在时
+      # 无输入可审计；2) PyPI 新披露的 CVE 不该让无关 PR 变红——发现后单独建
+      # issue 跟踪升级，等清单稳定 + 基线清零再摘掉 continue-on-error。
+      - name: pip-audit (advisory)
+        continue-on-error: true
+        run: |
+          if [ -f requirements-pi.txt ]; then
+            uv run --with pip-audit pip-audit -r requirements-pi.txt || true
+          else
+            echo "::notice title=pip-audit::requirements-pi.txt 不存在，跳过（清单落地后自动生效）"
+          fi
+
+      - name: Compile all (syntax gate)
+        run: uv run python -m compileall -q app scripts alembic migrations
+
+  frontend:
+    name: frontend (typecheck + build)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # frontend/ 由另一个 agent 并行开发：未落地时本 job 直接成功退出，
+      # 不阻塞后端交付。落地后自动开始校验，无需改本文件。
+      - name: Skip when frontend is absent
+        id: guard
+        run: |
+          if [ -f frontend/package.json ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+            echo "[ci] frontend/package.json found — running typecheck + build"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=frontend::frontend/package.json 不存在，跳过前端 job"
+          fi
+
+      - uses: pnpm/action-setup@v4
+        if: steps.guard.outputs.ready == 'true'
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        if: steps.guard.outputs.ready == 'true'
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - name: Install (frozen lockfile)
+        if: steps.guard.outputs.ready == 'true'
+        working-directory: frontend
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        if: steps.guard.outputs.ready == 'true'
+        working-directory: frontend
+        run: pnpm run typecheck
+
+      - name: Build
+        if: steps.guard.outputs.ready == 'true'
+        working-directory: frontend
+        run: pnpm run build
+
+  migration-smoke:
+    name: migration smoke (sqlite upgrade/downgrade)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.9.x"
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Install Python
+        run: uv python install ${{ env.PYTHON_VERSION }}
+
+      - name: Sync dependencies (frozen)
+        run: uv sync --frozen --no-install-project
+
+      # 用 runner 的临时目录，绝不碰仓库里的 dev.db；job 结束自动清理。
+      - name: upgrade head → downgrade base (temporary sqlite)
+        env:
+          APP_DATABASE_URL: sqlite+aiosqlite:////tmp/_ci_mig.db
+        run: |
+          rm -f /tmp/_ci_mig.db
+          uv run alembic upgrade head
+          uv run python - <<'PY'
+          import sqlite3, sys
+          con = sqlite3.connect("/tmp/_ci_mig.db")
+          tables = [
+              row[0]
+              for row in con.execute(
+                  "select name from sqlite_master where type='table' order by name"
+              )
+          ]
+          expected = {"users", "spaces", "space_memberships", "attempt_events",
+                      "questions", "knowledge_chunks", "config_registry"}
+          missing = expected - set(tables)
+          print(f"tables={len(tables)}")
+          if missing:
+              print(f"missing tables: {sorted(missing)}", file=sys.stderr)
+              sys.exit(1)
+          PY
+          uv run alembic downgrade base
+          uv run python - <<'PY'
+          import sqlite3, sys
+          con = sqlite3.connect("/tmp/_ci_mig.db")
+          tables = [
+              row[0]
+              for row in con.execute(
+                  "select name from sqlite_master where type='table' order by name"
+              )
+          ]
+          leftover = [name for name in tables if name != "alembic_version"]
+          print(f"leftover after downgrade: {leftover}")
+          if leftover:
+              sys.exit(1)
+          PY
+          rm -f /tmp/_ci_mig.db
+
+      # 迁移与模型元数据不许漂移：升级完再跑一次 autogenerate 对比。
+      - name: no schema drift
+        env:
+          APP_DATABASE_URL: sqlite+aiosqlite:////tmp/_ci_drift.db
+        run: |
+          rm -f /tmp/_ci_drift.db
+          uv run alembic upgrade head
+          uv run alembic check
+          rm -f /tmp/_ci_drift.db
+
+  # ---------------------------------------------------------------------------
+  # PG 冒烟：真 PostgreSQL + pgvector 上跑迁移与 3 条负例（P0-13 / P1-24）
+  #
+  # 负例必须**失败**才算通过：任一条插入/更新被数据库接受，pytest 会红。
+  # 三条与 backend/migrations/sql/ 一一对应：
+  #   1) 003_trigger_attempt_membership.sql : 没有 active membership 的 attempt_events
+  #   2) 004_trigger_question_scope.sql     : 跨 space 作答 A 空间的题
+  #   3) 005_trigger_public_question_guard  : 公共题改身份列 / 删除
+  # ---------------------------------------------------------------------------
+  pg-smoke:
+    name: pg smoke (pgvector + triggers)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    services:
+      postgres:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: app
+          POSTGRES_PASSWORD: app
+          POSTGRES_DB: learning
+          # 排序规则固定，和 docker-compose.yml 的 POSTGRES_INITDB_ARGS 对齐
+          POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U app -d learning"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 24
+    env:
+      APP_ENV: test
+      APP_DATABASE_URL: postgresql+asyncpg://app:app@127.0.0.1:5432/learning
+      # 负例测试只在设置了 PG_TEST_URL 时运行（本地 SQLite 自动 skip）
+      PG_TEST_URL: postgresql+asyncpg://app:app@127.0.0.1:5432/learning
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.9.x"
+          enable-cache: true
+          cache-dependency-glob: backend/uv.lock
+
+      - name: Install Python
+        run: uv python install ${{ env.PYTHON_VERSION }}
+
+      - name: Sync dependencies (frozen)
+        run: uv sync --frozen --no-install-project
+
+      - name: alembic upgrade head (postgres)
+        run: uv run alembic upgrade head
+
+      - name: current revision + triggers present
+        run: |
+          uv run python - <<'PY'
+          import asyncio, os
+          import asyncpg
+
+          dsn = os.environ["PG_TEST_URL"].replace("postgresql+asyncpg://", "postgresql://")
+
+          async def main() -> None:
+              con = await asyncpg.connect(dsn)
+              try:
+                  revision = await con.fetchval("select version_num from alembic_version")
+                  triggers = [
+                      row["tgname"]
+                      for row in await con.fetch(
+                          "select tgname from pg_trigger where not tgisinternal order by tgname"
+                      )
+                  ]
+                  extends = [row["extname"] for row in await con.fetch("select extname from pg_extension")]
+              finally:
+                  await con.close()
+              print("revision:", revision)
+              print("triggers:", triggers)
+              print("extensions:", extends)
+              expected = {
+                  "trg_attempt_membership",
+                  "trg_attempt_question_scope",
+                  "trg_public_questions_guard",
+                  "trg_public_questions_no_delete",
+              }
+              missing = expected - set(triggers)
+              assert not missing, f"触发器缺失（002 迁移没生效？）：{sorted(missing)}"
+              assert "vector" in extends, "pgvector 扩展缺失（001 迁移没生效？）"
+
+          asyncio.run(main())
+          PY
+
+      - name: negative cases (must be rejected by triggers)
+        run: uv run pytest tests/modules/test_pg_negative.py -q
+
+  # compose 文件本身没有 Docker 也能做静态校验：YAML 解析 + 关键字段存在。
+  compose-lint:
+    name: compose yaml lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PyYAML
+        run: python -m pip install --quiet "pyyaml>=6"
+      - name: Parse docker-compose.yml
+        run: |
+          python - <<'PY'
+          import yaml
+
+          with open("docker-compose.yml", encoding="utf-8") as handle:
+              compose = yaml.safe_load(handle)
+
+          services = compose["services"]
+          assert {"postgres", "redis", "backend"} <= set(services), services.keys()
+          assert services["postgres"]["image"].startswith("pgvector/pgvector:pg16")
+          assert services["redis"]["image"].startswith("redis:7")
+          assert services["backend"]["build"]["context"] == "./backend"
+          assert services["backend"]["ports"], "backend 必须映射 8000"
+          assert services["postgres"]["healthcheck"]["test"]
+          assert services["backend"]["depends_on"]["postgres"]["condition"] == "service_healthy"
+          print("compose ok:", sorted(services))
+          PY
+
+  # ---------------------------------------------------------------------------
+  # 密钥泄漏闸门（版本与交付治理）
+  #
+  # 规则：任何提交（含历史）里出现真实密钥 → 红。只在 .gitleaks.toml 里放行
+  # docs/、项目书/、backend/tests/ 与明显的 test/example 占位符，理由写在该文件里。
+  #
+  # 工程细节：
+  #   * fetch-depth: 0 —— gitleaks 扫 git 历史，浅克隆会漏掉老 commit；
+  #   * --redact 由 action 统一处理：日志里把命中值打码，避免「为了防泄漏反而
+  #     把泄漏打印到 CI 日志」；
+  #   * 组织私有仓库首次启用时 action 需要 GITLEAKS_LICENSE（在仓库 secrets 里配）；
+  #     公开仓库/个人仓库不需要，缺失时 action 会给出明确报错，不会静默通过。
+  #   * 命中后的处理顺序：轮换密钥 → 从历史清除（filter-repo）→ 再放行本次提交。
+  #     仅把 `.gitleaks.toml` 加白名单而不轮换，等于把闸门关掉。
+  # ---------------------------------------------------------------------------
+  secrets:
+    name: secrets (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: gitleaks (full history)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_CONFIG: ${{ github.workspace }}/.gitleaks.toml
+          GITLEAKS_ENABLE_SUMMARY: true
+          # 组织私有仓库需要；公开/个人仓库留空即可。
+          GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}

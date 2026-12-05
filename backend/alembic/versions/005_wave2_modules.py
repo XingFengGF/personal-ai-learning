@@ -1,0 +1,754 @@
+"""wave2 模块：assessment / projects / memory / experiments / questions 等新表与新列
+
+Revision ID: 005_wave2_modules
+Revises: 004_diagnosis_and_scheduling
+Create Date: 2026-12-05 13:01:36.870483
+
+由 ``uv run alembic revision --autogenerate -m "wave2 modules"``（临时 SQLite
+库升到 004）生成后人工审阅：把 revision id 从随机哈希改成
+``005_wave2_modules``（与 001–004 的命名一致），并修正了几类可移植性问题，
+见下面「人工修正」。
+
+本 revision 的内容（**只有本轮新增结构**，无既有表的 drop/create）
+----------------------------------------------------------------
+* ``assessment`` 模块三张表：``assessments`` / ``assessment_items`` /
+  ``capability_results``（capability 只存在于 ``capability_results``，
+  能力评估的等级与置信区间都在这里）；
+* ``projects`` 模块两张表：``projects`` / ``project_milestones``；
+* ``memory`` 模块 ``user_memory_facts``；
+* ``experiments`` 模块：``strategy_experiments`` 从 001 的 V3 **占位表**
+  扩展成正式表（补 ``started_at`` / ``stopped_at`` / ``updated_at`` /
+  ``schema_version``，``space_id`` 转 NOT NULL，``status`` 收到 VARCHAR(16)），
+  并新增 ``experiment_assignments``；
+* ``questions`` 模块 ``question_variants``，以及 UQFP
+  ``question_profiles_uqfp`` 的四个新列 ``knowledge_links`` /
+  ``prereq_codes`` / ``difficulty_source`` / ``validated_by``（3.3 结构层）；
+* ``ingestion`` 模块 ``retrieval_metrics``；
+* ``planning`` 模块 ``accountability_events``、``goals.usage``（6.3 空间用途轴）、
+  ``capacity_ledger.payload``（6.6 负荷保护审计位）；
+* ``knowledge`` 模块 ``knowledge_chunk_links``。
+
+关于 ``strategy_experiments`` 的「同名占位表」：``app/modules/experiments``
+先 ``_declare_placeholder_first()`` 导入 ``platform.models``，再用
+``extend_existing=True`` 在**同一张** Table 上覆盖列定义，所以
+``Base.metadata`` 里只有一张 ``strategy_experiments``，autogenerate 也只看到
+「列差异」而不是「重复建表」。本文件据此只做 ``ALTER``，绝不
+``create_table`` 或 ``drop_table`` 这张表——那是 001 的职责。
+
+人工修正（相对 autogenerate 输出）
+----------------------------------
+1. 布尔默认值：autogenerate 在 SQLite 上把 ``false()`` 渲染成
+   ``sa.text('0')``，该 DDL 在 PostgreSQL 上非法（boolean 列不能取 integer
+   默认值）。按 001/004 的约定改回 ``sa.false()``：PG 出 ``false``、
+   SQLite 出 ``0``（``retrieval_metrics.cached``）。
+2. 新增的**非空**列补 ``server_default``：``capacity_ledger.payload`` 与
+   ``question_profiles_uqfp.knowledge_links`` / ``prereq_codes``。SQLite 的
+   ``ALTER TABLE ADD COLUMN`` 对 ``NOT NULL`` 列强制要求默认值（空表也一样，
+   否则整条 revision 在 SQLite 上直接失败）；PostgreSQL 上已有行的库靠它
+   回填，避免 ``ADD COLUMN NOT NULL`` 因存量行报错。默认值与模型侧 python
+   ``default`` 一致（``{}`` / ``[]``）。
+3. ``JSONB`` 用与 001/004 相同的「jsonb on PG / JSON on SQLite」表达式：
+   autogenerate 写出的 ``postgresql.JSONB(astext_type=Text())`` 引用了未导入
+   的 ``Text``，直接执行会 ``NameError``。
+4. ``strategy_experiments`` 的两条 ``alter_column``（``space_id`` 转
+   NOT NULL、``status`` VARCHAR(32)→VARCHAR(16)）在 SQLite 上**没有**
+   ``ALTER COLUMN`` 语法，裸调用会让迁移在 SQLite（测试/本地 dev）直接失败。
+   改用 ``op.batch_alter_table(..., recreate="auto")``：SQLite 走「建临时表 →
+   拷贝 → 改名」的 batch 重建，PostgreSQL 仍是一条普通 ``ALTER TABLE``。
+   这也是本 revision 把 ``strategy_experiments`` 的改动**排在新表之前**的
+   原因：``experiment_assignments`` 有外键指向它，先建子表再重建父表会在
+   SQLite 上撞 ``FOREIGN KEY constraint failed``。
+5. **audit 补漏**：001 的 V3 占位表 ``status`` / ``config`` 没有
+   ``server_default``，而正式模型声明了 ``text("'draft'")`` /
+   ``text("'{}'")``。``env.py`` 没开 ``compare_server_default``，所以
+   autogenerate 与 ``alembic check`` 都看不见这条差异；手工把两条
+   ``SET DEFAULT`` 并进同一个 batch（否则迁移后的库与 ``Base.metadata``
+   仍不一致，裸 SQL 插入会 NOT NULL 失败）。downgrade 用
+   ``server_default=None`` 还原 001 的形状。
+
+降级对称：按 upgrade 的逆序——先删 6 个新列，再按「子表先于父表」删 11 张
+新表（索引随表一起消失），再删 ``strategy_experiments`` 的两个索引，最后
+batch 回滚列（丢 4 个新列、``space_id`` 转回可空、``status`` 回到
+VARCHAR(32)）。既有表（``capacity_ledger`` / ``goals`` / ``questions`` /
+``question_profiles_uqfp`` / ``strategy_experiments`` 本体）一律不 drop。
+
+注意：``space_id`` 转 NOT NULL 在**有存量 NULL 行**的库上会失败（SQLite 的
+batch 拷贝与 PostgreSQL 的 ``SET NOT NULL`` 都会拒绝）。这是模型契约本身
+要求，不是迁移缺陷；升级前请先
+``UPDATE strategy_experiments SET space_id = ... WHERE space_id IS NULL``，
+或删掉 V3 占位期的空行。临时 SQLite 库 / 新库没有这个问题。
+
+SQLite（测试 / 本地 dev）：所有语句都是可移植 DDL，可以直接升级与回退；
+``create_all`` 路径（测试）不经过本文件。
+"""
+
+from typing import Sequence, Union
+
+from alembic import op
+import sqlalchemy as sa
+from sqlalchemy.dialects import postgresql
+
+# Dialect-neutral JSON: jsonb on PostgreSQL, JSON on SQLite. The business models
+# use the identical expression from ``app.kernel.db.types``.
+JSONB = sa.JSON().with_variant(postgresql.JSONB(), "postgresql")
+
+# revision identifiers, used by Alembic.
+revision: str = "005_wave2_modules"
+down_revision: Union[str, None] = "004_diagnosis_and_scheduling"
+branch_labels: Union[str, Sequence[str], None] = None
+depends_on: Union[str, Sequence[str], None] = None
+
+#: Tables this revision creates, in creation order (downgrade reverses).
+NEW_TABLES: tuple[str, ...] = (
+    "accountability_events",
+    "assessment_items",
+    "assessments",
+    "capability_results",
+    "projects",
+    "retrieval_metrics",
+    "user_memory_facts",
+    "experiment_assignments",
+    "knowledge_chunk_links",
+    "project_milestones",
+    "question_variants",
+)
+
+
+def _create_tables() -> None:
+    """Create the eleven wave-2 tables (autogenerated, verbatim apart from JSON)."""
+
+    op.create_table(
+        "accountability_events",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("user_id", sa.Uuid(), nullable=False),
+        sa.Column("kind", sa.String(length=24), nullable=False),
+        sa.Column("payload", JSONB, nullable=False),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column("space_id", sa.Uuid(), nullable=False),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_accountability_events")),
+    )
+    op.create_index(
+        op.f("ix_accountability_events_space_id"),
+        "accountability_events",
+        ["space_id"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_accountability_events_space_user_created",
+        "accountability_events",
+        ["space_id", "user_id", "created_at"],
+        unique=False,
+    )
+    op.create_index(
+        op.f("ix_accountability_events_user_id"),
+        "accountability_events",
+        ["user_id"],
+        unique=False,
+    )
+    op.create_table(
+        "assessment_items",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("assessment_id", sa.Uuid(), nullable=False),
+        sa.Column("question_id", sa.Uuid(), nullable=False),
+        sa.Column("order", sa.Integer(), nullable=False),
+        sa.Column("score", sa.Float(), server_default="1.0", nullable=False),
+        sa.Column("is_correct", sa.Boolean(), nullable=True),
+        sa.Column("answer", JSONB, nullable=True),
+        sa.Column("duration_ms", sa.Integer(), nullable=True),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column(
+            "updated_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_assessment_items")),
+        sa.UniqueConstraint(
+            "assessment_id", "order", name="uq_assessment_items_assessment_order"
+        ),
+    )
+    op.create_index(
+        "ix_assessment_items_assessment",
+        "assessment_items",
+        ["assessment_id"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_assessment_items_question",
+        "assessment_items",
+        ["question_id"],
+        unique=False,
+    )
+    op.create_table(
+        "assessments",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("space_id", sa.Uuid(), nullable=False),
+        sa.Column("user_id", sa.Uuid(), nullable=False),
+        sa.Column("kind", sa.String(length=16), nullable=False),
+        sa.Column("title", sa.String(length=200), nullable=False),
+        sa.Column("stage_tag", sa.String(length=32), nullable=False),
+        sa.Column("subject", sa.String(length=64), server_default="general", nullable=False),
+        sa.Column("status", sa.String(length=16), server_default="draft", nullable=False),
+        sa.Column("config", JSONB, nullable=False),
+        sa.Column("score", sa.Float(), nullable=True),
+        sa.Column("report", JSONB, nullable=True),
+        sa.Column("started_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("submitted_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("graded_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column(
+            "updated_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column("schema_version", sa.Integer(), server_default=sa.text("1"), nullable=False),
+        sa.CheckConstraint(
+            "kind IN ('capability', 'mock_exam')", name=op.f("ck_assessments_kind")
+        ),
+        sa.CheckConstraint(
+            "status IN ('draft', 'active', 'submitted', 'graded')",
+            name=op.f("ck_assessments_status"),
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_assessments")),
+    )
+    op.create_index(
+        op.f("ix_assessments_space_id"), "assessments", ["space_id"], unique=False
+    )
+    op.create_index(
+        "ix_assessments_space_user_created",
+        "assessments",
+        ["space_id", "user_id", "created_at"],
+        unique=False,
+    )
+    op.create_index(
+        op.f("ix_assessments_user_id"), "assessments", ["user_id"], unique=False
+    )
+    op.create_index(
+        "ix_assessments_user_kind_status",
+        "assessments",
+        ["user_id", "kind", "status"],
+        unique=False,
+    )
+    op.create_table(
+        "capability_results",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("user_id", sa.Uuid(), nullable=False),
+        sa.Column("capability_id", sa.Uuid(), nullable=False),
+        sa.Column("score", sa.Float(), nullable=False),
+        sa.Column("level", sa.String(length=16), nullable=False),
+        sa.Column("uncertainty", sa.Float(), nullable=False),
+        sa.Column("source_assessment_id", sa.Uuid(), nullable=False),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.CheckConstraint(
+            "level IN ('unmastered', 'preliminary', 'basic', 'proficient')",
+            name=op.f("ck_capability_results_level"),
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_capability_results")),
+    )
+    op.create_index(
+        "ix_capability_results_source",
+        "capability_results",
+        ["source_assessment_id"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_capability_results_user_capability_created",
+        "capability_results",
+        ["user_id", "capability_id", "created_at"],
+        unique=False,
+    )
+    op.create_table(
+        "projects",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("space_id", sa.Uuid(), nullable=False),
+        sa.Column("user_id", sa.Uuid(), nullable=False),
+        sa.Column("title", sa.String(length=200), nullable=False),
+        sa.Column("description", sa.Text(), nullable=True),
+        sa.Column(
+            "status", sa.String(length=16), server_default=sa.text("'active'"), nullable=False
+        ),
+        sa.Column(
+            "project_type",
+            sa.String(length=48),
+            server_default=sa.text("'other'"),
+            nullable=False,
+        ),
+        sa.Column("github_url", sa.String(length=500), nullable=True),
+        sa.Column("started_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("completed_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("metadata", JSONB, server_default=sa.text("'{}'"), nullable=False),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column(
+            "updated_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column("schema_version", sa.Integer(), server_default=sa.text("1"), nullable=False),
+        sa.CheckConstraint(
+            "status IN ('active', 'completed', 'archived')",
+            name=op.f("ck_projects_status"),
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_projects")),
+    )
+    op.create_index(
+        "ix_projects_space_created", "projects", ["space_id", "created_at"], unique=False
+    )
+    op.create_index(op.f("ix_projects_space_id"), "projects", ["space_id"], unique=False)
+    op.create_index(
+        "ix_projects_space_status", "projects", ["space_id", "status"], unique=False
+    )
+    op.create_index(
+        "ix_projects_space_user", "projects", ["space_id", "user_id"], unique=False
+    )
+    op.create_index(op.f("ix_projects_user_id"), "projects", ["user_id"], unique=False)
+    op.create_table(
+        "retrieval_metrics",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("query_hash", sa.String(length=64), nullable=False),
+        sa.Column("route", sa.String(length=32), nullable=False),
+        sa.Column("latency_ms", sa.Float(), nullable=False),
+        sa.Column("result_count", sa.Integer(), nullable=False),
+        sa.Column("cached", sa.Boolean(), server_default=sa.false(), nullable=False),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column("space_id", sa.Uuid(), nullable=False),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_retrieval_metrics")),
+    )
+    op.create_index(
+        op.f("ix_retrieval_metrics_created_at"),
+        "retrieval_metrics",
+        ["created_at"],
+        unique=False,
+    )
+    op.create_index(
+        op.f("ix_retrieval_metrics_space_id"),
+        "retrieval_metrics",
+        ["space_id"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_retrieval_metrics_space_route_created",
+        "retrieval_metrics",
+        ["space_id", "route", "created_at"],
+        unique=False,
+    )
+    op.create_table(
+        "user_memory_facts",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("user_id", sa.Uuid(), nullable=False),
+        sa.Column("space_id", sa.Uuid(), nullable=True),
+        sa.Column("fact_type", sa.String(length=48), nullable=False),
+        sa.Column("content", sa.Text(), nullable=False),
+        sa.Column("source_event_ids", JSONB, nullable=False),
+        sa.Column(
+            "confidence", sa.Float(), server_default=sa.text("(0.5)"), nullable=False
+        ),
+        sa.Column(
+            "status", sa.String(length=16), server_default=sa.text("'active'"), nullable=False
+        ),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column(
+            "updated_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column("schema_version", sa.Integer(), server_default=sa.text("1"), nullable=False),
+        sa.CheckConstraint(
+            "status IN ('active', 'archived')", name=op.f("ck_user_memory_facts_status")
+        ),
+        sa.CheckConstraint(
+            "confidence >= 0.0 AND confidence <= 1.0",
+            name=op.f("ck_user_memory_facts_confidence_range"),
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_user_memory_facts")),
+    )
+    op.create_index(
+        op.f("ix_user_memory_facts_space_id"),
+        "user_memory_facts",
+        ["space_id"],
+        unique=False,
+    )
+    op.create_index(
+        op.f("ix_user_memory_facts_user_id"),
+        "user_memory_facts",
+        ["user_id"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_user_memory_facts_user_status",
+        "user_memory_facts",
+        ["user_id", "status"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_user_memory_facts_user_type",
+        "user_memory_facts",
+        ["user_id", "fact_type"],
+        unique=False,
+    )
+    op.create_table(
+        "experiment_assignments",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("experiment_id", sa.Uuid(), nullable=False),
+        sa.Column("user_id", sa.Uuid(), nullable=False),
+        sa.Column("block_key", sa.String(length=64), nullable=False),
+        sa.Column("arm", sa.String(length=16), nullable=False),
+        sa.Column(
+            "assigned_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.CheckConstraint(
+            "arm IN ('capped_L1', 'adaptive_L0L3')",
+            name=op.f("ck_experiment_assignments_arm"),
+        ),
+        sa.ForeignKeyConstraint(
+            ["experiment_id"],
+            ["strategy_experiments.id"],
+            name=op.f("fk_experiment_assignments_experiment_id_strategy_experiments"),
+            ondelete="CASCADE",
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_experiment_assignments")),
+        sa.UniqueConstraint(
+            "experiment_id",
+            "user_id",
+            "block_key",
+            name="uq_experiment_assignments_experiment_user_block",
+        ),
+    )
+    op.create_index(
+        op.f("ix_experiment_assignments_experiment_id"),
+        "experiment_assignments",
+        ["experiment_id"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_experiment_assignments_user_block",
+        "experiment_assignments",
+        ["user_id", "block_key"],
+        unique=False,
+    )
+    op.create_index(
+        op.f("ix_experiment_assignments_user_id"),
+        "experiment_assignments",
+        ["user_id"],
+        unique=False,
+    )
+    op.create_table(
+        "knowledge_chunk_links",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("space_id", sa.Uuid(), nullable=False),
+        sa.Column("chunk_id", sa.Uuid(), nullable=False),
+        sa.Column("node_id", sa.Uuid(), nullable=False),
+        sa.Column(
+            "source", sa.String(length=64), server_default=sa.text("'manual'"), nullable=False
+        ),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column(
+            "updated_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.ForeignKeyConstraint(
+            ["node_id"],
+            ["knowledge_nodes.id"],
+            name=op.f("fk_knowledge_chunk_links_node_id_knowledge_nodes"),
+            ondelete="CASCADE",
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_knowledge_chunk_links")),
+        sa.UniqueConstraint(
+            "chunk_id", "node_id", name="uq_knowledge_chunk_links_pair"
+        ),
+    )
+    op.create_index(
+        "ix_knowledge_chunk_links_chunk", "knowledge_chunk_links", ["chunk_id"], unique=False
+    )
+    op.create_index(
+        "ix_knowledge_chunk_links_space_node",
+        "knowledge_chunk_links",
+        ["space_id", "node_id"],
+        unique=False,
+    )
+    op.create_table(
+        "project_milestones",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("project_id", sa.Uuid(), nullable=False),
+        sa.Column("title", sa.String(length=200), nullable=False),
+        sa.Column("description", sa.Text(), nullable=True),
+        sa.Column(
+            "status", sa.String(length=16), server_default=sa.text("'pending'"), nullable=False
+        ),
+        sa.Column("target_date", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("completed_at", sa.DateTime(timezone=True), nullable=True),
+        sa.Column("evidence", JSONB, server_default=sa.text("'{}'"), nullable=False),
+        sa.Column("order", sa.Integer(), server_default=sa.text("0"), nullable=False),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column(
+            "updated_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.Column("schema_version", sa.Integer(), server_default=sa.text("1"), nullable=False),
+        sa.CheckConstraint(
+            "status IN ('pending', 'completed')",
+            name=op.f("ck_project_milestones_status"),
+        ),
+        sa.ForeignKeyConstraint(
+            ["project_id"],
+            ["projects.id"],
+            name=op.f("fk_project_milestones_project_id_projects"),
+            ondelete="CASCADE",
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_project_milestones")),
+        sa.UniqueConstraint(
+            "project_id", "order", name="uq_project_milestones_project_order"
+        ),
+    )
+    op.create_index(
+        op.f("ix_project_milestones_project_id"),
+        "project_milestones",
+        ["project_id"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_project_milestones_project_status",
+        "project_milestones",
+        ["project_id", "status"],
+        unique=False,
+    )
+    op.create_table(
+        "question_variants",
+        sa.Column("id", sa.Uuid(), nullable=False),
+        sa.Column("source_question_id", sa.Uuid(), nullable=False),
+        sa.Column("variant_question_id", sa.Uuid(), nullable=False),
+        sa.Column("variant_type", sa.String(length=16), nullable=False),
+        sa.Column("created_by", sa.Uuid(), nullable=True),
+        sa.Column(
+            "created_at",
+            sa.DateTime(timezone=True),
+            server_default=sa.text("(CURRENT_TIMESTAMP)"),
+            nullable=False,
+        ),
+        sa.CheckConstraint(
+            "variant_type IN ('same_concept', 'new_numbers', 'transfer')",
+            name=op.f("ck_question_variants_variant_type_values"),
+        ),
+        sa.ForeignKeyConstraint(
+            ["source_question_id"],
+            ["questions.id"],
+            name=op.f("fk_question_variants_source_question_id_questions"),
+            ondelete="CASCADE",
+        ),
+        sa.ForeignKeyConstraint(
+            ["variant_question_id"],
+            ["questions.id"],
+            name=op.f("fk_question_variants_variant_question_id_questions"),
+            ondelete="CASCADE",
+        ),
+        sa.PrimaryKeyConstraint("id", name=op.f("pk_question_variants")),
+        sa.UniqueConstraint(
+            "source_question_id",
+            "variant_question_id",
+            name="uq_question_variants_source_variant",
+        ),
+    )
+    op.create_index(
+        "ix_question_variants_source_created",
+        "question_variants",
+        ["source_question_id", "created_at"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_question_variants_variant",
+        "question_variants",
+        ["variant_question_id"],
+        unique=False,
+    )
+
+
+def _drop_tables() -> None:
+    """Drop the eleven wave-2 tables, children before parents."""
+
+    for table in reversed(NEW_TABLES):
+        op.drop_table(table)
+
+
+def upgrade() -> None:
+    # ``strategy_experiments``: placeholder (001) -> 正式表. Runs before the new
+    # tables because ``experiment_assignments`` references it and SQLite's batch
+    # rebuild would trip over a populated child table.
+    with op.batch_alter_table("strategy_experiments") as batch_op:
+        batch_op.add_column(sa.Column("started_at", sa.DateTime(timezone=True), nullable=True))
+        batch_op.add_column(sa.Column("stopped_at", sa.DateTime(timezone=True), nullable=True))
+        batch_op.add_column(
+            sa.Column(
+                "updated_at",
+                sa.DateTime(timezone=True),
+                server_default=sa.text("(CURRENT_TIMESTAMP)"),
+                nullable=False,
+            )
+        )
+        batch_op.add_column(
+            sa.Column(
+                "schema_version", sa.Integer(), server_default=sa.text("1"), nullable=False
+            )
+        )
+        batch_op.alter_column(
+            "space_id",
+            existing_type=sa.CHAR(length=32),
+            nullable=False,
+        )
+        batch_op.alter_column(
+            "status",
+            existing_type=sa.VARCHAR(length=32),
+            type_=sa.String(length=16),
+            existing_nullable=False,
+            # 001 的占位表没有 server_default，正式表声明了 text("'draft'")；
+            # 补上才能让迁移后的库与 Base.metadata 完全一致
+            # （env.py 未开 compare_server_default，autogenerate 看不到这一项）。
+            server_default=sa.text("'draft'"),
+        )
+        batch_op.alter_column(
+            "config",
+            existing_type=JSONB,
+            existing_nullable=False,
+            server_default=sa.text("'{}'"),
+        )
+    op.create_index(
+        op.f("ix_strategy_experiments_space_id"),
+        "strategy_experiments",
+        ["space_id"],
+        unique=False,
+    )
+    op.create_index(
+        "ix_strategy_experiments_space_status",
+        "strategy_experiments",
+        ["space_id", "status"],
+        unique=False,
+    )
+
+    _create_tables()
+
+    op.add_column(
+        "capacity_ledger",
+        sa.Column("payload", JSONB, server_default=sa.text("'{}'"), nullable=False),
+    )
+    op.add_column(
+        "goals",
+        sa.Column("usage", sa.String(length=16), server_default="study", nullable=False),
+    )
+    op.add_column(
+        "question_profiles_uqfp",
+        sa.Column("knowledge_links", JSONB, server_default=sa.text("'[]'"), nullable=False),
+    )
+    op.add_column(
+        "question_profiles_uqfp",
+        sa.Column("prereq_codes", JSONB, server_default=sa.text("'[]'"), nullable=False),
+    )
+    op.add_column(
+        "question_profiles_uqfp",
+        sa.Column("difficulty_source", sa.String(length=32), nullable=True),
+    )
+    op.add_column(
+        "question_profiles_uqfp",
+        sa.Column("validated_by", sa.String(length=64), nullable=True),
+    )
+
+
+def downgrade() -> None:
+    op.drop_column("question_profiles_uqfp", "validated_by")
+    op.drop_column("question_profiles_uqfp", "difficulty_source")
+    op.drop_column("question_profiles_uqfp", "prereq_codes")
+    op.drop_column("question_profiles_uqfp", "knowledge_links")
+    op.drop_column("goals", "usage")
+    op.drop_column("capacity_ledger", "payload")
+
+    _drop_tables()
+
+    op.drop_index("ix_strategy_experiments_space_status", table_name="strategy_experiments")
+    op.drop_index(
+        op.f("ix_strategy_experiments_space_id"), table_name="strategy_experiments"
+    )
+    with op.batch_alter_table("strategy_experiments") as batch_op:
+        batch_op.alter_column(
+            "status",
+            existing_type=sa.String(length=16),
+            type_=sa.VARCHAR(length=32),
+            existing_nullable=False,
+            # 回到 001 占位表的样子：无 server_default。
+            server_default=None,
+        )
+        batch_op.alter_column(
+            "config",
+            existing_type=JSONB,
+            existing_nullable=False,
+            server_default=None,
+        )
+        batch_op.alter_column(
+            "space_id",
+            existing_type=sa.CHAR(length=32),
+            nullable=True,
+        )
+        batch_op.drop_column("schema_version")
+        batch_op.drop_column("updated_at")
+        batch_op.drop_column("stopped_at")
+        batch_op.drop_column("started_at")
+
+
+__all__ = [
+    "NEW_TABLES",
+    "down_revision",
+    "downgrade",
+    "revision",
+    "upgrade",
+]

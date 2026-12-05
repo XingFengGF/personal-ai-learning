@@ -1,0 +1,215 @@
+/* diagnosis 模块：诊断入口、逐题面板、进度、三档结论。 */
+
+.dx-points {
+  margin: 0 0 14px;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.dx-points code {
+  background: var(--surface-2);
+  border-radius: 4px;
+  padding: 1px 5px;
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+}
+
+.dx-code {
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 4px;
+  padding: 0 5px;
+  margin-left: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+}
+
+/* ------------------------------------------------------ 入口：上次会话 */
+
+.dx-last {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.dx-last__main {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 320px;
+}
+
+.dx-last__main .mastery-bar {
+  max-width: 420px;
+}
+
+.dx-last__main p {
+  font-size: 0.8rem;
+}
+
+.dx-open {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dx-open .field {
+  flex: 1 1 320px;
+}
+
+/* ------------------------------------------------------ 会话：进度 */
+
+.dx-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-xs);
+}
+
+.dx-progress__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.86rem;
+  color: var(--text-soft);
+}
+
+.dx-progress__head strong {
+  color: var(--text);
+}
+
+/* ------------------------------------------------------ 会话：题目 */
+
+.dx-question {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dx-question__stem {
+  font-size: 1.06rem;
+  line-height: 1.75;
+  font-weight: 600;
+  white-space: pre-wrap;
+  word-break: break-word;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.dx-question__hint {
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.dx-kp-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ------------------------------------------------------ 会话：结论 */
+
+.dx-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  margin-bottom: 14px;
+}
+
+.dx-summary__item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 0.88rem;
+  color: var(--text-soft);
+}
+
+.dx-summary__item--wide {
+  grid-column: 1 / -1;
+}
+
+.dx-summary__label {
+  color: var(--muted);
+  font-size: 0.74rem;
+}
+
+.dx-summary .badge {
+  align-self: flex-start;
+}
+
+.dx-actions {
+  margin-top: 4px;
+}
+
+.dx-verdict-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dx-verdict {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.dx-verdict__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.dx-verdict__name {
+  font-weight: 600;
+  font-size: 0.94rem;
+}
+
+.dx-verdict__hint {
+  font-size: 0.84rem;
+}
+
+.dx-verdict__meta {
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+
+@media (max-width: 720px) {
+  .dx-question__stem {
+    padding: 13px 14px;
+  }
+
+  .dx-last {
+    align-items: flex-start;
+  }
+}

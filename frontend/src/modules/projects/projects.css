@@ -1,0 +1,417 @@
+/* ============================================================================
+   projects 模块（项目实践）：列表 / 详情 / 里程碑 / 概览 / 证据。
+   只写本模块的业务样式，卡片、按钮、表单、徽标、三态组件全部复用 index.css。
+   类名统一以 pj- 前缀，避免与其他模块冲突。
+   ========================================================================== */
+
+/* ------------------------------------------------------------------ 统计条 */
+
+.pj-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+
+.pj-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 76px;
+}
+
+.pj-stat__value {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.pj-stat__label {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* ------------------------------------------------------------------ 表单栅格 */
+
+.pj-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(208px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.pj-form__wide {
+  grid-column: 1 / -1;
+}
+
+.pj-form__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.pj-form__hint {
+  font-size: 0.8rem;
+}
+
+.pj-textarea {
+  min-height: 84px;
+}
+
+.pj-filter {
+  width: auto;
+  min-width: 128px;
+}
+
+.pj-gap-top {
+  margin-top: 12px;
+}
+
+/* ------------------------------------------------------------------ 项目列表 */
+
+.pj-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.pj-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+
+.pj-item:first-child {
+  border-top: 0;
+  padding-top: 4px;
+}
+
+.pj-item__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pj-item__main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pj-item__title {
+  font-weight: 650;
+  font-size: 1rem;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.pj-item__title:hover {
+  color: var(--accent);
+}
+
+.pj-item__desc {
+  color: var(--text-soft);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  word-break: break-word;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.pj-item__meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.pj-item__repo {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  color: var(--accent);
+}
+
+/* ------------------------------------------------------------------ 进度条 */
+
+.pj-progress {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pj-progress__track {
+  flex: 1 1 180px;
+  min-width: 120px;
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+
+.pj-progress__fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #6366f1, #0ea5e9);
+  transition: width 0.3s ease;
+}
+
+.pj-progress__meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------ 详情信息 */
+
+.pj-detail__desc {
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.pj-detail__repo {
+  margin-top: 8px;
+  font-size: 0.84rem;
+  font-family: var(--font-mono);
+  word-break: break-all;
+}
+
+.pj-readonly {
+  margin-top: 12px;
+}
+
+.pj-actions {
+  margin-top: 14px;
+}
+
+/* 事实清单：dt/dd 一行一个键值，窄屏自动换行。 */
+.pj-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin: 12px 0 0;
+  font-size: 0.84rem;
+}
+
+.pj-facts > div {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.pj-facts dt {
+  color: var(--muted);
+}
+
+.pj-facts dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------------ 概览卡 */
+
+.pj-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pj-summary__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pj-summary__value {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  margin-right: 10px;
+}
+
+.pj-summary__caption {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.pj-summary__bar {
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.pj-summary__next {
+  margin-top: 2px;
+  font-size: 0.88rem;
+}
+
+/* ------------------------------------------------------------------ 里程碑 */
+
+.pj-milestones {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.pj-ms {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+
+.pj-ms:first-child {
+  border-top: 0;
+  padding-top: 4px;
+}
+
+.pj-ms__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pj-ms__order {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pj-ms__title {
+  font-weight: 600;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.pj-ms__date {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.pj-ms--done .pj-ms__title {
+  color: var(--text-soft);
+}
+
+.pj-ms__desc {
+  color: var(--text-soft);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.pj-ms__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* E6 证据块 */
+.pj-ms__evidence {
+  padding: 10px 12px;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pj-ms__evidence-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.pj-ms__evidence-note {
+  font-size: 0.87rem;
+  color: var(--text-soft);
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.pj-ms__evidence-meta {
+  font-size: 0.78rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.pj-ms__evidence-steps {
+  font-size: 0.78rem;
+  color: var(--muted);
+  word-break: break-all;
+}
+
+/* 行内表单（完成 / 编辑里程碑） */
+.pj-inline {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+/* ------------------------------------------------------------------ 危险区 */
+
+.pj-danger {
+  border-color: #f3d2d5;
+  background: var(--danger-soft);
+}
+
+.pj-danger .card__title {
+  color: var(--danger);
+}
+
+/* -------------------------------------------------------------------- 窄屏 */
+
+@media (max-width: 720px) {
+  .pj-stats {
+    gap: 10px 20px;
+  }
+
+  .pj-item__head {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pj-item__head > .btn {
+    align-self: flex-start;
+  }
+
+  .pj-ms__date {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .pj-summary__value {
+    font-size: 1.6rem;
+  }
+}

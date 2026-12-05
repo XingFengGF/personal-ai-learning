@@ -1,0 +1,523 @@
+/* ============================================================================
+   planning 模块（目标与计划）：概览 / 目标 / 计划 / 任务 / 弹窗。
+   只写本模块的业务样式，基础卡片、按钮、表单、徽标全部复用 index.css。
+   ========================================================================== */
+
+.pl-guide {
+  padding: 6px;
+}
+
+/* ------------------------------------------------------------------ 表单栅格 */
+
+.pl-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(208px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.pl-form__wide {
+  grid-column: 1 / -1;
+}
+
+.pl-form__actions {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pl-textarea {
+  min-height: 88px;
+}
+
+/* 概览页内联新建任务：与下面的任务列表用一条分隔线隔开。 */
+.pl-quick-task {
+  padding: 12px 0 14px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.pl-quick-task__hint {
+  align-self: center;
+  font-size: 12px;
+}
+
+.pl-filter {
+  width: auto;
+  min-width: 132px;
+}
+
+/* ------------------------------------------------------------------ 任务行 */
+
+.pl-task-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.pl-task-list--flush {
+  margin-top: 2px;
+}
+
+.pl-task {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+
+.pl-task:first-child {
+  border-top: 0;
+  padding-top: 4px;
+}
+
+.pl-task__main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pl-task__title {
+  font-weight: 600;
+  color: var(--text);
+  word-break: break-word;
+}
+
+.pl-task__meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.pl-task__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex: 0 0 auto;
+}
+
+.pl-reason {
+  width: auto;
+  min-width: 132px;
+  min-height: 32px;
+  padding: 4px 8px;
+  font-size: 0.82rem;
+}
+
+/* ------------------------------------------------------------------ 容量卡 */
+
+.pl-capacity {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pl-capacity__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pl-capacity__big {
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.pl-capacity__sep {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.pl-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--surface-3);
+  overflow: hidden;
+}
+
+.pl-bar__fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #6366f1, #0ea5e9);
+  transition: width 0.3s ease;
+}
+
+.pl-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  margin: 0;
+  font-size: 0.84rem;
+}
+
+.pl-facts > div {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.pl-facts dt {
+  color: var(--muted);
+}
+
+.pl-facts dd {
+  margin: 0;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.pl-capacity__note {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  line-height: 1.6;
+}
+
+/* ------------------------------------------------------------ 考试倒计时 */
+
+.pl-exams {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.pl-exam {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px dashed var(--border);
+}
+
+.pl-exam:first-child {
+  border-top: 0;
+  padding-top: 2px;
+}
+
+.pl-exam__main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pl-exam__title {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.pl-exam__meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.pl-exam-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr) auto;
+  gap: 12px;
+  align-items: end;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.pl-exam-form .btn {
+  min-height: 40px;
+}
+
+.pl-exam-missing {
+  margin: 0;
+}
+
+/* ------------------------------------------------------------------ 目标 */
+
+.pl-goals {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.pl-goal {
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+}
+
+.pl-goal:first-child {
+  border-top: 0;
+  padding-top: 4px;
+}
+
+.pl-goal__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.pl-goal__main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pl-goal__title {
+  font-weight: 650;
+  font-size: 1rem;
+  word-break: break-word;
+}
+
+.pl-goal__desc {
+  color: var(--text-soft);
+  font-size: 0.88rem;
+  max-width: 72ch;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.pl-goal__meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.pl-goal__actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex: 0 0 auto;
+}
+
+.pl-goal__plans {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.pl-plan-lite {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.86rem;
+}
+
+.pl-plan-lite li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pl-plan-lite__title {
+  font-weight: 550;
+  color: var(--text-soft);
+}
+
+/* ------------------------------------------------------------------ 计划 */
+
+.pl-plans {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.pl-plan {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+}
+
+.pl-plan:first-child {
+  border-top: 0;
+  padding-top: 4px;
+}
+
+.pl-plan__main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.pl-plan__title {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.pl-plan__meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.pl-plan__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  flex: 0 0 auto;
+}
+
+.pl-link {
+  width: auto;
+  min-width: 152px;
+  max-width: 230px;
+  min-height: 32px;
+  padding: 4px 8px;
+  font-size: 0.82rem;
+}
+
+/* ------------------------------------------------------------------ 弹窗 */
+
+.pl-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 20, 35, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+.pl-modal__card {
+  width: min(520px, 100%);
+  max-height: min(86vh, 720px);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  animation: pl-modal-in 0.16s ease-out;
+}
+
+@keyframes pl-modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pl-modal__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pl-modal__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.pl-modal__title {
+  font-size: 1.1rem;
+}
+
+.pl-modal__subtitle {
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.pl-modal__close {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 0 4px;
+  cursor: pointer;
+}
+
+.pl-modal__close:hover {
+  color: var(--text);
+}
+
+.pl-modal__body {
+  min-width: 0;
+}
+
+.pl-modal__foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.pl-quick {
+  gap: 8px;
+}
+
+.pl-quick .btn.is-on {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+/* --------------------------------------------------------------- 响应式 */
+
+@media (max-width: 860px) {
+  .pl-task,
+  .pl-plan,
+  .pl-goal__head {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .pl-task__actions,
+  .pl-plan__actions,
+  .pl-goal__actions {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .pl-exam-form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .pl-exam {
+    flex-wrap: wrap;
+  }
+
+  .pl-modal {
+    padding: 0;
+    align-items: end;
+  }
+
+  .pl-modal__card {
+    width: 100%;
+    max-height: 88dvh;
+    border-radius: var(--radius) var(--radius) 0 0;
+  }
+}

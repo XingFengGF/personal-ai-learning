@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta
+      name="description"
+      content="个人 AI 学习与成长系统：今日任务、题库、作答证据与五级掌握状态。"
+    />
+    <title>个人 AI 学习与成长系统</title>
+
+    <!-- PWA：手写 manifest（不依赖 vite-plugin-pwa） -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="AI 学习" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>本应用需要启用 JavaScript。</noscript>
+    <!-- Service Worker 在 src/main.tsx 中注册（仅生产构建，避免干扰 HMR） -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

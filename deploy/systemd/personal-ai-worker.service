@@ -1,0 +1,36 @@
+[Unit]
+Description=Personal AI Learning System - ingestion parse worker
+Documentation=file:///opt/personal-ai-learning/docs/DEPLOY_PI.md
+# The worker is DB-driven (parse_tasks is the only source of truth) but it
+# still needs the database and Redis (kill-switch mirror / circuit state) to be
+# reachable, so start after the network is up.
+After=network-online.target postgresql.service redis-server.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=personal-ai
+Group=personal-ai
+WorkingDirectory=/opt/personal-ai-learning/backend
+EnvironmentFile=/opt/personal-ai-learning/.env
+# Project command: python -m app.modules.ingestion.worker --interval 30 --with-services
+# ``--with-services`` boots the full module registry so the platform PII scrubber,
+# LLM gateway and pending-confirmation queue are wired: without it cloud channels
+# cannot be gated and failed parse tasks never enter 待确认.
+# The venv path makes "python" unambiguous for systemd (no shell/PATH lookup).
+ExecStart=/opt/personal-ai-learning/backend/.venv/bin/python -m app.modules.ingestion.worker --interval 30 --with-services
+Restart=always
+RestartSec=5
+TimeoutStopSec=30
+KillSignal=SIGINT
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/personal-ai-learning
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=personal-ai-worker
+
+[Install]
+WantedBy=multi-user.target

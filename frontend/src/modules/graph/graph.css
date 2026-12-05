@@ -1,0 +1,558 @@
+/* graph 模块：筛选条、树、搜索结果、详情抽屉、边权重编辑器。 */
+
+/* ------------------------------------------------------------------ 筛选条 */
+
+.graph-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.graph-filters .field {
+  min-width: 170px;
+  flex: 0 1 220px;
+}
+
+.graph-filters__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  font-size: 0.86rem;
+  padding-bottom: 2px;
+}
+
+/* -------------------------------------------------------------------- 布局 */
+
+.graph-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+  gap: 16px;
+  align-items: start;
+}
+
+.graph-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 14px;
+  font-size: 0.76rem;
+  line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------- 树 */
+
+.graph-treecard {
+  min-height: 320px;
+}
+
+.graph-treecard__tools {
+  gap: 8px;
+  align-items: center;
+}
+
+.graph-treecard__notice {
+  margin: 0 0 12px;
+}
+
+.graph-tree,
+.graph-tree__children {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.graph-tree__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 4px 10px 4px 8px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.graph-tree__row:hover {
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+
+.graph-tree__row--selected {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+}
+
+.graph-tree__row--flash {
+  animation: graph-flash 1.3s ease-in-out 2;
+}
+
+@keyframes graph-flash {
+  0%,
+  100% {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+  }
+  50% {
+    background: var(--warn-soft);
+    border-color: var(--warn);
+  }
+}
+
+.graph-tree__toggle {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.graph-tree__toggle:not(:disabled):hover {
+  background: var(--surface-3);
+  color: var(--accent-strong);
+}
+
+.graph-tree__toggle:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+
+.graph-tree__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 2px 4px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.92rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.graph-tree__title:hover {
+  color: var(--accent-strong);
+}
+
+.graph-tree__name {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.graph-tree__code {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.graph-tree__desc {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* ------------------------------------------------------------------- 搜索 */
+
+.graph-searchcard {
+  position: sticky;
+  top: calc(var(--topbar-height) + 12px);
+}
+
+.graph-search {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.graph-search .input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.graph-search__meta {
+  margin: 0 0 12px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.graph-search__edit {
+  margin: 14px 0 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.graph-results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 46vh;
+  overflow-y: auto;
+}
+
+.graph-result {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+
+.graph-result:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.graph-result--active {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+}
+
+.graph-result__head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.graph-result__name {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.graph-result__desc {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.graph-result__meta {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* ------------------------------------------------------------------- 抽屉 */
+
+.graph-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(16, 24, 40, 0.34);
+  animation: graph-fade 0.14s ease-out;
+}
+
+@keyframes graph-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.graph-drawer {
+  width: min(520px, 100%);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  box-shadow: var(--shadow-md);
+  animation: graph-slide 0.18s ease-out;
+}
+
+@keyframes graph-slide {
+  from {
+    transform: translateX(24px);
+    opacity: 0.4;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.graph-drawer__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.graph-drawer__titleblock {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.graph-drawer__title {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.graph-drawer__badges {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.graph-drawer__code {
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.graph-drawer__body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 16px 18px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* ------------------------------------------------------------- 抽屉小节 */
+
+.graph-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.graph-section:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.graph-section--edit {
+  gap: 10px;
+}
+
+.graph-section__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.graph-section__title {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-soft);
+}
+
+.graph-section__hint {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.graph-section__hint code {
+  font-size: 0.74rem;
+}
+
+.graph-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px 14px;
+  margin: 0;
+}
+
+.graph-facts dt {
+  margin: 0 0 2px;
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.graph-facts dd {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.graph-description {
+  margin: 2px 0 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-size: 0.87rem;
+  line-height: 1.65;
+  color: var(--text-soft);
+  white-space: pre-wrap;
+}
+
+.graph-nodeid {
+  margin: 0;
+  font-size: 0.72rem;
+  overflow-wrap: anywhere;
+}
+
+.graph-related {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.graph-related__item {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.85rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.graph-related__item:hover {
+  border-color: var(--accent-border);
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+}
+
+.graph-related__name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.graph-prereq {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.graph-prereq li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.graph-prereq__rank {
+  flex: none;
+  width: 28px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--muted);
+  text-align: right;
+}
+
+/* --------------------------------------------------------------- 边权重 */
+
+.graph-weight {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+}
+
+.graph-weight__fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.graph-weight__edge {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.graph-weight__value {
+  flex: 0 0 110px;
+}
+
+.graph-weight__hint {
+  margin: 0;
+  font-size: 0.76rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.graph-weight__hint code {
+  font-size: 0.72rem;
+}
+
+/* --------------------------------------------------------------- 响应式 */
+
+@media (max-width: 980px) {
+  .graph-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .graph-searchcard {
+    position: static;
+  }
+
+  .graph-results {
+    max-height: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .graph-filters__meta {
+    margin-left: 0;
+  }
+
+  .graph-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .graph-drawer {
+    width: 100%;
+  }
+}

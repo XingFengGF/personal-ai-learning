@@ -1,0 +1,1 @@
+"""Reference module demonstrating the kernel contract."""

@@ -1,0 +1,206 @@
+/* report 模块样式：周期切换、概览数字与六分区卡片（通用组件样式在 index.css）。 */
+
+.report-periods {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-2);
+}
+
+.report-period {
+  border: 0;
+  border-radius: 999px;
+  padding: 5px 12px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.report-period:hover {
+  color: var(--text);
+}
+
+.report-period--active {
+  background: var(--surface);
+  color: var(--accent-strong);
+  box-shadow: var(--shadow-xs);
+}
+
+.report-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.report-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.report-stat__hint {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+
+.report-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.report-card__glyph {
+  margin-right: 6px;
+}
+
+.report-pending {
+  color: var(--muted);
+  font-size: 0.85rem;
+  padding: 8px 0;
+}
+
+.report-inline-warn {
+  margin: 0;
+  color: var(--warn);
+  font-size: 0.82rem;
+}
+
+/* 空数据显示 0：不渲染空白卡片，也不隐藏整块。 */
+.report-zero {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 18px 4px;
+}
+
+.report-zero__value {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--muted);
+}
+
+.report-zero__hint {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.report-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 4px;
+}
+
+.report-metric__value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.report-metric__label {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.report-entries {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.report-entry {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 7px 0;
+  border-bottom: 1px dashed var(--border);
+  font-size: 0.88rem;
+}
+
+.report-entry:last-child {
+  border-bottom: 0;
+}
+
+.report-entry dt {
+  color: var(--muted);
+  flex: none;
+}
+
+.report-entry dd {
+  margin: 0;
+  font-weight: 600;
+  text-align: right;
+  word-break: break-word;
+}
+
+.report-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.report-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  transition: border-color 0.15s ease;
+}
+
+.report-item:hover {
+  border-color: var(--accent-border);
+}
+
+.report-item__title {
+  font-weight: 600;
+  font-size: 0.9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.report-item__meta {
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.report-tip {
+  background: linear-gradient(120deg, #ffffff, #f7f8ff);
+}
+
+@media (max-width: 1024px) {
+  .report-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .report-stats {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .report-entry {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+
+  .report-entry dd {
+    text-align: left;
+  }
+}

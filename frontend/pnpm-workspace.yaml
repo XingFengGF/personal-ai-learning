@@ -1,0 +1,4 @@
+# pnpm 11 起，包级配置从 package.json 的 "pnpm" 字段迁到 pnpm-workspace.yaml。
+# 默认拒绝所有依赖的安装脚本；这里只放行 Vite 依赖的 esbuild。
+allowBuilds:
+  esbuild: true

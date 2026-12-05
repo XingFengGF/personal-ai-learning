@@ -1,0 +1,38 @@
+# =============================================================================
+# 离线依赖清单 —— FSRS 离线 PoC 专用（项目书 6.2.4 / 13.3 / 1831–1835）
+#
+# ！！禁止进生产镜像 ！！
+# 生产镜像的唯一安装入口是 `uv sync --frozen --no-dev`（见 backend/Dockerfile），
+# 它按 pyproject.toml + uv.lock 安装；本文件**不是** pyproject 的 dependency-group，
+# 也没有被 uv.lock 收录，所以 `uv sync` 永远不会读到它。
+# 只有在显式执行 `pip install -r requirements-offline.txt` 的离线 venv 里才有这些包。
+#
+# 安装（不要装进 backend/.venv，避免污染生产环境）：
+#   cd backend
+#   python -m venv .venv-offline
+#   .venv-offline/Scripts/python -m pip install -r requirements-offline.txt   # Windows
+#   .venv-offline/bin/python     -m pip install -r requirements-offline.txt   # Linux/macOS
+#
+# 为什么必须隔离：
+#   * fsrs-optimizer 依赖 torch（数 GB、CUDA 变体、CVE 面大），与 FastAPI 生产镜像
+#     的瘦身目标直接冲突；
+#   * 项目书 1.2 硬约束「torch 不得进生产镜像」，13.3 要求它只出现在离线批处理；
+#   * 生产只消费拟合结果 JSON（V2 建 fsrs_params 表后由导入脚本回填），不需要
+#     optimizer 本身。
+# =============================================================================
+
+# --- 调度/影子运行（MIT，无 torch）------------------------------------------
+# py-fsrs：Python 端 FSRS 调度封装，供离线回测与 V2 影子运行对比。
+# 注意：V1 生产调度器**不调用**它（生产是 planning 模块的固定间隔实现）。
+fsrs>=6.0,<7.0
+
+# --- 参数拟合（BSD-3-Clause，依赖 torch）------------------------------------
+fsrs-optimizer>=5.0,<6.0
+
+# torch：仅作 fsrs-optimizer 的运行期依赖显式声明；CPU 版即可。
+# 若用 CUDA 版请自行替换为对应 index-url 的 wheel。
+torch>=2.3,<3.0
+
+# --- 拟合器的间接依赖（显式钉住，避免离线环境解析失败）---------------------
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0

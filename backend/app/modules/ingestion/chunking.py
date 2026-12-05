@@ -1,0 +1,129 @@
+"""Deterministic chunking of normalized ``DocNode`` objects.
+
+Chunks are the retrieval unit and must keep page/bbox provenance so the 16.1
+"source traceability" acceptance item can be verified. Chunking is pure Python
+(no AI, no model): hybrid splitting (paragraph → window with overlap) happens on
+the already-normalized nodes.
+"""
+
+from __future__ import annotations
+
+import hashlib
+from dataclasses import dataclass
+from typing import Any
+
+from app.kernel.contracts.document import BBox, DocNode
+
+
+@dataclass(frozen=True, slots=True)
+class ChunkDraft:
+    content: str
+    content_hash: str
+    chunk_type: str
+    title: str | None
+    source_page: int | None
+    source_bbox: BBox | None
+
+
+def build_chunks(
+    nodes: list[DocNode],
+    *,
+    title: str | None,
+    max_chars: int,
+    overlap_chars: int,
+    latex_chunk_type: str,
+    latex_heavy: bool,
+) -> list[ChunkDraft]:
+    """Turn nodes into de-duplicated chunk drafts, preserving provenance."""
+
+    if max_chars <= 0:
+        max_chars = 800
+    overlap_chars = max(0, min(overlap_chars, max_chars // 2))
+    drafts: list[ChunkDraft] = []
+    seen: set[str] = set()
+    for node in nodes:
+        content = _normalize(node.content)
+        if not content:
+            continue
+        chunk_type = _chunk_type(
+            node.node_type,
+            content,
+            latex_heavy=latex_heavy,
+            latex_chunk_type=latex_chunk_type,
+        )
+        for piece in _split(content, max_chars, overlap_chars):
+            normalized_piece = piece.strip()
+            if not normalized_piece:
+                continue
+            digest = hashlib.sha256(normalized_piece.encode("utf-8")).hexdigest()
+            if digest in seen:
+                continue
+            seen.add(digest)
+            drafts.append(
+                ChunkDraft(
+                    content=normalized_piece,
+                    content_hash=digest,
+                    chunk_type=chunk_type,
+                    title=title,
+                    source_page=node.source_page if node.source_page is not None else node.page_no,
+                    source_bbox=node.source_bbox,
+                )
+            )
+    return drafts
+
+
+def _normalize(content: str) -> str:
+    return (content or "").replace("\r\n", "\n").replace("\r", "\n").strip()
+
+
+def _split(content: str, max_chars: int, overlap_chars: int) -> list[str]:
+    if len(content) <= max_chars:
+        return [content]
+    pieces: list[str] = []
+    start = 0
+    length = len(content)
+    while start < length:
+        end = min(start + max_chars, length)
+        if end < length:
+            # Prefer a paragraph/sentence boundary in the last 20% of the window.
+            window_start = start + int(max_chars * 0.8)
+            boundary = max(
+                content.rfind("\n\n", window_start, end),
+                content.rfind("。", window_start, end),
+                content.rfind(". ", window_start, end),
+            )
+            if boundary > start:
+                end = boundary + 1
+        pieces.append(content[start:end])
+        if end >= length:
+            break
+        start = max(0, end - overlap_chars)
+    return pieces
+
+
+def _chunk_type(
+    node_type: str,
+    content: str,
+    *,
+    latex_heavy: bool,
+    latex_chunk_type: str,
+) -> str:
+    normalized = (node_type or "text").strip().lower()
+    if normalized in {"latex", "latex_heavy", "formula", "equation"}:
+        return latex_chunk_type
+    if latex_heavy and normalized not in {"heading", "code"} and _looks_math(content):
+        return latex_chunk_type
+    return normalized[:32] or "text"
+
+
+def _looks_math(content: str) -> bool:
+    return any(marker in content for marker in ("$$", "\\frac", "\\sqrt", "\\begin{")) or (
+        content.count("$") >= 2
+    )
+
+
+def chunk_summary(drafts: list[ChunkDraft]) -> dict[str, Any]:
+    by_type: dict[str, int] = {}
+    for draft in drafts:
+        by_type[draft.chunk_type] = by_type.get(draft.chunk_type, 0) + 1
+    return {"count": len(drafts), "by_type": by_type}

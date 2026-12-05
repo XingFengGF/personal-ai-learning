@@ -1,0 +1,1 @@
+"""``tutor`` module: the only LLM exit plus the deterministic L0–L4 tutor."""
