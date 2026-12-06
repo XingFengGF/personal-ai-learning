@@ -32,7 +32,7 @@ import sys
 
 from app.kernel.config.settings import Settings
 from app.kernel.db.database import Database
-from app.modules.knowledge.importers.mapping import MappingError
+from app.modules.knowledge.importers.mapping import MappingError, load_preset
 from app.modules.knowledge.importers.taxonomy import (
     DEFAULT_CHUNK_SIZE,
     FORMATS,
@@ -75,6 +75,15 @@ def build_parser() -> argparse.ArgumentParser:
         help=(
             "字段映射 JSON，例如 "
             '{"node_id":"id","node_name":"name","parent_id":"parent"}'
+        ),
+    )
+    parser.add_argument(
+        "--preset",
+        default=None,
+        metavar="NAME",
+        help=(
+            "使用内置字段映射预设（见 importers/presets/，例如 cn_math_taxonomy）；"
+            "与 --mapping 同时给出时 --mapping 优先"
         ),
     )
     parser.add_argument(
@@ -186,6 +195,17 @@ def _print_report(report: ImportReport, *, as_json: bool) -> None:
         print("提示：--dry-run 只统计，数据库没有任何写入。")
 
 
+def _resolve_mapping(args: argparse.Namespace) -> Any:
+    """Explicit ``--mapping`` wins over a named ``--preset``."""
+
+    if getattr(args, "mapping", None):
+        return args.mapping
+    preset = getattr(args, "preset", None)
+    if preset:
+        return load_preset(preset)
+    return None
+
+
 async def _run(args: argparse.Namespace) -> ImportReport:
     settings = Settings()
     database_url = args.database_url or settings.database_url
@@ -196,7 +216,7 @@ async def _run(args: argparse.Namespace) -> ImportReport:
             database,
             args.path,
             fmt=args.format,
-            mapping=args.mapping,
+            mapping=_resolve_mapping(args),
             dry_run=args.dry_run,
             graph_version=args.graph_version,
             source_ref=args.source_ref,

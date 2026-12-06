@@ -84,3 +84,27 @@ CI 的绿灯覆盖不到这些（head 不校验、迁移只查 7 张表、compos
 3. **灌一批真实作答数据**——让记忆/诊断/选题闭环真正跑起来，否则一切效果指标都无意义。
 4. **pgvector 回填**（L1）与 **偏好记忆证据模型重设计**（M1）——补齐两个"差最后一公里"的能力。
 5. **统一文档口径**——把历史快照归档，以 QUICKSTART 为唯一入口。
+
+---
+
+## 八、2026-12-06 整改记录（本节覆盖上面过时的条目）
+
+| 原来 | 现在 | 证据 |
+|---|---|---|
+| L1 pgvector「没有任何代码回填 `embedding_vec`」 | **写入路径已实现**：`pipeline.embed_chunk` 在 PG 上双写 `embedding_vec`，带模型/维度校验与幂等；SQLite 仍走 JSONB 余弦 | `docs/integrations/local_parse.md` §5；`tests/modules/test_local_parse.py` |
+| L4「从零学线上停在生成大纲」 | 未变（本轮未碰 curriculum） | — |
+| §二 八库全部空转 | 未变；本轮**没有**假装接通任何 KT 库 | — |
+| 定价 `pricing: {}`（空，无法解释为什么未定价） | **显式未知**：每个别名写 `status:"unknown"`、`source:null`、`verified:false`；`pricing_configured()` 只在"有可用数字"时为真 | `defaults.json` / `platform/cost.py` |
+| §四 M3「没有真实作答数据」 | 未变，且**仍是第一优先**：本地解析能进内容，但题库/作答仍空 | — |
+| 二进制来源「一律 `binary_source_unsupported`」 | **默认可用**：`local_document` 先本地解析 PDF/DOCX；纯扫描件且无可用云通道时失败为 `needs_cloud_parse`；云通道**已配置但被禁用**也归到这一档，不再误报 `provider_disabled` | `adapters/parse/local_document.py`；`test_local_parse.py` 12 例 |
+| taxonomy 线上 10 行 `source_ref` 冒充上游 | 改为 `internal-seed@v0`；新增 `importers/presets/cn_math_taxonomy.json`（含来源/许可/核对日期，许可仍标 `unverified`） | `knowledge/seed.py`；`knowledge/importers/presets/` |
+
+**新增的已知限制（同样是真话）**：
+
+1. **本地 PDF 解析没有坐标**（`bbox_available=false`），也没有单元格级表格与公式 LaTeX；需要这些能力只能走云通道。
+2. **中文 PDF 未用真实教材回归**：测试用合成 ASCII PDF，真实扫描/双栏/公式样本会暴露更多 `needs_review`。
+3. **云升级不是默认可用**：升级目标必须 `enabled=true`，二进制外发还需 `pii_policy.allow_unscrubbed_binary=true`（默认 false，属于隐私闸门的有意设计）。
+4. **`embedding_vec` 从未在真实 PG 上执行过**：本机无 PG，`write_embedding_vec` 的 SQL 只有静态审查 + SQLite no-op 用例；`<=>` 读路径仍未被真实调用。
+5. **`pricing` 仍是未知**：结构对了，但没有任何一条经过官方页面核对的价格；线上调用依旧 `unpriced`。
+6. **图片型 DOCX / PDF 无正文**：已改为 `needs_cloud=true`（`no_text_layer`），不会以高置信入库；但没有 OCR，仍无法本地还原。
+

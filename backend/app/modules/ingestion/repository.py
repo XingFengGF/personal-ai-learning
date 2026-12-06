@@ -227,3 +227,64 @@ def add_pii_log(
             policy=policy[:32],
         )
     )
+
+
+# ---------------------------------------------------------------- embedding vec
+def _dialect_name(session: AsyncSession) -> str:
+    bind = session.get_bind() if hasattr(session, "get_bind") else None
+    dialect = getattr(getattr(bind, "dialect", None), "name", "")
+    return str(dialect or "")
+
+
+async def write_embedding_vec(
+    session: AsyncSession,
+    chunk_id: UUID,
+    vector: list[float],
+) -> bool:
+    """Mirror ``embedding`` into the PG-only ``embedding_vec`` column (003).
+
+    Returns ``False`` on SQLite (no such column, JSONB path is authoritative
+    there) and on any driver-level failure — the caller must treat a ``False``
+    on PostgreSQL as "vector search will not see this chunk", never as success.
+    """
+
+    if _dialect_name(session) != "postgresql":
+        return False
+    literal = "[" + ",".join(f"{float(value):.8f}" for value in vector) + "]"
+    from sqlalchemy import text as sql_text
+
+    try:
+        # A savepoint keeps a failed mirror (missing extension, dimension
+        # mismatch, permissions) from aborting the caller's transaction: the
+        # JSONB vector is still valid and must still be committed.
+        async with session.begin_nested():
+            await session.execute(
+                sql_text(
+                    "UPDATE knowledge_chunks "
+                    "SET embedding_vec = CAST(:vec AS halfvec) "
+                    "WHERE id = CAST(:chunk_id AS uuid)"
+                ),
+                {"vec": literal, "chunk_id": str(chunk_id)},
+            )
+    except Exception:  # noqa: BLE001 - missing extension/column must not crash embed
+        import logging
+
+        logging.getLogger(__name__).warning(
+            "写入 embedding_vec 失败（向量检索将不可用）: chunk=%s", chunk_id, exc_info=True
+        )
+        return False
+    return True
+
+
+async def set_embedding_error(
+    session: AsyncSession,
+    chunk_id: UUID,
+    message: str,
+) -> None:
+    """Persist the last embedding failure on the chunk (never plaintext input)."""
+
+    chunk = await session.get(KnowledgeChunk, chunk_id)
+    if chunk is None:
+        return
+    chunk.embedding_error = message[:512]
+    await session.flush()

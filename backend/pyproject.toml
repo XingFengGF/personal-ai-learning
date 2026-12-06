@@ -20,6 +20,11 @@ dependencies = [
     # Optional at runtime: app.adapters.redis_store degrades to InMemoryKV when
     # the package is missing or the server is unreachable (APP_REDIS_URL empty).
     "redis>=5,<7",
+    # 本地优先解析（2026-12-06）：PDF 文本层/页面/元数据，纯 Python，BSD-3-Clause。
+    # 刻意不用 PyMuPDF（AGPL）与任何本地 OCR/视觉模型（违反"本地不部署 AI"前提）。
+    "pypdf>=5.1,<6.0",
+    # DOCX 结构解析（标题层级/表格/公式/图片的相对顺序），纯 Python，MIT。
+    "python-docx>=1.1,<2.0",
 ]
 
 [dependency-groups]

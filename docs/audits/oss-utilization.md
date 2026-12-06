@@ -581,3 +581,22 @@ ECE / MCE       : 0.1861 / 0.1861（门槛 ≥+15% 且 ECE ≤0.05）
    它们属于"声明了但连占位都没有"，不在本表 18 行内。
 5. **口径说明**：本报告的"满血"只要求"生产路径真调用 + 有数据/产物"，
    不对**效果**做任何背书（例如 chat 只调用过 2 次、样本不足以谈质量）。
+
+---
+
+## 7. 2026-12-06 复核（本节覆盖上面部分结论）
+
+> 复核范围：本报告 D1–D14 / M1–M15 中**已被本轮改动影响**的部分。其余结论仍然成立。
+
+| 原结论 | 复核结果 | 证据 |
+|---|---|---|
+| D11 `httpx` 在 dev 依赖组，生产会 ImportError | **已修复**：`httpx` 在 `[project].dependencies` | `backend/pyproject.toml` |
+| §2.8 `asyncpg` 在生产 venv 缺席 | 清单里已声明（`asyncpg>=0.29,<1.0`）；是否装进生产镜像仍取决于构建命令 | `pyproject.toml` / `Dockerfile` |
+| M9 pgvector 写路径「0 命中」 | **已实现**：`pipeline.embed_chunk` 在 PG 上双写 `embedding_vec`，带模型/维度/时间/错误记录 | `ingestion/pipeline.py` / `repository.write_embedding_vec` / `007_embedding_provenance.py` |
+| M8 `pricing: {}` 无解释 | **已改为显式未知**（`status:"unknown"` + `source:null`），`pricing_configured()` 只在有可用数字时为真 | `defaults.json` / `platform/cost.py` |
+| M4 taxonomy 的 `source_ref` 冒充上游 | **已改为 `internal-seed@v0`**，并新增可版本管理的字段映射预设 | `knowledge/seed.py` / `importers/presets/cn_math_taxonomy.json` |
+| §2.8 云解析「默认零请求」 | **仍然成立**；但二进制来源不再必然失败：`local_document` 在本地解析 PDF/DOCX，质量不足才升级云 | `adapters/parse/local_document.py` / `docs/integrations/local_parse.md` |
+| §2.1–2.7 的 KT/FSRS/Redis/网关结论 | **未变**，本轮没有接通任何真实外部服务 | 同上 |
+
+> 结论仍然是那句：**代码存在 / 链路接通 / 生产执行是三件事**。本轮只把"本地解析"和
+> "向量写入"从「代码不存在」推进到「代码存在且本机可验证」，**没有**把它们说成"生产已跑"。

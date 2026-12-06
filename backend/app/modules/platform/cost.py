@@ -200,7 +200,19 @@ def lookup_price(
 
 
 def pricing_configured(pricing: Mapping[str, Any] | None) -> bool:
-    return isinstance(pricing, Mapping) and bool(pricing)
+    """True only when at least one entry carries a usable price.
+
+    A section that merely *declares* ``status: "unknown"`` is not "configured":
+    reporting it as priced would hide that every call is unbilled. Entries with
+    an explicit unknown marker still document *why* a model is unpriced.
+    """
+
+    if not isinstance(pricing, Mapping):
+        return False
+    for entry in pricing.values():
+        if isinstance(entry, Mapping) and price_from_entry(entry) is not None:
+            return True
+    return False
 
 
 # ---------------------------------------------------------------------------
