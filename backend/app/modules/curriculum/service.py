@@ -128,8 +128,17 @@ class CurriculumService:
             await session.execute(
                 delete(CurriculumOutline).where(CurriculumOutline.topic_id == topic_id)
             )
+            version = topic.graph_version
             await session.delete(topic)
             await session.commit()
+
+        # Materialised nodes are ordinary graph rows; drop them too or they
+        # outlive the topic and pollute later learning paths.
+        if version > 0:
+            try:
+                await self._writer().delete_by_source(ctx, f"curriculum:{topic_id}")
+            except Exception:  # noqa: BLE001 - the topic row is already gone
+                logger.exception("删除课程图谱节点失败 topic=%s", topic_id)
 
     # ---------------------------------------------------------------- generate
     async def generate_outline(
@@ -153,7 +162,12 @@ class CurriculumService:
                 message="模型产出的大纲不可用",
                 details={"reasons": exc.reasons, "raw_excerpt": raw[:RAW_EXCERPT]},
             ) from exc
-        except ValidationFailed:
+        except ValidationFailed as exc:
+            # ``_ask_model`` raises this when the model output stays unparseable
+            # after the retry. Record the failure before propagating, otherwise
+            # the topic stays ``draft`` and the job stays ``running`` forever.
+            await self._fail_topic(topic, str(exc))
+            await self._close_job(job_id, "failed", str(exc))
             raise
         except Exception as exc:  # noqa: BLE001 - degrade instead of 500
             logger.exception("大纲生成失败")

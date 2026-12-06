@@ -170,6 +170,15 @@ class KnowledgeGraphWriter(ABC):
 # Re-exported so other modules can use the deterministic DAG helpers without
 # importing this module's internals (``check_boundaries.py`` allows only this
 # file across module borders). They are pure functions over plain ids.
+    @abstractmethod
+    async def delete_by_source(self, ctx: RequestContext, source_ref: str) -> int:
+        """Delete every node whose ``source_ref`` matches, plus their edges.
+
+        Used to undo a bulk import when the owning record is removed (e.g. a
+        deleted curriculum topic). Returns the number of nodes deleted.
+        """
+
+
 from app.modules.knowledge.graph_algo import (  # noqa: E402
     CycleDetected,
     dependency_depth,

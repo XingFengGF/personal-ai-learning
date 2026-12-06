@@ -10,7 +10,7 @@ from __future__ import annotations
 from typing import Sequence
 from uuid import UUID, uuid4
 
-from sqlalchemy import select
+from sqlalchemy import delete, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.kernel.contracts.context import RequestContext
@@ -134,6 +134,41 @@ class SqlKnowledgeGraphWriter(KnowledgeGraphWriter):
         async with self._db.session() as session:
             pairs = await self._load_edges(session)
         self._assert_acyclic(pairs)
+
+    async def delete_by_source(self, ctx: RequestContext, source_ref: str) -> int:
+        """Delete every node tagged with ``source_ref`` plus its edges.
+
+        Curriculum materialises a topic into ordinary graph nodes; deleting
+        the topic has to take those nodes with it, otherwise they linger as
+        orphans that later topics then depend on by accident.
+
+        Edges are removed first because SQLite enforces the foreign keys.
+        Returns the number of nodes deleted.
+        """
+
+        async with self._db.session() as session:
+            node_ids = list(
+                await session.scalars(
+                    select(KnowledgeNode.id).where(
+                        KnowledgeNode.source_ref == source_ref
+                    )
+                )
+            )
+            if not node_ids:
+                return 0
+            await session.execute(
+                delete(KnowledgeEdge).where(
+                    or_(
+                        KnowledgeEdge.from_node_id.in_(node_ids),
+                        KnowledgeEdge.to_node_id.in_(node_ids),
+                    )
+                )
+            )
+            await session.execute(
+                delete(KnowledgeNode).where(KnowledgeNode.id.in_(node_ids))
+            )
+            await session.commit()
+        return len(node_ids)
 
     # ------------------------------------------------------------- internals
     async def _find_node(

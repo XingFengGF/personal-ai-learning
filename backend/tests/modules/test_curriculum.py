@@ -58,6 +58,7 @@ class StubWriter:
     def __init__(self):
         self.nodes = []
         self.edges = []
+        self.deleted = []
 
     async def upsert_nodes(self, ctx, nodes):
         self.nodes.extend(nodes)
@@ -69,6 +70,10 @@ class StubWriter:
 
     async def validate_acyclic(self, ctx, node_ids):
         return None
+
+    async def delete_by_source(self, ctx, source_ref):
+        self.deleted.append(source_ref)
+        return 1
 
 
 class Services:
@@ -245,3 +250,44 @@ def test_validate_outline_rejects_duplicate_codes():
     )
     with pytest.raises(OutlineInvalid):
         validate_outline(outline)
+
+
+async def test_unparseable_outline_marks_topic_failed(db):
+    """Regression: an unparseable answer must not leave the topic in draft.
+
+    ``_ask_model`` raises ``ValidationFailed`` (not ``OutlineInvalid``), so the
+    handler has to record the failure before re-raising.
+    """
+
+    svc = service(db, StubLLM(["nope", "still nope"]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    with pytest.raises(ValidationFailed):
+        await svc.generate_outline(context, topic_id)
+    topic = await svc.get_topic(context, topic_id)
+    assert topic.status == "failed"
+    assert topic.error
+
+
+async def test_delete_topic_cleans_materialised_nodes(db):
+    """Deleting a topic must also drop the graph nodes it created."""
+
+    writer = StubWriter()
+    svc = service(db, StubLLM([outline_payload()]), writer)
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    await svc.generate_outline(context, topic_id)
+    await svc.materialize(context, topic_id)
+    await svc.delete_topic(context, topic_id)
+    assert writer.deleted == [f"curriculum:{topic_id}"]
+
+
+async def test_delete_topic_before_materialize_skips_cleanup(db):
+    """Nothing was written to the graph, so nothing should be deleted."""
+
+    writer = StubWriter()
+    svc = service(db, StubLLM([outline_payload()]), writer)
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    await svc.delete_topic(context, topic_id)
+    assert writer.deleted == []

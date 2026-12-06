@@ -108,3 +108,43 @@ async def test_empty_inputs_are_noops(db: Database) -> None:
     context = ctx()
     assert await writer.upsert_nodes(context, []) == []
     assert await writer.upsert_prerequisite_edges(context, []) == 0
+
+
+async def test_delete_by_source_removes_nodes_and_edges(db):
+    """Deleting by source drops the nodes *and* the edges touching them."""
+
+    writer = SqlKnowledgeGraphWriter(db)
+    context = ctx()
+    ids = await writer.upsert_nodes(
+        context,
+        [
+            NewKnowledgeNode(
+                stage_tag="college", subject="math", code=f"d{i}", name=f"N{i}",
+                source_ref="curriculum:abc",
+            )
+            for i in range(3)
+        ],
+    )
+    await writer.upsert_prerequisite_edges(
+        context, [NewKnowledgeEdge(from_node_id=ids[0], to_node_id=ids[1])]
+    )
+
+    removed = await writer.delete_by_source(context, "curriculum:abc")
+    assert removed == 3
+
+    # Re-inserting the same codes must produce fresh rows, not resurrect old ids.
+    fresh = await writer.upsert_nodes(
+        context,
+        [
+            NewKnowledgeNode(
+                stage_tag="college", subject="math", code="d0", name="N0",
+                source_ref="curriculum:abc",
+            )
+        ],
+    )
+    assert fresh[0] != ids[0]
+
+
+async def test_delete_by_source_ignores_unknown_ref(db):
+    writer = SqlKnowledgeGraphWriter(db)
+    assert await writer.delete_by_source(ctx(), "curriculum:missing") == 0
