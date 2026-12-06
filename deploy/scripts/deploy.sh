@@ -3,12 +3,12 @@
 # deploy.sh —— 一次可回滚的发布：备份 → 迁移 → 重启 → 冒烟（失败自动回滚）
 #
 # 前提（不满足就先修前提，不要改脚本）：
-#   * 在树莓派（192.168.4.1）上、以 **post** 用户执行：
+#   * 在树莓派（<PI_HOST>）上、以 **<DEPLOY_USER>** 用户执行：
 #       bash deploy/scripts/deploy.sh [--dry-run] [--keep N]
 #   * sudo 为 **NOPASSWD**（本脚本用 sudo 重启 systemd 服务、写 /etc/systemd/system）；
-#   * /opt/personal-ai-learning/backend/.venv 已装好（uv sync 或 pip install -e .），
+#   * <DEPLOY_DIR>/backend/.venv 已装好（uv sync 或 pip install -e .），
 #     `$APP_ROOT/backend/.venv/bin/python -m alembic upgrade head` 可直接跑通；
-#   * 生产配置在 /opt/personal-ai-learning/.env（本脚本只读取并导出，
+#   * 生产配置在 <DEPLOY_DIR>/.env（本脚本只读取并导出，
 #     **不打印、不入库、不硬编码任何密码/Key**）；
 #   * systemd units：personal-ai-backend.service / personal-ai-worker.service
 #     已 enable；nginx 在 8084 提供 frontend/dist（deploy/nginx/personal-ai.conf）。
@@ -37,7 +37,7 @@
 # =============================================================================
 set -euo pipefail
 
-APP_ROOT="${APP_ROOT:-/opt/personal-ai-learning}"
+APP_ROOT="${APP_ROOT:-<DEPLOY_DIR>}"
 BACKEND_DIR="$APP_ROOT/backend"
 DATA_DIR="$APP_ROOT/data"
 BACKUPS_DIR="${APP_BACKUP_DIR:-$APP_ROOT/backups}"

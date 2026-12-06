@@ -4,7 +4,7 @@
 #   * Persistent=true：服务器在 03:00 停机，开机后会补跑一次；
 #   * `journalctl -u personal-ai-backup` 与 service 共用一套日志检索。
 Description=Personal AI Learning System - daily backup timer (03:00)
-Documentation=file:///opt/personal-ai-learning/docs/runbooks/backup-restore.md
+Documentation=file://<DEPLOY_DIR>/docs/runbooks/backup-restore.md
 
 [Timer]
 OnCalendar=*-*-* 03:00:00

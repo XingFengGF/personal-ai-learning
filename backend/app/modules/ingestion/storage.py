@@ -5,7 +5,7 @@ The ingestion module never writes raw uploads into the database or into
 ``source_documents.storage_uri`` points at the resulting object key:
 
 * :class:`LocalObjectStorage` — filesystem backend, root taken from
-  ``parse_storage.local_root`` (default ``/opt/personal-ai-learning/data/objects``,
+  ``parse_storage.local_root`` (default ``./data/objects``,
   overridable with ``APP_STORAGE_LOCAL_ROOT`` when the configured value is the
   shipped default). Keys are validated so a caller can never escape the root.
 * :class:`S3ObjectStorage` — S3-compatible **placeholder**. It validates the
@@ -22,7 +22,7 @@ Configuration section (``config_registry.parse_storage``)::
 
     {
       "backend": "local",              // "local" | "s3"
-      "local_root": "/opt/personal-ai-learning/data/objects",
+      "local_root": "./data/objects",
       "s3": {"bucket": "", "prefix": "objects", "region": "", "endpoint_url": ""}
     }
 """
@@ -39,7 +39,7 @@ from app.modules.ingestion.options import merged_section
 from app.modules.ingestion.state import ProviderUnavailable, StorageObjectNotFound
 
 #: Default filesystem root (project book 12.1: local source-object retention).
-DEFAULT_LOCAL_ROOT = "/opt/personal-ai-learning/data/objects"
+DEFAULT_LOCAL_ROOT = "./data/objects"
 #: Environment knob for the local root; only used when the configured value is
 #: still the shipped default (explicit configuration always wins).
 LOCAL_ROOT_ENV = "APP_STORAGE_LOCAL_ROOT"

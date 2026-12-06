@@ -15,7 +15,7 @@
 | nginx 配置入库 | ✅ | `deploy/nginx/personal-ai.conf` 与线上逐字一致（70 行 body 比对） |
 | 部署 / 回滚 / 冒烟脚本 | ✅ | `bash -n` 通过；Pi 上 `smoke.sh` **4/4 PASS**；deploy/rollback dry-run 用真实产物跑通 |
 | 备份加密 + 异地目标 | ✅ | `--encrypt`（age/gpg）解密后 sha256 与明文一致；`--target-dir` 复制成功；无参数行为不变 |
-| 备份可用性回归 | ✅（发现并修复一次真实故障） | 收紧 DB 权限后备份单元读不到库；已改 `User=post`、`backups/` 700、unit 加 `UMask=0077`，实测 `kept=7`、`integrity=ok` |
+| 备份可用性回归 | ✅（发现并修复一次真实故障） | 收紧 DB 权限后备份单元读不到库；已改 `User=<DEPLOY_USER>`、`backups/` 700、unit 加 `UMask=0077`，实测 `kept=7`、`integrity=ok` |
 | 恢复演练 | ✅ | `--no-dry-run` 恢复到 `/tmp`：integrity=ok、61 表、**218ms** |
 | 新用户 onboarding | ✅ | 无 space 时可在页内建空间+选学段；admin 新增「用户激活」页；空间设置可改学段（带覆盖警告） |
 | 体验 P1 修复 | ✅ | 选择题显示选项文本、拍照后自动入队解析、登出吊销 refresh、429 显示等待秒数 |
@@ -66,7 +66,7 @@
   - [ ] 验收：`git log --oneline | head -1` 有输出；Actions 全绿截图存档
 
 - [x] **0.2 数据库权限（0.2 人日）**
-  - [x] 线上 `chmod 600 …/data/app.db`（实测 `-rw-------`）；**代价**：备份单元原以 `personal-ai` 运行，600 后读不到库 → 已改 `User=post` 并把 `backups/` 归 `post:post 700`
+  - [x] 线上 `chmod 600 …/data/app.db`（实测 `-rw-------`）；**代价**：备份单元原以 `personal-ai` 运行，600 后读不到库 → 已改 `User=<DEPLOY_USER>` 并把 `backups/` 归 `<DEPLOY_USER>:<DEPLOY_USER> 700`
   - [x] backend / worker unit 加 `UMask=0077`（backup 为 oneshot，由脚本 chmod）
   - [x] `scripts/backup.py` 产出文件 0600
   - [ ] 验收：`ls -l data/app.db` → `-rw-------`

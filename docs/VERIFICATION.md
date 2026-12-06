@@ -53,7 +53,7 @@
 | 生产安全（P1） | `uv run pytest tests/modules/test_security_egress.py -q`；`uv run python -m scripts.create_admin --help` | ✅ | 40 passed：`APP_ENV=prod` 强制关闭 dev 头、`EgressPolicy` 接线、首管理员引导幂等 |
 | 离线隔离闸门（扩展后） | `uv run python -m offline.fsrs.cli --check-isolation` | ✅ | 退出码 0；扫描根 `app/migrations/alembic/scripts`，**本轮按命令输出为准**；`.dockerignore` 已排除离线物 |
 | 前端 P1 修复 | `cd frontend && pnpm typecheck` | ✅ | 登录 401 不再误登出、E6 只展示 0.60；typecheck/build 本轮已重跑通过（176 modules） |
-| 部署（树莓派） | `systemctl status personal-ai-backend personal-ai-worker personal-ai-backup.timer`、`curl 127.0.0.1:8000/api/v1/health`、`curl 192.168.4.1:8084` | ✅ | 本版（176 modules / head 005 / 61 表 / 备份 timer）已在线并验收通过：11 页面 200、15 模块、备份 kept=5、worker --with-services；回滚锚点详见 [`DEPLOY_PI.md`](DEPLOY_PI.md) |
+| 部署（树莓派） | `systemctl status personal-ai-backend personal-ai-worker personal-ai-backup.timer`、`curl 127.0.0.1:8000/api/v1/health`、`curl <PI_HOST>:8084` | ✅ | 本版（176 modules / head 005 / 61 表 / 备份 timer）已在线并验收通过：11 页面 200、15 模块、备份 kept=5、worker --with-services；回滚锚点详见 [`DEPLOY_PI.md`](DEPLOY_PI.md) |
 
 ---
 
@@ -433,7 +433,7 @@ docker compose run --rm backend alembic downgrade -1
 - 六项集成专项测试共 **236 条**（37 + 30 + 73 + 28 + 47 + 21，数字未变）；
 - OpenAPI → **162 条路径 / 192 个操作**；
 - 前端 `pnpm typecheck` + `build` → **176 modules**，JS 621.50 kB / gzip 184.96 kB，CSS 87.73 kB；
-- 部署：上一版仍在树莓派 `192.168.4.1:8084` / `127.0.0.1:8000` / `personal-ai-worker` active；
+- 部署：上一版仍在树莓派 `<PI_HOST>:8084` / `127.0.0.1:8000` / `personal-ai-worker` active；
   **本版（176 modules / head 005 / 备份 timer）已部署上线**，回滚锚点见 `DEPLOY_PI.md`。
 
 ---

@@ -2,7 +2,7 @@
 
 - 审计类型：**只读**（未改代码、未做 git 操作、未建/改任何 space；唯一写入=本文件）
 - 仓库：`E:\个人ai学习与成长系统项目`
-- 线上：`post@192.168.4.1` 的 `personal-ai-backend.service`（`127.0.0.1:8000`，SQLite `/opt/personal-ai-learning/data/app.db`）
+- 线上：`<DEPLOY_USER>@<PI_HOST>` 的 `personal-ai-backend.service`（`127.0.0.1:8000`，SQLite `<DEPLOY_DIR>/data/app.db`）
 - 审计时间：2026-12-05
 - 方法：静态读码（带行号）+ 本机配置内核模拟（`ConfigRegistry`，临时脚本在系统临时目录）+ 线上只读 API/DB 查询（登录管理员后仅 `GET`，未打印任何口令）
 

@@ -3,9 +3,9 @@
 # smoke.sh —— 部署后的最小冒烟（4 项，逐项 PASS/FAIL，任一 FAIL 退出 1）
 #
 # 前提（不满足就先修前提，不要改脚本）：
-#   * 在树莓派（192.168.4.1）上、以 post 用户执行；sudo 为 NOPASSWD，仅供
+#   * 在树莓派（<PI_HOST>）上、以 <DEPLOY_USER> 用户执行；sudo 为 NOPASSWD，仅供
 #     deploy.sh / rollback.sh 调 systemctl 用，本脚本本身不需要 sudo；
-#   * /opt/personal-ai-learning/backend/.venv 已装好，backend 已在
+#   * <DEPLOY_DIR>/backend/.venv 已装好，backend 已在
 #     127.0.0.1:8000 监听（systemd unit personal-ai-backend）；
 #   * nginx 在 8084 上托管 frontend/dist（deploy/nginx/personal-ai.conf）。
 #   * 本脚本只读：不改文件、不重启服务、不写数据库。

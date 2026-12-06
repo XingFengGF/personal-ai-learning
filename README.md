@@ -4,6 +4,20 @@
 > 认知状态画像 → 复习排期与目标计划 → AI 导师分级干预；AI 调用全部走自建网关，
 > 数据与成本可控。
 
+## 🚀 新开发者从这里开始
+
+| 想做什么 | 看哪份文档 |
+|---|---|
+| **克隆后 5 分钟跑起来** | **[docs/QUICKSTART.md](docs/QUICKSTART.md)** ← 先读这个 |
+| 查某个 API 怎么用 | [docs/API_REFERENCE.md](docs/API_REFERENCE.md) |
+| 了解哪些功能还没真正通电 | [docs/KNOWN_LIMITATIONS.md](docs/KNOWN_LIMITATIONS.md) |
+| 部署到自己的服务器 | [deploy/README.md](deploy/README.md)（占位符替换说明） |
+| 全部文档导航 | [docs/README.md](docs/README.md) |
+
+> 📌 **公开版本已脱敏**：原仓库中的个人服务器内网地址、SSH 用户名/密钥名、部署路径已全部替换为 `<PI_HOST>` / `<DEPLOY_USER>` / `<SSH_KEY_NAME>` / `<DEPLOY_DIR>` 占位符，映射见 [deploy/README.md](deploy/README.md)。
+
+> ⚠️ **本文及 `docs/` 下大量"已上线/已验收"文档是历史快照**，部分数字（15 模块/61 表/head 005 等）与当前代码不符。当前状态以 [QUICKSTART](docs/QUICKSTART.md) 和 [KNOWN_LIMITATIONS](docs/KNOWN_LIMITATIONS.md) 为准。
+
 当前仓库是**工程底座 + 后端全部模块 + 已构建前端 + 树莓派部署版本**：FastAPI + SQLAlchemy 2 async + Alembic，
 SQLite 可跑测试，生产目标 PostgreSQL 16 + pgvector + Redis；后端 **15 个业务模块**、SQLite **61 张表**
 （head `005_wave2_modules`）；前端 `frontend/` 已落地 **13 个页面域模块**
@@ -283,7 +297,7 @@ rm -f _mig.db
 ## 部署（在你自己的服务器 / 容器里，不在本机常驻）
 
 > 两种形态：**容器**（本节，本机未实测）与 **单机 systemd**——后者已实际部署在树莓派
-> `192.168.4.1`（前端 8084 / 后端 8000 / worker active）；**本轮 Wave2 版本（176 modules /
+> `<PI_HOST>`（前端 8084 / 后端 8000 / worker active）；**本轮 Wave2 版本（176 modules /
 > head `005_wave2_modules` / 备份 timer）已构建就绪、将按 [docs/DEPLOY_PI.md](docs/DEPLOY_PI.md)
 > 升级上线**，步骤与回滚锚点以该文为准。
 
@@ -395,7 +409,7 @@ uv run python -m scripts.verify --skip-pytest
 | compose / Dockerfile | 🟡 交付物已完成（含 `backup` 服务），**未构建、未启动** |
 | CI 五 job | ✅ YAML 校验通过（backend + license gate / frontend / migration-smoke / pg-smoke / compose-lint），尚未在 GitHub 上真实跑过 |
 | 前端 | ✅ `pnpm typecheck` 通过、`pnpm build` 通过（2026-12-05 Wave2 实测：**176 modules**，产物 `index-CaI1XORl.js` 621.50 kB / gzip 184.96 kB、`index-d70WSNKH.css` 87.73 kB）；新增 assessment / graph / projects 页面、`/settings` 空间策略、PWA 离线队列与拍题；🟡 **未做浏览器端 E2E 联调** |
-| 树莓派部署 | ✅ 本版（176 modules / head `005_wave2_modules` / 61 表 / 备份 timer）已在 `192.168.4.1:8084`（前端）/ `127.0.0.1:8000`（后端）/ `personal-ai-worker --with-services` active；11 页面与关键 API 验收 200/201，备份 `kept=5`，回滚锚点见 [docs/DEPLOY_PI.md](docs/DEPLOY_PI.md) |
+| 树莓派部署 | ✅ 本版（176 modules / head `005_wave2_modules` / 61 表 / 备份 timer）已在 `<PI_HOST>:8084`（前端）/ `127.0.0.1:8000`（后端）/ `personal-ai-worker --with-services` active；11 页面与关键 API 验收 200/201，备份 `kept=5`，回滚锚点见 [docs/DEPLOY_PI.md](docs/DEPLOY_PI.md) |
 | 性能 / 模型效果 / 学习体验指标 | ❌ 无真实数据；`/metrics` 与成本对账已提供观测手段，见 `docs/VERIFICATION.md` 的 ❌ 项 |
 
 验收细节与缺口清单：**[docs/VERIFICATION.md](docs/VERIFICATION.md)**。

@@ -15,7 +15,7 @@
 > | **空转** | 只有接口、占位或纯文档；生产路径要么恒抛、要么从不触达 |
 >
 > **取证时间**：2026-12-05。代码证据指向本仓库当前工作树；线上证据取自
-> `/opt/personal-ai-learning`（Pi，`personal-ai-backend.service` active）的**只读**
+> `<DEPLOY_DIR>`（Pi，`personal-ai-backend.service` active）的**只读**
 > `SELECT`、`GET /openapi.json`、`GET /v1/models` 与 `.env` 键名/形态（未读取值）。
 
 ---
@@ -509,7 +509,7 @@ grep -rn "embedding_vec" app/ | grep -vi "select\|order by\|column("   # 只剩�
 grep -rn "kv\.\|build_kv" app/     # 业务侧仅 platform/module.py + tool_executor.py（其余为适配器内部自引用）
 ```
 
-### 5.2 线上只读核对（Pi `/opt/personal-ai-learning`）
+### 5.2 线上只读核对（Pi `<DEPLOY_DIR>`）
 
 > 全部为只读：`sqlite3` 以 `mode=ro` 打开、HTTP 只发 `GET`、`.env` 只读**键名与形态**
 > （不打印值、不打印 Key、不打印口令）。
@@ -568,7 +568,7 @@ ECE / MCE       : 0.1861 / 0.1861（门槛 ≥+15% 且 ECE ≤0.05）
 1. **线上只读口径**：`data/app.db` 是**当前快照**，`llm_call_logs=2` 只代表这台机器
    自 12-04 启用以来的调用次数；不能推断"历史上有没有跑过"。
 2. **远端指令通道不可用**：`pi_ctl_*` 的远端队列从 18:15 起全部 `pending`
-   （任务 67–74），本报告的线上证据改走 `ssh post@192.168.4.1` 直连只读采集。
+   （任务 67–74），本报告的线上证据改走 `ssh <DEPLOY_USER>@<PI_HOST>` 直连只读采集。
 3. **未验证项**：
    - 网关 `/v1/models` 的**成功**响应（无 token，只能拿到 401）→ "模型发现满血"
      依据的是**代码完整性 + 前端路由真实存在**，不是线上成功列表；

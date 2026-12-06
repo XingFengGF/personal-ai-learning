@@ -2,9 +2,9 @@
 
 - 审计类型：**只读**（未改任何代码、未做 git 操作；唯一写入 = 本文件）
 - 仓库：`E:\个人ai学习与成长系统项目`
-- 线上：`http://192.168.4.1:8084`（nginx）→ `127.0.0.1:8000`（FastAPI），部署目录 `/opt/personal-ai-learning`
+- 线上：`http://<PI_HOST>:8084`（nginx）→ `127.0.0.1:8000`（FastAPI），部署目录 `<DEPLOY_DIR>`
 - 审计时间：2026-12-05 23:31–23:50（Asia/Shanghai）
-- 方法：`ops_grep` / `read` 静态读码（带行号）；`ssh -i ~/.ssh/pi_fleet_ed25519 post@192.168.4.1` + `curl` 做**只读**验证（仅 GET；另用了与前端登录流程完全一致的 `POST /identity/auth/login` + `/auth/switch-space` 建立会话，未执行任何 PUT/DELETE/业务 POST，未建/改任何数据，未打印口令）
+- 方法：`ops_grep` / `read` 静态读码（带行号）；`ssh -i ~/.ssh/<SSH_KEY_NAME> <DEPLOY_USER>@<PI_HOST>` + `curl` 做**只读**验证（仅 GET；另用了与前端登录流程完全一致的 `POST /identity/auth/login` + `/auth/switch-space` 建立会话，未执行任何 PUT/DELETE/业务 POST，未建/改任何数据，未打印口令）
 - 视角：假设我是一个**刚从别人那里拿到网址**的人，没有 space、没有题、不认识管理员
 - **并发编辑提示**：本批次有其他 agent 在同时改仓库（审计期间 `backend/app/modules/platform/schemas.py`、`identity/service.py`、`kernel/config/defaults.json` 的 mtime 落在 23:37–23:40，并新增了 `docs/audits/oss-utilization.md`）。本报告所有行号以我读码/curl 的时刻为准；若与当前文件差几行，请用函数名/字段名等锚点重新 `grep -n` 定位，不要按行号硬改。
 
@@ -73,7 +73,7 @@
 - **类型**：确认的 bug（产品链路缺失）
 - **现象**：注册成功 → 提示「需要管理员激活」→ 管理员登录后，`/admin` 里只有「贡献审核 / 空间与成员 / 待确认事项」，**没有任何「用户」相关页面或按钮**；想激活只能手搓 `curl POST /api/v1/identity/admin/users/{id}/activate` 或改库。
 - **复现步骤**：
-  1. 打开 `http://192.168.4.1:8084/register` 注册一个账号（线上 `GET /identity/admin/users` 只有 admin 1 条，见 §⑤）。
+  1. 打开 `http://<PI_HOST>:8084/register` 注册一个账号（线上 `GET /identity/admin/users` 只有 admin 1 条，见 §⑤）。
   2. 用 `admin@local.lan` 登录 → 侧边栏「管理」→ 概览 / 贡献审核 / 空间与成员，逐页找「待激活用户」→ 无。
   3. 用新账号登录 → 403 `account_inactive`，无路可走。
 - **证据**：
@@ -197,7 +197,7 @@
 #### UX-P2-6 `expected_duration_ms` 的 422 兼容层已是死代码，注释还在说「后端还不接受」
 
 - **现象**：`submitAttemptCompat()` 会在字段级 422 时剥掉 `expected_duration_ms` 重放一次；但仓库与线上后端的 `AttemptCreate` **早已接受**该字段，这段回退永远不会命中，注释却会误导后来人以为契约没补齐。
-- **证据**：`frontend/src/modules/practice/offline.ts:30-52` 与 `modules/practice/PracticePage.tsx:449-452` 的注释；`backend/app/modules/attempts/schemas.py:77-85`（字段已存在）；线上 `/opt/personal-ai-learning/backend/app/modules/attempts/schemas.py`（2026-12-05 12:55）同样含该字段。
+- **证据**：`frontend/src/modules/practice/offline.ts:30-52` 与 `modules/practice/PracticePage.tsx:449-452` 的注释；`backend/app/modules/attempts/schemas.py:77-85`（字段已存在）；线上 `<DEPLOY_DIR>/backend/app/modules/attempts/schemas.py`（2026-12-05 12:55）同样含该字段。
 - **修复建议**：删掉 shim 与相应注释（或改成「历史兼容，可删」），并把 `expected_duration_ms` 补进 `kernel/api/types.ts` 的 `AttemptCreatePayload`。
 
 #### UX-P2-7 `GET /ingestion/documents` 没有 `total`，`count=len(items)`，超过 50 份后列表静默截断
@@ -218,7 +218,7 @@
 - **现象**：线上请求返回 500 `internal_error`；journal 里是 pydantic 校验错误「`value` Input should be a valid dictionary, input_value='college'」。**仓库当前版本已经能处理标量**（`value: Any = None`，并留了注释解释这个 500）；但线上跑的还是 `dict[str, Any]` 的旧版 → 说明部署落后于仓库（该修复文件 mtime 23:37:53，恰在审计期间，**可能是同批次修复刚落地**，不是历史遗留）。
 - **证据**：
   - 线上：`GET /api/v1/platform/config/stage_tag → 500`；`GET /api/v1/platform/config/stage_profiles → 200`（§⑤）。
-  - 线上代码：`/opt/personal-ai-learning/backend/app/modules/platform/schemas.py:19-22` = `value: dict[str, Any]`（mtime 15:16）。
+  - 线上代码：`<DEPLOY_DIR>/backend/app/modules/platform/schemas.py:19-22` = `value: dict[str, Any]`（mtime 15:16）。
   - 仓库代码（读于 23:38 左右）：`backend/app/modules/platform/schemas.py:12-30` = `value: Any = None`。
   - 服务端 traceback（journalctl `personal-ai-backend`，2026-12-05 23:38:36）：`platform/api.py:344` → `ConfigSectionResponse` 校验失败，`input_value='college'`。
 - **影响**：前端 `settings` 页目前只操作 5 个段（`tutor/aqse/capacity/parse_routing/external_egress`，见 `modules/settings/policyApi.ts:31-37`），**不影响用户**；但它是「线上 ≠ 仓库」的确证，意味着其他已修问题也可能没上线。
@@ -262,7 +262,7 @@
 
 ## ⑤ 线上只读验证记录（全部为 GET，除登录/切空间）
 
-环境：`post@192.168.4.1`，后端 `127.0.0.1:8000`（`personal-ai-backend.service`），nginx `:8084`；会话通过 `POST /identity/auth/login` + `POST /identity/auth/switch-space` 建立（与前端登录后的自动行为一致，**会写一条 refresh token 轮换记录**，未执行任何业务写操作，未打印口令）。
+环境：`<DEPLOY_USER>@<PI_HOST>`，后端 `127.0.0.1:8000`（`personal-ai-backend.service`），nginx `:8084`；会话通过 `POST /identity/auth/login` + `POST /identity/auth/switch-space` 建立（与前端登录后的自动行为一致，**会写一条 refresh token 轮换记录**，未执行任何业务写操作，未打印口令）。
 
 ```text
 login -> 200 ; /auth/me -> platform_role=admin, is_active=true, current_space_id=null
@@ -317,7 +317,7 @@ GET /platform/config/stage_profiles -> 200  {"section":"stage_profiles", ... "va
 
 - 13 个业务模块的 `routes.tsx` 逐条核对，**每个路由都绑定了真实组件**，无 `return null` / `TODO` / 「未实现」占位页。全仓 `grep 'TODO|未实现|暂未|敬请期待|not implemented|占位'` 只有 6 命中：`_template/api.ts:21` 的 1 处 `TODO`（脚手架，`_template` 被 `registry.ts:247` 的负向 glob 排除，不进 bundle）、2 处「后端暂未提供」的**说明性注释**（`graph/EdgeWeightEditor.tsx:110` 说没有「列出边」接口、`tutor/TutorHomePage.tsx:26` 说没有会话列表接口，与实测 405 一致）、2 处 UI 骨架注释（`EmptyState.tsx:7`、`Loading.tsx:13`）、1 处脚手架占位符说明。
 - 未匹配路径落到 `kernel/ui/NotFoundPage.tsx`（有「页面不存在 + 回到首页」）。
-- 构建产物核对：`/opt/personal-ai-learning/frontend/dist/assets/index-CaI1XORl.js` 内含 **14 个** `modules/*/index.ts` 键（13 业务 + auth），确认线上跑的是 13 模块版本，不是历史 5 模块版本。
+- 构建产物核对：`<DEPLOY_DIR>/frontend/dist/assets/index-CaI1XORl.js` 内含 **14 个** `modules/*/index.ts` 键（13 业务 + auth），确认线上跑的是 13 模块版本，不是历史 5 模块版本。
 
 ---
 

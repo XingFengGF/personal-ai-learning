@@ -12,7 +12,7 @@
 | 维度 | 现状 |
 |---|---|
 | 项目 | 模块化单体（FastAPI + SQLAlchemy async + React SPA），面向个人学习者，支持多账号/多空间/多学段 |
-| 线上 | `http://192.168.4.1:8084`（nginx 静态）→ `127.0.0.1:8000`（uvicorn）+ `personal-ai-worker` |
+| 线上 | `http://<PI_HOST>:8084`（nginx 静态）→ `127.0.0.1:8000`（uvicorn）+ `personal-ai-worker` |
 | 规模 | **15 个后端模块** / **13 个前端页面域**（+`auth` 公共域）/ **61 张表** / **162 路径 192 操作** / **1178 条测试** |
 | 迁移 | head = `005_wave2_modules`（001→005 五条 revision） |
 | 安全加固 | 登录失败限流（邮箱 5/15min 锁定、IP 20/15min）+ 注册闸门 + prod 禁 CORS 通配；PII 统一 9 类规则、二进制默认拒绝外发；线上 `app.db` 600、unit `UMask=0077`、后端只监听 `127.0.0.1:8000` |
@@ -440,7 +440,7 @@
 
 | 项 | 值 |
 |---|---|
-| 代码根 | `/opt/personal-ai-learning`（backend / frontend / data / backups / .env） |
+| 代码根 | `<DEPLOY_DIR>`（backend / frontend / data / backups / .env） |
 | API | `personal-ai-backend.service`：uvicorn `127.0.0.1:8000`，`ExecStartPre` 跑 check_boundaries |
 | worker | `personal-ai-worker.service`：`--interval 30 --with-services`，`Restart=always` |
 | 前端 | nginx `8084` 静态站 → 反代 `127.0.0.1:8000` |
@@ -498,11 +498,11 @@
 | 密钥扫描 | `gitleaks` 配置 + CI job；本机等价正则扫描 581 文件 **0 命中** |
 
 | 恢复演练 | 备份 `--no-dry-run` 恢复到 `/tmp`：`integrity=ok`、61 表、**218ms**；未占用生产停机窗口 |
-| 备份单元 | 发现一次性真实故障：`app.db` 收紧到 600 后，备份单元（原 `personal-ai` 用户）读不到库 → 改 `User=post`、`backups/` 归 `post:post 700`、unit 加 `UMask=0077`；现 `kept=7`、`integrity=ok` |
+| 备份单元 | 发现一次性真实故障：`app.db` 收紧到 600 后，备份单元（原 `personal-ai` 用户）读不到库 → 改 `User=<DEPLOY_USER>`、`backups/` 归 `<DEPLOY_USER>:<DEPLOY_USER> 700`、unit 加 `UMask=0077`；现 `kept=7`、`integrity=ok` |
 
 > **运维教训**：收紧文件权限会连带打断以其他用户身份运行的定时任务。改权限后必须立刻手动触发一次备份/巡检，不能等到第二天定时器才发现。
 
-> 注意：本轮 `alembic upgrade head` 曾在 `backend/` 下误建 `dev.db`（因为 `.env` 在仓库根、alembic 默认读 CWD），已删除；线上 `data/app.db` 未被触碰，仍为 005 / 61 表。**后续在 Pi 上跑迁移必须显式 `export APP_DATABASE_URL=sqlite+aiosqlite:////opt/personal-ai-learning/data/app.db`。**
+> 注意：本轮 `alembic upgrade head` 曾在 `backend/` 下误建 `dev.db`（因为 `.env` 在仓库根、alembic 默认读 CWD），已删除；线上 `data/app.db` 未被触碰，仍为 005 / 61 表。**后续在 Pi 上跑迁移必须显式 `export APP_DATABASE_URL=sqlite+aiosqlite:///<DEPLOY_DIR>/data/app.db`。**
 
 ---
 
@@ -564,7 +564,7 @@ pnpm run build                                     # 176 modules / JS 621.50 kB
 
 # 线上
 curl -s http://127.0.0.1:8000/api/v1/health
-curl -sI http://192.168.4.1:8084
+curl -sI http://<PI_HOST>:8084
 systemctl is-active personal-ai-backend personal-ai-worker
 systemctl list-timers personal-ai-backup.timer --no-pager
 ```

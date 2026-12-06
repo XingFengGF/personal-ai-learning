@@ -2,7 +2,7 @@
 
 > 适用对象：单机/small 部署（systemd + `deploy/systemd/personal-ai-backup.*`）。
 > 目标：**RPO ≤ 24h、RTO ≤ 30min**（演练口径见 §5）。
-> 本文所有命令都在服务器上、以 `personal-ai` 用户、在 `/opt/personal-ai-learning/backend` 下执行。
+> 本文所有命令都在服务器上、以 `personal-ai` 用户、在 `<DEPLOY_DIR>/backend` 下执行。
 
 ## 1. 备份是怎么做的
 
@@ -29,7 +29,7 @@ systemctl list-timers personal-ai-backup.timer     # 记住 NEXT 时间
 手工备份 / 查看 / 校验：
 
 ```bash
-cd /opt/personal-ai-learning/backend
+cd <DEPLOY_DIR>/backend
 sudo -u personal-ai .venv/bin/python -m scripts.backup run            # 生成一份
 sudo -u personal-ai .venv/bin/python -m scripts.backup run --keep 21  # 临时改保留数
 sudo -u personal-ai .venv/bin/python -m scripts.backup list           # 最新在前
@@ -48,7 +48,7 @@ sudo -u personal-ai .venv/bin/python -m scripts.backup run --encrypt --target-di
 ## 2. 备份目录与异地
 
 默认 `backend/backups/`（`APP_BACKUP_DIR` 可改；线上 systemd 固定为
-`/opt/personal-ai-learning/backups`）。**本地备份不等于灾备**：同一块盘坏掉时，库和备份一起没。
+`<DEPLOY_DIR>/backups`）。**本地备份不等于灾备**：同一块盘坏掉时，库和备份一起没。
 
 ### 2.1 `--encrypt`：产出加密副本（`.age` / `.gpg`）
 
@@ -73,7 +73,7 @@ sudo -u personal-ai .venv/bin/python -m scripts.backup run --encrypt
 
 > 口令/私钥**绝不入库**：`.gitignore` 已忽略 `*.age`，`.env` 本身也在忽略列表。
 > 别把 `APP_BACKUP_PASSPHRASE` 写进 systemd unit（unit 会进仓库）；放在
-> `/opt/personal-ai-learning/.env` 或独立的 `EnvironmentFile=` 里。
+> `<DEPLOY_DIR>/.env` 或独立的 `EnvironmentFile=` 里。
 
 ### 2.2 `--target-dir`：往第二个位置复制一份
 
@@ -93,7 +93,7 @@ sudo -u personal-ai .venv/bin/python -m scripts.backup run --target-dir /mnt/off
 ### 2.3 仍然要做的三件事
 
 1. 每天把目录同步到异地（对象存储/另一台机器），例如
-   `rclone sync /opt/personal-ai-learning/backups remote:pal-backups/$(date +%F)`；
+   `rclone sync <DEPLOY_DIR>/backups remote:pal-backups/$(date +%F)`；
 2. 异地保留策略与本地独立（不要只保留 14 份本地+同样的 14 份异地）；
 3. 每月抽一份异地副本做一次 `verify`（解密的先解密），确认不是「几百个 8KB 空壳」。
 
@@ -101,7 +101,7 @@ sudo -u personal-ai .venv/bin/python -m scripts.backup run --target-dir /mnt/off
 
 ```bash
 # 0) 先记录现状，避免恢复后无法回退
-cd /opt/personal-ai-learning/backend
+cd <DEPLOY_DIR>/backend
 sudo -u personal-ai .venv/bin/python -m scripts.backup verify backups/<选定的快照>.db
 date -u +%FT%TZ      # 记在变更单里
 

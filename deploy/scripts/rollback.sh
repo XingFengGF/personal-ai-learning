@@ -3,11 +3,11 @@
 # rollback.sh —— 把一次发布退回上一个「已知可用」状态（代码 + 前端 + 库 + units）
 #
 # 前提（不满足就先修前提，不要改脚本）：
-#   * 在树莓派（192.168.4.1）上、以 **post** 用户执行：
+#   * 在树莓派（<PI_HOST>）上、以 **<DEPLOY_USER>** 用户执行：
 #       sudo bash deploy/scripts/rollback.sh --stamp 20261205162102
 #       sudo bash deploy/scripts/rollback.sh --latest --dry-run
 #   * sudo 为 **NOPASSWD**（要写 /etc/systemd/system、重启 systemd 服务）；
-#   * /opt/personal-ai-learning/backend/.venv 已装好——**回滚不动 venv**：
+#   * <DEPLOY_DIR>/backend/.venv 已装好——**回滚不动 venv**：
 #     代码 tar 里刻意排除了 .venv，回滚时把旧目录里的 .venv 原样搬回来；
 #   * 备份产物来自 deploy.sh（命名口径一致，缺一不可）：
 #       data/app.db.bak-<stamp>                 数据库（VACUUM INTO 一致快照）
@@ -25,7 +25,7 @@
 #   * 恢复数据库前会 backup verify 一次，当前库/目录会留 .pre-rollback-<now> 或
 #     *.broken-<now> 安全副本，回滚本身也可再退。
 #
-# 不硬编码任何密码/Key：数据库口令等来自 /opt/personal-ai-learning/.env。
+# 不硬编码任何密码/Key：数据库口令等来自 <DEPLOY_DIR>/.env。
 #
 # 用法：
 #   sudo bash deploy/scripts/rollback.sh --dry-run                 # 看「最新」会恢复什么
@@ -35,7 +35,7 @@
 # =============================================================================
 set -euo pipefail
 
-APP_ROOT="${APP_ROOT:-/opt/personal-ai-learning}"
+APP_ROOT="${APP_ROOT:-<DEPLOY_DIR>}"
 BACKEND_DIR="$APP_ROOT/backend"
 DATA_DIR="$APP_ROOT/data"
 FRONTEND_DIR="$APP_ROOT/frontend"

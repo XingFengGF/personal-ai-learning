@@ -193,7 +193,7 @@
 > `scripts.check_boundaries` → `OK: 0 boundary violations (193 files checked)`；
 > `alembic heads` → `004_diagnosis_and_scheduling`；SQLite **50 张表**；OpenAPI **121 条路径**；
 > 前端 `pnpm typecheck` + `build` 通过（133 modules，JS 470.87 kB / gzip 143.49 kB）；
-> 已部署到树莓派 `192.168.4.1:8084`（后端 8000，`personal-ai-worker` active）。
+> 已部署到树莓派 `<PI_HOST>:8084`（后端 8000，`personal-ai-worker` active）。
 
 ### 5.1 交付清单
 
@@ -397,7 +397,7 @@ Wave1 补到「计划任务」，Wave2 把 P0-5（练习接调度）与测评报
   - `alembic heads` → `005_wave2_modules`（唯一 head）；SQLite **61 张表**
   - OpenAPI → **162 条路径 / 192 个操作**；前端构建 **168 modules**（JS 595.71 kB / gzip 177.61 kB）
   - `scripts/license_check` → `PASS: all licenses within allowlist`（默认 22 个直接依赖）
-  - 部署：上一版仍在树莓派 `192.168.4.1:8084` / `127.0.0.1:8000` / worker active；
+  - 部署：上一版仍在树莓派 `<PI_HOST>:8084` / `127.0.0.1:8000` / worker active；
     **本版（168 modules / head 005 / 备份 timer）已构建就绪、将上线**
 - 两处与 `docs/VERIFICATION.md` 的口径冲突以代码为准（详见 `acceptance-ops.md` §1.5）：
   `source_block_id` 全仓 0 命中（不是「有列没数据」）；001 迁移的 `data_scope` 只是文档字符串里的清单（无语句级标注）。
