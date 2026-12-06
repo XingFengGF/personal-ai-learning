@@ -1,0 +1,247 @@
+"""Tests for the curriculum module (LLM stubbed, no network)."""
+
+from __future__ import annotations
+
+import json
+from uuid import UUID, uuid4
+
+import pytest
+
+from app.kernel.contracts.context import RequestContext
+from app.kernel.contracts.llm import LLMResponse
+from app.kernel.db.database import Database
+from app.kernel.errors import Conflict, NotFound, ValidationFailed
+from app.modules.curriculum.schemas import Outline, TopicCreateRequest
+from app.modules.curriculum.service import CurriculumService
+from app.modules.curriculum.validation import OutlineInvalid, validate_outline
+from app.modules.knowledge.contracts import KnowledgeGraphWriter
+
+
+def ctx(space_id=None) -> RequestContext:
+    return RequestContext(
+        user_id=uuid4(),
+        space_id=space_id or uuid4(),
+        role="teacher",
+        request_id="test",
+        trace_id="trace",
+    )
+
+
+def outline_payload() -> str:
+    nodes = [
+        {"code": "a", "name": "甲", "summary": "起点", "difficulty": 1, "prereqs": []},
+        {"code": "b", "name": "乙", "summary": "进阶", "difficulty": 2, "prereqs": ["a"]},
+    ]
+    return json.dumps({"title": "测试主题", "nodes": nodes}, ensure_ascii=False)
+
+
+class StubLLM:
+    def __init__(self, contents):
+        self.contents = contents
+        self.calls = 0
+
+    async def chat(self, ctx, messages, **kwargs):
+        index = min(self.calls, len(self.contents) - 1)
+        self.calls += 1
+        return LLMResponse(
+            content=self.contents[index],
+            model="stub-model",
+            provider="stub",
+            input_tokens=1,
+            output_tokens=1,
+            latency_ms=1,
+            finish_reason="stop",
+        )
+
+
+class StubWriter:
+    def __init__(self):
+        self.nodes = []
+        self.edges = []
+
+    async def upsert_nodes(self, ctx, nodes):
+        self.nodes.extend(nodes)
+        return [uuid4() for _ in nodes]
+
+    async def upsert_prerequisite_edges(self, ctx, edges):
+        self.edges.extend(edges)
+        return len(edges)
+
+    async def validate_acyclic(self, ctx, node_ids):
+        return None
+
+
+class Services:
+    def __init__(self, llm, writer):
+        self._llm = llm
+        self._writer = writer
+
+    def get(self, contract, requester=None):
+        if contract is KnowledgeGraphWriter:
+            return self._writer
+        return self._llm
+
+
+def service(db, llm, writer):
+    return CurriculumService(db, services=Services(llm, writer))
+
+
+async def make_topic(svc, context):
+    topic = await svc.create_topic(
+        context,
+        TopicCreateRequest(
+            title="傅里叶变换", stage_tag="college", subject="math", goal=None
+        ),
+    )
+    return topic.id
+
+
+async def test_create_topic_starts_as_draft(db):
+    svc = service(db, StubLLM([outline_payload()]), StubWriter())
+    topic = await svc.create_topic(
+        ctx(), TopicCreateRequest(title="T", stage_tag="middle", subject="math")
+    )
+    assert topic.status == "draft"
+    assert topic.graph_version == 0
+
+
+async def test_generate_outline_stores_and_marks_ready(db):
+    svc = service(db, StubLLM([outline_payload()]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    outline = await svc.generate_outline(context, topic_id)
+    assert outline.version == 1
+    assert [node.code for node in outline.nodes] == ["a", "b"]
+    topic = await svc.get_topic(context, topic_id)
+    assert topic.status == "ready"
+
+
+async def test_regenerate_bumps_version(db):
+    svc = service(db, StubLLM([outline_payload()]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    await svc.generate_outline(context, topic_id)
+    second = await svc.generate_outline(context, topic_id)
+    assert second.version == 2
+
+
+async def test_dangling_prereq_is_rejected(db):
+    bad = json.dumps(
+        {"title": "坏主题", "nodes": [
+            {"code": "a", "name": "甲", "summary": "", "difficulty": 1, "prereqs": ["ghost"]}
+        ]},
+        ensure_ascii=False,
+    )
+    svc = service(db, StubLLM([bad]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    with pytest.raises(ValidationFailed) as excinfo:
+        await svc.generate_outline(context, topic_id)
+    assert excinfo.value.code == "invalid_outline"
+    topic = await svc.get_topic(context, topic_id)
+    assert topic.status == "failed"
+
+
+async def test_cycle_is_rejected(db):
+    cyclic = json.dumps(
+        {"title": "环", "nodes": [
+            {"code": "a", "name": "甲", "summary": "", "difficulty": 1, "prereqs": ["b"]},
+            {"code": "b", "name": "乙", "summary": "", "difficulty": 1, "prereqs": ["a"]},
+        ]},
+        ensure_ascii=False,
+    )
+    svc = service(db, StubLLM([cyclic]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    with pytest.raises(ValidationFailed) as excinfo:
+        await svc.generate_outline(context, topic_id)
+    assert excinfo.value.code == "invalid_outline"
+
+
+async def test_invalid_json_retries_then_fails(db):
+    llm = StubLLM(["not json at all", "still not json"])
+    svc = service(db, llm, StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    with pytest.raises(ValidationFailed):
+        await svc.generate_outline(context, topic_id)
+    assert llm.calls == 2
+
+
+async def test_difficulty_out_of_range_is_rejected(db):
+    bad = json.dumps(
+        {"title": "难度", "nodes": [
+            {"code": "a", "name": "甲", "summary": "", "difficulty": 9, "prereqs": []}
+        ]},
+        ensure_ascii=False,
+    )
+    svc = service(db, StubLLM([bad, bad]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    with pytest.raises(ValidationFailed):
+        await svc.generate_outline(context, topic_id)
+
+
+async def test_materialize_writes_nodes_and_edges(db):
+    writer = StubWriter()
+    svc = service(db, StubLLM([outline_payload()]), writer)
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    await svc.generate_outline(context, topic_id)
+    result = await svc.materialize(context, topic_id)
+    assert result.nodes_written == 2
+    assert result.edges_written == 1
+    assert len(writer.nodes) == 2
+    assert len(writer.edges) == 1
+
+
+async def test_materialize_requires_outline(db):
+    svc = service(db, StubLLM([outline_payload()]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    with pytest.raises(Conflict):
+        await svc.materialize(context, topic_id)
+
+
+async def test_learning_path_orders_prerequisites_first(db):
+    svc = service(db, StubLLM([outline_payload()]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    await svc.generate_outline(context, topic_id)
+    path = await svc.learning_path(context, topic_id)
+    assert path.ordered_codes == ["a", "b"]
+    assert path.nodes[0].depth == 0
+    assert path.nodes[1].depth == 1
+
+
+async def test_cross_space_isolation(db):
+    svc = service(db, StubLLM([outline_payload()]), StubWriter())
+    owner = ctx()
+    topic_id = await make_topic(svc, owner)
+    with pytest.raises(NotFound):
+        await svc.get_topic(ctx(), topic_id)
+
+
+async def test_delete_removes_topic(db):
+    svc = service(db, StubLLM([outline_payload()]), StubWriter())
+    context = ctx()
+    topic_id = await make_topic(svc, context)
+    await svc.generate_outline(context, topic_id)
+    await svc.delete_topic(context, topic_id)
+    with pytest.raises(NotFound):
+        await svc.get_topic(context, topic_id)
+
+
+def test_validate_outline_accepts_valid_dag():
+    validate_outline(Outline.model_validate(json.loads(outline_payload())))
+
+
+def test_validate_outline_rejects_duplicate_codes():
+    outline = Outline.model_validate(
+        {"title": "dup", "nodes": [
+            {"code": "a", "name": "甲", "summary": "", "difficulty": 1, "prereqs": []},
+            {"code": "a", "name": "甲2", "summary": "", "difficulty": 1, "prereqs": []},
+        ]}
+    )
+    with pytest.raises(OutlineInvalid):
+        validate_outline(outline)

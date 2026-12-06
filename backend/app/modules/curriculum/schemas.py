@@ -1,0 +1,100 @@
+"""Pydantic v2 schemas for the curriculum module."""
+
+from __future__ import annotations
+
+from datetime import datetime
+from typing import Any
+from uuid import UUID
+
+from pydantic import BaseModel, ConfigDict, Field, field_validator
+
+MIN_DIFFICULTY = 1
+MAX_DIFFICULTY = 5
+
+
+class OutlineNode(BaseModel):
+    """One concept in a generated outline."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    code: str = Field(min_length=1, max_length=160)
+    name: str = Field(min_length=1, max_length=200)
+    summary: str = Field(default="", max_length=2000)
+    difficulty: int = Field(default=3, ge=MIN_DIFFICULTY, le=MAX_DIFFICULTY)
+    prereqs: list[str] = Field(default_factory=list)
+
+    @field_validator("code", "name")
+    @classmethod
+    def _strip(cls, value: str) -> str:
+        stripped = value.strip()
+        if not stripped:
+            raise ValueError("must not be blank")
+        return stripped
+
+
+class Outline(BaseModel):
+    """The full model answer: a topic title plus a concept DAG."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    title: str = Field(min_length=1, max_length=200)
+    nodes: list[OutlineNode] = Field(min_length=1, max_length=80)
+
+
+class TopicCreateRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    title: str = Field(min_length=1, max_length=200)
+    stage_tag: str = Field(min_length=1, max_length=32)
+    subject: str = Field(min_length=1, max_length=64)
+    goal: str | None = Field(default=None, max_length=2000)
+
+
+class TopicResponse(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: UUID
+    title: str
+    stage_tag: str
+    subject: str
+    goal: str | None
+    status: str
+    error: str | None
+    graph_version: int
+    created_at: datetime
+
+
+class TopicListResponse(BaseModel):
+    items: list[TopicResponse]
+    total: int
+
+
+class OutlineResponse(BaseModel):
+    topic_id: UUID
+    version: int
+    title: str
+    nodes: list[OutlineNode]
+    model: str | None
+    prompt_version: str
+    created_at: datetime
+
+
+class MaterializeResponse(BaseModel):
+    topic_id: UUID
+    nodes_written: int
+    edges_written: int
+    graph_version: int
+
+
+class PathNode(BaseModel):
+    code: str
+    name: str
+    difficulty: int
+    depth: int
+
+
+class PathResponse(BaseModel):
+    topic_id: UUID
+    ordered_codes: list[str]
+    nodes: list[PathNode]
+    total: int

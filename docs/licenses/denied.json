@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "policy": "deny-by-default",
+  "denied_repos": [
+    {
+      "repo": "omnijk/dsh-learn-expert",
+      "reason": "无 LICENSE 文件 = 保留所有权利"
+    },
+    {
+      "repo": "duncan-buildroom/freeskills",
+      "reason": "无 LICENSE 文件 = 保留所有权利"
+    },
+    {
+      "repo": "princ3kr/Notebook-LM-Mini",
+      "reason": "无 LICENSE 文件 = 保留所有权利"
+    },
+    {
+      "repo": "shreeya-g10/concept-dependency-learning-path",
+      "reason": "无 LICENSE 文件 = 保留所有权利"
+    }
+  ],
+  "denied_license_types": [
+    "AGPL-3.0",
+    "AGPL-3.0-only",
+    "AGPL-3.0-or-later",
+    "SSPL-1.0",
+    "BUSL-1.1",
+    "CC-BY-NC-4.0",
+    "CC-BY-NC-SA-4.0"
+  ],
+  "notes": [
+    "denied_repos：这 4 个上游仓库根目录没有 LICENSE 文件，默认「保留所有权利」——不复制、不 import、不翻译，只读 README 了解思路。审计依据见 docs/research/code-reuse-license.md（D 类：必须排除）。",
+    "denied_license_types：AGPL 家族单独列出，因为 AGPL-3.0 第 13 条（Remote Network Interaction）把「通过网络与用户交互」直接视同分发——即使只是部署在自建树莓派上供团队内部成员用浏览器访问，也已经触发源码提供义务，内部成员同样算「用户」。",
+    "SSPL-1.0 / BUSL-1.1 同属「网络服务即触发」或「限制商业使用」的许可，与私有部署 + 将来可能闭源分发的产品模式冲突，一律不进 vendored 表。",
+    "CC-BY-NC-4.0 / CC-BY-NC-SA-4.0 是内容许可且禁止商业使用；CC BY 内容即使允许署名复用，也不能当作代码许可使用（本文件只拒绝 NC 变体）。",
+    "本文件只登记许可证名称与仓库名，不复制任何 LICENSE 原文；原文归档与 TODO 见 docs/licenses/README.md 与 inventory.md。",
+    "新增/移除条目时必须同步更新 backend/tests/test_vendored_check.py 的用例，并保持 backend/scripts/vendored_check.py 的退出码语义（0 通过 / 1 违规）。"
+  ]
+}

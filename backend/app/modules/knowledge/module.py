@@ -7,11 +7,15 @@ from fastapi import APIRouter
 from app.kernel.context import ModuleContext
 from app.modules.knowledge import models as _models  # noqa: F401 - register tables
 from app.modules.knowledge.api import router as api_router
-from app.modules.knowledge.contracts import KnowledgeGraphService
+from app.modules.knowledge.contracts import (
+    KnowledgeGraphService,
+    KnowledgeGraphWriter,
+)
 from app.modules.knowledge.service import (
     SqlKnowledgeGraphService,
     SqlKnowledgeStore,
 )
+from app.modules.knowledge.writer import SqlKnowledgeGraphWriter
 
 
 class KnowledgeModule:
@@ -31,7 +35,9 @@ class KnowledgeModule:
         ctx.register_service(KnowledgeGraphService, graph)
         ctx.register_service(SqlKnowledgeGraphService, graph)
         ctx.register_service(SqlKnowledgeStore, store)
-        self._services = (graph, store)
+        writer = SqlKnowledgeGraphWriter(ctx.db)
+        ctx.register_service(KnowledgeGraphWriter, writer)
+        self._services = (graph, store, writer)
 
     async def shutdown(self) -> None:
         """Release resources here (called in reverse dependency order)."""

@@ -98,3 +98,95 @@ class KnowledgeGraphService(ABC):
 
 
 __all__ = ["KnowledgeGraphService", "KnowledgeNodeInfo"]
+
+@dataclass(frozen=True, slots=True)
+class NewKnowledgeNode:
+    """One node a writer wants to create or update."""
+
+    stage_tag: str
+    subject: str
+    code: str
+    name: str
+    parent_id: UUID | None = None
+    source_ref: str | None = None
+    summary: str | None = None
+    difficulty: int | None = None
+
+
+@dataclass(frozen=True, slots=True)
+class NewKnowledgeEdge:
+    """One prerequisite edge a writer wants to create or update."""
+
+    from_node_id: UUID
+    to_node_id: UUID
+    relation_type: str = "prerequisite"
+    weight: float = 1.0
+
+
+class KnowledgeGraphWriter(ABC):
+    """Write side of the knowledge graph, for modules that build curricula.
+
+    Registered on ``ModuleContext`` next to :class:`KnowledgeGraphService`.
+    Callers must pass the request context: every write is scoped to
+    ``ctx.space_id`` and every edge write is rejected when it would introduce
+    a cycle.
+    """
+
+    @abstractmethod
+    async def upsert_nodes(
+        self,
+        ctx: RequestContext,
+        nodes: Sequence[NewKnowledgeNode],
+    ) -> list[UUID]:
+        """Create or update nodes, returning ids in input order.
+
+        Idempotent on ``(space_id, stage_tag, subject, code)``: writing the
+        same code twice updates the existing row instead of adding a second.
+        """
+
+    @abstractmethod
+    async def upsert_prerequisite_edges(
+        self,
+        ctx: RequestContext,
+        edges: Sequence[NewKnowledgeEdge],
+    ) -> int:
+        """Create or update prerequisite edges, returning the affected count.
+
+        Raises:
+            ValidationFailed: with ``code='prerequisite_cycle'`` when the
+                resulting graph would contain a cycle.
+        """
+
+    @abstractmethod
+    async def validate_acyclic(
+        self,
+        ctx: RequestContext,
+        node_ids: Sequence[UUID],
+    ) -> None:
+        """Raise ``ValidationFailed(code='prerequisite_cycle')`` on a cycle."""
+
+
+# --------------------------------------------------------------- graph algorithms
+# Re-exported so other modules can use the deterministic DAG helpers without
+# importing this module's internals (``check_boundaries.py`` allows only this
+# file across module borders). They are pure functions over plain ids.
+from app.modules.knowledge.graph_algo import (  # noqa: E402
+    CycleDetected,
+    dependency_depth,
+    detect_cycles,
+    learning_path,
+    topological_sort,
+)
+
+__all__ = [
+    "CycleDetected",
+    "KnowledgeGraphService",
+    "KnowledgeGraphWriter",
+    "KnowledgeNodeInfo",
+    "NewKnowledgeEdge",
+    "NewKnowledgeNode",
+    "dependency_depth",
+    "detect_cycles",
+    "learning_path",
+    "topological_sort",
+]

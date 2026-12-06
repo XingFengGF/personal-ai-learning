@@ -73,6 +73,16 @@ jobs:
       - name: License gate
         run: uv run python -m scripts.license_check --json
 
+      # Vendored 源码门禁：license_check 只读 pyproject.toml / package.json，
+      # 把上游代码文件复制进仓库不会碰这两个清单，CI 会全绿——这一步堵这个洞。
+      # 1) 校验 docs/licenses/vendored.json（repo/commit/spdx/files/license_file、
+      #    spdx 不在 denied_license_types、文件真实存在）；2) 登记文件前 15 行必须
+      #    含 SPDX-License-Identifier + Copyright；3) 反向扫描 backend/app、
+      #    frontend/src、backend/offline：未登记的 SPDX 头、denied repo 名一律红。
+      # 同样不加 --include-optional，理由见上一步。
+      - name: Vendored source gate
+        run: uv run python -m scripts.vendored_check
+
       # 依赖漏洞审计：advisory only，不阻塞主干。
       # 原因：1) requirements-pi.txt（树莓派部署清单）尚未落地，文件不存在时
       # 无输入可审计；2) PyPI 新披露的 CVE 不该让无关 PR 变红——发现后单独建
