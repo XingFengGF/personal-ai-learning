@@ -579,3 +579,72 @@ systemctl list-timers personal-ai-backup.timer --no-pager
 | RRF | Reciprocal Rank Fusion，倒数排名融合（k=60） |
 | L0–L4 | 导师提示梯度：L0 零 LLM → L4 完整讲解 |
 | 冷启动三档 | seqEnd5 / queNum5 / double_cold（PyEdmine 口径） |
+
+---
+
+## 从零学新主题（curriculum 模块，2026-12-06 上线）
+
+**能力**：用户输入任意主题（「傅里叶变换」「日本战国史」「Kubernetes 网络」），
+AI 拆成 8–25 个概念节点 + 前置关系，写入共享知识图谱，再按拓扑序排出从零开始的学习顺序。
+
+**为什么不新建学习引擎**：编排/排序/间隔/诊断规则已经存在（Beta 后验、AQSE 8 维、L0–L4 阶梯、
+间隔调度、诊断停止规则）。curriculum 只负责「把一个陌生主题变成图谱里的节点和边」，
+之后完全走既有链路。这也是它能一周内落地的原因。
+
+### 线上验收（2026-12-06，真实 LLM）
+
+| 步骤 | 结果 |
+|---|---|
+| 建主题 | `201`，status=`draft` |
+| 生成大纲 | `200`，**17–36s**，22–23 个节点，model=`deepseek-v4.1-flash` |
+| 写入图谱 | `200`，22 节点 + 34 边（另一轮 23 节点 + 37 边） |
+| 学习顺序 | `200`，拓扑序 L0→L11，深度正确 |
+| 删除主题 | `204`，图谱节点同步清理（**0 残留**） |
+
+实测产出质量（傅里叶变换，第二轮）：从「函数与图像」→「三角函数」→「欧拉公式」→「傅里叶级数」
+→「变换定义」→「DFT」→「FFT」→「频谱分析实战」，22 步、11 层依赖，顺序合理且无环。
+
+### 7 个接口
+
+| 方法 | 路径 | 说明 |
+|---|---|---|
+| POST | `/curriculum/topics` | 建主题（不调模型） |
+| GET | `/curriculum/topics` | 我的主题列表 |
+| GET | `/curriculum/topics/{id}` | 主题详情 |
+| DELETE | `/curriculum/topics/{id}` | 删除（级联清理图谱） |
+| POST | `/curriculum/topics/{id}/generate` | 生成大纲（校验后才存） |
+| POST | `/curriculum/topics/{id}/materialize` | 写入知识图谱 |
+| GET | `/curriculum/topics/{id}/path` | 从零开始的学习顺序 |
+
+### 大纲校验（模型输出不可用是常态，不是异常）
+
+| 规则 | 违反后果 |
+|---|---|
+| code 唯一非空 | `invalid_outline`，主题置 `failed` |
+| prereqs 不得悬空 | 同上 |
+| 不得成环（A→B→A） | 同上 |
+| difficulty ∈ 1–5 | 同上 |
+| 非 JSON | 重试 1 次后失败，原始输出截断 400 字存档 |
+
+### 图算法（`knowledge/graph_algo.py`，298 行，纯 stdlib）
+
+拓扑排序（Kahn，稳定 tie-break）、环检测（Tarjan SCC 迭代实现）、依赖深度、
+学习路径（目标前置闭包 + 拓扑序）。**全部自己实现**——教科书算法自己写不受许可约束，
+而两个代码质量最高的外部项目（`concept-dependency`、`dsh-learn-expert`）**都无 LICENSE**。
+
+实测：三元环正确识别、菱形 10 次结果一致、100 层深链不爆栈、2000 节点 0.002s。
+
+### 许可门禁（堵住 P0 漏洞）
+
+审计发现 `license_check` **只扫依赖清单**，粘开源代码进仓库 CI 仍全绿。新增：
+
+| 文件 | 作用 |
+|---|---|
+| `docs/licenses/vendored.json` | 登记「抄进来的代码」（当前为空） |
+| `docs/licenses/denied.json` | 4 个无许可项目 + 7 种禁用许可类型 |
+| `backend/scripts/vendored_check.py`（531 行） | 结构校验 + SPDX 头校验 + **反向扫描** |
+
+反向扫描 398 个源文件：有人粘贴带 SPDX 头的上游文件、或代码里出现禁用项目名，CI 直接红。
+
+> **AGPL 提醒**：AGPL §13「网络交互即分发」——内部团队用**不**豁免。
+> 现有 15 个审计项目里没有 AGPL，但新增依赖时必须查。
