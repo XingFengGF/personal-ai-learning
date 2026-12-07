@@ -17,10 +17,15 @@ from app.adapters.parse.base import (
     ProviderDisabled,
 )
 from app.adapters.parse.http_json import HttpJsonParseProvider
+from app.adapters.parse.local_document import (
+    LOCAL_DOCUMENT_CHANNEL,
+    LocalDocumentProvider,
+)
 from app.adapters.parse.text_passthrough import TextPassthroughProvider
 
 LOCAL_TEXT_CHANNEL = "text_passthrough"
 LOCAL_TEXT_ADAPTER = "adapters.parse.text"
+LOCAL_DOCUMENT_ADAPTER = "adapters.parse.local_document"
 
 #: Default adapters shipped with the repo. All four logical channels from
 #: ``parse_routing`` resolve to the same harmless placeholder until a real
@@ -59,6 +64,7 @@ class ParseProviderRegistry:
         *,
         http_provider_factory: ProviderFactory | None = None,
         local_provider: ParseProvider | None = None,
+        local_document_provider: ParseProvider | None = None,
         adapter_loader: Callable[[str, str, dict[str, Any]], ParseProvider] | None = None,
     ) -> None:
         self._config = config
@@ -66,12 +72,17 @@ class ParseProviderRegistry:
             lambda channel, conf: HttpJsonParseProvider(channel, conf)
         )
         self._local = local_provider or TextPassthroughProvider()
+        self._local_document = local_document_provider or LocalDocumentProvider()
         self._adapter_loader = adapter_loader
         self._instances: dict[tuple[str, ...], ParseProvider] = {}
 
     @property
     def local_provider(self) -> ParseProvider:
         return self._local
+
+    @property
+    def local_document_provider(self) -> ParseProvider:
+        return self._local_document
 
     def section(self, space_id: UUID | str | None) -> dict[str, Any]:
         section = self._config.get(space_id, "parse_providers", {})
@@ -80,6 +91,10 @@ class ParseProviderRegistry:
     def resolve(self, space_id: UUID | str | None, channel: str) -> ParseProvider:
         if channel == LOCAL_TEXT_CHANNEL:
             return self._local
+        if channel == LOCAL_DOCUMENT_CHANNEL:
+            # Built-in, never disableable: it is the local-first path and makes
+            # "binary upload works without any cloud key" a structural property.
+            return self._local_document
         conf = self.section(space_id).get(channel)
         if not isinstance(conf, dict):
             raise ProviderDisabled(channel, "not_configured")

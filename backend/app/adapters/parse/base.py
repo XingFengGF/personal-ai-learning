@@ -54,6 +54,10 @@ class ParseSource:
     text: str | None = None
     page_count: int = 0
     metadata: dict[str, Any] = field(default_factory=dict)
+    #: Original bytes, only populated for *local* providers (they run in-process
+    #: and never leave the machine). External providers receive ``text`` (already
+    #: scrubbed) or the object-storage ``uri`` — never raw content.
+    content: bytes | None = None
 
 
 @dataclass(frozen=True, slots=True)
