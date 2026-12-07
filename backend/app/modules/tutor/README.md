@@ -82,6 +82,22 @@
   `accept_hint` → 系统回合），前端可据此定位，不再恒为 `null`。
 - **空回复即降级**：模型返回空串/纯空白时按 `DEGRADED_REPLY` 兜底，并标记
   `reply_source="degraded"`、`degraded=true`，绝不把模板文案伪装成 `"llm"`。
+- **题干进提示词前截断到 2000 字**（`prompts.MAX_QUESTION_STEM_CHARS`）：题库的
+  题干是无长度限制的 Text，整段拼进提示词会撑爆上下文（超时 → 被当成"降级"）。
+  截断在提示词里**不留痕迹**（否则"已截断"会跟着系统消息被模型复述给学生），
+  只在日志里 warning；两个入口（导师对话、rubric 评分）都走 `clip_question_stem`。
+  同一类问题还有历史消息：单条学习者消息上限 8000 字、服务层只回放最近 12 条，
+  但 12 × 8000 仍可达 9.6 万字，故 `trim_history` 再按 12000 字预算从旧到新丢弃。
+  上游要彻底解决，应在题库导入时限制题干长度。
+- **会话只能本人读**：`_fetch_row` 强制要求 `user_id` 并带 `user_id` 过滤，只带
+  `space_id` 的上下文（开发头、服务令牌）会得到 401 `user_required`，同一空间
+  的其他账号得到 404；不存在"只按空间查"的旁路。
+- **拒绝提示的作用域 = 整道题**（产品决策，2026-12-07）：`decline_hint` 之后本题的
+  自动升降梯完全静音（不再弹"需要提示吗"，也不会自动升级），对应项目书 252
+  "同一题内不再重复弹出提示"。但这不是锁：学生自己点"接受提示"（`accept_hint`）
+  会清掉该标记并恢复自动升级——系统不再主动问，学生主动要仍然给。这条规则由
+  `test_decline_blocks_further_offers_for_the_question` 和
+  `test_explicit_accept_lifts_a_previous_decline` 两条测试钉住，不是口头约定。
 
 ## 扩展点
 

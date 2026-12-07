@@ -13,14 +13,27 @@ through ``TutorService.view_solution`` — no model call at all.
 
 from __future__ import annotations
 
+import logging
 from collections.abc import Sequence
 from typing import Any
 
 from app.kernel.contracts.llm import Message
 
+logger = logging.getLogger(__name__)
+
 PROMPT_VERSION = "tutor.prompts.v1"
 
 RUBRIC_PROMPT_VERSION = f"{PROMPT_VERSION}.rubric"
+
+#: Hard cap on the question stem inserted into a prompt (#19). The question bank
+#: stores stems as free text with no length limit, so a runaway paste would
+#: otherwise become a prompt-size explosion (timeout / 4xx → degraded answer).
+MAX_QUESTION_STEM_CHARS = 2000
+
+#: Budget for the replayed conversation (#19 sibling). The service already keeps
+#: only the last 12 turns, but each turn may be an 8000-character paste, so 12
+#: turns can still reach ~96k characters. Keep the newest turns that fit.
+MAX_HISTORY_CHARS = 12000
 
 #: Deterministic fallback text when the gateway is unavailable (project book
 #: 7.1 step 6 "友好失败"): never fabricate an answer, never pretend success.
@@ -86,6 +99,58 @@ def system_prompt(level: str) -> str:
     return f"{SYSTEM_TUTOR}\n{guidance}"
 
 
+def clip_question_stem(text: str, *, limit: int = MAX_QUESTION_STEM_CHARS) -> str:
+    """Bound the question text that goes into a prompt (#19).
+
+    The question bank stores the stem as free ``Text`` and nothing upstream caps
+    it. A pasted 50k-character stem used to be shipped verbatim, burning the
+    whole context window and ending as a timeout/4xx that the caller then saw as
+    a degraded answer.
+
+    Truncation is silent *in the prompt* on purpose: any marker such as
+    "题干过长" would sit in a system message and could be echoed back to the
+    learner. The operator-facing signal is the warning log below instead.
+    """
+
+    stem = text.strip()
+    if len(stem) <= limit:
+        return stem
+    logger.warning(
+        "题干过长，已截断后才拼进提示词（原 %s 字，保留前 %s 字）", len(stem), limit
+    )
+    return stem[:limit].rstrip()
+
+
+def trim_history(
+    history: Sequence[Message], *, limit: int = MAX_HISTORY_CHARS
+) -> list[Message]:
+    """Keep the newest conversational turns that fit the character budget.
+
+    Same class of defect as #19: individual inputs are bounded (a learner turn
+    is capped at 8000 chars by the request schema) but their *sum* is not, so a
+    long session or a series of pastes can still build an oversized prompt.
+    Oldest turns are dropped first; their absence is logged, not silent.
+    """
+
+    usable = [item for item in history if item.role in ("user", "assistant")]
+    kept: list[Message] = []
+    total = 0
+    for item in reversed(usable):
+        size = len(item.content)
+        if kept and total + size > limit:
+            break
+        total += size
+        kept.append(item)
+    kept.reverse()
+    if len(kept) < len(usable):
+        logger.warning(
+            "历史消息超出预算，已丢弃较早的 %s 条（保留 %s 字）",
+            len(usable) - len(kept),
+            limit,
+        )
+    return kept
+
+
 def build_tutor_messages(
     *,
     level: str,
@@ -103,7 +168,7 @@ def build_tutor_messages(
     messages: list[Message] = [Message(role="system", content=system_prompt(level))]
     if question_stem:
         messages.append(
-            Message(role="system", content=f"【题目】\n{question_stem.strip()}")
+            Message(role="system", content=f"【题目】\n{clip_question_stem(question_stem)}")
         )
     if error_type:
         # Provenance matters: this value arrives straight from the learner's own
@@ -119,9 +184,8 @@ def build_tutor_messages(
                 ),
             )
         )
-    for item in history:
-        if item.role in ("user", "assistant"):
-            messages.append(Message(role=item.role, content=item.content))
+    for item in trim_history(history):
+        messages.append(Message(role=item.role, content=item.content))
     messages.append(Message(role="user", content=learner_message))
     return messages
 
@@ -142,7 +206,7 @@ def build_rubric_messages(
 
     parts: list[str] = [RUBRIC_SYSTEM]
     if question_stem:
-        parts.append(f"【题目】\n{question_stem.strip()}")
+        parts.append(f"【题目】\n{clip_question_stem(question_stem)}")
     if error_taxonomy:
         parts.append("【允许的错误类型枚举】" + "、".join(str(item) for item in error_taxonomy))
     if solution_steps:
@@ -164,11 +228,14 @@ def build_rubric_messages(
 __all__ = [
     "DEGRADED_REPLY",
     "LEVEL_GUIDANCE",
+    "MAX_QUESTION_STEM_CHARS",
     "PROMPT_VERSION",
     "RUBRIC_JSON_SCHEMA",
     "RUBRIC_PROMPT_VERSION",
     "SYSTEM_TUTOR",
     "build_rubric_messages",
     "build_tutor_messages",
+    "clip_question_stem",
+    "trim_history",
     "system_prompt",
 ]

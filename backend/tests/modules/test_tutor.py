@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import logging
 from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -1409,6 +1410,37 @@ class TestTutorService:
         assert reloaded.hint_declined is True
         assert reloaded.current_hint_level == "L0"
 
+    async def test_explicit_accept_lifts_a_previous_decline(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#10: documented semantics — a refusal silences *automatic* escalation.
+
+        Product decision (2026-12-07): refusing means "stop asking me for the
+        rest of this question". The learner asking for help is not the system
+        asking, so ``accept_hint`` still works and re-arms the ladder. This test
+        pins that documented behaviour instead of leaving it to chance.
+        """
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=3)
+        service = build_service(db, config)
+        view = await service.create_session(ctx)
+
+        await service.decline_hint(ctx, view.session_id)
+        assert (await service.get_session(ctx, view.session_id)).hint_declined is True
+
+        accepted = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert accepted.hint_level == "L1"
+        assert (await service.get_session(ctx, view.session_id)).hint_declined is False
+
+        latest = None
+        for message in ("还是不会", "再想想", "完全卡住"):
+            latest = await service.respond(
+                ctx, view.session_id, TurnInput(message=message, error_type="concept_error")
+            )
+        assert latest is not None
+        assert latest.hint_level == "L2", "automatic escalation resumes after the lift"
+
     async def test_pause_stops_escalation_but_records(
         self, db, config: ConfigRegistry
     ) -> None:
@@ -1678,6 +1710,93 @@ class TestTutorService:
         joined = "\n".join(item.content for item in messages)
         assert "学习者自报" in joined
         assert "已落库" not in joined
+
+    def test_overlong_question_stem_is_truncated_before_the_prompt(self, caplog) -> None:
+        """#19: an uncapped stem turns into a prompt-size explosion."""
+        from app.modules.tutor.prompts import (
+            MAX_QUESTION_STEM_CHARS,
+            build_rubric_messages,
+            build_tutor_messages,
+            clip_question_stem,
+        )
+
+        stem = "题" * 50_000
+        with caplog.at_level(logging.WARNING, logger="app.modules.tutor.prompts"):
+            messages = build_tutor_messages(
+                level="L1", learner_message="不会", question_stem=stem
+            )
+        question_message = next(
+            item for item in messages if item.content.startswith("【题目】")
+        )
+        assert question_message.content == "【题目】\n" + "题" * MAX_QUESTION_STEM_CHARS
+        # The cut must stay invisible to the learner: no "已截断" marker can ride
+        # along in a system message and get echoed back in an answer.
+        assert "截断" not in question_message.content
+        assert "题干过长" in caplog.text, "operators still need a signal"
+
+        rubric_messages = build_rubric_messages(
+            self_explanation="因为所以", question_stem=stem
+        )
+        rubric_payload = "\n".join(item.content for item in rubric_messages)
+        assert len(rubric_payload) <= MAX_QUESTION_STEM_CHARS + 600
+        assert "截断" not in rubric_payload
+
+        # A normal stem is returned untouched: no trimming of the tail.
+        short = "已知 x+1=2，求 x。"
+        assert clip_question_stem(short) == short
+
+    def test_overlong_history_is_trimmed_to_the_newest_turns(self, caplog) -> None:
+        """#19 sibling: 12 turns x 8000 chars still blows the prompt budget."""
+        from app.modules.tutor.prompts import MAX_HISTORY_CHARS, build_tutor_messages
+
+        history = [
+            Message(role="user" if index % 2 == 0 else "assistant", content="旧" * 4000)
+            for index in range(40)
+        ]
+        with caplog.at_level(logging.WARNING, logger="app.modules.tutor.prompts"):
+            messages = build_tutor_messages(
+                level="L1", learner_message="现在呢", history=history
+            )
+        replayed = [item for item in messages if item.role in ("user", "assistant")]
+        assert replayed[-1].content == "现在呢"
+        past = replayed[:-1]
+        assert past, "the newest turn is always kept"
+        assert sum(len(item.content) for item in past) <= MAX_HISTORY_CHARS
+        assert past[-1].content == history[-1].content, "newest turns win"
+        assert "历史消息超出预算" in caplog.text
+
+    async def test_space_only_context_cannot_open_a_session(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N3: space-only callers used to read any session in the space."""
+        owner = make_ctx()
+        service = build_service(db, config)
+        view = await service.create_session(owner)
+
+        space_only = RequestContext(
+            user_id=None,
+            space_id=owner.space_id,
+            role="owner",
+            request_id="test-request",
+            trace_id="test-trace",
+        )
+        with pytest.raises(AppError) as error:
+            await service.get_session(space_only, view.session_id)
+        assert error.value.code == "user_required"
+        assert error.value.status_code == 401
+
+    async def test_another_user_in_the_same_space_gets_not_found(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N3: same space, different learner → the row must not be reachable."""
+        owner = make_ctx()
+        service = build_service(db, config)
+        view = await service.create_session(owner)
+        intruder = make_ctx(space_id=owner.space_id)
+
+        with pytest.raises(AppError) as error:
+            await service.get_session(intruder, view.session_id)
+        assert error.value.code == "tutor_session_not_found"
 
     async def test_degraded_reply_is_persisted_on_the_turn(
         self, db, config: ConfigRegistry
@@ -1951,6 +2070,40 @@ class TestTutorAPI:
         )
         assert declined.status_code == 200
         assert declined.json()["hint_declined"] is True
+
+    def test_session_reads_are_scoped_to_the_owner(self, client) -> None:
+        """N3: a session is personal data even inside the same space."""
+        owner = api_headers()
+        created = client.post("/api/v1/tutor/sessions", headers=owner)
+        assert created.status_code == 200, created.text
+        session_id = created.json()["session_id"]
+        space_id = owner["X-Space-Id"]
+
+        same_space_other_user = {
+            "X-Space-Id": space_id,
+            "X-User-Id": str(uuid4()),
+            "X-Role": "owner",
+        }
+        hidden = client.get(
+            f"/api/v1/tutor/sessions/{session_id}", headers=same_space_other_user
+        )
+        assert hidden.status_code == 404, hidden.text
+        assert hidden.json()["error"]["code"] == "tutor_session_not_found"
+
+        space_only = {"X-Space-Id": space_id, "X-Role": "owner"}
+        anonymous = client.get(
+            f"/api/v1/tutor/sessions/{session_id}", headers=space_only
+        )
+        assert anonymous.status_code == 401, anonymous.text
+        assert anonymous.json()["error"]["code"] == "user_required"
+
+        # The write path funnels through the same guard, not just GET.
+        turn = client.post(
+            f"/api/v1/tutor/sessions/{session_id}/turn",
+            json={"message": "我还是不会"},
+            headers=space_only,
+        )
+        assert turn.status_code == 401, turn.text
 
     def test_llm_health_does_not_500(self, client) -> None:
         response = client.get("/api/v1/tutor/llm/health", headers=api_headers())

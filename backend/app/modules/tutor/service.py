@@ -160,13 +160,17 @@ class DefaultTutorService(TutorService):
     # ------------------------------------------------------------- persistence
     async def _fetch_row(self, ctx: RequestContext, session_id: UUID) -> TutorSession:
         space_id = self._require_space(ctx)
+        # N3: a session belongs to exactly one learner, so the owner filter is
+        # mandatory — not "only when the caller happens to carry a user_id".
+        # Space-only contexts (dev headers, service tokens) used to read any
+        # session in the space; they now fail with 401 user_required instead.
+        user_id = self._require_user(ctx)
         async with self.db.session() as session:
             statement = select(TutorSession).where(
                 TutorSession.id == session_id,
                 TutorSession.space_id == space_id,
+                TutorSession.user_id == user_id,
             )
-            if ctx.user_id is not None:
-                statement = statement.where(TutorSession.user_id == ctx.user_id)
             row = (await session.execute(statement)).scalars().first()
         if row is None:
             raise NotFound("tutor_session_not_found", "导师会话不存在")
@@ -795,6 +799,13 @@ class DefaultTutorService(TutorService):
         ctx: RequestContext,
         session_id: UUID,
     ) -> TutorSessionView:
+        """Refuse hints for the rest of this question (#10).
+
+        Scope is deliberately the whole question (项目书 252): the automatic
+        ladder goes silent until the learner explicitly asks again — that
+        explicit ask goes through :meth:`accept_hint`, which clears the flag.
+        """
+
         row = await self._fetch_row(ctx, session_id)
         cfg = self._ladder_config(row.space_id, auto_hint=row.auto_hint)
         updated = await self._merge(row, hint_declined=True, hint_offered=False)
