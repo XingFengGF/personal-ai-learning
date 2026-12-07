@@ -33,12 +33,14 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.adapters.parse import (
+    LOCAL_DOCUMENT_CHANNEL,
     LOCAL_TEXT_CHANNEL,
     ParseProvider,
     ParseProviderRegistry,
     ParseSource,
     ProviderDisabled,
     is_text_source,
+    supported_document_mime,
 )
 from app.kernel.config.registry import ConfigRegistry
 from app.kernel.contracts.context import RequestContext
@@ -62,6 +64,7 @@ from app.modules.ingestion.options import (
     chunking_policy,
     month_start,
     now_utc,
+    parse_policy as configured_parse_policy,
     parse_profile as configured_parse_profile,
     pii_policy,
     polling_policy,
@@ -263,6 +266,7 @@ class DocumentPipeline(DocumentParser):
         providers = self._providers.section(space_id)
         budget = budget_policy(self._config, space_id)
         pii = pii_policy(self._config, space_id)
+        parse_policy = configured_parse_policy(self._config, space_id)
         provider_rows: list[dict[str, Any]] = []
         for channel, conf in sorted(providers.items()):
             if not isinstance(conf, dict):
@@ -273,6 +277,10 @@ class DocumentPipeline(DocumentParser):
                     "enabled": bool(conf.get("enabled", False)),
                     "adapter": conf.get("adapter"),
                     "free_tier": bool(conf.get("free_tier", False)),
+                    "capabilities": list(conf.get("capabilities") or []),
+                    "formats": list(conf.get("formats") or []),
+                    "pricing": conf.get("pricing"),
+                    "compliance": conf.get("compliance"),
                 }
             )
         return {
@@ -281,10 +289,76 @@ class DocumentPipeline(DocumentParser):
             "routing": _sanitize(copy.deepcopy(routing) if isinstance(routing, dict) else {}),
             "providers": provider_rows,
             "local_channel": LOCAL_TEXT_CHANNEL,
+            "local_document_channel": LOCAL_DOCUMENT_CHANNEL,
+            "parse_policy": _sanitize(parse_policy),
             "budget": _sanitize(budget),
             "pii_policy": _sanitize(pii),
             "config_version": self._config.get_version(),
         }
+
+    # ------------------------------------------------------------ local parse
+    def _local_document_eligible(self, document: SourceDocument) -> bool:
+        """Whether ``local_document`` should be tried before any cloud channel."""
+
+        policy = configured_parse_policy(self._config, document.space_id)
+        if not policy.get("local_first", True):
+            return False
+        if not policy.get("local_channels"):
+            return False
+        kind = supported_document_mime(document.mime or "", document.name or "")
+        if kind is None:
+            return False
+        allowed = policy.get("local_mimes") or []
+        mime = (document.mime or "").lower()
+        if not allowed:
+            # An explicitly emptied list means "no local MIME types", not
+            # "everything" — otherwise a space could never switch local parsing
+            # off through ``local_mimes``.
+            return False
+        return mime in allowed or (not mime and kind in {"pdf", "docx"})
+
+    def _fallback_usable(self, space_id: UUID, channel: str, local_result: bool) -> bool:
+        """Whether a quality escalation may actually run this channel.
+
+        Checks the policy switch *and* provider resolution, because a fallback
+        that is configured but disabled (the shipped default for every cloud
+        channel) must produce ``needs_cloud_parse`` instead of a confusing
+        ``provider_disabled`` after a pointless re-route.
+        """
+
+        if local_result:
+            policy = configured_parse_policy(self._config, space_id)
+            if not policy.get("escalate_to_cloud", True):
+                return False
+        try:
+            self._resolve_provider(space_id, channel)
+        except ProviderDisabled:
+            return False
+        return True
+
+    async def _read_source_bytes(
+        self, space_id: UUID, document: SourceDocument
+    ) -> bytes | None:
+        """Load the original bytes for an in-process parser (never for egress)."""
+
+        uri = document.storage_uri
+        if not uri:
+            return None
+        key = storage_key_from_uri(uri)
+        if not key:
+            return None
+        try:
+            storage = self.object_storage(space_id)
+            return await asyncio.to_thread(storage.get, key)
+        except Exception:  # noqa: BLE001 - missing object is a skipped channel
+            logger.warning(
+                "读取对象存储失败，跳过本地解析: document=%s key=%s",
+                document.id,
+                key,
+                exc_info=True,
+            )
+            return None
+
 
     def config_snapshot(self, space_id: UUID) -> dict[str, Any]:
         return {
@@ -680,6 +754,14 @@ class DocumentPipeline(DocumentParser):
         text = _document_text(document)
         text_source = is_text_source(document.mime, document.name)
         candidates: list[str] = []
+        # Local-first: a PDF/DOCX is parsed in-process before any cloud channel is
+        # even resolved. Escalation (quality → fallback) happens in ``_step_poll``;
+        # once a task has been escalated we must NOT prepend the local channel
+        # again, or the cloud retry would never be reached.
+        escalated = bool((task.payload or {}).get("confidence_retry_used"))
+        local_blocked = bool((task.payload or {}).get("local_parse_skipped"))
+        if not escalated and not local_blocked and self._local_document_eligible(document):
+            candidates.append(LOCAL_DOCUMENT_CHANNEL)
         for candidate in (task.channel, decision.get("fallback")):
             if isinstance(candidate, str) and candidate and candidate not in candidates:
                 candidates.append(candidate)
@@ -825,6 +907,12 @@ class DocumentPipeline(DocumentParser):
                 task.payload = payload
                 egress_text = outcome.text
 
+        content_bytes: bytes | None = None
+        if channel == LOCAL_DOCUMENT_CHANNEL:
+            # Local parsers run in-process, so they may see the raw bytes. This
+            # branch is unreachable for external channels by construction.
+            content_bytes = await self._read_source_bytes(task.space_id, document)
+
         source = ParseSource(
             source_type="document",
             source_id=str(document.id),
@@ -842,6 +930,7 @@ class DocumentPipeline(DocumentParser):
                 "storage_key": storage_key_from_uri(document.storage_uri),
                 "binary": _document_text(document) is None,
             },
+            content=content_bytes,
         )
 
         next_attempt = int(task.attempt_count or 0) + 1
@@ -856,6 +945,10 @@ class DocumentPipeline(DocumentParser):
             payload = dict(task.payload or {})
             skipped[channel] = exc.reason
             payload["channel_skipped"] = skipped
+            if channel == LOCAL_DOCUMENT_CHANNEL:
+                # Corrupt/unsupported bytes: do not retry the same local parse on
+                # every advance, but let a configured cloud channel try once.
+                payload["local_parse_skipped"] = exc.reason
             task.payload = payload
             remaining = [candidate for candidate in candidates if candidate not in skipped]
             if not remaining:
@@ -1027,8 +1120,16 @@ class DocumentPipeline(DocumentParser):
                 return _STOP
 
         decision = _decision(task)
+        quality = result.payload.get("quality") if isinstance(result.payload, dict) else None
+        quality = dict(quality) if isinstance(quality, dict) else {}
+        if quality:
+            payload = dict(task.payload or {})
+            payload["quality"] = quality
+            task.payload = payload
+        local_result = not _provider_external(provider)
         min_confidence = _float_or_none(decision.get("min_confidence"))
         confidence = result.confidence
+        accept_with_review = False
         if (
             min_confidence is not None
             and confidence is not None
@@ -1036,12 +1137,14 @@ class DocumentPipeline(DocumentParser):
         ):
             fallback = decision.get("fallback")
             already_retried = bool((task.payload or {}).get("confidence_retry_used"))
-            if (
+            fallback_usable = (
                 isinstance(fallback, str)
                 and fallback
                 and fallback != task.channel
                 and not already_retried
-            ):
+                and self._fallback_usable(task.space_id, fallback, local_result)
+            )
+            if fallback_usable:
                 assert_transition(task.status, TaskStatus.QUEUED.value)
                 task.status = TaskStatus.QUEUED.value
                 task.channel = fallback
@@ -1049,28 +1152,84 @@ class DocumentPipeline(DocumentParser):
                 task.next_poll_at = now
                 payload = dict(task.payload or {})
                 payload["confidence_retry_used"] = True
-                payload["fallback_reason"] = "low_confidence"
+                payload["fallback_reason"] = (
+                    "local_quality" if local_result and quality.get("needs_cloud") else "low_confidence"
+                )
                 payload["first_confidence"] = confidence
                 payload["router_decision"] = {
                     **decision,
                     "reason": f"{decision.get('reason', '')}:low_confidence_fallback",
                     "selected": fallback,
-                    "fallback_reason": "low_confidence",
+                    "fallback_reason": payload["fallback_reason"],
                 }
                 task.payload = payload
                 await session.flush()
                 return _CONTINUE
+            if local_result:
+                # Local extraction is best-effort: a low-confidence result with no
+                # *usable* cloud fallback is kept, but every node is flagged for
+                # human review instead of failing the whole upload or inventing
+                # content. A fallback that exists in config but is disabled must
+                # not turn a scanned PDF into "provider_disabled".
+                accept_with_review = True
+                payload = dict(task.payload or {})
+                payload["quality_escalation"] = {
+                    "available": False,
+                    "reason": (
+                        "escalation_disabled"
+                        if not configured_parse_policy(
+                            self._config, task.space_id
+                        ).get("escalate_to_cloud", True)
+                        else "no_usable_cloud_fallback"
+                    ),
+                    "configured_fallback": fallback,
+                    "quality": quality,
+                }
+                task.payload = payload
+                logger.warning(
+                    "本地解析置信度偏低且无云回退通道，结果标记待人工确认: task=%s "
+                    "confidence=%s min=%s needs_cloud=%s",
+                    task.id,
+                    confidence,
+                    min_confidence,
+                    bool(quality.get("needs_cloud")),
+                )
+            else:
+                self._fail_task(
+                    task,
+                    document,
+                    "low_confidence",
+                    f"解析置信度 {confidence} 低于阈值 {min_confidence}，无可用回退通道",
+                    now,
+                    extra={"confidence": confidence, "min_confidence": min_confidence},
+                )
+                return _STOP
+
+        nodes = _normalize_nodes(result.payload, task.document_id)
+        if not nodes and local_result and quality.get("needs_cloud"):
             self._fail_task(
                 task,
                 document,
-                "low_confidence",
-                f"解析置信度 {confidence} 低于阈值 {min_confidence}，无可用回退通道",
+                "needs_cloud_parse",
+                "本地解析未提取到可用文本层（疑似扫描件），需要 OCR 或启用云解析通道；"
+                "系统不会凭空生成内容",
                 now,
-                extra={"confidence": confidence, "min_confidence": min_confidence},
+                extra={"quality": quality},
             )
             return _STOP
-
-        nodes = _normalize_nodes(result.payload, task.document_id)
+        if accept_with_review:
+            nodes = [
+                DocNode(
+                    node_id=node.node_id,
+                    node_type=node.node_type,
+                    content=node.content,
+                    page_no=node.page_no,
+                    source_bbox=node.source_bbox,
+                    source_page=node.source_page,
+                    metadata={**node.metadata, "needs_review": True},
+                )
+                for node in nodes
+            ]
         if not nodes:
             self._fail_task(
                 task,
@@ -1133,6 +1292,12 @@ class DocumentPipeline(DocumentParser):
             **dict(document.doc_metadata or {}),
             "page_count": int(result.payload.get("page_count") or _page_count(document)),
             "chunk_count": len(drafts),
+            "parse_quality": quality or None,
+            "parse_warnings": list(quality.get("warnings") or []) if quality else [],
+            "parser": quality.get("parser") if quality else task.channel,
+            "needs_review_chunks": sum(
+                1 for node in nodes if node.metadata.get("needs_review")
+            ),
         }
 
         assert_transition(task.status, TaskStatus.SUCCEEDED.value)
@@ -1140,17 +1305,27 @@ class DocumentPipeline(DocumentParser):
         task.next_poll_at = None
         task.last_error = None
         payload = dict(task.payload or {})
+        created_at = as_utc(task.created_at)
+        elapsed_ms = (
+            round(max(0.0, (now - created_at).total_seconds() * 1000), 1)
+            if created_at is not None
+            else None
+        )
         payload["result"] = {
             "nodes": [_node_to_payload(node) for node in nodes],
             "page_bboxes": list(result.payload.get("page_bboxes") or []),
             "page_count": int(result.payload.get("page_count") or _page_count(document)),
             "channel_used": task.channel,
+            "provider": quality.get("parser") if quality else task.channel,
             "confidence": confidence,
             "cost_credits": cost,
+            "elapsed_ms": elapsed_ms,
+            "attempts": int(task.attempt_count or 0),
             "external_task_id": task.external_task_id,
             "pii_scrubbed": bool(pii_state.get("scrubbed")),
             "chunk_count": len(drafts),
             "index_version": index_version,
+            "quality": quality or None,
         }
         task.payload = payload
         await session.flush()
@@ -1442,7 +1617,20 @@ class DocumentPipeline(DocumentParser):
         )
 
     # --------------------------------------------------------------- embedding
-    async def embed_chunk(self, ctx: RequestContext, chunk_id: UUID) -> tuple[UUID, int]:
+    async def embed_chunk(
+        self,
+        ctx: RequestContext,
+        chunk_id: UUID,
+        *,
+        force: bool = False,
+    ) -> tuple[UUID, int]:
+        """Embed one chunk and mirror the vector into ``embedding_vec``.
+
+        Idempotent: the same chunk, same model and same dimension returns the
+        existing vector without a second provider call (and thus without a second
+        bill). ``force=True`` re-embeds after a model change.
+        """
+
         space_id = _require_space(ctx)
         llm = self._resolve_llm()
         if llm is None:
@@ -1451,27 +1639,113 @@ class DocumentPipeline(DocumentParser):
                 "当前部署未注册 LLMClient.embed 提供者，无法生成向量",
                 details={"hint": "由 tutor/LLM 网关模块注册 LLMClient 后可用"},
             )
+        expected = self._embedding_settings(space_id)
         async with self._db.session() as session:
             chunk = await repo.get_chunk_scoped(session, space_id, chunk_id)
             if chunk is None:
                 from app.modules.ingestion.state import ChunkNotFound
 
                 raise ChunkNotFound("chunk_not_found", "知识块不存在")
-            vectors = await llm.embed(ctx, [chunk.content], purpose=EmbedPurpose.DOCUMENT)
+            if (
+                not force
+                and chunk.embedding
+                and chunk.embedding_dim == expected["dim"]
+                and chunk.embedding_model == expected["model"]
+            ):
+                return chunk.id, int(chunk.embedding_dim or len(chunk.embedding))
+            try:
+                vectors = await llm.embed(
+                    ctx, [chunk.content], purpose=EmbedPurpose.DOCUMENT
+                )
+            except Exception as exc:  # noqa: BLE001 - normalize provider failures
+                await self._record_embedding_failure(chunk_id, exc)
+                raise EmbeddingUnavailable(
+                    "embedding_failed",
+                    f"embedding 提供者调用失败：{exc}",
+                ) from exc
             if not vectors or not vectors[0]:
+                await self._record_embedding_failure(
+                    chunk_id, "embedding_empty_response"
+                )
                 raise EmbeddingUnavailable(
                     "embedding_empty_response",
                     "embedding 提供者返回空向量",
                 )
             vector = [float(value) for value in vectors[0]]
+            expected_dim = int(expected["dim"] or 0)
+            if expected_dim > 0 and len(vector) != expected_dim:
+                message = (
+                    f"向量维度 {len(vector)} 与配置 llm.embedding.dim="
+                    f"{expected_dim} 不一致（模型 {expected['model']}）"
+                )
+                await self._record_embedding_failure(chunk_id, message)
+                raise EmbeddingUnavailable(
+                    "embedding_dim_mismatch",
+                    message,
+                    details={
+                        "expected_dim": expected_dim,
+                        "actual_dim": len(vector),
+                        "model": expected["model"],
+                    },
+                )
+            if expected_dim <= 0:
+                # No configured dimension: accept the provider's and record it, so
+                # the pgvector cast uses the real width instead of failing on 0.
+                logger.warning(
+                    "llm.embedding.dim 未配置，按提供者返回维度记账: chunk=%s dim=%s",
+                    chunk_id,
+                    len(vector),
+                )
             version = await repo.current_index_version(session, space_id) + 1
             chunk.embedding = vector
+            chunk.embedding_model = expected["model"]
+            chunk.embedding_dim = len(vector)
+            chunk.embedded_at = now_utc()
+            chunk.embedding_error = None
             chunk.index_version = version
             document = await repo.get_document(session, space_id, chunk.source_id)
             if document is not None:
                 document.index_version = max(int(document.index_version or 1), version)
             await session.flush()
+            wrote_vec = await repo.write_embedding_vec(session, chunk.id, vector)
+            if not wrote_vec and self._is_postgres():
+                document = await repo.get_document(session, space_id, chunk.source_id)
+                if document is not None:
+                    document.doc_metadata = {
+                        **dict(document.doc_metadata or {}),
+                        "pgvector_write_failed": True,
+                        "pgvector_write_failed_at": now_utc().isoformat(),
+                    }
             return chunk.id, len(vector)
+
+    async def _record_embedding_failure(self, chunk_id: UUID, error: Any) -> None:
+        """Persist the failure in a fresh session so the rollback cannot erase it."""
+
+        message = str(error)[:512]
+        try:
+            async with self._db.session() as session:
+                await repo.set_embedding_error(session, chunk_id, message)
+        except Exception:  # noqa: BLE001 - diagnostics must never mask the error
+            logger.warning("记录 embedding 失败信息时出错: chunk=%s", chunk_id, exc_info=True)
+
+    def _embedding_settings(self, space_id: UUID) -> dict[str, Any]:
+        conf = self._config.get(space_id, "llm", {}) or {}
+        embedding = conf.get("embedding") if isinstance(conf, dict) else None
+        embedding = embedding if isinstance(embedding, dict) else {}
+        model = embedding.get("model_alias")
+        dim = embedding.get("dim")
+        try:
+            dimension = int(dim)
+        except (TypeError, ValueError):
+            dimension = 0
+        return {
+            "model": str(model) if isinstance(model, str) and model else "embed",
+            "dim": dimension or 0,
+        }
+
+    def _is_postgres(self) -> bool:
+        dialect = getattr(getattr(self._db, "engine", None), "dialect", None)
+        return getattr(dialect, "name", "") == "postgresql"
 
     def _resolve_llm(self) -> LLMClient | None:
         if self._llm_resolver is None:

@@ -118,6 +118,13 @@
     "window_days": 7,
     "accountability_days": 7
   },
+  "parse_policy": {
+    "local_first": true,
+    "escalate_to_cloud": true,
+    "local_mimes": ["application/pdf", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
+    "local_channels": ["local_document"],
+    "_note": "本地优先：PDF/DOCX 先由 local_document 进程内解析；置信度不足或扫描件再按 parse_routing.fallback 升级云通道。local_first=false 恢复全部走云。"
+  },
   "parse_routing": {
     "k12": {
       "primary": "edu_mark_agent",
@@ -235,10 +242,21 @@
     "retention_external_days": 0,
     "audit_every_call": true
   },
-  "pricing": {},
+  "pricing": {
+    "tutor_economy": {"status": "unknown", "in": null, "out": null, "unit": "1m", "currency": null, "provider": null, "source": null, "checked_at": null, "verified": false, "_note": "网关实际模型与官方价目未核对：按未定价记账，不估算"},
+    "tutor_quality": {"status": "unknown", "in": null, "out": null, "unit": "1m", "currency": null, "provider": null, "source": null, "checked_at": null, "verified": false, "_note": "同上"},
+    "tutor_main": {"status": "unknown", "in": null, "out": null, "unit": "1m", "currency": null, "provider": null, "source": null, "checked_at": null, "verified": false, "_note": "同上"},
+    "embed": {"status": "unknown", "in": null, "out": null, "unit": "1m", "currency": null, "provider": null, "source": null, "checked_at": null, "verified": false, "_note": "embedding 单价未核：按未定价记账"}
+  },
   "parse_providers": {
     "edu_mark_agent": {
       "adapter": "adapters.parse.edu",
+      "capabilities": ["question_split", "answer_grading", "handwriting", "error_taxonomy"],
+      "formats": ["image/png", "image/jpeg", "application/pdf"],
+      "estimated_credits": null,
+      "estimated_credits_per_page": null,
+      "pricing": {"status": "unknown", "currency": null, "per_page": null, "per_task": null, "source": null, "checked_at": null, "verified": false, "_note": "教育批改按页/按题计费，官方价目未核：status=unknown，禁止估算"},
+      "compliance": {"status": "unverified", "retention_days": null, "training_use": null, "dpa_signed": false, "terms_checked_at": null, "pii_policy": "scrub_required", "allow_binary_egress": false},
       "enabled": false,
       "live": false,
       "base_url": "",
@@ -270,6 +288,12 @@
     },
     "cn_doc_parse": {
       "adapter": "adapters.parse.cn",
+      "capabilities": ["ocr", "layout", "formula_latex", "table", "handwriting"],
+      "formats": ["application/pdf", "image/png", "image/jpeg", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"],
+      "estimated_credits": null,
+      "estimated_credits_per_page": null,
+      "pricing": {"status": "unknown", "currency": null, "per_page": null, "per_task": null, "source": null, "checked_at": null, "verified": false, "_note": "整卷多模态解析按页计费，官方价目未核：status=unknown，禁止估算"},
+      "compliance": {"status": "unverified", "retention_days": null, "training_use": null, "dpa_signed": false, "terms_checked_at": null, "pii_policy": "scrub_required", "allow_binary_egress": false},
       "enabled": false,
       "live": false,
       "base_url": "",
@@ -301,6 +325,12 @@
     },
     "general_vl": {
       "adapter": "adapters.parse.vision",
+      "capabilities": ["ocr", "layout", "handwriting", "table"],
+      "formats": ["image/png", "image/jpeg", "application/pdf"],
+      "estimated_credits": null,
+      "estimated_credits_per_page": null,
+      "pricing": {"status": "unknown", "currency": null, "per_page": null, "per_task": null, "source": null, "checked_at": null, "verified": false, "_note": "通用 VL 兜底，免费额度与单价未核：status=unknown，禁止估算"},
+      "compliance": {"status": "unverified", "retention_days": null, "training_use": null, "dpa_signed": false, "terms_checked_at": null, "pii_policy": "scrub_required", "allow_binary_egress": false},
       "enabled": false,
       "live": false,
       "base_url": "",
@@ -333,6 +363,12 @@
     },
     "academic_latex": {
       "adapter": "adapters.parse.latex",
+      "capabilities": ["ocr", "formula_latex", "table", "layout"],
+      "formats": ["application/pdf", "image/png"],
+      "estimated_credits": null,
+      "estimated_credits_per_page": null,
+      "pricing": {"status": "unknown", "currency": null, "per_page": null, "per_task": null, "source": null, "checked_at": null, "verified": false, "_note": "学术复杂表格/公式，价目未核：status=unknown，禁止估算"},
+      "compliance": {"status": "unverified", "retention_days": null, "training_use": null, "dpa_signed": false, "terms_checked_at": null, "pii_policy": "scrub_required", "allow_binary_egress": false},
       "enabled": false,
       "live": false,
       "base_url": "",
@@ -427,7 +463,12 @@
   },
   "parse_upload": {
     "max_bytes": 20971520,
-    "mime_whitelist": ["application/pdf", "image/png", "image/jpeg"]
+    "mime_whitelist": [
+      "application/pdf",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "image/png",
+      "image/jpeg"
+    ]
   },
   "parse_storage": {
     "backend": "local",

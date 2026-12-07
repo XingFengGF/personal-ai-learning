@@ -182,6 +182,14 @@ class KnowledgeChunk(Base, SpaceScopedMixin):
     source_page: Mapped[int | None] = mapped_column(Integer, nullable=True)
     source_bbox: Mapped[list[float] | None] = mapped_column(JSONB, nullable=True)
     embedding: Mapped[list[float] | None] = mapped_column(JSONB, nullable=True)
+    #: Provenance of ``embedding`` (007 migration). A vector without a model and
+    #: dimension cannot be invalidated when the embedding model changes.
+    embedding_model: Mapped[str | None] = mapped_column(String(128), nullable=True)
+    embedding_dim: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    embedded_at: Mapped[datetime | None] = mapped_column(
+        DateTime(timezone=True), nullable=True
+    )
+    embedding_error: Mapped[str | None] = mapped_column(String(512), nullable=True)
     owner_acl: Mapped[dict[str, Any] | None] = mapped_column(JSONB, nullable=True)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),

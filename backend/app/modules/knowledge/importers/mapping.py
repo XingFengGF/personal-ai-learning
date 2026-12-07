@@ -35,8 +35,10 @@ __all__ = [
     "as_mapping_spec",
     "classify",
     "load_mapping_file",
+    "load_preset",
     "parse_mapping",
     "pick",
+    "preset_dir",
     "require",
     "spec_fields",
 ]
@@ -230,8 +232,12 @@ def parse_mapping(payload: Any) -> MappingSpec:
     nested_edges = payload.get("edges")
     if isinstance(nested_nodes, Mapping) or isinstance(nested_edges, Mapping):
         for canonical, source in (nested_nodes or {}).items():
+            if _is_metadata_key(canonical):
+                continue
             _assign(node_map, edge_map, str(canonical), source)
         for canonical, source in (nested_edges or {}).items():
+            if _is_metadata_key(canonical):
+                continue
             _assign(node_map, edge_map, str(canonical), source)
         leftovers = {
             key: value
@@ -239,12 +245,46 @@ def parse_mapping(payload: Any) -> MappingSpec:
             if key not in {"nodes", "edges"}
         }
         for canonical, source in leftovers.items():
+            if _is_metadata_key(canonical):
+                continue
             _assign(node_map, edge_map, str(canonical), source)
         return MappingSpec(node=node_map, edge=edge_map)
 
     for canonical, source in payload.items():
+        if _is_metadata_key(canonical):
+            continue
         _assign(node_map, edge_map, str(canonical), source)
     return MappingSpec(node=node_map, edge=edge_map)
+
+
+def _is_metadata_key(key: Any) -> bool:
+    """``_meta``-style keys document a preset; they are never field mappings."""
+
+    return isinstance(key, str) and key.startswith("_")
+
+
+def preset_dir() -> Path:
+    return Path(__file__).with_name("presets")
+
+
+def load_preset(name: str) -> MappingSpec:
+    """Load a named, version-controlled mapping preset (``--preset``).
+
+    Presets live next to this module under ``presets/<name>.json`` and carry a
+    ``_meta`` block (source / license / checked_at) so the provenance of a field
+    mapping travels with the file instead of living in someone's shell history.
+    """
+
+    safe = "".join(char for char in str(name) if char.isalnum() or char in "_-")
+    if not safe or safe != str(name):
+        raise MappingError(f"预设名不合法：{name!r}")
+    path = preset_dir() / f"{safe}.json"
+    if not path.is_file():
+        available = sorted(item.stem for item in preset_dir().glob("*.json"))
+        raise MappingError(
+            f"预设不存在：{name!r}；可用：{', '.join(available) or '（无）'}"
+        )
+    return load_mapping_file(path)
 
 
 def _assign(

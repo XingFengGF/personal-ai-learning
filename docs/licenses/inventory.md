@@ -16,10 +16,10 @@
 
 | 范围 | 数量 | 门禁口径 |
 | --- | --- | --- |
-| 后端 | 14 | 默认检查 |
+| 后端 | 16 | 默认检查 |
 | 前端 | 8 | 默认检查 |
 | 可选离线/评估 | 8 | 仅 `--include-optional` |
-| 合计 | 30 | — |
+| 合计 | 32 | — |
 
 ## 后端（backend/pyproject.toml）
 
@@ -34,8 +34,10 @@
 | `pydantic` | 2.14.4 | MIT | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/pydantic-2.14.4.dist-info/licenses/ |
 | `pydantic-settings` | 2.16.4 | MIT | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/pydantic_settings-2.16.4.dist-info/licenses/ |
 | `pyjwt` | 2.15.1 | MIT | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/pyjwt-2.15.1.dist-info/licenses/ |
+| `pypdf` | 5.9.0 | BSD-3-Clause | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/pypdf-5.9.0.dist-info/licenses/ |
 | `pytest` | 8.4.2 | MIT | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/pytest-8.4.2.dist-info/licenses/ |
 | `pytest-asyncio` | 0.26.0 | Apache-2.0 | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/pytest_asyncio-0.26.0.dist-info/licenses/ |
+| `python-docx` | 1.2.0 | MIT | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/python_docx-1.2.0.dist-info/licenses/ |
 | `redis` | 6.4.0 | MIT | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/redis-6.4.0.dist-info/licenses/ |
 | `sqlalchemy` | 2.0.58 | MIT | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/sqlalchemy-2.0.58.dist-info/licenses/ |
 | `uvicorn` | 0.55.0 | BSD-3-Clause | backend/pyproject.toml | 已登记（原文待归档） | TODO：backend/.venv/Lib/site-packages/uvicorn-0.55.0.dist-info/licenses/ |

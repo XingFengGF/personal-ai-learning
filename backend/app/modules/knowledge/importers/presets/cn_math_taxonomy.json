@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "name": "cn_math_taxonomy",
+    "version": "0.1.0",
+    "kind": "field_mapping_preset",
+    "source": "https://github.com/opendilab/cn-math-taxonomy (上游数据集，仓库内未内置)",
+    "license": "UNKNOWN",
+    "license_status": "unverified",
+    "checked_at": "2026-12-06",
+    "applies_to": "K12 数学知识点/先修边",
+    "disclaimer": [
+      "本文件只是【字段映射预设】，不是上游数据本身，也不代表已完成导入。",
+      "字段名按上游公开样例（id/name/parent）推定，尚未用真实导出样本核对；",
+      "首次真实导入前必须：① 用 --dry-run 核对字段命中率；② 归档上游 LICENSE 原文到 docs/licenses/；",
+      "③ 把 --source-ref 设为真实版本（例如 cn-math-taxonomy@v2026.01.01），不要沿用 internal-seed@v0。"
+    ],
+    "usage": "python -m app.modules.knowledge.importers.cli --path <taxonomy.json> --preset cn_math_taxonomy --dry-run"
+  },
+  "node_id": "id",
+  "node_name": "name",
+  "parent_id": "parent",
+  "description": "description",
+  "stage_tag": "stage",
+  "subject": "subject",
+  "ordinal": "order",
+  "metadata": "metadata",
+  "from_code": "from",
+  "to_code": "to",
+  "relation_type": "type",
+  "weight": "weight"
+}
