@@ -6,6 +6,7 @@ No test touches the network: the gateway adapter is exercised through
 
 from __future__ import annotations
 
+import asyncio
 import json
 from collections import Counter
 from dataclasses import dataclass, field
@@ -48,14 +49,15 @@ from app.modules.tutor.contracts import (
     ProgressReason,
     SolutionView,
     TurnInput,
+    TurnRole,
 )
 from app.modules.tutor.ladder import HintLadder, LadderConfig, level_index
 from app.modules.tutor.llm_client import SqlLLMClient
 from app.modules.tutor.pii import ScrubOutcome, enforce_pii_policy
 from app.modules.tutor.progress import ProgressDetector, TurnSnapshot
-from app.modules.tutor.prompts import PROMPT_VERSION
+from app.modules.tutor.prompts import DEGRADED_REPLY, PROMPT_VERSION
 from app.modules.tutor.service import DefaultTutorService
-from app.modules.tutor.models import TutorSession  # noqa: F401 - register tables
+from app.modules.tutor.models import TutorSession, TutorTurn  # noqa: F401 - register tables
 
 # --------------------------------------------------------------------- helpers
 NOW = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
@@ -133,6 +135,26 @@ class FakeGateway:
 
     async def probe(self) -> GatewayHealth:
         return self.probe_result
+
+
+@dataclass
+class SlowGateway(FakeGateway):
+    """Gateway that yields to the event loop, so a second call can race the first."""
+
+    delay: float = 0.02
+
+    async def chat(self, **kwargs: Any) -> LLMResponse:
+        await asyncio.sleep(self.delay)
+        return await super().chat(**kwargs)
+
+
+@dataclass
+class SlowEmbedGateway(SlowGateway):
+    """Same trick for the embedding path."""
+
+    async def embed(self, **kwargs: Any) -> EmbeddingResult:
+        await asyncio.sleep(self.delay)
+        return await super().embed(**kwargs)
 
 
 class FakeScrubber:
@@ -1606,6 +1628,272 @@ class TestTutorService:
             TurnInput(message="我推进了一步", step_records=[{"id": "new-step"}]),
         )
         assert progressed.hint_level == "L1"
+
+    # --------------------------------------------------- #7 / #13a / #17 回归
+    async def test_submitted_attempt_discharges_force_e3(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#7: the E3 obligation must not stick for the rest of the session."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        service = build_service(db, config, question=question, retest=FakeRetestTrigger())
+        view = await service.create_session(ctx, question_id=question.question_id)
+
+        await service.view_solution(ctx, view.session_id)
+        assert (await service.get_session(ctx, view.session_id)).force_e3 is True
+
+        submitted = await service.respond(
+            ctx, view.session_id, TurnInput(message="我的答案", submitted=True)
+        )
+        # This turn is still graded at E3 strength ...
+        assert submitted.evidence_type == "E3"
+        assert submitted.e3_required is True
+        # ... but the standing obligation is discharged.
+        assert (await service.get_session(ctx, view.session_id)).force_e3 is False
+
+    async def test_non_submission_keeps_force_e3_pending(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#7: only an actual submission discharges the obligation."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        service = build_service(db, config, question=question, retest=FakeRetestTrigger())
+        view = await service.create_session(ctx, question_id=question.question_id)
+
+        await service.view_solution(ctx, view.session_id)
+        await service.respond(ctx, view.session_id, TurnInput(message="再看一下题"))
+        assert (await service.get_session(ctx, view.session_id)).force_e3 is True
+
+    def test_prompt_labels_learner_supplied_error_type_as_unverified(self) -> None:
+        """#13a: a self-reported label must not read as a verdict."""
+        from app.modules.tutor.prompts import build_tutor_messages
+
+        messages = build_tutor_messages(
+            level="L1", learner_message="我不会", error_type="concept_error"
+        )
+        joined = "\n".join(item.content for item in messages)
+        assert "学习者自报" in joined
+        assert "已落库" not in joined
+
+    async def test_degraded_reply_is_persisted_on_the_turn(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#17: a canned fallback must stay distinguishable in storage."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        service = build_service(db, config)  # llm=None -> every L1+ reply degrades
+
+        view = await service.create_session(ctx)
+        plain = await service.respond(ctx, view.session_id, TurnInput(message="先看看题"))
+        assert plain.reply_source == "rule"  # L0 never calls the model
+        degraded = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert degraded.degraded is True
+
+        from sqlalchemy import select
+
+        from app.modules.tutor.models import TutorTurn
+
+        async with db.session() as session:
+            turns = (
+                (
+                    await session.execute(
+                        select(TutorTurn)
+                        .where(TutorTurn.session_id == view.session_id)
+                        .order_by(TutorTurn.turn_index)
+                    )
+                )
+                .scalars()
+                .all()
+            )
+        by_role: dict[str, list[TutorTurn]] = {}
+        for turn in turns:
+            by_role.setdefault(turn.role, []).append(turn)
+        assert by_role["user"][0].degraded is False
+        assert by_role["assistant"][0].degraded is False  # rule reply
+        assert by_role["system"][0].degraded is True  # canned fallback
+
+    # --------------------------------------------- N7 / N8 / N6a / N6b 回归
+    async def test_turn_response_carries_the_created_turn_id(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N7: ``turn_id`` used to be hard-coded to ``None``."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        service = build_service(db, config)
+        view = await service.create_session(ctx)
+
+        turn = await service.respond(ctx, view.session_id, TurnInput(message="你好"))
+        assert turn.turn_id is not None
+        hinted = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert hinted.turn_id is not None
+        assert hinted.turn_id != turn.turn_id
+
+        from sqlalchemy import select
+
+        async with db.session() as session:
+            rows = (
+                (
+                    await session.execute(
+                        select(TutorTurn).where(
+                            TutorTurn.id.in_([turn.turn_id, hinted.turn_id])
+                        )
+                    )
+                )
+                .scalars()
+                .all()
+            )
+        by_id = {row.id: row for row in rows}
+        assert by_id[turn.turn_id].role == "assistant"
+        assert by_id[hinted.turn_id].role == "system"
+
+    async def test_empty_model_reply_is_not_reported_as_normal(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N8: blank model output must degrade, not pass as source="llm"."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        client = build_client(db, config, FakeGateway(response=make_response(content="   ")))
+        service = build_service(db, config, llm=client)
+
+        view = await service.create_session(ctx)
+        result = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert result.reply_source == "degraded"
+        assert result.degraded is True
+        assert result.reply == DEGRADED_REPLY
+
+        # ...and the stored turn must carry it too. Without this assertion,
+        # dropping ``degraded=degraded`` from ``_add_turn`` keeps the test green.
+        from sqlalchemy import select
+
+        async with db.session() as session:
+            row = (
+                await session.execute(
+                    select(TutorTurn).where(TutorTurn.id == result.turn_id)
+                )
+            ).scalar_one()
+        assert row.degraded is True
+
+    async def test_colliding_turn_index_is_reallocated(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N6a: the loser of a max+1 race retries instead of duplicating a slot."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        service = build_service(db, config)
+        view = await service.create_session(ctx)
+
+        first = await service._add_turn(
+            session_id=view.session_id,
+            turn_index=1,
+            role=TurnRole.USER,
+            content="a",
+            hint_level="L0",
+        )
+        # The stale index that two racing requests both computed.
+        second = await service._add_turn(
+            session_id=view.session_id,
+            turn_index=1,
+            role=TurnRole.ASSISTANT,
+            content="b",
+            hint_level="L0",
+        )
+        assert first.turn_index == 1
+        assert second.turn_index == 2
+
+    async def test_concurrent_calls_cannot_overspend(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N6b: check-then-write must not let two calls spend one budget."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        # One priced call costs 0.0002; the limit allows exactly one.
+        config.set_override(
+            ctx.space_id,
+            "pricing",
+            {"vendor-x/model-x": {"in": 1.0, "out": 2.0}},
+        )
+        config.set_override(
+            ctx.space_id,
+            "budget",
+            {"monthly_credits": {"text": 0.0001}, "on_exceed": "reject"},
+        )
+        gateway = SlowGateway()
+        client = build_client(db, config, gateway)
+
+        results = await asyncio.gather(
+            client.chat(
+                ctx, [Message(role="user", content="x")], task_type=TaskType.TUTOR_MAIN
+            ),
+            client.chat(
+                ctx, [Message(role="user", content="x")], task_type=TaskType.TUTOR_MAIN
+            ),
+            return_exceptions=True,
+        )
+        ok = [item for item in results if not isinstance(item, BaseException)]
+        failed = [item for item in results if isinstance(item, BaseException)]
+        assert len(ok) == 1
+        assert len(failed) == 1
+        assert getattr(failed[0], "code", None) == "budget_exceeded"
+        assert len(gateway.calls) == 1
+
+    async def test_concurrent_embeds_cannot_overspend(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N6b must cover ``embed()`` too, not only ``chat()``."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        config.set_override(
+            ctx.space_id, "pricing", {"vendor-embed/embed": {"in": 1.0, "out": 0.0}}
+        )
+        # 5 input tokens per text @1e6/1M = 0.000005 per batch: room for one.
+        config.set_override(
+            ctx.space_id,
+            "budget",
+            {"monthly_credits": {"embedding": 0.000001}, "on_exceed": "reject"},
+        )
+        gateway = SlowEmbedGateway()
+        client = build_client(db, config, gateway)
+
+        results = await asyncio.gather(
+            client.embed(ctx, ["a"], purpose=EmbedPurpose.DOCUMENT),
+            client.embed(ctx, ["b"], purpose=EmbedPurpose.DOCUMENT),
+            return_exceptions=True,
+        )
+        ok = [item for item in results if not isinstance(item, BaseException)]
+        failed = [item for item in results if isinstance(item, BaseException)]
+        assert len(ok) == 1
+        assert len(failed) == 1
+        assert getattr(failed[0], "code", None) == "budget_exceeded"
+        assert len(gateway.embed_calls) == 1
+
+    async def test_embed_stops_when_budget_runs_out_midway(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """One embed call must re-check between batches, not spend them all."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id, embedding={"batch_size": 1})
+        config.set_override(
+            ctx.space_id, "pricing", {"vendor-embed/embed": {"in": 1.0, "out": 0.0}}
+        )
+        config.set_override(
+            ctx.space_id,
+            "budget",
+            {"monthly_credits": {"embedding": 0.000001}, "on_exceed": "reject"},
+        )
+        gateway = FakeGateway()
+        client = build_client(db, config, gateway)
+
+        with pytest.raises(AppError) as error:
+            await client.embed(ctx, ["a", "b", "c"], purpose=EmbedPurpose.DOCUMENT)
+        assert error.value.code == "budget_exceeded"
+        # Only the first batch was paid for; batches 2 and 3 never went out.
+        assert len(gateway.embed_calls) == 1
 
 
 # ====================================================================== API
