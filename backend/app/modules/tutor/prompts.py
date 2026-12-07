@@ -106,10 +106,17 @@ def build_tutor_messages(
             Message(role="system", content=f"【题目】\n{question_stem.strip()}")
         )
     if error_type:
+        # Provenance matters: this value arrives straight from the learner's own
+        # request (``TurnRequest.error_type``) — no taxonomy check, no diagnosis.
+        # Labelling it "已落库" read as an authoritative verdict and invited the
+        # model to trust a self-report (#13a).
         messages.append(
             Message(
                 role="system",
-                content=f"【已落库的错误类型】{error_type}（只作参考，不要直接告诉学习者标签）",
+                content=(
+                    f"【学习者自报的错误类型（未经诊断验证）】{error_type}"
+                    "（只作参考，不要直接告诉学习者标签）"
+                ),
             )
         )
     for item in history:

@@ -138,7 +138,15 @@ class TutorTurn(Base):
     """One user/assistant/system message inside a session."""
 
     __tablename__ = "tutor_turns"
-    __table_args__ = (Index("ix_tutor_turns_session_created", "session_id", "created_at"),)
+    __table_args__ = (
+        Index("ix_tutor_turns_session_created", "session_id", "created_at"),
+        # ``turn_index`` is allocated as ``max + 1``; two concurrent turns can
+        # compute the same value. The unique index makes the loser visible
+        # (and retryable) instead of silently corrupting turn ordering (N6a).
+        UniqueConstraint(
+            "session_id", "turn_index", name="uq_tutor_turns_session_turn_index"
+        ),
+    )
 
     id: Mapped[UUID] = mapped_column(Uuid(as_uuid=True), primary_key=True, default=uuid4)
     session_id: Mapped[UUID] = mapped_column(Uuid(as_uuid=True), nullable=False, index=True)
@@ -148,6 +156,10 @@ class TutorTurn(Base):
     role: Mapped[str] = mapped_column(String(16), nullable=False)
     content: Mapped[str] = mapped_column(Text, nullable=False, default="")
     hint_level: Mapped[str | None] = mapped_column(String(2), nullable=True)
+    # Whether this assistant/system turn fell back to a canned reply. Persisted
+    # so a degraded turn stays distinguishable from a real explanation after
+    # the response is gone (#17).
+    degraded: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     progress_flag: Mapped[str | None] = mapped_column(String(64), nullable=True)
     rubric: Mapped[dict[str, Any] | None] = mapped_column(JSONB, nullable=True)
     # Needed by the deterministic detector after a restart:

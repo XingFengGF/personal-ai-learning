@@ -583,3 +583,48 @@ def test_sqlite_upgrade_head_keeps_vector_revision_noop(tmp_path, monkeypatch) -
     assert NEW_REVISION in _revision_chain(script)
     # Offline SQL is only rendered for PostgreSQL; SQLite emits no vector DDL.
     assert "halfvec" not in buffer.getvalue()
+
+
+def test_turn_index_migration_refuses_duplicates_without_side_effects(
+    tmp_path, monkeypatch
+) -> None:
+    """009：历史重复行必须「先报错、后改表」，SQLite 不能留下临时表。"""
+
+    db_path = tmp_path / "dup-turns.db"
+    monkeypatch.setenv("APP_DATABASE_URL", f"sqlite+aiosqlite:///{db_path}")
+    cfg = alembic_config()
+    command.upgrade(cfg, "008_tutor_turn_degraded")
+
+    connection = sqlite3.connect(db_path)
+    try:
+        for turn_id, role in (("dup1", "user"), ("dup2", "assistant")):
+            connection.execute(
+                "INSERT INTO tutor_turns"
+                " (id, session_id, turn_index, role, content, created_at)"
+                " VALUES (?, 's1', 1, ?, 'x', '2026-01-01 00:00:00')",
+                (turn_id, role),
+            )
+        connection.commit()
+    finally:
+        connection.close()
+
+    with pytest.raises(RuntimeError, match="重复"):
+        command.upgrade(cfg, "head")
+
+    connection = sqlite3.connect(db_path)
+    try:
+        tables = {
+            row[0]
+            for row in connection.execute(
+                "SELECT name FROM sqlite_master WHERE type='table'"
+            )
+        }
+        version = connection.execute(
+            "SELECT version_num FROM alembic_version"
+        ).fetchone()[0]
+    finally:
+        connection.close()
+
+    # 失败发生在检查阶段：版本停在 008，没残留临时表，重试不会被卡住。
+    assert version == "008_tutor_turn_degraded"
+    assert not [name for name in tables if name.startswith("_alembic_tmp")]

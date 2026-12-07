@@ -43,6 +43,8 @@
 - `space_cost_monthly.unpriced_calls`（项目书 1319 要求单列「未计价」）
 - `tutor_turns.error_type / step_records / duration_ms / expected_duration_ms /
   turn_index`（判据 1、2、3 重启后仍需可复现；`turn_index` 规避 SQLite 秒级时间戳排序歧义）
+- `tutor_turns.degraded`（模型不可用时写入的兜底文案必须能与真实讲解区分，
+  否则事后无法回答「这条到底是 AI 讲的还是模板」）
 - `tutor_sessions.no_progress_streak / hint_offered / hint_declined / auto_hint /
   attempt_submitted / viewed_solution_before_answer / force_e3 / l4_consumed`
 
@@ -58,9 +60,28 @@
   `after_hint_ladder`；查看解析即 `viewed_solution_before_answer=true`，
   该次作答 E3，并调 `planning.LearningTaskService.create_retest_task(reason="E3")`；
   planning 缺失或失败时降级发 `attempt.e3` 事件。
+- **`force_e3` 是「下一次提交作答必须是 E3」的欠条**：查看解析或到 L3/L4 时记上；
+  学习者真正提交一次作答后即解除（L3/L4 期间每轮重算，仍然为真），不会粘住整个会话。
 - **rubric 只是「L3 后直接讲解还是继续追问」的开关**，不是查看解析的锁。
 - **不写 `attempt_events`**：回合响应直接给 `evidence_type` / `e3_required`，
   由 attempts 模块落事件。
+
+## 稳定性约定（并发与降级）
+
+- **`tutor_turns` 的 `(session_id, turn_index)` 唯一**：`turn_index` 由 `max + 1`
+  分配，两个并发回合可能算出同一个号。唯一索引让输的一方被数据库拒绝，服务层捕获
+  `IntegrityError` 后重新取号（最多 3 次），历史顺序不会被静默写乱。若历史库已有
+  重复行，`009` 迁移会直接失败——那是脏数据，必须人工确认后再升级。
+- **预算的「检查 → 调用 → 记账」互斥**（同进程内）：`SqlLLMClient` 的 `chat()` 与
+  `embed()` 都按 `(space, cost_class)` 串行这三步，避免两个并发调用同时通过检查后
+  一起超支；`embed()` 还会在**每个批次之前**重新查一次预算，防止一次多批调用把
+  剩余额度整段花掉。两个边界要说清：① 已经通过检查的那一次调用，其费用要等网关
+  返回才知道，仍可能把用量顶到略超上限；② 锁只在单进程内有效，多 worker 部署仍需
+  共享存储侧的原子预留。
+- **`turn_id` 有值**：回合响应返回本次新建回合的 id（`respond` → 助手回合，
+  `accept_hint` → 系统回合），前端可据此定位，不再恒为 `null`。
+- **空回复即降级**：模型返回空串/纯空白时按 `DEGRADED_REPLY` 兜底，并标记
+  `reply_source="degraded"`、`degraded=true`，绝不把模板文案伪装成 `"llm"`。
 
 ## 扩展点
 
