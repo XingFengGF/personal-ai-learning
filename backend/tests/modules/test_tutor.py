@@ -1333,7 +1333,7 @@ class TestTutorService:
         ctx = make_ctx()
         llm_override(config, ctx.space_id)
         tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
 
         first = await service.respond(
@@ -1376,7 +1376,7 @@ class TestTutorService:
             max_hint_level=2,
             auto_hint=True,
         )
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
         assert view.auto_hint is True
 
@@ -1423,7 +1423,7 @@ class TestTutorService:
         ctx = make_ctx()
         llm_override(config, ctx.space_id)
         tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=3)
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
 
         await service.decline_hint(ctx, view.session_id)
@@ -1463,7 +1463,7 @@ class TestTutorService:
         ctx = make_ctx()
         llm_override(config, ctx.space_id)
         tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=3)
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
         await service.accept_hint(ctx, view.session_id, target_level="L1")
         await service.accept_hint(ctx, view.session_id, target_level="L2")
@@ -1557,7 +1557,7 @@ class TestTutorService:
             config, ctx.space_id, solution_view="after_hint_ladder", max_hint_level=3
         )
         question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
-        service = build_service(db, config, question=question)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()), question=question)
         view = await service.create_session(ctx, question_id=question.question_id)
         with pytest.raises(AppError):
             await service.view_solution(ctx, view.session_id)
@@ -1632,11 +1632,13 @@ class TestTutorService:
     async def test_rubric_unavailable_keeps_level(self, db, config: ConfigRegistry) -> None:
         ctx = make_ctx()
         llm_override(config, ctx.space_id, max_hint_level=3)
-        service = build_service(db, config, llm=BoomLLM())
-        view = await service.create_session(ctx)
-        await service.accept_hint(ctx, view.session_id, target_level="L1")
-        await service.accept_hint(ctx, view.session_id, target_level="L2")
-        result = await service.evaluate_self_explanation(ctx, view.session_id, "我懂了")
+        healthy = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        view = await healthy.create_session(ctx)
+        await healthy.accept_hint(ctx, view.session_id, target_level="L1")
+        await healthy.accept_hint(ctx, view.session_id, target_level="L2")
+        # Grading with a broken model must not move the level either way.
+        broken = build_service(db, config, llm=BoomLLM())
+        result = await broken.evaluate_self_explanation(ctx, view.session_id, "我懂了")
         assert result.verdict.satisfied is False
         assert result.verdict.degraded is True
         assert result.downgraded is False
@@ -1647,7 +1649,7 @@ class TestTutorService:
     ) -> None:
         ctx = make_ctx()
         llm_override(config, ctx.space_id, max_hint_level=3)
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
         await service.accept_hint(ctx, view.session_id, target_level="L1")
         await service.accept_hint(ctx, view.session_id, target_level="L2")
@@ -1835,6 +1837,75 @@ class TestTutorService:
         assert by_role["user"][0].degraded is False
         assert by_role["assistant"][0].degraded is False  # rule reply
         assert by_role["system"][0].degraded is True  # canned fallback
+
+    # --------------------------------------------------------- #11 回归
+    async def test_degraded_reply_does_not_advance_the_hint_level(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#11: 兜底文案不是提示，等级不能跟着升，但"卡住"的进度要留下。"""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(
+            config,
+            ctx.space_id,
+            policy="adaptive_L0L3",
+            max_hint_level=2,
+            consecutive_triggers=1,
+        )
+
+        healthy = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        view = await healthy.create_session(ctx)
+        await healthy.accept_hint(ctx, view.session_id, target_level="L1")
+
+        down = build_service(db, config)  # llm=None: every L1+ reply degrades
+        await down.respond(
+            ctx, view.session_id, TurnInput(message="还是不会", error_type="concept_error")
+        )
+        degraded = await down.respond(
+            ctx, view.session_id, TurnInput(message="还是不会", error_type="concept_error")
+        )
+        assert degraded.degraded is True
+        assert degraded.reply_source == "degraded"
+        assert degraded.hint_level == "L1", "没送出去的提示不能算拿到"
+        assert degraded.previous_hint_level == "L1"
+        assert degraded.progress.escalated is False
+
+        stuck = await down.get_session(ctx, view.session_id)
+        assert stuck.current_hint_level == "L1"
+        assert stuck.no_progress_streak == 1, "进度要留着，模型恢复后再升"
+
+        # 降级只是把升级推迟，不是吞掉：模型恢复后同一条升级照常发生。
+        recovered = await healthy.respond(
+            ctx, view.session_id, TurnInput(message="还是不会", error_type="concept_error")
+        )
+        assert recovered.degraded is False
+        assert recovered.hint_level == "L2"
+
+    async def test_accept_hint_keeps_the_level_when_the_model_is_down(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#11: 学生主动要提示但模型没答上来，等级同样不能前进。"""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        service = build_service(db, config)  # llm=None -> degraded
+        view = await service.create_session(ctx)
+
+        await service.decline_hint(ctx, view.session_id)
+        result = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert result.degraded is True
+        assert result.hint_level == "L0"
+        assert result.previous_hint_level == "L0"
+
+        session = await service.get_session(ctx, view.session_id)
+        assert session.current_hint_level == "L0"
+        assert session.hint_declined is False, "主动要提示仍然算撤销了拒绝"
+
+        # 模型恢复后，同一次主动请求正常兑现。
+        healthy = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        done = await healthy.accept_hint(ctx, view.session_id, target_level="L1")
+        assert done.degraded is False
+        assert done.hint_level == "L1"
 
     # --------------------------------------------- N7 / N8 / N6a / N6b 回归
     async def test_turn_response_carries_the_created_turn_id(
