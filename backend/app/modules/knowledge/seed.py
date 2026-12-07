@@ -36,11 +36,11 @@ logger = logging.getLogger(__name__)
 STAGE_TAG = "middle"
 SUBJECT = "math"
 GRAPH_VERSION = "middle-math-2026.01"
-# NOTE: this ref documents the *intended* upstream source for the future real
-# import; the rows shipped here are hand-written examples, not that dataset
-# (their license_ref says so). Do not treat it as evidence of an actual import.
-SOURCE_REF = "cn-math-taxonomy@v2026.01.01"
-LICENSE_REF = "internal-seed; upstream license archived separately (8.4 rule 4)"
+#: Provenance of *these* rows. They are hand-written examples, so the ref must
+#: say "internal seed" — a taxonomy ref here would make the database claim an
+#: upstream import that never happened (audit D8).
+SOURCE_REF = "internal-seed@v0"
+LICENSE_REF = "internal-seed (no upstream dataset); upstream license to be archived before a real import (8.4 rule 4)"
 
 # Hand-written example nodes (10), NOT upstream taxonomy content. They exist so
 # a fresh checkout has something to render; treat them as fixtures, not data.

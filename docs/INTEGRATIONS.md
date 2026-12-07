@@ -74,6 +74,24 @@
 > 云解析 / AI 配置），Wave2 的 4 项是**其中两项的补全 + 两项新底座**；不要因此把
 > 总表的 ✅ 口径整体上调——真实外部服务仍是 🟡/⏳。
 
+### 1.3 本地优先解析与四项审计整改（2026-12-06）
+
+> 这一节只记**相对 §1 / §1.2 的变化**。细节见
+> [`integrations/local_parse.md`](integrations/local_parse.md)。
+> 结论先行：**"上传 PDF 必失败"变成"默认本地可解析"；`embedding_vec` 从"没有写入者"
+> 变成"写入路径已实现（SQLite 无该列）"；定价从"空"变成"显式未知"，不再有未声明的空白。**
+
+| 集成 | 变化（证据） | 现在的状态 | 仍未实测/未达成 |
+|---|---|---|---|
+| 本地文档解析（新） | `adapters/parse/local_document.py`：PDF（`pypdf` BSD-3）+ DOCX（`python-docx` MIT）；标题/表格/公式/图片/题号选项结构化；`quality.needs_cloud` 驱动升级；`parse_policy.local_first` 默认开 | ✅ 已实现并实测（`test_local_parse.py` 12 例） | 中文 PDF 真实样本、PDF 单元格级表格、公式 LaTeX、OCR 均未做（明确不做本地视觉模型） |
+| 云解析升级链 | `DocumentPipeline._step_poll`：本地质量不足 → `fallback_reason="local_quality"` 转云；无云可用时保留结果标 `needs_review`，纯扫描件失败为 `needs_cloud_parse` | ✅ 已用进程内假通道验证 | 真实供应商仍未接（无 Key/价目/合规） |
+| 供应商能力与成本声明 | `defaults.json` 的 `parse_providers.*` 新增 `capabilities` / `formats` / `pricing{status:"unknown"}` / `compliance{status:"unverified"}`；`estimate_credits` 仍按 `estimated_credits_per_page`（默认 null ⇒ 0） | ✅ 配置结构落地 | 真实价目、留存期与训练用途答复仍缺（外部条件） |
+| `embedding_vec` 写入 | `pipeline.embed_chunk`：真实 `LLMClient.embed` → 维度校验 → JSONB +（PG）`embedding_vec` 双写；`repository.write_embedding_vec`；幂等（同模型同维度不二次调用）；失败写 `embedding_error` | 🟡 代码路径完成，SQLite 实测回落 | **未在真实 PG 上执行过 `<=>`**；无真实 embedding Key，仅有假客户端用例 |
+| 定价配置 | `pricing` 从 `{}` 改为**显式未知**条目（`status:"unknown"`, `source:null`, `verified:false`）；`pricing_configured()` 改为"有可用数字才算已配置" | ✅ 语义修正 | 真实 `provider/model/task_type` 价目仍需人工核对官方页面后填入 |
+| taxonomy 溯源与预设 | `seed.py` 的 `source_ref` 改为 `internal-seed@v0`（不再冒充上游）；新增 `importers/presets/cn_math_taxonomy.json` + `--preset`（`_meta` 记来源/许可/核对日期） | ✅ 已实现 | 上游真实数据、LICENSE 原文归档仍未完成 |
+
+> 注：`httpx` 已在 `pyproject.toml` 的运行依赖组（§1 总表第 5 行"dev 依赖"的说法作废）。
+
 ---
 
 ## 2. 离线评估（`evaluation` 模块）

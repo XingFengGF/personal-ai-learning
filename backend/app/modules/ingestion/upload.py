@@ -6,9 +6,12 @@ Two limits are structural, not documentation promises:
   before the object is written, so an oversized upload costs one HTTP body and
   nothing else. Rejection is a typed ``413 content_too_large``.
 * **Mime whitelist** — only the binary formats the parse chain actually
-  understands (PDF / PNG / JPEG) may be uploaded with inline bytes. A declared
-  ``mime`` that is neither a text source nor whitelisted is rejected with
-  ``422 unsupported_mime`` *before* any storage write.
+  understands (PDF / DOCX / PNG / JPEG) may be uploaded with inline bytes. A
+  declared ``mime`` that is neither a text source nor whitelisted is rejected
+  with ``422 unsupported_mime`` *before* any storage write. DOCX is parsed by
+  the local ``local_document`` channel (``pypdf`` / ``python-docx``), so it
+  belongs here; the ``.docm`` macro variant is **not** whitelisted on purpose
+  (no macro execution, and no parser writes it).
 
 Text sources stay allowed (the local ``text_passthrough`` channel reads them);
 the whitelist only guards binary payloads. ``storage_uri``-only documents are
@@ -28,12 +31,16 @@ from app.modules.ingestion.state import PayloadTooLarge
 #: 20 MB — one scanned exam sheet or a short textbook PDF, not a video.
 DEFAULT_MAX_UPLOAD_BYTES = 20 * 1024 * 1024
 
+#: Office Open XML document (no macro variant: ``.docm`` is deliberately absent).
+DOCX_MIME = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+
 DEFAULT_PARSE_UPLOAD: dict[str, Any] = {
     "max_bytes": DEFAULT_MAX_UPLOAD_BYTES,
-    "mime_whitelist": ["application/pdf", "image/png", "image/jpeg"],
+    "mime_whitelist": [DOCX_MIME, "application/pdf", "image/png", "image/jpeg"],
 }
 
 BINARY_MIME_WHITELIST: tuple[str, ...] = (
+    DOCX_MIME,
     "application/pdf",
     "image/png",
     "image/jpeg",

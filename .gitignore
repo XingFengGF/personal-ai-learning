@@ -23,6 +23,7 @@ __pycache__/
 coverage.xml
 htmlcov/
 .benchmarks/
+pytest-of-*/
 
 # 本地数据库（Alembic 迁移生成的文件、测试临时库、知识 seed 的产物）
 *.db
@@ -86,3 +87,15 @@ dist.new/
 
 # ---- 本地 AI 工具工作区（含会话记忆/审计日志，可能含敏感信息，禁止入库） ----
 .workbuddy/
+
+# ---- 本机一次性运维脚本（内含真实内网地址 / SSH 口令 / 管理员口令） ----
+# 这些文件只在本机存在，用于连树莓派做部署与排障；公开仓库里不应出现。
+ADMIN_CREDENTIALS.txt
+_ops/
+_pi.py
+_pi_script.py
+_ssh_probe.py
+_deploy.py
+_download.py
+_put.py
+_sftp_debug.py

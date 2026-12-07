@@ -57,6 +57,19 @@ DEFAULT_PARSE_PREFLIGHT: dict[str, Any] = {
     "free_tier_flag": "free_tier",
 }
 
+#: Local-first parsing policy (requirement: parse on the machine, escalate only
+#: when local quality is insufficient). Mime types are listed as data so a new
+#: locally supported format is a config change, not a code branch.
+DEFAULT_PARSE_POLICY: dict[str, Any] = {
+    "local_first": True,
+    "escalate_to_cloud": True,
+    "local_mimes": [
+        "application/pdf",
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+    ],
+    "local_channels": ["local_document"],
+}
+
 
 class ConfigReader(Protocol):
     def get(
@@ -123,6 +136,23 @@ def retrieval_policy(config: ConfigReader, space_id: UUID | str | None) -> dict[
 
 def budget_policy(config: ConfigReader, space_id: UUID | str | None) -> dict[str, Any]:
     return merged_section(config, space_id, "budget", DEFAULT_BUDGET)
+
+
+def parse_policy(config: ConfigReader, space_id: UUID | str | None) -> dict[str, Any]:
+    """Local-first parsing switches (``parse_policy`` section)."""
+
+    policy = merged_section(config, space_id, "parse_policy", DEFAULT_PARSE_POLICY)
+    policy["local_first"] = bool(policy.get("local_first", True))
+    policy["escalate_to_cloud"] = bool(policy.get("escalate_to_cloud", True))
+    mimes = policy.get("local_mimes")
+    policy["local_mimes"] = (
+        [str(item).lower() for item in mimes] if isinstance(mimes, (list, tuple)) else []
+    )
+    channels = policy.get("local_channels")
+    policy["local_channels"] = (
+        [str(item) for item in channels] if isinstance(channels, (list, tuple)) else []
+    )
+    return policy
 
 
 def pii_policy(config: ConfigReader, space_id: UUID | str | None) -> dict[str, Any]:
