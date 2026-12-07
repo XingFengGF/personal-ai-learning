@@ -51,12 +51,24 @@ async def require_admin(request: Request, ctx: RequireContext) -> RequestContext
 
     if ctx.user_id is None:
         raise Forbidden("admin_required", "离线评估是平台管理员专属能力")
-    user = await get_identity_service(request).get_user(ctx, ctx.user_id)
-    if user.platform_role != ADMIN_ROLE:
+
+    # 以数据库 platform_role 为准（S2）；查库失败（如 dev-header 用户不在
+    # 库中、identity 未注册）时回退到 JWT 的 role claim，与 platform 模块
+    # 的 _ensure_admin 保持同一套语义。
+    platform_role: str | None = None
+    try:
+        platform_role = (
+            await get_identity_service(request).get_user(ctx, ctx.user_id)
+        ).platform_role
+    except Exception:  # noqa: BLE001 - identity 不可用 → role claim 兜底
+        platform_role = None
+
+    effective_role = platform_role if platform_role is not None else ctx.role
+    if (effective_role or "").strip().lower() != ADMIN_ROLE:
         raise Forbidden(
             "admin_required",
             "离线评估是平台管理员专属能力；请在管理员会话里执行",
-            details={"platform_role": user.platform_role},
+            details={"platform_role": platform_role, "role": ctx.role},
         )
     return ctx
 

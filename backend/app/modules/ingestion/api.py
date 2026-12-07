@@ -442,15 +442,23 @@ async def retrieval_metrics(
     from app.modules.identity.service import ADMIN_ROLE
 
     # JWT 的 role claim 只含 space 成员角色，真实平台管理员签不出 admin；
-    # 以数据库 platform_role 为准（S2）。
+    # 以数据库 platform_role 为准（S2），查库失败时回退 role claim（同 platform）。
     if ctx.user_id is None:
         raise Forbidden("admin_required", "检索指标是平台管理员只读能力")
-    user = await get_identity_service(request).get_user(ctx, ctx.user_id)
-    if user.platform_role != ADMIN_ROLE:
+    platform_role: str | None = None
+    try:
+        platform_role = (
+            await get_identity_service(request).get_user(ctx, ctx.user_id)
+        ).platform_role
+    except Exception:  # noqa: BLE001 - identity 不可用 → role claim 兜底
+        platform_role = None
+
+    effective_role = platform_role if platform_role is not None else ctx.role
+    if (effective_role or "").strip().lower() != ADMIN_ROLE:
         raise Forbidden(
             "admin_required",
             "检索指标是平台管理员只读能力",
-            details={"platform_role": user.platform_role},
+            details={"platform_role": platform_role, "role": ctx.role},
         )
     scope = None if all_spaces else ctx.space_id
     return await aggregate_retrieval_metrics(
