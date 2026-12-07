@@ -85,7 +85,7 @@ curl -X POST http://127.0.0.1:8000/api/v1/ingestion/documents/<doc-id>/parse \
 
 ```bash
 cd backend
-uv run pytest tests/modules/test_local_parse.py -q          # 12 passed（本机实测）
+uv run pytest tests/modules/test_local_parse.py -q          # 21 passed（含评审新增 4 条）
 uv run pytest tests/modules/test_ingestion.py tests/modules/test_ingestion_binary.py -q
 ```
 
@@ -107,3 +107,18 @@ uv run pytest tests/modules/test_ingestion.py tests/modules/test_ingestion_binar
 3. **公式 LaTeX 还原**：本地只保留原始文本，转换必须走云通道或后续离线模型。
 4. **图片内容**：只占位，不下载、不 OCR、不入对象存储。
 5. **PDF 页码/坐标**：`bbox_available=false`；需要坐标下游（高亮、定位）时必须接云通道。
+
+---
+
+## 7. 评审修复（2026-12-07）
+
+合并前对 PR #1 做了独立复验，修掉三处「功能只通一半」的问题：
+
+| 问题 | 修复 | 验证 |
+|---|---|---|
+| `uv.lock` 被整体改写成清华镜像源（与功能无关的供应链变更） | 用 `uv lock --default-index https://pypi.org/simple` 重新生成；相对 `main` 只多 `pypdf` / `python-docx` / `lxml` 三个包（136 行） | `uv lock --check` exit 0；`grep pypi.tuna` 为 0 |
+| DOCX 适配器可用，但上传白名单只有 PDF/PNG/JPEG，API 上传 `.docx` 直接 422 | `parse_upload.mime_whitelist` 与 `BINARY_MIME_WHITELIST` 加入 DOCX；**`.docm` 宏变体仍拒绝** | `test_default_upload_policy_accepts_pdf_and_docx` / `test_docm_macro_variant_is_still_rejected` |
+| 20 MB 上传可换出超大页数 / 高压缩比 zip，长时间占用 worker 线程 | 本地解析加硬上限：PDF ≤ 300 页、DOCX 解压后 ≤ 256 MB、条目 ≤ 5000；超限抛 `ProviderDisabled`，云通道仍可接手 | `test_pdf_page_cap_rejects_oversized_document` / `test_docx_uncompressed_cap_rejects_zip_bomb` |
+
+另修正 `docs/licenses/inventory.{json,md}` 的版本号（`pypdf 5.9.0` / `python-docx 1.2.0`，与 lock 一致；`lxml` 是传递依赖，按仓库口径不单列）。
+
