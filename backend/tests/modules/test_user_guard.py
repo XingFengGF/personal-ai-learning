@@ -463,6 +463,10 @@ def test_reads_without_user_keep_previous_behaviour(client) -> None:
         client.get(f"{BASE_TUTOR}/llm/models", headers=member_only_space).status_code
         == 200
     )
+    # 例外（2026-12-07, N3）：tutor 的**会话**读接口要求 user 主体——会话属于
+    # 个人数据，只带 space 的调用现在得到 401 user_required，不再能读同空间他人
+    # 会话；见 test_tutor.py::TestTutorAPI::test_session_reads_are_scoped_to_the_owner。
+    # 本用例的「读接口不变」只针对空间级配置/目录类读接口。
     # admin 读接口按 identity 的 ``users.platform_role`` 判权：只有 space、没有
     # user 身份时无法解析 platform_role，因此 403 admin_required（不再回落到
     # JWT 的 role claim —— identity 只签 space 角色，claim 不是权威来源）。
