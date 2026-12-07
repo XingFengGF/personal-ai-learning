@@ -185,7 +185,12 @@ export default function TutorHomePage(): ReactElement {
             <EmptyState
               glyph="📚"
               title="题库里还没有可用的题"
-              description="可以先用后端导入接口灌一批题，或直接使用右侧「自由提问」（不绑题目也能开导师会话）。"
+              description="可以先去题库导入一批题，或直接使用右侧「自由提问」（不绑题目也能开导师会话）。"
+              action={
+                <Link to="/questions/import" className="btn btn--primary btn--sm">
+                  去导入题目
+                </Link>
+              }
             />
           ) : null}
 

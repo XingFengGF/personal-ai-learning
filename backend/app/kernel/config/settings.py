@@ -63,6 +63,33 @@ class Settings(BaseSettings):
         return self
 
     @model_validator(mode="after")
+    def _reject_weak_jwt_secret_in_prod(self) -> "Settings":
+        """prod 必须替换开发默认 JWT 密钥，防止离线伪造任意身份（S1）。
+
+        开发/测试环境保留弱默认值以便 fresh checkout 直接跑；一旦 ``env=prod``，
+        沿用 ``dev-insecure-*`` 或过短密钥会让服务直接启动失败，而不是带着可被
+        暴力破解的签名密钥上线。
+        """
+
+        if self.env != "prod":
+            return self
+        secret = self.jwt_secret.strip()
+        if secret.lower().startswith("dev-insecure") or secret in {
+            "change-me",
+            "secret",
+            "changeme",
+        }:
+            raise ValueError(
+                "prod 环境 APP_JWT_SECRET 不能是开发默认值；请生成一个随机强密钥"
+            )
+        if len(secret) < 32:
+            raise ValueError(
+                "prod 环境 APP_JWT_SECRET 至少需要 32 个字符；"
+                "可用 `openssl rand -hex 32` 生成"
+            )
+        return self
+
+    @model_validator(mode="after")
     def _reject_wildcard_cors_in_prod(self) -> "Settings":
         """Fail closed: production must not wildcard CORS origins.
 

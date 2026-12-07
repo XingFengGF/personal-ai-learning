@@ -313,6 +313,9 @@ function discover(): ModuleRegistry {
         order: nav.order,
         to: navTargetOf(module),
         ...(nav.icon ? { icon: nav.icon } : {}),
+        ...(nav.requiresPlatformRole
+          ? { requiresPlatformRole: nav.requiresPlatformRole }
+          : {}),
       };
     })
     .sort((left, right) => left.order - right.order || left.id.localeCompare(right.id));

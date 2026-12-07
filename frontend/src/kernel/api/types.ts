@@ -134,6 +134,8 @@ export interface AttemptCreatePayload {
   is_retest?: boolean;
   parent_attempt_id?: string | null;
   duration_ms?: number | null;
+  /** 预期用时（秒）；后端 AttemptCreate 已接受该字段。 */
+  expected_duration_ms?: number | null;
   error_type?: string | null;
   step_records?: Record<string, unknown> | null;
 }

@@ -38,14 +38,25 @@ router = APIRouter()
 RequireContext = Annotated[RequestContext, Depends(space_guard)]
 
 
-async def require_admin(ctx: RequireContext) -> RequestContext:
-    """离线评估只对 admin 开放（项目书 7.6：离线影子评估，非生产链路）。"""
+async def require_admin(request: Request, ctx: RequireContext) -> RequestContext:
+    """离线评估只对**平台管理员**开放（项目书 7.6：离线影子评估，非生产链路）。
 
-    if (ctx.role or "").strip().lower() != "admin":
+    JWT 的 ``role`` claim 只携带 space 成员角色，正常签发永远不会是 ``admin``，
+    只看它会让真实管理员进不去。这里以数据库 ``users.platform_role`` 为准（S2），
+    并保留 ``ctx`` 的 space_id 供评估数据按 space 隔离。
+    """
+
+    from app.modules.identity.dependencies import get_identity_service
+    from app.modules.identity.service import ADMIN_ROLE
+
+    if ctx.user_id is None:
+        raise Forbidden("admin_required", "离线评估是平台管理员专属能力")
+    user = await get_identity_service(request).get_user(ctx, ctx.user_id)
+    if user.platform_role != ADMIN_ROLE:
         raise Forbidden(
             "admin_required",
-            "离线评估是 admin 专属能力；请在管理员会话里执行",
-            details={"role": ctx.role},
+            "离线评估是平台管理员专属能力；请在管理员会话里执行",
+            details={"platform_role": user.platform_role},
         )
     return ctx
 

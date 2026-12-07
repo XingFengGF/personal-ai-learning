@@ -45,9 +45,16 @@ export default function LibraryPage(): ReactElement {
   const { currentSpaceId } = useAuth();
   const toast = useToast();
 
+  const [docLimit, setDocLimit] = useState(DOCUMENT_LIMIT);
+
+  // 切换空间时回到第一页，避免沿用上一个空间的加载条数。
+  useEffect(() => {
+    setDocLimit(DOCUMENT_LIMIT);
+  }, [currentSpaceId]);
+
   const documents = useAsyncData(
-    () => listDocuments(DOCUMENT_LIMIT, 0),
-    [currentSpaceId],
+    () => listDocuments(docLimit, 0),
+    [currentSpaceId, docLimit],
   );
 
   const [mode, setMode] = useState<UploadMode>('text');
@@ -230,7 +237,7 @@ export default function LibraryPage(): ReactElement {
   };
 
   const items = documents.data?.items ?? [];
-  const total = documents.data?.count ?? items.length;
+  const total = documents.data?.total ?? documents.data?.count ?? items.length;
 
   const task = polling.task;
   const taskMeta = taskStatusMeta(task?.status ?? undefined);
@@ -370,10 +377,9 @@ export default function LibraryPage(): ReactElement {
         <section className="card card--flush lib-docs">
           <div className="lib-docs__head">
             <span>
-              最近 <strong>{total}</strong> 份文档
+              共 <strong>{total}</strong> 份文档（已显示 {items.length}）
               {documents.loading ? '（加载中…）' : ''}
             </span>
-            <span className="muted">最多 {DOCUMENT_LIMIT} 条</span>
           </div>
 
           {documents.loading ? <LoadingBlock label="加载文档…" /> : null}
@@ -446,6 +452,19 @@ export default function LibraryPage(): ReactElement {
                 );
               })}
             </ul>
+          ) : null}
+
+          {!documents.loading && !documents.error && items.length < total ? (
+            <div className="lib-docs__more">
+              <button
+                type="button"
+                className="btn btn--ghost btn--sm"
+                disabled={docLimit >= 200}
+                onClick={() => setDocLimit((current) => Math.min(current + DOCUMENT_LIMIT, 200))}
+              >
+                {docLimit >= 200 ? '已加载到上限（200）' : '加载更多'}
+              </button>
+            </div>
           ) : null}
         </section>
       </div>

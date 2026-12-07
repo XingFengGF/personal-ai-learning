@@ -281,7 +281,7 @@ async def list_documents(
     ctx: RequestContext = Depends(space_guard),
 ) -> DocumentListResponse:
     pipeline = _pipeline(request)
-    records = await pipeline.list_documents(
+    records, total = await pipeline.list_documents(
         ctx,
         limit=max(1, min(int(limit), 200)),
         offset=max(0, int(offset)),
@@ -289,6 +289,7 @@ async def list_documents(
     return DocumentListResponse(
         items=[_document_out(record) for record in records],
         count=len(records),
+        total=total,
     )
 
 
@@ -437,11 +438,19 @@ async def retrieval_metrics(
     admin may ask for the cross-space roll-up explicitly (``all_spaces=true``).
     """
 
-    if (ctx.role or "").strip().lower() != "admin":
+    from app.modules.identity.dependencies import get_identity_service
+    from app.modules.identity.service import ADMIN_ROLE
+
+    # JWT 的 role claim 只含 space 成员角色，真实平台管理员签不出 admin；
+    # 以数据库 platform_role 为准（S2）。
+    if ctx.user_id is None:
+        raise Forbidden("admin_required", "检索指标是平台管理员只读能力")
+    user = await get_identity_service(request).get_user(ctx, ctx.user_id)
+    if user.platform_role != ADMIN_ROLE:
         raise Forbidden(
             "admin_required",
-            "检索指标是 admin 只读能力",
-            details={"role": ctx.role},
+            "检索指标是平台管理员只读能力",
+            details={"platform_role": user.platform_role},
         )
     scope = None if all_spaces else ctx.space_id
     return await aggregate_retrieval_metrics(

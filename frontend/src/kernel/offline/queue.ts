@@ -31,10 +31,8 @@ export const ATTEMPTS_STORE = 'attempts';
 export const ATTEMPTS_ENQUEUED_INDEX = 'by_enqueued_at';
 
 /** 入队的提交体。``expected_duration_ms`` 暂时不在 kernel 类型里（见 ``AttemptCreatePayload``）。 */
-export type QueuedAttemptPayload = AttemptCreatePayload & {
-  /** 后端 ``AttemptCreate`` 是 ``extra="forbid"``：重放时按 422 字段级错误剥离。 */
-  expected_duration_ms?: number;
-};
+/** 入队载荷即完整提交体；后端已接受 ``expected_duration_ms``，无需额外字段或兼容剥离。 */
+export type QueuedAttemptPayload = AttemptCreatePayload;
 
 /** 一条待同步作答。 */
 export interface QueuedAttempt {

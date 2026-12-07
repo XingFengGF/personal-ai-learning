@@ -2,9 +2,9 @@
  * practice 模块的离线和同步编排。
  *
  * 三件事：
- * 1. :func:`submitAttemptCompat` —— 作答提交，兼容「后端 ``AttemptCreate`` 还不接受
- *    ``expected_duration_ms``」的现状（422 字段级错误命中时剥离该字段重放一次）。
- *    线上提交与离线重放共用它，保证两条路径行为一致。
+ * 1. :func:`submitAttemptCompat` —— 作答提交入口，线上提交与离线重放共用它，
+ *    保证两条路径行为一致。后端 ``AttemptCreate`` 现已接受 ``expected_duration_ms``，
+ *    早年的「剥字段重放」兼容层已移除（见 UX-P2-6）。
  * 2. :func:`useOfflineSync` —— 页面加载 / ``online`` 事件 / space 就绪时触发重放，
  *    并把「在线状态 / 待同步条数 / 同步中 / 最近同步时间」暴露给状态条。
  * 3. 队列错误的用户可读文案。
@@ -15,7 +15,6 @@
  */
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 
-import { ApiError } from '../../kernel/api/client';
 import type { AttemptEvent } from '../../kernel/api/types';
 import {
   flush,
@@ -28,27 +27,16 @@ import type { QueuedAttemptPayload } from '../../kernel/offline/queue';
 import { submitAttempt } from './api';
 
 /**
- * ``POST /attempts``，兼容后端尚未接受 ``expected_duration_ms`` 的现状。
+ * ``POST /attempts`` 的提交入口（线上提交与离线重放共用）。
  *
- * ``backend/app/modules/attempts/schemas.py`` 的 ``AttemptCreate`` 是 ``extra="forbid"``
- * 且没有这个字段，直接带上会被 422 拒绝（``extra_forbidden``）。这里只在 **字段级 422**
- * 命中该字段时去掉它重放一次（第一次没入账，幂等键也不受影响）；后端补齐契约后这条回退
- * 自然不再触发。离线重放走的也是这个函数，所以队列里可以放心保留完整 payload。
+ * 后端 ``AttemptCreate`` 已接受 ``expected_duration_ms``，因此这里直接提交完整 payload。
+ * 保留独立函数而非内联 ``submitAttempt``，是为了让两条路径始终走同一个入口：
+ * 将来若要加统一的提交前处理，只需改这一处。旧的「422 时剥字段重放」兼容层已删除。
  */
 export async function submitAttemptCompat(
   payload: QueuedAttemptPayload,
 ): Promise<AttemptEvent> {
-  try {
-    return await submitAttempt(payload);
-  } catch (error) {
-    const rejectsField =
-      error instanceof ApiError &&
-      error.status === 422 &&
-      error.fieldIssues.some((issue) => issue.loc.includes('expected_duration_ms'));
-    if (!rejectsField) throw error;
-    const { expected_duration_ms: _dropped, ...legacy } = payload;
-    return submitAttempt(legacy);
-  }
+  return submitAttempt(payload);
 }
 
 /** 队列错误的一句话文案（给 toast / 卡片用）。 */

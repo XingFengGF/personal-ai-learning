@@ -65,6 +65,14 @@ async def list_documents(
     return list((await session.execute(stmt)).scalars().all())
 
 
+async def count_documents(session: AsyncSession, space_id: UUID) -> int:
+    """Total document count in a space (ignores limit/offset) for list pagination."""
+    stmt = select(func.count()).select_from(SourceDocument).where(
+        SourceDocument.space_id == space_id
+    )
+    return int((await session.execute(stmt)).scalar_one())
+
+
 async def get_task_scoped(
     session: AsyncSession,
     space_id: UUID,

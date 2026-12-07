@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { FormEvent, ReactElement } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 
 import { ApiError } from '../../kernel/api/client';
 import type { AttemptCreatePayload, AttemptEvent, KnowledgeState } from '../../kernel/api/types';
@@ -267,11 +267,16 @@ function PracticePicker({
           <ErrorState error={list.error} title="题目加载失败" onRetry={list.reload} />
         ) : null}
         {!list.loading && !list.error && questions.length === 0 ? (
-          <EmptyState
-            glyph="✏️"
-            title="题库里还没有可练的题"
-            description="先去题库导入题目，或在上面直接输入一个 question_id。"
-          />
+            <EmptyState
+              glyph="✏️"
+              title="题库里还没有可练的题"
+              description="先去题库导入题目，或在上面直接输入一个 question_id。"
+              action={
+                <Link to="/questions/import" className="btn btn--primary btn--sm">
+                  去导入题目
+                </Link>
+              }
+            />
         ) : null}
 
         {questions.length > 0 ? (
@@ -443,10 +448,8 @@ function PracticeRunner({
     const durationMs = Math.max(0, Date.now() - startedAt.current);
     const trimmedErrorType = errorType.trim();
 
-    // ``expected_duration_ms`` 目前不在 ``AttemptCreatePayload`` 里（types.ts 不归本任务改），
-    // 用交叉类型透传，后端补齐契约后可直接收回 kernel 类型。
     // 先在 try 外构造：断网时要用同一个 payload（含 client_attempt_id）入离线队列。
-    const payload: AttemptCreatePayload & { expected_duration_ms: number } = {
+    const payload: AttemptCreatePayload = {
       question_id: question.question_id,
       question_version: question.version,
       evidence_type: evidenceType,

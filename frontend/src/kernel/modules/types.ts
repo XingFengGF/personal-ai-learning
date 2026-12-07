@@ -15,6 +15,8 @@ export interface ModuleNav {
   order: number;
   /** 隐藏但保留路由（如个人设置页）。 */
   hidden?: boolean;
+  /** 仅当当前用户 platform_role 等于该值时才显示入口（路由本身仍由 AdminGate 兜底）。 */
+  requiresPlatformRole?: string;
 }
 
 export interface FrontendModule {
@@ -45,6 +47,8 @@ export interface NavItem {
   order: number;
   /** 绝对路径，可直接给 ``NavLink``。 */
   to: string;
+  /** 从 ModuleNav 透传，供 Layout 按角色过滤。 */
+  requiresPlatformRole?: string;
 }
 
 /** 校验问题。开发模式下会聚合成一个错误抛给 ErrorBoundary。 */

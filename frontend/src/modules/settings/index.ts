@@ -15,7 +15,7 @@ const settingsModule: FrontendModule = {
   id: 'settings',
   title: '设置',
   description: 'AI 接入配置（网关、模型预设）与空间策略（导师/难度/容量/解析路由/出网）。',
-  nav: { label: '设置', icon: 'grid', order: 90 },
+  nav: { label: '设置', icon: 'grid', order: 91 },
   routes,
   requiresAuth: true,
   requiresSpace: true,
