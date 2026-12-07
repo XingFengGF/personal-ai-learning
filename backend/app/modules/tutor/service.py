@@ -601,20 +601,6 @@ class DefaultTutorService(TutorService):
         new_streak = 0 if (applied or downgraded) else verdict.streak
         # An offer only *asks*; it must never raise the level by itself.
         new_level = previous_level if decision_action is LadderAction.OFFER else decision_level
-        level_forces_e3 = previous_level in ("L3", "L4")
-        force_e3 = row.force_e3 or decision_force_e3 or level_forces_e3
-        # #7: ``row.force_e3`` is an obligation on the *next submitted* attempt
-        # (viewing the solution, or the ladder reaching L3/L4). Once the learner
-        # actually turns work in and this turn is graded at E3 strength, the
-        # obligation is discharged — otherwise it would stick for the whole
-        # session with no way back. The level-derived clause is deliberately not
-        # discharged: at L3/L4 every attempt must stay E3.
-        force_e3_after = (
-            False
-            if (submitted and row.force_e3 and not decision_force_e3 and not level_forces_e3)
-            else force_e3
-        )
-        max_used = max((new_level, previous_level, row.max_hint_level_used), key=level_index)
 
         user_turn = await self._add_turn(
             session_id=session_id,
@@ -645,6 +631,34 @@ class DefaultTutorService(TutorService):
             question=question,
             error_type=turn.error_type,
         )
+
+        if degraded:
+            # #11: the fallback text is not a hint. Advancing the level here would
+            # tell the ladder — and the next prompt — that the learner already got
+            # L(n) when all they got was "AI 服务暂时不可用". Keep the level, keep
+            # the no-progress streak (so the *same* escalation is retried on the
+            # next turn instead of being silently consumed), and do not pretend an
+            # offer was delivered.
+            new_level = previous_level
+            new_streak = verdict.streak
+            applied = False
+            offered_level = None
+            decision_force_e3 = False
+
+        level_forces_e3 = previous_level in ("L3", "L4")
+        force_e3 = row.force_e3 or decision_force_e3 or level_forces_e3
+        # #7: ``row.force_e3`` is an obligation on the *next submitted* attempt
+        # (viewing the solution, or the ladder reaching L3/L4). Once the learner
+        # actually turns work in and this turn is graded at E3 strength, the
+        # obligation is discharged — otherwise it would stick for the whole
+        # session with no way back. The level-derived clause is deliberately not
+        # discharged: at L3/L4 every attempt must stay E3.
+        force_e3_after = (
+            False
+            if (submitted and row.force_e3 and not decision_force_e3 and not level_forces_e3)
+            else force_e3
+        )
+        max_used = max((new_level, previous_level, row.max_hint_level_used), key=level_index)
 
         assistant_turn = await self._add_turn(
             session_id=session_id,
@@ -707,6 +721,15 @@ class DefaultTutorService(TutorService):
         *,
         target_level: str | None = None,
     ) -> TutorTurnResult:
+        """Deliver the requested hint level.
+
+        #11: when the model cannot answer, the learner gets the canned fallback
+        and the level stays put — a request that was never fulfilled must not
+        look like a hint that was delivered. The request still counts as consent
+        (``hint_declined`` clears, the offer flag clears), so the ladder is
+        re-armed for a retry once the model is back.
+        """
+
         row = await self._fetch_row(ctx, session_id)
         space_id = self._require_space(ctx)
         cfg = self._ladder_config(space_id, auto_hint=row.auto_hint)
@@ -747,6 +770,13 @@ class DefaultTutorService(TutorService):
                 question=question,
                 error_type=None,
             )
+        if degraded:
+            # #11: same rule as ``respond`` — an explicit request that never got an
+            # explanation must not raise the level either. The request still counts
+            # as consent: ``hint_declined`` clears and the offer flag clears, so the
+            # ladder stays armed and the learner can retry once the model is back.
+            new_level = previous_level
+            force_e3 = row.force_e3
         turn_index = await self._next_turn_index(session_id)
         system_turn = await self._add_turn(
             session_id=session_id,
@@ -761,22 +791,28 @@ class DefaultTutorService(TutorService):
             current_hint_level=new_level,
             hint_offered=False,
             hint_declined=False,
-            no_progress_streak=0,
+            no_progress_streak=row.no_progress_streak if degraded else 0,
             force_e3=force_e3,
             l4_consumed=bool(row.l4_consumed or new_level == "L4"),
             max_hint_level_used=max((new_level, row.max_hint_level_used), key=level_index),
         )
-        if decision.force_e3:
+        if decision.force_e3 and not degraded:
             await self._trigger_retest(
                 ctx,
                 session_id=session_id,
                 question_id=row.question_id,
                 question=question,
             )
-        await self._publish(
-            EVENT_HINT_ACCEPTED,
-            {"session_id": str(session_id), "level": new_level, "reason": decision.reason},
-        )
+        if not degraded:
+            # Nothing was delivered, so nothing should look like an accepted hint.
+            await self._publish(
+                EVENT_HINT_ACCEPTED,
+                {
+                    "session_id": str(session_id),
+                    "level": new_level,
+                    "reason": decision.reason,
+                },
+            )
         return TutorTurnResult(
             session_id=session_id,
             turn_id=system_turn.id,

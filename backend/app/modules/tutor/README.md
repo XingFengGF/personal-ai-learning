@@ -56,6 +56,12 @@
   `policy=adaptive_L0L3` 且 `max_hint_level>=2`。**L2→L3** 需用户同意。
   **L3 及其后强制 E3**。**L4** 仅显式请求、`max_hint_level>=4`、单次生效。
 - **降级**：rubric 双条件满足 → L0；L1/L2/L3 上重新自主推进 → L1。
+- **降级时等级不前进（#11）**：模型不可用 / 空回复时，回合只返回兜底文案
+  （`degraded=true`），**`current_hint_level` 保持原值**，`progress.escalated` 为
+  false，“询问”也不算发出；但“卡住”的进度（`no_progress_streak`）照常保留，
+  模型恢复后同一条件会重新升级——降级只是把升级**推迟**，不是吞掉。学生主动
+  `accept_hint` 也遵守这条：请求本身仍算同意（清掉 `hint_declined`），但没拿到
+  讲解就不改等级。`tutor.hint_accepted` 事件同理只在真正送达时发。
 - **`solution_view` 与 `max_hint_level` 分离**：`on_request` / `after_attempt` /
   `after_hint_ladder`；查看解析即 `viewed_solution_before_answer=true`，
   该次作答 E3，并调 `planning.LearningTaskService.create_retest_task(reason="E3")`；
