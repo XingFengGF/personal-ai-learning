@@ -36,7 +36,7 @@ from app.kernel.contracts.llm import (
     Message,
     TaskType,
 )
-from app.kernel.errors import AppError
+from app.kernel.errors import AppError, Forbidden
 from app.modules.tutor.billing import compute_cost, lookup_price, month_key
 from app.modules.tutor.circuit import (
     CircuitBreakerManager,
@@ -1237,6 +1237,36 @@ class TestRubric:
         assert llm.calls[0]["json_schema"] is not None
         assert llm.calls[0]["cache_policy"] is CachePolicy.NONE
 
+    def test_rubric_parses_boolean_flags_strictly(self) -> None:
+        """N2: ``bool("false") is True`` — string flags must not read as "yes"."""
+
+        from app.modules.tutor.rubric import verdict_from_payload
+
+        falsey = verdict_from_payload(
+            {"root_cause_match": "false", "path_coherent": "false", "confidence": 0.95}
+        )
+        assert falsey.root_cause_match is False
+        assert falsey.path_coherent is False
+        assert falsey.satisfied is False
+        assert falsey.degraded is False, "explicit 'false' is a valid answer, not a failure"
+
+        truthy = verdict_from_payload(
+            {"root_cause_match": "true", "path_coherent": "TRUE", "confidence": "0.9"}
+        )
+        assert truthy.satisfied is True
+
+        numeric = verdict_from_payload(
+            {"root_cause_match": 1, "path_coherent": 0, "confidence": 0.9}
+        )
+        assert numeric.satisfied is False
+        assert numeric.path_coherent is False
+
+        junk = verdict_from_payload(
+            {"root_cause_match": "maybe", "path_coherent": True, "confidence": 0.9}
+        )
+        assert junk.degraded is True, "an unparseable flag invalidates the rubric"
+        assert junk.satisfied is False
+
 
 # ================================================================= TutorService
 @dataclass
@@ -1525,6 +1555,7 @@ class TestTutorService:
         reloaded = await service.get_session(ctx, view.session_id)
         assert reloaded.viewed_solution_before_answer is True
         assert reloaded.force_e3 is True
+        assert reloaded.retest_pending is False, "planning accepted it, nothing to retry"
 
     async def test_solution_after_attempt_requires_an_attempt(
         self, db, config: ConfigRegistry
@@ -1609,6 +1640,689 @@ class TestTutorService:
         result = await service.view_solution(ctx, view.session_id)
         assert result.retest_triggered is False
         assert "attempt.e3" in [topic for topic, _ in events.events]
+
+    # --------------------------------------------------- N2 / #5 / N1 回归
+    async def test_string_false_rubric_does_not_downgrade_the_level(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N2: a model answering ``"false"`` must not be read as mastery."""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id, max_hint_level=3)
+        llm = JsonLLM(
+            {"root_cause_match": "false", "path_coherent": "false", "confidence": 0.95}
+        )
+        service = build_service(db, config, llm=llm)
+        view = await service.create_session(ctx)
+        await service.accept_hint(ctx, view.session_id, target_level="L1")
+        await service.accept_hint(ctx, view.session_id, target_level="L2")
+
+        result = await service.evaluate_self_explanation(ctx, view.session_id, "我懂了")
+        assert result.verdict.satisfied is False
+        assert result.verdict.degraded is False
+        assert result.downgraded is False
+        assert result.hint_level == "L2"
+
+    async def test_accepted_hint_reaches_the_next_prompt_as_assistant(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#5: the model must see its own explanation instead of re-explaining."""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id, max_hint_level=3)
+        llm = JsonLLM(
+            {"root_cause_match": True, "path_coherent": True, "confidence": 0.9}
+        )
+        service = build_service(db, config, llm=llm)
+        view = await service.create_session(ctx)
+
+        hint = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert hint.degraded is False
+        await service.respond(
+            ctx,
+            view.session_id,
+            TurnInput(message="我卡在这一步", error_type="concept_error"),
+        )
+
+        messages = llm.calls[-1]["messages"]
+        replayed = [
+            message
+            for message in messages
+            if message.role == "assistant" and message.content == hint.reply
+        ]
+        assert replayed, "the accepted hint must be replayed as an assistant turn"
+        assert "system" in [message.role for message in messages]
+
+    async def test_missing_planning_leaves_a_durable_pending_retest(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N1: the fallback event is a dead letter, so the obligation is stored."""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        events = _EventsRecorder()
+        service = DefaultTutorService(
+            db=db,
+            config=config,
+            events=events,
+            services=ServiceRegistry(),
+            question_service=FakeQuestionBank(question),
+            retest_trigger=None,
+        )
+        view = await service.create_session(ctx, question_id=question.question_id)
+        result = await service.view_solution(ctx, view.session_id)
+
+        assert result.retest_triggered is False
+        session = await service.get_session(ctx, view.session_id)
+        assert session.retest_pending is True
+        assert "attempt.e3" in [topic for topic, _ in events.events]
+
+    async def test_pending_retest_is_retried_on_the_next_turn(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N1: once planning is back, the next turn creates the missing retest."""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        broken = DefaultTutorService(
+            db=db,
+            config=config,
+            events=_EventsRecorder(),
+            services=ServiceRegistry(),
+            question_service=FakeQuestionBank(question),
+            retest_trigger=None,
+        )
+        view = await broken.create_session(ctx, question_id=question.question_id)
+        await broken.view_solution(ctx, view.session_id)
+
+        retest = FakeRetestTrigger()
+        repaired = build_service(db, config, question=question, retest=retest)
+        await repaired.respond(ctx, view.session_id, TurnInput(message="继续"))
+
+        assert len(retest.calls) == 1
+        assert retest.calls[0]["knowledge_point_id"] == question.knowledge_point_ids[0]
+        session = await repaired.get_session(ctx, view.session_id)
+        assert session.retest_pending is False
+
+    async def test_l3_retest_failure_is_remembered_and_retried(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N1: reaching L3 with failing planning leaves the same durable obligation."""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, max_hint_level=3)
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        service = build_service(
+            db,
+            config,
+            llm=build_client(db, config, FakeGateway()),
+            question=question,
+            retest=FailingRetestTrigger(),
+        )
+        view = await service.create_session(ctx, question_id=question.question_id)
+        await service.accept_hint(ctx, view.session_id, target_level="L1")
+        await service.accept_hint(ctx, view.session_id, target_level="L2")
+        await service.accept_hint(ctx, view.session_id, target_level="L3")
+        assert (await service.get_session(ctx, view.session_id)).retest_pending is True
+
+        retest = FakeRetestTrigger()
+        repaired = build_service(
+            db,
+            config,
+            llm=build_client(db, config, FakeGateway()),
+            question=question,
+            retest=retest,
+        )
+        await repaired.respond(ctx, view.session_id, TurnInput(message="我来讲一遍"))
+        assert len(retest.calls) == 1
+        assert (await repaired.get_session(ctx, view.session_id)).retest_pending is False
+
+    async def test_retest_without_knowledge_point_is_not_left_pending(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N1: nothing can be scheduled without a knowledge point — no endless retry."""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=())
+        service = build_service(db, config, question=question, retest=FakeRetestTrigger())
+        view = await service.create_session(ctx, question_id=question.question_id)
+
+        result = await service.view_solution(ctx, view.session_id)
+        assert result.retest_triggered is False
+        session = await service.get_session(ctx, view.session_id)
+        assert session.retest_pending is False, "无法补建的义务不能永远挂着"
+
+    async def test_transient_question_read_failure_keeps_the_pending_flag(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """P2: 读题失败 ≠ "题目没有知识点"——不能把已经记下的欠条清掉。"""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        broken = build_service(db, config, question=question, retest=None)
+        view = await broken.create_session(ctx, question_id=question.question_id)
+        await broken.view_solution(ctx, view.session_id)
+        assert (await broken.get_session(ctx, view.session_id)).retest_pending is True
+
+        # 题库服务此刻读不到这道题（同一个 question_id，返回 None）
+        retest = FakeRetestTrigger()
+        unreadable = build_service(
+            db,
+            config,
+            question=FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),)),
+            retest=retest,
+        )
+        await unreadable.respond(ctx, view.session_id, TurnInput(message="继续"))
+
+        assert retest.calls == [], "读不到题时不能假装建了复测"
+        assert (await unreadable.get_session(ctx, view.session_id)).retest_pending is True
+
+    async def test_pending_retest_retry_does_not_republish_the_event(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N1: ``attempt.e3`` 只在第一次失败时发一次，重试不重复发。"""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        events = _EventsRecorder()
+        service = DefaultTutorService(
+            db=db,
+            config=config,
+            events=events,
+            services=ServiceRegistry(),
+            question_service=FakeQuestionBank(question),
+            retest_trigger=None,
+        )
+        view = await service.create_session(ctx, question_id=question.question_id)
+        await service.view_solution(ctx, view.session_id)
+        assert [topic for topic, _ in events.events].count("attempt.e3") == 1
+
+        await service.respond(ctx, view.session_id, TurnInput(message="继续"))
+        assert [topic for topic, _ in events.events].count("attempt.e3") == 1, (
+            "重试不应再发一次事件"
+        )
+
+    async def test_rejected_turn_does_not_create_a_retest(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """P3: 会话已关闭 → 请求被 409 拒绝，不应顺手建出复测任务。"""
+
+        from sqlalchemy import update
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        broken = build_service(db, config, question=question, retest=None)
+        view = await broken.create_session(ctx, question_id=question.question_id)
+        await broken.view_solution(ctx, view.session_id)
+        async with db.session() as session:
+            await session.execute(
+                update(TutorSession).where(TutorSession.id == view.session_id).values(status="closed")
+            )
+
+        retest = FakeRetestTrigger()
+        rejected = build_service(db, config, question=question, retest=retest)
+        with pytest.raises(AppError) as error:
+            await rejected.respond(ctx, view.session_id, TurnInput(message="继续"))
+        assert error.value.code == "session_closed"
+        assert retest.calls == [], "被拒绝的请求不该有建任务的副作用"
+        assert (await rejected.get_session(ctx, view.session_id)).retest_pending is True
+
+    async def test_closed_session_cannot_view_the_solution(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """reviewer P4: 看解析也要先过 ACTIVE 校验，不能给已关闭会话记 E3。"""
+
+        from sqlalchemy import update
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        service = build_service(db, config, question=question)
+        view = await service.create_session(ctx, question_id=question.question_id)
+        async with db.session() as session:
+            await session.execute(
+                update(TutorSession).where(TutorSession.id == view.session_id).values(status="closed")
+            )
+
+        with pytest.raises(AppError) as error:
+            await service.view_solution(ctx, view.session_id)
+        assert error.value.code == "session_closed"
+        reloaded = await service.get_session(ctx, view.session_id)
+        assert reloaded.force_e3 is False
+        assert reloaded.viewed_solution_before_answer is False
+
+    async def test_free_form_session_cannot_view_a_solution(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#9: 没有题目就没有解析，不能记成“看过答案”。"""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        service = build_service(db, config, question=None)
+        view = await service.create_session(ctx)
+
+        with pytest.raises(AppError) as error:
+            await service.view_solution(ctx, view.session_id)
+        assert error.value.code == "solution_unavailable"
+        reloaded = await service.get_session(ctx, view.session_id)
+        assert reloaded.viewed_solution_before_answer is False
+        assert reloaded.force_e3 is False
+
+    async def test_free_form_session_does_not_leave_a_pending_retest(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N1 的新分支：会话没有题目时，欠条不置位（重试永远不可能成功）。"""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, max_hint_level=3)
+        retest = FakeRetestTrigger()
+        service = build_service(
+            db,
+            config,
+            llm=build_client(db, config, FakeGateway()),
+            question=None,
+            retest=retest,
+        )
+        view = await service.create_session(ctx)
+
+        for level in ("L1", "L2", "L3"):
+            await service.accept_hint(ctx, view.session_id, target_level=level)
+        assert retest.calls == [], "没有题目就不该硬猜知识点去建任务"
+        assert (await service.get_session(ctx, view.session_id)).retest_pending is False
+
+    async def test_model_failure_leaves_no_turn_and_no_index_hole(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N4: 模型非降级异常时，学习者回合不能先落库。"""
+
+        from sqlalchemy import select
+
+        class BlockedLLM:
+            async def chat(self, ctx, messages, **kwargs):
+                raise AppError("content_blocked", "内容被拦截", status_code=422)
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, max_hint_level=4)
+        service = build_service(
+            db,
+            config,
+            llm=build_client(db, config, FakeGateway()),
+            question=None,
+            retest=None,
+        )
+        view = await service.create_session(ctx)
+        await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert (await service.get_session(ctx, view.session_id)).current_hint_level == "L1"
+
+        blocked = build_service(db, config, question=None, retest=None, llm=BlockedLLM())
+        with pytest.raises(AppError) as error:
+            await blocked.respond(ctx, view.session_id, TurnInput(message="再讲一遍"))
+        assert error.value.code == "content_blocked"
+
+        async with db.session() as session:
+            turns = (
+                (
+                    await session.execute(
+                        select(TutorTurn)
+                        .where(TutorTurn.session_id == view.session_id)
+                        .order_by(TutorTurn.turn_index)
+                    )
+                )
+                .scalars()
+                .all()
+            )
+        assert [turn.role for turn in turns] == ["system"], "失败的回合不该留下 user 半截"
+        assert (await blocked.get_session(ctx, view.session_id)).current_hint_level == "L1"
+
+        ok = build_service(db, config, question=None, retest=None)
+        result = await ok.respond(ctx, view.session_id, TurnInput(message="再讲一遍"))
+        assert result.turn_id is not None
+        async with db.session() as session:
+            indexes = (
+                (
+                    await session.execute(
+                        select(TutorTurn.turn_index)
+                        .where(TutorTurn.session_id == view.session_id)
+                        .order_by(TutorTurn.turn_index)
+                    )
+                )
+                .scalars()
+                .all()
+            )
+        assert list(indexes) == list(range(min(indexes), min(indexes) + 3)), {
+            "失败的那轮不该在 turn_index 上留空洞": list(indexes)
+        }
+
+    async def test_rejected_hint_request_does_not_create_a_retest(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """P3: accept_hint 的重试也在全部校验之后——被拒的请求没有建任务副作用。"""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request", max_hint_level=3)
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        broken = build_service(
+            db,
+            config,
+            llm=build_client(db, config, FakeGateway()),
+            question=question,
+            retest=None,
+        )
+        view = await broken.create_session(ctx, question_id=question.question_id)
+        await broken.accept_hint(ctx, view.session_id, target_level="L1")
+        await broken.view_solution(ctx, view.session_id)
+        assert (await broken.get_session(ctx, view.session_id)).retest_pending is True
+
+        retest = FakeRetestTrigger()
+        rejected = build_service(
+            db,
+            config,
+            llm=build_client(db, config, FakeGateway()),
+            question=question,
+            retest=retest,
+        )
+        # Already at L1 and asking for L1: the ladder answers STAY, the service 403s.
+        with pytest.raises(Forbidden) as error:
+            await rejected.accept_hint(ctx, view.session_id, target_level="L1")
+        assert error.value.code == "hint_level_not_allowed"
+        assert retest.calls == [], "被拒绝的提示请求不该顺手补建复测"
+        assert (await rejected.get_session(ctx, view.session_id)).retest_pending is True
+
+    async def test_solution_read_failure_is_reported_as_an_outage(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """题库瞬时读失败 ≠ “这道题没有解析”，不能让学生以为要放弃。"""
+
+        from app.modules.tutor.service import DefaultTutorService
+
+        calls = {"n": 0}
+
+        class FlakyBank:
+            def __init__(self, question: FakeQuestion) -> None:
+                self.question = question
+
+            async def get_question(self, ctx, question_id):
+                calls["n"] += 1
+                if calls["n"] > 1:
+                    raise RuntimeError("question bank 503")
+                return self.question
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        retest = FakeRetestTrigger()
+        bank = FlakyBank(question)
+        service = DefaultTutorService(
+            db=db,
+            config=config,
+            events=_EventsRecorder(),
+            services=ServiceRegistry(),
+            llm=None,
+            question_service=bank,
+            retest_trigger=retest,
+        )
+        view = await service.create_session(ctx, question_id=question.question_id)
+
+        with pytest.raises(AppError) as error:
+            await service.view_solution(ctx, view.session_id)
+        assert error.value.code == "question_unavailable"
+        assert error.value.status_code == 503
+        reloaded = await service.get_session(ctx, view.session_id)
+        assert reloaded.viewed_solution_before_answer is False
+        assert reloaded.force_e3 is False
+        assert reloaded.retest_pending is False
+        assert retest.calls == []
+
+    async def test_closed_session_rejects_every_learner_write(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """关闭后 decline / pause / 自述评分 也必须 409，且不留下任何写入。"""
+
+        from sqlalchemy import func, select, update
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        service = build_service(
+            db, config, llm=build_client(db, config, FakeGateway()), question=question
+        )
+        view = await service.create_session(ctx, question_id=question.question_id)
+        async with db.session() as session:
+            await session.execute(
+                update(TutorSession)
+                .where(TutorSession.id == view.session_id)
+                .values(status="closed")
+            )
+
+        async def snapshot() -> tuple[Any, ...]:
+            async with db.session() as session:
+                row = await session.get(TutorSession, view.session_id)
+                turns = int(
+                    (
+                        await session.execute(
+                            select(func.count())
+                            .select_from(TutorTurn)
+                            .where(TutorTurn.session_id == view.session_id)
+                        )
+                    ).scalar()
+                    or 0
+                )
+                assert row is not None
+                return (
+                    row.current_hint_level,
+                    row.hint_declined,
+                    row.paused,
+                    row.retest_pending,
+                    turns,
+                )
+
+        before = await snapshot()
+        checks = (
+            ("decline", lambda: service.decline_hint(ctx, view.session_id)),
+            ("pause", lambda: service.pause(ctx, view.session_id)),
+            (
+                "rubric",
+                lambda: service.evaluate_self_explanation(
+                    ctx, view.session_id, "先求导再代入"
+                ),
+            ),
+        )
+        for label, call in checks:
+            with pytest.raises(AppError) as error:
+                await call()
+            assert error.value.code == "session_closed", label
+        assert await snapshot() == before, "被拒绝的请求不该留下任何写入"
+
+    async def test_blank_solution_is_treated_as_missing(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """空解析（空列表/空字典/空白串）等于“没有解析”，不能 200 返回空文本还记 E3。"""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(
+            question_id=uuid4(),
+            knowledge_point_ids=(uuid4(),),
+            solution_steps=[],
+            answer={},
+        )
+        retest = FakeRetestTrigger()
+        service = build_service(db, config, question=question, retest=retest)
+        view = await service.create_session(ctx, question_id=question.question_id)
+
+        with pytest.raises(AppError) as error:
+            await service.view_solution(ctx, view.session_id)
+        assert error.value.code == "solution_unavailable"
+        reloaded = await service.get_session(ctx, view.session_id)
+        assert reloaded.viewed_solution_before_answer is False
+        assert reloaded.force_e3 is False
+        assert retest.calls == []
+
+    async def test_respond_uses_the_reallocated_turn_index(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N6a: 撞号重试后必须用实际写入的序号，assistant 必须紧跟本轮 user。"""
+
+        from sqlalchemy import select
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        service = build_service(db, config, question=None, retest=None)
+        view = await service.create_session(ctx)
+        for index in (1, 2, 4):
+            await service._add_turn(
+                session_id=view.session_id,
+                turn_index=index,
+                role=TurnRole.USER,
+                content="旧回合",
+                hint_level="L0",
+            )
+
+        real = service._next_turn_index
+        calls = {"n": 0}
+
+        async def once_stale(session_id):  # noqa: ANN001
+            calls["n"] += 1
+            if calls["n"] == 1:
+                return 2  # already taken: _add_turn must re-allocate
+            return await real(session_id)
+
+        service._next_turn_index = once_stale  # type: ignore[method-assign]
+
+        result = await service.respond(ctx, view.session_id, TurnInput(message="我来讲一遍"))
+
+        async with db.session() as session:
+            rows = (
+                (
+                    await session.execute(
+                        select(TutorTurn)
+                        .where(TutorTurn.session_id == view.session_id)
+                        .order_by(TutorTurn.turn_index)
+                    )
+                )
+                .scalars()
+                .all()
+            )
+        mine = next(row for row in rows if row.content == "我来讲一遍")
+        assistant = next(row for row in rows if row.content == result.reply)
+        assert mine.turn_index == 5, "重试后应落到 max+1"
+        assert assistant.turn_index == mine.turn_index + 1, "assistant 必须紧跟本轮 user"
+
+    async def test_closed_session_cannot_accept_a_hint(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """reviewer 三轮：accept_hint 也必须先过 ACTIVE 校验（否则会写回合、清欠条）。"""
+
+        from sqlalchemy import func, select, update
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request", max_hint_level=3)
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        broken = build_service(db, config, question=question, retest=None)
+        view = await broken.create_session(ctx, question_id=question.question_id)
+        await broken.view_solution(ctx, view.session_id)
+        async with db.session() as session:
+            await session.execute(
+                update(TutorSession)
+                .where(TutorSession.id == view.session_id)
+                .values(status="closed")
+            )
+
+        async def turn_count() -> int:
+            async with db.session() as session:
+                return int(
+                    (
+                        await session.execute(
+                            select(func.count())
+                            .select_from(TutorTurn)
+                            .where(TutorTurn.session_id == view.session_id)
+                        )
+                    ).scalar()
+                    or 0
+                )
+
+        before = await turn_count()
+        retest = FakeRetestTrigger()
+        rejected = build_service(
+            db,
+            config,
+            llm=build_client(db, config, FakeGateway()),
+            question=question,
+            retest=retest,
+        )
+        with pytest.raises(AppError) as error:
+            await rejected.accept_hint(ctx, view.session_id, target_level="L1")
+        assert error.value.code == "session_closed"
+        assert retest.calls == [], "已关闭会话不该建复测任务"
+        assert await turn_count() == before, "已关闭会话不该再写回合"
+        assert (await rejected.get_session(ctx, view.session_id)).retest_pending is True
+
+    async def test_retest_failure_logs_one_error_not_one_per_turn(
+        self, db, config: ConfigRegistry, caplog
+    ) -> None:
+        """P3: planning 长时间不可用时，ERROR 只报一次（重试降为 debug）。"""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        service = build_service(db, config, question=question, retest=None)
+        view = await service.create_session(ctx, question_id=question.question_id)
+
+        with caplog.at_level(logging.ERROR, logger="app.modules.tutor.service"):
+            await service.view_solution(ctx, view.session_id)
+            for _ in range(3):
+                await service.respond(ctx, view.session_id, TurnInput(message="继续"))
+
+        errors = [
+            record
+            for record in caplog.records
+            if record.levelno >= logging.ERROR and "复测任务未创建" in record.getMessage()
+        ]
+        assert len(errors) == 1, [record.getMessage() for record in errors]
+
+    async def test_degraded_turns_are_never_replayed(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#5: 兜底文案不是"导师讲过的话"，不能进历史。"""
+
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id, max_hint_level=3)
+        broken = build_service(db, config, llm=None)
+        view = await broken.create_session(ctx)
+        await broken.accept_hint(ctx, view.session_id, target_level="L1")
+
+        llm = JsonLLM(
+            {"root_cause_match": True, "path_coherent": True, "confidence": 0.9}
+        )
+        working = build_service(db, config, llm=llm)
+        await working.accept_hint(ctx, view.session_id, target_level="L1")
+
+        messages = llm.calls[-1]["messages"]
+        assert [m.role for m in messages].count("system") == 1, "只剩当前等级提示"
+        assert all(DEGRADED_REPLY not in m.content for m in messages)
 
     async def test_rubric_downgrades_l2_to_l0_with_fake_llm(
         self, db, config: ConfigRegistry

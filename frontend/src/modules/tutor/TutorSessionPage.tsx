@@ -832,28 +832,19 @@ function SessionRunner({ sessionId }: { sessionId: string }): ReactElement {
             ) : null}
 
             {solution ? (
-              solution.available && solution.solution ? (
-                <div className="stack">
-                  <pre className="tutor-solution">{solution.solution}</pre>
-                  <div className="row">
-                    <span className="badge badge--amber badge--sm">
-                      本次按 {solution.evidence_type} 计（{evidenceLabel(solution.evidence_type)}）
+              <div className="stack">
+                <pre className="tutor-solution">{solution.solution ?? ''}</pre>
+                <div className="row">
+                  <span className="badge badge--amber badge--sm">
+                    本次按 {solution.evidence_type} 计（{evidenceLabel(solution.evidence_type)}）
+                  </span>
+                  {solution.retest_triggered ? (
+                    <span className="badge badge--violet badge--sm">
+                      已安排复测{solution.retest_reason ? `（${solution.retest_reason}）` : ''}
                     </span>
-                    {solution.retest_triggered ? (
-                      <span className="badge badge--violet badge--sm">
-                        已安排复测{solution.retest_reason ? `（${solution.retest_reason}）` : ''}
-                      </span>
-                    ) : null}
-                  </div>
+                  ) : null}
                 </div>
-              ) : (
-                <EmptyState
-                  compact
-                  glyph="📄"
-                  title="该题暂无解析文本"
-                  description="后端返回 available=false：题目没有解析内容，可继续用对话求助。"
-                />
-              )
+              </div>
             ) : null}
 
             <p className="tutor-note">

@@ -31,6 +31,8 @@ export interface TutorSession {
   viewed_solution_before_answer: boolean;
   force_e3: boolean;
   max_hint_level_used: string;
+  /** E3 复测任务还没建成（planning 不可用），下个回合会重试。N1 */
+  retest_pending: boolean;
   created_at: string | null;
   updated_at: string | null;
 }
@@ -170,7 +172,9 @@ export function pauseTutorSession(sessionId: string, paused: boolean): Promise<T
 
 /**
  * ``POST /tutor/sessions/{id}/solution``——按 ``solution_view`` 校验；
- * 不满足条件时返回 403 ``solution_not_available``（details 里有 reason）。
+ * 不满足条件时返回 403 ``solution_not_available``（details 里有 reason）；
+ * 会话已关闭 409 ``session_closed``；没有可看的解析 409 ``solution_unavailable``
+ * （此时后端不记「看过答案」）；题库读不到 503 ``question_unavailable``。
  */
 export function viewTutorSolution(sessionId: string): Promise<TutorSolution> {
   return api.post<TutorSolution>(

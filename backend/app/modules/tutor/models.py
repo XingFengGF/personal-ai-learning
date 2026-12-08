@@ -132,6 +132,10 @@ class TutorSession(Base, TimestampMixin, SchemaVersionMixin, SpaceScopedMixin):
     force_e3: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     max_hint_level_used: Mapped[str] = mapped_column(String(2), nullable=False, default="L0")
     l4_consumed: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    # N1: planning may be missing when an E3 retest should be created. The
+    # obligation is remembered here and retried on the next tutor interaction,
+    # instead of being published as an event nobody consumes.
+    retest_pending: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
 
 
 class TutorTurn(Base):

@@ -93,6 +93,8 @@ class SessionResponse(BaseModel):
     viewed_solution_before_answer: bool
     force_e3: bool
     max_hint_level_used: str
+    # N1: E3 复测本应创建但 planning 暂不可用，下一次交互会重试。
+    retest_pending: bool = False
     created_at: datetime | None = None
     updated_at: datetime | None = None
 
