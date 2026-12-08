@@ -97,6 +97,9 @@ class TutorSessionView:
     viewed_solution_before_answer: bool
     force_e3: bool
     max_hint_level_used: str
+    # N1: an E3 retest should exist but planning could not create it yet; the
+    # next tutor interaction retries and clears this.
+    retest_pending: bool = False
     created_at: datetime | None = None
     updated_at: datetime | None = None
 

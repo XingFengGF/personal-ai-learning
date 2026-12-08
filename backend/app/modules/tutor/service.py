@@ -117,6 +117,12 @@ def _is_explicit_hint_request(message: str | None) -> bool:
     return any(marker in text for marker in _HINT_REQUEST_MARKERS)
 
 
+#: Roles that carry conversation content back into a prompt. ``SYSTEM`` is a
+#: tutor-delivered explanation (accepted hint), so it participates as well (#5).
+_HISTORY_ROLES: frozenset[str] = frozenset(
+    {TurnRole.USER.value, TurnRole.ASSISTANT.value, TurnRole.SYSTEM.value}
+)
+
 class DefaultTutorService(TutorService):
     """Concrete tutor service registered as ``TutorService`` on startup."""
 
@@ -343,6 +349,7 @@ class DefaultTutorService(TutorService):
             viewed_solution_before_answer=row.viewed_solution_before_answer,
             force_e3=row.force_e3,
             max_hint_level_used=row.max_hint_level_used,
+            retest_pending=row.retest_pending,
             created_at=row.created_at,
             updated_at=row.updated_at,
         )
@@ -406,11 +413,21 @@ class DefaultTutorService(TutorService):
         question_id: UUID | None,
         question: Any | None,
         reason: str = "E3",
-    ) -> tuple[bool, str]:
-        """Ask planning for a delayed retest; fall back to an ``attempt.e3`` event."""
+        publish_fallback: bool = True,
+    ) -> tuple[bool, str, bool]:
+        """Ask planning for a delayed retest; fall back to an ``attempt.e3`` event.
+
+        Returns ``(created, reason, retryable)``. ``retryable`` is False only when
+        the call can never succeed: the session has no question at all, or the
+        question really carries no knowledge point, so there is nothing to
+        schedule a retest against. A *failed read* of a question that does exist
+        stays retryable — otherwise one transient question-service error would
+        throw away the obligation N1 just introduced.
+        """
 
         knowledge_point_id = _knowledge_point_id(question)
         trigger = self._resolve_retest_trigger()
+        retryable = True
         if trigger is not None and ctx.user_id is not None and knowledge_point_id is not None:
             try:
                 await trigger.create_retest_task(
@@ -420,9 +437,21 @@ class DefaultTutorService(TutorService):
                     due_at=None,
                     reason=reason,
                 )
-                return True, reason
+                return True, reason, True
             except Exception:  # noqa: BLE001 - planning failure must not block
                 logger.warning("创建延迟复测任务失败，降级为事件", exc_info=True)
+        elif knowledge_point_id is None and question_id is None:
+            # No question at all (free-form session): nothing to schedule against.
+            retryable = False
+            logger.warning("会话没有关联题目，无法安排复测（session=%s）", session_id)
+        elif knowledge_point_id is None and question is not None:
+            # We *know* the question and it really has no knowledge point: permanent.
+            retryable = False
+            logger.warning(
+                "题目没有知识点，无法安排复测（session=%s question=%s）",
+                session_id,
+                question_id,
+            )
         payload = {
             "session_id": str(session_id),
             "space_id": str(ctx.space_id) if ctx.space_id else None,
@@ -432,9 +461,53 @@ class DefaultTutorService(TutorService):
             "reason": reason,
             "request_id": ctx.request_id,
         }
-        if self.events is not None:
+        if publish_fallback and self.events is not None:
             await self.events.publish(EVENT_ATTEMPT_E3, payload)
-        return False, reason
+        # N1: an event nobody consumes is a dead letter. Make the missing retest
+        # visible in monitoring, and let the caller persist ``retest_pending`` so
+        # the next tutor interaction retries it. Only the *first* failure is an
+        # ERROR: retries pass ``publish_fallback=False``, and a planning outage
+        # that lasts for days must not log one ERROR per turn.
+        if retryable and publish_fallback:
+            logger.error(
+                "复测任务未创建（planning 不可用或调用失败），已记为待补建：session=%s reason=%s",
+                session_id,
+                reason,
+            )
+        elif retryable:
+            logger.debug("待补建的复测仍未创建：session=%s reason=%s", session_id, reason)
+        return False, reason, retryable
+
+    async def _retry_pending_retest(
+        self, ctx: RequestContext, row: TutorSession
+    ) -> TutorSession:
+        """N1: retry a retest obligation that planning could not create earlier.
+
+        Called at the start of ``respond`` / ``accept_hint``. When it still cannot
+        be created the flag stays set (the obligation is durable, not lost), and
+        the fallback event is *not* republished — the first failure already
+        published it.
+        """
+
+        if not row.retest_pending:
+            return row
+        question = await self._question_info(ctx, row.question_id)
+        created, _, retryable = await self._trigger_retest(
+            ctx,
+            session_id=row.id,
+            question_id=row.question_id,
+            question=question,
+            publish_fallback=False,
+        )
+        if not created and retryable:
+            return row
+        if not created:
+            # The question has no knowledge point: nothing can ever be scheduled,
+            # so stop retrying instead of logging an ERROR on every turn.
+            logger.warning("待补建的复测无法创建（题目无知识点），已清除标记：session=%s", row.id)
+            return await self._merge(row, retest_pending=False)
+        logger.info("待补建的复测任务已创建：session=%s", row.id)
+        return await self._merge(row, retest_pending=False)
 
     async def _publish(self, topic: str, payload: dict[str, Any]) -> None:
         if self.events is not None:
@@ -473,11 +546,25 @@ class DefaultTutorService(TutorService):
         if llm is None:
             return DEGRADED_REPLY, "degraded", True
         question_stem = _first_attr(question, ("stem", "content", "question_text", "text", "prompt"))
+        # #5: an accepted hint is stored as ``SYSTEM`` because it is delivered on
+        # consent rather than as a reply to a learner message. It is still the
+        # tutor's own words, so it must come back to the model as an *assistant*
+        # message — replayed as ``system`` it would read like an instruction, and
+        # the two role filters (here and ``prompts.trim_history``) used to drop it
+        # entirely, so the model kept re-explaining without seeing its own
+        # explanation. Degraded turns are canned text, not content: skip them.
         history_messages = [
-            Message(role=turn.role, content=turn.content)
-            for turn in history[-12:]
-            if turn.role in (TurnRole.USER.value, TurnRole.ASSISTANT.value)
-        ]
+            Message(
+                role=(
+                    TurnRole.ASSISTANT.value
+                    if turn.role == TurnRole.SYSTEM.value
+                    else turn.role
+                ),
+                content=turn.content,
+            )
+            for turn in history
+            if turn.role in _HISTORY_ROLES and not turn.degraded
+        ][-12:]
         messages = build_tutor_messages(
             level=level,
             learner_message=message,
@@ -569,6 +656,10 @@ class DefaultTutorService(TutorService):
         row = await self._fetch_row(ctx, session_id)
         if row.status != SessionStatus.ACTIVE.value:
             raise AppError("session_closed", "该导师会话已关闭", status_code=409)
+        # N1: a retest that planning could not create last time is retried now —
+        # only for a request that was actually accepted, never as a side effect of
+        # a rejected turn.
+        row = await self._retry_pending_retest(ctx, row)
 
         cfg = self._ladder_config(space_id, auto_hint=row.auto_hint)
         history = await self._recent_turns(session_id)
@@ -655,26 +746,6 @@ class DefaultTutorService(TutorService):
         # An offer only *asks*; it must never raise the level by itself.
         new_level = previous_level if decision_action is LadderAction.OFFER else decision_level
 
-        user_turn = await self._add_turn(
-            session_id=session_id,
-            turn_index=await self._next_turn_index(session_id),
-            role=TurnRole.USER,
-            content=turn.message,
-            hint_level=previous_level,
-            progress_flag=",".join(verdict.reason_values()) or None,
-            error_type=turn.error_type,
-            step_records=turn.step_records,
-            duration_ms=turn.duration_ms,
-            expected_duration_ms=turn.expected_duration_ms,
-        )
-        turn_index = user_turn.turn_index
-        await self._record_progress_events(
-            session_id=session_id,
-            user_id=user_id,
-            turn_index=turn_index,
-            reasons=verdict.reasons,
-        )
-
         question = await self._question_info(ctx, row.question_id)
         if new_level == "L4":
             # L4 is the question bank's own solution view, never a model answer
@@ -682,6 +753,11 @@ class DefaultTutorService(TutorService):
             # notice and single-use gate as the explicit L4 request.
             reply, source, degraded = L4_NOTICE, "rule", False
         else:
+            # N4: compose *before* persisting anything. A non-degraded ``AppError``
+            # (egress blocked, content refused) used to leave an orphan USER turn and a
+            # ``turn_index`` hole behind, with the level never updated — the session
+            # then claimed a round that never got an answer. Nothing is written until
+            # the model actually answered (or degraded, which is a valid answer).
             reply, source, degraded = await self._compose_reply(
                 ctx,
                 level=new_level,
@@ -719,6 +795,31 @@ class DefaultTutorService(TutorService):
         )
         max_used = max((new_level, previous_level, row.max_hint_level_used), key=level_index)
 
+        turn_index = await self._next_turn_index(session_id)
+        user_turn = await self._add_turn(
+            session_id=session_id,
+            turn_index=turn_index,
+            role=TurnRole.USER,
+            content=turn.message,
+            hint_level=previous_level,
+            progress_flag=",".join(verdict.reason_values()) or None,
+            error_type=turn.error_type,
+            step_records=turn.step_records,
+            duration_ms=turn.duration_ms,
+            expected_duration_ms=turn.expected_duration_ms,
+        )
+        # N6a: ``_add_turn`` re-allocates the index when it collides, so the caller
+        # must use what was actually written. Taking the pre-read ``turn_index``
+        # here put the progress events on someone else's turn and could place the
+        # assistant reply *before* this turn's user message.
+        turn_index = user_turn.turn_index
+        await self._record_progress_events(
+            session_id=session_id,
+            user_id=user_id,
+            turn_index=turn_index,
+            reasons=verdict.reasons,
+        )
+
         assistant_turn = await self._add_turn(
             session_id=session_id,
             turn_index=turn_index + 1,
@@ -731,6 +832,19 @@ class DefaultTutorService(TutorService):
         # An explicit hint request also clears a previous refusal, even when the
         # model degraded: the learner *did* ask, so the ladder stays re-armed.
         consent_request = hint_request and not row.paused
+        # N1: the ladder may itself demand an E3 retest (``decision.force_e3``).
+        # This used to fire after the merge and ignored the outcome; record the
+        # obligation the same way ``accept_hint`` / ``view_solution`` do, so a
+        # planning outage cannot silently drop it.
+        retest_triggered: bool | None = None
+        retest_retryable = False
+        if decision_force_e3 and not row.force_e3:
+            retest_triggered, _, retest_retryable = await self._trigger_retest(
+                ctx,
+                session_id=session_id,
+                question_id=row.question_id,
+                question=question,
+            )
         updated = await self._merge(
             row,
             current_hint_level=new_level,
@@ -741,18 +855,16 @@ class DefaultTutorService(TutorService):
             max_hint_level_used=max_used,
             l4_consumed=bool(row.l4_consumed or (applied and new_level == "L4")),
             attempt_submitted=bool(row.attempt_submitted or submitted),
+            retest_pending=(
+                row.retest_pending
+                if retest_triggered is None
+                else bool(retest_retryable and not retest_triggered)
+            ),
         )
         if offered_level is not None:
             await self._publish(
                 EVENT_HINT_OFFERED,
                 {"session_id": str(session_id), "offered_level": offered_level, "reason": "no_progress"},
-            )
-        if decision_force_e3 and not row.force_e3:
-            await self._trigger_retest(
-                ctx,
-                session_id=session_id,
-                question_id=row.question_id,
-                question=question,
             )
 
         return TutorTurnResult(
@@ -795,6 +907,8 @@ class DefaultTutorService(TutorService):
         """
 
         row = await self._fetch_row(ctx, session_id)
+        if row.status != SessionStatus.ACTIVE.value:
+            raise AppError("session_closed", "该导师会话已关闭", status_code=409)
         space_id = self._require_space(ctx)
         cfg = self._ladder_config(space_id, auto_hint=row.auto_hint)
         target = str(target_level or "").strip().upper() or None
@@ -819,6 +933,9 @@ class DefaultTutorService(TutorService):
                 details={"reason": decision.reason, "max_hint_level": cfg.max_hint_level},
             )
 
+        # N1: retry a lost retest only after the request passed every guard, so a
+        # rejected hint request never creates a planning task.
+        row = await self._retry_pending_retest(ctx, row)
         new_level = decision.next_level
         force_e3 = row.force_e3 or decision.force_e3
         question = await self._question_info(ctx, row.question_id)
@@ -850,6 +967,17 @@ class DefaultTutorService(TutorService):
             hint_level=new_level,
             degraded=degraded,
         )
+        # N1: keep the E3 retest obligation on the session until planning can
+        # actually create the task, instead of publishing an event nobody reads.
+        retest_triggered: bool | None = None
+        retest_retryable = False
+        if decision.force_e3 and not degraded:
+            retest_triggered, _, retest_retryable = await self._trigger_retest(
+                ctx,
+                session_id=session_id,
+                question_id=row.question_id,
+                question=question,
+            )
         updated = await self._merge(
             row,
             current_hint_level=new_level,
@@ -859,14 +987,12 @@ class DefaultTutorService(TutorService):
             force_e3=force_e3,
             l4_consumed=bool(row.l4_consumed or new_level == "L4"),
             max_hint_level_used=max((new_level, row.max_hint_level_used), key=level_index),
+            retest_pending=(
+                row.retest_pending
+                if retest_triggered is None
+                else bool(retest_retryable and not retest_triggered)
+            ),
         )
-        if decision.force_e3 and not degraded:
-            await self._trigger_retest(
-                ctx,
-                session_id=session_id,
-                question_id=row.question_id,
-                question=question,
-            )
         if not degraded:
             # Nothing was delivered, so nothing should look like an accepted hint.
             await self._publish(
@@ -907,6 +1033,8 @@ class DefaultTutorService(TutorService):
         """
 
         row = await self._fetch_row(ctx, session_id)
+        if row.status != SessionStatus.ACTIVE.value:
+            raise AppError("session_closed", "该导师会话已关闭", status_code=409)
         cfg = self._ladder_config(row.space_id, auto_hint=row.auto_hint)
         updated = await self._merge(row, hint_declined=True, hint_offered=False)
         await self._publish(
@@ -923,6 +1051,8 @@ class DefaultTutorService(TutorService):
         paused: bool = True,
     ) -> TutorSessionView:
         row = await self._fetch_row(ctx, session_id)
+        if row.status != SessionStatus.ACTIVE.value:
+            raise AppError("session_closed", "该导师会话已关闭", status_code=409)
         cfg = self._ladder_config(row.space_id, auto_hint=row.auto_hint)
         updated = await self._merge(row, paused=bool(paused))
         await self._publish(
@@ -938,6 +1068,8 @@ class DefaultTutorService(TutorService):
         session_id: UUID,
     ) -> SolutionResult:
         row = await self._fetch_row(ctx, session_id)
+        if row.status != SessionStatus.ACTIVE.value:
+            raise AppError("session_closed", "该导师会话已关闭", status_code=409)
         cfg = self._ladder_config(row.space_id, auto_hint=row.auto_hint)
         allowed, reason = self._solution_eligible(row, cfg)
         if not allowed:
@@ -947,18 +1079,42 @@ class DefaultTutorService(TutorService):
                 details={"solution_view": cfg.solution_view, "reason": reason},
             )
         question = await self._question_info(ctx, row.question_id)
+        if row.question_id is not None and question is None:
+            # The session points at a question but nothing came back: the question
+            # service failed. That is retryable, so it must not be reported as
+            # "this question has no solution" (the learner would give up on an
+            # outage that clears by itself).
+            raise AppError(
+                "question_unavailable",
+                "题库暂时不可用，请稍后再试",
+                status_code=503,
+            )
         solution = _render_solution(question)
+        if solution is None:
+            # #9: free-form sessions have no question, and some questions have no
+            # solution on file. Marking the session as "solution viewed" would
+            # fabricate an E3 obligation for an answer the learner never saw, and
+            # poison every later E3 decision in this session.
+            raise AppError(
+                "solution_unavailable",
+                "这道题暂时没有可查看的解析",
+                status_code=409,
+            )
         # Viewing the solution is itself the E3 trigger (2.1-B / 261–263).
-        updated = await self._merge(
-            row,
-            viewed_solution_before_answer=True,
-            force_e3=True,
-        )
-        retest_triggered, retest_reason = await self._trigger_retest(
+        retest_triggered, retest_reason, retest_retryable = await self._trigger_retest(
             ctx,
             session_id=session_id,
             question_id=row.question_id,
             question=question,
+        )
+        updated = await self._merge(
+            row,
+            viewed_solution_before_answer=True,
+            force_e3=True,
+            # N1: a failed retest is remembered, not dropped into an event nobody
+            # consumes; the next turn retries it. A retest that can never be
+            # scheduled (no knowledge point) is not remembered at all.
+            retest_pending=bool(retest_retryable and not retest_triggered),
         )
         await self._publish(
             EVENT_SOLUTION_VIEWED,
@@ -1042,6 +1198,8 @@ class DefaultTutorService(TutorService):
         self_explanation: str,
     ) -> RubricResult:
         row = await self._fetch_row(ctx, session_id)
+        if row.status != SessionStatus.ACTIVE.value:
+            raise AppError("session_closed", "该导师会话已关闭", status_code=409)
         space_id = self._require_space(ctx)
         cfg = self._ladder_config(space_id, auto_hint=row.auto_hint)
         question = await self._question_info(ctx, row.question_id)
@@ -1270,10 +1428,13 @@ def _render_solution(question: Any) -> str | None:
         return None
     if isinstance(answer, dict):
         text = "\n".join(f"{key}: {value}" for key, value in answer.items())
-        return text or None
-    if isinstance(answer, (list, tuple)):
-        return "\n".join(str(item) for item in answer)
-    return str(answer)
+    elif isinstance(answer, (list, tuple)):
+        text = "\n".join(str(item) for item in answer)
+    else:
+        text = str(answer)
+    # An empty container (``answer=[]`` / ``{}``) renders to ``""``; that is "no
+    # solution on file", not a blank solution to show (and mark as viewed).
+    return text.strip() or None
 
 
 def _knowledge_point_id(question: Any) -> UUID | None:
