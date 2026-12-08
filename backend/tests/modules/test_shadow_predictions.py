@@ -11,32 +11,47 @@
 from __future__ import annotations
 
 from datetime import UTC, datetime, timedelta
+from types import SimpleNamespace
 from uuid import UUID, uuid4
 
 import pytest
 import pytest_asyncio
 from sqlalchemy import func, select
 
+from app.kernel.config.registry import ConfigRegistry
 from app.kernel.contracts.context import RequestContext
+from app.kernel.contracts.evidence import (
+    AttemptEventIn,
+    EvidenceType,
+    HintLevel,
+    WeightSource,
+)
 from app.kernel.db.database import Database
+from app.kernel.events import EventBus
 from app.modules.attempts import models
 from app.modules.attempts.shadow import (
     ENGINE_FALLBACK,
     ENGINE_PYBKT,
+    PYBKT_PINNED_VERSION,
     PYBKT_VERSION_RANGE,
     ResolvedPrediction,
     SHADOW_COLD_START_SPLITS,
     SHADOW_ECE_ABS_LIMIT,
     SHADOW_ECE_RELATIVE_IMPROVEMENT,
+    SHADOW_FALLBACK_MODEL_VERSION,
     SHADOW_MIN_SWITCH_SAMPLE,
     SHADOW_MODEL_VERSION,
     SHADOW_MODEL_NAME,
     ShadowPredictionService,
     bkt_forward_probability,
     build_shadow_report,
+    current_engine,
     laplace_baseline,
+    model_version_for,
+    pybkt_available,
 )
 from app.modules.attempts.shadow_models import ShadowPrediction
+from app.modules.attempts.service import SqlEvidenceEventStore
 from app.modules.attempts.timeutil import as_utc
 from app.modules.evaluation import contracts as eval_contracts
 from app.modules.planning.models import Task
@@ -47,6 +62,7 @@ from app.modules.planning.review_suggestion import (
     suggest_review_interval,
     with_review_suggestion,
 )
+from app.modules.questions.contracts import QuestionInfo
 
 NOW = datetime(2026, 5, 1, 9, 0, tzinfo=UTC)
 
@@ -208,6 +224,7 @@ async def test_shadow_prediction_does_not_touch_mastery_or_due_at(
     assert as_utc(prediction.predicted_at) == NOW
     assert 0.0 <= prediction.predicted_prob <= 1.0
     assert prediction.engine in {ENGINE_PYBKT, ENGINE_FALLBACK}
+    assert prediction.model_version == model_version_for(prediction.engine)
     assert prediction.user_seq_index == 3
     assert prediction.item_count == 2
     assert prediction.outcome_attempt_id is None
@@ -379,14 +396,28 @@ async def test_fsrs_suggestion_never_writes_due_at(database: Database) -> None:
 # --------------------------------------------------------- 4. 版本锁 / 模型口径
 def test_version_lock_and_thresholds_match_project_book() -> None:
     assert PYBKT_VERSION_RANGE == ">=1.5,<2"
-    assert f"pybkt{PYBKT_VERSION_RANGE}" in SHADOW_MODEL_VERSION
+    assert f"pybkt=={PYBKT_PINNED_VERSION}" in SHADOW_MODEL_VERSION
     assert SHADOW_MODEL_VERSION.startswith(SHADOW_MODEL_NAME)
+    assert "fallback" in SHADOW_FALLBACK_MODEL_VERSION
+    assert model_version_for(ENGINE_PYBKT) == SHADOW_MODEL_VERSION
+    assert model_version_for(ENGINE_FALLBACK) == SHADOW_FALLBACK_MODEL_VERSION
     assert FSRS_SHADOW_MODEL_VERSION == "fsrs-4.5-shadow-v1"
 
     # 影子模块不能 import evaluation（边界规则），数值由测试守卫不漂移。
     assert SHADOW_ECE_ABS_LIMIT == eval_contracts.ECE_ABS_LIMIT
     assert SHADOW_ECE_RELATIVE_IMPROVEMENT == eval_contracts.ECE_RELATIVE_IMPROVEMENT
     assert SHADOW_MIN_SWITCH_SAMPLE == eval_contracts.MIN_SWITCH_SAMPLE
+
+
+def test_engine_follows_pybkt_availability_with_fallback_formula() -> None:
+    """pyBKT 可用时 engine/model_version 指向锁定版本；降级公式始终可算。"""
+
+    if pybkt_available():
+        assert current_engine() == ENGINE_PYBKT
+    else:  # pragma: no cover - 本机已安装 1.5.0
+        assert current_engine() == ENGINE_FALLBACK
+    fallback_probability = bkt_forward_probability([True, False], use_pybkt=False)
+    assert 0.0 <= fallback_probability <= 1.0
 
 
 def test_bkt_model_rule_is_per_knowledge_point_and_deterministic() -> None:
@@ -423,3 +454,255 @@ def test_shadow_report_reports_three_cold_start_splits() -> None:
         assert report.splits[split].sample_count == SHADOW_MIN_SWITCH_SAMPLE
     assert report.decision in {"eligible", "blocked"}
     assert report.splits["all"].candidate_auc is not None
+
+
+# ---------------------------------------------------------------------------
+# 6. 作答写入路径自动接线（EvidenceEventStore.record）
+# ---------------------------------------------------------------------------
+class _Clock:
+    def __init__(self, now: datetime) -> None:
+        self.now = now
+
+    def __call__(self) -> datetime:
+        return self.now
+
+    def advance(self, **kwargs: float) -> datetime:
+        self.now = self.now + timedelta(**kwargs)
+        return self.now
+
+
+class _Identity:
+    def __init__(self, space_id: UUID) -> None:
+        self.space_id = space_id
+
+    async def ensure_member(self, ctx, space_id=None, *, roles=()):
+        return SimpleNamespace(
+            space_id=space_id or self.space_id, user_id=ctx.user_id, role="student"
+        )
+
+    async def get_space(self, ctx, space_id):
+        return SimpleNamespace(space_id=space_id, stage_tag="stage-a", name="s")
+
+
+class _Questions:
+    def __init__(self, info: QuestionInfo) -> None:
+        self.info = info
+
+    async def get_question_for_attempt(self, ctx, question_id: UUID) -> QuestionInfo:
+        return self.info
+
+
+def make_question(space_id: UUID, knowledge_point_id: UUID) -> QuestionInfo:
+    return QuestionInfo(
+        question_id=uuid4(),
+        version=1,
+        stage_tag="stage-a",
+        scope="space",
+        space_id=space_id,
+        owner_user_id=None,
+        quality_grade="A",
+        question_type="choice",
+        difficulty=0.5,
+        knowledge_point_ids=(knowledge_point_id,),
+        stem="1 + 1 = ?",
+        answer={"value": 2},
+        solution_steps=[],
+    )
+
+
+def make_event_in(
+    space_id: UUID,
+    user_id: UUID,
+    question: QuestionInfo,
+    *,
+    evidence_type: EvidenceType = EvidenceType.E1,
+    hint_level: HintLevel = HintLevel.L0,
+    is_correct: bool = True,
+    viewed_solution: bool = False,
+) -> AttemptEventIn:
+    return AttemptEventIn(
+        space_id=space_id,
+        user_id=user_id,
+        question_id=question.question_id,
+        question_version=question.version,
+        evidence_type=evidence_type,
+        hint_level_used=hint_level,
+        client_attempt_id=uuid4(),
+        is_correct=is_correct,
+        viewed_solution_before_answer=viewed_solution,
+        weight_source=WeightSource.V1_PRIOR,
+    )
+
+
+def build_attempt_store(
+    database: Database,
+    clock: _Clock,
+    space_id: UUID,
+    question: QuestionInfo,
+) -> SqlEvidenceEventStore:
+    from app.modules.attempts.estimator import BetaCognitiveStateEstimator
+
+    return SqlEvidenceEventStore(
+        database,
+        config=ConfigRegistry(),
+        events=EventBus(),
+        estimator=BetaCognitiveStateEstimator(),
+        identity=_Identity(space_id),
+        questions=_Questions(question),
+        clock=clock,
+    )
+
+
+async def shadow_rows(database: Database) -> list[ShadowPrediction]:
+    async with database.session() as session:
+        return list(
+            (
+                await session.execute(
+                    select(ShadowPrediction).order_by(
+                        ShadowPrediction.predicted_at.asc()
+                    )
+                )
+            )
+            .scalars()
+            .all()
+        )
+
+
+async def test_independent_attempt_auto_creates_and_resolves_shadow(
+    database: Database,
+) -> None:
+    space_id, user_id, knowledge_point_id = uuid4(), uuid4(), uuid4()
+    clock = _Clock(NOW)
+    question = make_question(space_id, knowledge_point_id)
+    store = build_attempt_store(database, clock, space_id, question)
+    ctx = context(space_id, user_id)
+
+    first = await store.record(
+        ctx,
+        make_event_in(space_id, user_id, question, is_correct=True),
+    )
+    rows = await shadow_rows(database)
+    assert len(rows) == 1
+    first_prediction = rows[0]
+    assert first_prediction.user_seq_index == 1
+    assert first_prediction.outcome_attempt_id is None
+    assert as_utc(first_prediction.predicted_at) == NOW
+    assert first_prediction.model_version == model_version_for(
+        first_prediction.engine
+    )
+    assert first_prediction.baseline_name == "laplace_rate"
+
+    clock.advance(hours=1)
+    second = await store.record(
+        ctx,
+        make_event_in(space_id, user_id, question, is_correct=False),
+    )
+    rows = await shadow_rows(database)
+    assert len(rows) == 2
+    assert rows[0].outcome_attempt_id == second.attempt_id
+    assert rows[0].outcome_correct is False
+    assert rows[0].outcome_evidence_type == "E1"
+    assert rows[1].outcome_attempt_id is None
+    assert rows[1].user_seq_index == 2
+    assert first.attempt_id != second.attempt_id
+
+
+async def test_non_independent_attempt_never_generates_or_resolves_shadow(
+    database: Database,
+) -> None:
+    space_id, user_id, knowledge_point_id = uuid4(), uuid4(), uuid4()
+    clock = _Clock(NOW)
+    question = make_question(space_id, knowledge_point_id)
+    store = build_attempt_store(database, clock, space_id, question)
+    ctx = context(space_id, user_id)
+
+    await store.record(ctx, make_event_in(space_id, user_id, question))
+    assert len(await shadow_rows(database)) == 1
+
+    clock.advance(hours=1)
+    # 看解析（E3 + viewed_solution）与提示后作答（E2/L1）都不算独立证据。
+    await store.record(
+        ctx,
+        make_event_in(
+            space_id,
+            user_id,
+            question,
+            evidence_type=EvidenceType.E3,
+            viewed_solution=True,
+            is_correct=True,
+        ),
+    )
+    clock.advance(hours=1)
+    await store.record(
+        ctx,
+        make_event_in(
+            space_id,
+            user_id,
+            question,
+            evidence_type=EvidenceType.E2,
+            hint_level=HintLevel.L1,
+            is_correct=True,
+        ),
+    )
+
+    rows = await shadow_rows(database)
+    assert len(rows) == 1
+    assert rows[0].outcome_attempt_id is None
+
+
+async def test_main_attempt_succeeds_and_due_at_is_untouched(
+    database: Database,
+) -> None:
+    space_id, user_id, knowledge_point_id = uuid4(), uuid4(), uuid4()
+    clock = _Clock(NOW)
+    question = make_question(space_id, knowledge_point_id)
+    store = build_attempt_store(database, clock, space_id, question)
+    due_at = NOW + timedelta(days=2)
+    task_id = await seed_task(
+        database, space_id=space_id, user_id=user_id, due_at=due_at
+    )
+
+    out = await store.record(
+        context(space_id, user_id),
+        make_event_in(space_id, user_id, question, is_correct=True),
+    )
+    assert out.attempt_id
+
+    async with database.session() as session:
+        state = await session.get(
+            models.UserKnowledgeState, (user_id, knowledge_point_id)
+        )
+        task = await session.get(Task, task_id)
+    assert state is not None
+    assert state.independent_sample_count == 1
+    assert state.mastery_level
+    assert state.next_review_at is None  # 影子不写排程字段
+    assert task is not None
+    assert as_utc(task.due_at) == due_at
+    assert len(await shadow_rows(database)) == 1
+
+
+async def test_shadow_failure_is_isolated_from_main_attempt(
+    database: Database, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    space_id, user_id, knowledge_point_id = uuid4(), uuid4(), uuid4()
+    clock = _Clock(NOW)
+    question = make_question(space_id, knowledge_point_id)
+    store = build_attempt_store(database, clock, space_id, question)
+
+    async def boom(self, *args, **kwargs):  # noqa: ANN001 - 模拟影子旁路崩溃
+        raise RuntimeError("shadow down")
+
+    monkeypatch.setattr(ShadowPredictionService, "observe_from_samples", boom)
+    out = await store.record(
+        context(space_id, user_id),
+        make_event_in(space_id, user_id, question, is_correct=True),
+    )
+    assert out.attempt_id
+    async with database.session() as session:
+        state = await session.get(
+            models.UserKnowledgeState, (user_id, knowledge_point_id)
+        )
+    assert state is not None
+    assert state.independent_sample_count == 1
+    assert await shadow_rows(database) == []

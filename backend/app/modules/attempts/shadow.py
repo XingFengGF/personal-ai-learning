@@ -28,12 +28,22 @@
 from __future__ import annotations
 
 import importlib.util
+import logging
+import threading
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
+from functools import lru_cache
+from importlib import metadata
 from typing import Any, Iterable, Mapping, Sequence
 from uuid import UUID
 
-from sqlalchemy import String, or_, select, cast
+logger = logging.getLogger(__name__)
+
+#: 惰性缓存的 pyBKT 模型（固定默认参数，不拟合；进程内复用）。
+_PYBKT_MODEL: tuple[BktParams, Any] | None = None
+_PYBKT_LOCK = threading.RLock()
+
+from sqlalchemy import String, cast, or_, select, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.kernel.contracts.context import RequestContext
@@ -47,11 +57,22 @@ from app.modules.attempts.timeutil import as_utc
 # 版本锁
 # ---------------------------------------------------------------------------
 PYBKT_VERSION_RANGE = ">=1.5,<2"
+#: requirements-eval.txt 锁定值（2026-12-08 安装验证通过）。
+PYBKT_PINNED_VERSION = "1.5.0"
 SHADOW_MODEL_NAME = "pybkt_shadow"
-SHADOW_MODEL_VERSION = f"{SHADOW_MODEL_NAME}:pybkt{PYBKT_VERSION_RANGE}:bkt_forward_v1"
+SHADOW_MODEL_VERSION = (
+    f"{SHADOW_MODEL_NAME}:pybkt=={PYBKT_PINNED_VERSION}:bkt_forward_v1"
+)
+#: pyBKT 不可用时的降级实现版本（纯 Python 前向公式，默认参数）。
+SHADOW_FALLBACK_MODEL_VERSION = (
+    f"{SHADOW_MODEL_NAME}:pybkt{PYBKT_VERSION_RANGE}:bkt_forward_v1_fallback"
+)
 SHADOW_FEATURE_VERSION = "kp_single_skill:v1"
 ENGINE_PYBKT = "pybkt"
 ENGINE_FALLBACK = "bkt_default_forward"
+#: pyBKT 单技能影子模型使用的固定标签（所有用户共享同一套默认参数）。
+SHADOW_SKILL = "shadow_skill"
+SHADOW_LEARNER = "shadow_learner"
 
 #: 项目书 16.2 / ``evaluation.contracts`` 的切换门槛；测试断言两处一致。
 SHADOW_ECE_ABS_LIMIT = 0.05
@@ -85,31 +106,52 @@ DEFAULT_BKT_PARAMS = BktParams()
 
 
 def pybkt_available() -> bool:
-    """``pyBKT`` 是否可导入（只探测，不 import 重依赖）。"""
+    """``pyBKT`` 是否按锁定版本安装可用（缓存；版本不符视为不可用）。"""
 
+    return _pybkt_available_cached()
+
+
+@lru_cache(maxsize=1)
+def _pybkt_available_cached() -> bool:
     try:
-        return importlib.util.find_spec("pyBKT") is not None
-    except (ImportError, ValueError):  # pragma: no cover - 损坏的安装
+        if importlib.util.find_spec("pyBKT") is None:
+            return False
+        installed = metadata.version("pyBKT")
+    except (ImportError, ValueError, metadata.PackageNotFoundError):
         return False
+    if installed != PYBKT_PINNED_VERSION:
+        logger.warning(
+            "pyBKT==%s 与锁定版本 %s 不一致，影子降级为纯公式",
+            installed,
+            PYBKT_PINNED_VERSION,
+        )
+        return False
+    return True
 
 
 def current_engine() -> str:
     return ENGINE_PYBKT if pybkt_available() else ENGINE_FALLBACK
 
 
+def model_version_for(engine: str) -> str:
+    """引擎与模型版本一一绑定：fallback 不得冒充 pyBKT 结果。"""
+
+    return SHADOW_MODEL_VERSION if engine == ENGINE_PYBKT else SHADOW_FALLBACK_MODEL_VERSION
+
+
+def active_model_version() -> str:
+    return model_version_for(current_engine())
+
+
 def clamp_probability(value: float) -> float:
     return 0.0 if value < 0.0 else 1.0 if value > 1.0 else value
 
 
-def bkt_forward_probability(
+def _formula_forward_probability(
     history: Iterable[bool],
     params: BktParams = DEFAULT_BKT_PARAMS,
 ) -> float:
-    """按时间顺序前向更新 BKT 隐状态，返回下一次作答正确的概率。
-
-    纯函数、无拟合：``pyBKT`` 未安装时这就是影子模型的推理实现；安装后
-    由离线脚本拟合同名参数再回填，公式与 pyBKT 的标准 BKT 前向一致。
-    """
+    """纯 Python BKT 前向公式（pyBKT 不可用时的降级实现）。"""
 
     p = clamp_probability(params.p_init)
     for correct in history:
@@ -123,6 +165,104 @@ def bkt_forward_probability(
         p = observed + (1.0 - observed) * params.p_learn
         p = clamp_probability(p)
     return clamp_probability(p * (1.0 - params.p_slip) + (1.0 - p) * params.p_guess)
+
+
+def _pybkt_model(params: BktParams) -> Any:
+    """惰性构建一次 pyBKT 单技能模型（固定默认参数，不做 EM 拟合）。"""
+
+    global _PYBKT_MODEL
+    cached = _PYBKT_MODEL
+    if cached is not None and cached[0] == params:
+        return cached[1]
+    with _PYBKT_LOCK:
+        cached = _PYBKT_MODEL
+        if cached is not None and cached[0] == params:
+            return cached[1]
+        import numpy as np
+        import pandas as pd
+        from pyBKT.models import Model
+
+        fixed = {
+            SHADOW_SKILL: {
+                "prior": params.p_init,
+                "learns": np.array([params.p_learn]),
+                "guesses": np.array([params.p_guess]),
+                "slips": np.array([params.p_slip]),
+                "forgets": np.array([0.0]),
+            }
+        }
+        model = Model(seed=42, num_fits=1, parallel=False)
+        model.fit(
+            data=pd.DataFrame(
+                {
+                    "user_id": [SHADOW_LEARNER],
+                    "skill_name": [SHADOW_SKILL],
+                    "correct": [0],
+                }
+            ),
+            fixed=fixed,
+        )
+        _PYBKT_MODEL = (params, model)
+        return model
+
+
+def _pybkt_forward_probability(
+    history: Iterable[bool],
+    params: BktParams = DEFAULT_BKT_PARAMS,
+) -> float:
+    """用 pyBKT 自带的 one-step 预测做前向推理（默认参数，不拟合）。"""
+
+    import pandas as pd
+
+    values = [bool(item) for item in history]
+    # 追加一行探针：该行 ``correct_predictions`` 即“历史之后下一次作答”的概率。
+    rows = [*values, False]
+    data = pd.DataFrame(
+        {
+            "user_id": [SHADOW_LEARNER] * len(rows),
+            "skill_name": [SHADOW_SKILL] * len(rows),
+            "correct": [1 if item else 0 for item in rows],
+        }
+    )
+    model = _pybkt_model(params)
+    with _PYBKT_LOCK:
+        predictions = model.predict(data=data)
+    return clamp_probability(float(predictions["correct_predictions"].iloc[-1]))
+
+
+def predict_with_engine(
+    history: Iterable[bool],
+    params: BktParams = DEFAULT_BKT_PARAMS,
+) -> tuple[float, str]:
+    """优先 pyBKT 前向；任何异常都降级公式，保证影子旁路不抛错。"""
+
+    if pybkt_available():
+        try:
+            return _pybkt_forward_probability(history, params), ENGINE_PYBKT
+        except Exception:  # noqa: BLE001 - 影子旁路失败只告警
+            logger.warning("pyBKT 前向推理失败，降级纯公式", exc_info=True)
+    return _formula_forward_probability(history, params), ENGINE_FALLBACK
+
+
+def bkt_forward_probability(
+    history: Iterable[bool],
+    params: BktParams = DEFAULT_BKT_PARAMS,
+    *,
+    use_pybkt: bool | None = None,
+) -> float:
+    """按时间顺序前向推理下一次作答正确概率。
+
+    ``use_pybkt=None`` 时自动探测锁定版本；显式 ``False`` 供无 pyBKT 环境单测
+    验证降级公式。
+    """
+
+    engine = pybkt_available() if use_pybkt is None else use_pybkt
+    if engine:
+        try:
+            return _pybkt_forward_probability(history, params)
+        except Exception:  # noqa: BLE001
+            logger.warning("pyBKT 前向推理失败，降级纯公式", exc_info=True)
+    return _formula_forward_probability(history, params)
 
 
 def laplace_baseline(history: Iterable[bool]) -> float:
@@ -439,6 +579,7 @@ class ShadowPredictionService:
         user_id: UUID,
         knowledge_point_id: UUID,
         until: datetime,
+        exclude_attempt_id: UUID | None = None,
     ) -> list[models.AttemptEvent]:
         rows = (
             await session.execute(
@@ -464,7 +605,57 @@ class ShadowPredictionService:
             if event_is_independent(row)
             and _involves(row, knowledge_point_id)
             and as_utc(row.created_at) <= until
+            and (exclude_attempt_id is None or row.attempt_id != exclude_attempt_id)
         ]
+
+    async def _create_prediction(
+        self,
+        *,
+        space_id: UUID,
+        user_id: UUID,
+        knowledge_point_id: UUID,
+        question_id: UUID | None,
+        experiment_id: UUID | None,
+        moment: datetime,
+        exclude_attempt_id: UUID | None = None,
+    ) -> ShadowPrediction:
+        async with self._db.session() as session:
+            history = await self._independent_history(
+                session,
+                space_id=space_id,
+                user_id=user_id,
+                knowledge_point_id=knowledge_point_id,
+                until=moment,
+                exclude_attempt_id=exclude_attempt_id,
+            )
+            outcomes = [bool(row.is_correct) for row in history]
+            probability, engine = predict_with_engine(outcomes)
+            item_count = (
+                sum(1 for row in history if row.question_id == question_id)
+                if question_id is not None
+                else None
+            )
+            prediction = ShadowPrediction(
+                space_id=space_id,
+                user_id=user_id,
+                knowledge_point_id=knowledge_point_id,
+                question_id=question_id,
+                model_name=SHADOW_MODEL_NAME,
+                model_version=model_version_for(engine),
+                feature_version=SHADOW_FEATURE_VERSION,
+                engine=engine,
+                predicted_at=moment,
+                predicted_prob=probability,
+                baseline_name=BASELINE_NAME,
+                baseline_prob=laplace_baseline(outcomes),
+                user_seq_index=len(history) + 1,
+                item_count=item_count,
+                experiment_id=experiment_id,
+            )
+            session.add(prediction)
+            await session.flush()
+            await session.refresh(prediction)
+        return prediction
 
     async def record_prediction(
         self,
@@ -481,43 +672,154 @@ class ShadowPredictionService:
         space_id, caller = self._scope(ctx)
         if caller != user_id:
             raise Unauthorized("user_mismatch", "只能为自己的作答生成影子预测")
-        moment = as_utc(now or datetime.now(UTC))
+        return await self._create_prediction(
+            space_id=space_id,
+            user_id=user_id,
+            knowledge_point_id=knowledge_point_id,
+            question_id=question_id,
+            experiment_id=experiment_id,
+            moment=as_utc(now or datetime.now(UTC)),
+        )
+
+    async def observe_from_samples(
+        self,
+        session: AsyncSession,
+        *,
+        space_id: UUID,
+        user_id: UUID,
+        knowledge_point_ids: Sequence[UUID],
+        attempt_id: UUID,
+        question_id: UUID | None,
+        evidence_type: str,
+        hint_level_used: str,
+        viewed_solution_before_answer: bool,
+        is_correct: bool,
+        occurred_at: datetime,
+        samples_by_kp: Mapping[UUID, Sequence[Any]],
+        experiment_id: UUID | None = None,
+    ) -> int:
+        """零额外读的接线版：用主事务已加载的**写入前**样本结算 + 生成预测。
+
+        只发 ``UPDATE``/``INSERT``（不发 ``SELECT``），避免把作答读放大；
+        调用方应放在 SAVEPOINT 中，失败时只回滚影子写入。
+        """
+
+        if not is_independent_outcome(
+            evidence_type=evidence_type,
+            viewed_solution_before_answer=viewed_solution_before_answer,
+            hint_level_used=hint_level_used,
+        ):
+            return 0
+        moment = as_utc(occurred_at)
+        points = list(dict.fromkeys(knowledge_point_ids))
+        if not points:
+            return 0
+        # 结算：一条 UPDATE 覆盖本次全部考点（不随考点数增加语句数）。
+        await session.execute(
+            update(ShadowPrediction)
+            .where(
+                ShadowPrediction.space_id == space_id,
+                ShadowPrediction.user_id == user_id,
+                ShadowPrediction.knowledge_point_id.in_(points),
+                ShadowPrediction.outcome_attempt_id.is_(None),
+                ShadowPrediction.predicted_at < moment,
+            )
+            .values(
+                outcome_attempt_id=attempt_id,
+                outcome_evidence_type=evidence_type,
+                outcome_correct=bool(is_correct),
+                resolved_at=moment,
+            )
+        )
+        rows: list[ShadowPrediction] = []
+        for knowledge_point_id in points:
+            samples = list(samples_by_kp.get(knowledge_point_id, ()))
+            outcomes = [
+                bool(sample.is_correct)
+                for sample in reversed(samples)
+                if getattr(sample, "counts_as_independent", False)
+            ]
+            probability, engine = predict_with_engine(outcomes)
+            rows.append(
+                ShadowPrediction(
+                    space_id=space_id,
+                    user_id=user_id,
+                    knowledge_point_id=knowledge_point_id,
+                    question_id=question_id,
+                    model_name=SHADOW_MODEL_NAME,
+                    model_version=model_version_for(engine),
+                    feature_version=SHADOW_FEATURE_VERSION,
+                    engine=engine,
+                    predicted_at=moment,
+                    predicted_prob=probability,
+                    baseline_name=BASELINE_NAME,
+                    baseline_prob=laplace_baseline(outcomes),
+                    user_seq_index=len(outcomes) + 1,
+                    item_count=None,
+                    experiment_id=experiment_id,
+                )
+            )
+        session.add_all(rows)
+        await session.flush()
+        return len(rows)
+
+    async def observe_independent_attempt(
+        self,
+        *,
+        space_id: UUID,
+        user_id: UUID,
+        knowledge_point_id: UUID,
+        attempt_id: UUID,
+        question_id: UUID | None = None,
+        evidence_type: str,
+        hint_level_used: str,
+        viewed_solution_before_answer: bool,
+        is_correct: bool,
+        occurred_at: datetime,
+        experiment_id: UUID | None = None,
+    ) -> ShadowPrediction | None:
+        """独立作答写入后：先结算旧预测，再基于**写入前**历史生成新预测。
+
+        非独立事件（E3/看解析/提示/self_report）直接返回 ``None``，既不结算
+        也不生成；整个过程不触碰 mastery / due_at / 画像。
+        """
+
+        if not is_independent_outcome(
+            evidence_type=evidence_type,
+            viewed_solution_before_answer=viewed_solution_before_answer,
+            hint_level_used=hint_level_used,
+        ):
+            return None
+        moment = as_utc(occurred_at)
 
         async with self._db.session() as session:
-            history = await self._independent_history(
-                session,
-                space_id=space_id,
-                user_id=user_id,
-                knowledge_point_id=knowledge_point_id,
-                until=moment,
-            )
-            outcomes = [bool(row.is_correct) for row in history]
-            item_count = (
-                sum(1 for row in history if row.question_id == question_id)
-                if question_id is not None
-                else None
-            )
-            prediction = ShadowPrediction(
-                space_id=space_id,
-                user_id=user_id,
-                knowledge_point_id=knowledge_point_id,
-                question_id=question_id,
-                model_name=SHADOW_MODEL_NAME,
-                model_version=SHADOW_MODEL_VERSION,
-                feature_version=SHADOW_FEATURE_VERSION,
-                engine=current_engine(),
-                predicted_at=moment,
-                predicted_prob=bkt_forward_probability(outcomes),
-                baseline_name=BASELINE_NAME,
-                baseline_prob=laplace_baseline(outcomes),
-                user_seq_index=len(history) + 1,
-                item_count=item_count,
-                experiment_id=experiment_id,
-            )
-            session.add(prediction)
+            pending = (
+                await session.execute(
+                    select(ShadowPrediction).where(
+                        ShadowPrediction.space_id == space_id,
+                        ShadowPrediction.user_id == user_id,
+                        ShadowPrediction.knowledge_point_id == knowledge_point_id,
+                        ShadowPrediction.outcome_attempt_id.is_(None),
+                        ShadowPrediction.predicted_at < moment,
+                    )
+                )
+            ).scalars().all()
+            for prediction in pending:
+                prediction.outcome_attempt_id = attempt_id
+                prediction.outcome_evidence_type = evidence_type
+                prediction.outcome_correct = bool(is_correct)
+                prediction.resolved_at = moment
             await session.flush()
-            await session.refresh(prediction)
-        return prediction
+
+        return await self._create_prediction(
+            space_id=space_id,
+            user_id=user_id,
+            knowledge_point_id=knowledge_point_id,
+            question_id=question_id,
+            experiment_id=experiment_id,
+            moment=moment,
+            exclude_attempt_id=attempt_id,
+        )
 
     async def resolve_outcomes(
         self,
@@ -616,7 +918,7 @@ class ShadowPredictionService:
             for row in rows
         ]
         return build_shadow_report(
-            samples, model_version=model_version or SHADOW_MODEL_VERSION
+            samples, model_version=model_version or active_model_version()
         )
 
 
@@ -628,11 +930,13 @@ __all__ = [
     "ENGINE_PYBKT",
     "INDEPENDENT_HINT_LEVELS",
     "INDEPENDENT_OUTCOME_TYPES",
+    "PYBKT_PINNED_VERSION",
     "PYBKT_VERSION_RANGE",
     "ResolvedPrediction",
     "SHADOW_COLD_START_SPLITS",
     "SHADOW_ECE_ABS_LIMIT",
     "SHADOW_ECE_RELATIVE_IMPROVEMENT",
+    "SHADOW_FALLBACK_MODEL_VERSION",
     "SHADOW_FEATURE_VERSION",
     "SHADOW_MIN_SWITCH_SAMPLE",
     "SHADOW_MODEL_NAME",
@@ -640,6 +944,7 @@ __all__ = [
     "ShadowPredictionService",
     "ShadowReport",
     "SplitComparison",
+    "active_model_version",
     "bkt_forward_probability",
     "build_shadow_report",
     "clamp_probability",
@@ -647,6 +952,8 @@ __all__ = [
     "event_is_independent",
     "is_independent_outcome",
     "laplace_baseline",
+    "model_version_for",
+    "predict_with_engine",
     "pybkt_available",
     "split_membership",
 ]

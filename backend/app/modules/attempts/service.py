@@ -60,6 +60,7 @@ from app.kernel.errors import (
 )
 from app.kernel.events import EventBus, Events
 from app.modules.attempts import models
+from app.modules.attempts.shadow import ShadowPredictionService
 from app.modules.attempts.contracts import KnowledgeStateService, KnowledgeStateView
 from app.modules.attempts.estimator import (
     ESTIMATOR_VERSION,
@@ -998,6 +999,32 @@ class SqlEvidenceEventStore(EvidenceEventStore):
             created_at=as_utc(now),
         )
 
+    # -- 影子旁路：pyBKT 预测（只写 shadow_predictions） --------------------
+    async def _observe_shadow(
+        self,
+        session: AsyncSession,
+        row: models.AttemptEvent,
+        knowledge_point_ids: Sequence[UUID],
+        histories: dict[UUID, list[Any]],
+    ) -> None:
+        """独立作答落库后旁路；只写影子表，不触碰 mastery / due_at / 画像。"""
+
+        observer = ShadowPredictionService(self._db)
+        await observer.observe_from_samples(
+            session,
+            space_id=row.space_id,
+            user_id=row.user_id,
+            knowledge_point_ids=knowledge_point_ids,
+            attempt_id=row.attempt_id,
+            question_id=row.question_id,
+            evidence_type=str(row.evidence_type),
+            hint_level_used=str(row.hint_level_used),
+            viewed_solution_before_answer=bool(row.viewed_solution_before_answer),
+            is_correct=bool(row.is_correct),
+            occurred_at=as_utc(row.created_at),
+            samples_by_kp=histories,
+        )
+
     # -- 写入口 1：记录作答 -------------------------------------------------
     async def record(
         self,
@@ -1068,6 +1095,18 @@ class SqlEvidenceEventStore(EvidenceEventStore):
                                 row=state_rows.get(knowledge_point_id),
                                 history=histories.get(knowledge_point_id),
                             )
+                        )
+                    try:
+                        # SAVEPOINT 隔离：影子失败只回滚影子写入，主作答继续提交。
+                        async with session.begin_nested():
+                            await self._observe_shadow(
+                                session, row, knowledge_point_ids, histories
+                            )
+                    except Exception:  # noqa: BLE001 - 影子旁路不得影响主流程
+                        logger.warning(
+                            "影子预测旁路失败 attempt=%s（主作答不受影响）",
+                            row.attempt_id,
+                            exc_info=True,
                         )
                     payload = self._event_payload(row, snapshots, corrected=False)
             except IntegrityError:
