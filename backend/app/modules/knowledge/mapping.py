@@ -179,6 +179,27 @@ class KnowledgeNodeQuestionStore:
             )
             return list(rows.all())
 
+    async def links_for_node(
+        self, ctx: RequestContext, node_id: UUID
+    ) -> list[KnowledgeNodeQuestion]:
+        """Return full mapping rows for ``node_id`` (space isolated)."""
+
+        async with self._db.session() as session:
+            node = await session.get(KnowledgeNode, node_id)
+            if node is None or not _node_visible(node, ctx.space_id):
+                return []
+            statement = select(KnowledgeNodeQuestion).where(
+                KnowledgeNodeQuestion.node_id == node_id
+            )
+            statement = _link_visible(statement, ctx.space_id)
+            rows = await session.scalars(
+                statement.order_by(
+                    KnowledgeNodeQuestion.created_at,
+                    KnowledgeNodeQuestion.id,
+                )
+            )
+            return list(rows.all())
+
     async def nodes_for_question(
         self, ctx: RequestContext, question_id: UUID
     ) -> list[UUID]:
