@@ -101,7 +101,15 @@ __all__ = ["KnowledgeGraphService", "KnowledgeNodeInfo"]
 
 @dataclass(frozen=True, slots=True)
 class NewKnowledgeNode:
-    """One node a writer wants to create or update."""
+    """One node a writer wants to create or update.
+
+    ``scope`` selects the identity key:
+
+    * ``public`` (default) — ``(stage_tag, subject, code)``; the shared graph.
+    * ``course`` — ``(space_id, topic_id, code)``; ``space_id`` falls back to
+      ``ctx.space_id`` when omitted. Curriculum passes its topic id so two
+      courses can reuse one code without overwriting each other.
+    """
 
     stage_tag: str
     subject: str
@@ -111,6 +119,9 @@ class NewKnowledgeNode:
     source_ref: str | None = None
     summary: str | None = None
     difficulty: int | None = None
+    scope: str = "public"
+    space_id: UUID | None = None
+    topic_id: UUID | None = None
 
 
 @dataclass(frozen=True, slots=True)
@@ -140,8 +151,12 @@ class KnowledgeGraphWriter(ABC):
     ) -> list[UUID]:
         """Create or update nodes, returning ids in input order.
 
-        Idempotent on ``(space_id, stage_tag, subject, code)``: writing the
-        same code twice updates the existing row instead of adding a second.
+        Idempotent on the scope-dependent key:
+
+        * public rows: ``(stage_tag, subject, code)`` — writing the same code
+          twice updates the existing row instead of adding a second;
+        * course rows: ``(space_id, topic_id, code)`` — another topic with the
+          same code gets its own row and is never overwritten or deleted.
         """
 
     @abstractmethod
@@ -175,7 +190,9 @@ class KnowledgeGraphWriter(ABC):
         """Delete every node whose ``source_ref`` matches, plus their edges.
 
         Used to undo a bulk import when the owning record is removed (e.g. a
-        deleted curriculum topic). Returns the number of nodes deleted.
+        deleted curriculum topic). Course rows owned by another space are never
+        matched, so deleting one topic cannot touch a parallel course that
+        reuses the same ``code``. Returns the number of nodes deleted.
         """
 
 

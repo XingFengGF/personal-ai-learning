@@ -180,7 +180,12 @@ async def replace_chunks(
     index_version: int,
     drafts: list[ChunkDraft],
 ) -> int:
-    """Transactionally replace one generation's chunks (no version residue)."""
+    """Transactionally replace one generation's chunks (no version residue).
+
+    ``source_version`` is frozen here as ``f"{parse_generation}:{index_version}"``
+    (see ``KnowledgeChunk.source_version``): parse attempt + chunk-index
+    generation. It is provenance of *this* parse, not of a later embedding bump.
+    """
 
     existing = (
         await session.execute(
@@ -192,6 +197,7 @@ async def replace_chunks(
     ).scalars().all()
     for row in existing:
         await session.delete(row)
+    source_version = f"{int(parse_generation)}:{int(index_version)}"
     for draft in drafts:
         session.add(
             KnowledgeChunk(
@@ -203,8 +209,10 @@ async def replace_chunks(
                 title=draft.title,
                 content=draft.content,
                 content_hash=draft.content_hash,
+                source_version=source_version,
                 source_page=draft.source_page,
                 source_bbox=list(draft.source_bbox) if draft.source_bbox else None,
+                locator_precision=draft.locator_precision,
             )
         )
     await session.flush()

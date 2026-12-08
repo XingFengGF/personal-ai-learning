@@ -91,8 +91,16 @@ def assert_upload_allowed(
     if int(size_bytes) > limit:
         raise PayloadTooLarge(
             "content_too_large",
-            f"上传体积 {int(size_bytes)} 字节超过上限 {limit} 字节（{limit / (1024 * 1024):.1f} MB）",
-            details={"max_bytes": limit, "size_bytes": int(size_bytes)},
+            (
+                f"上传体积 {int(size_bytes)} 字节超过上限 {limit} 字节"
+                f"（{limit / (1024 * 1024):.1f} MB）：请按章拆分后分次上传，"
+                "或改用人工录入/文本来源"
+            ),
+            details={
+                "max_bytes": limit,
+                "size_bytes": int(size_bytes),
+                "hint": "PDF 超限请按章拆分，或人工录入/改用 text 来源",
+            },
         )
     if is_binary_upload(mime, name):
         normalized = normalize_mime(mime)

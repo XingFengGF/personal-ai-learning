@@ -43,6 +43,10 @@ from app.kernel.db.types import JSONB
 TERMINAL_TASK_STATUSES: tuple[str, ...] = ("succeeded", "failed", "cancelled")
 _TERMINAL_SQL = "'succeeded', 'failed', 'cancelled'"
 
+#: How precise a chunk's source locator is (A2 资料切块溯源).
+#: ``bbox`` > ``item`` > ``section`` > ``page`` > ``file`` in precision.
+LOCATOR_PRECISIONS: tuple[str, ...] = ("page", "section", "bbox", "file", "item")
+
 
 class SourceDocument(Base, SpaceScopedMixin):
     """One uploaded/imported source object."""
@@ -179,8 +183,21 @@ class KnowledgeChunk(Base, SpaceScopedMixin):
     title: Mapped[str | None] = mapped_column(String(512), nullable=True)
     content: Mapped[str] = mapped_column(Text, nullable=False)
     content_hash: Mapped[str] = mapped_column(String(64), nullable=False)
+    #: Frozen source version at parse time: ``f"{parse_generation}:{index_version}"``.
+    #: ``parse_generation`` is the parse attempt for one sha256 (retry/re-upload
+    #: increments it); ``index_version`` is the document's chunk-index generation
+    #: (every ``replace_chunks`` bumps it). The string is written once and never
+    #: recomputed, so a later embedding pass cannot rewrite the provenance.
+    source_version: Mapped[str | None] = mapped_column(String(64), nullable=True)
     source_page: Mapped[int | None] = mapped_column(Integer, nullable=True)
     source_bbox: Mapped[list[float] | None] = mapped_column(JSONB, nullable=True)
+    #: One of :data:`LOCATOR_PRECISIONS`. Never claim ``bbox`` without one.
+    locator_precision: Mapped[str] = mapped_column(
+        String(16),
+        nullable=False,
+        default="page",
+        server_default=text("'page'"),
+    )
     embedding: Mapped[list[float] | None] = mapped_column(JSONB, nullable=True)
     #: Provenance of ``embedding`` (007 migration). A vector without a model and
     #: dimension cannot be invalidated when the embedding model changes.
