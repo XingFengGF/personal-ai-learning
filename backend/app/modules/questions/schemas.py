@@ -103,6 +103,14 @@ class QuestionDeleteOut(BaseModel):
     version: int
 
 
+class QuestionPublishIn(BaseModel):
+    """Admin review payload for publishing an imported public candidate."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    note: str | None = Field(default=None, max_length=1000)
+
+
 class QuestionVersionOut(BaseModel):
     """One immutable version row; the full snapshot is reduced to a summary."""
 
