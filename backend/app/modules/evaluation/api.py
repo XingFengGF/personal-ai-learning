@@ -46,25 +46,25 @@ async def require_admin(request: Request, ctx: RequireContext) -> RequestContext
     并保留 ``ctx`` 的 space_id 供评估数据按 space 隔离。
     """
 
-    from app.modules.identity.dependencies import get_identity_service
-    from app.modules.identity.service import ADMIN_ROLE
+    from app.modules.identity.contracts import IdentityService
 
     if ctx.user_id is None:
         raise Forbidden("admin_required", "离线评估是平台管理员专属能力")
 
     # 以数据库 platform_role 为准（S2）；查库失败（如 dev-header 用户不在
     # 库中、identity 未注册）时回退到 JWT 的 role claim，与 platform 模块
-    # 的 _ensure_admin 保持同一套语义。
+    # 的 _ensure_admin 保持同一套语义。只经 contracts 跨模块取服务。
     platform_role: str | None = None
     try:
-        platform_role = (
-            await get_identity_service(request).get_user(ctx, ctx.user_id)
-        ).platform_role
+        identity = request.app.state.ctx.with_module("identity").get_service(
+            IdentityService
+        )
+        platform_role = (await identity.get_user(ctx, ctx.user_id)).platform_role
     except Exception:  # noqa: BLE001 - identity 不可用 → role claim 兜底
         platform_role = None
 
     effective_role = platform_role if platform_role is not None else ctx.role
-    if (effective_role or "").strip().lower() != ADMIN_ROLE:
+    if (effective_role or "").strip().lower() != "admin":
         raise Forbidden(
             "admin_required",
             "离线评估是平台管理员专属能力；请在管理员会话里执行",
