@@ -11,7 +11,8 @@
  * - ``GET  /assessment/{id}/report``           报告（未交卷 → 409 ``assessment_report_not_ready``）
  *
  * 详情里的 ``items`` 只给题干与题型，**不含选项**；选项要按 ``question_id`` 调
- * ``GET /questions/{id}`` 补齐（只读，不影响证据链）。
+ * ``GET /questions/{id}?view=student`` 补齐（只读，不影响证据链；student 视图
+ * 会把标准答案 ``answer`` 与 ``solution_steps`` 置空，作答前不泄题）。
  */
 import { api } from '../../kernel/api/client';
 
@@ -135,8 +136,9 @@ export interface AssessmentListParams {
 /**
  * 补齐题目详情用的最小投影。
  *
- * ``GET /questions/{id}`` 返回的字段远多于这里声明的（见 kernel ``Question``），
- * 前端只消费「题干 / 选项 / 题型 / 知识点」，多出的键忽略即可。
+ * ``GET /questions/{id}?view=student`` 返回的字段远多于这里声明的（见 kernel
+ * ``Question``），前端只消费「题干 / 选项 / 题型 / 知识点」；student 视图下
+ * ``answer`` / ``solution_steps`` 为空，后续字段忽略即可。
  */
 export interface AssessmentQuestion {
   question_id: string;
@@ -215,9 +217,16 @@ export function getAssessmentReport(assessmentId: string): Promise<AssessmentRep
   );
 }
 
-/** ``GET /questions/{id}``——只读补齐题干与选项（详情接口不返回选项）。 */
+/**
+ * ``GET /questions/{id}?view=student``——只读补齐题干与选项（详情接口不返回选项）。
+ *
+ * 学生视图不返回标准答案/解析，作答阶段拿不到答案；交卷后的结果由
+ * ``GET /assessment/{id}`` / ``GET /assessment/{id}/report`` 提供。
+ */
 export function getAssessmentQuestion(questionId: string): Promise<AssessmentQuestion> {
-  return api.get<AssessmentQuestion>(`/questions/${encodeURIComponent(questionId)}`);
+  return api.get<AssessmentQuestion>(`/questions/${encodeURIComponent(questionId)}`, {
+    query: { view: 'student' },
+  });
 }
 
 /** 错误是否命中后端某个业务 code（用于 409 分支）。 */

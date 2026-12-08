@@ -112,9 +112,16 @@ export interface TutorTurnPayload {
   submitted?: boolean | null;
 }
 
-/** ``GET /questions/``（后端路由带尾斜杠，避免一次 307）。 */
+/**
+ * ``GET /questions/?view=student``（后端路由带尾斜杠，避免一次 307）。
+ *
+ * 导师选题只展示题干/题型/知识点，不需要标准答案；student 视图会把
+ * ``answer`` 与 ``solution_steps`` 置空，避免在学生页面泄题。
+ */
 export function listTutorQuestions(limit = 20): Promise<QuestionList> {
-  return api.get<QuestionList>('/questions/', { query: { limit, offset: 0 } });
+  return api.get<QuestionList>('/questions/', {
+    query: { limit, offset: 0, view: 'student' },
+  });
 }
 
 /**

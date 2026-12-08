@@ -29,7 +29,12 @@ export function listQuestions(params: ListQuestionsParams = {}): Promise<Questio
   });
 }
 
-/** ``GET /questions/{id}`` */
+/**
+ * ``GET /questions/{id}``——默认视图。
+ *
+ * 错题本与题目详情页要展示标准答案/解析步骤，**不要**加 ``view=student``；
+ * 学生作答页的取题已各自在 assessment / tutor 模块使用 student 视图。
+ */
 export function getQuestion(questionId: string): Promise<Question> {
   return api.get<Question>(`/questions/${encodeURIComponent(questionId)}`);
 }
