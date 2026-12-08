@@ -43,12 +43,14 @@ from app.kernel.contracts.evidence import (
     AttemptEventOut,
     EvidenceEventStore,
     EvidenceType,
+    HintLevel,
     WeightSource,
 )
 from app.kernel.contracts.evidence import (
     HintLevel as EvidenceHintLevel,
 )
 from app.kernel.db.database import Database
+from app.kernel.grading import GradingResult, GradingSource, resolve_grading
 from app.kernel.errors import (
     Conflict,
     Forbidden,
@@ -1087,6 +1089,71 @@ class SqlEvidenceEventStore(EvidenceEventStore):
             event.evidence_type.value,
         )
         return self._to_out(row, from_cache=False)
+
+    # -- 写入口 1b：服务端判分（练习作答三态） -----------------------------
+    async def record_graded(
+        self,
+        ctx: RequestContext,
+        payload: Any,
+    ) -> tuple[AttemptEventOut | None, GradingResult]:
+        """按共享判分契约处理一次练习作答。
+
+        * 客观题 → 自动判分并写证据（看解析/提示/复测/变式决定证据等级）；
+        * 主观题或无法判定 → ``pending_review``，**不写任何证据**；
+        * ``self_report=True`` → 只写低权重 E3，不进入独立计数。
+
+        成功入账时复用 :meth:`record` 的 ``client_attempt_id`` 幂等语义；
+        返回 ``(None, result)`` 表示待审核，调用方不应把其计入独立样本。
+        """
+
+        info = await self._require_questions().get_question_for_attempt(
+            ctx, payload.question_id
+        )
+        if int(payload.question_version) != int(info.version):
+            raise Conflict(
+                "question_version_stale",
+                "题目版本已变更，请刷新题目后重新作答",
+                details={
+                    "expected_version": int(info.version),
+                    "provided_version": int(payload.question_version),
+                },
+            )
+        step_records = dict(payload.step_records or {})
+        result = resolve_grading(
+            info.question_type,
+            info.answer,
+            payload.submitted_answer,
+            self_report=bool(getattr(payload, "self_report", False)),
+            viewed_solution=bool(payload.viewed_solution_before_answer),
+            hint_level=(
+                payload.hint_level_used
+                or HintLevel.L0
+            ),
+            is_retest=bool(payload.is_retest),
+            is_variant=bool(
+                step_records.get("variant_type") or step_records.get("is_variant")
+            ),
+        )
+        if result.pending:
+            return None, result
+
+        step_records.update(
+            {
+                "grading_source": result.source.value,
+                "question_version": int(info.version),
+                "auto_graded": result.source is GradingSource.OBJECTIVE_AUTO,
+                "self_report": result.source is GradingSource.SELF_REPORT,
+            }
+        )
+        event = payload.to_event(
+            ctx,
+            is_correct=bool(result.is_correct),
+            evidence_type=result.evidence_type,
+            hint_level_used=payload.hint_level_used or HintLevel.L0,
+            step_records=step_records,
+        )
+        out = await self.record(ctx, event)
+        return out, result
 
     # -- 写入口 2：更正 -----------------------------------------------------
     async def correct(
