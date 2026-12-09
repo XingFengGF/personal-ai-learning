@@ -34,6 +34,14 @@ from offline.fsrs.records import (  # noqa: E402
 UTC = timezone.utc
 BASE = datetime(2026, 1, 1, tzinfo=UTC)
 
+#: ``fsrs`` 是可选离线依赖（requirements-offline.txt），CI 的
+#: ``uv sync --frozen`` 默认不安装。只有真正需要调用上游调度器的对拍用例
+#: 才跳过；参数映射与「上游缺失时降级」这类纯逻辑用例必须继续跑。
+requires_upstream = pytest.mark.skipif(
+    not upstream.upstream_available(),
+    reason="离线 FSRS 对拍需要可选依赖 fsrs（CI 默认不安装）",
+)
+
 
 def _sequence(card_id: str, pairs: list[tuple[int, int]]) -> ReviewSequence:
     """``pairs`` 是 ``(rating, day)``；同一序列的相邻间隔即 elapsed 天数。"""
@@ -81,6 +89,7 @@ def test_adapt_45_params_rejects_wrong_length_and_non_finite() -> None:
         upstream.adapt_45_params(bad)
 
 
+@requires_upstream
 def test_upstream_available_reports_pinned_version() -> None:
     assert upstream.upstream_available() is True
     version = upstream.upstream_version()
@@ -89,6 +98,7 @@ def test_upstream_available_reports_pinned_version() -> None:
 
 
 # ------------------------------------------------------------------- 对拍
+@requires_upstream
 def test_cross_check_first_step_stability_and_retrievability_match() -> None:
     report = upstream.cross_check(SEQUENCES, DEFAULT_PARAMS)
 
@@ -106,6 +116,7 @@ def test_cross_check_first_step_stability_and_retrievability_match() -> None:
     assert first["difficulty_max_abs_diff"] >= 0.0
 
 
+@requires_upstream
 def test_cross_check_multi_step_diverges_and_notes_explain_difficulty_family() -> None:
     report = upstream.cross_check(SEQUENCES, DEFAULT_PARAMS)
 
@@ -138,6 +149,7 @@ def test_cross_check_unavailable_when_upstream_missing(
     assert any("requirements-offline.txt" in note for note in report["notes"])
 
 
+@requires_upstream
 def test_cross_check_insufficient_data_when_all_sequences_too_short() -> None:
     short = [_sequence("only-one", [(3, 0)])]
     report = upstream.cross_check(short, DEFAULT_PARAMS)

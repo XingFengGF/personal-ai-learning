@@ -1,4 +1,7 @@
-# pnpm 11 起，包级配置从 package.json 的 "pnpm" 字段迁到 pnpm-workspace.yaml。
+# pnpm 9 要求 workspace 文件声明 packages；pnpm 11 起包级配置也从
+# package.json 的 "pnpm" 字段迁到这里。首页用单包 workspace（仓库根下的 frontend）。
+packages:
+  - "."
 # 默认拒绝所有依赖的安装脚本；这里只放行 Vite 依赖的 esbuild。
 allowBuilds:
   esbuild: true

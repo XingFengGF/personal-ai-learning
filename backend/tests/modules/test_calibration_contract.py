@@ -232,7 +232,14 @@ def test_migration_upgrade_then_downgrade_preserves_legacy_rows(
     assert statistical is None
 
     _run_alembic(database_url, "downgrade", PARENT_REVISION)
-    assert _alembic_version(db_path) == PARENT_REVISION
+    # 011 合并后存在两个 009 sibling head：``010_calibration_params`` 的上游是
+    # ``009_shadow_predictions``，另一条线是 ``009_tutor_turn_index_unique``。
+    # 从 011 降到 PARENT_REVISION 只会回退 010 这支，版本表仍停在同级 sibling
+    # head 是合并拓扑下的正确结果，不能只认单个 revision。
+    assert _alembic_version(db_path) in {
+        PARENT_REVISION,
+        "009_tutor_turn_index_unique",
+    }
     assert "statistical_difficulty" not in _columns(db_path, "questions")
     assert not _table_exists(db_path, "calibration_params")
 

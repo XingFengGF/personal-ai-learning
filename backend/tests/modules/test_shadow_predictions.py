@@ -220,7 +220,11 @@ async def test_shadow_prediction_does_not_touch_mastery_or_due_at(
     )
 
     assert prediction.model_name == SHADOW_MODEL_NAME
-    assert prediction.model_version == SHADOW_MODEL_VERSION
+    # CI 默认不安装可选依赖 pybkt，此时影子预测走降级公式，版本串是 fallback。
+    expected_version = (
+        SHADOW_MODEL_VERSION if pybkt_available() else SHADOW_FALLBACK_MODEL_VERSION
+    )
+    assert prediction.model_version == expected_version
     assert as_utc(prediction.predicted_at) == NOW
     assert 0.0 <= prediction.predicted_prob <= 1.0
     assert prediction.engine in {ENGINE_PYBKT, ENGINE_FALLBACK}
