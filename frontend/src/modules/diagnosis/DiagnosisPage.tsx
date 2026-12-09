@@ -188,7 +188,7 @@ export default function DiagnosisPage(): ReactElement {
             compact
             glyph="🧭"
             title="还没有打开过的诊断"
-            description="点了「开始诊断」后，这里会记住最近一次会话，方便你关掉页面再回来接着答。"
+            description="点了「开始诊断」后，这里会记住最近一次会话，方便你关掉页面再回来接着答。该记录仅保存在本机，换设备或清除浏览器数据后会丢失（后端暂不提供会话列表）。"
           />
         ) : null}
 

@@ -22,6 +22,7 @@ from typing import Any
 from uuid import UUID
 
 from sqlalchemy import func, select, update
+from sqlalchemy.exc import IntegrityError
 
 from app.kernel.contracts.context import RequestContext
 from app.kernel.contracts.llm import CachePolicy, LLMClient, Message, TaskType
@@ -159,13 +160,17 @@ class DefaultTutorService(TutorService):
     # ------------------------------------------------------------- persistence
     async def _fetch_row(self, ctx: RequestContext, session_id: UUID) -> TutorSession:
         space_id = self._require_space(ctx)
+        # N3: a session belongs to exactly one learner, so the owner filter is
+        # mandatory — not "only when the caller happens to carry a user_id".
+        # Space-only contexts (dev headers, service tokens) used to read any
+        # session in the space; they now fail with 401 user_required instead.
+        user_id = self._require_user(ctx)
         async with self.db.session() as session:
             statement = select(TutorSession).where(
                 TutorSession.id == session_id,
                 TutorSession.space_id == space_id,
+                TutorSession.user_id == user_id,
             )
-            if ctx.user_id is not None:
-                statement = statement.where(TutorSession.user_id == ctx.user_id)
             row = (await session.execute(statement)).scalars().first()
         if row is None:
             raise NotFound("tutor_session_not_found", "导师会话不存在")
@@ -206,38 +211,65 @@ class DefaultTutorService(TutorService):
             ).scalar()
         return int(value or 0) + 1
 
+    #: How many times a colliding ``turn_index`` is re-allocated (N6a).
+    _TURN_INDEX_RETRIES = 3
+
     async def _add_turn(
         self,
         *,
         session_id: UUID,
-        turn_index: int,
+        turn_index: int | None,
         role: TurnRole,
         content: str,
         hint_level: str | None,
+        degraded: bool = False,
         progress_flag: str | None = None,
         rubric: dict[str, Any] | None = None,
         error_type: str | None = None,
         step_records: list[dict[str, Any]] | None = None,
         duration_ms: int | None = None,
         expected_duration_ms: int | None = None,
-    ) -> UUID:
-        turn = TutorTurn(
-            session_id=session_id,
-            turn_index=turn_index,
-            role=role.value,
-            content=content,
-            hint_level=hint_level,
-            progress_flag=progress_flag,
-            rubric=rubric,
-            error_type=error_type,
-            step_records=step_records,
-            duration_ms=duration_ms,
-            expected_duration_ms=expected_duration_ms,
-        )
-        async with self.db.session() as session:
-            session.add(turn)
-            await session.flush()
-        return turn.id
+    ) -> TutorTurn:
+        """Append one turn, returning the row (its ``turn_index`` may be bumped).
+
+        ``turn_index`` is allocated as ``max + 1``. Two requests racing on the
+        same session can therefore pick the same number; the unique index
+        ``(session_id, turn_index)`` rejects the loser, which retries with a
+        freshly computed index instead of duplicating a slot (N6a).
+        """
+
+        index = turn_index
+        for attempt in range(self._TURN_INDEX_RETRIES):
+            if index is None:
+                index = await self._next_turn_index(session_id)
+            turn = TutorTurn(
+                session_id=session_id,
+                turn_index=index,
+                role=role.value,
+                content=content,
+                hint_level=hint_level,
+                degraded=degraded,
+                progress_flag=progress_flag,
+                rubric=rubric,
+                error_type=error_type,
+                step_records=step_records,
+                duration_ms=duration_ms,
+                expected_duration_ms=expected_duration_ms,
+            )
+            try:
+                async with self.db.session() as session:
+                    session.add(turn)
+                    await session.flush()
+            except IntegrityError:
+                if attempt + 1 >= self._TURN_INDEX_RETRIES:
+                    raise
+                logger.warning(
+                    "回合序号冲突，重新分配（session=%s index=%s）", session_id, index
+                )
+                index = None
+                continue
+            return turn
+        raise AssertionError("unreachable: turn index retries exhausted")
 
     async def _record_progress_events(
         self,
@@ -438,8 +470,15 @@ class DefaultTutorService(TutorService):
         except Exception:  # noqa: BLE001 - a model bug must not 500 the turn
             logger.exception("导师回复生成失败，降级为友好失败")
             return DEGRADED_REPLY, "degraded", True
+        content = response.content or ""
+        if not content.strip():
+            # N8: an empty answer is not an explanation. Passing the canned text
+            # off as source="llm" would write a "normal" turn that nothing can
+            # later tell apart from a real one.
+            logger.warning("导师回复为空，降级为友好失败")
+            return DEGRADED_REPLY, "degraded", True
         degraded = response.fallback_from is not None
-        return response.content or DEGRADED_REPLY, "llm", degraded
+        return content, "llm", degraded
 
     # --------------------------------------------------------------- sessions
     async def create_session(
@@ -562,13 +601,10 @@ class DefaultTutorService(TutorService):
         new_streak = 0 if (applied or downgraded) else verdict.streak
         # An offer only *asks*; it must never raise the level by itself.
         new_level = previous_level if decision_action is LadderAction.OFFER else decision_level
-        force_e3 = row.force_e3 or decision_force_e3 or previous_level in ("L3", "L4")
-        max_used = max((new_level, previous_level, row.max_hint_level_used), key=level_index)
 
-        turn_index = await self._next_turn_index(session_id)
-        await self._add_turn(
+        user_turn = await self._add_turn(
             session_id=session_id,
-            turn_index=turn_index,
+            turn_index=await self._next_turn_index(session_id),
             role=TurnRole.USER,
             content=turn.message,
             hint_level=previous_level,
@@ -578,6 +614,7 @@ class DefaultTutorService(TutorService):
             duration_ms=turn.duration_ms,
             expected_duration_ms=turn.expected_duration_ms,
         )
+        turn_index = user_turn.turn_index
         await self._record_progress_events(
             session_id=session_id,
             user_id=user_id,
@@ -595,12 +632,41 @@ class DefaultTutorService(TutorService):
             error_type=turn.error_type,
         )
 
-        await self._add_turn(
+        if degraded:
+            # #11: the fallback text is not a hint. Advancing the level here would
+            # tell the ladder — and the next prompt — that the learner already got
+            # L(n) when all they got was "AI 服务暂时不可用". Keep the level, keep
+            # the no-progress streak (so the *same* escalation is retried on the
+            # next turn instead of being silently consumed), and do not pretend an
+            # offer was delivered.
+            new_level = previous_level
+            new_streak = verdict.streak
+            applied = False
+            offered_level = None
+            decision_force_e3 = False
+
+        level_forces_e3 = previous_level in ("L3", "L4")
+        force_e3 = row.force_e3 or decision_force_e3 or level_forces_e3
+        # #7: ``row.force_e3`` is an obligation on the *next submitted* attempt
+        # (viewing the solution, or the ladder reaching L3/L4). Once the learner
+        # actually turns work in and this turn is graded at E3 strength, the
+        # obligation is discharged — otherwise it would stick for the whole
+        # session with no way back. The level-derived clause is deliberately not
+        # discharged: at L3/L4 every attempt must stay E3.
+        force_e3_after = (
+            False
+            if (submitted and row.force_e3 and not decision_force_e3 and not level_forces_e3)
+            else force_e3
+        )
+        max_used = max((new_level, previous_level, row.max_hint_level_used), key=level_index)
+
+        assistant_turn = await self._add_turn(
             session_id=session_id,
             turn_index=turn_index + 1,
             role=TurnRole.ASSISTANT,
             content=reply,
             hint_level=new_level,
+            degraded=degraded,
         )
 
         updated = await self._merge(
@@ -608,7 +674,7 @@ class DefaultTutorService(TutorService):
             current_hint_level=new_level,
             no_progress_streak=new_streak,
             hint_offered=bool(offered_level),
-            force_e3=force_e3,
+            force_e3=force_e3_after,
             max_hint_level_used=max_used,
             attempt_submitted=bool(row.attempt_submitted or submitted),
         )
@@ -627,7 +693,7 @@ class DefaultTutorService(TutorService):
 
         return TutorTurnResult(
             session_id=session_id,
-            turn_id=None,
+            turn_id=assistant_turn.id,
             reply=reply,
             reply_source=source,
             hint_level=new_level,
@@ -655,6 +721,15 @@ class DefaultTutorService(TutorService):
         *,
         target_level: str | None = None,
     ) -> TutorTurnResult:
+        """Deliver the requested hint level.
+
+        #11: when the model cannot answer, the learner gets the canned fallback
+        and the level stays put — a request that was never fulfilled must not
+        look like a hint that was delivered. The request still counts as consent
+        (``hint_declined`` clears, the offer flag clears), so the ladder is
+        re-armed for a retry once the model is back.
+        """
+
         row = await self._fetch_row(ctx, session_id)
         space_id = self._require_space(ctx)
         cfg = self._ladder_config(space_id, auto_hint=row.auto_hint)
@@ -695,38 +770,52 @@ class DefaultTutorService(TutorService):
                 question=question,
                 error_type=None,
             )
+        if degraded:
+            # #11: same rule as ``respond`` — an explicit request that never got an
+            # explanation must not raise the level either. The request still counts
+            # as consent: ``hint_declined`` clears and the offer flag clears, so the
+            # ladder stays armed and the learner can retry once the model is back.
+            new_level = previous_level
+            force_e3 = row.force_e3
         turn_index = await self._next_turn_index(session_id)
-        await self._add_turn(
+        system_turn = await self._add_turn(
             session_id=session_id,
             turn_index=turn_index,
             role=TurnRole.SYSTEM,
             content=reply,
             hint_level=new_level,
+            degraded=degraded,
         )
         updated = await self._merge(
             row,
             current_hint_level=new_level,
             hint_offered=False,
             hint_declined=False,
-            no_progress_streak=0,
+            no_progress_streak=row.no_progress_streak if degraded else 0,
             force_e3=force_e3,
             l4_consumed=bool(row.l4_consumed or new_level == "L4"),
             max_hint_level_used=max((new_level, row.max_hint_level_used), key=level_index),
         )
-        if decision.force_e3:
+        if decision.force_e3 and not degraded:
             await self._trigger_retest(
                 ctx,
                 session_id=session_id,
                 question_id=row.question_id,
                 question=question,
             )
-        await self._publish(
-            EVENT_HINT_ACCEPTED,
-            {"session_id": str(session_id), "level": new_level, "reason": decision.reason},
-        )
+        if not degraded:
+            # Nothing was delivered, so nothing should look like an accepted hint.
+            await self._publish(
+                EVENT_HINT_ACCEPTED,
+                {
+                    "session_id": str(session_id),
+                    "level": new_level,
+                    "reason": decision.reason,
+                },
+            )
         return TutorTurnResult(
             session_id=session_id,
-            turn_id=None,
+            turn_id=system_turn.id,
             reply=reply,
             reply_source=source,
             hint_level=new_level,
@@ -746,6 +835,13 @@ class DefaultTutorService(TutorService):
         ctx: RequestContext,
         session_id: UUID,
     ) -> TutorSessionView:
+        """Refuse hints for the rest of this question (#10).
+
+        Scope is deliberately the whole question (项目书 252): the automatic
+        ladder goes silent until the learner explicitly asks again — that
+        explicit ask goes through :meth:`accept_hint`, which clears the flag.
+        """
+
         row = await self._fetch_row(ctx, session_id)
         cfg = self._ladder_config(row.space_id, auto_hint=row.auto_hint)
         updated = await self._merge(row, hint_declined=True, hint_offered=False)

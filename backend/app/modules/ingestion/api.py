@@ -282,7 +282,7 @@ async def list_documents(
     ctx: RequestContext = Depends(space_guard),
 ) -> DocumentListResponse:
     pipeline = _pipeline(request)
-    records = await pipeline.list_documents(
+    records, total = await pipeline.list_documents(
         ctx,
         limit=max(1, min(int(limit), 200)),
         offset=max(0, int(offset)),
@@ -290,6 +290,7 @@ async def list_documents(
     return DocumentListResponse(
         items=[_document_out(record) for record in records],
         count=len(records),
+        total=total,
     )
 
 
@@ -448,11 +449,28 @@ async def retrieval_metrics(
     admin may ask for the cross-space roll-up explicitly (``all_spaces=true``).
     """
 
-    if (ctx.role or "").strip().lower() != "admin":
+    from app.modules.identity.contracts import IdentityService
+
+    # JWT 的 role claim 只含 space 成员角色，真实平台管理员签不出 admin；
+    # 以数据库 platform_role 为准（S2），查库失败时回退 role claim（同 platform）。
+    # 只经 contracts 跨模块取服务。
+    if ctx.user_id is None:
+        raise Forbidden("admin_required", "检索指标是平台管理员只读能力")
+    platform_role: str | None = None
+    try:
+        identity = request.app.state.ctx.with_module("identity").get_service(
+            IdentityService
+        )
+        platform_role = (await identity.get_user(ctx, ctx.user_id)).platform_role
+    except Exception:  # noqa: BLE001 - identity 不可用 → role claim 兜底
+        platform_role = None
+
+    effective_role = platform_role if platform_role is not None else ctx.role
+    if (effective_role or "").strip().lower() != "admin":
         raise Forbidden(
             "admin_required",
-            "检索指标是 admin 只读能力",
-            details={"role": ctx.role},
+            "检索指标是平台管理员只读能力",
+            details={"platform_role": platform_role, "role": ctx.role},
         )
     scope = None if all_spaces else ctx.space_id
     return await aggregate_retrieval_metrics(

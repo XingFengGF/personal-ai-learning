@@ -54,6 +54,8 @@ export interface DocumentOut {
 export interface DocumentListResponse {
   items: DocumentOut[];
   count: number;
+  /** 全空间文档总数（忽略本页 limit/offset）。 */
+  total: number;
 }
 
 /** ``ParseSubmitOut`` */

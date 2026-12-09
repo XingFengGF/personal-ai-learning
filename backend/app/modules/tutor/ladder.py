@@ -122,7 +122,10 @@ class HintLadder:
         auto = config.auto_hint if auto_hint is None else bool(auto_hint)
 
         if declined:
-            # The learner said no on this question: never offer again.
+            # Product decision (2026-12-07, #10): a refusal silences *automatic*
+            # escalation for the rest of this question — "同一题内不再重复弹出
+            # 提示" (项目书 252). It is not a lock: the learner can still ask via
+            # ``accept_hint``, which clears the flag and re-arms the ladder.
             return LadderDecision(
                 action=LadderAction.STAY,
                 current_level=level,

@@ -6,7 +6,9 @@ No test touches the network: the gateway adapter is exercised through
 
 from __future__ import annotations
 
+import asyncio
 import json
+import logging
 from collections import Counter
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -48,14 +50,15 @@ from app.modules.tutor.contracts import (
     ProgressReason,
     SolutionView,
     TurnInput,
+    TurnRole,
 )
 from app.modules.tutor.ladder import HintLadder, LadderConfig, level_index
 from app.modules.tutor.llm_client import SqlLLMClient
 from app.modules.tutor.pii import ScrubOutcome, enforce_pii_policy
 from app.modules.tutor.progress import ProgressDetector, TurnSnapshot
-from app.modules.tutor.prompts import PROMPT_VERSION
+from app.modules.tutor.prompts import DEGRADED_REPLY, PROMPT_VERSION
 from app.modules.tutor.service import DefaultTutorService
-from app.modules.tutor.models import TutorSession  # noqa: F401 - register tables
+from app.modules.tutor.models import TutorSession, TutorTurn  # noqa: F401 - register tables
 
 # --------------------------------------------------------------------- helpers
 NOW = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
@@ -133,6 +136,26 @@ class FakeGateway:
 
     async def probe(self) -> GatewayHealth:
         return self.probe_result
+
+
+@dataclass
+class SlowGateway(FakeGateway):
+    """Gateway that yields to the event loop, so a second call can race the first."""
+
+    delay: float = 0.02
+
+    async def chat(self, **kwargs: Any) -> LLMResponse:
+        await asyncio.sleep(self.delay)
+        return await super().chat(**kwargs)
+
+
+@dataclass
+class SlowEmbedGateway(SlowGateway):
+    """Same trick for the embedding path."""
+
+    async def embed(self, **kwargs: Any) -> EmbeddingResult:
+        await asyncio.sleep(self.delay)
+        return await super().embed(**kwargs)
 
 
 class FakeScrubber:
@@ -1310,7 +1333,7 @@ class TestTutorService:
         ctx = make_ctx()
         llm_override(config, ctx.space_id)
         tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
 
         first = await service.respond(
@@ -1353,7 +1376,7 @@ class TestTutorService:
             max_hint_level=2,
             auto_hint=True,
         )
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
         assert view.auto_hint is True
 
@@ -1387,6 +1410,37 @@ class TestTutorService:
         assert reloaded.hint_declined is True
         assert reloaded.current_hint_level == "L0"
 
+    async def test_explicit_accept_lifts_a_previous_decline(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#10: documented semantics — a refusal silences *automatic* escalation.
+
+        Product decision (2026-12-07): refusing means "stop asking me for the
+        rest of this question". The learner asking for help is not the system
+        asking, so ``accept_hint`` still works and re-arms the ladder. This test
+        pins that documented behaviour instead of leaving it to chance.
+        """
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=3)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        view = await service.create_session(ctx)
+
+        await service.decline_hint(ctx, view.session_id)
+        assert (await service.get_session(ctx, view.session_id)).hint_declined is True
+
+        accepted = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert accepted.hint_level == "L1"
+        assert (await service.get_session(ctx, view.session_id)).hint_declined is False
+
+        latest = None
+        for message in ("还是不会", "再想想", "完全卡住"):
+            latest = await service.respond(
+                ctx, view.session_id, TurnInput(message=message, error_type="concept_error")
+            )
+        assert latest is not None
+        assert latest.hint_level == "L2", "automatic escalation resumes after the lift"
+
     async def test_pause_stops_escalation_but_records(
         self, db, config: ConfigRegistry
     ) -> None:
@@ -1409,7 +1463,7 @@ class TestTutorService:
         ctx = make_ctx()
         llm_override(config, ctx.space_id)
         tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=3)
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
         await service.accept_hint(ctx, view.session_id, target_level="L1")
         await service.accept_hint(ctx, view.session_id, target_level="L2")
@@ -1503,7 +1557,7 @@ class TestTutorService:
             config, ctx.space_id, solution_view="after_hint_ladder", max_hint_level=3
         )
         question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
-        service = build_service(db, config, question=question)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()), question=question)
         view = await service.create_session(ctx, question_id=question.question_id)
         with pytest.raises(AppError):
             await service.view_solution(ctx, view.session_id)
@@ -1578,11 +1632,13 @@ class TestTutorService:
     async def test_rubric_unavailable_keeps_level(self, db, config: ConfigRegistry) -> None:
         ctx = make_ctx()
         llm_override(config, ctx.space_id, max_hint_level=3)
-        service = build_service(db, config, llm=BoomLLM())
-        view = await service.create_session(ctx)
-        await service.accept_hint(ctx, view.session_id, target_level="L1")
-        await service.accept_hint(ctx, view.session_id, target_level="L2")
-        result = await service.evaluate_self_explanation(ctx, view.session_id, "我懂了")
+        healthy = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        view = await healthy.create_session(ctx)
+        await healthy.accept_hint(ctx, view.session_id, target_level="L1")
+        await healthy.accept_hint(ctx, view.session_id, target_level="L2")
+        # Grading with a broken model must not move the level either way.
+        broken = build_service(db, config, llm=BoomLLM())
+        result = await broken.evaluate_self_explanation(ctx, view.session_id, "我懂了")
         assert result.verdict.satisfied is False
         assert result.verdict.degraded is True
         assert result.downgraded is False
@@ -1593,7 +1649,7 @@ class TestTutorService:
     ) -> None:
         ctx = make_ctx()
         llm_override(config, ctx.space_id, max_hint_level=3)
-        service = build_service(db, config)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
         view = await service.create_session(ctx)
         await service.accept_hint(ctx, view.session_id, target_level="L1")
         await service.accept_hint(ctx, view.session_id, target_level="L2")
@@ -1606,6 +1662,428 @@ class TestTutorService:
             TurnInput(message="我推进了一步", step_records=[{"id": "new-step"}]),
         )
         assert progressed.hint_level == "L1"
+
+    # --------------------------------------------------- #7 / #13a / #17 回归
+    async def test_submitted_attempt_discharges_force_e3(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#7: the E3 obligation must not stick for the rest of the session."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        service = build_service(db, config, question=question, retest=FakeRetestTrigger())
+        view = await service.create_session(ctx, question_id=question.question_id)
+
+        await service.view_solution(ctx, view.session_id)
+        assert (await service.get_session(ctx, view.session_id)).force_e3 is True
+
+        submitted = await service.respond(
+            ctx, view.session_id, TurnInput(message="我的答案", submitted=True)
+        )
+        # This turn is still graded at E3 strength ...
+        assert submitted.evidence_type == "E3"
+        assert submitted.e3_required is True
+        # ... but the standing obligation is discharged.
+        assert (await service.get_session(ctx, view.session_id)).force_e3 is False
+
+    async def test_non_submission_keeps_force_e3_pending(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#7: only an actual submission discharges the obligation."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, solution_view="on_request")
+        question = FakeQuestion(question_id=uuid4(), knowledge_point_ids=(uuid4(),))
+        service = build_service(db, config, question=question, retest=FakeRetestTrigger())
+        view = await service.create_session(ctx, question_id=question.question_id)
+
+        await service.view_solution(ctx, view.session_id)
+        await service.respond(ctx, view.session_id, TurnInput(message="再看一下题"))
+        assert (await service.get_session(ctx, view.session_id)).force_e3 is True
+
+    def test_prompt_labels_learner_supplied_error_type_as_unverified(self) -> None:
+        """#13a: a self-reported label must not read as a verdict."""
+        from app.modules.tutor.prompts import build_tutor_messages
+
+        messages = build_tutor_messages(
+            level="L1", learner_message="我不会", error_type="concept_error"
+        )
+        joined = "\n".join(item.content for item in messages)
+        assert "学习者自报" in joined
+        assert "已落库" not in joined
+
+    def test_overlong_question_stem_is_truncated_before_the_prompt(self, caplog) -> None:
+        """#19: an uncapped stem turns into a prompt-size explosion."""
+        from app.modules.tutor.prompts import (
+            MAX_QUESTION_STEM_CHARS,
+            build_rubric_messages,
+            build_tutor_messages,
+            clip_question_stem,
+        )
+
+        stem = "题" * 50_000
+        with caplog.at_level(logging.WARNING, logger="app.modules.tutor.prompts"):
+            messages = build_tutor_messages(
+                level="L1", learner_message="不会", question_stem=stem
+            )
+        question_message = next(
+            item for item in messages if item.content.startswith("【题目】")
+        )
+        assert question_message.content == "【题目】\n" + "题" * MAX_QUESTION_STEM_CHARS
+        # The cut must stay invisible to the learner: no "已截断" marker can ride
+        # along in a system message and get echoed back in an answer.
+        assert "截断" not in question_message.content
+        assert "题干过长" in caplog.text, "operators still need a signal"
+
+        rubric_messages = build_rubric_messages(
+            self_explanation="因为所以", question_stem=stem
+        )
+        rubric_payload = "\n".join(item.content for item in rubric_messages)
+        assert len(rubric_payload) <= MAX_QUESTION_STEM_CHARS + 600
+        assert "截断" not in rubric_payload
+
+        # A normal stem is returned untouched: no trimming of the tail.
+        short = "已知 x+1=2，求 x。"
+        assert clip_question_stem(short) == short
+
+    def test_overlong_history_is_trimmed_to_the_newest_turns(self, caplog) -> None:
+        """#19 sibling: 12 turns x 8000 chars still blows the prompt budget."""
+        from app.modules.tutor.prompts import MAX_HISTORY_CHARS, build_tutor_messages
+
+        history = [
+            Message(role="user" if index % 2 == 0 else "assistant", content="旧" * 4000)
+            for index in range(40)
+        ]
+        with caplog.at_level(logging.WARNING, logger="app.modules.tutor.prompts"):
+            messages = build_tutor_messages(
+                level="L1", learner_message="现在呢", history=history
+            )
+        replayed = [item for item in messages if item.role in ("user", "assistant")]
+        assert replayed[-1].content == "现在呢"
+        past = replayed[:-1]
+        assert past, "the newest turn is always kept"
+        assert sum(len(item.content) for item in past) <= MAX_HISTORY_CHARS
+        assert past[-1].content == history[-1].content, "newest turns win"
+        assert "历史消息超出预算" in caplog.text
+
+    async def test_space_only_context_cannot_open_a_session(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N3: space-only callers used to read any session in the space."""
+        owner = make_ctx()
+        service = build_service(db, config)
+        view = await service.create_session(owner)
+
+        space_only = RequestContext(
+            user_id=None,
+            space_id=owner.space_id,
+            role="owner",
+            request_id="test-request",
+            trace_id="test-trace",
+        )
+        with pytest.raises(AppError) as error:
+            await service.get_session(space_only, view.session_id)
+        assert error.value.code == "user_required"
+        assert error.value.status_code == 401
+
+    async def test_another_user_in_the_same_space_gets_not_found(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N3: same space, different learner → the row must not be reachable."""
+        owner = make_ctx()
+        service = build_service(db, config)
+        view = await service.create_session(owner)
+        intruder = make_ctx(space_id=owner.space_id)
+
+        with pytest.raises(AppError) as error:
+            await service.get_session(intruder, view.session_id)
+        assert error.value.code == "tutor_session_not_found"
+
+    async def test_degraded_reply_is_persisted_on_the_turn(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#17: a canned fallback must stay distinguishable in storage."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        service = build_service(db, config)  # llm=None -> every L1+ reply degrades
+
+        view = await service.create_session(ctx)
+        plain = await service.respond(ctx, view.session_id, TurnInput(message="先看看题"))
+        assert plain.reply_source == "rule"  # L0 never calls the model
+        degraded = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert degraded.degraded is True
+
+        from sqlalchemy import select
+
+        from app.modules.tutor.models import TutorTurn
+
+        async with db.session() as session:
+            turns = (
+                (
+                    await session.execute(
+                        select(TutorTurn)
+                        .where(TutorTurn.session_id == view.session_id)
+                        .order_by(TutorTurn.turn_index)
+                    )
+                )
+                .scalars()
+                .all()
+            )
+        by_role: dict[str, list[TutorTurn]] = {}
+        for turn in turns:
+            by_role.setdefault(turn.role, []).append(turn)
+        assert by_role["user"][0].degraded is False
+        assert by_role["assistant"][0].degraded is False  # rule reply
+        assert by_role["system"][0].degraded is True  # canned fallback
+
+    # --------------------------------------------------------- #11 回归
+    async def test_degraded_reply_does_not_advance_the_hint_level(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#11: 兜底文案不是提示，等级不能跟着升，但"卡住"的进度要留下。"""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(
+            config,
+            ctx.space_id,
+            policy="adaptive_L0L3",
+            max_hint_level=2,
+            consecutive_triggers=1,
+        )
+
+        healthy = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        view = await healthy.create_session(ctx)
+        await healthy.accept_hint(ctx, view.session_id, target_level="L1")
+
+        down = build_service(db, config)  # llm=None: every L1+ reply degrades
+        await down.respond(
+            ctx, view.session_id, TurnInput(message="还是不会", error_type="concept_error")
+        )
+        degraded = await down.respond(
+            ctx, view.session_id, TurnInput(message="还是不会", error_type="concept_error")
+        )
+        assert degraded.degraded is True
+        assert degraded.reply_source == "degraded"
+        assert degraded.hint_level == "L1", "没送出去的提示不能算拿到"
+        assert degraded.previous_hint_level == "L1"
+        assert degraded.progress.escalated is False
+
+        stuck = await down.get_session(ctx, view.session_id)
+        assert stuck.current_hint_level == "L1"
+        assert stuck.no_progress_streak == 1, "进度要留着，模型恢复后再升"
+
+        # 降级只是把升级推迟，不是吞掉：模型恢复后同一条升级照常发生。
+        recovered = await healthy.respond(
+            ctx, view.session_id, TurnInput(message="还是不会", error_type="concept_error")
+        )
+        assert recovered.degraded is False
+        assert recovered.hint_level == "L2"
+
+    async def test_accept_hint_keeps_the_level_when_the_model_is_down(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#11: 学生主动要提示但模型没答上来，等级同样不能前进。"""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        service = build_service(db, config)  # llm=None -> degraded
+        view = await service.create_session(ctx)
+
+        await service.decline_hint(ctx, view.session_id)
+        result = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert result.degraded is True
+        assert result.hint_level == "L0"
+        assert result.previous_hint_level == "L0"
+
+        session = await service.get_session(ctx, view.session_id)
+        assert session.current_hint_level == "L0"
+        assert session.hint_declined is False, "主动要提示仍然算撤销了拒绝"
+
+        # 模型恢复后，同一次主动请求正常兑现。
+        healthy = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        done = await healthy.accept_hint(ctx, view.session_id, target_level="L1")
+        assert done.degraded is False
+        assert done.hint_level == "L1"
+
+    # --------------------------------------------- N7 / N8 / N6a / N6b 回归
+    async def test_turn_response_carries_the_created_turn_id(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N7: ``turn_id`` used to be hard-coded to ``None``."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        service = build_service(db, config)
+        view = await service.create_session(ctx)
+
+        turn = await service.respond(ctx, view.session_id, TurnInput(message="你好"))
+        assert turn.turn_id is not None
+        hinted = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert hinted.turn_id is not None
+        assert hinted.turn_id != turn.turn_id
+
+        from sqlalchemy import select
+
+        async with db.session() as session:
+            rows = (
+                (
+                    await session.execute(
+                        select(TutorTurn).where(
+                            TutorTurn.id.in_([turn.turn_id, hinted.turn_id])
+                        )
+                    )
+                )
+                .scalars()
+                .all()
+            )
+        by_id = {row.id: row for row in rows}
+        assert by_id[turn.turn_id].role == "assistant"
+        assert by_id[hinted.turn_id].role == "system"
+
+    async def test_empty_model_reply_is_not_reported_as_normal(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N8: blank model output must degrade, not pass as source="llm"."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        client = build_client(db, config, FakeGateway(response=make_response(content="   ")))
+        service = build_service(db, config, llm=client)
+
+        view = await service.create_session(ctx)
+        result = await service.accept_hint(ctx, view.session_id, target_level="L1")
+        assert result.reply_source == "degraded"
+        assert result.degraded is True
+        assert result.reply == DEGRADED_REPLY
+
+        # ...and the stored turn must carry it too. Without this assertion,
+        # dropping ``degraded=degraded`` from ``_add_turn`` keeps the test green.
+        from sqlalchemy import select
+
+        async with db.session() as session:
+            row = (
+                await session.execute(
+                    select(TutorTurn).where(TutorTurn.id == result.turn_id)
+                )
+            ).scalar_one()
+        assert row.degraded is True
+
+    async def test_colliding_turn_index_is_reallocated(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N6a: the loser of a max+1 race retries instead of duplicating a slot."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        service = build_service(db, config)
+        view = await service.create_session(ctx)
+
+        first = await service._add_turn(
+            session_id=view.session_id,
+            turn_index=1,
+            role=TurnRole.USER,
+            content="a",
+            hint_level="L0",
+        )
+        # The stale index that two racing requests both computed.
+        second = await service._add_turn(
+            session_id=view.session_id,
+            turn_index=1,
+            role=TurnRole.ASSISTANT,
+            content="b",
+            hint_level="L0",
+        )
+        assert first.turn_index == 1
+        assert second.turn_index == 2
+
+    async def test_concurrent_calls_cannot_overspend(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N6b: check-then-write must not let two calls spend one budget."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        # One priced call costs 0.0002; the limit allows exactly one.
+        config.set_override(
+            ctx.space_id,
+            "pricing",
+            {"vendor-x/model-x": {"in": 1.0, "out": 2.0}},
+        )
+        config.set_override(
+            ctx.space_id,
+            "budget",
+            {"monthly_credits": {"text": 0.0001}, "on_exceed": "reject"},
+        )
+        gateway = SlowGateway()
+        client = build_client(db, config, gateway)
+
+        results = await asyncio.gather(
+            client.chat(
+                ctx, [Message(role="user", content="x")], task_type=TaskType.TUTOR_MAIN
+            ),
+            client.chat(
+                ctx, [Message(role="user", content="x")], task_type=TaskType.TUTOR_MAIN
+            ),
+            return_exceptions=True,
+        )
+        ok = [item for item in results if not isinstance(item, BaseException)]
+        failed = [item for item in results if isinstance(item, BaseException)]
+        assert len(ok) == 1
+        assert len(failed) == 1
+        assert getattr(failed[0], "code", None) == "budget_exceeded"
+        assert len(gateway.calls) == 1
+
+    async def test_concurrent_embeds_cannot_overspend(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """N6b must cover ``embed()`` too, not only ``chat()``."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        config.set_override(
+            ctx.space_id, "pricing", {"vendor-embed/embed": {"in": 1.0, "out": 0.0}}
+        )
+        # 5 input tokens per text @1e6/1M = 0.000005 per batch: room for one.
+        config.set_override(
+            ctx.space_id,
+            "budget",
+            {"monthly_credits": {"embedding": 0.000001}, "on_exceed": "reject"},
+        )
+        gateway = SlowEmbedGateway()
+        client = build_client(db, config, gateway)
+
+        results = await asyncio.gather(
+            client.embed(ctx, ["a"], purpose=EmbedPurpose.DOCUMENT),
+            client.embed(ctx, ["b"], purpose=EmbedPurpose.DOCUMENT),
+            return_exceptions=True,
+        )
+        ok = [item for item in results if not isinstance(item, BaseException)]
+        failed = [item for item in results if isinstance(item, BaseException)]
+        assert len(ok) == 1
+        assert len(failed) == 1
+        assert getattr(failed[0], "code", None) == "budget_exceeded"
+        assert len(gateway.embed_calls) == 1
+
+    async def test_embed_stops_when_budget_runs_out_midway(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """One embed call must re-check between batches, not spend them all."""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id, embedding={"batch_size": 1})
+        config.set_override(
+            ctx.space_id, "pricing", {"vendor-embed/embed": {"in": 1.0, "out": 0.0}}
+        )
+        config.set_override(
+            ctx.space_id,
+            "budget",
+            {"monthly_credits": {"embedding": 0.000001}, "on_exceed": "reject"},
+        )
+        gateway = FakeGateway()
+        client = build_client(db, config, gateway)
+
+        with pytest.raises(AppError) as error:
+            await client.embed(ctx, ["a", "b", "c"], purpose=EmbedPurpose.DOCUMENT)
+        assert error.value.code == "budget_exceeded"
+        # Only the first batch was paid for; batches 2 and 3 never went out.
+        assert len(gateway.embed_calls) == 1
 
 
 # ====================================================================== API
@@ -1663,6 +2141,40 @@ class TestTutorAPI:
         )
         assert declined.status_code == 200
         assert declined.json()["hint_declined"] is True
+
+    def test_session_reads_are_scoped_to_the_owner(self, client) -> None:
+        """N3: a session is personal data even inside the same space."""
+        owner = api_headers()
+        created = client.post("/api/v1/tutor/sessions", headers=owner)
+        assert created.status_code == 200, created.text
+        session_id = created.json()["session_id"]
+        space_id = owner["X-Space-Id"]
+
+        same_space_other_user = {
+            "X-Space-Id": space_id,
+            "X-User-Id": str(uuid4()),
+            "X-Role": "owner",
+        }
+        hidden = client.get(
+            f"/api/v1/tutor/sessions/{session_id}", headers=same_space_other_user
+        )
+        assert hidden.status_code == 404, hidden.text
+        assert hidden.json()["error"]["code"] == "tutor_session_not_found"
+
+        space_only = {"X-Space-Id": space_id, "X-Role": "owner"}
+        anonymous = client.get(
+            f"/api/v1/tutor/sessions/{session_id}", headers=space_only
+        )
+        assert anonymous.status_code == 401, anonymous.text
+        assert anonymous.json()["error"]["code"] == "user_required"
+
+        # The write path funnels through the same guard, not just GET.
+        turn = client.post(
+            f"/api/v1/tutor/sessions/{session_id}/turn",
+            json={"message": "我还是不会"},
+            headers=space_only,
+        )
+        assert turn.status_code == 401, turn.text
 
     def test_llm_health_does_not_500(self, client) -> None:
         response = client.get("/api/v1/tutor/llm/health", headers=api_headers())

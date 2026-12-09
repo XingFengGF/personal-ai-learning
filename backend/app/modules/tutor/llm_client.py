@@ -23,6 +23,7 @@ of at most 100 texts.
 
 from __future__ import annotations
 
+import asyncio
 import hashlib
 import json
 import logging
@@ -340,6 +341,15 @@ class SqlLLMClient(LLMClient):
         self._now_fn = now_fn
         self._cache = _LruCache(cache_size)
         self._embed_cache = _EmbeddingBatchCache(embed_cache_batches)
+        # N6b: the budget check and the usage write are separate statements, so
+        # two concurrent calls for the same (space, cost class) can both pass the
+        # check before either records the cost. One lock per key covers *both*
+        # chat() and embed(), so no two such calls interleave check→spend→record
+        # inside this process. What it cannot do: keep the one call that is
+        # already past the check from pushing usage over the limit (its cost is
+        # only known after the gateway answers), and it does not span processes —
+        # multi-worker deployments need a shared store (see README).
+        self._budget_locks: dict[tuple[str, str], asyncio.Lock] = {}
         self._alias_provider: dict[str, str] = {}
         self._probe_enabled = (
             bool(probe_on_startup)
@@ -402,6 +412,48 @@ class SqlLLMClient(LLMClient):
 
     # ------------------------------------------------------------------ chat
     async def chat(
+        self,
+        ctx: RequestContext,
+        messages: list[Message],
+        *,
+        task_type: TaskType,
+        temperature: float | None = None,
+        max_tokens: int | None = None,
+        json_schema: dict[str, Any] | None = None,
+        cache_policy: CachePolicy = CachePolicy.NONE,
+        cost_class: CostClass = CostClass.TEXT,
+    ) -> LLMResponse:
+        """Budget-guarded entry point; see :meth:`_budget_lock` (N6b)."""
+
+        async with self._budget_lock(ctx.space_id, cost_class):
+            return await self._chat(
+                ctx,
+                messages,
+                task_type=task_type,
+                temperature=temperature,
+                max_tokens=max_tokens,
+                json_schema=json_schema,
+                cache_policy=cache_policy,
+                cost_class=cost_class,
+            )
+
+    def _budget_lock(self, space_id: UUID | None, cost_class: CostClass) -> asyncio.Lock:
+        """One in-flight ``chat``/``embed`` per ``(space, cost class)``.
+
+        The lock spans check → gateway call → usage write, because the race is
+        exactly the gap between the check and the write (N6b). It is process-local
+        and therefore only closes the window for a single worker; it does not
+        prevent the in-flight call itself from ending up above the limit.
+        """
+
+        key = ("-" if space_id is None else str(space_id), cost_class.value)
+        lock = self._budget_locks.get(key)
+        if lock is None:
+            lock = asyncio.Lock()
+            self._budget_locks[key] = lock
+        return lock
+
+    async def _chat(
         self,
         ctx: RequestContext,
         messages: list[Message],
@@ -628,6 +680,18 @@ class SqlLLMClient(LLMClient):
         *,
         purpose: EmbedPurpose,
     ) -> list[list[float]]:
+        """Budget-guarded entry point; see :meth:`_budget_lock` (N6b)."""
+
+        async with self._budget_lock(ctx.space_id, CostClass.EMBEDDING):
+            return await self._embed(ctx, texts, purpose=purpose)
+
+    async def _embed(
+        self,
+        ctx: RequestContext,
+        texts: list[str],
+        *,
+        purpose: EmbedPurpose,
+    ) -> list[list[float]]:
         if not texts:
             return []
         space_id = self._require_space(ctx)
@@ -679,6 +743,28 @@ class SqlLLMClient(LLMClient):
         batch_size = max(1, min(cfg.embed_batch_size, MAX_EMBEDDING_BATCH))
         vectors: list[list[float]] = []
         for start in range(0, len(scrubbed), batch_size):
+            if start:
+                # Each batch is billed on its own, but the budget was only
+                # checked once before the loop: a 3-batch call on a nearly
+                # exhausted budget used to spend all 3 (N6b). Re-check before
+                # every batch after the first so the overshoot stays bounded by
+                # the one batch already in flight.
+                again = await self._guard_budget(
+                    space_id, CostClass.EMBEDDING, accountant
+                )
+                if not again.allowed:
+                    raise AppError(
+                        code="budget_exceeded",
+                        message="本月 embedding 预算在本次调用中途用尽，已停止后续批次",
+                        status_code=402,
+                        details={
+                            "cost_class": CostClass.EMBEDDING.value,
+                            "used_credits": again.used_credits,
+                            "limit_credits": again.limit_credits,
+                            "on_exceed": again.on_exceed,
+                            "stopped_at_batch": start // batch_size,
+                        },
+                    )
             chunk = scrubbed[start : start + batch_size]
             batch_key = self._embed_batch_key(space_id, alias, purpose, chunk)
             replay = self._embed_cache.get(batch_key)
