@@ -1,0 +1,342 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:51172c8c59e04e84b261c5603071c1f8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "将 $x=\\frac {2}{3}$ 代入函数 $y=-\\frac {1}{x}$ 中，所得函数值记为 $y{{}_{1}}$ ，将 $x=y{{}_{1}}+1$ 代人函数 $y=-\\frac {1}{x}$ 中，所得函数值记为 $y{{}_{2}}$ ；将 $x=y{{}_{2}}+1$ 代人函数 $y=-\\frac {1}{x}$ 中，所得函数值记为 $y{{}_{3}}$ ……依此继续下去，则 $y{{}_{2019}}$ =.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-\\frac {1}{3}$",
+    "expected": "$-\\frac {1}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得 $y{{}_{1}}=-\\frac {3}{2}$ ， $y{{}_{2}}=-\\frac {1}{-\\frac {3}{2}+1}=2$ ， $y{{}_{3}}=-\\frac {1}{2+1}=-\\frac {1}{3}$ ， $y{{}_{4}}=-\\frac {1}{-\\frac {1}{3}+1}=-\\frac {3}{2}$ ……所以每3次计算为一个循环，因为 $2019=673\\times 3$ ，所以 $y{{}_{2019}}=y{{}_{3}}=-\\frac {1}{3}$ ."
+    },
+    {
+     "step": 2,
+     "text": "故答案为 $-\\frac {1}{3}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的应用",
+    "knowledge_points": [
+     "反比例函数的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7e277bcf3d3d4ab5ace7cd7399b713fa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "教室里的饮水机接通电源就进入自动程序，开机加热时每分钟上升10℃，加热到100℃，停止加热，水温开始下降，此时水温（℃）与开机后用时（min）成反比例关系．直至水温降至30℃，饮水机关机．饮水机关机后即刻自动开机，重复上述自动程序．若在水温为30℃时，接通电源后，水温y（℃）和时间（min）的关系如图，为了在上午第一节下课时（8：45）能喝到不超过50℃的水，则接通电源的时间可以是当天上午的​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "7：20"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵开机加热时每分钟上升10℃，∴从30℃到100℃需要7分钟．"
+    },
+    {
+     "step": 2,
+     "text": "设一次函数关系式为：y=k_{1}x+b，"
+    },
+    {
+     "step": 3,
+     "text": "将（0，30），（7，100）代入y=k_{1}x+b得k_{1}=10，b=30．"
+    },
+    {
+     "step": 4,
+     "text": "∴y=10x+30（0⩽x⩽7）．"
+    },
+    {
+     "step": 5,
+     "text": "令y=50，解得x=2；"
+    },
+    {
+     "step": 6,
+     "text": "设反比例函数关系式为： ${\\rm{y}}=\\frac {{\\rm{k}}}{{\\rm{x}}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "将（7，100）代入 ${\\rm{y}}=\\frac {{\\rm{k}}}{{\\rm{x}}}$ 得k=700，∴ ${\\rm{y}}=\\frac {{\\rm{7}}{\\rm{0}}{\\rm{0}}}{{\\rm{x}}}$ ．"
+    },
+    {
+     "step": 8,
+     "text": "将y=30代入 ${\\rm{y}}=\\frac {{\\rm{7}}{\\rm{0}}{\\rm{0}}}{{\\rm{x}}}$ ，解得 ${\\rm{x}}=\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ ．∴ ${\\rm{y}}=\\frac {{\\rm{7}}{\\rm{0}}{\\rm{0}}}{{\\rm{x}}}$ （7⩽x⩽ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ ）．"
+    },
+    {
+     "step": 9,
+     "text": "令y=50，解得x=14．"
+    },
+    {
+     "step": 11,
+     "text": "∴饮水机的一个循环周期为 $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$  分钟．每一个循环周期内，在0⩽x⩽2及14⩽x⩽ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ 时间段内，水温不超过50℃．"
+    },
+    {
+     "step": 12,
+     "text": "逐一分析如下："
+    },
+    {
+     "step": 13,
+     "text": "选项A：7：20至8：45之间有85分钟．85﹣ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ ×3=15，位于14⩽x⩽ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ 时间段内，故可行；"
+    },
+    {
+     "step": 14,
+     "text": "选项B：7：30至8：45之间有75分钟．75﹣ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ ×3=5，不在0⩽x⩽2及14⩽x⩽ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ 时间段内，故不可行；"
+    },
+    {
+     "step": 15,
+     "text": "选项C：7：45至8：45之间有60分钟．60﹣ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ ×2= $\\frac {{\\rm{4}}{\\rm{0}}}{{\\rm{3}}}$ ≈13.3，不在0⩽x⩽2及14⩽x⩽ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ 时间段内，故不可行；"
+    },
+    {
+     "step": 16,
+     "text": "选项D：7：50至8：45之间有55分钟．55﹣ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ ×2= $\\frac {{\\rm{2}}{\\rm{5}}}{{\\rm{3}}}$ ≈8.3，不在0⩽x⩽2及14⩽x⩽ $\\frac {{\\rm{7}}{\\rm{0}}}{{\\rm{3}}}$ 时间段内，故不可行．"
+    },
+    {
+     "step": 17,
+     "text": "综上所述，四个选项中，唯有7：20符合题意．故选A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的应用",
+    "knowledge_points": [
+     "反比例函数的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ce9c5bb1c9a54e3cb2c1f3cdb14d78ce",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "某科学兴趣小组成员为研究物体质量对物体弹射高度的影响，利用一款弹射器进行试验研究，弹射器将不同质量的小球从地面弹出，利用无人机技术测量每次试验小球弹射的最大高度，小组成员收集了小球弹射的最大高度 $y$ （单位： ${\\rm{m}})$ 与小球质量 $x$ （单位： ${\\rm{k}}{\\rm{g}})$ 之间的关系，并绘制在平面直角坐标系中，如图所示.​​​​​​​‌（1）由图象可知 $y$ 与 $x$ 之间满足反比例函数关系，若有一个点的纵坐标记录错误，则这个点是点（填字母），正确的 $y$ 值应为.（2）求反比例函数的表达式（3）请通过计算判断质量为 $12{\\rm{k}}{\\rm{g}}$ 的小球能够弹射到12m的高度吗？",
+   "options": [],
+   "answer": {
+    "value": "见详解",
+    "values": [
+     "见详解"
+    ],
+    "expected": "见详解",
+    "reference": "见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）B；40"
+    },
+    {
+     "step": 2,
+     "text": "（2）设 $y$ 关于 $x$ 的函数表达式为 $y=\\frac {k}{x}(k\\ne 0)$ ，"
+    },
+    {
+     "step": 3,
+     "text": "将点 $(2,60)$ 代入上式，得 $60=\\frac {k}{2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得 $k=120$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore y=\\frac {120}{x}.$"
+    },
+    {
+     "step": 6,
+     "text": "（3）将 $x=12$ 代人 $y=\\frac {120}{x}$ 中，得 $y=\\frac {120}{12}=10$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because 10<12,$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $ 质量为 $12{\\rm{k}}{\\rm{g}}$ 的小球不能弹射到 $12{\\rm{m}}$ 的高度."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的应用",
+    "knowledge_points": [
+     "反比例函数的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:51957b8c740443e0a81586b7675470e7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在菱形 $ABCD$ 中， $AB=10$ ，对角线 $AC=12$ ，动点 $P$ 沿 $A\\to B\\to C$ 以每秒 $\\frac {5}{3}$ 个单位长度的速度运动，到达 $C$ 点停止运动；同时，动点 $Q$ 沿 $A\\to C$ 以每秒1个单位长度的速度运动，到达 $C$ 点停止运动．连接 $PQ$ ， $BQ$ ，设点 $P$ 的运动时间为 $x$ 秒，点 $P$ ， $Q$ 的距离为 $y{{}_{1}}$ ，菱形 $ABCD$ 的面积与 $\\vartriangle ABQ$ 的面积之比为 $y{{}_{2}}$ ．（1）请直接写出 $y{{}_{1}}$ ， $y{{}_{2}}$ 分别关于 $x$ 的表达式，并注明自变量 $x$ 的取值范围；（2）在给定的平面直角坐标系中，画出函数 $y{{}_{1}}$ ， $y{{}_{2}}$ 的图象，并写出函数 $y{{}_{1}}$ 的一条性质；（3）结合函数图象，请直接写出 $y{{}_{1}}<y{{}_{2}}$ 时 $x$ 的取值范围（近似值保留一位小数，误差不超过 $0.​​​​​​​‌2$ ）．",
+   "options": [],
+   "answer": {
+    "value": "（1） $y{{}_{1}}=\\begin{cases}\\frac {4}{3}x\\left ({0<x\\leqslant 6}\\right )\\\\-\\frac {4}{3}x+16\\left ({6<x\\leqslant 12}\\right )\\end{cases}$ ， $y{{}_{2}}=\\frac {24}{x}\\left ({0<x\\leqslant 12}\\right )$ ；（2）图象见详解，函数 $y{{}_{1}}$ 有如下性质：当 $0<x\\leqslant 6$ 时， $y{{}_{1}}$ 随 $x$ 增大而增大，当 $6<x\\leqslant 12$ ， $y{{}_{1}}$ 随 $x$ 增大而减小；（3） $0<x<4.3$ 或 $10.2<x\\leqslant 12$ ．",
+    "values": [
+     "（1） $y{{}_{1}}=\\begin{cases}\\frac {4}{3}x\\left ({0<x\\leqslant 6}\\right )\\\\-\\frac {4}{3}x+16\\left ({6<x\\leqslant 12}\\right )\\end{cases}$ ， $y{{}_{2}}=\\frac {24}{x}\\left ({0<x\\leqslant 12}\\right )$ ；（2）图象见详解，函数 $y{{}_{1}}$ 有如下性质：当 $0<x\\leqslant 6$ 时， $y{{}_{1}}$ 随 $x$ 增大而增大，当 $6<x\\leqslant 12$ ， $y{{}_{1}}$ 随 $x$ 增大而减小；（3） $0<x<4.3$ 或 $10.2<x\\leqslant 12$ ．"
+    ],
+    "expected": "（1） $y{{}_{1}}=\\begin{cases}\\frac {4}{3}x\\left ({0<x\\leqslant 6}\\right )\\\\-\\frac {4}{3}x+16\\left ({6<x\\leqslant 12}\\right )\\end{cases}$ ， $y{{}_{2}}=\\frac {24}{x}\\left ({0<x\\leqslant 12}\\right )$ ；（2）图象见详解，函数 $y{{}_{1}}$ 有如下性质：当 $0<x\\leqslant 6$ 时， $y{{}_{1}}$ 随 $x$ 增大而增大，当 $6<x\\leqslant 12$ ， $y{{}_{1}}$ 随 $x$ 增大而减小；（3） $0<x<4.3$ 或 $10.2<x\\leqslant 12$ ．",
+    "reference": "（1） $y{{}_{1}}=\\begin{cases}\\frac {4}{3}x\\left ({0<x\\leqslant 6}\\right )\\\\-\\frac {4}{3}x+16\\left ({6<x\\leqslant 12}\\right )\\end{cases}$ ， $y{{}_{2}}=\\frac {24}{x}\\left ({0<x\\leqslant 12}\\right )$ ；（2）图象见详解，函数 $y{{}_{1}}$ 有如下性质：当 $0<x\\leqslant 6$ 时， $y{{}_{1}}$ 随 $x$ 增大而增大，当 $6<x\\leqslant 12$ ， $y{{}_{1}}$ 随 $x$ 增大而减小；（3） $0<x<4.3$ 或 $10.2<x\\leqslant 12$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：当点 $P$ 在 $AB$ 上时，过点 $Q$ 作 $QH\\bot AB$ 于 $H$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB=BC=10,AC\\bot BD,AO=\\frac {1}{2}AC=\\frac {1}{2}\\times 12=6$ ， $BD=2BO$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $BO=\\sqrt {AB{^{2}}-AO{^{2}}}=8$ ，则 $BD=16$"
+    },
+    {
+     "step": 6,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABO$ 中， $\\sin \\angle OAB=\\frac {BO}{AB}=\\frac {4}{5},{\\cos}\\angle OAB=\\frac {AO}{AB}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "由题意得： $AQ=x$ ， $AP=\\frac {5}{3}x$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}△AQH$ 中， $QH=AQ\\times \\sin \\angle OAB=x\\cdot \\frac {4}{5}=\\frac {4}{5}x$ ， $AH=AQ\\cdot {\\cos}\\angle OAB=x\\cdot \\frac {3}{5}=\\frac {3}{5}x$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $PH=AP-AH=\\frac {5}{3}x-\\frac {3}{5}x=\\frac {16}{15}x$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $PQ=\\sqrt {QH{^{2}}+PH{^{2}}}=\\sqrt {{\\left({\\frac {4}{5}x}\\right)^{2}}+{\\left({\\frac {16}{15}x}\\right)^{2}}}=\\frac {4}{3}x$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $y{{}_{1}}=\\frac {4}{3}x\\left ({0<x\\leqslant 6}\\right )$ ；"
+    },
+    {
+     "step": 12,
+     "text": "当点 $P$ 在 $BC$ 上时，此时 $CQ=AC-AQ=12-x$ ， $BP=\\frac {5}{3}x-10$"
+    },
+    {
+     "step": 14,
+     "text": "∵ $BA=BC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle BCO=\\angle BAO$ ，"
+    },
+    {
+     "step": 16,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle QHC$ 中， $QH=CQ\\times \\sin \\angle BCO=\\left ({12-x}\\right )\\times \\frac {4}{5}=\\frac {48}{5}-\\frac {4}{5}x$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$CH=CQ\\times {\\cos}\\angle BCO=\\left ({12-x}\\right )\\times \\frac {3}{5}=\\frac {36}{5}-\\frac {3}{5}x$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $PH=BC-CH-BP=10-\\left ({7.2-0.6x}\\right )-\\left ({\\frac {5}{3}x-10}\\right )=12.8-\\frac {16}{15}x$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $PQ=\\sqrt {PH{^{2}}+QH{^{2}}}=\\sqrt {{\\left({12.8-\\frac {16}{15}x}\\right)^{2}}+{\\left({9.6-\\frac {4}{5}x}\\right)^{2}}}=\\sqrt {\\left [1.6\\left ({8-\\frac {2}{3}x}\\right )\\right ]{^{2}}+\\left [1.2\\left ({8-\\frac {2}{3}x}\\right )\\right ]{^{2}}}=16-\\frac {4}{3}x$ ∴ $y{{}_{1}}=16-\\frac {4}{3}x\\left ({6<x\\leqslant 12}\\right )$ ；"
+    },
+    {
+     "step": 20,
+     "text": "如图："
+    },
+    {
+     "step": 21,
+     "text": "$y{{}_{2}}=\\frac {S{{}_{菱形}}}{S{{}_{\\vartriangle ABQ}}}=\\frac {\\frac {1}{2}AC\\times BD}{\\frac {1}{2}AB\\times QH}=\\frac {16\\times 12}{10\\times \\frac {4}{5}x}=\\frac {24}{x}\\left ({0<x\\leqslant 12}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "综上： $y{{}_{1}}=\\begin{cases}\\frac {4}{3}x\\left ({0<x\\leqslant 6}\\right )\\\\-\\frac {4}{3}x+16\\left ({6<x\\leqslant 12}\\right )\\end{cases}$ ， $y{{}_{2}}=\\frac {24}{x}\\left ({0<x\\leqslant 12}\\right )$ ；"
+    },
+    {
+     "step": 23,
+     "text": "（2）解：画出函数图象为："
+    },
+    {
+     "step": 25,
+     "text": "由函数图象可知，函数 $y{{}_{1}}$ 有如下性质：当 $0<x\\leqslant 6$ 时， $y{{}_{1}}$ 随 $x$ 增大而增大，当 $6<x\\leqslant 12$ ， $y{{}_{1}}$ 随 $x$ 增大而减小；"
+    },
+    {
+     "step": 26,
+     "text": "（3）解：由图象得，当 $y{{}_{1}}<y{{}_{2}}$ ，即函数 $y{{}_{1}}$ 图象在函数 $y{{}_{2}}$ 图象下方时， $x$ 的取值范围为 $0<x<4.3$ 或 $10.2<x\\leqslant 12$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的应用",
+    "knowledge_points": [
+     "反比例函数的应用",
+     "菱形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

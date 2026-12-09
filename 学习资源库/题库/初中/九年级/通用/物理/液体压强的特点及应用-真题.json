@@ -1,0 +1,86 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:391ca5d3d28145c2a63b109c0a4edd8e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "在海洋中，由于海水密度、盐度、温度的不同，导致海水上层密度大，下层密度小。​​​​​​​‌这种“负密度”会形成可怕的“水下断崖”。当潜艇行驶至“水下断崖”时，就会因为小于重力而掉向海底，随着下潜的急剧增加，海水压强也增大，巨大的海水压力将会把潜艇压扁甚至瓦解。",
+   "options": [],
+   "answer": {
+    "value": "浮力；深度",
+    "expected": "浮力；深度"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据“海底断崖”现象可知，海水跃层是上层密度大、下层密度小，由于潜水艇排开水的体积不变，由阿基米德原理可知，海中断崖的海水密度变化会造成潜艇受到的浮力减小，即因为浮力小于重力而掉向海底。"
+    },
+    {
+     "step": 2,
+     "text": "潜艇直坠深海时，深度增加，根据 $p=ρgh$ 可知，受到海水的压强增大。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "液体压强的特点及应用",
+    "knowledge_points": [
+     "液体压强的特点及应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:075968db6e6248b29722918e6766b979",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "在同一水平桌面上的两个相同的容器中分别盛有A、B两种液体，液面相平，将两个完全相同的U形管压强计的探头分别放入液体中的不同位置，U形管内液面的高度差相同，如图所示，此时两探头上的橡皮膜所受液体压强分别为 $p{{}_{A}}$ 、 $p{{}_{B}}$ ，容器底所受液体压强分别为 $p{{}_{A}}^{′}$ 、 $p^{′}{{{}_{{\\rm{B}}}}}$ ，则 $p{{}_{A}}$$p{{}_{B}}$ ， $p{{}_{A}}^{′}$$p^{′}{{{}_{{\\rm{B}}}}}$ （以上均选填“>”、“=”或“<”）；小明完成上述实验后与同学经过交流又设计了一个实验装置，如图所示，容器中间用隔板分成左右两部分，隔板下部有一圆孔用橡皮膜封闭，橡皮膜两侧压强不同时，其形状发生改变。​​​​​​​‌若往隔板两侧分别加入两种不同的液体，其中不能比较两种液体密度大小关系的是（选填字母）。",
+   "options": [],
+   "answer": {
+    "value": "$=$ ； $<$ ；D",
+    "values": [
+     "$=$ ； $<$ ；D"
+    ],
+    "expected": "$=$ ； $<$ ；D",
+    "reference": "$=$ ； $<$ ；D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意可知，U形管内液面的高度差相同，则两探头上的橡皮膜所受液体压强相等，即 $p{{}_{A}}=p{{}_{B}}$ 。由图可知，探头在A液体中较深，由公式 $p=ρgh$ 可知，A液体的密度小于B液体密度，又有两烧杯中液体深度相同，则有 $p{{}_{A}}^{′}<p{{}_{B}}^{′}$ 。由图可知，橡皮膜向右突出，说明左侧压强大，但左右深度一样，由 $p=ρgh$ 可知，左侧液体密度大，能比较两种液体密度大小关系，故A不符合题意；由图可知，橡皮膜向右突出，说明左侧压强大，左侧深度小，由 $p=ρgh$ 可知，左侧液体密度大，能比较两种液体密度大小关系，故B不符合题意；由图可知，橡皮膜平整，说明两侧压强相等，但左侧深度小，由 $p=ρgh$ 可知，左侧液体密度大，能比较两种液体密度大小关系，故C不符合题意；由图可知，橡皮膜向左突出，说明右侧压强大，但右侧深度也大，所以无法比较密度大小，故D符合题意。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "液体压强的特点及应用",
+    "knowledge_points": [
+     "液体压强的特点及应用",
+     "液体压强计算公式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

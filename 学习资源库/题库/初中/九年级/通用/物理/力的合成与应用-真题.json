@@ -1,0 +1,181 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7a0368d244284a5c954a4d52f741ba70",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，三个相同的轻质弹簧，一端固定在容器底部，另一端分别与甲、乙、丙三个体积相同的实心球相连。​​​​​​​‌向容器内倒入水，待水和球都稳定后，观察到如图所示的情况，此时乙球下方弹簧长度等于原长。下列判断错误的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲球的重力小于它受到的浮力"
+    },
+    {
+     "key": "B",
+     "text": "乙球的重力等于它受到的浮力"
+    },
+    {
+     "key": "C",
+     "text": "甲、乙、丙三个球的密度大小关系为 $ρ{{}_{甲}}<ρ{{}_{乙}}<ρ{{}_{丙}}$"
+    },
+    {
+     "key": "D",
+     "text": "甲、乙、丙三个球受到的浮力大小关系为 $F{{}_{甲}}>F{{}_{乙}}>F{{}_{丙}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意可知，乙球下方弹簧长度等于原长，则弹簧对乙球没有作用力；观察如图情况可知，甲球下方弹簧长度大于原长，则弹簧对甲球有向下的拉力F_{拉}；丙球下方弹簧长度小于原长，则弹簧对丙球有向上的支持力F_{支}；由题知，三个球处于静止，所以F_{甲}=G_{甲}+F_{拉}_{，}F_{乙}=G_{乙}_{，}F_{丙}=G_{丙}-F_{支}_{，}"
+    },
+    {
+     "step": 2,
+     "text": "AB．比较可知，F_{甲}＞G_{甲}，F_{乙}=G_{乙}，F_{丙}＜G_{丙}，故AB正确，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "CD．已知三个实心球体积相同，由于三个球浸没在同种液体中，则排开液体的体积相同，根据F_{浮}=ρ_{液}V_{排}g可知，它们受到的浮力F_{甲}=F_{乙}=F_{丙}_{，}所以三个球的重力关系为G_{甲}＜G_{乙}＜G_{丙}_{，}根据重力公式可知，三个球的质量关系为m_{甲}＜m_{乙}＜m_{丙}_{，}已知三个球的体积相同，根据 $ρ=\\frac {m}{V}$  可知，ρ_{甲}＜ρ_{乙}＜ρ_{丙}_{，}故C正确，不符合题意，故D错误，符合题意。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "力的合成与应用",
+    "knowledge_points": [
+     "力的合成与应用",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f881416172b44048999f99205a2d5727",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图，质量为0.46kg的物体浸没在水中静止时，下底面与容器底距离为10cm。​​​​​​​‌g取10N/kg，通过计算回答：（1）物体的重力是多少？（2）物体此时受到的浮力是多少？（3）物体的密度是多少？（4）剪断悬挂物体的细绳后，物体缓慢沉底，这个过程中合力对物体做功是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）4.6N（2）1N（3）4.6×10^{3}kg/m^{3}（4）0.36J",
+    "values": [
+     "（1）4.6N（2）1N（3）4.6×10^{3}kg/m^{3}（4）0.36J"
+    ],
+    "expected": "（1）4.6N（2）1N（3）4.6×10^{3}kg/m^{3}（4）0.36J",
+    "reference": "（1）4.6N（2）1N（3）4.6×10^{3}kg/m^{3}（4）0.36J"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）物体的重力G=mg=0.46kg×10N/kg= 4.6N"
+    },
+    {
+     "step": 2,
+     "text": "（2）由图可知弹簧测力计的分度值是0.02N，示数是3.6N，物体受到的浮力F_{浮}=G-F=4.6N-3.6N=1N"
+    },
+    {
+     "step": 3,
+     "text": "（3）物体的体积 $V=V{{}_{排}}=\\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=\\frac {1{\\rm{N}}}{1\\times 10{^{3}}kg/{\\rm{m}}{^{3}}\\times 10{\\rm{N}}/kg}=1\\times 10{^{-4}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 4,
+     "text": "物体的密度 $ρ=\\frac {m}{V}=\\frac {0.46{\\rm{k}}{\\rm{g}}}{1\\times 10{^{-4}}{\\rm{m}}{^{2}}}=4.6\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 5,
+     "text": "（4）剪断悬挂物体的细绳后，物体受到的合力F_{合}=G-F_{浮}=4.6N-1N=3.6N"
+    },
+    {
+     "step": 6,
+     "text": "这个过程中合力对物体做功W=F_{合}s=3.6N×10×0.01m=0.36J"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "力的合成与应用",
+    "knowledge_points": [
+     "力的合成与应用",
+     "重力公式的应用",
+     "阿基米德原理的应用",
+     "功的计算和估算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:938429d1b0e443289805177556b305b4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，光滑的两个球体直径均为 $d$ ，置于一直径为 $D$ 的圆桶内，且有 $d<D<2d$ ，在桶与球接触的三点A、B、C，受到的压力大小分别为 $F{{}_{A}}$ 、 $F{{}_{B}}$ 、 $F{{}_{C}}$ ，如果桶的直径增大，但仍小于 $2d$ ，则 $F{{}_{A}}$ 、 $F{{}_{B}}$ 、 $F{{}_{C}}$ 的变化情况是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$F{{}_{A}}$ 增大， $F{{}_{B}}$ 不变， $F{{}_{C}}$ 增大"
+    },
+    {
+     "key": "C",
+     "text": "$F{{}_{A}}$ 减小， $F{{}_{B}}$ 减小， $F{{}_{C}}$ 增大"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "上面球所受力如图所示："
+    },
+    {
+     "step": 3,
+     "text": "设下面球对上面球的弹力与竖直方向的夹角为 ${\\rm{θ}}$ ，根据共点力平衡知， $F{{}_{C}}=mg{\\rm{t}}{\\rm{a}}{\\rm{n}}{\\rm{θ}}$ 。桶的直径 $D$ 稍增大一些，上面球将下落，则 ${\\rm{θ}}$ 增大， ${\\rm{t}}{\\rm{a}}{\\rm{n}}{\\rm{θ}}$ 增大， $F{{}_{C}}$ 增大。对整体分析，受总重力和底端的支持力，两侧壁的两个弹力，底端的支持力等于总重力的大小等于 $F{{}_{B}}$ 的大小，所以 $F{{}_{B}}$ 不变；F_{A}与F_{C}相等，则FA也增大。故A符合题意，BCD不符合题意。"
+    },
+    {
+     "step": 4,
+     "text": "故选A。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "力的合成与应用",
+    "knowledge_points": [
+     "力的合成与应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

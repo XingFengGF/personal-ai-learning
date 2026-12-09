@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:19227d5a97d74928b00319c994636ada",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知一次函数$$y=kx+2\\left( k\\textgreater0 \\right)$$有两个不同的点$$({{x}_{1}},{{y}_{1}})$$，$$({{x}_{2}},{{y}_{2}})$$，令$$m=\\left( {{x}_{2}}-{{x}_{1}} \\right)\\left( {{y}_{1}}-{{y}_{2}} \\right)$$，则关于$$x$$的不等式$$mx ~\\textless{} ~-m$$的解是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$x ~\\textless{} ~-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x\\textgreater-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$x ~\\textless{} ~1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$x\\textgreater1$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$y=kx+2(k\\textgreater0)$$中，  $$k\\textgreater0$$．  ∴$$y$$随$$x$$增大而增大，  ∵$$({{x}_{1}},{{y}_{1}})$$$$({{x}_{2}},{{y}_{2}})$$是$$y=kx+2$$图象上不同两点，  ∴$${{x}_{1}}\\textgreater{{x}_{2}}$$时$${{y}_{1}}\\textgreater{{y}_{2}}$$，  $${{x}_{1}} ~\\textless{} ~{{x}_{2}}$$时，$${{y}_{1}} ~\\textless{} ~{{y}_{2}}$$．  ∴$$({{x}_{2}}-{{x}_{1}})({{y}_{1}}-{{y}_{2}}) ~\\textless{} ~0$$，  ∴$$m=({{x}_{2}}-{{x}_{1}})({{y}_{1}}-{{y}_{2}}) ~\\textless{} ~0$$．  ∴由$$mx ~\\textless{} ~-m$$，  解得$$x\\textgreater-1$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次函数与一元一次不等式",
+    "knowledge_points": [
+     "一次函数与一元一次不等式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

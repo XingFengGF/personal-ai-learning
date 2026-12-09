@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:history:train:200",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "history",
+   "question_type": "choice",
+   "stem": "忽略细节的中国历史称呼可以分为以下三类，还有如下称呼如∶①华夏②神州③中华帝国④赛里斯，根据下面表格请选择正确的分类（  ）\n类别\n称呼示例\n第一类\n具有深远意义的朝代名称\n夏、商、周、秦、汉……\n第二类\n古今通用的名称\n中华、赤县、东土……\n第三类\n国外对于中国的称呼\n真丹、震旦……",
+   "options": [
+    {
+     "key": "A",
+     "text": "①是第-类、③④是第二类、②是第三类"
+    },
+    {
+     "key": "B",
+     "text": "①是第一类、②③是第二类、④是第三类"
+    },
+    {
+     "key": "C",
+     "text": "③是第一类、①②是第二类、④是第三类"
+    },
+    {
+     "key": "D",
+     "text": "③是第一类、①④是第二类、②是第三类"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题主要考查的是中国在历史上不同时期的称谓分类。按照表格分类，第一类是历代朝代名称，第二类是古今通用名称，第三类是国外对中国的称呼。选项C为正确答案，其中③'中华帝国'属于第一类的朝代名称，①'华夏'和②'神州'为中国的传统称呼，属于第二类，④'赛里斯'是国外对于中国的称呼，属于第三类。选项A中错误在于④赛里斯应是第三类，而不是第二类；B错误在于④赛里斯不应该在第二类；D错误在于②神州应在第二类而非第三类。因此答案应为C选项。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八年级下册 第1单元 中华人民共和国成立和社会主义制度建立",
+    "unit": "中国现代史",
+    "knowledge_points": [
+     "中国古代史",
+     "史前时期：中国境内人类的活动",
+     "远古的传说",
+     "炎帝与黄帝",
+     "中华民国的成立"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

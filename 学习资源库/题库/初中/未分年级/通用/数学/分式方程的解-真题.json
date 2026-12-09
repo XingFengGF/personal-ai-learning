@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:625364ec59ba44dc858be988151b89bf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有四个关于$$x$$的方程：  ①$$x-2=-1$$；②$$\\left( x-2 \\right)+\\left( x-1 \\right)=-1+\\left( x-1 \\right)$$；③$$x=0$$；④$$x-2+\\frac{1}{x-1}=-1+\\frac{1}{x-1}$$．  其中同解的两个方程是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "①与②"
+    },
+    {
+     "key": "B",
+     "text": "①与③"
+    },
+    {
+     "key": "C",
+     "text": "①与④"
+    },
+    {
+     "key": "D",
+     "text": "②与④"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "方程①的解$$x=1$$，将$$x=1$$代入方程②，方程②成立，  ∴$$x=1$$也是方程②的解．  方程①和②是同解方程，而①与③显然不同解；  ①的解代入④，④无意义．  ∴$$\\text{B}$$、$$\\text{C}$$、$$\\text{D}$$都不正确，只有$$\\text{A}$$正确．  所以选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式方程的解",
+    "knowledge_points": [
+     "分式方程的解"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

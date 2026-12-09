@@ -1,0 +1,357 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:62cfba6ac5af4bfca93d63a75425070e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知直线 $y=-\\frac {4}{3}x+4$ 与x轴、y轴分别交于点A和点B，M是 $OB$ 上的一点，若将 $\\vartriangle ABM$ 沿 $AM$ 折叠，点B恰好落在x轴上的点 $B^{′}$ 处，则点M的坐标是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(0,1)$"
+    },
+    {
+     "key": "B",
+     "text": "$(0,1.5)$"
+    },
+    {
+     "key": "C",
+     "text": "$(0,2)$"
+    },
+    {
+     "key": "D",
+     "text": "$(0,2.5)$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由折叠可知： $AB=AB^{′}，BM=B^{′}M$ ，"
+    },
+    {
+     "step": 2,
+     "text": "令 $y=0$ 时，则 $-\\frac {4}{3}x+4=0$ ，解得： $x=3$ ，令 $x=0$ 时，则 $y=4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $A\\left ({3,0}\\right ),B\\left ({0,4}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OA=3,OB=4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $AB=\\sqrt {OA{^{2}}+OB{^{2}}}=5=AB^{′}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $OB^{′}=2$ ，"
+    },
+    {
+     "step": 7,
+     "text": "设点 $M\\left ({0,m}\\right )$ ，则有 $OM=m,BM=4-m=B^{′}M$ ，"
+    },
+    {
+     "step": 8,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle MOB^{′}$ 中，由勾股定理可得 $m{^{2}}+2{^{2}}={\\left({4-m}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得： $m=1.5$ ；"
+    },
+    {
+     "step": 10,
+     "text": "故此题答案为B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "勾股定理",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7bdf038c3a634c56beb25ace81c5a687",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图,在平面直角坐标系中,过点B(6,0)的直线AB与直线OA相交于点A(4,2)，与y轴相交于点C，动点M在线段OA和射线AC上运动．(1)求直线AB的解析式；(2)若△OMC的面积是△OAC的面积的 $\\frac {1}{4}$ ，请直接写出此时点M的坐标.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1),y=-x+6;(2)(1， $\\frac {1}{2}$ ) (1, 5) (-1, 7)",
+    "values": [
+     "(1),y=-x+6;(2)(1， $\\frac {1}{2}$ ) (1, 5) (-1, 7)"
+    ],
+    "expected": "(1),y=-x+6;(2)(1， $\\frac {1}{2}$ ) (1, 5) (-1, 7)",
+    "reference": "(1),y=-x+6;(2)(1， $\\frac {1}{2}$ ) (1, 5) (-1, 7)"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：（1）利用待定系数法即可求得函数的解析式；"
+    },
+    {
+     "step": 2,
+     "text": "（2）根据面积公式即可求得M的横坐标，然后代入解析式即可求得M的坐标．"
+    },
+    {
+     "step": 3,
+     "text": "试题解析："
+    },
+    {
+     "step": 4,
+     "text": "（1）设直线AB的解析式是y=kx+b，根据题意得："
+    },
+    {
+     "step": 5,
+     "text": "$\\begin{cases}4k+b＝2\\\\6k+b＝0\\end{cases}$"
+    },
+    {
+     "step": 6,
+     "text": "解得： $\\begin{cases}k＝-1\\\\b＝6\\end{cases}$"
+    },
+    {
+     "step": 7,
+     "text": "则直线的解析式是：y=-x+6；"
+    },
+    {
+     "step": 8,
+     "text": "（2）设OA的解析式是y=mx，则4m=2，"
+    },
+    {
+     "step": 9,
+     "text": "解得：m＝ $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "则直线的解析式是：y= $\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵当△OMC的面积是△OAC的面积的 $\\frac {1}{4}$ 时，"
+    },
+    {
+     "step": 12,
+     "text": "∴当M的横坐标是 $\\frac {1}{2}$ ×4=2，"
+    },
+    {
+     "step": 13,
+     "text": "在y= $\\frac {1}{2}$x中，当x=1时，y= $\\frac {1}{2}$ ，则M的坐标是（1， $\\frac {1}{2}$ ），"
+    },
+    {
+     "step": 14,
+     "text": "在y=-x+6中，x=1则y=5，则M的坐标是（1，5）．"
+    },
+    {
+     "step": 15,
+     "text": "则M的坐标是：M_{1}（1， $\\frac {1}{2}$ ）或M2（1，5）．"
+    },
+    {
+     "step": 16,
+     "text": "当M的横坐标是：-1，"
+    },
+    {
+     "step": 17,
+     "text": "在y= $\\frac {1}{2}$x中，当x=-1时，y=7，则M的坐标是（-1，7）；"
+    },
+    {
+     "step": 18,
+     "text": "综上所述：M的坐标是：M_{1}（1， $\\frac {1}{2}$ ）或M_{2}（1，5）或M_{3}（-1，7）．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0eac66bca3a1452fb803c34b7f5d1696",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知一次函数 $y=2x-1$ 的图象经过点 $\\left ({3,m}\\right )$ ，则 $m$ 的值是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "5",
+    "expected": "5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意，将 $\\left ({3,m}\\right )$ 代入 $y=2x-1$ ，"
+    },
+    {
+     "step": 2,
+     "text": "得， $m=2\\times 3-1=5$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:550dc41072a24dcda28e69f544fc04af",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "甲、乙两列火车分别从A、B两城同时匀速驶出，甲车开往 $B$ 城，乙车开往A城．由于墨迹覆盖，甲车与乙车距B城的距离$s$ （千米）与时间 $t$ （小时）的函数关系部分图像如图所示．(1)甲车的速度为千米/时，A、B两地相距千米，两车出发小时后相遇；​​​​​​​‌(2)当两车相距60千米时，求t的值．",
+   "options": [],
+   "answer": {
+    "value": "(1)180；600；2(2) $1.8$ 小时或 $2.2$ 小时",
+    "values": [
+     "(1)180；600；2(2) $1.8$ 小时或 $2.2$ 小时"
+    ],
+    "expected": "(1)180；600；2(2) $1.8$ 小时或 $2.2$ 小时",
+    "reference": "(1)180；600；2(2) $1.8$ 小时或 $2.2$ 小时"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意可得，甲两小时行驶了 $420-60=360$ 千米，"
+    },
+    {
+     "step": 2,
+     "text": "∴甲的行驶速度为： $\\frac {360}{2}=180$ 千米/时，"
+    },
+    {
+     "step": 3,
+     "text": "设 $S{{}_{甲}}$ 与行驶时间t的函数关系为： $S{{}_{甲}}=k{{}_{1}}t+b$ ，"
+    },
+    {
+     "step": 4,
+     "text": "则： $\\begin{cases}420=k{{}_{1}}+b\\\\60=3k{{}_{1}}+b\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解方程组得： $\\begin{cases}b=600\\\\k{{}_{1}}=-180\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $S{{}_{甲}}=-180t+600$ ，"
+    },
+    {
+     "step": 7,
+     "text": "当 $t=0$ 时， $S{{}_{甲}}=600$ 千米，"
+    },
+    {
+     "step": 8,
+     "text": "∴A、B两地相距600千米，"
+    },
+    {
+     "step": 9,
+     "text": "设 $S{{}_{乙}}$ 与行驶时间t的函数关系为： $S{{}_{乙}}=k{{}_{2}}t$ ，"
+    },
+    {
+     "step": 10,
+     "text": "则： $120=k{{}_{2}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $S{{}_{乙}}=120t$ ，"
+    },
+    {
+     "step": 12,
+     "text": "当 $S{{}_{甲}}=S{{}_{乙}}$ 时， $-180t+600=120t$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得： $t=2$ 小时，"
+    },
+    {
+     "step": 14,
+     "text": "∴两车出发2小时后相遇"
+    },
+    {
+     "step": 15,
+     "text": "（2）解：当相遇前两车相距60千米时： $-180t+600-120t=60$ ，"
+    },
+    {
+     "step": 16,
+     "text": "解得： $t=1.8$ 小时，"
+    },
+    {
+     "step": 17,
+     "text": "当相遇后两车相距60千米时： $120t-\\left ({-180t+600}\\right )=60$ ，"
+    },
+    {
+     "step": 18,
+     "text": "解得： $t=2.2$ 小时，"
+    },
+    {
+     "step": 19,
+     "text": "故t的值为： $1.8$ 小时或 $2.2$ 小时．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "行程问题",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

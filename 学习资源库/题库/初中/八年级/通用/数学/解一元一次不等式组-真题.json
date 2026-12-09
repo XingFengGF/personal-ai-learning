@@ -1,0 +1,264 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4f1a28b3c7204e46924964bb9cb37f97",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "我们约定：不等式组 $m3x\\\\2x-1\\leqslant 0\\end{cases}$ 的“长度” $d=$；​​​​​​​‌“整点”为；(2)若不等式组 $\\begin{cases}1\\leqslant x\\leqslant 3\\\\ax-3m\\\\ay-1\\leqslant 2m\\end{cases}$ 恰有4个“整点”，若存在，求出m的取值范围；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $2$ ； $x=-1$ ， $0$(2) $a\\leqslant \\frac {13}{6}$(3)存在， $1.5\\leqslant m<2.5$",
+    "values": [
+     "(1) $2$ ； $x=-1$ ， $0$(2) $a\\leqslant \\frac {13}{6}$(3)存在， $1.5\\leqslant m<2.5$"
+    ],
+    "expected": "(1) $2$ ； $x=-1$ ， $0$(2) $a\\leqslant \\frac {13}{6}$(3)存在， $1.5\\leqslant m<2.5$",
+    "reference": "(1) $2$ ； $x=-1$ ， $0$(2) $a\\leqslant \\frac {13}{6}$(3)存在， $1.5\\leqslant m<2.5$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\begin{cases}5x+3>3x①\\\\2x-1\\leqslant 0②\\end{cases}$"
+    },
+    {
+     "step": 2,
+     "text": "解不等式①得： $x>-\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解不等式②得： $x\\leqslant \\frac {1}{2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴不等式组的解集为 $-\\frac {3}{2}<x\\leqslant \\frac {1}{2}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $d=\\frac {1}{2}-(-\\frac {3}{2})=2$ ，整点为 $x=-1$ ， $0$"
+    },
+    {
+     "step": 6,
+     "text": "故答案为： $2$ ； $x=-1$ ， $0$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解： $\\begin{cases}1\\leqslant x\\leqslant 3\\\\ax-3<\\frac {1}{2}x+2\\end{cases}$"
+    },
+    {
+     "step": 8,
+     "text": "解不等式 $ax-3<\\frac {1}{2}x+2$ 得： $(2a-1)x<10$ ，"
+    },
+    {
+     "step": 9,
+     "text": "当 $2a-1>0$ 时，即 $a>\\frac {1}{2}$ 时， $x<\\frac {10}{2a-1}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $d=2$ ， $1\\leqslant x\\leqslant 3$ ， $3-1=2$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {10}{2a-1}\\geqslant 3$ ，"
+    },
+    {
+     "step": 12,
+     "text": "解得： $a\\leqslant \\frac {13}{6}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\frac {1}{2}<a\\leqslant \\frac {13}{6}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "当 $2a-1\\frac {10}{2a-1}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $d=2$ ， $1\\leqslant x\\leqslant 3$ ， $3-1=2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\frac {10}{2a-1}\\leqslant 1$ ，"
+    },
+    {
+     "step": 17,
+     "text": "解得， $a\\leqslant \\frac {11}{2}$ ,"
+    },
+    {
+     "step": 18,
+     "text": "∴ $a<\\frac {1}{2}$"
+    },
+    {
+     "step": 19,
+     "text": "当 $a=\\frac {1}{2}$ 时，方程组解为： $1\\leqslant x\\leqslant 3$ ，"
+    },
+    {
+     "step": 20,
+     "text": "满足题意，"
+    },
+    {
+     "step": 21,
+     "text": "综上所述： $a$ 的取值范围 $a\\leqslant \\frac {13}{6}$ ．"
+    },
+    {
+     "step": 22,
+     "text": "（3）解：存在，理由如下："
+    },
+    {
+     "step": 23,
+     "text": "$\\begin{cases}1\\leqslant x\\leqslant 3\\\\a\\leqslant x\\leqslant \\frac {1}{2}a+2\\end{cases}$"
+    },
+    {
+     "step": 24,
+     "text": "当 $a\\leqslant 1<3\\leqslant \\frac {1}{2}a+2$ 时，不等式的解集为 $1\\leqslant x\\leqslant 3$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $d=2$ ，不符合 $d=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "当 $a\\leqslant 1<\\frac {1}{2}a+2\\leqslant 3$ 时，不等式的解集为 $1\\leqslant x<\\frac {1}{2}a+2$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∵ $d=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\frac {1}{2}a+2-1=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "解得： $a=1$ ，"
+    },
+    {
+     "step": 30,
+     "text": "当 $1\\leqslant a<\\frac {1}{2}a+2\\leqslant 3$ 时，不等式的解集为 $a<x<\\frac {1}{2}a+2$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\frac {1}{2}a+2-a=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "解得： $a=1$ ，"
+    },
+    {
+     "step": 33,
+     "text": "当 $1\\leqslant a<3\\leqslant \\frac {1}{2}a+2$ ，不等式的解集为 $a<x<3$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $3-a=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "解得： $a=\\frac {3}{2}$ ，当 $a=\\frac {3}{2}$ 时， $\\frac {1}{2}a+2=\\frac {11}{4}<3$ ，不符合 $1<a<3<\\frac {1}{2}a+2$ ，"
+    },
+    {
+     "step": 36,
+     "text": "当 $\\frac {1}{2}a+23$ ，方程组无解，"
+    },
+    {
+     "step": 37,
+     "text": "综上所述： $a=1$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\begin{cases}y+1>m\\\\ay-1\\leqslant 2m\\end{cases}$ 为 $\\begin{cases}y+1>m\\\\y-1\\leqslant 2m\\end{cases}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "解不等式组 $\\begin{cases}y+1>m\\\\y-1\\leqslant 2m\\end{cases}$ 得： $m-1<y<2m+1$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵关于y的不等式组 $\\begin{cases}y+1>m\\\\ay-1\\leqslant 2m\\end{cases}$ 恰有4个“整点”，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $3\\leqslant 2m+1-\\left ({m-1}\\right )<4.5$ ，"
+    },
+    {
+     "step": 42,
+     "text": "解得： $1.5\\leqslant m<2.5$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式组",
+    "knowledge_points": [
+     "解一元一次不等式组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1f8c12f3e7e046c9b88cbcf206e6622b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解不等式组 $\\begin{cases}2x+1>-9①\\\\1-2x>5②\\end{cases}$ ，并把它的解集在数轴上表示出来．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-5<x<-2$ ，见详解",
+    "values": [
+     "$-5<x<-2$ ，见详解"
+    ],
+    "expected": "$-5<x<-2$ ，见详解",
+    "reference": "$-5<x<-2$ ，见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\begin{cases}2x+1>-9①\\\\1-2x>5②\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴由 $①$ 得 $x>-5$ ；"
+    },
+    {
+     "step": 3,
+     "text": "∴由 $②$ 得 $x<-2$ ；"
+    },
+    {
+     "step": 4,
+     "text": "∴不等式的解集为 $-5<x<-2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "在数轴上表示出来，如图所示："
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式组",
+    "knowledge_points": [
+     "解一元一次不等式组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

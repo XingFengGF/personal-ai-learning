@@ -1,0 +1,137 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:67e39d6fe90f47e9babea3bcce5efc96",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，四边形 $ABCD$ 中， $AD{\\rm{/}}{\\rm{/}}BC$ ， $AD=CD$ ，E是对角线 $BD$ 上一点，且 $EA=EC$ ．（1）求证：四边形 $ABCD$ 是菱形．（2）若 ${\\tan}\\angle BDC=\\frac {1}{2}$ ， $DE=EC=2$ ，则 $CD$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2） $\\frac {8\\sqrt {5}}{5}$ ．",
+    "values": [
+     "（1）见解析；（2） $\\frac {8\\sqrt {5}}{5}$ ．"
+    ],
+    "expected": "（1）见解析；（2） $\\frac {8\\sqrt {5}}{5}$ ．",
+    "reference": "（1）见解析；（2） $\\frac {8\\sqrt {5}}{5}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $AD=CD$ ， $EA=EC$ ， $DE=DE$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\mathrm{△}ADE≌\\mathrm{△}CDE$ ．"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle ADE=\\angle CDE$ ．"
+    },
+    {
+     "step": 4,
+     "text": "∵ $AD{\\rm{/}}{\\rm{/}}BC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ADB=\\angle DBC$ ．"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle DBC=\\angle BDC$ ．"
+    },
+    {
+     "step": 7,
+     "text": "∴ $BC=CD$ ．"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AD=BC$ ．"
+    },
+    {
+     "step": 9,
+     "text": "又∵ $AD{\\rm{/}}{\\rm{/}}BC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴四边形 $ABCD$ 是平行四边形．"
+    },
+    {
+     "step": 11,
+     "text": "∵ $AD=CD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴四边形 $ABCD$ 是菱形．"
+    },
+    {
+     "step": 13,
+     "text": "（2）解：如图，过点E作EF⊥CD于点F，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $DE=EC$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $DF=FC=\\frac {1}{2}CD$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ ${\\tan}\\angle BDC=\\frac {1}{2}=\\frac {EF}{DF}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $DF=2EF$ ，"
+    },
+    {
+     "step": 19,
+     "text": "在Rt△DEF中， $DE=2$ ，"
+    },
+    {
+     "step": 20,
+     "text": "由勾股定理得： $DE{^{2}}=EF{^{2}}+DF{^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "即 $2{^{2}}=EF{^{2}}+{\\left({2EF}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "解得 $EF=\\frac {2\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $DF=\\frac {4\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $CD=\\frac {8\\sqrt {5}}{5}$ ．"
+    },
+    {
+     "step": 25,
+     "text": "故答案为： $\\frac {8\\sqrt {5}}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "菱形的判定",
+    "knowledge_points": [
+     "菱形的判定",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

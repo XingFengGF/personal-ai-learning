@@ -1,0 +1,136 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fb8fae3d19db48f48fd0894b96cf006f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "计算： $\\frac {x}{x-1}+\\frac {1}{1-x}$ 的结果为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {1}{x-1}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {1}{1-x}$"
+    },
+    {
+     "key": "C",
+     "text": "$-1$"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\frac {x}{x-1}+\\frac {1}{1-x}$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\frac {x}{x-1}-\\frac {1}{x-1}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {x-1}{x-1}$"
+    },
+    {
+     "step": 4,
+     "text": "$=1$ ，"
+    },
+    {
+     "step": 5,
+     "text": "故此题答案为D."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式的加减",
+    "knowledge_points": [
+     "分式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:848ae1fcdbee4cf6898c880845f5deaf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "观察以下等式：第1个等式： $\\frac {1}{1}+\\frac {0}{2}+\\frac {1}{1}\\times \\frac {0}{2}=1$ ，第2个等式： $\\frac {1}{2}+\\frac {1}{3}+\\frac {1}{2}\\times \\frac {1}{3}=1$ ，第3个等式： $\\frac {1}{3}+\\frac {2}{4}+\\frac {1}{3}\\times \\frac {2}{4}=1$ ，第4个等式： $\\frac {1}{4}+\\frac {3}{5}+\\frac {1}{4}\\times \\frac {3}{5}=1$ ，第5个等式： $\\frac {1}{5}+\\frac {4}{6}+\\frac {1}{5}\\times \\frac {4}{6}=1$ ，……按照以上规律，解决下列问题：（1）写出第6个等式：；​​​​​​​‌（2）写出你猜想的第n个等式：(用含n的等式表示)，并证明．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{6}{{+}}\\frac {5}{7}{{+}}\\frac {1}{6}\\times \\frac {5}{7}{\\rm{=}}1$ ；（2） $\\frac {1}{n}{{+}}\\frac {n-1}{n+1}{{+}}\\frac {1}{n}\\cdot \\frac {n-1}{n+1}{\\rm{=}}1$ ，见详解．",
+    "values": [
+     "（1） $\\frac {1}{6}{{+}}\\frac {5}{7}{{+}}\\frac {1}{6}\\times \\frac {5}{7}{\\rm{=}}1$ ；（2） $\\frac {1}{n}{{+}}\\frac {n-1}{n+1}{{+}}\\frac {1}{n}\\cdot \\frac {n-1}{n+1}{\\rm{=}}1$ ，见详解．"
+    ],
+    "expected": "（1） $\\frac {1}{6}{{+}}\\frac {5}{7}{{+}}\\frac {1}{6}\\times \\frac {5}{7}{\\rm{=}}1$ ；（2） $\\frac {1}{n}{{+}}\\frac {n-1}{n+1}{{+}}\\frac {1}{n}\\cdot \\frac {n-1}{n+1}{\\rm{=}}1$ ，见详解．",
+    "reference": "（1） $\\frac {1}{6}{{+}}\\frac {5}{7}{{+}}\\frac {1}{6}\\times \\frac {5}{7}{\\rm{=}}1$ ；（2） $\\frac {1}{n}{{+}}\\frac {n-1}{n+1}{{+}}\\frac {1}{n}\\cdot \\frac {n-1}{n+1}{\\rm{=}}1$ ，见详解．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）观察可知第6个等式为： $\\frac {1}{6}+\\frac {5}{7}+\\frac {1}{6}\\times \\frac {5}{7}=1$ ."
+    },
+    {
+     "step": 2,
+     "text": "（2）猜想： $\\frac {1}{n}+\\frac {n-1}{n+1}+\\frac {1}{n}\\times \\frac {n-1}{n+1}=1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "证明：左边 ${\\rm =}\\frac {1}{n}+\\frac {n-1}{n+1}+\\frac {1}{n}\\times \\frac {n-1}{n+1}{\\rm =}$  $\\frac {n+1+n(n-1)+n-1}{n(n+1)}{\\rm =}$  $\\frac {n(n+1)}{n(n+1)}{\\rm =1}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "右边=1，"
+    },
+    {
+     "step": 5,
+     "text": "∴左边=右边，"
+    },
+    {
+     "step": 6,
+     "text": "∴原等式成立，"
+    },
+    {
+     "step": 7,
+     "text": "∴第n个等式为： $\\frac {1}{n}+\\frac {n-1}{n+1}+\\frac {1}{n}\\times \\frac {n-1}{n+1}=1$ ，"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式的加减",
+    "knowledge_points": [
+     "分式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

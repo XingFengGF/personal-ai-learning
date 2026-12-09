@@ -1,0 +1,455 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:86e920712a6e4a7bbf7da34d41afc90b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，在四边形ABCD中，AD∥BC，∠C＝90°，BC＝8cm，DC＝6cm，AD＝11cm，点P以2cm/s的速度沿DA边由点D向点A运动；​​​​​​​‌同时点Q以1cm/s的速度沿CB边由点C向点B运动，而且当其中一点停止运动时另一点也停止运动．设运动时间为t（s）．(1)用含t的代数式表示下面线段的长度．①CQ＝cm；②PD＝cm；③BQ＝cm；④AP＝cm；(2)如图1，当t为s时，PQ∥AB．(3)如图2，是否存在某一时刻t，使得PQ⊥BD．若存在，求出t值；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1)t；2t；（8﹣t）；（11﹣2t）(2)3(3)存在， $\\frac {9}{2}$",
+    "values": [
+     "(1)t；2t；（8﹣t）；（11﹣2t）(2)3(3)存在， $\\frac {9}{2}$"
+    ],
+    "expected": "(1)t；2t；（8﹣t）；（11﹣2t）(2)3(3)存在， $\\frac {9}{2}$",
+    "reference": "(1)t；2t；（8﹣t）；（11﹣2t）(2)3(3)存在， $\\frac {9}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵点P以2cm/s的速度沿DA边由点D向点A运动；同时点Q以1cm/s的速度沿CB边由点C向点B运动，"
+    },
+    {
+     "step": 2,
+     "text": "∴QC＝tcm，PD＝2tcm，"
+    },
+    {
+     "step": 3,
+     "text": "∵BC＝8cm，AD＝11cm，"
+    },
+    {
+     "step": 4,
+     "text": "∴BQ＝（8﹣t）cm，AP＝（11﹣2t）cm，"
+    },
+    {
+     "step": 5,
+     "text": "（2）∵PQ∥AB，BC∥AD，"
+    },
+    {
+     "step": 6,
+     "text": "∴四边形ABQP是平行四边形，"
+    },
+    {
+     "step": 7,
+     "text": "∴BQ＝AP，"
+    },
+    {
+     "step": 8,
+     "text": "∴8﹣t＝11﹣2t，"
+    },
+    {
+     "step": 9,
+     "text": "∴t＝3，"
+    },
+    {
+     "step": 10,
+     "text": "故答案为：3；"
+    },
+    {
+     "step": 11,
+     "text": "（3）存在，"
+    },
+    {
+     "step": 12,
+     "text": "∵ ${\\rm ∠\\mathit{C}＝90°，\\mathit{BC}＝8\\mathit{cm}，\\mathit{DC}＝6\\mathit{cm}}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $BD=\\sqrt {{\\rm{B}}{\\rm{C}}{^{2}}+{\\rm{C}}{\\rm{D}}{^{2}}}=\\sqrt {36+64}=10({\\rm{c}}{\\rm{m}})$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵PQ⊥BD，"
+    },
+    {
+     "step": 15,
+     "text": "∴ ${\\rm ∠\\mathit{BOQ}＝90°＝∠\\mathit{C}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "又∵ ${\\rm ∠\\mathit{DBC}＝∠\\mathit{QBO}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ ${\\rm △\\mathit{OBQ}∽△\\mathit{CBD}}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\frac {BO}{BQ}=\\frac {CB}{BD}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\frac {{\\rm{B}}{\\rm{O}}}{8-{\\rm{t}}}=\\frac {8}{10}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ ${\\rm \\mathit{BO}＝}\\frac {4}{5}$ （8﹣t），"
+    },
+    {
+     "step": 21,
+     "text": "∴ $DO=10-\\frac {4}{5}(8-t)=\\frac {18}{5}+\\frac {4}{5}t$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵BC∥AD，"
+    },
+    {
+     "step": 23,
+     "text": "∴ ${\\rm △\\mathit{BQO}∽△\\mathit{DPO}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\frac {BQ}{DP}=\\frac {BO}{DO}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {8-t}{2t}=\\frac {\\frac {4}{5}(8-t)}{\\frac {18}{5}+\\frac {4}{5}t}$"
+    },
+    {
+     "step": 26,
+     "text": "∴ ${\\rm \\mathit{t}\\mathit{_{1}}＝}\\frac {9}{2}$ ，t_{2}＝8（不合题意舍去），"
+    },
+    {
+     "step": 27,
+     "text": "∴当 ${\\rm \\mathit{t}＝}\\frac {9}{2}$ 时，使得PQ⊥BD．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定与性质",
+    "knowledge_points": [
+     "平行四边形的判定与性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:981fc836667c4dfab0c4e32bb01ef7e2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "锐角 $\\vartriangle ABC$ 中 $BC=2$ ，以 $AB$ 为边向外作等边 $\\mathrm{△}ABD$ ，以 $AC$ 为边向外作 $△ACE$ ，其中 $AE=CE$ ， $\\angle AEC=120{}^\\circ {\\rm ，\\mathit{F}}$ 为 $BC$ 的中点，分别连接 $DF，EF$ ．(1)如图 ${\\rm 1，}\\vartriangle ABC$ 为等边三角形，① $DF$ 与 $EF$ 的数量关系是；​​​​​​​‌ $DF$ 与 $EF$ 的位置关系是；②求 $DF$ 的长度；(2)如图 ${\\rm 2，}AB=AC$ 时， $DF$ 与 $EF$ 的关系是否改变？如果不变请证明；如果改变请写出新的关系并证明；(3)如图 ${\\rm 3，}\\vartriangle ABC$ 为任意的锐角三角形，当 $EC=1$ 时直接写出 $DF$ 长度的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1)① $DF=\\sqrt {3}EF$ ， $DF\\bot EF$ ；② $\\sqrt {7}$(2)不变，见解析(3) $\\sqrt {3}<DF<3$",
+    "values": [
+     "(1)① $DF=\\sqrt {3}EF$ ， $DF\\bot EF$ ；② $\\sqrt {7}$(2)不变，见解析(3) $\\sqrt {3}<DF<3$"
+    ],
+    "expected": "(1)① $DF=\\sqrt {3}EF$ ， $DF\\bot EF$ ；② $\\sqrt {7}$(2)不变，见解析(3) $\\sqrt {3}<DF<3$",
+    "reference": "(1)① $DF=\\sqrt {3}EF$ ， $DF\\bot EF$ ；② $\\sqrt {7}$(2)不变，见解析(3) $\\sqrt {3}<DF<3$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①解：如图1，取 $AB$ 的中点 $N$ ， $AC$ 的中点 $M$ ，连接 $DN、FN、EM、FM$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $FM/\\mskip-4mu/AB，FM=\\frac {1}{2}AB$ ， $FN/\\mskip-4mu/AC，FN=\\frac {1}{2}AC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴四边形 $AMFN$ 是平行四边形，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle NFM=\\angle BAC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle FMC=\\angle BAC，\\angle FNB=\\angle BAC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵等边 $\\mathrm{△}ABD$ ， $AE=CE$ ， $\\angle AEC=120{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $DN\\bot AB，EM\\bot AC$ ， $AN=BN=\\frac {1}{2}AB，AM=CM=\\frac {1}{2}AC$ ， $\\angle ADN=30{}^\\circ $ ， $\\angle AEM=60{}^\\circ $ ， $\\angle EAM=30{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $\\angle DNF=\\angle DNB+\\angle FNB=90{}^\\circ +\\angle BAC$ ， $\\angle FME=\\angle EMC+\\angle FMC=90{}^\\circ +\\angle BAC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle DNF=\\angle FME$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $\\frac {FM}{DN}=\\frac {AN}{DN}={\\tan}30{}^\\circ =\\frac {\\sqrt {3}}{3}$ ， $\\frac {EM}{FN}=\\frac {EM}{AM}={\\tan}30{}^\\circ =\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\frac {FM}{DN}=\\frac {EM}{FN}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\mathrm{△}EFM∽△FDN$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\frac {EF}{DF}=\\frac {FM}{DN}=\\frac {\\sqrt {3}}{3}$ ， $\\angle EFM=\\angle FDN$ ， $\\angle FEM=\\angle DFN$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $DF=\\sqrt {3}EF$ ，"
+    },
+    {
+     "step": 16,
+     "text": "设 $\\angle NFM=\\angle BAC=\\angle 1$ ， $\\angle EFM=\\angle FDN=\\angle 2$ ， $\\angle FEM=\\angle DFN=\\angle 3$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle DFE=\\angle DFN+\\angle NFM+\\angle EFM=\\angle 3+\\angle 1+\\angle 2$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $\\angle ADF+\\angle DFE+\\angle AEF+\\angle DAE=360{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\left ({\\angle 2+30{}^\\circ }\\right )+\\angle DFE+\\left ({\\angle 3+60{}^\\circ }\\right )+\\left ({30{}^\\circ +\\angle 1+60{}^\\circ }\\right )=360{}^\\circ $ ，整理得， $2\\angle DFE+180{}^\\circ =360{}^\\circ $ ，"
+    },
+    {
+     "step": 20,
+     "text": "解得， $\\angle DFE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $DF\\bot EF$"
+    },
+    {
+     "step": 22,
+     "text": "②解：如图2，作 $DG\\bot CB$ 的延长线于 $G$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵ $\\vartriangle ABC$ 为等边三角形，等边 $\\mathrm{△}ABD$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $DB=AB=BC=2$ ， $\\angle ABD=60{}^\\circ =\\angle ABC$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle DBG=180{}^\\circ -\\angle ABD-\\angle ABC=60{}^\\circ $ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $BG=DB\\cdot {\\cos}60{}^\\circ =1$ ， $DG=DB\\cdot \\sin 60{}^\\circ =\\sqrt {3}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $GF=2$ ，"
+    },
+    {
+     "step": 29,
+     "text": "由勾股定理得， $DF=\\sqrt {DG{^{2}}+GF{^{2}}}=\\sqrt {7}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $DF$ 的长度为 $\\sqrt {7}$ ；"
+    },
+    {
+     "step": 31,
+     "text": "（2）解：不变，证明如下；"
+    },
+    {
+     "step": 32,
+     "text": "如图3，取 $AB$ 的中点 $N$ ， $AC$ 的中点 $M$ ，连接 $DN、FN、EM、FM$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $FM/\\mskip-4mu/AB，FM=\\frac {1}{2}AB$ ， $FN/\\mskip-4mu/AC，FN=\\frac {1}{2}AC$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴四边形 $AMFN$ 是平行四边形，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle NFM=\\angle BAC$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle FMC=\\angle BAC，\\angle FNB=\\angle BAC$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∵等边 $\\mathrm{△}ABD$ ， $AE=CE$ ， $\\angle AEC=120{}^\\circ $ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $DN\\bot AB，EM\\bot AC$ ， $AN=BN=\\frac {1}{2}AB，AM=CM=\\frac {1}{2}AC$ ， $\\angle ADN=30{}^\\circ $ ， $\\angle AEM=60{}^\\circ $ ， $\\angle EAM=30{}^\\circ $ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵ $\\angle DNF=\\angle DNB+\\angle FNB=90{}^\\circ +\\angle BAC$ ， $\\angle FME=\\angle EMC+\\angle FMC=90{}^\\circ +\\angle BAC$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\angle DNF=\\angle FME$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∵ $\\frac {FM}{DN}=\\frac {AN}{DN}={\\tan}30{}^\\circ =\\frac {\\sqrt {3}}{3}$ ， $\\frac {EM}{FN}=\\frac {EM}{AM}={\\tan}30{}^\\circ =\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $\\frac {FM}{DN}=\\frac {EM}{FN}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\mathrm{△}EFM∽△FDN$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\frac {EF}{DF}=\\frac {FM}{DN}=\\frac {\\sqrt {3}}{3}$ ， $\\angle EFM=\\angle FDN$ ， $\\angle FEM=\\angle DFN$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $DF=\\sqrt {3}EF$ ，"
+    },
+    {
+     "step": 47,
+     "text": "设 $\\angle NFM=\\angle BAC=\\angle 1$ ， $\\angle EFM=\\angle FDN=\\angle 2$ ， $\\angle FEM=\\angle DFN=\\angle 3$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $\\angle DFE=\\angle DFN+\\angle NFM+\\angle EFM=\\angle 3+\\angle 1+\\angle 2$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∵ $\\angle ADF+\\angle DFE+\\angle AEF+\\angle DAE=360{}^\\circ $ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $\\left ({\\angle 2+30{}^\\circ }\\right )+\\angle DFE+\\left ({\\angle 3+60{}^\\circ }\\right )+\\left ({30{}^\\circ +\\angle 1+60{}^\\circ }\\right )=360{}^\\circ $ ，"
+    },
+    {
+     "step": 51,
+     "text": "整理得， $2\\angle DFE+180{}^\\circ =360{}^\\circ $ ，"
+    },
+    {
+     "step": 52,
+     "text": "解得， $\\angle DFE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $DF\\bot EF$ ，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $DF=\\sqrt {3}EF$ ， $DF\\bot EF$ ， $DF$ 与 $EF$ 的关系不变；"
+    },
+    {
+     "step": 55,
+     "text": "（3）解：由（1）①，（2）可知， $DF=\\sqrt {3}EF$ ，"
+    },
+    {
+     "step": 56,
+     "text": "∵ $EC=1$ ， $\\angle AEC=120{}^\\circ $ ，"
+    },
+    {
+     "step": 57,
+     "text": "∴ $AC=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 58,
+     "text": "当 $\\angle ACB=90{}^\\circ $ 时， $\\angle ECF=120{}^\\circ $ ，"
+    },
+    {
+     "step": 59,
+     "text": "如图4，作 $CH\\bot EF$ 于 $H$ ，"
+    },
+    {
+     "step": 61,
+     "text": "∵ $CF=EF=1$ ，"
+    },
+    {
+     "step": 62,
+     "text": "∴ $\\angle ECH=60{}^\\circ $ ， $EF=2EH=2EF\\cdot \\sin 60{}^\\circ =\\sqrt {3}$ ，此时 $DF=3$ ；"
+    },
+    {
+     "step": 63,
+     "text": "当 $\\angle BAC=90{}^\\circ $ 时，"
+    },
+    {
+     "step": 64,
+     "text": "∵ $\\frac {AC}{BC}=\\frac {\\sqrt {3}}{2}={\\cos}\\angle ACB$ ，"
+    },
+    {
+     "step": 65,
+     "text": "∴ $\\angle ACB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 66,
+     "text": "∴ $\\angle FCE=\\angle ACB+\\angle ACE=60{}^\\circ $ ，"
+    },
+    {
+     "step": 67,
+     "text": "∴ $△CEF$ 是等边三角形，"
+    },
+    {
+     "step": 68,
+     "text": "∴ $EF=1$ ，此时 $DF=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 69,
+     "text": "∵ $\\vartriangle ABC$ 是锐角三角形，"
+    },
+    {
+     "step": 70,
+     "text": "∴ $\\angle ACB<90{}^\\circ $ ， $\\angle BAC<90{}^\\circ $ ，"
+    },
+    {
+     "step": 71,
+     "text": "∴ $\\sqrt {3}<DF<3$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定与性质",
+    "knowledge_points": [
+     "平行四边形的判定与性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

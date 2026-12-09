@@ -1,0 +1,431 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d273612c3dd0462f89f9b43bb1f8cddf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示电路中，三个电阻器中有两个的阻值相等，电流表内阻不计，如果电流表A_{1}、A_{2}的示数分别为0.​​​​​​​‌2A和0.3A，则通过电源的电流可能是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.1 A"
+    },
+    {
+     "key": "B",
+     "text": "0.3A"
+    },
+    {
+     "key": "C",
+     "text": "0.4A"
+    },
+    {
+     "key": "D",
+     "text": "0.5A"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设R_{1}、R_{2}、R_{3}中的电流分别为I_{1}、I_{2}、I_{3}，电流表A_{1}、A_{2}、A_{3}的读数分别为I_{A1}、I_{A2}、I_{A3}。由于电流表的内阻不计，相当于导线，三个电阻并联，电流表A_{1}测量通过R_{2}、R_{3}的总电流，电流表A_{2}测量通过R_{1}、R_{2}的总电流，电流表A_{3}测量通过三个电阻的总电流，由并联电路的电流特点有"
+    },
+    {
+     "step": 2,
+     "text": "$I{{}_{{\\rm{A}}{\\rm{1}}}}=I{{}_{2}}+I{{}_{3}}\\cdot \\cdot \\cdot \\cdot \\cdot \\cdot ①$"
+    },
+    {
+     "step": 3,
+     "text": "$I{{}_{{\\rm{A}}{\\rm{2}}}}=I{{}_{1}}+I{{}_{2}}\\cdot \\cdot \\cdot \\cdot \\cdot \\cdot ②$"
+    },
+    {
+     "step": 4,
+     "text": "三个电阻器中有两个的阻值相等，若R_{1}=R_{2}，则I_{1}=I_{2}，由②得"
+    },
+    {
+     "step": 5,
+     "text": "$I{{}_{1}}=I{{}_{2}}=\\frac {1}{2}I{{}_{{\\rm{A}}{\\rm{2}}}}=\\frac {1}{2}\\times 0.3{\\rm{A}}=0.15{\\rm{A}}$"
+    },
+    {
+     "step": 6,
+     "text": "由①得"
+    },
+    {
+     "step": 7,
+     "text": "I_{3}=I_{A1}-I_{2}=0.2A-0.15A=0.05A"
+    },
+    {
+     "step": 8,
+     "text": "则通过电源的电流（即干路电流）"
+    },
+    {
+     "step": 9,
+     "text": "I=I_{1}+I_{2}+I_{3}=2×0.15A+0.05A=0.35A"
+    },
+    {
+     "step": 10,
+     "text": "若R_{1}=R_{3}，则I_{1}=I_{3}，由①②可得：I_{A1}应等于I_{A2}，与题不符，不可能；若R_{2}=R_{3}，则I_{2}=I_{3}，即"
+    },
+    {
+     "step": 11,
+     "text": "$I{{}_{2}}=I{{}_{3}}=\\frac {1}{2}I{{}_{{\\rm{A}}{\\rm{1}}}}=\\frac {1}{2}\\times 0.2{\\rm{A}}=0.1{\\rm{A}}$"
+    },
+    {
+     "step": 12,
+     "text": "由②得"
+    },
+    {
+     "step": 13,
+     "text": "I_{1}=I_{A2}-I_{2}=0.3A-0.1A=0.2A"
+    },
+    {
+     "step": 14,
+     "text": "则通过电源的电流（即干路电流）"
+    },
+    {
+     "step": 15,
+     "text": "I=I_{1}+I_{2}+I_{3}=0.2A+2×0.1A=0.4A"
+    },
+    {
+     "step": 16,
+     "text": "故ABD错误，C正确。"
+    },
+    {
+     "step": 17,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "并联电路的电流规律",
+    "knowledge_points": [
+     "并联电路的电流规律"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e56595936e4d466ca3778e8414484a8e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，电源电压为6V且保持不变，R_{2}=30Ω。​​​​​​​‌当只闭合开关S_{1}时，电流表A的示数是0.3A。求：(1)R_{1}电阻的大小。(2)S_{1}，S_{2}同时闭合时电流表变化的示数是多少A？(3)S_{1}，S_{2}同时闭合时，通电1min，R_{1}消耗的电能是多少？",
+   "options": [],
+   "answer": {
+    "value": "(1) 20Ω；(2) 0.2A；(3) 108J",
+    "values": [
+     "(1) 20Ω；(2) 0.2A；(3) 108J"
+    ],
+    "expected": "(1) 20Ω；(2) 0.2A；(3) 108J",
+    "reference": "(1) 20Ω；(2) 0.2A；(3) 108J"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)当只闭合开关S_{1}时，电路中只有R_{1}，R_{1}的阻值为"
+    },
+    {
+     "step": 2,
+     "text": "$R{{}_{1}}=\\frac {U}{I{{}_{1}}}=\\frac {{\\rm{6}}{\\rm{V}}}{0.3{\\rm{A}}}=20Ω$"
+    },
+    {
+     "step": 3,
+     "text": "(2)再开关S闭合时，两电阻并联，电流表测量干路中的电流，电流表的示数"
+    },
+    {
+     "step": 4,
+     "text": "$I=I{{}_{1}}+I{{}_{2}}=\\frac {U}{R{{}_{1}}}{\\rm{+}}\\frac {U}{R{{}_{2}}}{\\rm{=}}\\frac {{\\rm{6}}{\\rm{V}}}{20{\\rm{Ω}}}+\\frac {{\\rm{6}}{\\rm{V}}}{30{\\rm{Ω}}}=0.3{\\rm{A}}{\\rm{+}}{\\rm{0}}{\\rm{.}}{\\rm{2}}{\\rm{A}}{\\rm{=}}{\\rm{0}}{\\rm{.}}{\\rm{5}}{\\rm{A}}$"
+    },
+    {
+     "step": 5,
+     "text": "电流表的变化"
+    },
+    {
+     "step": 6,
+     "text": "$ΔI=0.5{\\rm{A}}{\\rm{-}}{\\rm{0}}{\\rm{.}}{\\rm{3}}{\\rm{A}}{\\rm{=}}{\\rm{0}}{\\rm{.}}{\\rm{2}}{\\rm{A}}$"
+    },
+    {
+     "step": 7,
+     "text": "(3)S_{1}，S_{2}同时闭合时，通过R_{1}的电流为0.3A，所以R_{1}消耗的电能为"
+    },
+    {
+     "step": 8,
+     "text": "W_{1}=UI_{1}t=6V×0.3A×60s=108J"
+    },
+    {
+     "step": 9,
+     "text": "答：(1)R_{1}电阻的大小是20Ω；"
+    },
+    {
+     "step": 10,
+     "text": "(2)S_{1}，S_{2}同时闭合时电流表变化的示数是0.2A；"
+    },
+    {
+     "step": 11,
+     "text": "(3)S_{1}，S_{2}同时闭合时，通电1min，R_{1}消耗的电能是108J。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "并联电路的电流规律",
+    "knowledge_points": [
+     "并联电路的电流规律",
+     "欧姆定律的应用",
+     "电功与电能的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e5361ad73fa546da89334027e110f571",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "灯泡 ${\\rm{L}}{{}_{1}}$ 和灯泡 ${\\rm{L}}{{}_{2}}$ 并联，电流表测量通过灯 ${\\rm{L}}{{}_{1}}$ 的电流（没超过 $0.6{\\rm{A}}$ ），开关控制整个电路。​​​​​​​‌（1）在如图2所示的方框中画出电路图，并在图1中连接实物图。；（2）开关闭合，若测得通过 ${\\rm{L}}{{}_{1}}$ 灯的电流如图3所示，则通过 ${\\rm{L}}{{}_{1}}$ 灯的电流是，若通过开关的电流是 $0.34{\\rm{A}}$ ，则通过 ${\\rm{L}}{{}_{2}}$ 灯的电流是。",
+   "options": [],
+   "answer": {
+    "value": "，；0.24A；0.1A",
+    "values": [
+     "，；0.24A；0.1A"
+    ],
+    "expected": "，；0.24A；0.1A",
+    "reference": "，；0.24A；0.1A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]根据题意可知，灯泡L_{1}和灯泡L_{2}并联，电流表测量通过灯L_{1}的电流，则电流表与灯L_{1}串联在支路中，开关控制整个电路，则开关在干路中，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "由题意可知电流表应选用小量程，根据电路图连接实物图，如图所示："
+    },
+    {
+     "step": 5,
+     "text": "$（2）$ 由图3可知，电流表的分度值为 $0.02{\\rm{A}}$ ，示数为 $0.24{\\rm{A}}$ ，即通过 ${\\rm{L}}{{}_{1}}$ 灯的电流"
+    },
+    {
+     "step": 6,
+     "text": "$I{{}_{1}}=0.24{\\rm{A}}$"
+    },
+    {
+     "step": 7,
+     "text": "若通过开关的电流是0.34A，即干路中的电流为0.34A，由并联电路的电流特点可知，通过 ${\\rm{L}}{{}_{2}}$ 灯的电流"
+    },
+    {
+     "step": 8,
+     "text": "$I{{}_{2}}=I-I{{}_{1}}=0.34{\\rm{A}}-0.24{\\rm{A}}=0.1{\\rm{A}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "并联电路的电流规律",
+    "knowledge_points": [
+     "并联电路的电流规律",
+     "电流表的读数",
+     "电流表的连接"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:284f8d551cc6463cb63423fd621b50c2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "（1）如图所示的电路中，闭合开关S_{1}、S_{2}时，通过定值电阻R_{1}和R_{2}的电流之比是2∶5，则R_{1}和R_{2}的电阻之比为；此时R_{1}和R_{2}两端电压之比为；（2）如图，电源电压为6V，当开关S闭合时，电流表A的示数是0.8A，开关S断开时，电流表A的示数改变了0.5A，则R_{1}的阻值为Ω；（3）如图甲所示，电源电压不变，R_{1}是定值电阻，R_{2}是滑动变阻器。​​​​​​​‌当开关S闭合后，将滑动变阻器R_{2}的滑片从最右端移至最左端时，R_{1}和R_{2}的U-I关系图像如图乙所示。则a：电源电压为V；b：滑动变阻器的最大阻值为Ω；c：滑动变阻器的最大电功率是。",
+   "options": [],
+   "answer": {
+    "value": "（1）5∶2；1∶1　（2）20　（3）6；20；0.9",
+    "expected": "（1）5∶2；1∶1　（2）20　（3）6；20；0.9"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）如图所示，开关闭合后，两电阻并联，根据并联电路电压的规律，电压之比为 $\\frac {U{{}_{1}}}{U{{}_{2}}}=\\frac {1}{1}$ ，根据欧姆定律可知R_{1}和R_{2}的电阻之比为 $\\frac {R{{}_{1}}}{R{{}_{2}}}=\\frac {I{{}_{2}}}{I{{}_{1}}}=\\frac {5}{2}$ 。"
+    },
+    {
+     "step": 2,
+     "text": "（2）如图所示，闭合开关时，两电阻并联，电流表测干路电流，开关S断开时，电路为R_{1}的简单电路，电流表A的示数改变了0.5A，故R_{1}的电流为 $I{{}_{1}}=I-I{{}_{2}}=0.8{\\rm{A}}-0.5{\\rm{A}}=0.3{\\rm{A}}$ ，则R_{1}的阻值为 $R{{}_{1}}=\\frac {U}{I{{}_{1}}}=\\frac {6{\\rm{V}}}{0.3{\\rm{A}}}=20Ω$ 。"
+    },
+    {
+     "step": 3,
+     "text": "（3）如图所示，V_{1}表测R_{1}两端电压，V_{2}表测R_{2}两端电压，根据电流与电压的关系可知，乙为R_{1}两端电流与电压的关系图像，甲为R_{2}两端电流与电压的关系图像，当滑动变阻器接入电阻为0时，R_{1}两端电压为电源电压为6V。电流为0.6A，R_{1}电阻为 $R{{}_{1}}=\\frac {U}{I{{}_{1}}}=\\frac {6{\\rm{V}}}{0.6{\\rm{A}}}=10Ω$ ，甲图中电流最小为0.2A时，滑动变阻器接入电阻最大，两端电压为4V，滑动变阻器的最大阻值为 $R{{}_{2}}=\\frac {U{{}_{2}}}{I{{}_{2}}}=\\frac {4{\\rm{V}}}{0.2{\\rm{A}}}=20Ω$ ，滑动变阻器的电功率 $P{{}_{2}}=I{^{2}}R{{}_{2}}=\\left ({\\frac {U}{R{{}_{1}}+R{{}_{2}}}}\\right ){^{{^{2}}}}R{{}_{2}}=\\frac {U{^{2}}}{\\frac {{\\left({R{{}_{1}}+R{{}_{2}}}\\right)^{2}}}{R{{}_{2}}}}=\\frac {U{^{2}}}{\\frac {{\\left({R{{}_{1}}-R{{}_{2}}}\\right)^{2}}}{R{{}_{2}}}+4R{{}_{1}}}$ ，所以，当R_{2}＝R_{1}＝10Ω时，滑动变阻器的电功率最大，最大为 $P{{}_{滑{\\rm{m}}{\\rm{a}}{\\rm{x}}}}=\\frac {U{^{2}}}{4R{{}_{1}}}{\\rm{=}}\\frac {{\\left({6{\\rm{V}}}\\right)^{2}}}{4\\times 10{\\rm{Ω}}}{\\rm{=}}{{0}}{{.}}{{9}}{\\rm{W}}$ 。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "并联电路的电流规律",
+    "knowledge_points": [
+     "并联电路的电流规律",
+     "欧姆定律的应用",
+     "电路的动态分析",
+     "电功率的计算及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a4ba8c8763f4412a8271f08af3e57302",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "图甲是灯L和电阻R的I—U图像，将它们并联接在如图乙所示电路中，若电源电压恒为2V，闭合开关，则电流表的示数为A，灯L的实际功率为W。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "0.35；0.5",
+    "expected": "0.35；0.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由图乙可知，灯泡L与定值电阻R并联，电流表测干路电流；由图像可知电压为2V时，通过电阻的电流为I_{R}=0.1A，通过灯泡的电流I_{L}=0.25A，干路电流等于支路电流之和，电流表的示数I=I_{L}+I_{R}=0.25A+0.1A=0.35A，灯L的实际功率为P_{L}=U_{L}I_{L}=2V×0.25A=0.5W。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "并联电路的电流规律",
+    "knowledge_points": [
+     "并联电路的电流规律",
+     "电功率的计算及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a3c9f2525d9545bc934f0fa38d5f6f89",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小明家新买一个电热饮水机，电路图如图甲所示，R_{1}和R_{2}均为电热丝，S_{2}是自动控制开关，可实现“低档”、“高档”之间的转换，饮水机工作时功率随时间的关系图像如图乙所示。​​​​​​​‌求：（1）饮水机工作时，通过电阻R_{1}的电流；（2）电阻R_{2}的阻值；（3）30min内电路消耗的总电能。",
+   "options": [],
+   "answer": {
+    "value": "(1) ${\\rm{1}}{\\rm{A}}$ ；(2) ${\\rm{1}}{\\rm{1}}{\\rm{0}}{\\rm{Ω}}$ ；(3) ${\\rm{6}}{\\rm{.}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}$ 。",
+    "values": [
+     "(1) ${\\rm{1}}{\\rm{A}}$ ；(2) ${\\rm{1}}{\\rm{1}}{\\rm{0}}{\\rm{Ω}}$ ；(3) ${\\rm{6}}{\\rm{.}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}$ 。"
+    ],
+    "expected": "(1) ${\\rm{1}}{\\rm{A}}$ ；(2) ${\\rm{1}}{\\rm{1}}{\\rm{0}}{\\rm{Ω}}$ ；(3) ${\\rm{6}}{\\rm{.}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}$ 。",
+    "reference": "(1) ${\\rm{1}}{\\rm{A}}$ ；(2) ${\\rm{1}}{\\rm{1}}{\\rm{0}}{\\rm{Ω}}$ ；(3) ${\\rm{6}}{\\rm{.}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}$ 。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)从图甲可以看到，当开关S_{1}、S_{2}闭合时，两电阻并联，根据 $P=\\frac {U{^{2}}}{R}$ 可知，这时电路的电功率较大，这是“高档”；当开关S_{1}闭合、开关S_{2}断开时，只有R_{1}接入电路中，根据 $P=\\frac {U{^{2}}}{R}$ 可知，这时电路的电功率较小，这是“低档”；从图乙可以看到，低档功率是220W，根据 $P=UI$ 可知，通过电阻R_{1}的电流是"
+    },
+    {
+     "step": 2,
+     "text": "$I{{}_{{\\rm{1}}}}=\\frac {P{{}_{低}}}{U}=\\frac {{\\rm{2}}{\\rm{2}}{\\rm{0}}{\\rm{W}}}{{\\rm{2}}{\\rm{2}}{\\rm{0}}{\\rm{V}}}={\\rm{1}}{\\rm{A}}$ ；"
+    },
+    {
+     "step": 3,
+     "text": "(2)当电路处于“高档”时，电路的电功率是660W，根据 $P=UI$ 可知，干路中的电流是"
+    },
+    {
+     "step": 4,
+     "text": "$I{{}_{总}}=\\frac {P{{}_{高}}}{U}=\\frac {{\\rm{6}}{\\rm{6}}{\\rm{0}}{\\rm{W}}}{{\\rm{2}}{\\rm{2}}{\\rm{0}}{\\rm{V}}}={\\rm{3}}{\\rm{A}}$"
+    },
+    {
+     "step": 5,
+     "text": "由上述可知，这情况下，电阻R_{1}的阻值大小不变，两端的电压也不变，则流过电阻R_{1}的电流还是1A，根据并联电路的电流规律可知，流过电阻R_{2}的电流是"
+    },
+    {
+     "step": 6,
+     "text": "$I{{}_{{\\rm{2}}}}=I{{}_{总}}-I{{}_{{\\rm{1}}}}={\\rm{3}}{\\rm{A}}-{\\rm{1}}{\\rm{A}}={\\rm{2}}{\\rm{A}}$"
+    },
+    {
+     "step": 7,
+     "text": "根据 $R=\\frac {U}{I}$ 可知，电阻R_{2}的阻值是"
+    },
+    {
+     "step": 8,
+     "text": "$R{{}_{{\\rm{2}}}}=\\frac {U}{I{{}_{{\\rm{2}}}}}=\\frac {{\\rm{2}}{\\rm{2}}{\\rm{0}}{\\rm{V}}}{{\\rm{2}}{\\rm{A}}}={\\rm{1}}{\\rm{1}}{\\rm{0}}{\\rm{Ω}}$ ；"
+    },
+    {
+     "step": 9,
+     "text": "(3)从图乙可以看到，30min内电路消耗的总电能是"
+    },
+    {
+     "step": 10,
+     "text": "$W=P{{}_{高}}t{{}_{{\\rm{1}}}}+P{{}_{低}}t{{}_{{\\rm{2}}}}={\\rm{6}}{\\rm{6}}{\\rm{0}}{\\rm{W}}\\times {\\rm{1}}{\\rm{0}}\\times {\\rm{6}}{\\rm{0}}{\\rm{s}}+{\\rm{2}}{\\rm{2}}{\\rm{0}}{\\rm{W}}\\times {\\rm{2}}{\\rm{0}}\\times {\\rm{6}}{\\rm{0}}{\\rm{s}}={\\rm{6}}{\\rm{.}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}$ 。"
+    },
+    {
+     "step": 11,
+     "text": "答：(1)饮水机工作时，通过电阻R_{1}的电流是 ${\\rm{1}}{\\rm{A}}$ ；(2)电阻R_{2}的阻值是 ${\\rm{1}}{\\rm{1}}{\\rm{0}}{\\rm{Ω}}$ ；(3)30min内电路消耗的总电能是 ${\\rm{6}}{\\rm{.}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}$ 。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "并联电路的电流规律",
+    "knowledge_points": [
+     "并联电路的电流规律",
+     "欧姆定律的应用",
+     "电功与电能的计算",
+     "电功率的计算及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

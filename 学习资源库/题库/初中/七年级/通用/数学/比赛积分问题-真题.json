@@ -1,0 +1,101 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:67f70df0df644c039b4acefbf3ee3873",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "用一元一次方程解决实际问题，习近平总书记说“绿水青山就是金山银山”，为了增强中学生环保意识，某学校组织全体中学生进行环保知识竞赛，共设20道选择题，各题分值相同，每题必答，如表记录了5个参赛者的得分情况．参赛者答对题数答错题数得分A200100B19194C18288D14664E101040(1)填空：每答对一道题得分，每答错一道题扣分．(2)参赛者 ${\\rm{F}}$ 得76分，他答对了几道题？(3)参赛者 ${\\rm{G}}$ 说他得83分，你认为可能吗？请通过计算说明．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $5$ ， $1$(2)参赛者 ${\\rm{F}}$ 答对了16道题；(3)参赛者 ${\\rm{G}}$ 说他得83分，是不可能的",
+    "values": [
+     "(1) $5$ ， $1$(2)参赛者 ${\\rm{F}}$ 答对了16道题；(3)参赛者 ${\\rm{G}}$ 说他得83分，是不可能的"
+    ],
+    "expected": "(1) $5$ ， $1$(2)参赛者 ${\\rm{F}}$ 答对了16道题；(3)参赛者 ${\\rm{G}}$ 说他得83分，是不可能的",
+    "reference": "(1) $5$ ， $1$(2)参赛者 ${\\rm{F}}$ 答对了16道题；(3)参赛者 ${\\rm{G}}$ 说他得83分，是不可能的"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得："
+    },
+    {
+     "step": 2,
+     "text": "答对一题的得分是： $100\\div 20=5$ （分），"
+    },
+    {
+     "step": 3,
+     "text": "答错一题的得分是： $94-19\\times 5=-1$ （分），"
+    },
+    {
+     "step": 4,
+     "text": "故此题答案为： $5$ ， $1$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：设参赛者 ${\\rm{F}}$ 答对了 $x$ 道题，答错了 $\\left ({20-x}\\right )$ 道题，由题意得："
+    },
+    {
+     "step": 6,
+     "text": "$5x-\\left ({20-x}\\right )=76$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $x=16$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴参赛者 ${\\rm{F}}$ 答对了16道题；"
+    },
+    {
+     "step": 9,
+     "text": "（3）解：不可能，理由如下："
+    },
+    {
+     "step": 10,
+     "text": "假设参赛者 ${\\rm{G}}$ 得83分，"
+    },
+    {
+     "step": 11,
+     "text": "设答对了 $y$ 道题，答错了 $\\left ({20-y}\\right )$ 道题，由题意得："
+    },
+    {
+     "step": 12,
+     "text": "$5y-\\left ({20-y}\\right )=83$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$y=\\frac {103}{6}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $y$ 为整数，而 $\\frac {103}{6}$ 不是整数，"
+    },
+    {
+     "step": 15,
+     "text": "∴参赛者 ${\\rm{G}}$ 说他的得分为83分，是不可能的．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "比赛积分问题",
+    "knowledge_points": [
+     "比赛积分问题",
+     "解一元一次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

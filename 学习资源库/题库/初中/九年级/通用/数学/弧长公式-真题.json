@@ -1,0 +1,867 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:551dbe11b0b748cf8bf2afcc4e82c418",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，正六边形ABCDEF的周长为6，以顶点A为圆心，AB长为半径画圆，则 $\\overset ⌢{{BF}}$ 的长为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {π}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {2}{3}π$"
+    },
+    {
+     "key": "C",
+     "text": "$π$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {3}{2}π$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：正六边形的内角和为（6-2）×180º=720º，"
+    },
+    {
+     "step": 2,
+     "text": "$\\angle A=\\frac {720{}^\\circ }{6}=120{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵正六边形ABCDEF的周长为6，"
+    },
+    {
+     "step": 4,
+     "text": "∴AB=1，"
+    },
+    {
+     "step": 5,
+     "text": "$\\overset ⌢{{BF}}=\\frac {120π\\times 1}{180}=\\frac {2π}{3}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故选：B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式",
+     "正多边形和圆"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1dbdb69b65ad4b78905dd7e3228354bf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $AC=BC$ ，以 $AB$ 为直径作 $\\odot O$ ，与 $AC$ 相交于点 $D$ ．连接 $OC$ ，与 $\\odot O$ 相交于点 $E$ ．（1）如图1，连接 $DE$ ，求 $∠ADE$ 的度数；​​​​​​​‌（2）如图2，若点 $D$ 为 $AC$ 的中点，且 $AC=6$ ，求 $\\overset{\\frown}{{DE}}$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1） $135{}\\degree $ ；（2） $\\frac {1}{2}{\\rm{π}}$",
+    "values": [
+     "（1） $135{}\\degree $ ；（2） $\\frac {1}{2}{\\rm{π}}$"
+    ],
+    "expected": "（1） $135{}\\degree $ ；（2） $\\frac {1}{2}{\\rm{π}}$",
+    "reference": "（1） $135{}\\degree $ ；（2） $\\frac {1}{2}{\\rm{π}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：连接 $OD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $CA=CB,OA=OB$ ，∴ $\\angle AOC=\\angle BOC=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $OA=OD=OE$ ，∴ $\\angle OAD=\\angle ODA,\\angle ODE=\\angle OED$ ，"
+    },
+    {
+     "step": 5,
+     "text": "设 $\\angle OAD=\\angle ODA=x,\\angle ODE=\\angle OED=y$ ，"
+    },
+    {
+     "step": 6,
+     "text": "在四边形 $OADE$ 中，∵ $\\angle OAD+\\angle ADE+\\angle OED+\\angle AOC=360{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $x+x+y+y+90{}\\degree =360{}\\degree $ ，∴ $\\angle ADE=\\angle ADO+\\angle ODE=x+y=135{}\\degree $ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：连接 $OD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\mathrm{∠}AOC{\\rm{=}}{{9}}{{0}}{}\\degree $ ， $D$ 为 $AC$ 中点，∴ $OD=AD=\\frac {1}{2}AC=\\frac {1}{2}\\times 6=3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $OD=OA=AD=3$ ，∴ $△ADO$ 为等边三角形，∴ $\\angle AOD=60{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle DOE=90{}\\degree -60{}\\degree =30{}\\degree $ ，∴ $\\overset{\\frown}{{DE}}$ 的长为 $\\frac {30{\\rm{π}}\\times 3}{180}=\\frac {1}{2}{\\rm{π}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式",
+     "直角三角形斜边上的中线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3af27d966e3a476ab4cbd6316290e8f7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图是圆弧形状的铁轨示意图，半径OA的长度为200米，圆心角 $\\angle AOB=90{}\\degree $ ，则这段铁轨的长度米，（铁轨的宽度忽略不计，结果保留π）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$100π$",
+    "expected": "$100π$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意可知，铁轨的长度为劣弧AB的长度 $=\\frac {nπr}{180{^{\\circ }}}=\\frac {90{^{\\circ }}}{180{^{\\circ }}}\\times π\\times 200=100π$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f9f0eabc503c4238b10eceb3ef4ecc4a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如果一个扇形的圆心角为 $90{}^\\circ $ ，弧长为 $π$ ，那么该扇形的半径为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设扇形的半径为 $r$ ，根据弧长公式得到 $\\frac {90\\cdot π\\cdot r}{180}=π$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $r=2$ ．"
+    },
+    {
+     "step": 3,
+     "text": "故答案为： $2$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2b5d051bd4604e23ba2f75242a56bd0d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $\\odot O$ 的直径 $AB=12$ ，弦 $CD$ 垂直平分半径 $OA$ ，动点 $M$ 从点 $C$ 出发在优弧 $CBD$ 上运动到点 $D$ 停止，在点 $M$ 整个运动过程中，线段 $AM$ 的中点 $P$ 的运动路径长为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3π$"
+    },
+    {
+     "key": "B",
+     "text": "$4π$"
+    },
+    {
+     "key": "C",
+     "text": "$5π$"
+    },
+    {
+     "key": "D",
+     "text": "$6π$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，连接OC，设CD交AB于点E．"
+    },
+    {
+     "step": 3,
+     "text": "∵CD垂直平分线段OA，"
+    },
+    {
+     "step": 4,
+     "text": "∴CA=CO，"
+    },
+    {
+     "step": 5,
+     "text": "∵OC=OA，"
+    },
+    {
+     "step": 6,
+     "text": "∴AC=OC=OA，"
+    },
+    {
+     "step": 7,
+     "text": "∴△AOC是等边三角形，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠CAE=60°，"
+    },
+    {
+     "step": 9,
+     "text": "当点M与C重合时，连接PE，OP，"
+    },
+    {
+     "step": 10,
+     "text": "∵PA=PM，"
+    },
+    {
+     "step": 11,
+     "text": "∴OP⊥AM，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠APO=90°，"
+    },
+    {
+     "step": 13,
+     "text": "∵AE=EO，"
+    },
+    {
+     "step": 14,
+     "text": "∴EP= $\\frac {1}{2}$OA=3，"
+    },
+    {
+     "step": 15,
+     "text": "∵PE=AE=3，∠PAE=60°，"
+    },
+    {
+     "step": 16,
+     "text": "∴△PAE是等边三角形，"
+    },
+    {
+     "step": 17,
+     "text": "∴∠AEP=60°；"
+    },
+    {
+     "step": 18,
+     "text": "在点M整个运动过程中，如下图，"
+    },
+    {
+     "step": 20,
+     "text": "∵点P是AM的中点，点E是AO的中点，"
+    },
+    {
+     "step": 21,
+     "text": "∴ ${\\rm PE=\\frac {1}{2}OM=\\frac {1}{2}OA=AE=EO}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴线段AM的中点P的运动轨迹是图中 ${\\rm \\overset ⌢{{IOJ}}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ ${\\rm \\angle IEJ=2\\times 60{}^\\circ =120{}^\\circ}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ ${\\rm \\overset ⌢{{IOJ}}}$ 的圆心角 $=360{}^\\circ -120{}^\\circ =240{}^\\circ $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴运动路径的长= $\\frac {240π\\cdot 3}{180}=4π$ ．"
+    },
+    {
+     "step": 26,
+     "text": "故选：B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式",
+     "等边三角形的判定与性质",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4c76243b9dc845ac94d18f14358e3932",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图所示的曲边三角形可按下述方法作出：作等边三角形 $ABC$ ；​​​​​​​‌分别以点 $A$ ， $B$ ， $C$ 为圆心，以 $AB$ 的长为半径作 $\\widehat {BC}$ ， $\\widehat {AC}$ ， $\\widehat {AB}$ ．三段弧所围成的图形就是一个曲边三角形，如果一个曲边三角形的周长为 $2π$ ，那么这个曲边三角形的面积是．",
+   "options": [],
+   "answer": {
+    "value": "$2π-2\\sqrt {3}$",
+    "expected": "$2π-2\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵曲边三角形的周长为 $2π$"
+    },
+    {
+     "step": 2,
+     "text": "∴一条曲边的长为： $\\frac {2}{3}$ π"
+    },
+    {
+     "step": 3,
+     "text": "∵△ABC是等边三角形，∴∠A=∠B=∠C=60°，即一段弧对应的圆心角为60°"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\frac {60{}^\\circ }{360{}^\\circ }�2πr=\\frac {2}{3}$ π"
+    },
+    {
+     "step": 5,
+     "text": "解得：r=2，即AB=BC=AC=2"
+    },
+    {
+     "step": 6,
+     "text": "如下图，阴影部分是以A为圆心的扇形"
+    },
+    {
+     "step": 8,
+     "text": "面积为： $\\frac {60{}^\\circ }{360{}^\\circ }�π�2{^{2}}=\\frac {2}{3}$ π"
+    },
+    {
+     "step": 9,
+     "text": "同样以点B、C为圆心的扇形面积也为： $\\frac {2}{3}$ π"
+    },
+    {
+     "step": 10,
+     "text": "则这三个扇形面积和为：2π"
+    },
+    {
+     "step": 11,
+     "text": "发现，三个扇形面积相加，中间的△ABC的面积计算了3次，我们还需要减去2次"
+    },
+    {
+     "step": 12,
+     "text": "如下图，过点A作BC的垂线，交BC于点D"
+    },
+    {
+     "step": 14,
+     "text": "∵等边△ABC的边长为2"
+    },
+    {
+     "step": 15,
+     "text": "∴CD=1，AD= $\\sqrt {3}$"
+    },
+    {
+     "step": 16,
+     "text": "∴△ABC的面积= $\\frac {1}{2}�2�\\sqrt {3}$ = $\\sqrt {3}$"
+    },
+    {
+     "step": 17,
+     "text": "∴曲边三角形的面积=2π-2 $\\sqrt {3}$"
+    },
+    {
+     "step": 18,
+     "text": "故答案为： $2π-2\\sqrt {3}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式",
+     "扇形面积的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1a8f721624314e99b2baa56024a16910",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，OA，OD是⊙O半径．过A作⊙O的切线，交∠AOD的平分线于点C，连接CD，延长AO交⊙O于点E，交CD的延长线于点B．(1)求证：直线CD是⊙O的切线；​​​​​​​‌(2)如果D点是BC的中点，⊙O的半径为 3cm，求 $\\overset ⌢{{DE}}$ 的长度．(结果保留π)",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2） $\\overset ⌢{{DE}}$ 的长度为π.",
+    "values": [
+     "（1）证明见解析；（2） $\\overset ⌢{{DE}}$ 的长度为π."
+    ],
+    "expected": "（1）证明见解析；（2） $\\overset ⌢{{DE}}$ 的长度为π.",
+    "reference": "（1）证明见解析；（2） $\\overset ⌢{{DE}}$ 的长度为π."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵AC是⊙O切线，"
+    },
+    {
+     "step": 2,
+     "text": "∴OA⊥AC，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠OAC=90°，"
+    },
+    {
+     "step": 4,
+     "text": "∵CO平分∠AOD，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠AOC=∠COD，"
+    },
+    {
+     "step": 6,
+     "text": "在△AOC和△DOC中，"
+    },
+    {
+     "step": 7,
+     "text": "∴△AOC≌△DOC，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠ODC=∠OAC=90°，"
+    },
+    {
+     "step": 9,
+     "text": "∴OD⊥CD，"
+    },
+    {
+     "step": 10,
+     "text": "∴直线CD是⊙O的切线．"
+    },
+    {
+     "step": 11,
+     "text": "（2）∵OD⊥BC，DC=DB，"
+    },
+    {
+     "step": 12,
+     "text": "∴OC=OB，"
+    },
+    {
+     "step": 13,
+     "text": "∴∠OCD=∠B=∠ACO，"
+    },
+    {
+     "step": 14,
+     "text": "∵∠B+∠ACB=90°，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠B=30°，∠DOE=60°，"
+    },
+    {
+     "step": 16,
+     "text": "∴ ${\\rm \\widehat {DE}}$ 的长度=π．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式",
+     "直线和圆的位置关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:55163265bcd04f3789144c61fe3bd9fa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图1，在Rt△ABC中，∠C＝90°，∠A＝30°，BC＝1，点D，E分别为AC，BC的中点 ${\\rm ．△\\mathit{CDE}}$ 绕点C顺时针旋转，设旋转角为 ${\\rm \\mathit{α}（0°\\leqslant \\mathit{α}\\leqslant 360°）}$ ，记直线AD与直线BE的交点为点P．(1)如图1，当 ${\\rm \\mathit{α}＝0°}$ 时，AD与BE的数量关系为，AD与BE的位置关系为；​​​​​​​‌(2)当0°＜α⩽360°时，上述结论是否成立？若成立，请仅就图2的情形进行证明；若不成立，请说明理由；(3)△CDE绕点C顺时针旋转一周，请直接写出运动过程中P点运动轨迹的长度和P点到直线BC距离的最大值．",
+   "options": [],
+   "answer": {
+    "value": "(1) ${\\rm \\mathit{AD}＝}\\sqrt {3}{\\rm \\mathit{BE}，\\mathit{AD}⊥\\mathit{BE}}$(2)结论仍然成立，证明见解析(3)P点运动轨迹的长度是 $\\frac {4}{3}{\\rm \\mathit{π}}$ ；P点到直线BC距离的最大值是 $\\frac {\\sqrt {3}}{2}$",
+    "values": [
+     "(1) ${\\rm \\mathit{AD}＝}\\sqrt {3}{\\rm \\mathit{BE}，\\mathit{AD}⊥\\mathit{BE}}$(2)结论仍然成立，证明见解析(3)P点运动轨迹的长度是 $\\frac {4}{3}{\\rm \\mathit{π}}$ ；P点到直线BC距离的最大值是 $\\frac {\\sqrt {3}}{2}$"
+    ],
+    "expected": "(1) ${\\rm \\mathit{AD}＝}\\sqrt {3}{\\rm \\mathit{BE}，\\mathit{AD}⊥\\mathit{BE}}$(2)结论仍然成立，证明见解析(3)P点运动轨迹的长度是 $\\frac {4}{3}{\\rm \\mathit{π}}$ ；P点到直线BC距离的最大值是 $\\frac {\\sqrt {3}}{2}$",
+    "reference": "(1) ${\\rm \\mathit{AD}＝}\\sqrt {3}{\\rm \\mathit{BE}，\\mathit{AD}⊥\\mathit{BE}}$(2)结论仍然成立，证明见解析(3)P点运动轨迹的长度是 $\\frac {4}{3}{\\rm \\mathit{π}}$ ；P点到直线BC距离的最大值是 $\\frac {\\sqrt {3}}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：在Rt△ABC中，∠C=90°，∠A=30°，BC=1，"
+    },
+    {
+     "step": 2,
+     "text": "∴ ${\\rm \\mathit{AC}=}\\sqrt {3}{\\rm \\mathit{BC}=}$  $\\sqrt {3}{\\rm ，\\mathit{AB}=2\\mathit{BC}=2，\\mathit{AD}⊥\\mathit{BE}}$"
+    },
+    {
+     "step": 3,
+     "text": "∵点D，E分别为AC，BC的中点"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\rm \\mathit{AD}=\\mathit{CD}=}\\frac {1}{2}{\\rm \\mathit{AC}=}$  $\\frac {\\sqrt {3}}{2}{\\rm ，\\mathit{BE}=\\mathit{EC}=}$  $\\frac {1}{2}{\\rm \\mathit{BC}=}$  $\\frac {1}{2}$"
+    },
+    {
+     "step": 5,
+     "text": "∴AD＝ $\\sqrt {3}{\\rm \\mathit{BE}}$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：结论仍然成立，理由如下："
+    },
+    {
+     "step": 7,
+     "text": "∵ ${\\rm \\mathit{AC}＝}\\sqrt {3}{\\rm ，\\mathit{BC}＝1，\\mathit{CD}＝}$  $\\frac {\\sqrt {3}}{2}{\\rm ，\\mathit{EC}＝}$  $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\frac {BC}{AC}=\\frac {\\sqrt {3}}{3}$ ， $\\frac {EC}{CD}{\\rm ＝}$  $\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {BC}{AC}=\\frac {EC}{DC}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ ${\\rm △\\mathit{CDE}}$ 绕点C顺时针旋转，"
+    },
+    {
+     "step": 11,
+     "text": "∴ ${\\rm ∠\\mathit{BCE}＝∠\\mathit{ACD}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ ${\\rm △\\mathit{BCE}∽△\\mathit{ACD}}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\frac {AD}{BE}=\\frac {AC}{BC}{\\rm ＝}$  $\\sqrt {3}{\\rm ，∠\\mathit{CBO}＝∠\\mathit{CAD}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ ${\\rm \\mathit{AD}＝}\\sqrt {3}{\\rm \\mathit{BE}}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ ${\\rm ∠\\mathit{CBO}+∠\\mathit{BOC}＝90°}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ ${\\rm ∠\\mathit{CAD}+∠\\mathit{AOP}＝90°}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ ${\\rm ∠\\mathit{APO}＝90°}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴BE⊥AD．"
+    },
+    {
+     "step": 19,
+     "text": "（3）解：∵ ${\\rm ∠\\mathit{APB}＝90°}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴点P在以AB为直径的圆上，"
+    },
+    {
+     "step": 21,
+     "text": "如图3，取AB的中点G，作⊙G，以点C为圆心，CE为半径作⊙C，当BE是⊙C切线时，点P到BC的距离最大，过点P作PH⊥BC，交BC的延长线于H，连接GP，"
+    },
+    {
+     "step": 23,
+     "text": "∵BE是⊙C切线，"
+    },
+    {
+     "step": 24,
+     "text": "∴CE⊥BE，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $\\frac {EC}{BC}{\\rm ＝}$  $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ ${\\rm ∠\\mathit{EBC}＝30°}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ ${\\rm ∠\\mathit{GBP}＝30°}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵GB＝GP，"
+    },
+    {
+     "step": 29,
+     "text": "∴ ${\\rm ∠\\mathit{GBP}＝∠\\mathit{GPB}＝30°}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ ${\\rm ∠\\mathit{BGP}＝120°}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵点P的运动轨迹为点C→点P→点C→点B→点C，"
+    },
+    {
+     "step": 32,
+     "text": "∴P点运动轨迹的长度 ${\\rm ＝}\\frac {120\\degree \\times π\\times 1}{180\\degree }{\\rm ×2＝}$  $\\frac {4}{3}{\\rm \\mathit{π}}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ ${\\rm ∠\\mathit{ABP}＝30°，\\mathit{BP}⊥\\mathit{AP}}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ ${\\rm \\mathit{AP}＝}\\frac {1}{2}{\\rm \\mathit{AB}＝1，\\mathit{BP}＝}$  $\\sqrt {3}{\\rm \\mathit{AP}＝}$  $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵ ${\\rm ∠\\mathit{CBP}＝30°，\\mathit{PH}⊥\\mathit{BH}}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ ${\\rm \\mathit{PH}＝}\\frac {1}{2}{\\rm \\mathit{BP}＝}$  $\\frac {\\sqrt {3}}{2}$ ．"
+    },
+    {
+     "step": 37,
+     "text": "∴P点到直线BC距离的最大值 $\\frac {\\sqrt {3}}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式",
+     "旋转的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:db41933d314848ebac3cbef1d928adb7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，方格纸中每个小正方形的边长都是单位 ${\\rm 1，}\\vartriangle ABC$ 的三个顶点都在格点上，结合所给的平面直角坐标系解答下列问题：(1)作出 $\\vartriangle ABC$ 关于x轴对称的 $\\mathrm{△}A{{}_{1}}B{{}_{1}}C{{}_{1}}$ ；​​​​​​​‌(2)将 $\\mathrm{△}A{{}_{1}}B{{}_{1}}C{{}_{1}}$ 绕O点逆时针旋转 $90{}\\degree $ ，画出旋转后的 $\\mathrm{△}A{{}_{2}}B{{}_{2}}C{{}_{2}}$ ．(3)在（2）的条件下，求点 $A{{}_{1}}$ 旋转到 $A{{}_{2}}$ 所经过的路径长？",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)见解析(3) $\\frac {5π}{2}$",
+    "values": [
+     "(1)见解析(2)见解析(3) $\\frac {5π}{2}$"
+    ],
+    "expected": "(1)见解析(2)见解析(3) $\\frac {5π}{2}$",
+    "reference": "(1)见解析(2)见解析(3) $\\frac {5π}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）如图， $\\mathrm{△}A{{}_{1}}B{{}_{1}}C{{}_{1}}$ 即为所求，"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：如上图， $\\mathrm{△}A{{}_{2}}B{{}_{2}}C{{}_{2}}$ 即为所求"
+    },
+    {
+     "step": 4,
+     "text": "（3）解：由网格可得： $OA{{}_{1}}=\\sqrt {3{^{2}}+4{^{2}}}=5$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵将 $\\mathrm{△}A{{}_{1}}B{{}_{1}}C{{}_{1}}$ 绕O点逆时针旋转 $90{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴点 $A{{}_{1}}$ 旋转到 $A{{}_{2}}$ 所经过的路径长为 $\\frac {90\\times π\\times 5}{180}=\\frac {5π}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式",
+     "画轴对称图形",
+     "画旋转图形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ae0ba4aa3ee84f05ac716d13be1eb011",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，△ABC的顶点为A（﹣3，﹣2），B（﹣5，3），C（0，4）．（1）以C为旋转中心，将△ABC绕C逆时针旋转90°，画出旋转后的对应的△A_{1}B_{1}C_{1}，写出点A_{1}的坐标；​​​​​​​‌（2）求出（1）中点B旋转到点B_{1}所经过的路径长（结果保留根号和π）．",
+   "options": [],
+   "answer": {
+    "value": "（1）如图，点A_{1}的坐标（6，1）；（2） $\\frac {\\sqrt {26}}{2}π$",
+    "values": [
+     "（1）如图，点A_{1}的坐标（6，1）；（2） $\\frac {\\sqrt {26}}{2}π$"
+    ],
+    "expected": "（1）如图，点A_{1}的坐标（6，1）；（2） $\\frac {\\sqrt {26}}{2}π$",
+    "reference": "（1）如图，点A_{1}的坐标（6，1）；（2） $\\frac {\\sqrt {26}}{2}π$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图："
+    },
+    {
+     "step": 3,
+     "text": "∴点A_{1}的坐标（6，1）"
+    },
+    {
+     "step": 4,
+     "text": "（2）点B旋转到点B_{1}所经过的路径长= $\\frac {π\\times BC\\times 90{}^\\circ }{180{}^\\circ }$ = $\\frac {\\sqrt {26}π}{2}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "弧长公式",
+    "knowledge_points": [
+     "弧长公式",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

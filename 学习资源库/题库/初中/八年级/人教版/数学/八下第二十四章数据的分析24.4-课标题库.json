@@ -1,0 +1,217 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cnmath:cnm_217_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "分组数据如何估计平均数？",
+   "options": [
+    {
+     "key": "A",
+     "text": "各组组中值相加后除以组数"
+    },
+    {
+     "key": "B",
+     "text": "各组频数相加后除以组数"
+    },
+    {
+     "key": "C",
+     "text": "每组上限值乘该组频数，求和后除以总频数"
+    },
+    {
+     "key": "D",
+     "text": "每组组中值乘该组频数，求和后除以总频数"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分组后用组中值代表该组数据，再按频数加权：Σ(组中值×频数)÷总频数。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十四章 数据的分析 24.4",
+    "unit": "统计与概率",
+    "knowledge_points": [
+     "数据的分组与由分组数据估计平均数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_217_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "某组数据的分组区间是 20~30，该组的组中值是多少？",
+   "options": [],
+   "answer": {
+    "value": "25",
+    "expected": "25"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "组中值是该组两端点的平均数：(20+30)÷2=25。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十四章 数据的分析 24.4",
+    "unit": "统计与概率",
+    "knowledge_points": [
+     "数据的分组与由分组数据估计平均数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_217_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "分组 0~10、10~20、20~30 的频数依次为 3、5、2，用组中值估计这组数据的平均数是多少？",
+   "options": [],
+   "answer": {
+    "value": "14",
+    "expected": "14"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "组中值依次为 5、15、25，平均数≈(5×3+15×5+25×2)÷10=140÷10=14。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十四章 数据的分析 24.4",
+    "unit": "统计与概率",
+    "knowledge_points": [
+     "数据的分组与由分组数据估计平均数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_217_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "分组 40~50、50~60、60~70、70~80 的频数依次为 4、10、16、10，用组中值估计平均数是多少？",
+   "options": [],
+   "answer": {
+    "value": "63",
+    "expected": "63"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "组中值依次为 45、55、65、75，总频数 40，平均数≈(180+550+1040+750)÷40=2520÷40=63。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十四章 数据的分析 24.4",
+    "unit": "统计与概率",
+    "knowledge_points": [
+     "数据的分组与由分组数据估计平均数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_217_q5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "用组中值估计出的平均数与原始数据的真实平均数相比，下列说法正确的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "一定相等"
+    },
+    {
+     "key": "B",
+     "text": "可能有误差，因为分组后组内各数据的具体值丢失了"
+    },
+    {
+     "key": "C",
+     "text": "一定偏大"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分组后用组中值代替组内每个数据，丢失了具体数值，所以只是估计，可能偏大也可能偏小。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十四章 数据的分析 24.4",
+    "unit": "统计与概率",
+    "knowledge_points": [
+     "数据的分组与由分组数据估计平均数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  }
+ ]
+}

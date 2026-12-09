@@ -1,0 +1,412 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6411aa9c9a2f4790bba7e00ab390f150",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，m∥n，直角三角板ABC的直角顶点C在两直线之间，两直角边与两直线相交所形成的锐角分别为α、β，则α+β=．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$90{^{\\circ }}$",
+    "expected": "$90{^{\\circ }}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，过C作CE∥m，"
+    },
+    {
+     "step": 3,
+     "text": "∵m∥n，"
+    },
+    {
+     "step": 4,
+     "text": "∴CE∥n，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠1=∠α，∠2=∠β，"
+    },
+    {
+     "step": 6,
+     "text": "∵∠1+∠2=90°，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠α+∠β=90°，"
+    },
+    {
+     "step": 8,
+     "text": "故答案为90°．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行内错角相等",
+    "knowledge_points": [
+     "两直线平行内错角相等",
+     "两直线平行同位角相等"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:29dcf9d9d40a46b8b446b98fdf48ac10",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图所示，在OABC中，以O为圆心，OA为半径的圆与BC相切于点B，与OC相交于点D，点E在⊙O上，连接CE与⊙O交于点F．（1）若BC=20，求 $\\overset ⌢{{BD}}$ 的长度；​​​​​​​‌（2）若EF=AB，求∠OCE的度数．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\overset ⌢{{BD}}$ 的度数为 $45{}^\\circ $ ；（2） $\\angle OCE=30{}^\\circ $ ．",
+    "values": [
+     "（1） $\\overset ⌢{{BD}}$ 的度数为 $45{}^\\circ $ ；（2） $\\angle OCE=30{}^\\circ $ ．"
+    ],
+    "expected": "（1） $\\overset ⌢{{BD}}$ 的度数为 $45{}^\\circ $ ；（2） $\\angle OCE=30{}^\\circ $ ．",
+    "reference": "（1） $\\overset ⌢{{BD}}$ 的度数为 $45{}^\\circ $ ；（2） $\\angle OCE=30{}^\\circ $ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）连接 $OB$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because BC$ 是圆的切线，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore OB\\bot BC$ ．"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $ 四边形 $OABC$ 是平行四边形，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore OA//BC,OC//AB$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore OB\\bot OA$ ． $\\angle COB=\\angle ABO$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\mathrm{Δ}AOB$ 是等腰直角三角形．"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle ABO=45{}^\\circ $ ．"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle COB=45{}^\\circ $"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $  $\\overset ⌢{{BD}}$ 的度数为 $45{}^\\circ $ ．"
+    },
+    {
+     "step": 12,
+     "text": "（2）连接 $OE$ ，过点 $O$ 作 $OH\\bot EC$ 于点 $H$ ，设 $EH=t$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because OH\\bot EC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore EF=2HE=2t$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because $ 四边形 $OABC$ 是平行四边形，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore AB=CO=EF=2t$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because \\Delta AOB$ 是等腰直角三角形，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore OA=\\sqrt {2}t$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $OE=OA=\\sqrt {2}t$ ，"
+    },
+    {
+     "step": 21,
+     "text": "则 $HO=\\sqrt {OE{^{2}}-EH{^{2}}}=\\sqrt {2t{^{2}}-t{^{2}}}=t$ ．"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore OC=2OH$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle OCE=30{}^\\circ $ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行内错角相等",
+    "knowledge_points": [
+     "两直线平行内错角相等",
+     "等腰三角形的性质",
+     "直角三角形的性质",
+     "勾股定理的应用",
+     "平行四边形的对边平行且相等",
+     "垂径定理的应用",
+     "切线的性质定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:74f39e31aa054f6e805508044a3d446b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，四边形 $ABCD$ 内接于 $\\odot O$ ， $BC/\\mskip-4mu/AD$ ， $AC⊥BD$ ．若 $\\angle AOD=120{}^\\circ $ ， $AD=\\sqrt {3}$ ，则 $\\angle CAO$ 的度数与 $BC$ 的长分别为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "10°，1"
+    },
+    {
+     "key": "C",
+     "text": "15°，1"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点O作 $OE\\bot AD$ 于点E，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "∵ $BC/\\mskip-4mu/AD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle CBD=\\angle ADB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle CBD=\\angle CAD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle CAD=\\angle ADB$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $AC⊥BD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle AFD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle CAD=\\angle ADB=45{}^\\circ =\\angle CBD=\\angle BCA$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\angle AOD=120{}^\\circ $ ， $OA=OD$ ， $AD=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle OAD=\\angle ODA=30{}^\\circ $ ， $\\angle ABD=\\angle ACD=\\frac {1}{2}\\angle AOD=60{}^\\circ $ ， $AE=\\frac {1}{2}AD=\\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle CAO=\\angle CAD-\\angle OAD=15{}^\\circ $ ， $OA=\\frac {AE}{{\\cos}30{}^\\circ }=1=OC=OD$ ， $\\angle BCD=\\angle BCA+\\angle ACD=105{}^\\circ $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle COD=2\\angle CAD=90{}^\\circ ,\\angle CDB=180{}^\\circ -\\angle BCD-\\angle CBD=30{}^\\circ $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $CD=\\sqrt {2}OC=\\sqrt {2},CF=\\frac {1}{2}CD=\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $BC=\\sqrt {2}CF=1$ ；"
+    },
+    {
+     "step": 16,
+     "text": "故选C．"
+    },
+    {
+     "step": 17,
+     "text": "【点睛】本题主要考查平行线的性质、圆周角定理及三角函数，熟练掌握平行线的性质、圆周角定理及三角函数是解题的关键．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行内错角相等",
+    "knowledge_points": [
+     "两直线平行内错角相等",
+     "圆周角定理及推论",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cfcc134e4a4a48d8b1be7cd088c3960b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，四边形ABCD的顶点都在坐标轴上，若AB∥CD， $\\vartriangle $AOB与 $\\vartriangle $COD面积分别为8和18，若双曲线y＝ $\\frac {{\\rm{k}}}{{\\rm{x}}}$ 恰好经过BC的中点E，则k的值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "6",
+    "expected": "6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图所示："
+    },
+    {
+     "step": 3,
+     "text": "∵AB∥CD，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠OAB＝∠OCD，∠OBA＝∠ODC，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\vartriangle $OAB∽ $\\vartriangle $OCD，"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm \\frac {OB}{OD}=\\frac {OA}{OC}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "若 ${\\rm \\frac {OB}{OD}=\\frac {OA}{OC}}$ ＝m，"
+    },
+    {
+     "step": 8,
+     "text": "由OB＝m•OD，OA＝m•OC，"
+    },
+    {
+     "step": 9,
+     "text": "又∵ ${\\rm S{{}_{△OAB}}=\\frac {1}{2}\\cdot OA\\cdot OB}$ ， ${\\rm S{{}_{△OCD}}=\\frac {1}{2}\\cdot OC\\cdot OD}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ ${\\rm \\frac {S{{}_{△OAB}}}{S{{}_{△OCD}}}=\\frac {\\frac {1}{2}OA\\cdot OB}{\\frac {1}{2}OC\\cdot OD}=\\frac {OA\\cdot OB}{OC\\cdot OD}}$ ＝ ${\\rm \\frac {m{^{2}}\\cdot OC\\cdot OD}{OC\\cdot OD}=m{^{2}}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "又∵S_{△}_{OAB}＝8，S_{△}_{OCD}＝18，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $m{^{2}}=\\frac {8}{18}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得：m＝ $\\frac {2}{3}$ 或m＝ $-\\frac {2}{3}$  (舍去)，"
+    },
+    {
+     "step": 14,
+     "text": "设点A、B的坐标分别为(0，a)，(b，0)，"
+    },
+    {
+     "step": 15,
+     "text": "∵ ${\\rm \\frac {OA}{OC}=\\frac {OB}{OD}=\\frac {2}{3}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴点C的坐标为(0，﹣ $\\frac {3}{2}$a)，"
+    },
+    {
+     "step": 17,
+     "text": "又∵点E是线段BC的中点，"
+    },
+    {
+     "step": 18,
+     "text": "∴点E的坐标为( $\\frac {b}{2},-\\frac {3}{4}a$ )，"
+    },
+    {
+     "step": 19,
+     "text": "又∵点E在反比例函数 $y=\\frac {k}{x}(k>0)$ 上，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $k=\\frac {b}{2}\\cdot \\left ({-\\frac {3}{4}a}\\right )$ ＝﹣ $\\frac {3}{8}ab$ ＝ $-\\frac {3}{8}\\times (-16)=6$ ，"
+    },
+    {
+     "step": 21,
+     "text": "故答案为：6．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行内错角相等",
+    "knowledge_points": [
+     "两直线平行内错角相等",
+     "反比例函数系数k的几何意义及应用",
+     "相似三角形的判定与性质综合",
+     "线段的中点"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

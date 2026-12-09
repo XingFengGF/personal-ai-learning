@@ -1,0 +1,264 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_function:math_jf012",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列哪个是y关于x的函数",
+   "options": [
+    {
+     "key": "A",
+     "text": "x=y²(y≥0)"
+    },
+    {
+     "key": "B",
+     "text": "y=±√x(x≥0)"
+    },
+    {
+     "key": "C",
+     "text": "y²=x(x≥0)"
+    },
+    {
+     "key": "D",
+     "text": "y=|x|"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "函数定义：对于每一个自变量x的值，因变量y都有唯一确定的值与之对应。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "函数概念",
+    "knowledge_points": [
+     "函数概念",
+     "函数与图像"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_function:math_jf013",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "y=√(x−1)+√(3−x)的定义域",
+   "options": [
+    {
+     "key": "A",
+     "text": "x≤1或x≥3"
+    },
+    {
+     "key": "B",
+     "text": "x≥1"
+    },
+    {
+     "key": "C",
+     "text": "1≤x≤3"
+    },
+    {
+     "key": "D",
+     "text": "x≤3"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "定义域要求：根号内非负(3-x≥0→x≤3)且分母不为零(|x|-2≠0→x≠±2)。取交集。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "函数概念",
+    "knowledge_points": [
+     "函数概念",
+     "函数与图像"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_function:math_jf014",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "y=(x−2)/(x²−4)的定义域",
+   "options": [
+    {
+     "key": "A",
+     "text": "x≠−2"
+    },
+    {
+     "key": "B",
+     "text": "全体实数"
+    },
+    {
+     "key": "C",
+     "text": "x≠2"
+    },
+    {
+     "key": "D",
+     "text": "x≠2且x≠−2"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先因式分解分母x²-4=(x+2)(x-2)，则x+2≠0且x-2≠0，即x≠±2。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "函数概念",
+    "knowledge_points": [
+     "函数概念",
+     "函数与图像"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_function:math_jf015",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "汽车60km/h匀速行驶s-t关系",
+   "options": [
+    {
+     "key": "A",
+     "text": "s=60t"
+    },
+    {
+     "key": "B",
+     "text": "s=60/t"
+    },
+    {
+     "key": "C",
+     "text": "t=60s"
+    },
+    {
+     "key": "D",
+     "text": "s=t/60"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据公式：路程=速度×时间。以60km/h行驶t小时，路程s=60t(t≥0)。"
+    }
+   ],
+   "difficulty": 1.0,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "函数概念",
+    "knowledge_points": [
+     "函数概念",
+     "函数与图像"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_function:math_jf016",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "进价5元售价8元售x件利润W=",
+   "options": [
+    {
+     "key": "A",
+     "text": "W=(8−5)x"
+    },
+    {
+     "key": "B",
+     "text": "W=3x"
+    },
+    {
+     "key": "C",
+     "text": "W=5x−8"
+    },
+    {
+     "key": "D",
+     "text": "W=8x−5"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "每件利润=售价-进价=28-25=3元。卖出x件总利润y=3x。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "函数概念",
+    "knowledge_points": [
+     "函数概念",
+     "函数与图像"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

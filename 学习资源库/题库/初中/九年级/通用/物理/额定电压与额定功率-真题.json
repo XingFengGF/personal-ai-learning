@@ -1,0 +1,118 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ca82d3d96722403796147f3e7e35991b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "关于“8V、4W”的灯L_{1}和“4V，2W”的灯L_{2}，下列说法中正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "L_{1}的电阻大于L_{2}的电阻"
+    },
+    {
+     "key": "B",
+     "text": "两灯均正常工作时，L_{1}较亮"
+    },
+    {
+     "key": "C",
+     "text": "两灯串联在12V电源两端时都能正常发光"
+    },
+    {
+     "key": "D",
+     "text": "两灯并联时，两端最大可加8V电压"
+    }
+   ],
+   "answer": {
+    "value": "ABC",
+    "values": [
+     "A",
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．L_{1}的电阻为"
+    },
+    {
+     "step": 2,
+     "text": "$R{{}_{1}}=\\frac {U{{}_{1}}{^{2}}}{P{{}_{1}}}{\\rm{=}}\\frac {{\\left({8{\\rm{V}}}\\right)^{2}}}{4{\\rm{W}}}{\\rm{=}}{\\rm{1}}{\\rm{6}}Ω$"
+    },
+    {
+     "step": 3,
+     "text": "L_{2}的电阻"
+    },
+    {
+     "step": 4,
+     "text": "$R{{}_{2}}=\\frac {U{{}_{2}}{^{2}}}{P{{}_{2}}}{\\rm{=}}\\frac {{\\left({4{\\rm{V}}}\\right)^{2}}}{2{\\rm{W}}}{\\rm{=}}{\\rm{8}}Ω$"
+    },
+    {
+     "step": 5,
+     "text": "故A正确；"
+    },
+    {
+     "step": 6,
+     "text": "B．两灯均正常工作时，L_{1}的额定功率大，故L_{1}较亮，故B正确；"
+    },
+    {
+     "step": 7,
+     "text": "C．两灯串联在12V电源两端时都能正常发光，电流为"
+    },
+    {
+     "step": 8,
+     "text": "$I=\\frac {U}{R}{\\rm{=}}\\frac {12{\\rm{V}}}{16Ω{\\rm{+}}8Ω}{\\rm{=}}0{\\rm{.}}5{\\rm{A}}$"
+    },
+    {
+     "step": 9,
+     "text": "通过灯泡L_{1}的额定电流为"
+    },
+    {
+     "step": 10,
+     "text": "$I{{}_{1额}}=\\frac {P{{}_{1额}}}{U{{}_{1额}}}{\\rm{=}}\\frac {4{\\rm{W}}}{8{\\rm{V}}}{\\rm{=}}0{\\rm{.}}5{\\rm{A}}$"
+    },
+    {
+     "step": 11,
+     "text": "通过灯泡L_{2}的额定电流为"
+    },
+    {
+     "step": 12,
+     "text": "$I{{}_{2额}}=\\frac {P{{}_{2额}}}{U{{}_{2额}}}{\\rm{=}}\\frac {2{\\rm{W}}}{4{\\rm{V}}}{\\rm{=}}0{\\rm{.}}5{\\rm{A}}$"
+    },
+    {
+     "step": 13,
+     "text": "串联在12V的电压上，通过的电流是两灯泡的额定电流，故两灯泡正常工作，故C正确；"
+    },
+    {
+     "step": 14,
+     "text": "D．两灯并联时，两端最大可加4V电压，若加8V的电压，灯泡L_{2}烧坏，故D错误。"
+    },
+    {
+     "step": 15,
+     "text": "故选ABC。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "额定电压与额定功率",
+    "knowledge_points": [
+     "额定电压与额定功率"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:b41001ece7a64317bd596b681aa39fae",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$\\angle A$$，$$\\angle B$$是两个锐角，且满足$${{\\sin }^{2}}A+{{\\cos }^{2}}B=\\frac{5}{4}t$$，$${{\\cos }^{2}}A+{{\\sin }^{2}}B=\\frac{3}{4}{{t}^{2}}$$，则实数$$t$$所有可能的值的和为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-\\frac{8}{3}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-\\frac{5}{3}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{11}{3}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据已知得：$${{\\sin }^{2}}A+{{\\cos }^{2}}B+{{\\cos }^{2}}A+{{\\sin }^{2}}B=\\frac{3}{4}{{t}^{2}}+\\frac{5}{4}t$$，即$$2=\\frac{3}{4}{{t}^{2}}+\\frac{5}{4}t$$，  ∴$$3{{t}^{2}}+5t-8=0$$，解得$${{t}_{1}}=1$$，$${{t}_{2}}=-\\frac{8}{3}$$，又∵$${{\\sin }^{2}}A+{{\\cos }^{2}}B=\\frac{5}{4}t\\textgreater0$$，即$$t\\textgreater0$$，  ∴$$t=1$$，  故$$t$$所有可能的值的和为$$1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

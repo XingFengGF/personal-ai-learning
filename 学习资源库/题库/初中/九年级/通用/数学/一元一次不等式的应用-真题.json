@@ -1,0 +1,454 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:af160ea17457418c84cec00e1010cc87",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "眉山是“三苏”故里，文化底蕴深厚．近年来眉山市旅游产业蓬勃发展，促进了文创产品的销售，某商店用 $960$ 元购进的 ${\\rm \\mathit{A}}$ 款文创产品和用 $780$ 元购进的 $B$ 款文创产品数量相同．每件 ${\\rm \\mathit{A}}$ 款文创产品进价比 $B$ 款文创产品进价多 $15$ 元．(1)求 ${\\rm \\mathit{A}，}B$ 两款文创产品每件的进价各是多少元？(2)已知 ${\\rm \\mathit{A}，}B$ 文创产品每件售价为 $100$ 元， $B$ 款文创产品每件售价为 $80$ 元，根据市场需求，商店计划再用不超过 $7400$ 元的总费用购进这两款文创产品共 $100$ 件进行销售，问：怎样进货才能使销售完后获得的利润最大，最大利润是多少元？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)A款文创产品每件的进价是 $80$ 元， $B$ 文创产品每件的进价是 $65$ 元；(2)购进 ${\\rm \\mathit{A}}$ 款文创产品 $60$ 件，购进 $B$ 款文创产品 $40$ 件，才能使销售完后获得的利润最大，最大利润是 $1800$ 元．",
+    "values": [
+     "(1)A款文创产品每件的进价是 $80$ 元， $B$ 文创产品每件的进价是 $65$ 元；(2)购进 ${\\rm \\mathit{A}}$ 款文创产品 $60$ 件，购进 $B$ 款文创产品 $40$ 件，才能使销售完后获得的利润最大，最大利润是 $1800$ 元．"
+    ],
+    "expected": "(1)A款文创产品每件的进价是 $80$ 元， $B$ 文创产品每件的进价是 $65$ 元；(2)购进 ${\\rm \\mathit{A}}$ 款文创产品 $60$ 件，购进 $B$ 款文创产品 $40$ 件，才能使销售完后获得的利润最大，最大利润是 $1800$ 元．",
+    "reference": "(1)A款文创产品每件的进价是 $80$ 元， $B$ 文创产品每件的进价是 $65$ 元；(2)购进 ${\\rm \\mathit{A}}$ 款文创产品 $60$ 件，购进 $B$ 款文创产品 $40$ 件，才能使销售完后获得的利润最大，最大利润是 $1800$ 元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设 ${\\rm \\mathit{A}}$ 款文创产品每件的进价 $a$ 元，"
+    },
+    {
+     "step": 2,
+     "text": "则 $B$ 文创产品每件的进价是 $\\left ({a-15}\\right )$ 元，"
+    },
+    {
+     "step": 3,
+     "text": "根据题意得 $\\frac {960}{a}=\\frac {780}{a-15}$ ，解得 $a=80$ ，"
+    },
+    {
+     "step": 4,
+     "text": "经检验， $a=80$ 是原分式方程的解，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $80-15=65$ ."
+    },
+    {
+     "step": 6,
+     "text": "答： ${\\rm \\mathit{A}}$ 款文创产品每件的进价是 $80$ 元，则 $B$ 文创产品每件的进价是 $65$ 元；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：设购进 ${\\rm \\mathit{A}}$ 款文创产品 $x$ 件，则购进 $B$ 款文创产品 $\\left ({100-x}\\right )$ 件，总利润为 $W$ ，"
+    },
+    {
+     "step": 8,
+     "text": "根据题意得 $80x+65\\left ({100-x}\\right )\\leqslant 7400$ ，解得 $x\\leqslant 60$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$W=\\left ({100-80}\\right )x+\\left ({80-65}\\right )\\left ({100-x}\\right )=5x+1500$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because k=5>0$ ， $w$ 随 $x$ 的增大而增大， $\\therefore $ 当 $x=60$ 时，利润最大，"
+    },
+    {
+     "step": 11,
+     "text": "∴购进 ${\\rm \\mathit{A}}$ 款文创产品 $60$ 件，购进 $B$ 款文创产品 $40$ 件，获得的利润最大， $W{{}_{最大}}=5\\times 60+1500=1800$ ，"
+    },
+    {
+     "step": 12,
+     "text": "答：购进 ${\\rm \\mathit{A}}$ 款文创产品 $60$ 件，购进 $B$ 款文创产品 $40$ 件，才能使销售完后获得的利润最大，最大利润是 $1800$ 元．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式的应用",
+    "knowledge_points": [
+     "一元一次不等式的应用",
+     "分式方程的实际应用",
+     "最大利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a39755e9b6d145c68509a41572aaa55b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "为迎接德强中学办学三十周年庆，某校友为母校设计了一款纪念版文化衫，原计划每件的售价为100元，经过校友意见征集后，连续两次降价，最终每件的售价为81元，并且每次降价的百分率相同．（1）求该文化衫每次降价的百分率；​​​​​​​‌（2）若该文化衫每件的成本价为70元，两次降价后，至少要售出多少件，总利润才能不低于4400元？",
+   "options": [],
+   "answer": {
+    "value": "（1）该文化衫每次降价的百分率为 $10\\%$（2）至少要售出400件，总利润才能不低于4400元",
+    "values": [
+     "（1）该文化衫每次降价的百分率为 $10\\%$（2）至少要售出400件，总利润才能不低于4400元"
+    ],
+    "expected": "（1）该文化衫每次降价的百分率为 $10\\%$（2）至少要售出400件，总利润才能不低于4400元",
+    "reference": "（1）该文化衫每次降价的百分率为 $10\\%$（2）至少要售出400件，总利润才能不低于4400元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设该文化衫每次降价的百分率为x，"
+    },
+    {
+     "step": 2,
+     "text": "由题意得： $100{\\left({1-x}\\right)^{2}}=81$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x{{}_{1}}=0.1=10\\%，x{{}_{2}}=1.9$ （不合题意，舍去），"
+    },
+    {
+     "step": 4,
+     "text": "答：该文化衫每次降价的百分率为 $10\\%$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：设要售出y件，总利润才能不低于4400元，"
+    },
+    {
+     "step": 6,
+     "text": "由题意得： $\\left ({81-70}\\right )y\\geqslant 4400$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $y\\geqslant 400$ ，"
+    },
+    {
+     "step": 8,
+     "text": "答：至少要售出400件，总利润才能不低于4400元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式的应用",
+    "knowledge_points": [
+     "一元一次不等式的应用",
+     "增长率问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:08944312db834684b92394f508eda027",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "A，B，C三种原料每袋的重量（单位：kg）依次是1，2，3，每袋的价格（单位：万元）依次是3，2，现生产某种产品需要A，B，C这三种原料的袋数依次为 $x{{}_{1}},x{{}_{2}},x{{}_{3}}$ （ $x{{}_{1}},x{{}_{2}},x{{}_{3}}$ 均为正整数），则生产这种产品时需要的这三类原料的总重量W（单位：kg）=（用含 $x{{}_{1}},x{{}_{2}},x{{}_{3}}$ 的代数式表示）：为了提升产品的品质，要求 $W\\geqslant 13$ ，当 $x{{}_{1}},x{{}_{2}},x{{}_{3}}$ 的值依次是时，这种产品的成本最低．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$x{{}_{1}}+2x{{}_{2}}+3x{{}_{3}}$      1，5，1",
+    "expected": "$x{{}_{1}}+2x{{}_{2}}+3x{{}_{3}}$      1，5，1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵A，B，C三种原料每袋的重量（单位：kg）依次是1，2，3，需要A，B，C这三种原料的袋数依次为 $x{{}_{1}},x{{}_{2}},x{{}_{3}}$ （ $x{{}_{1}},x{{}_{2}},x{{}_{3}}$ 均为正整数），"
+    },
+    {
+     "step": 2,
+     "text": "∴ $W=x{{}_{1}}+2x{{}_{2}}+3x{{}_{3}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故答案为： $x{{}_{1}}+2x{{}_{2}}+3x{{}_{3}}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "设总成本价为M元，根据题意，得 $M=3x{{}_{1}}+2x{{}_{2}}+5x{{}_{3}}=\\left ({2x{{}_{1}}+2x{{}_{3}}}\\right )+\\left ({x{{}_{1}}+2x{{}_{2}}+3x{{}_{3}}}\\right )\\geqslant 13+2\\left ({x{{}_{1}}+x{{}_{3}}}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $x{{}_{1}},x{{}_{2}},x{{}_{3}}$ 均为正整数， $W=x{{}_{1}}+2x{{}_{2}}+3x{{}_{3}}\\geqslant 13$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $M\\geqslant 13+2\\left ({x{{}_{1}}+x{{}_{3}}}\\right )\\geqslant 13+2\\times 2=17$ ，"
+    },
+    {
+     "step": 7,
+     "text": "当且仅当， $x{{}_{1}}=x{{}_{3}}=1$ 时，成本最低，此时 $x{{}_{2}}\\geqslant \\frac {9}{2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故 $x{{}_{2}}=5$ ，"
+    },
+    {
+     "step": 9,
+     "text": "故答案为：1,5,1．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式的应用",
+    "knowledge_points": [
+     "一元一次不等式的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2c94d6c865ff4f50916a4574180ae3cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "“人间烟火味，最抚凡人心”，地摊经济、小店经济是就业岗位的重要来源．某经营者购进了 $A$ 型和 $B$ 型两种玩具，已知用 $520$ 元购进 $A$ 型玩具的数量比用 $175$ 元购进 $B$ 型玩具的数量多 $30$ 个，且 $A$ 型玩具单价是 $B$ 型玩具单价的 $1.​​​​​​​‌6$ 倍．(1)求两种型号玩具的单价各是多少元？(2)该经营者准备用 $1350$ 元以原单价再次购进这两种型号的玩具共 $200$ 个，则最多可购进 $A$ 型玩具多少个？",
+   "options": [],
+   "answer": {
+    "value": "(1) $A$ 型玩具单价 $8$ 元    $B$ 型玩具单价 $5$ 元；(2) $116$ 个.",
+    "values": [
+     "(1) $A$ 型玩具单价 $8$ 元    $B$ 型玩具单价 $5$ 元；(2) $116$ 个."
+    ],
+    "expected": "(1) $A$ 型玩具单价 $8$ 元    $B$ 型玩具单价 $5$ 元；(2) $116$ 个.",
+    "reference": "(1) $A$ 型玩具单价 $8$ 元    $B$ 型玩具单价 $5$ 元；(2) $116$ 个."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设 $B$ 型玩具的单价为 $x$ 元，则 $A$ 型玩具的单价为 $1.6x$ 元，"
+    },
+    {
+     "step": 2,
+     "text": "根据题意得 $\\frac {520}{1.6x}=\\frac {175}{x}+30$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x=5$ ，"
+    },
+    {
+     "step": 4,
+     "text": "经检验 $x=5$ 为原分式方程的解，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore 1.6x=8$ ，"
+    },
+    {
+     "step": 6,
+     "text": "答： $A$ 型玩具的单价为 $8$ 元， $B$ 型玩具的单价为 $5$ 元；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：设可购进 $A$ 型玩具 $a$ 个，则 $B$ 型玩具 $\\left ({200-a}\\right )$ 个，"
+    },
+    {
+     "step": 8,
+     "text": "根据题意得 $8a+5\\left ({200-a}\\right )\\leqslant 1350$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得 $a\\leqslant 116\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ 整数 $a$ 的最大值是 $116$ ，"
+    },
+    {
+     "step": 11,
+     "text": "答：最多可购进 $A$ 型玩具 $116$ 个．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式的应用",
+    "knowledge_points": [
+     "一元一次不等式的应用",
+     "分式方程的实际应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e8e58f8d46d549989f96911797a7bcf2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "为巩固农业供给结构性改革成效，保障国家粮食安全．国家对实际种粮农民进行一次性补贴，同时开展农机购置与应用补贴．某县农机局统计全县实际种粮农民计划购买某种型号的耕整地机械和种植施肥机械共计50台．其中每台耕整地机械国家最高补贴 $1.​​​​​​​‌3$ 万元，每台种植施肥机械国家最高补贴 $4.5$ 万元，若全县购买这两种农机的国家补贴总价不能超过145万元，则最多可购买种植施肥机械类农机多少台？",
+   "options": [],
+   "answer": {
+    "value": "最多可购买种植施肥机械类农机 $25$ 台.",
+    "values": [
+     "最多可购买种植施肥机械类农机 $25$ 台."
+    ],
+    "expected": "最多可购买种植施肥机械类农机 $25$ 台.",
+    "reference": "最多可购买种植施肥机械类农机 $25$ 台."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设购买种植施肥机械类农机 $x$ 台，则购买某种型号的耕整地机械 $\\left ({50-x}\\right )$ 台，"
+    },
+    {
+     "step": 2,
+     "text": "$4.5x+1.3\\left ({50-x}\\right )\\leqslant 145$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x\\leqslant 25$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴最多可购买种植施肥机械类农机 $25$ 台．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式的应用",
+    "knowledge_points": [
+     "一元一次不等式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0342f8d792f84437a5e4ecad60f837ba",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某电商积极响应市政府号召，在线销售甲、乙、丙三种农产品．已知 $1kg$ 乙产品的售价比 $1kg$ 甲产品的售价多5元， $1kg$ 丙产品的售价是 $1kg$ 甲产品售价的3倍，用270元购买丙产品的数量是用60元购买乙产品数量的3倍．（1）求甲、乙、丙三种农产品每千克的售价分别是多少元？（2）电商推出如下销售方案：甲、乙、丙三种农产品搭配销售共 $40kg$ ，其中乙产品的数量是丙产品数量的2倍，且甲、丙两种产品数量之和不超过乙产品数量的3倍．请你帮忙计算，按此方案购买 $40kg$ 农产品最少要花费多少元？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）甲、乙、丙三种农产品每千克的售价分别是5元、10元、15元；（2）按此方案购买 $40kg$ 农产品最少要花费300元．",
+    "values": [
+     "（1）甲、乙、丙三种农产品每千克的售价分别是5元、10元、15元；（2）按此方案购买 $40kg$ 农产品最少要花费300元．"
+    ],
+    "expected": "（1）甲、乙、丙三种农产品每千克的售价分别是5元、10元、15元；（2）按此方案购买 $40kg$ 农产品最少要花费300元．",
+    "reference": "（1）甲、乙、丙三种农产品每千克的售价分别是5元、10元、15元；（2）按此方案购买 $40kg$ 农产品最少要花费300元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）设 $1kg$ 甲产品的售价为 $x$ 元，则 $1kg$ 乙产品的售价为 $\\left ({x+5}\\right )$ 元， $1kg$ 丙产品的售价为 $3x$ 元"
+    },
+    {
+     "step": 2,
+     "text": "由题意得： $\\frac {270}{3x}=\\frac {60}{x+5}\\times 3$"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x=5$"
+    },
+    {
+     "step": 4,
+     "text": "经检验， $x=5$ 是所列分式方程的解，也符合题意"
+    },
+    {
+     "step": 5,
+     "text": "则 $x+5=10$ ， $3x=15$"
+    },
+    {
+     "step": 6,
+     "text": "答：甲、乙、丙三种农产品每千克的售价分别是5元、10元、15元；"
+    },
+    {
+     "step": 7,
+     "text": "（2）设 $40kg$ 的甲、乙、丙三种农产品搭配中，丙种农产品有 $mkg$ ，则乙种农产品有 $2mkg$ ，甲种农产品有 $\\left ({40-3m}\\right )kg$"
+    },
+    {
+     "step": 8,
+     "text": "由题意得： $40-3m+m\\leqslant 3\\times 2m$"
+    },
+    {
+     "step": 9,
+     "text": "解得 $m\\geqslant 5$"
+    },
+    {
+     "step": 10,
+     "text": "设按此销售方案购买 $40kg$ 农产品所需费用 $y$ 元"
+    },
+    {
+     "step": 11,
+     "text": "则 $y=5\\left ({40-3m}\\right )+10\\times 2m+15m=20m+200$"
+    },
+    {
+     "step": 12,
+     "text": "∵在 $m\\geqslant 5$ 范围内， $y$ 随 $m$ 的增大而增大"
+    },
+    {
+     "step": 13,
+     "text": "∴当 $m=5$ 时， $y$ 取得最小值，最小值为 $20\\times 5+200=300$ （元）"
+    },
+    {
+     "step": 14,
+     "text": "答：按此方案购买 $40kg$ 农产品最少要花费300元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式的应用",
+    "knowledge_points": [
+     "一元一次不等式的应用",
+     "其他问题",
+     "分式方程的实际应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

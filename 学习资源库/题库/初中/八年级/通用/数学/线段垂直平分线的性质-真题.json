@@ -1,0 +1,289 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:e0ca4b9e79e54390a6f0cbb22ee3eb8a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在菱形 $ABCD$ 中， $\\angle BCD=60{}\\degree $ ，点 $M$ 在 $BC$ 上，点 $N$ 在 $AC$ 上，且 $MN=BN$ ．（1）如图1，若 $AC$ ， $BD$ 相交于点 $O$ ，点 $N$ 恰好与点 $O$ 重合，求 $\\angle DMN$ 的度数；​​​​​​​‌（2）如图2，当点 $N$ 在 $AC$ 上运动时， $\\angle DMN$ 的度数会发生变化吗？请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\angle DMN=30{}\\degree $ ；（2）当点N在 $AC$ 上运动时， $\\angle DMN$ 的度数不发生变化，始终等于 $30{}\\degree $ ．",
+    "values": [
+     "（1） $\\angle DMN=30{}\\degree $ ；（2）当点N在 $AC$ 上运动时， $\\angle DMN$ 的度数不发生变化，始终等于 $30{}\\degree $ ．"
+    ],
+    "expected": "（1） $\\angle DMN=30{}\\degree $ ；（2）当点N在 $AC$ 上运动时， $\\angle DMN$ 的度数不发生变化，始终等于 $30{}\\degree $ ．",
+    "reference": "（1） $\\angle DMN=30{}\\degree $ ；（2）当点N在 $AC$ 上运动时， $\\angle DMN$ 的度数不发生变化，始终等于 $30{}\\degree $ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：当点N恰好与点O重合时，如图1所示："
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BC=CD$ ， $OB=OD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle BCD=60{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\mathrm{△}BCD$ 是等边三角形，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle CBD=60{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $MN=BN$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\mathrm{△}BMN$ 是等边三角形，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle BNM=60{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle DNM=180{}\\degree -\\angle BNM=120{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "又∵ $MN=BN$ ， $BN=DN$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $DN=MN$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle DMN=\\frac {1}{2}\\left ({180{}\\degree -\\angle DNM}\\right )=\\frac {1}{2}\\left ({180{}\\degree -120{}\\degree }\\right )=30{}\\degree $ ；"
+    },
+    {
+     "step": 15,
+     "text": "（2）解：当点N在 $AC$ 上运动时， $\\angle DMN$ 的度数不发生变化，始终等于 $30{}\\degree $ ，理由如下："
+    },
+    {
+     "step": 16,
+     "text": "连接 $BD$ 交 $AC$ 于点O，连接 $DN$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $AC$ 是 $BD$ 的垂直平分线，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $BN=DN$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴设 $\\angle NBO=\\angle NDO=α$ ，"
+    },
+    {
+     "step": 21,
+     "text": "由（1）可知， $\\mathrm{△}BCD$ 是等腰三角形， $\\angle DBC=60{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "依题意有以下两种情况："
+    },
+    {
+     "step": 23,
+     "text": "①当点N在线段 $OA$ 上时，如图2①所示："
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle NBM=\\angle DBC+\\angle NBO=60{}\\degree +α$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $MN=BN$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle NMB=\\angle NBM=60{}\\degree +α$ ，"
+    },
+    {
+     "step": 28,
+     "text": "在 $\\mathrm{△}NBM$ 中， $\\angle BNM+\\angle NMB+\\angle NBM=180{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\angle BNM+60{}\\degree +α+60{}\\degree +α=180{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle BNM=60{}\\degree -2α$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $AC\\bot BD$ ， $\\angle NBO=\\angle NDO=α$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle BNO=\\angle DNO=90{}\\degree -α$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $\\angle MNO=\\angle BNO-\\angle BNM=90{}\\degree -α-\\left ({60{}\\degree -2α}\\right )=30{}\\degree +α$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle MND=\\angle MNO+\\angle DNO=30{}\\degree +α+90{}\\degree -α=120{}\\degree $ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $BN=DN$ ， $MN=BN$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $MN=DN$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle DMN=\\frac {1}{2}\\left ({180{}\\degree -\\angle MND}\\right )=\\frac {1}{2}\\times \\left ({180{}\\degree -120{}\\degree }\\right )=30{}\\degree $ ；"
+    },
+    {
+     "step": 38,
+     "text": "②当点N在线段OC上时，如图2②所示："
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle NBM=\\angle DBC-\\angle NBO=60{}\\degree -α$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∵ $MN=BN$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\angle NMB=\\angle NBM=60{}\\degree -α$ ，"
+    },
+    {
+     "step": 43,
+     "text": "在 $\\mathrm{△}NBM$ 中， $\\angle BNM+\\angle NMB+\\angle NBM=180{}\\degree $ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\angle BNM+60{}\\degree -α+60{}\\degree -α=180{}\\degree $ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\angle BNM=60{}\\degree +2α$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∵ $AC\\bot BD$ ， $\\angle NBO=\\angle NDO=α$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\angle BNO=\\angle DNO=90{}\\degree -α$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $\\angle MNC=180{}\\degree -\\left ({\\angle BNO+\\angle BNM}\\right )=180{}\\degree -\\left ({90{}\\degree -α+60{}\\degree +2α}\\right )=30{}\\degree -α$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∵ $\\angle CND=180{}\\degree -\\angle DNO=180{}\\degree -\\left ({90{}\\degree -α}\\right )=90{}\\degree +α$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $\\angle MND=\\angle MNC+\\angle CND=30{}\\degree -α+90{}\\degree +α=120{}\\degree $ ，"
+    },
+    {
+     "step": 51,
+     "text": "∵ $BN=DN$ ， $MN=BN$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∴ $MN=DN$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $\\angle DMN=\\frac {1}{2}\\left ({180{}\\degree -\\angle MND}\\right )=\\frac {1}{2}\\times \\left ({180{}\\degree -120{}\\degree }\\right )=30{}\\degree $ ，"
+    },
+    {
+     "step": 54,
+     "text": "综上所述：当点N在 $AC$ 上运动时， $\\angle DMN$ 的度数不发生变化，始终等于 $30{}\\degree $ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "线段垂直平分线的性质",
+    "knowledge_points": [
+     "线段垂直平分线的性质",
+     "菱形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:513b4aa34f2840978b37baac80bb0980",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle BAC>90{}\\degree $ ， $AB,AC$ 的垂直平分线分别与 $BC$ 交于点D，E，若 $BC=4$ ，则 $\\vartriangle ADE$ 的周长是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "4",
+    "expected": "4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $AB,AC$ 的垂直平分线分别与 $BC$ 交于点D，E，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $DA=DB,EA=EC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\vartriangle ADE$ 的周长为 $DA+DE+EA=DB+DE+EC=BC=4$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "线段垂直平分线的性质",
+    "knowledge_points": [
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

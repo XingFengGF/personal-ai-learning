@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:33874ebe19b74c32ac21913d7e26a4f1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$A:B=\\sqrt[3]{2}:\\sqrt{3}$$，$$A=\\sqrt{2}$$，$$C=\\sqrt{\\frac{29}{10}}$$，则$$B$$，$$C$$的大小关系是 .",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$B\\textgreater C$$"
+    },
+    {
+     "key": "B",
+     "text": "$$B=C$$"
+    },
+    {
+     "key": "C",
+     "text": "$$B\\textless{}C$$"
+    },
+    {
+     "key": "D",
+     "text": "不确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$\\sqrt[3]{2}\\textless{}\\sqrt{2}$$，  则由题设得$$B=\\frac{\\sqrt{3}}{\\sqrt[3]{2}}A\\textgreater\\frac{\\sqrt{3}}{\\sqrt{2}}A=\\sqrt{3}$$，  而$$C=\\sqrt{2.9}\\textless{}\\sqrt{3}$$，  所以$$B\\textgreater C$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "无理数的估算",
+    "knowledge_points": [
+     "无理数的估算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:97d5f4af6eb440ea94cb1a14f1aa99db",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "我国古代伟大的数学家祖冲之在$$1500$$年以前就已经相当精确地算出圆周率$$\\pi $$是在$$3.1415926$$和$$3.1415927$$之间，并取$$\\frac{355}{113}$$为密率、$$\\frac{22}{7}$$为约率，则（ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3.1415 \\textless{} \\pi \\textless{} \\frac{333}{106}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{355}{113} \\textless{} \\pi \\textless{} \\frac{22}{7}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{333}{106} \\textless{} \\pi \\textless{} \\frac{355}{113}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{22}{7} \\textless{} \\pi \\textless{} 1.429$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "对$$\\text{A}$$、$$\\text{B}$$、$$\\text{C}$$、$$\\text{D}$$四个答案进行比较分析即可得到答案$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "无理数的估算",
+    "knowledge_points": [
+     "无理数的估算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

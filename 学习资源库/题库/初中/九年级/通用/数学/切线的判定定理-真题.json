@@ -1,0 +1,1210 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:551674091b9f4f45939390110a4ad4c5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $\\odot O$ 为正三角形 $ABC$ 的外接圆，直线 $CD$ 经过点 ${\\rm \\mathit{C}，}CD{\\rm{/\\mskip-4mu/}}AB$ ．（1）判断直线 $CD$ 与 $\\odot O$ 的位置关系，并说明理由；​​​​​​​‌（2）若圆的半径为2，求图中阴影部分的面积．",
+   "options": [],
+   "answer": {
+    "value": "（1）直线 $CD$ 与 $\\odot O$ 相切，理由见解析（2） $\\frac {4}{3}{\\rm{π}}-\\sqrt {3}$",
+    "values": [
+     "（1）直线 $CD$ 与 $\\odot O$ 相切，理由见解析（2） $\\frac {4}{3}{\\rm{π}}-\\sqrt {3}$"
+    ],
+    "expected": "（1）直线 $CD$ 与 $\\odot O$ 相切，理由见解析（2） $\\frac {4}{3}{\\rm{π}}-\\sqrt {3}$",
+    "reference": "（1）直线 $CD$ 与 $\\odot O$ 相切，理由见解析（2） $\\frac {4}{3}{\\rm{π}}-\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：直线 $CD$ 与 $\\odot O$ 相切，理由如下："
+    },
+    {
+     "step": 2,
+     "text": "如图，连接 $OC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $  $\\vartriangle ABC$ 是正三角形，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $  $\\angle A=\\angle ACB=\\angle ABC=60{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because $  $O$ 为正三角形 $ABC$ 的外接圆的圆心，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $  $OC$ 平分 $∠ACB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $\\angle OCB=\\frac {1}{2}\\angle ACB=30{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because $  $CD{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $  $\\angle BCD=\\angle ABC=60{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $  $\\angle OCD=\\angle OCB+\\angle BCD=30{}\\degree +60{}\\degree =90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because $  $OC$ 是半径，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $ 直线 $CD$ 与 $\\odot O$ 相切；"
+    },
+    {
+     "step": 14,
+     "text": "（2）解：如图，连接 $OB$ ，作 $OH\\bot BC$ 于点H，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because $  $\\angle A=60{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  $\\angle BOC=2\\angle A=120{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $S{{}_{扇形BOC}}=\\frac {120{\\rm{π}}\\cdot OC{^{2}}}{360}=\\frac {120{\\rm{π}}\\times 2{^{2}}}{360}=\\frac {4}{3}{\\rm{π}}$ ．"
+    },
+    {
+     "step": 19,
+     "text": "$\\because $  $OH⊥BC$ ， $\\angle OCB=30{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $  $OH=\\frac {1}{2}OC=1$ ， $BC=2CH$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $  $CH=\\sqrt {OC{^{2}}-OH{^{2}}}=\\sqrt {2{^{2}}-1{^{2}}}=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $  $BC=2CH=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $  $S{{}_{\\vartriangle OBC}}=\\frac {1}{2}BC\\cdot OH=\\frac {1}{2}\\times 2\\sqrt {3}\\times 1=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $ 图中阴影部分的面积为 $S{{}_{扇形BOC}}-S{{}_{\\vartriangle OBC}}=\\frac {4}{3}{\\rm{π}}-\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "扇形面积的计算",
+     "圆周角定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:706a00158c05494e803bad7db757b30c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ 是 $\\odot O$ 的直径， $AD$ 与 $\\odot O$ 交于点A，点E是半径 $OA$ 上一点（点E不与点O，A重合）．连接 $DE$ 交 $\\odot O$ 于点C，连接 $CA$ ， $CB$ ．若 $CA=CD$ ， $\\angle ABC=\\angle D$ ．（1）求证： $AD$ 是 $\\odot O$ 的切线．（2）若 $AB=13$ ， $CA=CD=5$ ，则 $AD$ 的长是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2） $\\frac {120}{13}$",
+    "values": [
+     "（1）见解析；（2） $\\frac {120}{13}$"
+    ],
+    "expected": "（1）见解析；（2） $\\frac {120}{13}$",
+    "reference": "（1）见解析；（2） $\\frac {120}{13}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\because AB$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle ACB=90\\mathrm{°}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle BAC+\\angle ABC=90{}^\\circ $ ．"
+    },
+    {
+     "step": 4,
+     "text": "又 $\\because CA=CD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle D=\\angle CAD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "又 $\\because \\angle ABC=\\angle D$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle CAD+\\angle BAC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "即 $OA\\bot AD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AD$ 是 $\\odot O$ 的切线；"
+    },
+    {
+     "step": 10,
+     "text": "（2）由（1）可得 $\\angle ABC+\\angle BAC=90{}^\\circ =\\angle D+\\angle DEA$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because \\angle ABC=\\angle D$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle BAC=\\angle DEA$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore CE=CA=CD=5$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore DE=10$ ，"
+    },
+    {
+     "step": 15,
+     "text": "在 ${\\rm{R}}{\\rm{t}}Δ{\\rm{A}}{\\rm{B}}{\\rm{C}}$ 中，由勾股定理得，"
+    },
+    {
+     "step": 16,
+     "text": "$BC=\\sqrt {AB{^{2}}-AC{^{2}}}=\\sqrt {13{^{2}}-5{^{2}}}=12$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because \\angle ACB=\\angle DAE=90{}^\\circ $ ， $\\angle ABC=\\angle D$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore ΔABC∽ΔEDA$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $  $\\frac {AB}{ED}=\\frac {BC}{AD}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "即 $\\frac {13}{10}=\\frac {12}{AD}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "解得 $AD=\\frac {120}{13}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "圆周角定理及推论",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:efb24db5077c4433acfbd908d1c4a228",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，直线 $AB$ 经过 $\\odot O$ 上的点C，并且 $OA=OB$ ， $CA=CB$ ．(1)求证：直线 $AB$ 是 $\\odot O$ 的切线；​​​​​​​‌(2)若 $\\odot O$ 的半径为 ${\\rm 4，}AB=10$ ，求 $OA$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)证明见解析；(2) $\\sqrt {41}$",
+    "values": [
+     "(1)证明见解析；(2) $\\sqrt {41}$"
+    ],
+    "expected": "(1)证明见解析；(2) $\\sqrt {41}$",
+    "reference": "(1)证明见解析；(2) $\\sqrt {41}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：如图，连接 $OC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because OA=OB$ ， $CA=CB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore OC\\bot AB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because OC$ 为 $\\odot O$ 的半径，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $ 直线 $AB$ 是 $\\odot O$ 的切线．"
+    },
+    {
+     "step": 7,
+     "text": "（2）解： $\\because AB=10$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore CA=CB=\\frac {1}{2}AB=\\frac {1}{2}\\times 10=5$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because OC\\bot AB$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle OCA=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $ 在 ${\\rm{R}}{\\rm{t}}\\vartriangle AOC$ 中，由勾股定理，得，"
+    },
+    {
+     "step": 12,
+     "text": "$OA=\\sqrt {CA{^{2}}+OC{^{2}}}=\\sqrt {5{^{2}}+4{^{2}}}=\\sqrt {41}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "勾股定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b0af0f3f4ad24a0daadfb080dd56c594",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $\\vartriangle ABC$ 是直角三角形， $\\angle ABC=90{}^\\circ $ ，以 $AB$ 为直径的 $\\odot O$ 与边 $AC$ 交于点 $D$ ，过 $D$ 作 $\\odot O$ 的切线 $DE$ 交 $BC$ 于 $E$ ，连接 $OE$ ，交 $\\odot O$ 于 $F$ ．（1）求证： $OE{\\rm{/}}{\\rm{/}}AC$ ；​​​​​​​‌（2）若 $AB=6$ ， $AD=\\frac {18}{5}$ ，求线段 $EF$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2） $EF=2$ ．",
+    "values": [
+     "（1）证明见解析；（2） $EF=2$ ．"
+    ],
+    "expected": "（1）证明见解析；（2） $EF=2$ ．",
+    "reference": "（1）证明见解析；（2） $EF=2$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明（1）方法一：连接 $BD$ 交 $EO$ 于 $G$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∵ $\\angle ABC=90{}^\\circ $ 且 $AB$ 为 $\\odot O$ 直径"
+    },
+    {
+     "step": 3,
+     "text": "∴ $BC$ 是 $\\odot O$ 的切线"
+    },
+    {
+     "step": 4,
+     "text": "又∵DE是 $\\odot O$ 的切线"
+    },
+    {
+     "step": 5,
+     "text": "∴ $BE=DE$ ， $\\angle DEO=\\angle BEO$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $EO\\bot BD$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle OGB=90{}^\\circ $"
+    },
+    {
+     "step": 8,
+     "text": "∵ $AB$ 为 $\\odot O$ 直径"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ADB=90{}^\\circ $"
+    },
+    {
+     "step": 10,
+     "text": "∴ $OE{\\rm{/}}{\\rm{/}}AC$"
+    },
+    {
+     "step": 12,
+     "text": "方法二：连接 $BD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $\\angle ABC=90{}^\\circ $ 且 $AB$ 为 $\\odot O$ 直径"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BC$ 是 $\\odot O$ 的切线"
+    },
+    {
+     "step": 15,
+     "text": "又∵ $DE$ 是 $\\odot O$ 的切线"
+    },
+    {
+     "step": 16,
+     "text": "∴ $BE=DE$"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle 1=\\angle 2$"
+    },
+    {
+     "step": 18,
+     "text": "∵ $AB$ 为 $\\odot O$ 直径"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle ADB=90{}^\\circ $"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle CDB=180{}^\\circ -90{}^\\circ =90{}^\\circ $"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle 1+\\angle 3=\\angle 2+\\angle 4=90{}^\\circ $"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle 3=\\angle 4$"
+    },
+    {
+     "step": 23,
+     "text": "∴ $CE=DE$"
+    },
+    {
+     "step": 24,
+     "text": "∴ $BE=CE$"
+    },
+    {
+     "step": 25,
+     "text": "又∵ $AO=BO$"
+    },
+    {
+     "step": 26,
+     "text": "∴ $OE{\\rm{/}}{\\rm{/}}AC$"
+    },
+    {
+     "step": 27,
+     "text": "（2）连接 $DO$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $\\angle OGB=90{}^\\circ $"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle 5+\\angle 6=90{}^\\circ $"
+    },
+    {
+     "step": 31,
+     "text": "∵ $\\angle ABC=90{}^\\circ $"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle 6+\\angle BEO=90{}^\\circ $"
+    },
+    {
+     "step": 33,
+     "text": "∴ $\\angle 5=\\angle BEO=\\angle DEO$"
+    },
+    {
+     "step": 34,
+     "text": "∵ $\\angle ADB=90{}^\\circ $"
+    },
+    {
+     "step": 35,
+     "text": "又∵ $AB=6$ ， $AD=\\frac {18}{5}$"
+    },
+    {
+     "step": 36,
+     "text": "∴ ${\\sin}\\angle 5=\\frac {AD}{AB}=\\frac {3}{5}$"
+    },
+    {
+     "step": 37,
+     "text": "∴ ${\\sin}\\angle DEO=\\frac {DO}{EO}=\\frac {3}{5}$"
+    },
+    {
+     "step": 38,
+     "text": "∵ $DO=\\frac {1}{2}AB=3$"
+    },
+    {
+     "step": 39,
+     "text": "∴ $EO=5$"
+    },
+    {
+     "step": 40,
+     "text": "∴ $EF=EO-OF=5-3=2$"
+    },
+    {
+     "step": 41,
+     "text": "∴ $EF=2$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "圆周角定理及推论",
+     "切线的性质定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0cde0e5bf0014c21bb3041b1d307388a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知：如图，⊿ABC中，AB=AC，以AB为直径的⊙O交BC于点P，PD⊥AC于点D．（1）求证：PD是⊙O的切线．（2）若 ${\\rm ∠\\mathit{CAB}=120°，\\mathit{AB}=2}$ ，求BC的长．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2） ${\\rm \\mathit{BC}=2}\\sqrt {3}$",
+    "values": [
+     "（1）证明见解析；（2） ${\\rm \\mathit{BC}=2}\\sqrt {3}$"
+    ],
+    "expected": "（1）证明见解析；（2） ${\\rm \\mathit{BC}=2}\\sqrt {3}$",
+    "reference": "（1）证明见解析；（2） ${\\rm \\mathit{BC}=2}\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)证明：连接OP，"
+    },
+    {
+     "step": 2,
+     "text": "∵AB=AC"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\rm ∠\\mathit{C}=∠\\mathit{B}}$"
+    },
+    {
+     "step": 4,
+     "text": "∵OP=OB"
+    },
+    {
+     "step": 5,
+     "text": "∴ ${\\rm ∠\\mathit{OPB}=∠\\mathit{B}}$"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm ∠\\mathit{C}=∠\\mathit{OPB}}$"
+    },
+    {
+     "step": 7,
+     "text": "∴OP∥AC"
+    },
+    {
+     "step": 8,
+     "text": "∴ ${\\rm ∠\\mathit{OPD}=∠\\mathit{PDC}}$"
+    },
+    {
+     "step": 9,
+     "text": "∵PD⊥AC于点D"
+    },
+    {
+     "step": 10,
+     "text": "∴ ${\\rm ∠\\mathit{PDC}=90°}$"
+    },
+    {
+     "step": 11,
+     "text": "∴ ${\\rm ∠\\mathit{OPD}=90°}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "即：OP⊥PD"
+    },
+    {
+     "step": 13,
+     "text": "∵OP为⊙O半径"
+    },
+    {
+     "step": 14,
+     "text": "∴PD是 $\\odot {\\rm \\mathit{O}}$ 切线"
+    },
+    {
+     "step": 15,
+     "text": "(2)连接AP."
+    },
+    {
+     "step": 16,
+     "text": "∵AB为⊙O直径"
+    },
+    {
+     "step": 17,
+     "text": "∴ ${\\rm ∠\\mathit{APB}=90°}$ ,即：AP⊥BC"
+    },
+    {
+     "step": 18,
+     "text": "∵AB=AC，∠BAC=120°"
+    },
+    {
+     "step": 19,
+     "text": "∴ ${\\rm ∠\\mathit{C}=∠\\mathit{B}=30°,\\mathit{BP}=\\mathit{PC}=}\\frac {1}{2}{\\rm \\mathit{BC}}$"
+    },
+    {
+     "step": 20,
+     "text": "∵在Rt△APB中，∠B=30°"
+    },
+    {
+     "step": 21,
+     "text": "∴ ${\\rm \\mathit{AP}=}\\frac {1}{2}{\\rm \\mathit{AB}=1}$"
+    },
+    {
+     "step": 22,
+     "text": "∴ ${\\rm \\mathit{BP}=}\\sqrt {AB{^{2}}-AP{^{2}}}=\\sqrt {2{^{2}}-1{^{2}}}=\\sqrt {3}$"
+    },
+    {
+     "step": 23,
+     "text": "∴ ${\\rm \\mathit{BC}=2\\mathit{BP}=2}\\sqrt {3}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "含30度角的直角三角形",
+     "圆周角定理及推论"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c7430f3203c4498f81e8726d44bb2a79",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB\\mathrm{=}90{}\\degree $ ，以 $AC$ 边为直径作 $\\odot O$ 交 $AB$ 于点 $D$ ，连接 $DO$ 并延长交 $BC$ 的延长线于点 $E$ ，点 $P$ 为 $BC$ 的中点，连接 $DP$ ．（1）求证： $PD$ 是 $\\odot O$ 的切线；​​​​​​​‌（2）若 $\\odot O$ 的半径为 ${\\rm 2，}\\angle B=30{}\\degree $ ，求 $PE$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2） $4\\sqrt {3}$",
+    "values": [
+     "（1）见详解（2） $4\\sqrt {3}$"
+    ],
+    "expected": "（1）见详解（2） $4\\sqrt {3}$",
+    "reference": "（1）见详解（2） $4\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：如图，连接 $CD$ ．"
+    },
+    {
+     "step": 2,
+     "text": "$\\because $  $AC$ 为 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $  $\\angle CDA=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $  $\\angle CDB=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $ 点 $P$ 为 $BC$ 的中点，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $  $PD=\\frac {1}{2}BC=BP$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $  $\\angle B=\\angle PDB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because $  $\\angle ACB\\mathrm{=}90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $  $\\angle B+\\angle CAB=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $  $\\angle PDB+\\angle CAB=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because $  $OA=OD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $  $\\angle ODA=\\angle CAB$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $  $\\angle PDB+\\angle ODA=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore $  $\\angle PDO=90{}\\degree $ ，即 $OD\\bot PD$ ，"
+    },
+    {
+     "step": 15,
+     "text": "又 $\\because $  $OD$ 为 $\\odot O$ 的半径，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $  $PD$ 是 $\\odot O$ 的切线；"
+    },
+    {
+     "step": 17,
+     "text": "（2）解： $\\because $  $\\angle B=\\angle PDB$ ， $\\angle B=30{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $\\angle PDB=30{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\angle EPD=\\angle B+\\angle PDB=60{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because $  $\\angle PDE=90{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\angle E=30{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because $  $\\angle ACB\\mathrm{=}90{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $  $\\angle ACE=90{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\because $  $\\odot O$ 的半径为2，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore $  $OE=2OC=2\\times 2=4$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $  $DE=OD+OE=2+4=6$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\because $ 在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}PDE$ 中， $\\angle E=30{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore $  $PD=\\frac {1}{2}PE$ ，"
+    },
+    {
+     "step": 29,
+     "text": "由勾股定理得， $PD{^{2}}+DE{^{2}}=PE{^{2}}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "即 ${\\left({\\frac {1}{2}PE}\\right)^{2}}+6{^{2}}=PE{^{2}}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得： $PE=4\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "圆周角定理及推论",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b08409ac95404c55802876c7c6bf789d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "图，AB是 $\\odot O$ 的弦，D为半径OA的中点，过点D作 $CD\\bot OA$ 交弦AB于点E，交 $\\odot O$ 于点F，且CE＝CB，连接AF，BF．(1)求证：BC是 $\\odot O$ 的切线；​​​​​​​‌(2)求∠ABF的度数；(3)如果BE＝4， ${\\sin}\\angle OAB=\\frac {1}{2}$ ，求 $\\odot O$ 的半径．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $30{}^\\circ $(3) $2\\sqrt {3}$",
+    "values": [
+     "(1)见解析(2) $30{}^\\circ $(3) $2\\sqrt {3}$"
+    ],
+    "expected": "(1)见解析(2) $30{}^\\circ $(3) $2\\sqrt {3}$",
+    "reference": "(1)见解析(2) $30{}^\\circ $(3) $2\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)"
+    },
+    {
+     "step": 2,
+     "text": "明：连接OB，如图，"
+    },
+    {
+     "step": 4,
+     "text": "∵OB＝OA，CE＝CB，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠OAB＝∠OBA，∠CEB＝∠ABC，"
+    },
+    {
+     "step": 6,
+     "text": "∵CD⊥OA，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠OAB＋∠AED＝90°，"
+    },
+    {
+     "step": 8,
+     "text": "∵∠AED＝∠CEB＝∠ABC，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠OBA＋∠ABC＝90°，"
+    },
+    {
+     "step": 10,
+     "text": "∴∠OBC=90°，"
+    },
+    {
+     "step": 11,
+     "text": "∴BC是⊙O的切线；"
+    },
+    {
+     "step": 12,
+     "text": "(2)"
+    },
+    {
+     "step": 13,
+     "text": "：连接OF，如图，"
+    },
+    {
+     "step": 15,
+     "text": "∵DA＝DO，CD⊥OA，∴FA＝FO，"
+    },
+    {
+     "step": 16,
+     "text": "∵OA＝OF，∴△OAF是等边三角形，"
+    },
+    {
+     "step": 17,
+     "text": "∴∠AOF＝60°，∴ $\\angle ABF=\\frac {1}{2}\\angle AOF=30{}^\\circ $ ；"
+    },
+    {
+     "step": 18,
+     "text": "(3)"
+    },
+    {
+     "step": 19,
+     "text": "：如图，过O作OH⊥AB于H，"
+    },
+    {
+     "step": 21,
+     "text": "∵sin∠OAB= $\\frac {1}{2}$ ，∴∠OAB=30°，"
+    },
+    {
+     "step": 22,
+     "text": "设圆的半径为r，则AD= $\\frac {1}{2}$r，"
+    },
+    {
+     "step": 23,
+     "text": "Rt△ADE中，AE= $\\frac {AD}{{\\cos}\\angle DAE}$ = $\\frac {\\sqrt {3}r}{3}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "Rt△AOH中，AH=AOcos∠OAH= $\\frac {\\sqrt {3}r}{2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "OH⊥AB，则AH= $\\frac {1}{2}$AB= $\\frac {1}{2}$ （AE+BE）= $\\frac {1}{2}$ （ $\\frac {\\sqrt {3}r}{3}$ +4），"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\frac {\\sqrt {3}r}{2}$ = $\\frac {1}{2}$ （ $\\frac {\\sqrt {3}r}{3}$ +4），解得：r= $2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\odot O$ 的半径为： $2\\sqrt {3}$ ；"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "等腰三角形的性质",
+     "垂径定理的应用",
+     "圆周角定理及推论",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:78d8c2801993433fa539bdf5c944336d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ 为的直径，点C、点D为 $\\odot O$ 上异于A、B的两点，连接 $CD$ ，过点C作 $CE\\bot DB$ ，交 $DB$ 的延长线于点E，连接 $AC、AD$ ．（1）若 $\\angle ABD=2\\angle BDC$ ，求证： $CE$ 是 $\\odot O$ 的切线；​​​​​​​‌（2）若 $\\odot O$ 的半径为 $2\\sqrt {10}$ ， ${\\tan}\\angle BDC=\\frac {1}{3}$ ，求 $AC$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2）12",
+    "values": [
+     "（1）见详解（2）12"
+    ],
+    "expected": "（1）见详解（2）12",
+    "reference": "（1）见详解（2）12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：连接 $OC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $OC=OA$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle OCA=\\angle OAC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle COB=2\\angle OAC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\angle BDC=\\angle OAC，\\angle ABD=2\\angle BDC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle COB=\\angle ABD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OC/\\mskip-4mu/DE$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $CE\\bot DB，\\angle CED=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle OCE=90{}\\degree ，OC\\bot CE$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $CE$ 是 $\\odot O$ 的切线．"
+    },
+    {
+     "step": 12,
+     "text": "（2）连接 $BC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle BDC=\\angle BAC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ ${\\tan}\\angle BAC={\\tan}\\angle BDC=\\frac {1}{3}$"
+    },
+    {
+     "step": 16,
+     "text": "∵ $AB$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle BCA=90{}\\degree ，$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\frac {BC}{AC}=\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "设 $BC=x，AC=3x$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $AB=\\sqrt {10}x$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\odot O$ 的半径为 $2\\sqrt {10}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\sqrt {10}x=4\\sqrt {10}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $x=4$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $AC=3x=12$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "解直角三角形",
+     "半圆（或直径）所对的圆周角是直角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:826ffd8c52f248dd88c01afff0f3b53d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ 为⊙O直径，C为⊙O上一点，点D是 $\\overset{\\frown}{{BC}}$ 的中点， $DE\\mathrm{⊥}AC$ 于 ${\\rm \\mathit{E}，}DF\\bot AB$ 于F．(1)求证： $DE$ 是⊙O的切线；​​​​​​​‌(2)若 $OF=4$ ，求 $AC$ 的长度．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析;(2)8.",
+    "values": [
+     "(1)见解析;(2)8."
+    ],
+    "expected": "(1)见解析;(2)8.",
+    "reference": "(1)见解析;(2)8."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）连接 $OD,AD$ ,"
+    },
+    {
+     "step": 3,
+     "text": "∵点D是 $\\overset{\\frown}{{BC}}$ 的中点，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BAD=\\angle CAD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $OD=OA$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle BAD=\\angle ODA$ ,"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle ODA=\\angle CAD$ ,"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OD{\\rm{/\\mskip-4mu/}}AE$ ,"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ODE+\\angle E=180{}\\degree $ ,"
+    },
+    {
+     "step": 10,
+     "text": "∵ $DE\\bot AC$ 于E，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle E=90{}\\degree $ ,"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle ODE=90{}\\degree $ ,"
+    },
+    {
+     "step": 13,
+     "text": "∴ $OD⊥DE$ ,"
+    },
+    {
+     "step": 14,
+     "text": "又∵ $OD$ 是半径，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $DE$ 是⊙O的切线."
+    },
+    {
+     "step": 16,
+     "text": "（2）过点O作 $OH\\bot AC{\\rm \\mathit{，}}$ 垂足为H．"
+    },
+    {
+     "step": 18,
+     "text": "∴ $AH=\\frac {1}{2}AC,\\angle OFD=\\angle AHO$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $OD{\\rm{/\\mskip-4mu/}}AE$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle DOF=\\angle A$ ．"
+    },
+    {
+     "step": 21,
+     "text": "又∵ $OD=OA$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\vartriangle OFD\\cong \\vartriangle AHO$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $OF=AH$ ,"
+    },
+    {
+     "step": 24,
+     "text": "∵ $AH=\\frac {1}{2}AC,OF=4$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AC=8$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的判定定理",
+    "knowledge_points": [
+     "切线的判定定理",
+     "垂径定理及其推论"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

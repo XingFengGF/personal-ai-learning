@@ -1,0 +1,80 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:be5a41176fe04e198ee16c65dd550a24",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知点 $P$ 在 $ΔABC$ 内，联结 $PA$ 、 $PB$ 、 $PC$ ，在 $ΔPAB$ 、 $\\Delta PBC$ 和 $ΔPAC$ 中，如果存在一个三角形与 $ΔABC$ 相似，那么就称点 $P$ 为 $ΔABC$ 的自相似点．如图，在 $Rt\\Delta ABC$ 中， $\\angle ACB=90{}^\\circ $ ， $AC=12$ ， $BC=5$ ，如果点 $P$ 为 $Rt\\Delta ABC$ 的自相似点，那么 $\\angle ACP$ 的余切值等于．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {12}{5}$",
+    "expected": "$\\frac {12}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵AC=12，BC=5，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠CAB<∠CBA，"
+    },
+    {
+     "step": 3,
+     "text": "故可在∠CAB内作∠CBP=∠CAB，"
+    },
+    {
+     "step": 4,
+     "text": "又∵点P为△ABC的自相似点，"
+    },
+    {
+     "step": 5,
+     "text": "∴过点C作CP⊥PB，并延长CP交AB于点D，"
+    },
+    {
+     "step": 6,
+     "text": "则△BPC∽△ACB，"
+    },
+    {
+     "step": 7,
+     "text": "∴点P为△ABC的自相似点，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠BCP=∠CBA，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠ACP=∠BAC，"
+    },
+    {
+     "step": 10,
+     "text": "∴∠ACP的余切 $\\frac {AC}{BC}{\\rm{=}}\\frac {12}{5}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "故答案为： $\\frac {12}{5}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "相似三角形的性质",
+    "knowledge_points": [
+     "相似三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

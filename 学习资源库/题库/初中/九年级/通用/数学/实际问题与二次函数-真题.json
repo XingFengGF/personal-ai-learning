@@ -1,0 +1,351 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b7aa04d05da042a98f6262475a7005c1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "抛物线y＝ax^{2}+bx﹣5的图象与x轴交于A、B两点，与y轴交于点C，其中点A坐标为(﹣1，0)，一次函数y＝x+k的图象经过点B、C．（1）试求二次函数及一次函数的解析式；​​​​​​​‌（2）如图1，点D(2，0)为x轴上一点，P为抛物线上的动点，过点P、D作直线PD交线段CB于点Q，连接PC、DC，若S_{△CPD}＝3S_{△CQD}，求点P的坐标；（3）如图2，点E为抛物线位于直线BC下方图象上的一个动点，过点E作直线EG⊥x轴于点G，交直线BC于点F，当EF+ $\\frac {\\sqrt {2}}{2}$ CF的值最大时，求点E的坐标．",
+   "options": [],
+   "answer": {
+    "value": "（1）y＝x^{2}﹣4x﹣5，y＝x﹣5；（2）( $\\frac {5+\\sqrt {73}}{2}$ ， $\\frac {19+\\sqrt {73}}{2}$ )或( $\\frac {5-\\sqrt {73}}{2}$ ， $\\frac {19-\\sqrt {73}}{2}$ )或(2，﹣9)或(3，﹣8)；（3）E(3，﹣8)",
+    "values": [
+     "（1）y＝x^{2}﹣4x﹣5，y＝x﹣5；（2）( $\\frac {5+\\sqrt {73}}{2}$ ， $\\frac {19+\\sqrt {73}}{2}$ )或( $\\frac {5-\\sqrt {73}}{2}$ ， $\\frac {19-\\sqrt {73}}{2}$ )或(2，﹣9)或(3，﹣8)；（3）E(3，﹣8)"
+    ],
+    "expected": "（1）y＝x^{2}﹣4x﹣5，y＝x﹣5；（2）( $\\frac {5+\\sqrt {73}}{2}$ ， $\\frac {19+\\sqrt {73}}{2}$ )或( $\\frac {5-\\sqrt {73}}{2}$ ， $\\frac {19-\\sqrt {73}}{2}$ )或(2，﹣9)或(3，﹣8)；（3）E(3，﹣8)",
+    "reference": "（1）y＝x^{2}﹣4x﹣5，y＝x﹣5；（2）( $\\frac {5+\\sqrt {73}}{2}$ ， $\\frac {19+\\sqrt {73}}{2}$ )或( $\\frac {5-\\sqrt {73}}{2}$ ， $\\frac {19-\\sqrt {73}}{2}$ )或(2，﹣9)或(3，﹣8)；（3）E(3，﹣8)"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵抛物线y＝ax^{2}+bx﹣5的图象与y轴交于点C，"
+    },
+    {
+     "step": 2,
+     "text": "∴C（0，﹣5），"
+    },
+    {
+     "step": 3,
+     "text": "∵一次函数y＝x+k的图象经过点B、C，"
+    },
+    {
+     "step": 4,
+     "text": "∴k＝﹣5，"
+    },
+    {
+     "step": 5,
+     "text": "∴B（5，0），"
+    },
+    {
+     "step": 6,
+     "text": "设抛物线的解析式为y＝a（x+1）（x﹣5）＝ax^{2}﹣4ax﹣5a，"
+    },
+    {
+     "step": 7,
+     "text": "∴﹣5a＝﹣5，"
+    },
+    {
+     "step": 8,
+     "text": "∴a＝1，"
+    },
+    {
+     "step": 9,
+     "text": "∴二次函数的解析式为y＝x^{2}﹣4x﹣5，一次函数的解析式为y＝x﹣5．"
+    },
+    {
+     "step": 10,
+     "text": "（2）①当点P在直线BC的上方时，如图2﹣1中，作DH∥BC交y轴于H，过点D作直线DT交y轴于T，交BC于K，作PT∥BC交抛物线于P，直线PD交抛物线于Q．"
+    },
+    {
+     "step": 12,
+     "text": "∵S_{△CPD}＝3S_{△CQD}，"
+    },
+    {
+     "step": 13,
+     "text": "∴PD＝3DQ，"
+    },
+    {
+     "step": 14,
+     "text": "∵PT∥DH∥BC，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\frac {PD}{DQ}=\\frac {DT}{DK}=\\frac {TH}{HC}=3$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵D（2，0），B（5，0），C（﹣5，0），"
+    },
+    {
+     "step": 17,
+     "text": "∴OA＝OB＝5，OD＝OH＝2，"
+    },
+    {
+     "step": 18,
+     "text": "∴HC＝3，"
+    },
+    {
+     "step": 19,
+     "text": "∴TH＝9，OT＝7，"
+    },
+    {
+     "step": 20,
+     "text": "∴直线PT的解析式为y＝x+7，"
+    },
+    {
+     "step": 21,
+     "text": "由 $\\begin{cases}y=x+7\\\\y=x{^{2}}-4x-5\\end{cases}$ ，解得 $\\begin{cases}x=\\frac {5+\\sqrt {73}}{2}\\\\y=\\frac {19+\\sqrt {73}}{2}\\end{cases}$ 或 $\\begin{cases}x=\\frac {5-\\sqrt {73}}{2}\\\\y=\\frac {19-\\sqrt {73}}{2}\\end{cases}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴P（ $\\frac {5+\\sqrt {73}}{2}$ ， $\\frac {19+\\sqrt {73}}{2}$ ）或（ $\\frac {5-\\sqrt {73}}{2}$ ， $\\frac {19-\\sqrt {73}}{2}$ ），"
+    },
+    {
+     "step": 23,
+     "text": "②当点P在直线BC的下方时，如图2﹣2中，"
+    },
+    {
+     "step": 25,
+     "text": "当点P与抛物线的顶点（2，﹣9）重合时，PD＝9．DQ＝3，"
+    },
+    {
+     "step": 26,
+     "text": "∴PQ＝3DQ，"
+    },
+    {
+     "step": 27,
+     "text": "∴S_{△CPD}＝3S_{△CQD}，"
+    },
+    {
+     "step": 28,
+     "text": "过点P作PP′∥BC，此时点P′也满足条件，"
+    },
+    {
+     "step": 29,
+     "text": "∵直线PP′的解析式为y＝x﹣11，"
+    },
+    {
+     "step": 30,
+     "text": "由 $\\begin{cases}y=x-11\\\\y=x{^{2}}-4x-5\\end{cases}$ ，解得 $\\begin{cases}x=2\\\\y=-9\\end{cases}$ 或 $\\begin{cases}x=3\\\\y=-8\\end{cases}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴P′（2，﹣9），P′（3，﹣8），"
+    },
+    {
+     "step": 32,
+     "text": "综上所述，满足条件的点P的坐标为（ $\\frac {5+\\sqrt {73}}{2}$ ， $\\frac {19+\\sqrt {73}}{2}$ ）"
+    },
+    {
+     "step": 33,
+     "text": "或（ $\\frac {5-\\sqrt {73}}{2}$ ， $\\frac {19-\\sqrt {73}}{2}$ ）或（2，﹣9）或（3，﹣8）．"
+    },
+    {
+     "step": 34,
+     "text": "（3）设E（m，m^{2}﹣4m﹣5），则F（m，m﹣5），"
+    },
+    {
+     "step": 35,
+     "text": "∴EF＝（m﹣5）﹣（m^{2}﹣4m﹣5）＝5m﹣m^{2}，CF＝ $\\sqrt {2}$ m，"
+    },
+    {
+     "step": 36,
+     "text": "∴EF+ $\\frac {\\sqrt {2}}{2}$ CF＝﹣m^{2}+6m＝﹣（m﹣3）^{2}+9，"
+    },
+    {
+     "step": 37,
+     "text": "∵﹣1＜0，"
+    },
+    {
+     "step": 38,
+     "text": "∴m＝3时，EF+ $\\frac {\\sqrt {2}}{2}$ CF的值最大，此时E（3，﹣8）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实际问题与二次函数",
+    "knowledge_points": [
+     "实际问题与二次函数",
+     "平行线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:314e52d73fe94adeb08dddf6bc78bf71",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "定义：在平面直角坐标系中，将点P绕点T(t，0)(1＞0)旋转180°得到点Q，则称点Q为点P的“发展点”．(1)当t=2时，点(0，0)的“发展点”坐标为，点(-1，-1)的“发展点”坐标为．(2)若t＞3，则点(3，4)的“发展点”的横坐标为(用含t的代数式表示)．(3)若点P在直线y=2x+6上，其“发展点”Q在直线y=2x-8上，求点T的坐标．(4)点P(3，3)在抛物线y=-x^{2}+k上，点M在这条抛物线上，点Q为点P的“发展点”．若△PMQ是以点M为直角顶点的等腰直角三角形，求t的值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）（4，0），（5，1）；（2）2t-3；（3）点T的坐标为（ $\\frac {1}{2}$ ，0）；（4）t= $\\frac {-7+\\sqrt {73}}{2}$  或t=7．",
+    "values": [
+     "（1）（4，0），（5，1）；（2）2t-3；（3）点T的坐标为（ $\\frac {1}{2}$ ，0）；（4）t= $\\frac {-7+\\sqrt {73}}{2}$  或t=7．"
+    ],
+    "expected": "（1）（4，0），（5，1）；（2）2t-3；（3）点T的坐标为（ $\\frac {1}{2}$ ，0）；（4）t= $\\frac {-7+\\sqrt {73}}{2}$  或t=7．",
+    "reference": "（1）（4，0），（5，1）；（2）2t-3；（3）点T的坐标为（ $\\frac {1}{2}$ ，0）；（4）t= $\\frac {-7+\\sqrt {73}}{2}$  或t=7．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）把（0，0）绕点（2，0）旋转180°得到点的坐标为（4，0）；把（-1，-1）绕点（2，0）旋转180°得到点的坐标为（5，1）；"
+    },
+    {
+     "step": 2,
+     "text": "（2）把（3，4）绕点（t，0）旋转180°得到点的坐标为（2t-3，-4）； ，"
+    },
+    {
+     "step": 3,
+     "text": "故点（3,4)的“发展点”的横坐标为2t-3；"
+    },
+    {
+     "step": 4,
+     "text": "（3）设点P的坐标为（m，2m+6），则点Q的坐标为（2t-m，-2m-6）．"
+    },
+    {
+     "step": 5,
+     "text": "把（2t-m，-2m-6）代入y=2x-8，得2（2t-m）-8=-2m-6，解得t= $\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 6,
+     "text": "∴点T的坐标为（ $\\frac {1}{2}$ ，0）．"
+    },
+    {
+     "step": 7,
+     "text": "（4）把（3，3）代入y= -x^{2}+k得，-3^{2}+k=3，解得k=12．"
+    },
+    {
+     "step": 8,
+     "text": "∴抛物线所对应的函数表达式为y= -x^{2}+12．"
+    },
+    {
+     "step": 9,
+     "text": "∵△PMQ是以点M为直角顶点的等腰直角三角形，T为PQ的中点，"
+    },
+    {
+     "step": 10,
+     "text": "∴△PTM是以点T为直角顶点的等腰直角三角形．"
+    },
+    {
+     "step": 11,
+     "text": "当0＜t⩽3时，点M的坐标可表示为（t+3，t-3），代入y= -x^{2}+12得，"
+    },
+    {
+     "step": 12,
+     "text": "-（t+3）^{2}+12=t-3，"
+    },
+    {
+     "step": 13,
+     "text": "解得t_{1}= $\\frac {-7+\\sqrt {73}}{2}$  ，t_{ 2}= $\\frac {-7-\\sqrt {73}}{2}$ （不合题意，舍去）．"
+    },
+    {
+     "step": 14,
+     "text": "当t＞3时，点M的坐标可表示为（t-3，3-t），代入y=-x^{2}+12得，"
+    },
+    {
+     "step": 15,
+     "text": "-（t-3）^{2}+12=3-t，解得t_{1}=0（不合题意，舍去），t_{2}=7．"
+    },
+    {
+     "step": 16,
+     "text": "综上, t= $\\frac {-7+\\sqrt {73}}{2}$  或t=7．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实际问题与二次函数",
+    "knowledge_points": [
+     "实际问题与二次函数",
+     "等腰三角形的判定",
+     "旋转的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:97a29bf616c64916bfc163a2bc0f3873",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在矩形ABCD中，AD=6，AB=10，一个三角形的直角顶点E是边AB上的一动点，一直角边过点D，另一直角边与BC交于F，若AE=x，BF=y，则y关于x的函数关系的图象大致为（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "A",
+    "values": [
+     "A"
+    ],
+    "expected": "A",
+    "reference": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设AE=x，BF=y，则DE^{2}=6^{2}+x2，EF^{2}=（10-x）^{2}+y^{2}，DF^{2}=（6-y）^{2}+10^{2}；"
+    },
+    {
+     "step": 2,
+     "text": "∵△DEF为直角三角形，"
+    },
+    {
+     "step": 3,
+     "text": "∴DE^{2}+EF^{2}=DF^{2}，"
+    },
+    {
+     "step": 4,
+     "text": "即6^{2}+x^{2}+（10-x）^{2}+y^{2}=（6-y）^{2}+10^{2}，"
+    },
+    {
+     "step": 5,
+     "text": "解得 $y=-\\frac {1}{6}x{^{2}}+\\frac {5}{3}x=\\frac {1}{6}(x-5){^{2}}+\\frac {25}{6}$"
+    },
+    {
+     "step": 6,
+     "text": "根据函数关系式可看出A中的函数图象与之对应．"
+    },
+    {
+     "step": 7,
+     "text": "故答案为A."
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实际问题与二次函数",
+    "knowledge_points": [
+     "实际问题与二次函数"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

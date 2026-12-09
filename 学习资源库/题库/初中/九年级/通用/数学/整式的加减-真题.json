@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:19dd4c862c284a67b22d422189243f27",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一个四位正整数 $A=2000a+120b+10c+d+3$ ，其中 $1\\leqslant a$ ， $b\\leqslant 4$ ， $1\\leqslant 2b+c\\leqslant 9$ ， $0\\leqslant d\\leqslant 6$ ，且 $a$ ， $b$ ， $c$ ， $d$ 均为整数． $A$ 的千位数字与十位数字之和等于百位数字与个位数字之和，将 $A$ 的千位数字和百位数字组成的两位数记为 $s$ ，十位数字和个位数字组成的两位数记为 $t$ ．记 $A$ 的千位数字与个位数字的乘积为 $P\\left ({A}\\right )$ ，百位数字与十位数字的乘积为 $Q\\left ({A}\\right )$ ．若 $s+t$ 被7除余4，则 $b+d=$，在此条件下，当 $P\\left ({A}\\right )-Q\\left ({A}\\right )=k{{}^{2}}-4$ （ $k$ 为整数）时，最大的四位正整数 $A=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "6     8316",
+    "expected": "6     8316"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由题干可得：千位数字 $2a$ ，百位数字b，十位数字 $2b+c$ ，个位数字 $d+3$"
+    },
+    {
+     "step": 2,
+     "text": "$\\left \\{\\begin{array}{l}2a+2b+c=b+d+3\\\\\\left ({2a+b+2b+c+d+3}\\right )\\div 7=m\\cdots \\cdots 4，m为整数\\end{array}\\right.$"
+    },
+    {
+     "step": 3,
+     "text": "可得： $b+d=\\frac {7}{2}m-1$"
+    },
+    {
+     "step": 4,
+     "text": "∵ $1\\mathrm{\\leqslant }b\\mathrm{\\leqslant }4$ ， $0\\leqslant d\\leqslant 6$ 且为整数"
+    },
+    {
+     "step": 5,
+     "text": "∴ $b+d=6$"
+    },
+    {
+     "step": 6,
+     "text": "（2） $P\\left ({A}\\right )-Q\\left ({A}\\right )=2a\\left ({d+3}\\right )-b\\left ({2b+c}\\right )=k{{}^{2}}-4$"
+    },
+    {
+     "step": 7,
+     "text": "$18a-2ab-2b{{}^{2}}-bc=k{{}^{2}}-4$"
+    },
+    {
+     "step": 8,
+     "text": "由 $2a+2b+c=b+d+3$ 可得："
+    },
+    {
+     "step": 9,
+     "text": "$18a-2ab-2b{{}^{2}}-bc=18a-9b$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $9\\left ({2a-b}\\right )=k{{}^{2}}-4$"
+    },
+    {
+     "step": 11,
+     "text": "等号左边是9的倍数，∴ $2a-b=5,b+d=6,2a+2b+c=9$"
+    },
+    {
+     "step": 12,
+     "text": "个位越大，A越大，所以A最大＝8316"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "整式的加减",
+    "knowledge_points": [
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b5be79743a974ba5979bac3d8a316c83",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $▱ABCD$ 中，点E是AB的中点，点F是BC的中点．若 $△BEF$ 的面积为4，则 $▱ABCD$ 的面积为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "32",
+    "expected": "32"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连接 $AC$ ， $AF$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 点 $E$ 是 $AB$ 的中点，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $  $S{{}_{\\vartriangle BEF}}=S{{}_{\\vartriangle AEF}}=\\frac {1}{2}S{{}_{\\vartriangle ABF}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $ 点 $F$ 是 $BC$ 的中点，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $  $S{{}_{\\mathrm{△}ABF}}=\\frac {1}{2}S{{}_{\\mathrm{△}ABC}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $  $S{{}_{\\vartriangle BEF}}=\\frac {1}{4}S{{}_{\\vartriangle ABC}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "已知 $S{{}_{\\mathrm{△}BEF}}=4$ ，那么 $S{{}_{\\vartriangle ABC}}=4\\times 4=16$ ，"
+    },
+    {
+     "step": 9,
+     "text": "因为四边形 $ABCD$ 是平行四边形，根据平行四边形的性质，平行四边形的对角线将平行四边形分成两个面积相等的三角形，"
+    },
+    {
+     "step": 10,
+     "text": "即 $S{{}_{\\mathrm{△}ABC}}=S{{}_{\\mathrm{△}ADC}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "所以平行四边形 $ABCD$ 的面积 $S=2S{{}_{\\vartriangle ABC}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "由 $S{{}_{ΔABC}}=16$ ，可得 $S=2\\times 16=32$ ，"
+    },
+    {
+     "step": 13,
+     "text": "综上，平行四边形 $ABCD$ 的面积为32．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的性质",
+    "knowledge_points": [
+     "平行四边形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

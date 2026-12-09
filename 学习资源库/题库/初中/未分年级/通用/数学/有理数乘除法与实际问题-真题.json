@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:7592cea638e84bb1bb8481c06ad899b0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$8$$个人用$$35$$天完成了某项工程的$$\\frac{1}{3}$$．此时，又增加$$6$$个人，那么要完成剩余的工程，还需要的天数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$18$$"
+    },
+    {
+     "key": "B",
+     "text": "$$35$$"
+    },
+    {
+     "key": "C",
+     "text": "$$40$$"
+    },
+    {
+     "key": "D",
+     "text": "$$60$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "总工程量的$$\\frac{1}{3}$$为$$8\\times 35=280$$（人$$\\cdot $$天），  还有$$\\frac{2}{3}$$，即$$2\\times 280=560$$（人$$\\cdot $$天），  要完成剩余的工程，还需要$$\\frac{560}{8+6}=40$$（天）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数乘除法与实际问题",
+    "knowledge_points": [
+     "有理数乘除法与实际问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

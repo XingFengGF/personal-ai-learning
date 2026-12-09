@@ -1,0 +1,301 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:dc0e28db986848ac89aab39f4e7b7db1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "我们知道，任意一个正整数k都可以进行这样的分解： $k=m\\times n$ （m，n是正整数，且 $m\\leqslant n$ ），在k的所有这种分解中，如果m，n两因数之差的绝对值最小，我们就称m×n是k的最佳分解，并规定： $f\\left ({k}\\right )=\\frac {m}{n}$ ．例如：18可以分解成 $1\\times 18$ ， $2\\times 9$ 或 $3\\times 6$ ，因为 $18-1>9-2>6-3$ ，所以 $3\\times 6$ 是18的最佳分解，所以 $f\\left ({18}\\right )=\\frac {3}{6}=\\frac {1}{2}$ ．【探索规律】（1） $f\\left ({20}\\right )=$；​​​​​​​‌ $f\\left ({36}\\right )=$；（2）若x是正整数，猜想 $f\\left ({x{^{2}}+2x}\\right )=$．【应用规律】（3）若 $f\\left ({x{^{2}}+2x}\\right )=\\frac {2021}{2022}$ ，其中x是正整数，求x的值；（4）若 $f\\left ({x{^{2}}-48}\\right )=1$ ，其中x是正整数，尝试直接写出所有x的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {4}{5}$ ；1；（2） $\\frac {x}{x+2}$ ；（3）4042；（4）7或8或13",
+    "values": [
+     "（1） $\\frac {4}{5}$ ；1；（2） $\\frac {x}{x+2}$ ；（3）4042；（4）7或8或13"
+    ],
+    "expected": "（1） $\\frac {4}{5}$ ；1；（2） $\\frac {x}{x+2}$ ；（3）4042；（4）7或8或13",
+    "reference": "（1） $\\frac {4}{5}$ ；1；（2） $\\frac {x}{x+2}$ ；（3）4042；（4）7或8或13"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）20可以分解成 $1\\times 20$ ， $2\\times 10$ 或 $4\\times 5$ ，因为 $20-1>10-2>5-4$ ，"
+    },
+    {
+     "step": 2,
+     "text": "所以 $4\\times 5$ 是20的最佳分解，"
+    },
+    {
+     "step": 3,
+     "text": "所以 $f\\left ({20}\\right )=\\frac {4}{5}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "36可以分解成 $1\\mathrm{×}36$ ， $2\\times 18$ ， $3\\times 12$ ， $4\\times 9$ 或 $6\\times 6$ ，因为 $36-1>18-2>12-3>9-4>6-6$ ，"
+    },
+    {
+     "step": 5,
+     "text": "所以 $6\\times 6$ 是 $36$ 的最佳分解，"
+    },
+    {
+     "step": 6,
+     "text": "所以 $f\\left ({20}\\right )=\\frac {6}{6}=1$ ."
+    },
+    {
+     "step": 7,
+     "text": "（2）∵ $x{^{2}}+2x=x\\left ({x+2}\\right )$ ，且 $x<x+2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $f\\left ({x{^{2}}+2x}\\right )=\\frac {x}{x+2}$ ."
+    },
+    {
+     "step": 9,
+     "text": "（3）∵ $f\\left ({x{^{2}}+2x}\\right )=\\frac {2021}{2022}$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {x}{x+2}=\\frac {2021}{2022}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得： $x=4042$ ，"
+    },
+    {
+     "step": 12,
+     "text": "经检验 $x=4042$ 是原方程的解，且符合题意；"
+    },
+    {
+     "step": 13,
+     "text": "∴x的值为4042；"
+    },
+    {
+     "step": 14,
+     "text": "（4）∵ $f\\left ({x{^{2}}-48}\\right )=1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴可设 $t{^{2}}=x{^{2}}-48$ ，且t为正整数，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $x{^{2}}-t{^{2}}=48$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\left ({x+t}\\right )\\left ({x-t}\\right )=48$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵t，x均为正整数， $48=1\\times 48=2\\times 24=3\\times 16=4\\times 12=6\\times 8$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\begin{cases}x+t=48\\\\x-t=1\\end{cases}$ 或 $\\begin{cases}x+t=24\\\\x-t=2\\end{cases}$ 或 $\\begin{cases}x+t=16\\\\x-t=3\\end{cases}$ 或 $\\begin{cases}x+t=12\\\\x-t=4\\end{cases}$ 或 $\\begin{cases}x+t=8\\\\x-t=6\\end{cases}$"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\begin{cases}x=\\frac {49}{2}\\\\t=\\frac {47}{2}\\end{cases}$ （舍去）或 $\\begin{cases}x=13\\\\t=11\\end{cases}$ 或 $\\begin{cases}x=\\frac {19}{2}\\\\t=\\frac {13}{2}\\end{cases}$ （舍去）或 $\\begin{cases}x=8\\\\t=4\\end{cases}$ 或 $\\begin{cases}x=7\\\\t=1\\end{cases}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴所有x的值为7或8或13．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "因式分解的应用",
+    "knowledge_points": [
+     "因式分解的应用",
+     "解分式方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7cfa6ae08b39402ebd61ef379b31b7cc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【提出问题】某数学活动小组对多项式乘法进行如下探究：① $\\left ({x+1}\\right )\\left ({x+5}\\right )=x{^{2}}+6x+5$ ；​​​​​​​‌② $\\left ({x-3}\\right )\\left ({x-2}\\right )=x{^{2}}-5x+6$ ；③ $\\left ({y+4}\\right )\\left ({y-2}\\right )=y{^{2}}+2y-8$ ．我们发现，形如 $\\left ({x+p}\\right )\\left ({x+q}\\right )$ 的两个多项式相乘，其结果一定为 $x{^{2}}+\\left ({p+q}\\right )x+pq$ （p，q为整数）．因式分解是与整式乘法是方向相反的变形，故有 $x{^{2}}+\\left ({p+q}\\right )x+pq=\\left ({x+p}\\right )\\left ({x+q}\\right )$ 即可将形如 $x{^{2}}+\\left ({p+q}\\right )x+pq$ 的多项式因式分解成 $\\left ({x+p}\\right )\\left ({x+q}\\right )$ （p，q为整数）．例如： $y{^{2}}+7y+10=y{^{2}}+\\left ({2+5}\\right )y+2\\times 5=\\left ({y+2}\\right )\\left ({y+5}\\right )$ ．【初步应用】（1）用上面的方法分解因式： $y{^{2}}+7y-18=$．【类比应用】（2）规律应用：若 $x{^{2}}+\\left ({m-3}\\right )x-6$ 可用以上方法进行因式分解，则整数m的所有可能值是．【拓展应用】（3）分解因式： ${\\left({a+b}\\right)^{2}}-3\\left ({a+b}\\right )-18$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\left ({y-2}\\right )\\left ({y+9}\\right ){\\rm （2）8}$ 或 $\\pm 2$ 或 ${\\rm 4（3）}\\left ({a+b-6}\\right )\\left ({a+b+3}\\right )$",
+    "values": [
+     "（1） $\\left ({y-2}\\right )\\left ({y+9}\\right ){\\rm （2）8}$ 或 $\\pm 2$ 或 ${\\rm 4（3）}\\left ({a+b-6}\\right )\\left ({a+b+3}\\right )$"
+    ],
+    "expected": "（1） $\\left ({y-2}\\right )\\left ({y+9}\\right ){\\rm （2）8}$ 或 $\\pm 2$ 或 ${\\rm 4（3）}\\left ({a+b-6}\\right )\\left ({a+b+3}\\right )$",
+    "reference": "（1） $\\left ({y-2}\\right )\\left ({y+9}\\right ){\\rm （2）8}$ 或 $\\pm 2$ 或 ${\\rm 4（3）}\\left ({a+b-6}\\right )\\left ({a+b+3}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $y{^{2}}+7y-18$"
+    },
+    {
+     "step": 2,
+     "text": "$=y{^{2}}+\\left ({-2+9}\\right )y+\\left ({-2}\\right )\\times 9$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\left ({y-2}\\right )\\left ({y+9}\\right )$ ;"
+    },
+    {
+     "step": 4,
+     "text": "（2）∵ $-6=\\left ({-1}\\right )\\times 6=1\\times \\left ({-6}\\right )=\\left ({-2}\\right )\\times 3=2\\times \\left ({-3}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x{^{2}}+\\left ({-1+6}\\right )x-6=\\left ({x-1}\\right )\\left ({x+6}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$x{^{2}}+\\left ({1-6}\\right )x-6=\\left ({x+1}\\right )\\left ({x-6}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$x{^{2}}+\\left ({-2+3}\\right )x-6=\\left ({x-2}\\right )\\left ({x+3}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$x{^{2}}+\\left ({2-3}\\right )x-6=\\left ({x+2}\\right )\\left ({x-3}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴整数 $m-3$ 的值可能为 $-1+6=5$ 或 $1-6=-5$ 或 $-2+3=1$ 或 $2-3=-1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴整数m的值可能是8或 $\\pm 2$ 或4."
+    },
+    {
+     "step": 11,
+     "text": "（3） ${\\left({a+b}\\right)^{2}}-3\\left ({a+b}\\right )-18$"
+    },
+    {
+     "step": 12,
+     "text": "$={\\left({a+b}\\right)^{2}}+\\left ({-6+3}\\right )\\left ({a+b}\\right )+\\left ({-6\\times 3}\\right )$"
+    },
+    {
+     "step": 13,
+     "text": "$=\\left ({a+b-6}\\right )\\left ({a+b+3}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "因式分解的应用",
+    "knowledge_points": [
+     "因式分解的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c130501873f9481e80e501fcd7b15427",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读材料：利用公式法，可以将一些形如 $ax{^{2}}+bx+c\\left ({a\\ne 0}\\right )$ 的多项式变形为 $a{\\left({x+m}\\right)^{2}}+n$ 的形式，我们把这样的变形方法叫做多项式 $ax{^{2}}+bx+c\\left ({a\\ne 0}\\right )$ 的配方法，运用多项式的配方法及平方差公式能对一些多项式进行因式分解例如：$x{^{2}}+4x-5=x{^{2}}+4x+{\\left({\\frac {4}{2}}\\right)^{2}}-{\\left({\\frac {4}{2}}\\right)^{2}}-5={\\left({x+2}\\right)^{2}}-9=\\left ({x+2+3}\\right )\\left ({x+2-3}\\right )=\\left ({x+5}\\right )\\left ({x-1}\\right )$ ．根据以上材料，解答下列问题．（1）分解因式（利用公式法）： $x{^{2}}+2x-8$ ；​​​​​​​‌（2）求多项式 $x{^{2}}+4x-3$ 的最小值；（3）已知a，b，c是 $\\vartriangle ABC$ 的三边长，且满足 $a{^{2}}+b{^{2}}+c{^{2}}+50=6a+8b+10c$ ，求 $\\vartriangle ABC$ 的周长．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\left ({x-2}\\right )\\left ({x+4}\\right )$（2） $-7$（3）12",
+    "values": [
+     "（1） $\\left ({x-2}\\right )\\left ({x+4}\\right )$（2） $-7$（3）12"
+    ],
+    "expected": "（1） $\\left ({x-2}\\right )\\left ({x+4}\\right )$（2） $-7$（3）12",
+    "reference": "（1） $\\left ({x-2}\\right )\\left ({x+4}\\right )$（2） $-7$（3）12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $x{^{2}}+2x-8$"
+    },
+    {
+     "step": 2,
+     "text": "$=x{^{2}}+2x+1-1-8$"
+    },
+    {
+     "step": 3,
+     "text": "$=(x+1){^{2}}-9$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\left ({x+1-3}\\right )\\left ({x+1+3}\\right )$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\left ({x-2}\\right )\\left ({x+4}\\right )$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $x{^{2}}+4x-3$  $=x{^{2}}+4x+4-4-3={\\left({x+2}\\right)^{2}}-7$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 多项式 $x{^{2}}+4x-3$ 的最小值是 $-7$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（3）解： $a{^{2}}+b{^{2}}+c{^{2}}+50=6a+8b+10c$ ，"
+    },
+    {
+     "step": 9,
+     "text": "即 $a{^{2}}+b{^{2}}+c{^{2}}+50-6a-8b-10c=0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$a{^{2}}-6a+9+b{^{2}}-8b+16+c{^{2}}-10c+25=0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "${\\left({a-3}\\right)^{2}}+{\\left({b-4}\\right)^{2}}+\\left ({c-5}\\right )=0$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore a=3$ ， $b=4$ ， $c=5$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\vartriangle ABC$ 的周长为 $3+4+5=12$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "因式分解的应用",
+    "knowledge_points": [
+     "因式分解的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:6fc13c40b9114d42a80d7f27649f042b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某项球类规则达标测验，规定满分$$100$$分，$$60$$分及格，模拟考试与正式考试形式相同，都是$$25$$道选择题，每题答对记$$4$$分，答错或不答记$$0$$分，并规定正式考试中要有$$80$$分的试题就是模拟考试中的原题．假设某人在模拟考试中答对的试题，在正式考试中仍能答对，某人欲在正式考试中确保及格，则他在模拟考试中，至少要得．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$80$$分"
+    },
+    {
+     "key": "B",
+     "text": "$$76$$分"
+    },
+    {
+     "key": "C",
+     "text": "$$75$$分"
+    },
+    {
+     "key": "D",
+     "text": "$$64$$分"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设在模拟考试中至少要得$$x$$分，则在模拟考试中至少做对$$\\frac{x}{4}$$道题，  做错或不会做的题至多是$$25-\\frac{x}{4}$$道题．  在正式考试中要出现模拟考试中$$80$$分的试题，即$$\\frac{80}{4}=20$$道题．  如果最坏的可能，即其余$$20$$分题（$$5$$道新题）某人全不会做，  而且模拟考试中$$25-\\frac{x}{4}$$道失分的题又全出现在正式考试试题之中，  并且该生在模拟考试后也没能复习纠错，仍按错误答案在正规考试中失分，  这时该生只能从$$\\frac{80}{4}-(25-\\frac{x}{4})$$道题中取得及格分，  即$$\\left[ \\frac{80}{4}-(25-\\frac{x}{4}) \\right]\\times 4\\geqslant 60$$，解得$$x\\geqslant 80$$．  即某人欲在正式考试中确保及格，则他在模拟考试中至少要得$$80$$分．选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式组的其他实际问题",
+    "knowledge_points": [
+     "不等式组的其他实际问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

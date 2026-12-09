@@ -1,0 +1,691 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d68fb03c7f93483490f5fa79b84679be",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，正六边形 $ABCDEF$ 外作正方形 $DEGH$ ，连接 $AH{\\rm{、}}BE$ 交于点O，求 $\\frac {EO}{BO}$ 的值（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {3-\\sqrt {3}}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {3-\\sqrt {3}}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {2}{3}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {2-\\sqrt {3}}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图， $AH$ 交 $ED$ 于点N，连接 $BD$ ，过点C作 $CM\\bot BD$ 于点M，"
+    },
+    {
+     "step": 3,
+     "text": "设正六边形的边长为a，则 $AB=BC=CD=DE=a$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $ 六边形 $ABCDEF$ 是正六边形，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle BCD=\\angle CDE=\\frac {\\left ({6-4}\\right )\\times 180{}^\\circ }{6}=120{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle CBD=\\angle CDB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle EDB=90{}^\\circ {\\rm{，}}BM=BC\\cdot {\\sin}\\angle CBM=\\frac {\\sqrt {3}}{2}a，DM=CD\\cdot {\\sin}\\angle CDM=\\frac {\\sqrt {3}}{2}a$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore BD=\\sqrt {3}a$ ，"
+    },
+    {
+     "step": 9,
+     "text": "同理可得 $\\angle ABD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵四边形 $EDHG$ 是正方形，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle EDH=90{}^\\circ $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore B$ 、H、D三点共线，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because ND{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\frac {NH}{NA}=\\frac {ND}{AB}=\\frac {DH}{BD}=\\frac {a}{\\sqrt {3}a}=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore ND=\\frac {\\sqrt {3}}{3}a$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because ED{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\vartriangle EON∽\\vartriangle BOA$"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\frac {EO}{BO}=\\frac {EN}{AB}=\\frac {ED-ND}{AB}=\\frac {a-\\frac {\\sqrt {3}}{3}a}{a}=\\frac {3-\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "故此题答案为A．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形的概念和性质",
+    "knowledge_points": [
+     "正多边形的概念和性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6e0a5c8439d74a4281eede5edb18299c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，点 $P$ 是边长为 $2$ 的正八边形 $ABCDEFGH$ 围成的区域（包括各边）内的一点，分别延长边 $HA$ 和边 $DC$ 相交于点 $O$ ，点 $R,Q$ 分别在射线 $ON$ 和 $OM$ 上，过点 $P$ 分别作 $PQ\\mathrm{/\\mskip-4mu/}ON$ 交 $OM$ 于点 $Q$ ， $PR\\mathrm{/\\mskip-4mu/}OM$ 交 $ON$ 于点 $R$ ．设 $OR=a$ ， $OQ=b$ ，令 $t=a+\\sqrt {2}b$ ，则 $t$ 的取值范围是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2+2\\sqrt {2}\\leqslant t\\leqslant 6+4\\sqrt {2}$",
+    "expected": "$2+2\\sqrt {2}\\leqslant t\\leqslant 6+4\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵点 $P$ 是边长为 $2$ 的正八边形 $ABCDEFGH$ 围成的区域（包括各边）内的一点，"
+    },
+    {
+     "step": 2,
+     "text": "∴正八边形的每个内角的度数为 $\\frac {180{}\\degree \\times \\left ({8-2}\\right )}{8}=135{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "如图所示，连接 $AC$ ，过点 $Q$ 作 $QI⊥OC$ 于点 $I$ ，过点 $P$ 作 $PJ⊥OC$ 于点 $J$ ，延长 $AB$ 交 $ON$ 于点 $K$ ，过点 $B$ 作 $BS\\mathrm{/\\mskip-4mu/}ON,BT\\mathrm{/\\mskip-4mu/}OM$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle BAC=\\angle BCA=\\frac {1}{2}\\left ({180{}\\degree -\\angle ABC}\\right )=\\frac {1}{2}\\times \\left ({180{}\\degree -135{}\\degree }\\right )=22.5{}\\degree $ ， $∠OAB=180{}\\degree -∠BAH=180{}\\degree -135{}\\degree =45{}\\degree =∠OCB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $∠OAC=∠OCA=∠OAB+∠BAC=45{}\\degree +22.5{}\\degree =67.5{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $OA=OC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $∠AOC=180{}\\degree -2∠OAC=180{}\\degree -2\\times 67.5{}\\degree =45{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $BS\\mathrm{/\\mskip-4mu/}ON,BT\\mathrm{/\\mskip-4mu/}OM$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴四边形 $OTBS$ 是平行四边形，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $OT=BS,OS=BT$ ， $∠O=∠BTC=∠BCT=∠BSA=∠BAS=45{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $△ABS,△BCT$ 是等腰直角三角形，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AB=BS=BT=BC=2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $PQ\\mathrm{/\\mskip-4mu/}OC,PR\\mathrm{/\\mskip-4mu/}OA$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴四边形 $PQOR$ 是平行四边形，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $PQ=OR=a,OQ=PR=b$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $∠O=45{}\\degree ,QI⊥ON$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $∠OQI=45{}\\degree ,OI=QI$ ， $\\sin ∠QOI=\\sin 45{}\\degree =\\frac {QI}{OQ}=\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $QI=\\frac {\\sqrt {2}}{2}OQ=\\frac {\\sqrt {2}}{2}b=OI$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $∠QOI=∠PRJ=45{}\\degree ,∠QIO=∠PJC=90{}\\degree ,OQ=RP$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\vartriangle OQI≌\\vartriangle RPJ\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $RJ=JP=OI=QI=\\frac {\\sqrt {2}}{2}b$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $∠AOC=∠OAB=45{}\\degree =∠BCK=∠CBK$ ， $AB=BC=2$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $△OAK,△BCK$ 是等腰直角三角形，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $CK=BK=\\frac {\\sqrt {2}}{2}$ ， $AK=OK=AB+BK=2+\\frac {\\sqrt {2}}{2}=\\frac {4+\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "当点 $P$ 与点 $B$ 重合时，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $OR=PQ=AB=a=2$ ， $OQ=PR=b=\\sqrt {2}BK=\\sqrt {2}\\times \\frac {\\sqrt {2}}{2}=1$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $t=a+\\sqrt {2}b=2+\\sqrt {2}\\times 2=2+2\\sqrt {2}$ ；"
+    },
+    {
+     "step": 30,
+     "text": "当点 $P$ 与点 $F$ 重合时，"
+    },
+    {
+     "step": 32,
+     "text": "同理， $∠PRJ=EDJ=45{}\\degree ,∠O=∠PQM=45{}\\degree $ ， $PJ⊥ON,QI⊥ON,AK⊥ON$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴点 $Q$ 与点 $\\mathrm{A}$ 重合，点 $I$ 与点 $K$ 重合，点 $C$ 与点 $R$ 重合，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $OR=PQ=a=OK+KR=2+\\sqrt {2}+\\sqrt {2}=2+2\\sqrt {2}$ ， $OQ=PR=b=\\sqrt {2}AK=\\sqrt {2}\\times \\left ({2+\\sqrt {2}}\\right )=2\\sqrt {2}+2$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $t=a+\\sqrt {2}b=\\left ({2+2\\sqrt {2}}\\right )+\\sqrt {2}\\times \\left ({2\\sqrt {2}+2}\\right )=6+4\\sqrt {2}$ ；"
+    },
+    {
+     "step": 36,
+     "text": "当点 $P$ 与点 $G$ 重合时，"
+    },
+    {
+     "step": 38,
+     "text": "同理，点 $Q$ 与点 $H$ 重合，点 $I$ 与点 $C$ 重合，点 $J$ 与点 $D$ 重合，点 $T$ 与点 $R$ 重合，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $PH=OT=a=2,OQ=PT=b=\\sqrt {2}PJ=\\sqrt {2}HC=\\sqrt {2}\\times \\left ({2+2\\sqrt {2}}\\right )=2\\sqrt {2}+4$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $t=a+\\sqrt {2}b=2+\\sqrt {2}\\times \\left ({2\\sqrt {2}+4}\\right )=6+4\\sqrt {2}$ ；"
+    },
+    {
+     "step": 41,
+     "text": "∴ $2+2\\sqrt {2}\\leqslant t\\leqslant 6+4\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形的概念和性质",
+    "knowledge_points": [
+     "正多边形的概念和性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c6c5dc211dad4de3b467596c895108e4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【问题呈现】如图1，已知 $P$ 是正方形 $A{{}_{1}}A{{}_{2}}A{{}_{3}}A{{}_{4}}$ 外一点，且满足 $\\angle PA{{}_{1}}A{{}_{2}}+\\angle PA{{}_{3}}A{{}_{2}}=180{}\\degree $ ，探究 $PA{{}_{1}}$ ， $PA{{}_{2}}$ ， $PA{{}_{3}}$ 三条线段的数量关系．小颖通过观察、分析、思考，形成了如下思路：思路一：如图2，构造 $\\mathrm{△}QA{{}_{3}}A{{}_{2}}$ 与 $△PA{{}_{1}}A{{}_{2}}$ 全等，从而得出 $PA{{}_{1}}+PA{{}_{3}}$ 与 $PA{{}_{2}}$ 的数量关系；思路二：如图3，构造 $\\vartriangle MA{{}_{1}}A{{}_{2}}$ 与 $\\mathrm{△}NA{{}_{3}}A{{}_{2}}$ 全等，从而得出 $PA{{}_{1}}+PA{{}_{3}}$ 与 $PA{{}_{2}}$ 的数量关系．（1）请参考小颖的思路，直接写出 $PA{{}_{1}}+PA{{}_{3}}$ 与 $PA{{}_{2}}$ 的数量关系；【类比探究】（2）如图4，若 $P$ 是正五边形 $A{{}_{1}}A{{}_{2}}A{{}_{3}}A{{}_{4}}A{{}_{5}}$ 外一点，且满足 $\\angle PA{{}_{1}}A{{}_{2}}+\\angle PA{{}_{3}}A{{}_{2}}=180{}\\degree $ ， $PA{{}_{1}}=11$ ， $PA{{}_{3}}=49$ ，求 $PA{{}_{2}}$ 的长度（结果精确到 $0.​​​​​​​‌1$ ，参考数据： $\\sin 54{}\\degree \\approx 0.81$ ， $\\sin 72{}\\degree \\approx 0.95$ ， ${\\cos}54{}\\degree \\approx 0.59$ ， ${\\cos}72{}\\degree \\approx 0.31$ ）；【拓展延伸】（3）如图5，若 $P$ 是正十边形 $A{{}_{1}}A{{}_{2}}\\cdot \\cdot \\cdot A{{}_{10}}$ 外一点，且满足 $\\angle PA{{}_{1}}A{{}_{2}}+\\angle PA{{}_{3}}A{{}_{2}}=180{}\\degree $ ，则 $PA{{}_{1}}$ ， $PA{{}_{2}}$ ， $PA{{}_{3}}$ 三条线段的数量关系为（结果用含有锐角三角函数的式子表示）．",
+   "options": [],
+   "answer": {
+    "value": "（1） $PA{{}_{1}}+PA{{}_{3}}=\\sqrt {2}PA{{}_{2}}$ ；（2） $50.8$ ；（3） $PA{{}_{1}}+PA{{}_{3}}=2PA{{}_{2}}\\cdot {\\cos}72{}\\degree $",
+    "values": [
+     "（1） $PA{{}_{1}}+PA{{}_{3}}=\\sqrt {2}PA{{}_{2}}$ ；（2） $50.8$ ；（3） $PA{{}_{1}}+PA{{}_{3}}=2PA{{}_{2}}\\cdot {\\cos}72{}\\degree $"
+    ],
+    "expected": "（1） $PA{{}_{1}}+PA{{}_{3}}=\\sqrt {2}PA{{}_{2}}$ ；（2） $50.8$ ；（3） $PA{{}_{1}}+PA{{}_{3}}=2PA{{}_{2}}\\cdot {\\cos}72{}\\degree $",
+    "reference": "（1） $PA{{}_{1}}+PA{{}_{3}}=\\sqrt {2}PA{{}_{2}}$ ；（2） $50.8$ ；（3） $PA{{}_{1}}+PA{{}_{3}}=2PA{{}_{2}}\\cdot {\\cos}72{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $PA{{}_{1}}+PA{{}_{3}}=\\sqrt {2}PA{{}_{2}}$"
+    },
+    {
+     "step": 2,
+     "text": "如图2，在射线 $PA{{}_{3}}$ 上截取 $A{{}_{3}}Q=PA{{}_{1}}$ ，连接 $A{{}_{2}}Q$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\angle PA{{}_{1}}A{{}_{2}}+\\angle PA{{}_{3}}A{{}_{2}}=180{}\\degree $ ， $\\angle QA{{}_{3}}A{{}_{2}}+\\angle A{{}_{2}}A{{}_{3}}P=180$"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle A{{}_{2}}A{{}_{1}}P=\\angle A{{}_{2}}A{{}_{3}}Q$"
+    },
+    {
+     "step": 6,
+     "text": "又∵四边形 $A{{}_{1}}A{{}_{2}}A{{}_{3}}A{{}_{4}}$ 是正方形，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $A{{}_{2}}A{{}_{1}}=A{{}_{2}}A{{}_{3}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\mathrm{△}QA{{}_{3}}A{{}_{2}}≌△PA{{}_{1}}A{{}_{2}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle A{{}_{1}}A{{}_{2}}P=\\angle A{{}_{3}}A{{}_{2}}Q$ ， $A{{}_{2}}P=A{{}_{2}}Q$"
+    },
+    {
+     "step": 10,
+     "text": "又∵四边形 $A{{}_{1}}A{{}_{2}}A{{}_{3}}A{{}_{4}}$ 是正方形，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $∠A{{}_{1}}A{{}_{2}}A{{}_{3}}=90{}\\degree $"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle PA{{}_{2}}Q=90{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\mathrm{△}A{{}_{2}}PQ$ 是等腰直角三角形，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $PQ=PA{{}_{3}}+A{{}_{3}}Q=PA{{}_{3}}+PA{{}_{1}}=\\sqrt {2}PA{{}_{2}}$"
+    },
+    {
+     "step": 15,
+     "text": "（2）解：正五边形的一个内角为 $\\frac {\\left ({5-2}\\right )\\times 180{}\\degree }{5}=108{}\\degree $"
+    },
+    {
+     "step": 16,
+     "text": "如图4，在射线 $PA{{}_{3}}$ 上截取 $A{{}_{3}}Q=PA{{}_{1}}$ ，连接 $A{{}_{2}}Q$ ，过点 $A{{}_{2}}$ 作 $A{{}_{2}}T\\bot PQ$ 于点 $T$"
+    },
+    {
+     "step": 18,
+     "text": "同理可得 $\\mathrm{△}QA{{}_{3}}A{{}_{2}}≌△PA{{}_{1}}A{{}_{2}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle PA{{}_{2}}Q=\\angle A{{}_{1}}A{{}_{2}}A{{}_{3}}=108{}\\degree $ ， $A{{}_{2}}P=A{{}_{2}}Q$"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle PA{{}_{2}}T=\\frac {1}{2}\\angle PA{{}_{2}}Q=54{}\\degree $"
+    },
+    {
+     "step": 21,
+     "text": "∵ $PA{{}_{1}}=11$ ， $PA{{}_{3}}=49$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $PQ=PA{{}_{3}}+A{{}_{3}}Q=PA{{}_{3}}+PA{{}_{1}}$  $=60$"
+    },
+    {
+     "step": 23,
+     "text": "∴ $PT=\\frac {1}{2}PQ=30$"
+    },
+    {
+     "step": 24,
+     "text": "∴ $PA{{}_{2}}=\\frac {PT}{{\\cos}54{}\\degree }\\approx \\frac {30}{0.59}\\approx 50.8$ ；"
+    },
+    {
+     "step": 25,
+     "text": "（3）如图，在射线 $PA{{}_{3}}$ 上截取 $A{{}_{3}}Q=PA{{}_{1}}$ ，连接 $A{{}_{2}}Q$ ，过点 $A{{}_{2}}$ 作 $A{{}_{2}}T\\bot PQ$ 于点 $T$"
+    },
+    {
+     "step": 27,
+     "text": "同理可得 $\\angle PA{{}_{2}}Q=\\angle A{{}_{1}}A{{}_{2}}A{{}_{3}}=\\frac {\\left ({10-2}\\right )\\times 180{}\\degree }{10}=144{}\\degree $"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle PA{{}_{2}}T=\\frac {1}{2}\\angle PA{{}_{2}}Q=72{}\\degree $"
+    },
+    {
+     "step": 29,
+     "text": "∴ $PA{{}_{2}}=\\frac {PT}{{\\cos}54{}\\degree }\\approx \\frac {30}{0.59}\\approx 50.8$"
+    },
+    {
+     "step": 30,
+     "text": "∵ $PQ=PA{{}_{3}}+A{{}_{3}}Q=PA{{}_{3}}+PA{{}_{1}}$"
+    },
+    {
+     "step": 31,
+     "text": "∴ $PT=\\frac {1}{2}PQ=\\frac {1}{2}\\left ({PA{{}_{1}}+PA{{}_{3}}}\\right )$"
+    },
+    {
+     "step": 32,
+     "text": "∴ $PA{{}_{2}}=\\frac {PT}{{\\cos}72{}\\degree }=\\frac {\\frac {1}{2}\\left ({PA{{}_{1}}+PA{{}_{3}}}\\right )}{{\\cos}72{}\\degree }$ 即 $PA{{}_{1}}+PA{{}_{3}}=2PA{{}_{2}}\\cdot {\\cos}72{}\\degree $"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形的概念和性质",
+    "knowledge_points": [
+     "正多边形的概念和性质",
+     "等腰三角形的判定与性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8c0c6e687ef043f3bd72f8e0b7169b7e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图1，作∠BPC平分线的反向延长线PA，现要分别以∠APB，∠APC，∠BPC为内角作正多边形，且边长均为1，将作出的三个正多边形填充不同花纹后成为一个图案．例如，若以∠BPC为内角，可作出一个边长为1的正方形，此时∠BPC=90°，而 $\\frac {90{^{0}}}{2}$ =45是360°（多边形外角和）的 $\\frac {1}{8}$ ，这样就恰好可作出两个边长均为1的正八边形，填充花纹后得到一个符合要求的图案，如图2所示．图2中的图案外轮廓周长是；​​​​​​​‌在所有符合要求的图案中选一个外轮廓周长最大的定为会标，则会标的外轮廓周长是．",
+   "options": [],
+   "answer": {
+    "value": "14；21",
+    "expected": "14；21"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "图2中的图案外轮廓周长是：8﹣2+2+8﹣2=14；"
+    },
+    {
+     "step": 2,
+     "text": "设∠BPC=2x，"
+    },
+    {
+     "step": 3,
+     "text": "∴以∠BPC为内角的正多边形的边数为： $\\frac {360}{180-2x}=\\frac {180}{90-x}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "以∠APB为内角的正多边形的边数为： $\\frac {360}{x}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴图案外轮廓周长是= $\\frac {180}{90-x}$ ﹣2+ $\\frac {360}{x}$ ﹣2+ $\\frac {360}{x}$ ﹣2= $\\frac {180}{90-x}$ + $\\frac {720}{x}$ ﹣6，"
+    },
+    {
+     "step": 6,
+     "text": "根据题意可知：2x的值只能为60°，90°，120°，144°，"
+    },
+    {
+     "step": 7,
+     "text": "当x越小时，周长越大，"
+    },
+    {
+     "step": 8,
+     "text": "∴当x=30时，周长最大，此时图案定为会标，"
+    },
+    {
+     "step": 9,
+     "text": "则则会标的外轮廓周长是= $\\frac {180}{90-30}+\\frac {720}{30}$ ﹣6=21，"
+    },
+    {
+     "step": 10,
+     "text": "故答案为14，21．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形的概念和性质",
+    "knowledge_points": [
+     "正多边形的概念和性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:83a2bdd4fee940478e1bb3298d3066fb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在正六边形 $ABCDEF$ 中，点M是边 $DE$ 的中点，连接 $AM$ 并延长交 $CD$ 延长线于N点．(1)求证： $AF/\\mskip-4mu/CN$ ；​​​​​​​‌(2)若 $AF=2$ ，求 $DN$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见详解；(2) $\\frac {4}{3}$ .",
+    "values": [
+     "(1)见详解；(2) $\\frac {4}{3}$ ."
+    ],
+    "expected": "(1)见详解；(2) $\\frac {4}{3}$ .",
+    "reference": "(1)见详解；(2) $\\frac {4}{3}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：连接 $BE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵六边形 $ABCDEF$ 是正六边形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle F=\\angle CDE=\\angle DEF=120{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $BE$ 是正六边形的对称轴，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle FEB=\\angle BED=60{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle F+\\angle FEB=180{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AF\\mathrm{/\\mskip-4mu/}BE$ ，"
+    },
+    {
+     "step": 9,
+     "text": "同理可证 $CN\\mathrm{/\\mskip-4mu/}BE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $AF\\mathrm{/\\mskip-4mu/}CN$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（2）解：延长 $AF，DE$ 交于G点，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle GFE=\\angle GEF=60{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\mathrm{△}GEF$ 是等边三角形，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $FG=GE=EF=AF=2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $AG=4$ ， $GM=3$ ， $DM=1$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $AF\\mathrm{/\\mskip-4mu/}CN$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\mathrm{△}AGM∽\\mathrm{△}NDM$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\frac {AG}{DN}=\\frac {MG}{MD}=3$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $DN=\\frac {4}{3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形的概念和性质",
+    "knowledge_points": [
+     "正多边形的概念和性质",
+     "等边三角形的判定与性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a0b1e73039b6453fae81e87c085b608d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知正n边形的一个内角为 $135{}^\\circ $ ，则n的值是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "8",
+    "expected": "8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵正n边形的一个内角为 $135{}^\\circ $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\frac {\\left ({n-2}\\right )\\times 180{}^\\circ }{n}=135{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $n=8$ ；"
+    },
+    {
+     "step": 4,
+     "text": "故答案是8．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形的概念和性质",
+    "knowledge_points": [
+     "正多边形的概念和性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

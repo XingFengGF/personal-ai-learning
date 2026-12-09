@@ -1,0 +1,355 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:137a29899973413487820730d4b34583",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "发现规律：（1）如图①， $\\vartriangle ABC$ 与 $\\vartriangle ADE$ 都是等边三角形，直线 $BD,CE$ 交于点 $F$ ．直线 $BD$ ， $AC$ 交于点 $H$ ．求 $\\angle BFC$ 的度数（2）已知： $\\vartriangle ABC$ 与 $\\vartriangle ADE$ 的位置如图②所示，直线 $BD,CE$ 交于点 $F$ ．直线 $BD$ ， $AC$ 交于点 $H$ ．若 $\\angle ABC=\\angle ADE=α$ ， $\\angle ACB=\\angle AED=β$ ，求 $\\angle BFC$ 的度数应用结论：（3）如图③，在平面直角坐标系中，点 $O$ 的坐标为 $(0,0)$ ，点 $M$ 的坐标为 $(3,0)$ ， $N$ 为 $y$ 轴上一动点，连接 $MN$ ．将线段 $MN$ 绕点 $M$ 逆时针旋转 $60{^{\\circ }}$ 得到线段 $MK$ ，连接 $NK$ ， $OK$ ，求线段 $OK$ 长度的最小值​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\angle BFC$ 的度数为 $60{}^\\circ $ ；（2） $\\angle BFC$ 的度数为 $180{}^\\circ -α-β$ ；（3）线段 $OK$ 长度的最小值为 $\\frac {3}{2}$",
+    "values": [
+     "（1） $\\angle BFC$ 的度数为 $60{}^\\circ $ ；（2） $\\angle BFC$ 的度数为 $180{}^\\circ -α-β$ ；（3）线段 $OK$ 长度的最小值为 $\\frac {3}{2}$"
+    ],
+    "expected": "（1） $\\angle BFC$ 的度数为 $60{}^\\circ $ ；（2） $\\angle BFC$ 的度数为 $180{}^\\circ -α-β$ ；（3）线段 $OK$ 长度的最小值为 $\\frac {3}{2}$",
+    "reference": "（1） $\\angle BFC$ 的度数为 $60{}^\\circ $ ；（2） $\\angle BFC$ 的度数为 $180{}^\\circ -α-β$ ；（3）线段 $OK$ 长度的最小值为 $\\frac {3}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵ $\\vartriangle ABC$ 与 $\\vartriangle ADE$ 是等边三角形"
+    },
+    {
+     "step": 2,
+     "text": "∴AB=AC，AD=AE， $\\angle BAC=\\angle DAE=\\angle ABC=\\angle ACB=60{}^\\circ $"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle BAD=\\angle CAE$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\vartriangle BAD\\cong \\vartriangle CAE(SAS)$"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ABD=\\angle ACE$"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\angle ABD+\\angle DBC=\\angle ABC=60{}^\\circ $"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle ACE+\\angle DBC=60{}^\\circ $"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle BFC=180{}^\\circ -\\angle DBC-\\angle ACE-\\angle ACB=60{}^\\circ $ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）∵ $\\angle ABC=\\angle ADE=α$ ， $\\angle ACB=\\angle AED=β$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\vartriangle ABC\\sim \\vartriangle ADE$"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle BAC=\\angle DAE$ ， $\\frac {AB}{AD}=\\frac {AC}{AE}$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle BAD=\\angle CAE$ ， $\\frac {AB}{AC}=\\frac {AD}{AE}$"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\vartriangle ABD\\sim \\vartriangle ACE$"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle ABD=\\angle ACE$"
+    },
+    {
+     "step": 15,
+     "text": "∵ $\\angle BHC=\\angle ABD+\\angle BAC=\\angle BFC+\\angle ACE$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle BFC=\\angle BAC$"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle BAC+\\angle ABC+\\angle ACB=180{}^\\circ $"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle BFC+α+β=180{}^\\circ $"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle BFC=180{}^\\circ -α-β$ ；"
+    },
+    {
+     "step": 20,
+     "text": "（3）∵将线段MN绕点M逆时针旋转 $60{}^\\circ $ 得到线段MK"
+    },
+    {
+     "step": 21,
+     "text": "∴ $MN=MK$ ， $\\angle NMK=60{}^\\circ $"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\mathrm{△}MNK$ 是等边三角形"
+    },
+    {
+     "step": 23,
+     "text": "∴ $MK=MN=NK$ ， $\\angle NMK=\\angle NKM=\\angle KNM=60{}^\\circ $"
+    },
+    {
+     "step": 24,
+     "text": "如下图，将 $\\vartriangle MOK$ 绕点M顺时针旋转 $60{}^\\circ $ ，得到 $\\mathrm{△}MQN$ ，连接OQ"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\vartriangle MOK\\cong \\vartriangle MQN$ ， $\\angle OMQ=60{}^\\circ $"
+    },
+    {
+     "step": 27,
+     "text": "∴OK=NQ，MO=MQ"
+    },
+    {
+     "step": 28,
+     "text": "∴ $△MOQ$ 是等边三角形"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\angle QOM=60{}^\\circ $"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle NOQ=30{}^\\circ $"
+    },
+    {
+     "step": 31,
+     "text": "∵OK=NQ"
+    },
+    {
+     "step": 32,
+     "text": "∴当NQ为最小值时，OK有最小值，由垂线段最短可得当 $QN\\bot y$ 轴时，NQ有最小值"
+    },
+    {
+     "step": 33,
+     "text": "∵点 $M$ 的坐标为 $(3,0)$"
+    },
+    {
+     "step": 34,
+     "text": "∴ $OM=OQ=3$"
+    },
+    {
+     "step": 35,
+     "text": "∵ $QN\\bot y$ 轴， $\\angle NOQ=30{}^\\circ $"
+    },
+    {
+     "step": 36,
+     "text": "∴ $NQ=\\frac {1}{2}OQ=\\frac {3}{2}$"
+    },
+    {
+     "step": 37,
+     "text": "∴线段OK长度的最小值为 $\\frac {3}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理",
+     "等边三角形的判定与性质",
+     "旋转的性质",
+     "相似三角形的判定与性质综合",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c1c6b22e79004148a6f98955c5d41854",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，以 $AB$ 为直径的 $\\odot O$ ，与 $BC$ 切于点 ${\\rm \\mathit{B}，}AC$ 与 $\\odot O$ 交于点 ${\\rm \\mathit{D}，\\mathit{E}}$ 是 $\\odot O$ 上的一点，若 $\\angle E=40{}^\\circ $ ，则 $∠C$ 等于（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$30{}^\\circ $"
+    },
+    {
+     "key": "B",
+     "text": "$35{}^\\circ $"
+    },
+    {
+     "key": "C",
+     "text": "$40{}^\\circ $"
+    },
+    {
+     "key": "D",
+     "text": "$50{}^\\circ $"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，连接 $BD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because BC$ 为切线，"
+    },
+    {
+     "step": 4,
+     "text": "$∴AB⊥BC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle ABC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because AB$ 为直径，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle ADB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because \\angle ABD=\\angle E=40{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle BAD=90{}^\\circ -40{}^\\circ =50{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle C=90{}^\\circ -\\angle BAC=40{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "故此题答案为C．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理",
+     "圆周角定理及推论",
+     "切线的性质定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9e4132e36196421b9983108550d0c5e7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，Rt△ABC中，∠B＝90°，∠A＝55°，45°的直三角板DEF的锐角顶点D在斜边AC上，直角边DE//BC，则∠FDC的度数为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "10°"
+    },
+    {
+     "key": "B",
+     "text": "15°"
+    },
+    {
+     "key": "C",
+     "text": "20°"
+    },
+    {
+     "key": "D",
+     "text": "25°"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵∠B＝90°，∠A＝55°，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠C＝180°－∠B－∠A=35°，"
+    },
+    {
+     "step": 3,
+     "text": "∵DE//BC，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠C＝∠EDC＝35°，"
+    },
+    {
+     "step": 5,
+     "text": "∵∠EDF＝45°，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠FDC＝∠EDF﹣∠EDC＝45°﹣35°＝10°，"
+    },
+    {
+     "step": 7,
+     "text": "故选：A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理",
+     "两直线平行内错角相等"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

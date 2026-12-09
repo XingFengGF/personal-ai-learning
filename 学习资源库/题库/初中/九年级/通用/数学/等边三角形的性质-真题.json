@@ -1,0 +1,279 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a04f2246b69748afa1b34e2e61701261",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在菱形 $ABCD$ 中， $\\angle ABC=60{}^\\circ $ ，AB=6，点 $E$ 是 $AB$ 边上的动点，过点 $B$ 作直线 $CE$ 的垂线，垂足为 $F$ ，当点 $E$ 从点 $A$ 运动到点 $B$ 时，点 $F$ 的运动路径长为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "${\\rm{4}}π$"
+    },
+    {
+     "key": "B",
+     "text": "${\\rm{2}}\\sqrt {{\\rm{3}}π}$"
+    },
+    {
+     "key": "C",
+     "text": "${\\rm{2}}\\mathrm{π}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {4}{3}π$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，取BC的中点O，连接OF．"
+    },
+    {
+     "step": 3,
+     "text": "∵∠CFB=90°，"
+    },
+    {
+     "step": 4,
+     "text": "∴点F的运动轨迹是以BC为直径的，圆弧BM，"
+    },
+    {
+     "step": 5,
+     "text": "当点E与A重合时，点F与AC中点M重合，"
+    },
+    {
+     "step": 6,
+     "text": "∵四边形ABCD是菱形，∠ABC=60°，"
+    },
+    {
+     "step": 7,
+     "text": "∴△ABC是等边三角形"
+    },
+    {
+     "step": 8,
+     "text": "∴∠BCM=60°，"
+    },
+    {
+     "step": 9,
+     "text": "∵OM=OC=OB= $\\frac {6}{2}$  =3，"
+    },
+    {
+     "step": 10,
+     "text": "∴△OMC是等边三角形，"
+    },
+    {
+     "step": 11,
+     "text": "∴∠MOC=60°，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠BOM=120°，"
+    },
+    {
+     "step": 13,
+     "text": "弧BM= $\\frac {120\\centerdot π\\centerdot 3}{180}=2π$  ，"
+    },
+    {
+     "step": 14,
+     "text": "故选：C；"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "等边三角形的性质",
+    "knowledge_points": [
+     "等边三角形的性质",
+     "菱形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:85a7d3e999b946b499cb1036eda30acd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，在等边 ${\\rm △}ABC$ 中，点 $D$ 是 $BC$ 边上一点（点 $D$ 不与 $B$ ， $C$ 重合） $BD<CD$ ，连接 $AD$ ，点 $D$ 关于直线 $AB$ 的对称点为点 $E$ ，连接 $DE$ 交 $AB$ 于点 $N$ ．在 $AD$ 上取一点 $F$ ，使 $∠EFD=∠BAC$ ，延长 $EF$ 交 $AC$ 于点 $G$ ．(1)若 $\\angle BAD=α$ ，求 $\\angle AGE$ 的度数（用含 ${\\rm \\mathit{α}}$ 的代数式表示）；​​​​​​​‌(2)用等式表示线段 $CG$ 与 $DE$ 之间的数量关系，并证明．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\angle AGE=60{}\\degree +α$(2) $CG=\\frac {2\\sqrt {3}}{3}DE$ ，证明见解析",
+    "values": [
+     "(1) $\\angle AGE=60{}\\degree +α$(2) $CG=\\frac {2\\sqrt {3}}{3}DE$ ，证明见解析"
+    ],
+    "expected": "(1) $\\angle AGE=60{}\\degree +α$(2) $CG=\\frac {2\\sqrt {3}}{3}DE$ ，证明见解析",
+    "reference": "(1) $\\angle AGE=60{}\\degree +α$(2) $CG=\\frac {2\\sqrt {3}}{3}DE$ ，证明见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图1，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because {\\rm △}$  $ABC$ 是等边三角形，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle BAC=60{}\\degree $"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle EFD=\\angle BAC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle EFD=60{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because \\angle EFD=\\angle 1+\\angle BAD=\\angle 1+α$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle 1=60{}\\degree -α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because \\angle AGE+\\angle 1+\\angle BAC=180{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle AGE=180{}\\degree -60{}\\degree -\\angle 1=120{}\\degree -\\angle 1$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle AGE=120{}\\degree -(60{}\\degree -α)=60{}\\degree +α$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2） $CG=\\frac {2\\sqrt {3}}{3}DE$ ．理由如下："
+    },
+    {
+     "step": 13,
+     "text": "如图2中，在 $CG$ 上截取 $CM=BD$ ，连接 $BM$ ， $BE$ ， $AE$ ， $BM$ 交 $AD$ 于点 $H$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because {\\rm △}$  $BCA$ 为等边三角形，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle ABC=\\angle C=60{}\\degree $ ， $BC=AB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore {\\rm △}$  $ABD≌{\\rm △}$  $BCM\\left ({SAS}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle 3=\\angle 4$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because \\angle AHM=\\angle 3+\\angle 5$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle AHM=\\angle 4+\\angle 5=60{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because \\angle EFD=\\angle BAC=60{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle AHM=\\angle EFD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore EG/\\mskip-4mu/BM$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\because $ 点 $D$ 关于直线 $AB$ 的对称点为点 $E$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore AE=AD$ ， $BE=BD$ ， $\\angle ABE=\\angle ABC=60{}\\degree $ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\angle EBC=120{}\\degree $ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore \\angle EBC+\\angle C=180{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore EB/\\mskip-4mu/AC$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore $ 四边形 $EBMG$ 是平行四边形，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore BE=GM$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore BE=GM=BD=CM$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore CG=2BD$ ，记 $AB$ 与 $DE$ 的交点为点 $N$ ，则由轴对称可知： $DE⊥AB$ ， $NE=ND$ ，"
+    },
+    {
+     "step": 33,
+     "text": "在 $Rt{\\rm △}$  $DNB$ 中， $DN=BD\\cdot \\sin \\angle ABC=\\frac {\\sqrt {3}}{2}BD$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore DE=2DN=\\sqrt {3}BD$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore $  $\\frac {CG}{DE}=\\frac {2BD}{\\sqrt {3}BD}=\\frac {2\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore CG=\\frac {2\\sqrt {3}}{3}DE$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "等边三角形的性质",
+    "knowledge_points": [
+     "等边三角形的性质",
+     "轴对称的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

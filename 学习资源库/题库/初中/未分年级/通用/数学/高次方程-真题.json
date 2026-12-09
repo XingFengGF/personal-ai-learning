@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:63ae037bec934d6f9b1ab825968b0c0b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程$$2{{x}^{5}}+{{x}^{4}}-20{{x}^{3}}-10{{x}^{2}}+2x+1=0$$有一个实数根是（ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\sqrt{5}+\\sqrt{3}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\sqrt{5}+\\sqrt{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\sqrt{3}+\\sqrt{2}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\sqrt{5}-\\sqrt{3}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原方程可化为  $$\\left( 2{{x}^{5}}-20{{x}^{3}}+2x \\right)+\\left( {{x}^{4}}-10{{x}^{2}}+1 \\right)=0$$．  即$$\\left( 2x+1 \\right)\\left( {{x}^{4}}-10{{x}^{2}}+1 \\right)=0$$．  ∴$$2x+1=0$$或$${{x}^{4}}-10{{x}^{2}}+1=0$$，  当$$2x+1=0$$时，解得$$x=-\\frac{1}{2}$$；  当$${{x}^{4}}-10{{x}^{2}}+1=0$$时，$${{x}^{2}}=\\frac{10+\\sqrt{{{10}^{2}}-4}}{2}=5+2\\sqrt{6}$$，或$${{x}^{2}}=\\frac{10-\\sqrt{{{10}^{2}}-4}}{2}=5-2\\sqrt{6}$$，  ①当$${{x}^{2}}=5+2\\sqrt{6}$$，得$$x=\\sqrt{3}+\\sqrt{2}$$或$$x=-\\sqrt{3}-\\sqrt{2}$$，  ②当$${{x}^{2}}=5-2\\sqrt{6}$$，得$$x=\\sqrt{3}-\\sqrt{2}$$或$$x=-\\sqrt{3}+\\sqrt{2}$$，  综上所述$$x$$可能为$$\\sqrt{3}+\\sqrt{2}$$，  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "高次方程",
+    "knowledge_points": [
+     "高次方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:08b6ae32fffe46f2a0bf99aeb5d02fed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "满足$${{({{x}^{2}}+x-1)}^{x+2}}=1$$的整数$$x$$的个数为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$x+2=0$$且$${{x}^{2}}+x-1\\ne 0$$时，$$x=-2$$，  当$${{x}^{2}}+x-1=1$$时，$$x=-2$$或$$x=1$$，  当$${{x}^{2}}+x-1=-1$$且$$x+2$$为偶数时，$$x=0$$，  所以，满足条件的整数$$x$$有$$3$$个．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程",
+    "knowledge_points": [
+     "一元二次方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b3d2e1b745b845e894cfd5b6c95d208f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "满足$${{(x-1)}^{x+3}}=1$$的整数$$x$$的个数为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$x+3=0$$且$$x-1\\ne 0$$时，$$x=-3$$，  当$$x-1=1$$时，$$x=2$$，  当$$x-1=-1$$且$$x+3$$为偶数时，$$x=0$$不符合题意，  所以，满足条件的整数$$x$$有$$2$$个．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程",
+    "knowledge_points": [
+     "一元二次方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

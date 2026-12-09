@@ -1,0 +1,692 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0e3b8ac5c30d443b9a5b96664db358bb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在菱形 $ABCD$ 中，对角线 $AC$ 与 $BD$ 相交于点 $O$ ， $AC=6$ ， $BD=8$ ，点 $E$ ， $F$ 分别为 $OB$ ， $OD$ 上的点，且 $BE=DF$ ， $EG\\bot BC$ 于点 $G$ ，连接 $CF$ ，若 $CF+EG=\\frac {24}{5}$ ，则 $EF$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {9}{2}$",
+    "expected": "$\\frac {9}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：连接 $AE$ 、 $CE$ 、 $AF$ 、 $AG$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OB=OD$ ， $OA=OC$ ， $AC\\bot BD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AC=6$ ， $BD=8$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $OB=OD=\\frac {1}{2}BD=4$ ， $OA=OC=\\frac {1}{2}AC=3$ ，"
+    },
+    {
+     "step": 7,
+     "text": "在 $Rt\\vartriangle BOC$ 中， $BC=\\sqrt {OB{^{2}}+OC{^{2}}}=\\sqrt {4{^{2}}+3{^{2}}}=5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $BE=DF$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $OB-BE=OD-DF$ ，即 $OE=OF$ ，"
+    },
+    {
+     "step": 10,
+     "text": "又∵ $OA=OC$ ， $AC\\bot BD$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴四边形 $AECF$ 是菱形，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $CF=AE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $EG+CF=EG+AE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "当 $\\mathrm{A}$ 、 $E$ 、 $G$ 不共线时， $EG+AE>AG$ ，"
+    },
+    {
+     "step": 15,
+     "text": "当 $\\mathrm{A}$ 、 $E$ 、 $G$ 共线时，即 $AG\\bot BC$ 时， $EG+CF=EG+AE=AG$ 最小，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $S{{}_{\\vartriangle ABC}}=\\frac {1}{2}BC·AG=\\frac {1}{2}AC·OB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "即 $\\frac {1}{2}\\times 5\\times AG=\\frac {1}{2}\\times 6\\times 4$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $AG=\\frac {24}{5}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "在 $Rt\\vartriangle ABG$ 中， $BG=\\sqrt {AB{^{2}}-AG{^{2}}}=\\sqrt {5{^{2}}-{\\left({\\frac {24}{5}}\\right)^{2}}}=\\frac {7}{5}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle OBC=\\angle OBC$ ， $\\angle BGE=\\angle BOC=90{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\vartriangle BEG{\\rm ∽}$  $\\vartriangle BCO$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\frac {BG}{OB}=\\frac {BE}{BC}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "即 $\\frac {\\frac {7}{5}}{4}=\\frac {BE}{5}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $BE=\\frac {7}{4}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $OE=OB-BE=4-\\frac {7}{4}=\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $EF=2OE=\\frac {9}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂线段最短",
+    "knowledge_points": [
+     "垂线段最短",
+     "菱形的判定与性质综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8fe74dddeadc471386c012ec23d28c37",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在 $\\vartriangle ABC$ 中， $AC=BC=4$ ， $\\angle ACB=120{}^\\circ $ ， $CD\\bot AB$ ，点 $P$ 是直线 $CD$ 上一点，连接 $PA$ ，将线段 $PA$ 绕 $P$ 逆时针旋转120°得到 $PA^{′}$ ，点 $M$ 、 $N$ 分别是线段 $AC$ 、 $PA^{′}$ 中点，连接 $MN$ ，则线段 $MN$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {5\\sqrt {21}}{7}$",
+    "expected": "$\\frac {5\\sqrt {21}}{7}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：点P在直线CD上移动时，点N的轨迹是一条直线，当MN垂直于N_{1}N_{2}时值最小，"
+    },
+    {
+     "step": 2,
+     "text": "如图所示："
+    },
+    {
+     "step": 4,
+     "text": "当P和C重合时N_{1}是CB的中点，当PA′和CD重合时，N_{2}是PA′的中点，"
+    },
+    {
+     "step": 5,
+     "text": "∵AC=CB=4，∠ACB=120°，"
+    },
+    {
+     "step": 6,
+     "text": "∴CD⊥AB，CD=2，AD=2 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "则AB=2AD=4 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵M、N_{1}分别是AC、BC中点，"
+    },
+    {
+     "step": 9,
+     "text": "∴MN_{1}∥AB，MN_{1}=2 $\\sqrt {3}$ ，DE=1"
+    },
+    {
+     "step": 10,
+     "text": "∵PA′是PA绕点P逆时针旋转120°得到的，当PA′和CD重合时，"
+    },
+    {
+     "step": 11,
+     "text": "PA′=PA，∠APA′=120°，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠APD=60°，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AP=\\frac {AD}{{\\sin}60^\\circ }=\\frac {2\\sqrt {3}}{\\frac {\\sqrt {3}}{2}}=4$ ，"
+    },
+    {
+     "step": 14,
+     "text": "DP=AP•cos60°=4× $\\frac {1}{2}$ =2，"
+    },
+    {
+     "step": 15,
+     "text": "∵N_{2}是PA′的中点，"
+    },
+    {
+     "step": 16,
+     "text": "∴PN_{2}=2，EN_{2}=2+2+1=5，"
+    },
+    {
+     "step": 17,
+     "text": "∵MN_{1}∥AB，CD⊥AB，"
+    },
+    {
+     "step": 18,
+     "text": "∴MN_{1}⊥CD，"
+    },
+    {
+     "step": 19,
+     "text": "在△MEN_{2}和△N_{1}EN_{2}中，"
+    },
+    {
+     "step": 20,
+     "text": "$\\begin{cases}ME=N{{}_{1}}E\\\\\\angle MEN{{}_{2}}=\\angle N{{}_{1}}EN{{}_{2}}=90{}^\\circ \\\\EN{{}_{2}}=EN{{}_{2}}\\end{cases}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴△MEN_{2}≌△N_{1}EN_{2}，"
+    },
+    {
+     "step": 22,
+     "text": "N_{2}M=N_{2}N_{1}，"
+    },
+    {
+     "step": 23,
+     "text": "在Rt△MN_{2}E中， $N{{}_{2}}M=\\sqrt {ME{^{2}}+EN{{}_{2}^{2}}}=\\sqrt {3+25}=2\\sqrt {7}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $S{{}_{ΔMN{{}_{1}}N{{}_{2}}}}=\\frac {1}{2}\\times MN{{}_{1}}\\times EN{{}_{2}}=\\frac {1}{2}\\times 2\\sqrt {3}\\times 5=5\\sqrt {3}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "又∵ $S{{}_{ΔMN{{}_{1}}N{{}_{2}}}}=\\frac {1}{2}\\times N{{}_{1}}N{{}_{2}}\\times MN=5\\sqrt {3},$ ，"
+    },
+    {
+     "step": 26,
+     "text": "即 $\\frac {1}{2}\\times 2\\sqrt {7}\\times MN=5\\sqrt {3}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $MN=\\frac {5\\sqrt {21}}{7}.$ ．"
+    },
+    {
+     "step": 28,
+     "text": "故答案为： $\\frac {5\\sqrt {21}}{7}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂线段最短",
+    "knowledge_points": [
+     "垂线段最短",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b519b52b72914773a6725d004c09aa02",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平面直角坐标系中，点 $A$ 的坐标为 $\\left ({3,1}\\right )$ ，直线 $l$ 与 $x$ 轴， $y$ 轴分别交于点 $B\\left ({-3,0}\\right )$ ， $C\\left ({0,3}\\right )$ ，当 $x$ 轴上的动点 $P$ 到直线 $l$ 的距离 $PE$ 与到点 $A$ 的距离 $PA$ 之和最小时，则点 $E$ 的坐标是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({-\\frac {1}{2},\\frac {5}{2}}\\right )$",
+    "expected": "$\\left ({-\\frac {1}{2},\\frac {5}{2}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，过点P作 $PE\\bot l$ ，作点A关于x轴的对称点 $A{^{^{′}}}$ ，连接 $PA,PA{^{^{′}}}$"
+    },
+    {
+     "step": 2,
+     "text": "由轴对称的性质得： $PA=PA{^{^{′}}},A{^{^{′}}}(3,-1)$"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore OD=3,DA{^{^{′}}}=1$"
+    },
+    {
+     "step": 4,
+     "text": "过点 $A{^{^{′}}}$ 作 $A{^{^{′}}}E{^{^{′}}}\\bot l$ ，交x轴于点 $P{^{^{′}}}$"
+    },
+    {
+     "step": 5,
+     "text": "由两点之间线段最短、垂线段最短得： $PE+PA{^{^{′}}}$ 最小值为 $A{^{^{′}}}E{^{^{′}}}$ ，即 $PE+PA$ 最小值为 $A{^{^{′}}}E{^{^{′}}}$ 此时，点P与点 $P{^{^{′}}}$ 重合，点E与点 $E{^{^{′}}}$ 重合，则点 $E{^{^{′}}}$ 的坐标即为所求"
+    },
+    {
+     "step": 6,
+     "text": "$\\because B\\left ({-3,0}\\right ),C\\left ({0,3}\\right )$"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore OB=OC=3$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore Rt\\Delta OBC$ 是等腰直角三角形， $\\angle OBC=45{}^\\circ $"
+    },
+    {
+     "step": 9,
+     "text": "$\\because A{^{^{′}}}E{^{^{′}}}\\bot l$"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\Delta P{^{^{′}}}BE{^{^{′}}}$ 是等腰直角三角形， $\\angle BP{^{^{′}}}E{^{^{′}}}=\\angle OBC=45{}^\\circ $"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle DP{^{^{′}}}A{^{^{′}}}=\\angle BP{^{^{′}}}E{^{^{′}}}=45{}^\\circ $"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\Delta DP{^{^{′}}}A{^{^{′}}}$ 是等腰直角三角形， $DP{^{^{′}}}=DA{^{^{′}}}=1$"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore OP{^{^{′}}}=OD-DP{^{^{′}}}=3-1=2$"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore P{^{^{′}}}(2,0)$"
+    },
+    {
+     "step": 15,
+     "text": "过点 $E{^{^{′}}}$ 作 $E{^{^{′}}}F\\bot x$ 轴于点F"
+    },
+    {
+     "step": 16,
+     "text": "则在等腰 $\\Delta P{^{^{′}}}BE{^{^{′}}}$ 中， $E{^{^{′}}}F$ 为斜边 $P{^{^{′}}}B$ 上的中线"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore F$ 坐标为 $F(\\frac {-3+2}{2},0)$ ，即 $F(-\\frac {1}{2},0)$ ； $E{^{^{′}}}F=\\frac {1}{2}BP{^{^{′}}}=\\frac {1}{2}\\times \\left [2-(-3)\\right ]=\\frac {5}{2}$"
+    },
+    {
+     "step": 18,
+     "text": "则点 $E{^{^{′}}}$ 的坐标为 $E{^{^{′}}}(-\\frac {1}{2},\\frac {5}{2})$"
+    },
+    {
+     "step": 19,
+     "text": "故答案为： $(-\\frac {1}{2},\\frac {5}{2})$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂线段最短",
+    "knowledge_points": [
+     "垂线段最短",
+     "线段的性质：两点之间线段最短",
+     "等腰三角形的判定与性质",
+     "轴对称的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:71f827ea46f34c0da024f8d541300947",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $▱ABCD$ 中， $AB=4$ ， $AD=6$ ， $\\angle A=45{}\\degree $ ，点 $E$ 为边 $AD$ 上的一个动点，连接 $EC$ 并延长至点 $F$ ，使得 $CF=\\frac {1}{2}CE$ ，以 $EB$ ， $EF$ 为邻边构造 $▱BEFG$ ，连接 $CG$ ，则 $CG$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$3\\sqrt {2}$",
+    "expected": "$3\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，延长 $GC$ 交 $AD$ 的延长线于点M，连 $EG$ 交 $AC$ 于点O，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $CF=\\frac {1}{2}CE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $CE=\\frac {2}{3}EF=\\frac {2}{3}BG$"
+    },
+    {
+     "step": 5,
+     "text": "∵四边形 $BEFG$ 为平行四边形，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $EF\\parallel BG$ ， $EF=BG$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\vartriangle EOC∽\\vartriangle GOB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\frac {EC}{BG}=\\frac {EO}{OG}=\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵四边形 $ABCD$ 为平行四边形，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $AD\\mathrm{/\\mskip-4mu/}BC$ ， $AB/\\mskip-4mu/CD$ ， $AB=CD=4$ ,"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {CM}{GC}=\\frac {EO}{OG}=\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $GC=\\frac {3}{2}CM$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴当 $CM$ 取最小值时，此时 $CG$ 最小，"
+    },
+    {
+     "step": 14,
+     "text": "由“直线外一点与直线上各点连接的所有线段中，垂线段最短”知，"
+    },
+    {
+     "step": 15,
+     "text": "$CM\\bot DM$ 时， $CM$ 取最小值，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $AB/\\mskip-4mu/CD$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle A=\\angle CDM=45{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle CDM=\\angle MCD=45{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $CM=DM$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $CM{^{2}}+DM{^{2}}=DC{^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $CM=DM=\\sqrt {4{^{2}}\\div 2}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $CG=\\frac {3}{2}CM=\\frac {3}{2}\\times 2\\sqrt {2}=3\\sqrt {2}$ ."
+    },
+    {
+     "step": 23,
+     "text": "【点晴】本题主要考查了平行四边形的性质，相似三角形的判定和性质，平行线截线段成比例定理，垂线段最短，等腰直角三角形的判定和性质，勾股定理等知识点，熟练掌握其性质，合理添加辅助线是解决此题的关键．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂线段最短",
+    "knowledge_points": [
+     "垂线段最短",
+     "平行四边形的对边平行且相等",
+     "平行线分线段成比例定理",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b5da9338e7534cb5a231e9c40d8df3cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）问题探究：如图①，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle B=90{}^\\circ $ ， $AB=6$ ， $AC=12$ ，点D是 $BC$ 的中点，点E是斜边 $AC$ 上的任意一点，连接 $BE{\\rm{，}}ED$ ，请求出 $BE+DE$ 的最小值．（2）问题解决：图②是某公园的一个五边形人工湖 $ABCDE$ ，已知 $\\angle BAE=\\angle AED=\\angle CDE=90{}^\\circ $ ， $AE=300$ 米， $ED=225$ 米， $BC=120$ 米，F为 $BC$ 中点，为更好地提升市民的观景体验，决定在湖中央修建一个半径为7.​​​​​​​‌5米的观景台，并在人工湖上修建四条栈道 $AG{\\rm{、}}FG{\\rm{、}}EH{\\rm{、}}HD$ （宽度忽略不计），若修建栈道的造价为5000元/米，为节省资金，请问应如何设计使得修建栈道的费用最低，并求出最低费用．",
+   "options": [],
+   "answer": {
+    "value": "（1） $BE+DE$ 的最小值为9；（2）最低费用为 $\\left ({1500000+450000\\sqrt {3}}\\right )$ 元．",
+    "values": [
+     "（1） $BE+DE$ 的最小值为9；（2）最低费用为 $\\left ({1500000+450000\\sqrt {3}}\\right )$ 元．"
+    ],
+    "expected": "（1） $BE+DE$ 的最小值为9；（2）最低费用为 $\\left ({1500000+450000\\sqrt {3}}\\right )$ 元．",
+    "reference": "（1） $BE+DE$ 的最小值为9；（2）最低费用为 $\\left ({1500000+450000\\sqrt {3}}\\right )$ 元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）作点 $B$ 关于 $AC$ 的对称点 $F$ ，连接 $BF$ 交 $AC$ 于点 $G$ ，连接 $CF$ ， $DF$ ，"
+    },
+    {
+     "step": 3,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle B=90{}^\\circ $ ， $AB=6$ ， $AC=12$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BC=\\sqrt {AC{^{2}}-AB{^{2}}}=6\\sqrt {3}$ ， ${\\sin}\\angle ACB=\\frac {AB}{AC}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ACB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle BCF=2\\angle ACB=60{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\mathrm{△}BCF$ 是等边三角形，"
+    },
+    {
+     "step": 8,
+     "text": "∵点D是 $BC$ 的中点，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $FD\\bot BC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "当 $F、E、D$ 在同一直线上时， $BE+DE=EF+DE=FD$ ，"
+    },
+    {
+     "step": 11,
+     "text": "根据垂线段最短，得到 $BE+DE$ 的最小值为 $FD$ 的长，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $FD=\\sqrt {BF{^{2}}-BD{^{2}}}=\\sqrt {{\\left({6\\sqrt {3}}\\right)^{2}}-{\\left({3\\sqrt {3}}\\right)^{2}}}=9$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $BE+DE$ 的最小值为9；"
+    },
+    {
+     "step": 14,
+     "text": "（2）延长 $AB、DC$ 交于点 $M$ ，连接 $ME$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $\\angle BAE=\\angle AED=\\angle CDE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴四边形 $AMDE$ 是矩形，"
+    },
+    {
+     "step": 17,
+     "text": "∵F为 $BC$ 中点，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $MF=\\frac {1}{2}BC=60$ ，"
+    },
+    {
+     "step": 19,
+     "text": "当 $M、F、E$ 在同一直线上时， $EF$ 有最小值， $\\odot O$ 的圆心在 $EF$ 上，"
+    },
+    {
+     "step": 20,
+     "text": "过 $D$ 作 $DN{\\rm{/\\mskip-4mu/}}EF$ ，使 $DN=15$ 米，连接 $AN$ 交 $EF$ 于点 $G$ ，在 $GE$ 上截取 $GH=15$ 米，连接 $HD$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $DN{\\rm{/\\mskip-4mu/}}GH$ ， $DN=GH$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴四边形 $GHDN$ 是平行四边形，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $DH=GN$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AG+DH=AG+GN=AN$ ，"
+    },
+    {
+     "step": 26,
+     "text": "过点 $N$ 作 $NJ\\bot AE$ 于 $J$ ，交 $CD$ 于点 $Q$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∵ $AE=300$ 米， $ED=225$ 米，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $ME=\\sqrt {300{^{2}}+225{^{2}}}=375$ 米， $FG+HE=ME-MF-GH=375-60-15=300$ 米，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $DN{\\rm{/\\mskip-4mu/}}EF$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle NDQ=\\angle EMD$ ， $\\angle NQD=\\angle EDM=90{}^\\circ $ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\angle NDQ∽\\angle EMD$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\frac {DQ}{MD}=\\frac {QN}{ED}=\\frac {DN}{ME}=\\frac {15}{375}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $DQ=12$ ， $NQ=9$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $NJ=225+9=234$ ， $AJ=300-12=288$ ，"
+    },
+    {
+     "step": 35,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ANJ$ 中， $AN=\\sqrt {288{^{2}}+234{^{2}}}=90\\sqrt {17}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $AG+HD+FG+HE=300+90\\sqrt {17}$ 米，"
+    },
+    {
+     "step": 37,
+     "text": "∴最低费用为 $\\left ({300+90\\sqrt {17}}\\right )\\times 5000=\\left ({1500000+450000\\sqrt {3}}\\right )$ 元．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂线段最短",
+    "knowledge_points": [
+     "垂线段最短",
+     "等边三角形的判定与性质",
+     "平行四边形的判定与性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

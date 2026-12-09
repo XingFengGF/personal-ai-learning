@@ -1,0 +1,628 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f44c44257df64e0eae6d93007318ea64",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，当开关S闭合，甲、乙两表为电压表时，两表读数之比U_{甲}:U_{乙}为4:1；​​​​​​​‌当开关S断开，甲、乙两表为电流表时，两表的读数之比I_{甲}:I_{乙}为",
+   "options": [],
+   "answer": {
+    "value": "3:4",
+    "expected": "3:4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当开关S闭合，甲乙两表是电压表时，两电阻串联，甲电压表则电源电压，乙电压表测R_{2}的电压"
+    },
+    {
+     "step": 2,
+     "text": "$U{{}_{甲}}:U{{}_{乙}}=4:1$"
+    },
+    {
+     "step": 3,
+     "text": "即"
+    },
+    {
+     "step": 4,
+     "text": "$U{{}_{甲}}=4U{{}_{乙}}$"
+    },
+    {
+     "step": 5,
+     "text": "由串联电路电压的规律，R_{1}的电压为"
+    },
+    {
+     "step": 6,
+     "text": "$U{{}_{R1}}=U{{}_{甲}}-U{{}_{乙}}=4U{{}_{乙}}-U{{}_{乙}}=3U{{}_{乙}}$"
+    },
+    {
+     "step": 7,
+     "text": "由分压原理知"
+    },
+    {
+     "step": 8,
+     "text": "$R{{}_{1}}:R{{}_{2}}=3U{{}_{乙}}:U{{}_{乙}}=3:1$"
+    },
+    {
+     "step": 9,
+     "text": "当开关S断开，甲乙两表是电流表时，两电阻并联，甲电流表测R_{2}的电流，乙电流表测并联电路的总电流，根据并联电路各支路电压相等，由 $I=\\frac {U}{R}$ 和电流与电阻成反比，故R_{1}和R_{2}的电流之比为"
+    },
+    {
+     "step": 10,
+     "text": "$I{{}_{1}}:I{{}_{2}}=R{{}_{2}}:R{{}_{1}}=1:3$"
+    },
+    {
+     "step": 11,
+     "text": "则通过R_{1}的电流为 $ \\frac {1}{3}I{{}_{2}}$ ，由并联电路电流的规律，干路电流为"
+    },
+    {
+     "step": 12,
+     "text": "$I{{}_{乙}}=I{{}_{2}}+\\frac {1}{3}I{{}_{2}}=\\frac {4}{3}I{{}_{2}}$"
+    },
+    {
+     "step": 13,
+     "text": "两电流表的示数之比"
+    },
+    {
+     "step": 14,
+     "text": "$I{{}_{甲}}:I{{}_{乙}}=I{{}_{2}}:\\frac {4}{3}I{{}_{2}}=3:4$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电流规律",
+    "knowledge_points": [
+     "串联电路的电流规律",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:207e1b6c1ef74060b148139f60461c72",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "有两个电路元件A和B，流经各元件的电流I与其两端电压U的关系如图所示。​​​​​​​‌把A、B两元件串联起来接在某一电源两端，测得电路中电流为0.2A，则此时R_{A}∶R_{B}＝；若把A、B元件并联起来接在1V电源两端，电路中的总电流为A，此时R_{B}＝Ω。",
+   "options": [],
+   "answer": {
+    "value": "4∶5；0.15；20",
+    "expected": "4∶5；0.15；20"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由图象可知，两个导体串联接在某电源上，电路中的电流是0.2A时，U_{A}＝2V，U_{B}＝2.5V，两个元件的电阻之比为 $\\frac {R{{}_{{\\rm{A}}}}}{R{{}_{{\\rm{B}}}}}=\\frac {\\frac {U{{}_{{\\rm{A}}}}}{I}}{\\frac {U{{}_{{\\rm{B}}}}}{I}}=\\frac {U{{}_{{\\rm{A}}}}}{U{{}_{{\\rm{B}}}}}=\\frac {2{\\rm{V}}}{2.5{\\rm{V}}}=\\frac {4}{5}$"
+    },
+    {
+     "step": 2,
+     "text": "当将A和B并联后接在电压为1V的电源上时，由图可知，A的电流是0.1A，B的电流是0.05A，A和B并联在电路中，干路电流等于各支路的电流之和，干路电流 $I=I{{}_{{\\rm{A}}}}+I{{}_{{\\rm{B}}}}=0.1{\\rm{A}}{\\rm{+}}0.05{\\rm{A}}{\\rm{=}}0.15{\\rm{A}}$ ，由欧姆定律得，R_{B}的电阻 $R{{}_{{\\rm{B}}}}=\\frac {U}{I{{}_{{\\rm{B}}}}}=\\frac {1{\\rm{V}}}{0.05{\\rm{A}}}=20{\\rm{Ω}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电流规律",
+    "knowledge_points": [
+     "串联电路的电流规律",
+     "并联电路的电流规律",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2f06dd8bbef042af92fc58ec342b54e1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "某同学利用如图所示的电路测量一个数值未知的电源，电源的电压保持不变。​​​​​​​‌电流表的内电阻为Rg，但是电流表上只有0刻度和最大刻度，最大刻度为50μA。第一步将开关S1闭合、S2断开时，调节电阻箱R1的阻值，让电流表的指针指在最大刻度的位置，记下此时电阻箱R1的示数为8000Ω。第二步将开关S1、S2都闭合时，将电阻箱R1的阻值减为4000Ω，再调节电阻箱R2的阻值，使电流表的指针又指在最大刻度的位置，记下此时电阻箱R2的示数为2000Ω。根据以上测得值，计算出电流表的内电阻Rg和电源电压。",
+   "options": [],
+   "answer": {
+    "value": "2000Ω；0.5V",
+    "values": [
+     "2000Ω；0.5V"
+    ],
+    "expected": "2000Ω；0.5V",
+    "reference": "2000Ω；0.5V"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：将开关S1闭合、S2断开时，调节电阻箱R1的阻值，让电流表的指针指在最大刻度的位置，记下此时电阻箱R1的示数为"
+    },
+    {
+     "step": 2,
+     "text": "$R{{}_{1}}=8000{\\rm{Ω}}$"
+    },
+    {
+     "step": 3,
+     "text": "根据串联电路的特点和欧姆定律可知，电源电压"
+    },
+    {
+     "step": 4,
+     "text": "$U=I{{}_{{\\rm{g}}}}（R{{}_{{\\rm{1}}}}+R{{}_{{\\rm{g}}}})=5\\times 10{^{﹣5}}{\\rm{A}}\\times （8000{\\rm{Ω}}+R{{}_{{\\rm{g}}}})=0.4{\\rm{V}}+5\\times 10{^{﹣5}}{\\rm{A}}\\times R{{}_{{\\rm{g}}}}$ ①"
+    },
+    {
+     "step": 5,
+     "text": "将开关S1、S2都闭合时，R2与Rg并联后再与R1串联，将电阻箱R1的阻值减为"
+    },
+    {
+     "step": 6,
+     "text": "$R{{}_{1}}\\prime =4000{\\rm{Ω}}$"
+    },
+    {
+     "step": 7,
+     "text": "再调节电阻箱R2的阻值，使电流表的指针又指在最大刻度"
+    },
+    {
+     "step": 8,
+     "text": "$I{{}_{{\\rm{g}}}}=50{\\rm{μ}}{\\rm{A}}=5\\times 10{^{﹣}}{^{5}}{\\rm{A}}$"
+    },
+    {
+     "step": 9,
+     "text": "电流表两端的电压"
+    },
+    {
+     "step": 10,
+     "text": "$U{{}_{{\\rm{g}}}}=I{{}_{{\\rm{g}}}}R{{}_{{\\rm{g}}}}=5\\times 10{^{﹣}}{^{5}}{\\rm{A}}\\times R{{}_{{\\rm{g}}}}$"
+    },
+    {
+     "step": 11,
+     "text": "根据并联电路的特点可知，R2两端的电压"
+    },
+    {
+     "step": 12,
+     "text": "$U{{}_{2}}=U{{}_{{\\rm{g}}}}=5\\times 10{^{﹣}}{^{5}}{\\rm{A}}\\times R{{}_{{\\rm{g}}}}$"
+    },
+    {
+     "step": 13,
+     "text": "根据欧姆定律可知，通过R2的电流"
+    },
+    {
+     "step": 14,
+     "text": "$I{{}_{2}}=\\frac {U{{}_{2}}}{R{{}_{2}}}=\\frac {5\\times 10{^{﹣5}}{\\rm{A}}\\times R{{}_{{\\rm{g}}}}}{2000{\\rm{Ω}}}$"
+    },
+    {
+     "step": 15,
+     "text": "跟串联电路的电流特点可知，通过电阻箱R1的电流"
+    },
+    {
+     "step": 16,
+     "text": "$I{{}_{1}}\\prime =I{{}_{2}}+I{{}_{{\\rm{g}}}}$"
+    },
+    {
+     "step": 17,
+     "text": "根据欧姆定律可知，电源电压"
+    },
+    {
+     "step": 18,
+     "text": "$U=I{{}_{1}}\\prime R{{}_{1}}\\prime +I{{}_{{\\rm{g}}}}R{{}_{{\\rm{g}}}}=(\\frac {5\\times 10{^{﹣5}}{\\rm{A}}\\times R{{}_{{\\rm{g}}}}}{2000{\\rm{Ω}}}+5\\times 10{^{﹣5}}{\\rm{A}}）\\times 4000{\\rm{Ω}}+5\\times 10{^{﹣5}}{\\rm{A}}\\times R{{}_{{\\rm{g}}}}=1.5\\times 10{^{﹣4}}{\\rm{A}}\\times R{{}_{{\\rm{g}}}}+0.2{\\rm{V}}$ ②"
+    },
+    {
+     "step": 19,
+     "text": "联立①②解得：电流表的内阻"
+    },
+    {
+     "step": 20,
+     "text": "$R{{}_{{\\rm{g}}}}=2000{\\rm{Ω}}$"
+    },
+    {
+     "step": 21,
+     "text": "电源电压"
+    },
+    {
+     "step": 22,
+     "text": "$U=0.5{\\rm{V}}$"
+    },
+    {
+     "step": 23,
+     "text": "答：电流表的内电阻Rg为2000Ω，电源电压为0.5V。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电流规律",
+    "knowledge_points": [
+     "串联电路的电流规律",
+     "并联电路的电压规律",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d0c8043162994d9f932b95f21010d855",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "甲、乙两个灯泡上分别标有“6V3W”和“3V3W”的字样，把它们并联在电路中，为保证两灯不损坏，则干路电流不能超过A；若将它们串联起来，电路允许消耗的最大功率是W（忽略温度对灯丝电阻的影响）。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "1.25  ；   3.75",
+    "expected": "1.25  ；   3.75"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]甲灯泡的电阻为"
+    },
+    {
+     "step": 2,
+     "text": "$R{{}_{1}}=\\frac {U{{}_{1}}{^{2}}}{P{{}_{1}}}=\\frac {{\\left({6{\\rm{V}}}\\right)^{2}}}{3{\\rm{W}}}=12{\\rm{Ω}}$"
+    },
+    {
+     "step": 3,
+     "text": "乙灯泡的电阻为"
+    },
+    {
+     "step": 4,
+     "text": "$R{{}_{2}}=\\frac {U{{}_{2}}{^{2}}}{P{{}_{2}}}=\\frac {{\\left({3{\\rm{V}}}\\right)^{2}}}{3{\\rm{W}}}=3{\\rm{Ω}}$"
+    },
+    {
+     "step": 5,
+     "text": "把它们并联在电路中，为保证两灯不损坏，电压最大为3V，电路中干路电流不能超过"
+    },
+    {
+     "step": 6,
+     "text": "$I=I{{}_{甲}}+I{{}_{乙}}=\\frac {U}{R{{}_{1}}}+\\frac {U}{R{{}_{2}}}=\\frac {3{\\rm{V}}}{12{\\rm{Ω}}}+\\frac {3{\\rm{V}}}{3{\\rm{Ω}}}=1.25{\\rm{A}}$"
+    },
+    {
+     "step": 7,
+     "text": "[2]甲灯泡的额定电流为"
+    },
+    {
+     "step": 8,
+     "text": "$I{{}_{1}}=\\frac {P{{}_{1}}}{U{{}_{1}}}=\\frac {3{\\rm{W}}}{6{\\rm{V}}}=0.5{\\rm{A}}$"
+    },
+    {
+     "step": 9,
+     "text": "乙灯泡的额定电流为"
+    },
+    {
+     "step": 10,
+     "text": "$I{{}_{2}}=\\frac {P{{}_{2}}}{U{{}_{2}}}=\\frac {3{\\rm{W}}}{3{\\rm{V}}}=1{\\rm{A}}$"
+    },
+    {
+     "step": 11,
+     "text": "若将它们串联起来，为保证两灯不损坏，电路中电流最大为0.5A，电源电压为"
+    },
+    {
+     "step": 12,
+     "text": "U_{总}=I_{1}(R_{1}+R_{2})=0.5A×(12Ω+3Ω)=7.5V"
+    },
+    {
+     "step": 13,
+     "text": "电路允许消耗的最大功率是"
+    },
+    {
+     "step": 14,
+     "text": "P=U_{总}I_{1}=7.5V×0.5A=3.75W"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电流规律",
+    "knowledge_points": [
+     "串联电路的电流规律",
+     "并联电路的电压规律",
+     "欧姆定律的应用",
+     "电功率的计算及应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d3881d323724447d8d0c4c4ddb2928d8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图甲所示，当开关S_{1}闭合，S_{2}和S_{3}都断开时，电流表A_{1}的示数如图乙所示，求：(1)电流表A_{2}和A_{3}的示数；(2)当开关S_{2}和S_{3}闭合，S_{1}断开时，电流表A_{3}和A_{2}的示数分别为0.​​​​​​​‌7A和0.3A，电流表A_{1}的示数；(3)若将S_{1}、S_{2}和S_{3}同时闭合会发生什么现象？",
+   "options": [],
+   "answer": {
+    "value": "(1)0.1A，0；(2)0.4A；(3)发生电源短路，电源将被烧坏",
+    "values": [
+     "(1)0.1A，0；(2)0.4A；(3)发生电源短路，电源将被烧坏"
+    ],
+    "expected": "(1)0.1A，0；(2)0.4A；(3)发生电源短路，电源将被烧坏",
+    "reference": "(1)0.1A，0；(2)0.4A；(3)发生电源短路，电源将被烧坏"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)根据电路图可知，当S_{1}闭合、S_{2}和S_{3}都断开时，L_{1}、L_{2}串联；电流表A_{1}和A_{2}的都测量电路电流，而串联电路处处电流相等，故电流表A_{1}和A_{2}的示数相等，都等于图乙中的示数0.1A；电流表A_{3}处于断路状态，因此示数为0。"
+    },
+    {
+     "step": 2,
+     "text": "(2)当开关S_{2}和S_{3}闭合，S_{1}断开时，L_{1}、L_{2}并联；电流表A_{1}测通过L_{2}的电流，A_{2}测通过L_{1}的电流，A_{3}测干路电流；因为并联电路中，干路电流等于各支路电流之和，所以电流表A_{1}的示数"
+    },
+    {
+     "step": 3,
+     "text": "$I{{}_{1}}=I{{}_{3}}-I{{}_{2}}=0{\\rm{.}}7{\\rm{A}}-0{\\rm{.}}3{\\rm{A}}=0{\\rm{.}}4{\\rm{A}}$"
+    },
+    {
+     "step": 4,
+     "text": "(3)当S_{1}、S_{2}和S_{3}同时闭合时，电流从电源正极流出，直接从S_{1}、S_{3}回到电源负极，故发生电源短路，电源将被烧坏。"
+    },
+    {
+     "step": 5,
+     "text": "答：(1)电流表A_{2}的示数为0.1A，A_{3}的示数为0；"
+    },
+    {
+     "step": 6,
+     "text": "(2)当开关S_{2}和S_{3}闭合，S_{1}断开时，电流表A_{3}和A_{2}的示数分别为0.7A和0.3A，电流表A_{1}的示数为0.4A；"
+    },
+    {
+     "step": 7,
+     "text": "(3)若将S_{1}、S_{2}和S_{3}同时闭合，会发生电源短路，电源将被烧坏。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电流规律",
+    "knowledge_points": [
+     "串联电路的电流规律",
+     "并联电路的电流规律"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:66c338e358074998bde0d12d9580b4e6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图（a）所示，长度相同、粗细不同的同种金属棒AB和CD串联在电路中。​​​​​​​‌则通过AB的电流通过CD的电流（选填“大于”、“等于”或“小于”）。用电压表测得AB和CD两端的电压如图（b）所示，则AB两端的电压为伏，CD两端电压为伏.",
+   "options": [],
+   "answer": {
+    "value": "等于；5；2.5",
+    "expected": "等于；5；2.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]根据串联电路电流处处相等可知，通过AB的电流等于通过CD的电流；"
+    },
+    {
+     "step": 2,
+     "text": "[2][3]根据 $R=ρ\\frac {L}{S}$ 可知，金属棒AB和CD是同种材料，长度相同，但是CD的横截面积比较大，那么CD的电阻较小，根据 $U=IR$ 可知，CD的电压较小，AB的电压较大，假设AB两端的电压表量程是0到3V，那么它的读数是1V，而CD两端的电压表量程无论是0到3V还是0到15V，读数都大于AB两端的电压，这种情况不合题意；所以AB两端的电压表量程应该是0到15V，那么它的读数是5V；假设CD两端的电压表量程是0到15V，那么它的读数是12.5V，这个读数大于AB两端的电压，这种情况不合题意，所以CD两端的电压表量程应该是0到3V，那么它的读数是2.5V。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电流规律",
+    "knowledge_points": [
+     "串联电路的电流规律",
+     "电压表的读数",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2465c509386344318c37e344ae05376e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "灯、分别标有“，”和“，”字样，通过、的电流随其两端电压变化的图象如图所示。​​​​​​​‌小丽进行了如下两次实验，首先将灯与滑动变阻器串联接在电源两端，调节滑片，使滑动变阻器的功率是功率的2倍；然后再将灯与滑动变阻器串联接在电源两端，调节滑片，使滑动变阻器的功率是功率的3倍，则下列说法正确的",
+   "options": [],
+   "answer": {
+    "value": "C",
+    "values": [
+     "C"
+    ],
+    "expected": "C",
+    "reference": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：、灯、分别标有“，”和“，”字样，两灯的额定电压相同，要使干路的电流最大，并联电路两端的电压等于灯泡的额定电压：，"
+    },
+    {
+     "step": 2,
+     "text": "由的变形公式，可知的额定电流：，"
+    },
+    {
+     "step": 3,
+     "text": "的额定电流：，"
+    },
+    {
+     "step": 4,
+     "text": "根据并联电路的电流规律可得干路最大的电流：，故错误；"
+    },
+    {
+     "step": 5,
+     "text": "、因为串联电路的电流处处相等，所以两灯串联时的最大电流为两个灯泡额定电流中较小的电流，，"
+    },
+    {
+     "step": 6,
+     "text": "此时灯泡正常工作，其实际电功率等于额定功率：，"
+    },
+    {
+     "step": 7,
+     "text": "时，由图可知灯泡两端的电压：，"
+    },
+    {
+     "step": 8,
+     "text": "根据灯泡的实际功率：，"
+    },
+    {
+     "step": 9,
+     "text": "根据并联电路的电功率规律可得，电路消耗的总功率：，故错误；"
+    },
+    {
+     "step": 10,
+     "text": "、若将灯与滑动变阻器串联接在电源两端，调节滑片，当滑动变阻器的功率是功率的2倍时，则的功率为总功率的，串联电路中电流处处相等，根据可知两端的电压为总电压，即为，从图中可知通过的电流为，则的功率为，；"
+    },
+    {
+     "step": 11,
+     "text": "若将灯与滑动变阻器串联接在电源两端，调节滑片，当滑动变阻器的功率是功率的3倍时，则的功率为总功率的，串联电路中电流处处相等，根据可知两端的电压为总电压的，即为，从图中可知通过的电流为，的功率为，；"
+    },
+    {
+     "step": 12,
+     "text": "则，故正确；"
+    },
+    {
+     "step": 13,
+     "text": "，故错误。"
+    },
+    {
+     "step": 14,
+     "text": "故选：C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电流规律",
+    "knowledge_points": [
+     "串联电路的电流规律",
+     "并联电路的电流规律",
+     "并联电路的电压规律",
+     "电功率的计算及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9b08be58b41f47978f9d26207ff9b466",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "甲、乙两个电阻的U-I图线如图所示，若把两个电阻串联接在同一电路中，下列说法正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲的电阻值小于乙的电阻值"
+    },
+    {
+     "key": "B",
+     "text": "通过甲、乙两个电阻的电流之比是2:1"
+    },
+    {
+     "key": "C",
+     "text": "甲、乙两个电阻两端电压之比是2:1"
+    },
+    {
+     "key": "D",
+     "text": "甲、乙两个电阻的电功率之比是1:4"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由图像可知，通过两电阻的电流与两端的电压成正比即两电阻是定值电阻，当U_{甲}=U_{乙}=3V"
+    },
+    {
+     "step": 2,
+     "text": "时，I_{甲}=0.3A、I_{乙}=0.6A，根据 $I=\\frac {U}{R}$ ，两电阻的阻值分别为 $R{{}_{甲}}=\\frac {U{{}_{甲}}}{I{{}_{甲}}}=\\frac {{\\rm{3}}{\\rm{V}}}{{\\rm{0}}{\\rm{.}}{\\rm{3}}{\\rm{A}}}=10{\\rm{Ω}}$ ， $R{{}_{乙}}=\\frac {U{{}_{乙}}}{I{{}_{乙}}}=\\frac {{\\rm{3}}{\\rm{V}}}{{\\rm{0}}{\\rm{.}}{\\rm{6}}{\\rm{A}}}=5{\\rm{Ω}}$ ，所以甲的电阻值大于乙的电阻值。故A错误；"
+    },
+    {
+     "step": 3,
+     "text": "B．把两个电阻串联接在同一电路中时，根据串联电路中各处的电流相等，所以通过甲、乙两个电阻的电流之比是1:1，故B错误；"
+    },
+    {
+     "step": 4,
+     "text": "C．根据U=IR甲、乙两个电阻两端电压 $\\frac {U{{}_{甲}}}{U{{}_{乙}}}=\\frac {IR{{}_{甲}}}{IR{{}_{乙}}}=\\frac {R{{}_{甲}}}{R{{}_{乙}}}=\\frac {{\\rm{1}}{\\rm{0}}{\\rm{Ω}}}{{\\rm{5}}{\\rm{Ω}}}=\\frac {2}{1}$ ，故C正确；"
+    },
+    {
+     "step": 5,
+     "text": "D．根据P=I^{2}R，甲、乙两个电阻的电功率之比 $\\frac {P{{}_{甲}}}{P{{}_{乙}}}=\\frac {I{^{2}}R{{}_{甲}}}{I{^{2}}R{{}_{乙}}}=\\frac {R{{}_{甲}}}{R{{}_{乙}}}=\\frac {{\\rm{1}}{\\rm{0}}{\\rm{Ω}}}{{\\rm{5}}{\\rm{Ω}}}=\\frac {2}{1}$ ，故D错误。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电流规律",
+    "knowledge_points": [
+     "串联电路的电流规律",
+     "并联电路的电压规律",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

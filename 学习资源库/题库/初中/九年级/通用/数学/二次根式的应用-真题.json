@@ -1,0 +1,81 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:52fb97144b93471792703f23e02e5ef8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "定义：如果一个三位数，它的各个数位上的数字都不为零，且满足百位上的数字与个位上的数字的平均数等于十位上的数字，则称这个三位数为开合数．设 $A$ 为一个开合数，将 $A$ 的百位数字与个位数字交换位置后得到的新数再与 $A$ 相加的和记为 $Φ(A)$ ．例如：852是“开合数”，则 $Φ(852)=852+258=1110$ ．（1）已知开合数 $m=103+10x$ （ $0<x\\leqslant 9$ ，且为 $x$ 整数），求 $Φ(m)$ 的值；​​​​​​​‌（2）三位数 $A$ 是一个开合数，若百位数字小于个位数字， $\\sqrt[3]{\\frac {Φ(A)}{111}}$ 是一个整数，且 $Φ(A)$ 能被个位数字与百位数字的差整除，请求满足条件的所有 $A$ 值．",
+   "options": [],
+   "answer": {
+    "value": "（1）444；（2） $A=246$ 或345或147．",
+    "values": [
+     "（1）444；（2） $A=246$ 或345或147．"
+    ],
+    "expected": "（1）444；（2） $A=246$ 或345或147．",
+    "reference": "（1）444；（2） $A=246$ 或345或147．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由题意得： $x=\\frac {1+3}{2}=2$ ，∴ $Φ(m)=Φ(123)=123+321=444$"
+    },
+    {
+     "step": 2,
+     "text": "（2） $A={\\overline{abc}}$ ( $1\\leqslant a<c\\leqslant 9$ ， $0\\leqslant b\\leqslant 9$ ， $a$ ， $b$ ， $c$ 均为整数)"
+    },
+    {
+     "step": 3,
+     "text": "∴ $Φ(A)=100a+10b+c+100c+10b+a=222b$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\sqrt[3]{\\frac {Φ(A)}{111}}=\\sqrt[3]{\\frac {222b}{111}}=\\sqrt[3]{2b}$"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\sqrt[3]{\\frac {Φ(A)}{111}}$ 是一个整数， $0\\leqslant b\\leqslant 9$"
+    },
+    {
+     "step": 6,
+     "text": "∴ $2b=0$ 或8，即 $b=0$ 或4"
+    },
+    {
+     "step": 7,
+     "text": "$Φ(A)=888$ 或 $Φ(A)=0$ (不合题意，舍去)"
+    },
+    {
+     "step": 8,
+     "text": "又∵ $Φ(A)$ 能被个位数字和百位数字的差整除"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {888}{c-a}$ 为整数，∴或2或4或6或8"
+    },
+    {
+     "step": 10,
+     "text": "又∵ $c+a=2b=8$ ，∴ $A=246$ 或345或147"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次根式的应用",
+    "knowledge_points": [
+     "二次根式的应用",
+     "实数的运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

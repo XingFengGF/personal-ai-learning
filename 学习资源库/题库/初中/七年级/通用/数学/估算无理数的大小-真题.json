@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2020fa4418f94eddb095f3db3d256024",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【阅读理解】$\\sqrt {5}$ 的整数部分是2，则 $\\sqrt {5}$ 的小数部分可以表示为 $\\sqrt {5}-2$ ．【问题解决】(1)若 $a<\\sqrt {70}+1<a+1$ ，且 $a$ 是整数，求 $a$ 的值；​​​​​​​‌(2)已知 $9-\\sqrt {13}$ 的小数部分是 $m$ ， $9+\\sqrt {13}$ 的小数部分是 $n$ ，且 ${\\left({x-1}\\right)^{2}}=m+n$ ，求 $x$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $a=9$ ；(2) $x=2$ 或 $x=0$ .",
+    "values": [
+     "(1) $a=9$ ；(2) $x=2$ 或 $x=0$ ."
+    ],
+    "expected": "(1) $a=9$ ；(2) $x=2$ 或 $x=0$ .",
+    "reference": "(1) $a=9$ ；(2) $x=2$ 或 $x=0$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $64<70<81$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\sqrt {64}<\\sqrt {70}<81$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $8<\\sqrt {70}<9$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $8+1<\\sqrt {70}+1<9+1$ ，即 $9<\\sqrt {70}+1<10$ ，"
+    },
+    {
+     "step": 5,
+     "text": "而 $a<\\sqrt {70}+1<a+1$ ，且 $a$ 是整数，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $a=9$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：∵ $9<13<16$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $3<\\sqrt {13}<4$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $-4<-\\sqrt {13}<-3$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $5<9-\\sqrt {13}<6$ ， $12<9+\\sqrt {13}<13$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $9-\\sqrt {13}$ 的小数部分是 $m$ ， $9+\\sqrt {13}$ 的小数部分是 $n$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $m=9-\\sqrt {13}-5=4-\\sqrt {13}，n=9+\\sqrt {13}-12=\\sqrt {13}-3$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ ${\\left({x-1}\\right)^{2}}=m+n$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ ${\\left({x-1}\\right)^{2}}=m+n=4-\\sqrt {13}+\\sqrt {13}-3=1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $x-1=1$ ， $x-1=-1$ ，"
+    },
+    {
+     "step": 16,
+     "text": "则 $x=2$ 或 $x=0$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "估算无理数的大小",
+    "knowledge_points": [
+     "估算无理数的大小"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

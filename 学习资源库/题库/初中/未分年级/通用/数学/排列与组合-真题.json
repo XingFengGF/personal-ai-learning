@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:c9b947fbb512465ab87a5179ccc0a0a4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "古人用天干和地支记次序，其中天干有$$10$$个：甲乙丙丁戊己庚辛壬癸．地支有$$12$$个：子丑寅卯辰巳午未申酉戌亥，将天干的$$10$$个汉字和地支的$$12$$个汉字对应排列成如下两行：  甲乙丙丁戊己庚辛壬癸甲乙丙丁戊己庚辛壬癸甲乙丙丁$$\\cdots \\cdots $$  子丑寅卯辰巳午未申酉戌亥子丑寅卯辰巳午未申酉戌亥$$\\cdots \\cdots $$  从左向右数，第$$1$$列是甲子，第$$2$$列是乙丑，第$$3$$列是丙寅$$\\cdots \\cdots $$，我国的农历纪年就是按这个顺序得来的，如公历$$2007$$年是农历丁亥年．那么从该年往后，农历纪年为甲亥年的那一年在．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2019$$年"
+    },
+    {
+     "key": "B",
+     "text": "$$2031$$年"
+    },
+    {
+     "key": "C",
+     "text": "$$2043$$年"
+    },
+    {
+     "key": "D",
+     "text": "没有对应的年号"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "天干有$$10$$个，地支有$$12$$个，它们对应排列，天干中排在奇数位的甲、丙$$\\cdots \\cdots $$，只能与文中排在奇数位的子、寅$$\\cdots \\cdots $$组合成农历纪年，而亥排在地支中的第$$12$$位，所以不可能甲亥年．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "排列与组合",
+    "knowledge_points": [
+     "排列与组合"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

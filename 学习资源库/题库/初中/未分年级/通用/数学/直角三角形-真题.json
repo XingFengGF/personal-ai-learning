@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:b5591c917b91452690f4ef563e35cd8a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "直角三角形的三条边的长度是正整数，其中一条直角的长度是$$13$$，那么它的周长为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$182$$"
+    },
+    {
+     "key": "B",
+     "text": "$$180$$"
+    },
+    {
+     "key": "C",
+     "text": "$$32$$"
+    },
+    {
+     "key": "D",
+     "text": "$$30$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设另一条直角边的长度为$$x$$，斜边的长度为$$z$$，则$${{z}^{2}}-{{x}^{2}}={{13}^{2}}$$，  由于$$x$$，$$z$$均为正整数，且$$z\\textgreater x$$，  于是由$$\\left( z+x \\right)\\left( z-x \\right)=169\\times 1$$．  可得$$\\begin{cases}z+x=169    z-x=1    \\end{cases}$$．  所以三角形的周长为$$169+13=182$$．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "直角三角形",
+    "knowledge_points": [
+     "直角三角形"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

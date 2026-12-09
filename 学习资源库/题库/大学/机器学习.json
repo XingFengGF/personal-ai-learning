@@ -1,0 +1,5372 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmlu:machine_learning:0",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在二分类问题中，当测试集的正例和负例数量不均衡时，以下评价方案哪个是相对不合理的（假设precision=TP/(TP+FP),recall=TP/(TP+FN)。）",
+   "options": [
+    {
+     "key": "A",
+     "text": "F-值:2recallprecision/(recall+precision)"
+    },
+    {
+     "key": "B",
+     "text": "G-mean:sqrt(precision*recall)"
+    },
+    {
+     "key": "C",
+     "text": "准确性:(TP+TN)/all"
+    },
+    {
+     "key": "D",
+     "text": "AUC:ROC曲线下面积"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "深度学习中遇见过拟合下列哪个处理办法不可取",
+   "options": [
+    {
+     "key": "A",
+     "text": "加dropout层"
+    },
+    {
+     "key": "B",
+     "text": "加深层数"
+    },
+    {
+     "key": "C",
+     "text": "数据增强"
+    },
+    {
+     "key": "D",
+     "text": "加正则项"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "假设我们有一个数据集，在一个深度为 6 的决策树的帮助下，它可以使用 100% 的精确度被训练。现在考虑一下两点，并基于这两点选择正确的选项。1.深度为 4 时将有高偏差和低方差；2.深度为 4 时将有低偏差和低方差。注意：所有其他超参数是相同的，所有其他因子不受影响。",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 和 2"
+    },
+    {
+     "key": "B",
+     "text": "只有 2"
+    },
+    {
+     "key": "C",
+     "text": "没有一个"
+    },
+    {
+     "key": "D",
+     "text": "只有 1"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列哪些方法不可以用来对高维数据进行降维",
+   "options": [
+    {
+     "key": "A",
+     "text": "LASSO"
+    },
+    {
+     "key": "B",
+     "text": "Bagging"
+    },
+    {
+     "key": "C",
+     "text": "主成分分析法"
+    },
+    {
+     "key": "D",
+     "text": "聚类分析"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "机器学习中L1正则化和L2正则化的区别是",
+   "options": [
+    {
+     "key": "A",
+     "text": "使用L1可以得到稀疏、平滑的权值"
+    },
+    {
+     "key": "B",
+     "text": "使用L2可以得到稀疏、平滑的权值"
+    },
+    {
+     "key": "C",
+     "text": "使用L1可以得到稀疏的权值、使用L2可以得到平滑的权值"
+    },
+    {
+     "key": "D",
+     "text": "使用L2可以得到稀疏的权值、使用L1可以得到平滑的权值"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列关于隐马模型和条件随机场模型的说法中错误的是?",
+   "options": [
+    {
+     "key": "A",
+     "text": "隐马模型和隐马模型隐可用于命名实体识别、分词和词性标注的任务"
+    },
+    {
+     "key": "B",
+     "text": "隐马模型和隐马模型都是生成模型"
+    },
+    {
+     "key": "C",
+     "text": "隐马模型不是概率无向图模型"
+    },
+    {
+     "key": "D",
+     "text": "特征的选取和优化会严重影响隐马模型的结果"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:6",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面哪个/些超参数的增加可能会造成随机森林数据过拟合",
+   "options": [
+    {
+     "key": "A",
+     "text": "学习速率"
+    },
+    {
+     "key": "B",
+     "text": "树的数量"
+    },
+    {
+     "key": "C",
+     "text": "树的深度"
+    },
+    {
+     "key": "D",
+     "text": "以上都不是"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:7",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面关于迭代二叉树3代算法中说法错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "迭代二叉树3代算法是一个二叉树模型"
+    },
+    {
+     "key": "B",
+     "text": "信息增益可以用熵，而不是GINI系数来计算"
+    },
+    {
+     "key": "C",
+     "text": "迭代二叉树3代算法要求特征必须离散化"
+    },
+    {
+     "key": "D",
+     "text": "选取信息增益最大的特征，作为树的根节点"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:8",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面哪个/些选项对 K 折交叉验证的描述是正确的",
+   "options": [
+    {
+     "key": "A",
+     "text": "如果 K=N，那么其称为留一交叉验证，其中 N 为验证集中的样本数量"
+    },
+    {
+     "key": "B",
+     "text": "更大的 K 值相比于小 K 值将对交叉验证结构有更高的信心"
+    },
+    {
+     "key": "C",
+     "text": "以上都是"
+    },
+    {
+     "key": "D",
+     "text": "增大 K 将导致交叉验证结果时需要更多的时间"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:9",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "已知有m个样本，进行n（n<=m）次采样。bootstrap数据是什么意思？",
+   "options": [
+    {
+     "key": "A",
+     "text": "无放回地从总共N个样本中抽样n个样本"
+    },
+    {
+     "key": "B",
+     "text": "无放回地从总共M个特征中抽样m个特征"
+    },
+    {
+     "key": "C",
+     "text": "有放回地从总共N个样本中抽样n个样本"
+    },
+    {
+     "key": "D",
+     "text": "有放回地从总共M个特征中抽样m个特征"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:10",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "如果以特征向量的相关系数作为模式相似性测度，则影响聚类算法结果的主要因素有",
+   "options": [
+    {
+     "key": "A",
+     "text": "量纲"
+    },
+    {
+     "key": "B",
+     "text": "已知类别样本质量"
+    },
+    {
+     "key": "C",
+     "text": "以上都不是"
+    },
+    {
+     "key": "D",
+     "text": "分类准则"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:11",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "模型训练过程中，我们一般将数据分成",
+   "options": [
+    {
+     "key": "A",
+     "text": "验证集"
+    },
+    {
+     "key": "B",
+     "text": "测试集"
+    },
+    {
+     "key": "C",
+     "text": "训练集"
+    },
+    {
+     "key": "D",
+     "text": "其他选项均可"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:12",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "你正在使用带有 L1 正则化的 logistic 回归做二分类，其中 C 是正则化参数，w1 和 w2 是 x1 和 x2 的系数。当你把 C 值从 0 增加至非常大的值时，下面哪个选项是正确的",
+   "options": [
+    {
+     "key": "A",
+     "text": "第一个 w1 成了 0，接着 w2 也成了 0"
+    },
+    {
+     "key": "B",
+     "text": "w1 和 w2 同时成了 0"
+    },
+    {
+     "key": "C",
+     "text": "第一个 w2 成了 0，接着 w1 也成了 0"
+    },
+    {
+     "key": "D",
+     "text": "即使在 C 成为大值之后，w1 和 w2 都不能成 0"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:13",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列方法中，不可以用于特征降维的方法包括",
+   "options": [
+    {
+     "key": "A",
+     "text": "深度学习SparseAutoEncoder"
+    },
+    {
+     "key": "B",
+     "text": "矩阵奇异值分解SVD"
+    },
+    {
+     "key": "C",
+     "text": "线性判别分析"
+    },
+    {
+     "key": "D",
+     "text": "主成分分析"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:14",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "贝叶斯定理求得是什么概率?",
+   "options": [
+    {
+     "key": "A",
+     "text": "先验概率"
+    },
+    {
+     "key": "B",
+     "text": "其它选项都不是"
+    },
+    {
+     "key": "C",
+     "text": "条件概率"
+    },
+    {
+     "key": "D",
+     "text": "联合概率"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:15",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在机器学习中，解释学习器泛化性能中经常用到偏差-方差分解，下列说法不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "方差体现的是学习器预测的稳定性"
+    },
+    {
+     "key": "B",
+     "text": "偏差体现的是学习器预测的准确度"
+    },
+    {
+     "key": "C",
+     "text": "泛化性能是由学习算法的能力、数据的充分性以及学习任务本身的难度所共同决定的"
+    },
+    {
+     "key": "D",
+     "text": "方差指的是预测的期望值与真实值的偏差"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:16",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "假如你用logistic Regression 算法去预测电脑销量，当你在新的测试集上验证你的假设时，发现预测值有很大的偏差，并且你的假设在训练集上表现也很差，下面那些步骤你应该避免采纳",
+   "options": [
+    {
+     "key": "A",
+     "text": "尝试着减小正则项 λ"
+    },
+    {
+     "key": "B",
+     "text": "尝试增加交叉特征"
+    },
+    {
+     "key": "C",
+     "text": "增大样本量"
+    },
+    {
+     "key": "D",
+     "text": "尝试更小的测试集或者特征"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:17",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以P(w)表示词条w的概率，假设已知P（南京）=0.8，P（市长）=0.6，P（江大桥）=0.4：P（南京市）=0.3，P（长江大桥）=0.5：如果假设前后两个词的出现是独立的，那么分词结果就是",
+   "options": [
+    {
+     "key": "A",
+     "text": "南京_市长_江大桥"
+    },
+    {
+     "key": "B",
+     "text": "南京市_长江_大桥"
+    },
+    {
+     "key": "C",
+     "text": "南京市长_江大桥"
+    },
+    {
+     "key": "D",
+     "text": "南京市_长江大桥"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:18",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "对数几率回归（logistics regression）和一般回归分析有什么区别",
+   "options": [
+    {
+     "key": "A",
+     "text": "对数几率回归是设计用来预测事件可能性的"
+    },
+    {
+     "key": "B",
+     "text": "对数几率回归可以用来估计回归系数"
+    },
+    {
+     "key": "C",
+     "text": "以上都是"
+    },
+    {
+     "key": "D",
+     "text": "对数几率回归可以用来度量模型拟合程度"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:19",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面哪些对「类型 1（Type-1）」和「类型 2（Type-2）」错误的描述是错误的",
+   "options": [
+    {
+     "key": "A",
+     "text": "类型 1 错误通常在其是正确的情况下拒绝假设而出现"
+    },
+    {
+     "key": "B",
+     "text": "类型 1 通常称之为假正类，类型 2 通常称之为假负类"
+    },
+    {
+     "key": "C",
+     "text": "以上都是"
+    },
+    {
+     "key": "D",
+     "text": "类型 2 通常称之为假正类，类型 1 通常称之为假负类"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:20",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "影响基本K-均值算法的主要因素有",
+   "options": [
+    {
+     "key": "A",
+     "text": "初始类中心的选取"
+    },
+    {
+     "key": "B",
+     "text": "聚类准则"
+    },
+    {
+     "key": "C",
+     "text": "样本输入顺序"
+    },
+    {
+     "key": "D",
+     "text": "模式相似性测度"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:21",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "高斯混合模型(GMM)是一种什么模型",
+   "options": [
+    {
+     "key": "A",
+     "text": "无监督学习模型"
+    },
+    {
+     "key": "B",
+     "text": "其他选项都不是"
+    },
+    {
+     "key": "C",
+     "text": "半监督学习模型"
+    },
+    {
+     "key": "D",
+     "text": "有监督学习模型"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:22",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "基于语法规则的方法为",
+   "options": [
+    {
+     "key": "A",
+     "text": "条件随机场"
+    },
+    {
+     "key": "B",
+     "text": "最大熵模型"
+    },
+    {
+     "key": "C",
+     "text": "句法、语义分析"
+    },
+    {
+     "key": "D",
+     "text": "最大熵隐马尔科夫模型"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:23",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "有两个样本点，第一个点为正样本,它的特征向量是(0,-1);第二个点为负样本,它的特征向量是(2,3),从这两个样本点组成的训练集构建一个线性SVM分类器的分类面方程是",
+   "options": [
+    {
+     "key": "A",
+     "text": "2x-y=0"
+    },
+    {
+     "key": "B",
+     "text": "x+2y=5"
+    },
+    {
+     "key": "C",
+     "text": "x+2y=3"
+    },
+    {
+     "key": "D",
+     "text": "2x+y=4"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:24",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "隐马尔可夫模型，设其观察值空间为 状态空间为 如果用维特比算法(Viterbi algorithm)进行解码，时间复杂度为",
+   "options": [
+    {
+     "key": "A",
+     "text": "O(NK)"
+    },
+    {
+     "key": "B",
+     "text": "O(N^2K)"
+    },
+    {
+     "key": "C",
+     "text": "以上都不是"
+    },
+    {
+     "key": "D",
+     "text": "O(NK^2)"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:25",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "假定你使用了一个很大γ值的RBF核，这意味着：",
+   "options": [
+    {
+     "key": "A",
+     "text": "模型不会被点到超平面的距离所影响"
+    },
+    {
+     "key": "B",
+     "text": "以上都不是"
+    },
+    {
+     "key": "C",
+     "text": "模型仅使用接近超平面的点来建模"
+    },
+    {
+     "key": "D",
+     "text": "模型将考虑使用远离超平面的点建模"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:26",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "关于 ARMA (auto regressive moving average model)（自回归滑动平均模型）、 AR (auto regressive model)（自回归模型）、 MA（滑动平均模型） 模型的功率谱，下列说法正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "AR模型在零点接近单位圆时，AR谱是一个尖峰"
+    },
+    {
+     "key": "B",
+     "text": "MA模型是同一个全通滤波器产生的"
+    },
+    {
+     "key": "C",
+     "text": "MA模型在极点接近单位圆时，MA谱是一个深谷"
+    },
+    {
+     "key": "D",
+     "text": "RMA谱既有尖峰又有深谷"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:27",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "变量选择是用来选择最好的判别器子集， 如果要考虑模型效率，我们应该做除了下列哪项的变量选择的考虑",
+   "options": [
+    {
+     "key": "A",
+     "text": "交叉验证"
+    },
+    {
+     "key": "B",
+     "text": "变量对于模型的解释有多大作用"
+    },
+    {
+     "key": "C",
+     "text": "特征携带的信息"
+    },
+    {
+     "key": "D",
+     "text": "多个变量其实有相同的用处"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:28",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列时间序列模型中,哪一个模型可以较好地拟合波动性的分析和预测",
+   "options": [
+    {
+     "key": "A",
+     "text": "auto regressive model AR模型"
+    },
+    {
+     "key": "B",
+     "text": "自回归滑动平均模型"
+    },
+    {
+     "key": "C",
+     "text": "滑动平均模型"
+    },
+    {
+     "key": "D",
+     "text": "广义自回归滑动平均模型"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:29",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "当我们构造线性模型时, 我们注意变量间的相关性. 在相关矩阵中搜索相关系数时, 如果我们发现3对变量的相关系数是(Var1 和Var2, Var2和Var3, Var3和Var1)是-0.98, 0.45, 1.23 . 我们可以得出什么结论",
+   "options": [
+    {
+     "key": "A",
+     "text": "以上都是"
+    },
+    {
+     "key": "B",
+     "text": "因为Var1和Var2是非常相关的, 我们可以去除其中一个"
+    },
+    {
+     "key": "C",
+     "text": "Var1和Var2是非常相关的"
+    },
+    {
+     "key": "D",
+     "text": "Var3和Var1的1.23相关系数是不可能的"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:30",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "机器学习中做特征选择时，可能用到的方法有",
+   "options": [
+    {
+     "key": "A",
+     "text": "以上都有"
+    },
+    {
+     "key": "B",
+     "text": "卡方"
+    },
+    {
+     "key": "C",
+     "text": "信息增益"
+    },
+    {
+     "key": "D",
+     "text": "期望交叉熵"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:31",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "LSTM与GRU的一个主要区别在于GRU将LSTM的哪几个gate融合了",
+   "options": [
+    {
+     "key": "A",
+     "text": "forget gate和input gate"
+    },
+    {
+     "key": "B",
+     "text": "input gate和output gate"
+    },
+    {
+     "key": "C",
+     "text": "forget gate和output gate"
+    },
+    {
+     "key": "D",
+     "text": "output gate和reset gate"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:32",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "符号集 a 、 b 、 c 、 d ，它们相互独立，相应概率为 1/2 、 1/4 、 1/8/ 、 1/16 ，其中包含信息量最小的符号是",
+   "options": [
+    {
+     "key": "A",
+     "text": "d"
+    },
+    {
+     "key": "B",
+     "text": "b"
+    },
+    {
+     "key": "C",
+     "text": "a"
+    },
+    {
+     "key": "D",
+     "text": "c"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:33",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "假设你使用 log-loss 函数作为评估标准。下面这些选项，哪些是对作为评估标准的 log-loss 的正确解释",
+   "options": [
+    {
+     "key": "A",
+     "text": "以上都是"
+    },
+    {
+     "key": "B",
+     "text": "log-loss 越低，模型越好"
+    },
+    {
+     "key": "C",
+     "text": "对一个特别的观察而言，分类器为正确的类别分配非常小的概率，然后对 log-loss 的相应分布会非常大"
+    },
+    {
+     "key": "D",
+     "text": "如果一个分类器对不正确的分类很自信，log-loss 会严重的批评它"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:34",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "已知一组数据的协方差矩阵P,下面关于主分量说法错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "主分量分析就是K-L变换"
+    },
+    {
+     "key": "B",
+     "text": "在经主分量分解后,协方差矩阵成为对角矩阵"
+    },
+    {
+     "key": "C",
+     "text": "主分量分析的最佳准则是对一组数据进行按一组正交基分解, 在只取相同数量分量的条件下,以均方误差计算截尾误差最小"
+    },
+    {
+     "key": "D",
+     "text": "主分量是通过求协方差矩阵的特征值得到"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:35",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列关于attention机制的说法错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "attention机制会给序列中的元素分配一个权重系数"
+    },
+    {
+     "key": "B",
+     "text": "attention机制可以用于机器阅读理解、问答对话等场景中"
+    },
+    {
+     "key": "C",
+     "text": "传统encoder-decoder模型存在长距离依赖问题"
+    },
+    {
+     "key": "D",
+     "text": "attention机制的变体，多头attention机制不适合并行，其每一步计算依赖于上一步的计算结果"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:36",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下哪项不是降低过拟合的方法",
+   "options": [
+    {
+     "key": "A",
+     "text": "收集更多训练数据"
+    },
+    {
+     "key": "B",
+     "text": "进行数据清洗，减少噪声"
+    },
+    {
+     "key": "C",
+     "text": "增加神经网络隐藏层节点数"
+    },
+    {
+     "key": "D",
+     "text": "简化模型假设"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:37",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "给定三个变量 X，Y，Z。(X, Y)、(Y, Z) 和 (X, Z) 的 Pearson 相关性系数分别为 C1、C2 和 C3。现在 X 的所有值加 2（即 X+2），Y 的全部值减 2（即 Y-2），Z 保持不变。那么运算之后的 (X, Y)、(Y, Z) 和 (X, Z) 相关性系数分别为 D1、D2 和 D3。现在试问 D1、D2、D3 和 C1、C2、C3 之间的关系是什么",
+   "options": [
+    {
+     "key": "A",
+     "text": "D1 = C1, D2 < C2, D3 < C3"
+    },
+    {
+     "key": "B",
+     "text": "D1= C1, D2  C3"
+    },
+    {
+     "key": "C",
+     "text": "D1 = C1, D2 = C2, D3 = C3"
+    },
+    {
+     "key": "D",
+     "text": "D1 = C1, D2 > C2, D3 > C3"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:38",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在决策树中，用作分裂节点的information gain说法不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "信息增益更加倾向于选择有较多取值的属性"
+    },
+    {
+     "key": "B",
+     "text": "信息增益可以使用熵得到"
+    },
+    {
+     "key": "C",
+     "text": "较小不纯度的节点需要更多的信息来区分总体"
+    },
+    {
+     "key": "D",
+     "text": "以上均不是"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:39",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列关于回归分析中的残差表述正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "残差的平均值总小于零"
+    },
+    {
+     "key": "B",
+     "text": "残差的平均值总大于零"
+    },
+    {
+     "key": "C",
+     "text": "残差的平均值总为零"
+    },
+    {
+     "key": "D",
+     "text": "残差没有此类规律"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:40",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "我们建立一个5000个特征, 100万数据的机器学习模型. 我们怎么有效地应对这样的大数据训练",
+   "options": [
+    {
+     "key": "A",
+     "text": "我们随机抽取一些样本, 在这些少量样本之上训练"
+    },
+    {
+     "key": "B",
+     "text": "以上所有"
+    },
+    {
+     "key": "C",
+     "text": "我们可以试用在线机器学习算法"
+    },
+    {
+     "key": "D",
+     "text": "我们应用PCA算法降维, 减少特征数"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:41",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列哪个不属于条件随机场模型对于隐马尔科夫模型和最大熵隐马尔科夫模型模型的优势",
+   "options": [
+    {
+     "key": "A",
+     "text": "速度快"
+    },
+    {
+     "key": "B",
+     "text": "可容纳较多上下文信息"
+    },
+    {
+     "key": "C",
+     "text": "全局最优"
+    },
+    {
+     "key": "D",
+     "text": "特征灵活"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:42",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列哪项不是基于词典的方法的中文分词的基本方法",
+   "options": [
+    {
+     "key": "A",
+     "text": "最大熵模型"
+    },
+    {
+     "key": "B",
+     "text": "最大概率法"
+    },
+    {
+     "key": "C",
+     "text": "最大匹配法"
+    },
+    {
+     "key": "D",
+     "text": "最短路径法"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:43",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "假定你使用SVM学习数据X，数据X里面有些点存在错误。现在如果你使用一个二次核函数，多项式阶数为2，使用松弛变量C作为超参之一。 如果使用较小的C（C趋于0），则：",
+   "options": [
+    {
+     "key": "A",
+     "text": "不确定"
+    },
+    {
+     "key": "B",
+     "text": "误分类"
+    },
+    {
+     "key": "C",
+     "text": "正确分类"
+    },
+    {
+     "key": "D",
+     "text": "以上均不正确"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:44",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下哪种方法属于生成模型",
+   "options": [
+    {
+     "key": "A",
+     "text": "条件随机场"
+    },
+    {
+     "key": "B",
+     "text": "传统神经网络"
+    },
+    {
+     "key": "C",
+     "text": "朴素贝叶斯"
+    },
+    {
+     "key": "D",
+     "text": "线性回归"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:45",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在其它条件不变的前提下，以下哪种做法容易引起机器学习中的过拟合问题",
+   "options": [
+    {
+     "key": "A",
+     "text": "增加训练集数量"
+    },
+    {
+     "key": "B",
+     "text": "删除稀疏的特征"
+    },
+    {
+     "key": "C",
+     "text": "SVM算法中使用高斯核/RBF核代替"
+    },
+    {
+     "key": "D",
+     "text": "减少神经网络隐藏层节点数"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:46",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "对应GradientBoosting tree算法， 以下说法正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "当增加最小样本分裂个数，我们可以抵制过拟合"
+    },
+    {
+     "key": "B",
+     "text": "当我们减少训练单个学习器的样本个数，我们可以降低偏差"
+    },
+    {
+     "key": "C",
+     "text": "当增加最小样本分裂个数，会导致过拟合"
+    },
+    {
+     "key": "D",
+     "text": "当我们增加训练单个学习器的样本个数，我们可以降低方差"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:47",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "假设你训练SVM后，得到一个线性决策边界，你认为该模型欠拟合。在下次迭代训练模型时，应该考虑",
+   "options": [
+    {
+     "key": "A",
+     "text": "减少训练数据"
+    },
+    {
+     "key": "B",
+     "text": "减少特征"
+    },
+    {
+     "key": "C",
+     "text": "计算更多变量"
+    },
+    {
+     "key": "D",
+     "text": "增加训练数据"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:48",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "语音信号由于具有什么特性，所以我们可以将语音信号进行分窗处理?",
+   "options": [
+    {
+     "key": "A",
+     "text": "随机单调性"
+    },
+    {
+     "key": "B",
+     "text": "其他选项都不是"
+    },
+    {
+     "key": "C",
+     "text": "短时平稳性"
+    },
+    {
+     "key": "D",
+     "text": "单调不变性"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:49",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "对于k折交叉验证, 以下对k的说法正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "选择更大的k, 就会有更小的bias (因为训练集更加接近总数据集)"
+    },
+    {
+     "key": "B",
+     "text": "k越大, 不一定越好, 选择大的k会加大评估时间"
+    },
+    {
+     "key": "C",
+     "text": "在选择k时, 要最小化数据集之间的方差"
+    },
+    {
+     "key": "D",
+     "text": "以上所有"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:50",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下属于欧式距离特性的有",
+   "options": [
+    {
+     "key": "A",
+     "text": "尺度缩放不变性"
+    },
+    {
+     "key": "B",
+     "text": "旋转不变性"
+    },
+    {
+     "key": "C",
+     "text": "不受量纲影响的特性"
+    },
+    {
+     "key": "D",
+     "text": "考虑了模式的分布"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:51",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "朴素贝叶斯是一种特殊的贝叶斯分类器,特征变量是X,类别标签是C,它的一个假定是",
+   "options": [
+    {
+     "key": "A",
+     "text": "特征变量X的各个维度是类别条件独立随机变量"
+    },
+    {
+     "key": "B",
+     "text": "P(X|C)是高斯分布"
+    },
+    {
+     "key": "C",
+     "text": "以0为均值，sqr(2)/2为标准差的正态分布"
+    },
+    {
+     "key": "D",
+     "text": "各类别的先验概率P(C)是相等的"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:52",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在一个n维的空间中， 最好的检测outlier(离群点)的方法是",
+   "options": [
+    {
+     "key": "A",
+     "text": "作盒形图"
+    },
+    {
+     "key": "B",
+     "text": "作散点图"
+    },
+    {
+     "key": "C",
+     "text": "作正态分布概率图"
+    },
+    {
+     "key": "D",
+     "text": "马氏距离"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:53",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "对于线性回归模型，包括附加变量在内，以下的可能正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "R-Squared 是递减的， Adjusted R-squared 也是递减的"
+    },
+    {
+     "key": "B",
+     "text": "R-Squared 是常量的，Adjusted R-squared是递增的"
+    },
+    {
+     "key": "C",
+     "text": "R-Squared 和 Adjusted R-squared都是递增的"
+    },
+    {
+     "key": "D",
+     "text": "以上都不是"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:54",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "数据科学家可能会同时使用多个算法（模型）进行预测， 并且最后把这些算法的结果集成起来进行最后的预测（集成学习），以下对集成学习说法正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "单个模型之间有高相关性"
+    },
+    {
+     "key": "B",
+     "text": "单个模型都是用的一个算法"
+    },
+    {
+     "key": "C",
+     "text": "单个模型之间有低相关性"
+    },
+    {
+     "key": "D",
+     "text": "在集成学习中使用“平均权重”而不是“投票”会比较好"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:55",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "我们想在大数据集上训练决策树, 为了使用较少时间, 我们可以",
+   "options": [
+    {
+     "key": "A",
+     "text": "增加学习率"
+    },
+    {
+     "key": "B",
+     "text": "减少树的数量"
+    },
+    {
+     "key": "C",
+     "text": "增加树的深度"
+    },
+    {
+     "key": "D",
+     "text": "减少树的深度"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:56",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "我们想要减少数据集中的特征数, 即降维. 选择以下适合的方案",
+   "options": [
+    {
+     "key": "A",
+     "text": "以上所有"
+    },
+    {
+     "key": "B",
+     "text": "我们先把所有特征都使用, 去训练一个模型, 得到测试集上的表现. 然后我们去掉一个特征, 再去训练, 用交叉验证看看测试集上的表现. 如果表现比原来还要好, 我们可以去除这个特征"
+    },
+    {
+     "key": "C",
+     "text": "使用前向特征选择方法和后向特征排除方法"
+    },
+    {
+     "key": "D",
+     "text": "查看相关性表, 去除相关性最高的一些特征"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:57",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下哪个激活函数不能解决梯度弥散的问题",
+   "options": [
+    {
+     "key": "A",
+     "text": "Leaky-Relu"
+    },
+    {
+     "key": "B",
+     "text": "Elu"
+    },
+    {
+     "key": "C",
+     "text": "Sigmoid"
+    },
+    {
+     "key": "D",
+     "text": "Relu"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:58",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列哪个不属于常用的文本分类的特征选择算法",
+   "options": [
+    {
+     "key": "A",
+     "text": "主成分分析"
+    },
+    {
+     "key": "B",
+     "text": "互信息"
+    },
+    {
+     "key": "C",
+     "text": "信息增益"
+    },
+    {
+     "key": "D",
+     "text": "卡方检验值"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:59",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "Fisher线性判别函数的求解过程是将M维特征矢量投影在（ ）中进行求解",
+   "options": [
+    {
+     "key": "A",
+     "text": "一维空间"
+    },
+    {
+     "key": "B",
+     "text": "三维空间"
+    },
+    {
+     "key": "C",
+     "text": "M-1维空间"
+    },
+    {
+     "key": "D",
+     "text": "二维空间"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:60",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列哪一项说明了X，Y之间的较强关系",
+   "options": [
+    {
+     "key": "A",
+     "text": "相关系数为0.9"
+    },
+    {
+     "key": "B",
+     "text": "都不对"
+    },
+    {
+     "key": "C",
+     "text": "Beta系数为0的空假设的p-value是0.0001"
+    },
+    {
+     "key": "D",
+     "text": "Beta系数为0的空假设的t统计量是30"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:61",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在 k-均值算法中，以下哪个选项可用于获得全局最小？",
+   "options": [
+    {
+     "key": "A",
+     "text": "以上所有"
+    },
+    {
+     "key": "B",
+     "text": "找到集群的最佳数量"
+    },
+    {
+     "key": "C",
+     "text": "调整迭代的次数"
+    },
+    {
+     "key": "D",
+     "text": "尝试为不同的质心（centroid）初始化运行算法"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:62",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在统计语言模型中，通常以概率的形式描述任意语句的可能性，利用最大相似度估计进行度量，对于一些低频词，无论如何扩大训练数据，出现的频度仍然很低，下列哪种方法能解决这一问题",
+   "options": [
+    {
+     "key": "A",
+     "text": "数据平滑"
+    },
+    {
+     "key": "B",
+     "text": "N元文法"
+    },
+    {
+     "key": "C",
+     "text": "一元文法"
+    },
+    {
+     "key": "D",
+     "text": "一元切分"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:63",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下说法中错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "给定n个数据点，如果其中一半用于训练，一半用户测试，则训练误差和测试误差之间的差别会随着n的增加而减少的"
+    },
+    {
+     "key": "B",
+     "text": "boosting和bagging都是组合多个分类器投票的方法，二者都是根据单个分类器的正确率确定其权重"
+    },
+    {
+     "key": "C",
+     "text": "SVM对噪声（如来自其他分部的噪声样本）具备鲁棒性"
+    },
+    {
+     "key": "D",
+     "text": "在adaboost算法中，所有被分错样本的权重更新比例不相同"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:64",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "一个二进制源X发出符号集为{-1,1}，经过离散无记忆信道传输，由于信道中噪音的存在，接收端Y收到符号集为{-1,1,0}。已知P(x=-1)=1/4，P(x=1)=3/4，P(y=-1|x=-1)=4/5，P(y=0|x=-1)=1/5，P(y=1|x=1)=3/4，P(y=0|x=1)=1/4，求条件熵H(Y|X)",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.5372"
+    },
+    {
+     "key": "B",
+     "text": "0.2375"
+    },
+    {
+     "key": "C",
+     "text": "0.5273"
+    },
+    {
+     "key": "D",
+     "text": "0.3275"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:65",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下哪种技术对于减少数据集的维度会更好？",
+   "options": [
+    {
+     "key": "A",
+     "text": "删除数据差异较大的列"
+    },
+    {
+     "key": "B",
+     "text": "删除缺少值太多的列"
+    },
+    {
+     "key": "C",
+     "text": "删除不同数据趋势的列"
+    },
+    {
+     "key": "D",
+     "text": "都不是"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:66",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列哪些不特别适合用来对高维数据进行降维",
+   "options": [
+    {
+     "key": "A",
+     "text": "聚类分析"
+    },
+    {
+     "key": "B",
+     "text": "LASSO"
+    },
+    {
+     "key": "C",
+     "text": "小波分析法"
+    },
+    {
+     "key": "D",
+     "text": "拉普拉斯特征映射"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:67",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "逻辑回归与多元回归分析有哪些不同？",
+   "options": [
+    {
+     "key": "A",
+     "text": "逻辑回归回归系数的评估"
+    },
+    {
+     "key": "B",
+     "text": "逻辑回归预测某事件发生的概率"
+    },
+    {
+     "key": "C",
+     "text": "逻辑回归有较高的拟合效果"
+    },
+    {
+     "key": "D",
+     "text": "以上全选"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:68",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "最出名的降维算法是 PCA 和 t-SNE。将这两个算法分别应用到数据「X」上，并得到数据集「X_projected_PCA」，「X_projected_tSNE」。下面哪一项对「X_projected_PCA」和「X_projected_tSNE」的描述是正确的",
+   "options": [
+    {
+     "key": "A",
+     "text": "两个都在最近邻空间能得到解释"
+    },
+    {
+     "key": "B",
+     "text": "X_projected_PCA 在最近邻空间能得到解释"
+    },
+    {
+     "key": "C",
+     "text": "两个都不能在最近邻空间得到解释"
+    },
+    {
+     "key": "D",
+     "text": "X_projected_tSNE 在最近邻空间能得到解释"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:69",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列关于维特比算法(Viterbi)的说法中错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "维特比算法中的转移概率是从一个隐含状态转移到另一个隐含状态的概率"
+    },
+    {
+     "key": "B",
+     "text": "维特比算法是一种贪心算法"
+    },
+    {
+     "key": "C",
+     "text": "维特比算法可应用于中文分词任务"
+    },
+    {
+     "key": "D",
+     "text": "维特比算法可得到全局最优解"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:70",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下( )不属于线性分类器最佳准则",
+   "options": [
+    {
+     "key": "A",
+     "text": "贝叶斯分类"
+    },
+    {
+     "key": "B",
+     "text": "感知准则函数"
+    },
+    {
+     "key": "C",
+     "text": "支持向量机"
+    },
+    {
+     "key": "D",
+     "text": "Fisher准则"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:71",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "对于线性回归，我们应该有以下哪些假设",
+   "options": [
+    {
+     "key": "A",
+     "text": "找到离群点很重要, 因为线性回归对离群点很敏感"
+    },
+    {
+     "key": "B",
+     "text": "线性回归假设数据没有多重线性相关性"
+    },
+    {
+     "key": "C",
+     "text": "线性回归要求所有变量必须符合正态分布"
+    },
+    {
+     "key": "D",
+     "text": "以上都不是"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:72",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面不是迭代二叉树3代算法对数据的要求",
+   "options": [
+    {
+     "key": "A",
+     "text": "所有的训练例的所有属性必须有一个明确的值"
+    },
+    {
+     "key": "B",
+     "text": "所有属性必须为离散量"
+    },
+    {
+     "key": "C",
+     "text": "所有属性必须为连续"
+    },
+    {
+     "key": "D",
+     "text": "相同的因素必须得到相同的结论且训练例必须唯一"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:73",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面的优化算法中，速度最快的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "BFGS"
+    },
+    {
+     "key": "B",
+     "text": "梯度下降法"
+    },
+    {
+     "key": "C",
+     "text": "牛顿法"
+    },
+    {
+     "key": "D",
+     "text": "Adam"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:74",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列关于ALBERT的说法不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "跨层参数共享"
+    },
+    {
+     "key": "B",
+     "text": "采用词嵌入向量参数的因式分解"
+    },
+    {
+     "key": "C",
+     "text": "应用在下游任务中预测速度显著提速"
+    },
+    {
+     "key": "D",
+     "text": "去掉了dropout"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:75",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面哪个属于SVM应用",
+   "options": [
+    {
+     "key": "A",
+     "text": "新文章聚类"
+    },
+    {
+     "key": "B",
+     "text": "文本和超文本分类"
+    },
+    {
+     "key": "C",
+     "text": "图像分类"
+    },
+    {
+     "key": "D",
+     "text": "以上均是"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:76",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "类域界面方程法中，不能求线性不可分情况下分类问题近似或精确解的方法是",
+   "options": [
+    {
+     "key": "A",
+     "text": "基于二次准则的H-K算法"
+    },
+    {
+     "key": "B",
+     "text": "感知器算法"
+    },
+    {
+     "key": "C",
+     "text": "势函数法"
+    },
+    {
+     "key": "D",
+     "text": "伪逆法"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:77",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面哪个选项中哪一项属于确定性算法",
+   "options": [
+    {
+     "key": "A",
+     "text": "K-Means"
+    },
+    {
+     "key": "B",
+     "text": "PCA"
+    },
+    {
+     "key": "C",
+     "text": "KNN"
+    },
+    {
+     "key": "D",
+     "text": "以上都不是"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:78",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下哪些算法, 1. KNN；2. 线性回归；3.对数几率回归。可以用神经网络去构造:",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 和 3"
+    },
+    {
+     "key": "B",
+     "text": "1和 2"
+    },
+    {
+     "key": "C",
+     "text": "以上都不是"
+    },
+    {
+     "key": "D",
+     "text": "1, 2 和 3"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:79",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "训练SVM的最小时间复杂度为O(n2)，那么一下哪种数据集不适合用SVM?",
+   "options": [
+    {
+     "key": "A",
+     "text": "和数据集大小无关"
+    },
+    {
+     "key": "B",
+     "text": "大数据集"
+    },
+    {
+     "key": "C",
+     "text": "小数据集"
+    },
+    {
+     "key": "D",
+     "text": "中等大小数据集"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:80",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "如果线性回归模型中的随机误差存在异方差性，那么参数的普通最小二乘法估计量是",
+   "options": [
+    {
+     "key": "A",
+     "text": "无偏的，非有效的"
+    },
+    {
+     "key": "B",
+     "text": "无偏的，有效的"
+    },
+    {
+     "key": "C",
+     "text": "有偏的，非有效的"
+    },
+    {
+     "key": "D",
+     "text": "有偏的，有效的"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:81",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列关于RoBERTa的说法不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "不做NSP任务"
+    },
+    {
+     "key": "B",
+     "text": "采用静态掩码机制"
+    },
+    {
+     "key": "C",
+     "text": "采用更多训练数据"
+    },
+    {
+     "key": "D",
+     "text": "训练采用更大batch size"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:82",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在逻辑回归输出与目标对比的情况下，以下评估指标中哪一项不适用？",
+   "options": [
+    {
+     "key": "A",
+     "text": "准确度"
+    },
+    {
+     "key": "B",
+     "text": "均方误差"
+    },
+    {
+     "key": "C",
+     "text": "AUC-ROC"
+    },
+    {
+     "key": "D",
+     "text": "Logloss"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:83",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "语言模型的参数估计经常使用MLE（最大似然估计）。面临的一个问题是没有出现的项概率为0，这样会导致语言模型的效果不好。为了解决这个问题，需要使用（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "增加白噪音"
+    },
+    {
+     "key": "B",
+     "text": "平滑"
+    },
+    {
+     "key": "C",
+     "text": "随机插值"
+    },
+    {
+     "key": "D",
+     "text": "去噪"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:84",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "建模北京市人口的年龄分布，采用什么分布更合适",
+   "options": [
+    {
+     "key": "A",
+     "text": "0-1分布"
+    },
+    {
+     "key": "B",
+     "text": "正态分布"
+    },
+    {
+     "key": "C",
+     "text": "泊松分布"
+    },
+    {
+     "key": "D",
+     "text": "指数分布"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:85",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "SVM中的代价参数表示：",
+   "options": [
+    {
+     "key": "A",
+     "text": "误分类与模型复杂性之间的平衡"
+    },
+    {
+     "key": "B",
+     "text": "以上均不是"
+    },
+    {
+     "key": "C",
+     "text": "使用的核"
+    },
+    {
+     "key": "D",
+     "text": "交叉验证的次数"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:86",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "关于SVM泛化误差描述正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "超平面与支持向量之间距离"
+    },
+    {
+     "key": "B",
+     "text": "SVM的误差阈值"
+    },
+    {
+     "key": "C",
+     "text": "以上都不是"
+    },
+    {
+     "key": "D",
+     "text": "SVM对未知数据的预测能力"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:87",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列关于BERT的说法不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "支持对语义上下文进行建模"
+    },
+    {
+     "key": "B",
+     "text": "采用激活函数GELU"
+    },
+    {
+     "key": "C",
+     "text": "网络一共有20层"
+    },
+    {
+     "key": "D",
+     "text": "使用transformer"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:88",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "模式识别中，不属于马式距离较之于欧式距离的优点的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "尺度不变性"
+    },
+    {
+     "key": "B",
+     "text": "平移不变性"
+    },
+    {
+     "key": "C",
+     "text": "考虑到各种特性之间的联系"
+    },
+    {
+     "key": "D",
+     "text": "考虑了模式的分布"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:89",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "描述的机器发生故障的次数，采用什么分布更合适?",
+   "options": [
+    {
+     "key": "A",
+     "text": "0-1分布"
+    },
+    {
+     "key": "B",
+     "text": "指数分布"
+    },
+    {
+     "key": "C",
+     "text": "正态分布"
+    },
+    {
+     "key": "D",
+     "text": "泊松分布"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:90",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下哪个不是LSTM本身的特点",
+   "options": [
+    {
+     "key": "A",
+     "text": "LSTM是RNN的一种变种"
+    },
+    {
+     "key": "B",
+     "text": "防止梯度弥散"
+    },
+    {
+     "key": "C",
+     "text": "训练时GPU使用率较高"
+    },
+    {
+     "key": "D",
+     "text": "LSTM有遗忘门"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:91",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "关于逻辑回归和支持向量机不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "逻辑回归本质上是一种根据样本对权值进行极大似然估计的方法，而后验概率正比于先验概率和似然函数的乘积。逻辑仅仅是最大化似然函数，并没有最大化后验概率，更谈不上最小化后验概率"
+    },
+    {
+     "key": "B",
+     "text": "支持向量机可以通过正则化系数控制模型的复杂度，避免过拟合。"
+    },
+    {
+     "key": "C",
+     "text": "支持向量机的目标是找到使得训练数据尽可能分开且分类间隔最大的超平面，应该属于结构风险最小化"
+    },
+    {
+     "key": "D",
+     "text": "逻辑回归的输出就是样本属于正类别的几率，可以计算出概率。"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:92",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下不属于影响聚类算法结果的主要因素有",
+   "options": [
+    {
+     "key": "A",
+     "text": "特征选取"
+    },
+    {
+     "key": "B",
+     "text": "已知类别的样本质量"
+    },
+    {
+     "key": "C",
+     "text": "分类准则"
+    },
+    {
+     "key": "D",
+     "text": "模式相似性测度"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:93",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "高斯混合模型(GMM)采用什么准则进行训练",
+   "options": [
+    {
+     "key": "A",
+     "text": "均方误差最小化"
+    },
+    {
+     "key": "B",
+     "text": "经验风险最小化"
+    },
+    {
+     "key": "C",
+     "text": "期望最大化"
+    },
+    {
+     "key": "D",
+     "text": "其他选项都不是"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:94",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下说法正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "一个机器学习模型，如果有较高准确率，并不难总是说明这个分类器是好的"
+    },
+    {
+     "key": "B",
+     "text": "我们不可以使用聚类“类别id”作为一个新的特征项， 然后再用监督学习分别进行学习"
+    },
+    {
+     "key": "C",
+     "text": "如果增加模型复杂度， 那么模型的测试错误率总是会降低"
+    },
+    {
+     "key": "D",
+     "text": "如果增加模型复杂度， 那么模型的训练错误率总是会降低"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:95",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "中文同义词替换时，常用到Word2Vec，以下说法错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "Word2Vec结果符合当前预料环境"
+    },
+    {
+     "key": "B",
+     "text": "Word2Vec得到的都是语义上的同义词"
+    },
+    {
+     "key": "C",
+     "text": "Word2Vec受限于训练语料的数量和质量"
+    },
+    {
+     "key": "D",
+     "text": "Word2Vec基于概率统计"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:96",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在以下不同的场景中,使用的分析方法不正确的有",
+   "options": [
+    {
+     "key": "A",
+     "text": "根据商家最近一年的经营及服务数据,用聚类算法判断出天猫商家在各自主营类目下所属的商家层级"
+    },
+    {
+     "key": "B",
+     "text": "根据商家近几年的成交数据,用聚类算法拟合出用户未来一个月可能的消费金额公式"
+    },
+    {
+     "key": "C",
+     "text": "用关联规则算法分析出购买了汽车坐垫的买家,是否适合推荐汽车脚垫"
+    },
+    {
+     "key": "D",
+     "text": "根据用户最近购买的商品信息,用决策树算法识别出淘宝买家可能是男还是女"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:97",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在数据清理中，下面哪个不是处理缺失值的方法",
+   "options": [
+    {
+     "key": "A",
+     "text": "变量删除"
+    },
+    {
+     "key": "B",
+     "text": "估算"
+    },
+    {
+     "key": "C",
+     "text": "整例删除"
+    },
+    {
+     "key": "D",
+     "text": "成对删除"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:98",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下关于LDA(Latent Dirichlet allocation)的说法错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "LDA是非监督学习技术"
+    },
+    {
+     "key": "B",
+     "text": "LDA可通过EM的思想求解"
+    },
+    {
+     "key": "C",
+     "text": "当选取一篇文档后，对于该文档主题的分布是确定的"
+    },
+    {
+     "key": "D",
+     "text": "LDA包含词，主题和文档三层结构"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:99",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "如果我使用数据集的全部特征并且能够达到100%的准确率，但在测试集上仅能达到70%左右，这说明：",
+   "options": [
+    {
+     "key": "A",
+     "text": "以上均不正确"
+    },
+    {
+     "key": "B",
+     "text": "欠拟合"
+    },
+    {
+     "key": "C",
+     "text": "过拟合"
+    },
+    {
+     "key": "D",
+     "text": "模型很棒"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:100",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "假定你使用SVM学习数据X，数据X里面有些点存在错误。现在如果你使用一个二次核函数，多项式阶数为2，使用松弛变量C作为超参之一。 当你使用较大的C（C趋于无穷），则：",
+   "options": [
+    {
+     "key": "A",
+     "text": "以上均不正确"
+    },
+    {
+     "key": "B",
+     "text": "不确定"
+    },
+    {
+     "key": "C",
+     "text": "不能正确分类"
+    },
+    {
+     "key": "D",
+     "text": "仍然能正确分类数据"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:101",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "基于统计的分词方法为",
+   "options": [
+    {
+     "key": "A",
+     "text": "正向量最大匹配法"
+    },
+    {
+     "key": "B",
+     "text": "条件随机场"
+    },
+    {
+     "key": "C",
+     "text": "最少切分"
+    },
+    {
+     "key": "D",
+     "text": "逆向量最大匹配法"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:102",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "假定某同学使用假定某同学使用朴素贝叶斯分类模型时，不小心将训练数据的两个维度搞重复了，那么关于朴素贝叶斯的说法中不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "模型效果相比无重复特征的情况下精确度会降低"
+    },
+    {
+     "key": "B",
+     "text": "模型效果相比无重复特征的情况下精确度会提高"
+    },
+    {
+     "key": "C",
+     "text": "当两列特征高度相关时，无法用两列特征相同时所得到的结论来分析问题"
+    },
+    {
+     "key": "D",
+     "text": "如果所有特征都被重复一遍，得到的模型预测结果相对于不重复的情况下的模型预测结果一样"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:103",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列关于word2vec的说法中错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "使用词向量可得到以下等式:King - man + woman = Queen"
+    },
+    {
+     "key": "B",
+     "text": "Skip-gram是给定词窗中的文本，预测当前词的概率"
+    },
+    {
+     "key": "C",
+     "text": "word2vec的假设是词袋模型，词的顺序是不重要的"
+    },
+    {
+     "key": "D",
+     "text": "word2vec训练中使用了Negative Sample与Hierarchical Softmax两种加速算法"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:104",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下描述正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "聚类分析可以看作是一种非监督的分类。"
+    },
+    {
+     "key": "B",
+     "text": "在聚类分析当中，簇内的相似性越大，簇间的差别越大，聚类的效果就越差。"
+    },
+    {
+     "key": "C",
+     "text": "SVM是这样一个分类器，他寻找具有最小边缘的超平面，因此它也经常被称为最小边缘分类器"
+    },
+    {
+     "key": "D",
+     "text": "在决策树中，随着树中结点数变得太大，即使模型的训练误差还在继续减低，但是检验误差开始增大，这是出现了模型拟合不足的问题。"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:105",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列选项中,识别模式与其他不⼀样的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "出⾏方式判断:步⾏、骑车、坐车"
+    },
+    {
+     "key": "B",
+     "text": "⽤户年龄分布判断:少年、青年、中年、⽼年"
+    },
+    {
+     "key": "C",
+     "text": "投递员分拣信件"
+    },
+    {
+     "key": "D",
+     "text": "医⽣给病⼈诊断发病类型"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:106",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列说法不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "梯度下降法是利用当前位置的负梯度作为搜索方向的方法"
+    },
+    {
+     "key": "B",
+     "text": "共轭梯度法仅需利用一阶导数的信息，但是收敛速度高于梯度下降法"
+    },
+    {
+     "key": "C",
+     "text": "批量梯度下降和随机梯度下降相比，批量梯度下降优势是对于大规模样本效率很高"
+    },
+    {
+     "key": "D",
+     "text": "牛顿法和梯度下降法相比，一个劣势是求解复杂，一个优势是收敛速度加快"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:107",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在隐马尔科夫模型中,如果已知观察序列和产生观察序列的状态序列,那么可用以下哪种方法直接进行参数估计",
+   "options": [
+    {
+     "key": "A",
+     "text": "前向后向算法"
+    },
+    {
+     "key": "B",
+     "text": "极大似然估计"
+    },
+    {
+     "key": "C",
+     "text": "维特比算法"
+    },
+    {
+     "key": "D",
+     "text": "EM算法"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:108",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "LDA(Latent Dirichlet allocation)中归属于同一主题下单词分布的先验分布是?",
+   "options": [
+    {
+     "key": "A",
+     "text": "正态分布"
+    },
+    {
+     "key": "B",
+     "text": "狄利克雷分布"
+    },
+    {
+     "key": "C",
+     "text": "多项分布"
+    },
+    {
+     "key": "D",
+     "text": "二项分布"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:109",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "线性回归的基本假设不包括哪个",
+   "options": [
+    {
+     "key": "A",
+     "text": "对于解释变量的所有观测值，随机误差项有相同的方差"
+    },
+    {
+     "key": "B",
+     "text": "随机误差项是一个期望值为0的随机变量"
+    },
+    {
+     "key": "C",
+     "text": "随机误差项服从正态分布"
+    },
+    {
+     "key": "D",
+     "text": "随机误差项彼此相关"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:110",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列不是SVM核函数的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "Sigmoid核函数"
+    },
+    {
+     "key": "B",
+     "text": "径向基核函数"
+    },
+    {
+     "key": "C",
+     "text": "多项式核函数"
+    },
+    {
+     "key": "D",
+     "text": "logistic核函数"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:111",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下列哪些是非监督学习方法",
+   "options": [
+    {
+     "key": "A",
+     "text": "SVM"
+    },
+    {
+     "key": "B",
+     "text": "K-means"
+    },
+    {
+     "key": "C",
+     "text": "KNN"
+    },
+    {
+     "key": "D",
+     "text": "决策树"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:112",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下哪种方法属于判别式模型",
+   "options": [
+    {
+     "key": "A",
+     "text": "贝叶斯网络"
+    },
+    {
+     "key": "B",
+     "text": "朴素贝叶斯"
+    },
+    {
+     "key": "C",
+     "text": "隐马模型"
+    },
+    {
+     "key": "D",
+     "text": "支持向量机"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:113",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "下面的交叉验证方法：i. 有放回的Bootstrap方法；ii. 留一个测试样本的交叉验证；iii. 5折交叉验证；iv. 重复两次的5折教程验证。当样本是1000时，下面执行时间的顺序，正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "ii > iv > iii > i"
+    },
+    {
+     "key": "B",
+     "text": "ii > iii > iv > i"
+    },
+    {
+     "key": "C",
+     "text": "iv > i > ii > iii"
+    },
+    {
+     "key": "D",
+     "text": "i > ii > iii > iv"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:114",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "Seq2Seq模型在解码时可以选用的方法",
+   "options": [
+    {
+     "key": "A",
+     "text": "贪心算法"
+    },
+    {
+     "key": "B",
+     "text": "二者均可"
+    },
+    {
+     "key": "C",
+     "text": "Beam Search"
+    },
+    {
+     "key": "D",
+     "text": "二者均不可"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:115",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "解决隐马模型中预测问题的算法是",
+   "options": [
+    {
+     "key": "A",
+     "text": "前向算法"
+    },
+    {
+     "key": "B",
+     "text": "维特比算法"
+    },
+    {
+     "key": "C",
+     "text": "Baum-Welch算法"
+    },
+    {
+     "key": "D",
+     "text": "后向算法"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:116",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下对k-means聚类算法解释正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "能自动识别类的个数,不是随即挑选初始点为中心点计算"
+    },
+    {
+     "key": "B",
+     "text": "不能自动识别类的个数,不是随即挑选初始点为中心点计算"
+    },
+    {
+     "key": "C",
+     "text": "不能自动识别类的个数,随即挑选初始点为中心点计算"
+    },
+    {
+     "key": "D",
+     "text": "能自动识别类的个数,随即挑选初始点为中心点计算"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:117",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "一般，k-NN最近邻方法在（）的情况下效果较好",
+   "options": [
+    {
+     "key": "A",
+     "text": "样本呈团状分布"
+    },
+    {
+     "key": "B",
+     "text": "样本较多但典型性不好"
+    },
+    {
+     "key": "C",
+     "text": "样本呈链状分布"
+    },
+    {
+     "key": "D",
+     "text": "样本较少但典型性好"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:118",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "一监狱人脸识别准入系统用来识别待进入人员的身份，此系统一共包括识别4种不同的人员：狱警，小偷，送餐员，其他。下面哪种学习方法最适合此种应用需求",
+   "options": [
+    {
+     "key": "A",
+     "text": "多分类问题"
+    },
+    {
+     "key": "B",
+     "text": "二分类问题"
+    },
+    {
+     "key": "C",
+     "text": "k-中心点聚类问题"
+    },
+    {
+     "key": "D",
+     "text": "层次聚类问题"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:119",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "为了得到和 SVD 一样的投射（projection），你需要在 PCA 中怎样做",
+   "options": [
+    {
+     "key": "A",
+     "text": "将数据转换成零均值"
+    },
+    {
+     "key": "B",
+     "text": "无法做到"
+    },
+    {
+     "key": "C",
+     "text": "将数据转换成零众数"
+    },
+    {
+     "key": "D",
+     "text": "将数据转换成零中位数"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:120",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "在统计模式分类问题中，当先验概率未知时，可以使用",
+   "options": [
+    {
+     "key": "A",
+     "text": "N-P判决"
+    },
+    {
+     "key": "B",
+     "text": "最小最大损失准则"
+    },
+    {
+     "key": "C",
+     "text": "最小损失准则"
+    },
+    {
+     "key": "D",
+     "text": "最小误判概率准则"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  },
+  {
+   "idempotency_key": "cmmlu:machine_learning:121",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "machine_learning",
+   "question_type": "choice",
+   "stem": "以下哪些方法不可以直接来对文本分类",
+   "options": [
+    {
+     "key": "A",
+     "text": "决策树"
+    },
+    {
+     "key": "B",
+     "text": "Kmeans"
+    },
+    {
+     "key": "C",
+     "text": "支持向量机"
+    },
+    {
+     "key": "D",
+     "text": "KNN"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMLU",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "机器学习",
+    "subject_key": "machine_learning",
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/haonan-li/CMMLU"
+   }
+  }
+ ]
+}

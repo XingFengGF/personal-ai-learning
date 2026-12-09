@@ -1,0 +1,664 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:9552ea42fa284360866e716220d8dbd7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "$\\vartriangle ABC$ 是等边三角形，点D在 $BC$ 上，点E，F分别在射线 $AB$ ， $AC$ 上，且 $DA=DE=DF$ ．(1)如图1，当点D是 $BC$ 的中点时，则 $\\angle EDF=$ _；​​​​​​​‌(2)如图2，点D在 $BC$ 上运动（不与点B，C重合）．①判断 $\\angle EDF$ 的大小是否发生改变，并说明理由；②点D关于射线 $AC$ 的对称点为点G，连接 $BG{\\rm{，}}CG{\\rm{，}}CE$ ．依题意补全图形，判断四边形 $BECG$ 的形状，并证明你的结论．",
+   "options": [],
+   "answer": {
+    "value": "(1)120(2)①不发生改变，理由见解析；②图见解析，四边形 $BECG$ 为平行四边形",
+    "values": [
+     "(1)120(2)①不发生改变，理由见解析；②图见解析，四边形 $BECG$ 为平行四边形"
+    ],
+    "expected": "(1)120(2)①不发生改变，理由见解析；②图见解析，四边形 $BECG$ 为平行四边形",
+    "reference": "(1)120(2)①不发生改变，理由见解析；②图见解析，四边形 $BECG$ 为平行四边形"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵点D是等边 $\\vartriangle ABC$ 的边 $BC$ 的中点，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle DAB=\\angle DAC=\\frac {1}{2}\\angle BAC=30{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $DA=DE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle AED=\\angle BAD=30{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ADE=180{}\\degree -\\angle BAD-\\angle AED=120{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "同理： $\\angle ADF=120{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle EDF=360{}\\degree -\\angle ADE-\\angle ADF=120{}\\degree $"
+    },
+    {
+     "step": 8,
+     "text": "（2）①不发生改变，理由如下："
+    },
+    {
+     "step": 9,
+     "text": "∵ $\\vartriangle ABC$ 是等边三角形，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle BAC=60{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $DA=DE=DF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴点A，E，F在以点D为圆心， $DA$ 为半径的圆上，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle EDF=2\\angle BAC=2\\times 60{}\\degree =120{}\\degree $ ．"
+    },
+    {
+     "step": 14,
+     "text": "②补全图形如下：四边形 $BECG$ 为平行四边形，"
+    },
+    {
+     "step": 16,
+     "text": "证明如下：由①知， $\\angle EDF=120{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle BDE+\\angle BED=\\angle ABC=60{}\\degree $ ， $\\angle BDE+\\angle CDF=180{}\\degree -\\angle EDF=60{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle BED=\\angle CDF$ ．"
+    },
+    {
+     "step": 19,
+     "text": "在 $\\vartriangle BED$ 和 $\\vartriangle CDF$ 中，"
+    },
+    {
+     "step": 20,
+     "text": "$\\begin{cases}\\angle BED=\\angle CDF\\\\\\angle EBD=\\angle DCF\\\\ED=DC\\end{cases}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\vartriangle BED≌\\vartriangle CDF\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ．"
+    },
+    {
+     "step": 22,
+     "text": "∴ $BE=CD$ ．"
+    },
+    {
+     "step": 23,
+     "text": "∵点D和点G关于射线 $AC$ 对称，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $CD=CG$ ， $\\angle DCG=2\\angle ACD=120{}\\degree =\\angle EBD$ ．"
+    },
+    {
+     "step": 25,
+     "text": "∴ $BE=CG$ ，且 $BE{\\rm{/\\mskip-4mu/}}CG$ ．"
+    },
+    {
+     "step": 26,
+     "text": "∴四边形 $BECG$ 为平行四边形．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "等边三角形的性质",
+     "轴对称的性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9aa2096c5712441e95a5b1b50d7d599f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：在 $\\vartriangle ABC$ 中，AD是BC边上的中线，点E是AD的中点；过点A作 $AF//BC$ ，交BE的延长线于F，连接CF．$\\left ({1}\\right )$ 求证：四边形ADCF是平行四边形；$\\left ({2}\\right )$ 填空：$①$ 当 $AB=AC$ 时，四边形ADCF是形；$②$ 当 $\\angle BAC=90{^{\\circ }}$ 时，四边形ADCF是形 $.​​​​​​​‌$",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）①矩；②菱.",
+    "values": [
+     "（1）见解析；（2）①矩；②菱."
+    ],
+    "expected": "（1）见解析；（2）①矩；②菱.",
+    "reference": "（1）见解析；（2）①矩；②菱."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明： $\\because AF//BC$ ， $\\therefore \\angle AFE=\\angle EBD.$"
+    },
+    {
+     "step": 2,
+     "text": "在 $\\vartriangle AEF$ 和 $\\vartriangle DEB$ 中"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\begin{cases}\\angle AFE=DBE\\\\\\angle FEA=\\angle BED\\\\AE=DE\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\vartriangle AEF$ ≌ $\\vartriangle DEB\\left ({AAS}\\right ).$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore AF=BD.$"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AF=DC$ ．"
+    },
+    {
+     "step": 7,
+     "text": "又 $\\because AF//BC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $ 四边形ADCF为平行四边形；"
+    },
+    {
+     "step": 9,
+     "text": "$\\left ({2}\\right )①$ 当 $AB=AC$ 时，四边形ADCF是矩形；"
+    },
+    {
+     "step": 10,
+     "text": "$②$ 当 $\\angle BAC=90{^{\\circ }}$ 时，四边形ADCF是菱形．"
+    },
+    {
+     "step": 11,
+     "text": "故答案为矩，菱．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b70b3ef59a16446ba3ddc74aa59d1761",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在四边形ABCD中，AB//DC，AB=AD，对角线AC，BD交于点O，AC平分 $\\angle BAD$ ，过点C作 $CE\\bot AB$ 交AB的延长线于点E，连接OE．（1）求证：四边形ABCD是菱形；​​​​​​​‌（2）若 $AB=2\\sqrt {5},BD=4$ ，求OE的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2）4．",
+    "values": [
+     "（1）证明见解析；（2）4．"
+    ],
+    "expected": "（1）证明见解析；（2）4．",
+    "reference": "（1）证明见解析；（2）4．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵AB∥CD，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠OAB＝∠DCA，"
+    },
+    {
+     "step": 3,
+     "text": "∵AC 为∠DAB 的平分线，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠OAB＝∠DAC，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠DCA＝∠DAC，"
+    },
+    {
+     "step": 6,
+     "text": "∴CD＝AD"
+    },
+    {
+     "step": 7,
+     "text": "$\\because AB=AD,$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore AB=CD,$"
+    },
+    {
+     "step": 9,
+     "text": "∵AB∥CD，"
+    },
+    {
+     "step": 10,
+     "text": "∴四边形 ABCD 是平行四边形，"
+    },
+    {
+     "step": 11,
+     "text": "∵AD＝AB，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $▱ABCD$ 是菱形；"
+    },
+    {
+     "step": 13,
+     "text": "（2）∵四边形 ABCD 是菱形，"
+    },
+    {
+     "step": 14,
+     "text": "∴OA＝OC， $OB=OD,$  BD⊥AC，"
+    },
+    {
+     "step": 15,
+     "text": "∵CE⊥AB，"
+    },
+    {
+     "step": 16,
+     "text": "∴OE＝OA＝OC，"
+    },
+    {
+     "step": 17,
+     "text": "∵BD＝4，"
+    },
+    {
+     "step": 18,
+     "text": "∴OB＝ $\\frac {1}{2}$  BD＝2，"
+    },
+    {
+     "step": 19,
+     "text": "在 $Rt\\vartriangle AOB$ 中，AB＝2 $\\sqrt {5}$  ，OB＝2，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $OA=\\sqrt {{\\left({2\\sqrt {5}}\\right)^{2}}-2{^{2}}}=4,$"
+    },
+    {
+     "step": 21,
+     "text": "∴OE＝OA＝4．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "菱形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0278b3d2779d43709a8fae4e9208e4e4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在 $Rt\\Delta ABC$ 中， $\\angle BAC=90{}\\degree $ ， $D$ 是 $BC$ 的中点， $E$ 是 $AD$ 的中点，过点 $\\mathrm{A}$ 作 $AF//BC$ 交 $BE$ 的延长线于点 $F$ ，连接 $CF$ .​​​​​​​‌（1）求证： $AF=BD$ .（2）求证：四边形 $ADCF$ 是菱形.",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2） 见解析",
+    "values": [
+     "（1）见解析；（2） 见解析"
+    ],
+    "expected": "（1）见解析；（2） 见解析",
+    "reference": "（1）见解析；（2） 见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：如图， $\\because AF//BC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle AFE=\\angle DBE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\Delta ABC$ 是直角三角形， $AD$ 是 $BC$ 边上的中线， $E$ 是 $AD$ 的中点，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AE=DE$ ， $BD=CD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "在 $\\Delta AFE$ 和 $\\Delta DBE$ 中，"
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}\\angle AFE=\\angle DBE\\\\\\angle FEA=\\angle BED\\\\AE=DE\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore ΔAFE\\cong ΔDBE$ ；"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore AF=BD$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（2）由（1）知， $AF=BD$"
+    },
+    {
+     "step": 10,
+     "text": "$\\because BD=CD$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore AF=CD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because AF//BC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $ 四边形 $ADCF$ 是平行四边形，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because \\angle BAC=90{}\\degree $ ， $D$ 是 $BC$ 的中点，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore AD=\\frac {1}{2}BC=DC$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 四边形 $ADCF$ 是菱形."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "菱形的判定",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:51a5669ce93e400a8668d658c04b424d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "▱ABCD中，对角线AC、BD相交于点O，E是边AB上的一个动点（不与A、B重合），连接EO并延长，交CD于点F，连接AF，CE，下列四个结论中：①对于动点E，四边形AECF始终是平行四边形；​​​​​​​‌②若∠ABC＜90°，则至少存在一个点E，使得四边形AECF是矩形；③若AB＞AD，则至少存在一个点E，使得四边形AECF是菱形；④若∠BAC＝45°，则至少存在一个点E，使得四边形AECF是正方形．以上所有正确说法的序号是．",
+   "options": [],
+   "answer": {
+    "value": "①③④",
+    "expected": "①③④"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图1，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形ABCD为平行四边形，对角线AC与BD交于点O，"
+    },
+    {
+     "step": 4,
+     "text": "∴AB∥DC，AB＝DC，OA＝OC，OB＝OD，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠OAE＝∠OCF，"
+    },
+    {
+     "step": 6,
+     "text": "∵∠AOE＝∠COF，"
+    },
+    {
+     "step": 7,
+     "text": "∴△AOE≌△COF（ASA），"
+    },
+    {
+     "step": 8,
+     "text": "∴AE＝CF，"
+    },
+    {
+     "step": 9,
+     "text": "又∵AE∥CF，"
+    },
+    {
+     "step": 10,
+     "text": "∴四边形AECF为平行四边形，"
+    },
+    {
+     "step": 11,
+     "text": "即E在AB上任意位置（不与A、B重合）时，四边形AECF恒为平行四边形，"
+    },
+    {
+     "step": 12,
+     "text": "故选项①正确；"
+    },
+    {
+     "step": 13,
+     "text": "（2）如图2，当∠ABC＜90°,"
+    },
+    {
+     "step": 15,
+     "text": "当CE⊥AB时，四边形AECF为矩形，"
+    },
+    {
+     "step": 16,
+     "text": "在图2中，AB>AD时，存在一点E, 使得四边形AECF是矩形；"
+    },
+    {
+     "step": 17,
+     "text": "而图2-2中，AB<AD时，点E不在线段AB上；"
+    },
+    {
+     "step": 18,
+     "text": "故选项②不正确．"
+    },
+    {
+     "step": 19,
+     "text": "（3）如图3，"
+    },
+    {
+     "step": 21,
+     "text": "当EF⊥AC时，四边形AECF为菱形，"
+    },
+    {
+     "step": 22,
+     "text": "∵AB＞AD，"
+    },
+    {
+     "step": 23,
+     "text": "∴在AB上一定存在一点E, 使得四边形AECF是矩形；"
+    },
+    {
+     "step": 24,
+     "text": "故选项③正确．"
+    },
+    {
+     "step": 25,
+     "text": "（4）如图4，"
+    },
+    {
+     "step": 27,
+     "text": "当CE⊥AB且∠BAC＝45°时，四边形AECF为正方形，故选项④正确．"
+    },
+    {
+     "step": 28,
+     "text": "故答案为：①③④．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "菱形的性质",
+     "正方形的判定",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:47fc88e0dcf444b8b7ef9c0715a6c676",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图， $BD$ 是矩形 $ABCD$ 的对角线， $BE$ 平分 $∠ABD$ ，交 $AD$ 于点 $E$ ， $AB>BC$ .​​​​​​​‌(1)尺规作图：作 $\\angle BDC$ 的角平分线，交 $BC$ 于点 $F$ （只保留作图痕迹，不写作法）；(2)根据图形证明四边形 $BEDF$ 为平行四边形．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)见解析",
+    "values": [
+     "(1)见解析(2)见解析"
+    ],
+    "expected": "(1)见解析(2)见解析",
+    "reference": "(1)见解析(2)见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore DF$ 即为所求；"
+    },
+    {
+     "step": 3,
+     "text": "（2）证明： $\\because $ 四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AB\\mathrm{/\\mskip-4mu/}CD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle ABD=\\angle BDC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "又 $\\because BE$ 平分 $∠ABD$ ， $DF$ 平分 $\\angle BDC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle EBD=\\frac {1}{2}\\angle ABD$ ， $\\angle FDB=\\frac {1}{2}\\angle BDC$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle EBD=\\angle FDB$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore BE/\\mskip-4mu/DF$ ，"
+    },
+    {
+     "step": 10,
+     "text": "又 $\\because $ 四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore BC/\\mskip-4mu/AD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 四边形 $BEDF$ 为平行四边形．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "尺规作图——作角平分线",
+     "矩形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:b78b34c8529445818297bc53e00f1ef2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知关于$$x$$的不等式组$$\\begin{cases}\\dfrac{2x+5}{3}-x\\textgreater-5    \\dfrac{x+3}{2}-t ~\\textless{} ~x   \\end{cases}$$，恰有$$5$$个整数解，则$$t$$的取值范围是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-6 ~\\textless{} ~t ~\\textless{} ~-\\frac{11}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-6\\leqslant t ~\\textless{} ~-\\frac{11}{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-6 ~\\textless{} ~t\\leqslant -\\frac{11}{2}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-6\\leqslant t\\leqslant -\\frac{11}{2}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题设知不等式组有解，解得，$$3-2t ~\\textless{} ~x ~\\textless{} ~20$$.  由于不等式组恰有$$5$$个整数解，这$$5$$个整数解只能为$$15$$，$$16$$，$$17$$，$$18$$，$$19$$，因此$$14\\leqslant 3-2t ~\\textless{} ~15$$，解得$$-6\\textless t\\leqslant -\\frac{11}{2}$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次不等式组",
+    "knowledge_points": [
+     "一次不等式组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:63179304286544e894a105f4b97bb48d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a\\textless{}b\\textless{}c\\textless{}0$$，则$$\\frac{a}{b+c}$$，$$\\frac{b}{c+a}$$，$$\\frac{c}{a+b}$$的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{a}{b+c}\\textless{}\\frac{b}{c+a}\\textless{}\\frac{c}{a+b}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{a}{b+c}\\textless{}\\frac{c}{a+b}\\textless{}\\frac{b}{c+a}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{b}{c+a}\\textless{}\\frac{a}{b+c}\\textless{}\\frac{c}{a+b}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{c}{a+b}\\textless{}\\frac{b}{c+a}\\textless{}\\frac{a}{b+c}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$a\\textless{}b\\textless{}c\\textless{}0$$，  所以$$0\\textless-c\\textless-b\\textless-a$$，  所以$$0\\textless-b-c\\textless-c-a\\textless-a-b$$，  于是$$\\frac{-c}{-a-b}\\textless\\frac{-b}{-c-a}\\textless\\frac{-a}{-b-c}$$，  所以$$\\frac{c}{a+b}\\textless{}\\frac{b}{c+a}\\textless{}\\frac{a}{b+c}$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次不等式组",
+    "knowledge_points": [
+     "一次不等式组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

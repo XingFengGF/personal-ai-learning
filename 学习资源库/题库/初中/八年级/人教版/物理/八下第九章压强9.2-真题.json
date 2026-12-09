@@ -1,0 +1,261 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:train:1185",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "夏季在铁岭新城区，每天清晨都会进行洒水作业。一辆洒水车空车的质量为6吨，水罐的容积为5立方米，装满水后罐内水深为1.5米。车轮与地面的总接触面积为0.5平方米（取重力加速度g为10N/kg，水的密度为 ${{\\rho }_{水}}＝\\text{1}\\text{.0 }\\!\\!\\times\\!\\!\\text{ 1}{{\\text{0}}^{\\text{3}}}\\text{kg/}{{\\text{m}}^{\\text{3}}}$）。求\n（1）该车最多能装水的质量；\n（2）装满水时，洒水车对地面的压强；\n（3）装满水时，水对罐底的压强。",
+   "options": [],
+   "answer": {
+    "value": "5×10^3 kg；2.2×10^4 Pa；1.5×10^4 Pa",
+    "values": [
+     "5×10^3 kg",
+     "2.2×10^4 Pa",
+     "1.5×10^4 Pa"
+    ],
+    "expected": "5×10^3 kg；2.2×10^4 Pa；1.5×10^4 Pa",
+    "reference": "5×10^3 kg；2.2×10^4 Pa；1.5×10^4 Pa"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）要计算水的质量，首先需要知道水的体积。水罐的容积就是水的体积，即5立方米。然后，利用密度公式（质量=密度×体积），可以得到水的质量为5×10^3 kg。\\n（2）对于计算压强，我们需要先求出洒水车对地面的压力。这个压力等于洒水车的总重力，即水和车的重力之和。水和车的质量总和为5×10^3 kg + 6×10^3 kg，总重力G为他们的质量之和乘以重力加速度g，计算得11×10^3 N。洒水车对地面压强，即压力除以接触面积，得到2.2×10^4 Pa。\\n（3）水对罐底的压强是由水的重量在单位面积上产生的，根据压强的计算公式p=ρgh，代入水的密度、重力加速度以及水深1.5m，得到水对罐底的压强为1.5×10^4 Pa。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第九章 压强 9.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "压强",
+     "压力与压强",
+     "压强公式及其计算",
+     "压强公式的简单应用",
+     "液体压强",
+     "液体压强的计算和比较",
+     "液体压强公式的简单应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1223",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "proof",
+   "stem": "某学校为了给高位水箱抽水，采购了一台新的单相螺杆自吸泵，其铭牌上的相关参数如下表：（吸程指的是水泵到水面之间的垂直距离；扬程指的是水能被抽送到的最高点与水面之间的垂直距离）\n（1）该铭牌中的参数有一个明显错误，请指出并通过计算证明。\n（2）水泵连续正常抽水1小时，把水抽高了48米，水泵对水做了多少功？此时水泵的效率是多少？\n型号 ZGD\n扬程 50m\n吸程 20m\n电压 220V\n频率 50Hz\n功率 1.5kW\n流量 10m³/h\n绝缘等级 E级",
+   "options": [],
+   "answer": {
+    "value": "错误参数：吸程20m；水泵对水做功：4.8×10^6 J，水泵效率：88.9%",
+    "values": [
+     "错误参数：吸程20m；水泵对水做功：4.8×10^6 J，水泵效率：88.9%"
+    ],
+    "expected": "错误参数：吸程20m；水泵对水做功：4.8×10^6 J，水泵效率：88.9%",
+    "reference": "错误参数：吸程20m；水泵对水做功：4.8×10^6 J，水泵效率：88.9%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解析：（1）铭牌上的错误参数是吸程20m。根据标准大气压计算可知，水柱的理论最大上升高度公式为$h=\\frac{p}{\\rho g}$，其中$p=1.013\\times 10^5$Pa（标准大气压），$\\rho=1.0\\times 10^3$kg/m³（水的密度），$g=10$N/kg（重力加速度），算得的水柱高度$h=\\frac{1.013\\times 10^5$Pa$}{1.0\\times 10^3$kg/m³$\\times 10$N/kg$}=10.13$m，远小于铭牌上的20m，因此吸程20m是错误的。（2）按照流量计算，水泵1小时内抽取的水体积为$V=10\\text{m}³$，相应的水质量为$m=\\rho V=1.0\\times 10^3$kg/m³$\\times 10$m³$=10^4$kg。利用功的计算公式$W=mgh$，得出水泵对水做的功$W=10^4$kg$\\times 10$N/kg$\\times 48$m$=4.8\\times 10^6$J。水泵消耗的电能为$W'=Pt=1.5$kW$\\times 1$h$=1.5$kW·h$=5.4\\times 10^6$J。水泵效率的计算公式为$\\eta =\\frac{W}{W'}$，代入数据得出$\\eta=\\frac{4.8\\times 10^6$J$}{5.4\\times 10^6$J$}\\approx 88.9%$。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第九章 压强 9.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "压强",
+     "液体压强",
+     "液体压强的计算和比较",
+     "液体压强公式的简单应用",
+     "功的计算和估算",
+     "机械效率的简单计算",
+     "电功的公式及简单应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1310",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "将底面积为$3\\times 10^{-2} \\text{m}^2$的轻质圆柱形容器放置在水平地面上，其中盛有深度为0.4米的水。计算：\n(1) 水的质量$m_{\\mathrm{水}}$；\n(2) 水对容器底部的压强$p_{\\mathrm{水}}$；\n(3) 现将一个体积为$1.5\\times 10^{-3} \\text{m}^3$的实心小球放入容器后，球体完全浸没且静止在底部，测得小球放入前后容器对地面的压强变化量$\\Delta p_{\\mathrm{容}}$和水对容器底部的压强变化量$\\Delta p_{\\mathrm{水}}$，如图所示，求小球的密度。\n$\\Delta p_{\\mathrm{容}}$（帕）\n$\\Delta p_{\\mathrm{水}}$（帕）\n980\n147",
+   "options": [],
+   "answer": {
+    "value": "12kg；3920Pa；2667kg/m³",
+    "values": [
+     "12kg",
+     "3920Pa",
+     "2667kg/m³"
+    ],
+    "expected": "12kg；3920Pa；2667kg/m³",
+    "reference": "12kg；3920Pa；2667kg/m³"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 根据公式水的质量 $m_{\\text{水}} = \\rho_{\\text{水}}V_{\\text{水}}$，水的密度 $\\rho_{\\text{水}} = 10^{3} \\text{kg/m}^{3}$，水的体积 $V_{\\text{水}} = 底面积 \\times 深度 = 3 \\times 10^{-2} \\text{m}^{2} \\times 0.4 \\text{m}$，计算得 $m_{\\text{水}} = 12 \\text{kg}$。\n\n(2) 水对容器底部的压强 $p_{\\text{水}} = \\rho_{\\text{水}}gh_{\\text{水}}$，代入水的密度和重力加速度 $g = 9.8 \\text{N/kg}$，水的深度 $h_{\\text{水}} = 0.4 \\text{m}$，计算得 $p_{\\text{水}} = 3920 \\text{Pa}$。\n\n(3) 液面升高 $\\Delta h_{\\text{水}}$ 可以通过压强变化和水的密度与重力加速度来求得，$\\Delta h_{\\text{水}} = \\frac{\\Delta p_{\\text{水}}}{\\rho_{\\text{水}}g} = \\frac{147 \\text{Pa}}{10^{3} \\text{kg/m}^{3} \\times 9.8 \\text{N/kg}} = 0.015 \\text{m}$。由于小球的体积 $1.5 \\times 10^{-3} \\text{m}^{3}$ 相当于溢出的水的体积，因此溢出水的质量为 $m_{\\text{溢}} = \\rho_{\\text{水}}V_{\\text{溢}} = 10^{3} \\text{kg/m}^{3} \\times 1.5 \\times 10^{-3} \\text{m}^{3} = 1.5 \\text{kg}$。压力变化 $\\Delta p_{\\text{容}}$ 导致的力变化为 $\\Delta F_{\\text{容}} = \\Delta p_{\\text{容}}S$，其中 $S$ 为容器底面积。由此得出，球的质量 $m_{\\text{球}} = \\frac{\\Delta p_{\\text{容}}S}{g} + m_{\\text{溢}} = \\frac{980 \\text{Pa} \\times 3 \\times 10^{-2} \\text{m}^{2}}{9.8 \\text{N/kg}} + 1.5 \\text{kg} = 4 \\text{kg}$。小球的密度为 $\\rho_{\\text{球}} = \\frac{m_{\\text{球}}}{V_{\\text{球}}} = \\frac{4 \\text{kg}}{1.5 \\times 10^{-3} \\text{m}^{3}} = 2667 \\text{kg/m}^{3}$。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第九章 压强 9.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "压强",
+     "液体压强",
+     "液体压强的计算和比较",
+     "液体压强公式的简单应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1552",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "将一个圆筒形水桶放置在平坦地面上，水桶底部面积为$500\\text{c}{{\\text{m}}^{2}}$，空桶的质量为$0.5\\text{kg}$，往桶中注入$5kg$的水，水的高度为$12\\text{cm}$。请计算：\n（1）水对桶底的压力；\n（2）水桶对地面的压强。",
+   "options": [],
+   "answer": {
+    "value": "60N；1100Pa",
+    "values": [
+     "60N",
+     "1100Pa"
+    ],
+    "expected": "60N；1100Pa",
+    "reference": "60N；1100Pa"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）首先，根据压强公式p=ρgh，代入水的密度ρ水=1×10^3kg/m^3，重力加速度g=10N/kg，水深h=0.12m，计算水对桶底的压强为1200Pa。使用压力公式F=pS，其中S为底面积，将压强和底面积代入得到水对桶底的压力：F=1200Pa × 500×10^-4 m^2=60N。\\n（2）接着计算水桶对地面的总压力，求出水桶和水的总质量m总=m桶+m水=0.5kg+5kg=5.5kg，然后用F桶=G总=m总 g=5.5kg × 10N/kg=55N。通过总压力除以底面积得到水桶对地面的压强p桶=F桶 / S=55N / (500×10^-4 m^2)=1100Pa。\\n答：（1）水对桶底的压力为60N；\\n（2）水桶对地面的压强为1100Pa。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第九章 压强 9.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "压强",
+     "压力与压强",
+     "压强公式及其计算",
+     "压强公式的简单应用",
+     "液体压强",
+     "液体压强的计算和比较",
+     "液体压强公式的简单应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1844",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "一个薄壁的正方体容器放在电子秤上。当容器中装满水时，电子秤的读数是12牛顿。此时，水对容器底部的压强为1000帕斯卡。当换成另一种液体装满容器后，液体对底部的压力变为9牛顿。然后将该液体倒掉，把一个实心正方体物块放进容器里，刚好填满整个容器，这时电子秤显示的压强为3.0×10^3帕斯卡。以下说法中正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "容器的底面积是110平方厘米"
+    },
+    {
+     "key": "B",
+     "text": "物块的密度为3.0×10^3千克每立方米"
+    },
+    {
+     "key": "C",
+     "text": "液体对容器底部的压强为0.9×10^3帕斯卡"
+    },
+    {
+     "key": "D",
+     "text": "薄壁正方体容器的重量为3牛顿"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查液体压强、物体密度和浮力等概念。分析如下：A. 使用液体压强公式$p=\\rho gh$可知水的深度为0.12米，因容器是正方体，底边长也是0.12米，所以底面积为$S=L^2=0.0144m^2=144cm^2$，与选项A的110平方厘米不符，故A错误。B. 当物块填满容器时，电子秤显示物块和容器的总重量为30牛顿。已知容器的体积，可得物块的密度为2.7×10^3千克每立方米，因此B错误。C. 由液体的压力9牛顿和底面积0.0144平方米计算压强$p=F/S$，得到压强为900帕斯卡，故C正确。D. 容器装满水时电子秤的读数减去水的重量即为容器本身的重量，为3牛顿，与选项D一致，故D正确。最终确定正确答案为C、D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第九章 压强 9.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度的定义",
+     "重力的方向",
+     "压强",
+     "液体压强",
+     "液体压强的计算和比较",
+     "液体压强公式的简单应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

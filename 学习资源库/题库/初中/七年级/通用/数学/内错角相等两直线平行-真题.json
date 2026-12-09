@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7bbadbc9068d4c80bca29e301908a736",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在△ABC中，CD是高，点E、F、G分别在BC、AB、AC上且EF⊥AB，∠1＝∠2，试判断DG与BC的位置关系，并说明理由．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "见解析",
+    "values": [
+     "见解析"
+    ],
+    "expected": "见解析",
+    "reference": "见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：根据垂直的定义可得∠EFB=∠CDB=90°，然后根据同位角相等两直线平行可得CD∥EF，再根据两直线平行，同位角相等求出∠2=∠3，然后求出∠1=∠3，再根据内错角相等，两直线平行证明即可．"
+    },
+    {
+     "step": 2,
+     "text": "试题解析： $DG//BC$ ．"
+    },
+    {
+     "step": 3,
+     "text": "理由如下： $\\because CD$ 是高， $EF\\bot AB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle EFB=\\angle CDB=90{^{\\circ }}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore CD//EF$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle 2=\\angle 3$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because \\angle 1=\\angle 2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle 1=\\angle 3$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore DG//BC$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "内错角相等两直线平行",
+    "knowledge_points": [
+     "内错角相等两直线平行"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:59fdaeac5f0c4f7d987946949d327b15",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图所示，点E在 $AC$ 的延长线上，下列条件中能判断 $AB/\\mskip-4mu/CD$ 的是（      ）．​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$∠3=∠4$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle 1=\\angle 2$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle D=\\angle DCE$"
+    },
+    {
+     "key": "D",
+     "text": "$\\angle D+\\angle ACD=180{}\\degree $"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A、∵ $∠3=∠4$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC{\\rm{/\\mskip-4mu/}}BD$ ，不能判断 $AB{\\rm{/\\mskip-4mu/}}CD$ ，故本选项不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "B、∵ $\\angle 1=\\angle 2$ ，∴ $AB{\\rm{/\\mskip-4mu/}}CD$ ，故本选项符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "C、∵ $\\angle D=\\angle DCE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $AC{\\rm{/\\mskip-4mu/}}BD$ ，不能判断 $AB{\\rm{/\\mskip-4mu/}}CD$ ，故本选项不符合题意；"
+    },
+    {
+     "step": 6,
+     "text": "D、∵ $\\angle D+\\angle ACD=180{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AC{\\rm{/\\mskip-4mu/}}BD$ ，不能判断 $AB{\\rm{/\\mskip-4mu/}}CD$ ，故本选项不符合题意；"
+    },
+    {
+     "step": 8,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "内错角相等两直线平行",
+    "knowledge_points": [
+     "内错角相等两直线平行",
+     "同旁内角互补两直线平行"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

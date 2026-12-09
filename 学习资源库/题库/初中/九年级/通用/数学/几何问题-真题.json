@@ -1,0 +1,401 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:15b7da2782da4cada6ac4a7017707d32",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，要把长为5m，宽为3m的矩形花坛四周扩展相同的宽度xm，得到面积为 $48{\\rm{m}}{{}^{2}}$ 的新矩形花坛，则根据题意可列方程为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$5x\\cdot 3x=48$"
+    },
+    {
+     "key": "B",
+     "text": "$\\left ({5+x}\\right )\\left ({3+x}\\right )=48$"
+    },
+    {
+     "key": "C",
+     "text": "$\\left ({5+2x}\\right )\\left ({3+x}\\right )=48$"
+    },
+    {
+     "key": "D",
+     "text": "$\\left ({5+2x}\\right )\\left ({3+2x}\\right )=48$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：依题意，拓展后的长为： $\\left ({5+2x}\\right )$ m，宽为 $\\left ({3+2x}\\right )$ m，"
+    },
+    {
+     "step": 2,
+     "text": "则有 $\\left ({5+2x}\\right )\\left ({3+2x}\\right )=48$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故选：D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何问题",
+    "knowledge_points": [
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5beac761d394430caccee1459ce61368",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "今年我市计划扩大城区绿地面积，现有一块长方形绿地，它的短边长为60m，若将短边增长到长边相等（长边不变），使扩大后的绿地的形状是正方形，则扩大后的绿地面积比原来增加 ${\\rm 1600}{\\rm{m}}{^{{{2}}}}$ ，设扩大后的正方形绿地边长为xm，下面所列方程正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "x（x−60）=1600"
+    },
+    {
+     "key": "B",
+     "text": "x（x+60）=1600"
+    },
+    {
+     "key": "C",
+     "text": "60（x+60）=1600"
+    },
+    {
+     "key": "D",
+     "text": "60（x−60）=1600"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意得扩建的部分相当于一个长方形，这个长方形的长和宽分别为xm和 ${\\rm （\\mathit{x}－60）m}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $x\\left ({x-60}\\right )=1600$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故选A."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何问题",
+    "knowledge_points": [
+     "几何问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e559f547867b4db49a4402471a456079",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在长为28米，宽为10米的矩形空地上修建如图所示的道路（图中的阴影部分），余下部分铺设草坪，要使得草坪的面积为243平方米，设道路的宽为x米，则 $x=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "1",
+    "expected": "1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：依题意， $\\because $ 道路的宽为 $x$ 米，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $ 铺设草坪的面积等于长为 $(28-x)$ 米、宽 $(10-x)$ 米的矩形面积．"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 草坪的面积为243平方米，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore (28-x)(10-x)=243$ ．"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x{^{2}}-38x+37=0$ ．"
+    },
+    {
+     "step": 6,
+     "text": "$\\left ({x-37}\\right )\\left ({x-1}\\right )=0$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $x{{}_{1}}=1，x{{}_{2}}=37>10$ （舍去）"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何问题",
+    "knowledge_points": [
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a35f593282d94fd2af07567a7f538fad",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "为了节省材料，某水产养殖户利用水库的岸堤（岸堤足够长）为一边，用总长为 $160{\\rm{m}}$ 的围网在水库中围成了如图所示的 $①②③$ 三块矩形区域，而且这三块矩形区域的面积相等,设 $BC$ 的长度为 $x{\\rm{m}}$ ，矩形区域 $ABCD$ 的面积为 $y{\\rm{m}}{^{2}}$ .​​​​​​​‌(1)是否存在 $x$ 的值，使得矩形 $ABCD$ 的面积是 $1500{\\rm{m}}{^{2}}$ ；(2) $x$ 为何值时， $y$ 有最大值？最大值是多少？",
+   "options": [],
+   "answer": {
+    "value": "(1)不存在 $x$ 的值，使得矩形 $ABCD$ 的面积是 $1500{\\rm{m}}{^{2}}$ ；(2)当 $x=40$ 时， $y$ 有最大值，最大值是 $1200{\\rm{m}}{^{2}}$",
+    "values": [
+     "(1)不存在 $x$ 的值，使得矩形 $ABCD$ 的面积是 $1500{\\rm{m}}{^{2}}$ ；(2)当 $x=40$ 时， $y$ 有最大值，最大值是 $1200{\\rm{m}}{^{2}}$"
+    ],
+    "expected": "(1)不存在 $x$ 的值，使得矩形 $ABCD$ 的面积是 $1500{\\rm{m}}{^{2}}$ ；(2)当 $x=40$ 时， $y$ 有最大值，最大值是 $1200{\\rm{m}}{^{2}}$",
+    "reference": "(1)不存在 $x$ 的值，使得矩形 $ABCD$ 的面积是 $1500{\\rm{m}}{^{2}}$ ；(2)当 $x=40$ 时， $y$ 有最大值，最大值是 $1200{\\rm{m}}{^{2}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设 $AE=a$ ，由题意得 $AE\\cdot AD=2BE\\cdot BC,$"
+    },
+    {
+     "step": 2,
+     "text": "∵ $AD=BC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $BE=\\frac {1}{2}a，AB=\\frac {3}{2}a$ ，"
+    },
+    {
+     "step": 4,
+     "text": "由题意可得 $2x+3a+2\\times \\frac {1}{2}a=160$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $a=40-\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $y=AB\\cdot BC=\\frac {3}{2}ax=\\frac {3}{2}\\left ({40-\\frac {1}{2}x}\\right )x$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $y=-\\frac {3}{4}x{^{2}}+60x\\left ({0<x<80}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "令 $y=1500$ ,得 $-\\frac {3}{4}x{^{2}}+60x=1500$ ，"
+    },
+    {
+     "step": 9,
+     "text": "化简得 $x{^{2}}-80x+2000=0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $Δ=80{^{2}}-4\\times 2000=6400-8000<0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴方程无解，"
+    },
+    {
+     "step": 12,
+     "text": "答：不存在 $x$ 的值，使得矩形 $ABCD$ 的面积是 $1500{\\rm{m}}{^{2}}$ ．"
+    },
+    {
+     "step": 13,
+     "text": "（2） $y=-\\frac {3}{4}x{^{2}}+60x=-\\frac {3}{4}{\\left({x-40}\\right)^{2}}+1200$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴当 $x=40$ 时， $y$ 有最大值，最大值是 $1200{\\rm{m}}{^{2}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何问题",
+    "knowledge_points": [
+     "几何问题",
+     "图形问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0a375a066304499a82b6cba9e01cf5de",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle B=90{}\\degree $ ， $AB=12{\\rm{c}}{\\rm{m}}$ ， $BC=24{\\rm{c}}{\\rm{m}}$ ，动点 $P$ 从点 $\\mathrm{A}$ 开始沿边 $AB$ 向点 $B$ 以 $2{\\rm{c}}{\\rm{m}}/{\\rm{s}}$ 的速度移动，动点 $Q$ 从点 $B$ 开始沿边 $BC$ 向点 $C$ 以 ${{4}}{\\rm{c}}{\\rm{m}}/{\\rm{s}}$ 的速度移动，如果 $P$ ， $Q$ 两点分别从 $\\mathrm{A}$ ， $B$ 两点同时出发，设运动时间为 $x{\\rm{s}}$ ．(1)用含 $x$ 的式子表示： $BP=$ _ ${\\rm{c}}{\\rm{m}}$ ， $S{{}_{\\vartriangle PBQ}}=$ _ ${\\rm{c}}{\\rm{m}}{^{2}}$ ， $S{{}_{四边形APQC}}=$ _ ${\\rm{c}}{\\rm{m}}{^{2}}$ ；​​​​​​​‌(2)当 $\\vartriangle PBQ$ 的面积为 $32{\\rm{c}}{\\rm{m}}{^{2}}$ 时，求运动时间；(3)四边形 $APQC$ 的面积能否等于 $172{\\rm{c}}{\\rm{m}}{^{2}}$ ？若能，求出运动的时间；若不能，说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({12-2x}\\right ){\\rm{c}}{\\rm{m}}$ ，  $-4x{^{2}}+24x$ ， $4x{^{2}}-24x+144$(2) $x=2{\\rm{s}}$ 或 $x=4{\\rm{s}}$(3)不能，理由见解析",
+    "values": [
+     "(1) $\\left ({12-2x}\\right ){\\rm{c}}{\\rm{m}}$ ，  $-4x{^{2}}+24x$ ， $4x{^{2}}-24x+144$(2) $x=2{\\rm{s}}$ 或 $x=4{\\rm{s}}$(3)不能，理由见解析"
+    ],
+    "expected": "(1) $\\left ({12-2x}\\right ){\\rm{c}}{\\rm{m}}$ ，  $-4x{^{2}}+24x$ ， $4x{^{2}}-24x+144$(2) $x=2{\\rm{s}}$ 或 $x=4{\\rm{s}}$(3)不能，理由见解析",
+    "reference": "(1) $\\left ({12-2x}\\right ){\\rm{c}}{\\rm{m}}$ ，  $-4x{^{2}}+24x$ ， $4x{^{2}}-24x+144$(2) $x=2{\\rm{s}}$ 或 $x=4{\\rm{s}}$(3)不能，理由见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵ $P$ 从点 $\\mathrm{A}$ 开始沿边 $AB$ 向点 $B$ 以 $2{\\rm{c}}{\\rm{m}}/{\\rm{s}}$ 的速度移动，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AP=2x{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB=12{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BP=\\left ({12-2x}\\right ){\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵动点 $Q$ 从点 $B$ 开始沿边 $BC$ 向点 $C$ 以 $4{\\rm{c}}{\\rm{m}}/{\\rm{s}}$ 的速度移动，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $BQ=4x{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle B=90{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $S{{}_{\\vartriangle PBQ}}=\\frac {1}{2}\\times PB\\times BQ$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $S{{}_{\\vartriangle PBQ}}=\\frac {1}{2}\\times \\left ({12-2x}\\right )\\times 4x=-4x{^{2}}+24x$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $S{{}_{四边形APQC}}=S{{}_{\\vartriangle ABC}}-S{{}_{\\vartriangle PBQ}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $S{{}_{四边形APQC}}=\\frac {1}{2}\\times AB\\times BC-\\left ({-4x{^{2}}+24x}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $S{{}_{四边形APQC}}=4x{^{2}}-24x+144$"
+    },
+    {
+     "step": 13,
+     "text": "（2）由（1）得， $S{{}_{\\vartriangle PBQ}}=-4x{^{2}}+24x$"
+    },
+    {
+     "step": 14,
+     "text": "∴当 $\\vartriangle PBQ$ 的面积为 $32{\\rm{c}}{\\rm{m}}{^{2}}$ 时，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $S{{}_{\\vartriangle PBQ}}=-4x{^{2}}+24x=32$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $x{{}_{1}}=2$ ， $x{{}_{2}}=4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴当 $\\vartriangle PBQ$ 的面积为 $32{\\rm{c}}{\\rm{m}}{^{2}}$ 时，求运动时间为： $x=2{\\rm{s}}$ 或 $x=4{\\rm{s}}$ ．"
+    },
+    {
+     "step": 18,
+     "text": "（3）由（1）得， $S{{}_{四边形APQC}}=4x{^{2}}-24x+144$ ，"
+    },
+    {
+     "step": 19,
+     "text": "当四边形 $APQC$ 的面积等于 $172{\\rm{c}}{\\rm{m}}{^{2}}$ ， $4x{^{2}}-24x+144=172$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $x{{}_{1}}=7$ ， $x{{}_{2}}=-1$ （舍），"
+    },
+    {
+     "step": 21,
+     "text": "∵ $0\\leqslant x\\leqslant 6$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴四边形 $APQC$ 的面积不能等于 $172{\\rm{c}}{\\rm{m}}{^{2}}$ 时．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何问题",
+    "knowledge_points": [
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

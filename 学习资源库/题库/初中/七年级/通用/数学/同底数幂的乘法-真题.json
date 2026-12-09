@@ -1,0 +1,197 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5dec5b6ba3d1481ea9805beb6bf26dd2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "计算：(1) $\\left |{-5}\\right |+{\\left({-1}\\right)^{2025}}-{\\left({2{\\rm{π}}-3}\\right)^{0}}+{\\left({\\frac {1}{2}}\\right)^{-2}}$ ；(2) $\\left ({6\\times 10{^{2}}}\\right )\\times \\left ({4\\times 10{^{4}}}\\right )\\div \\left ({2\\times 10{^{5}}}\\right )$ .​​​​​​​‌（结果用科学记数法表示）",
+   "options": [],
+   "answer": {
+    "value": "(1)7;(2) $1.2\\times 10{^{2}}$ .",
+    "values": [
+     "(1)7;(2) $1.2\\times 10{^{2}}$ ."
+    ],
+    "expected": "(1)7;(2) $1.2\\times 10{^{2}}$ .",
+    "reference": "(1)7;(2) $1.2\\times 10{^{2}}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\left |{-5}\\right |+{\\left({-1}\\right)^{2025}}-{\\left({2{\\rm{π}}-3}\\right)^{0}}+{\\left({\\frac {1}{2}}\\right)^{-2}}$"
+    },
+    {
+     "step": 2,
+     "text": "$=5-1-1+4$"
+    },
+    {
+     "step": 3,
+     "text": "$=7$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解： $\\left ({6\\times 10{^{2}}}\\right )\\times \\left ({4\\times 10{^{4}}}\\right )\\div \\left ({2\\times 10{^{5}}}\\right )$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\left ({6\\times 4\\div 2}\\right )\\times 10{^{2+4-5}}$"
+    },
+    {
+     "step": 6,
+     "text": "$=12\\times 10$"
+    },
+    {
+     "step": 7,
+     "text": "$=1.2\\times 10{^{2}}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "同底数幂的乘法",
+    "knowledge_points": [
+     "同底数幂的乘法",
+     "同底数幂的除法",
+     "零指数幂",
+     "负整数指数幂"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1f3ae45bfb6a425390118ba0c6f801f2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列运算正确的是 （      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(a+b){^{2}}=a{^{2}}+b{^{2}}$"
+    },
+    {
+     "key": "B",
+     "text": "$a{^{2}}\\cdot a{^{3}}=a{^{6}}$"
+    },
+    {
+     "key": "C",
+     "text": "$(a-b)(b-a)=a{^{2}}-b{^{2}}$"
+    },
+    {
+     "key": "D",
+     "text": "$(a{^{2}}){^{3}}=a{^{6}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A： $(a+b){^{2}}=a{^{2}}+b{^{2}}+2ab$ ，故选项A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B： $a{^{2}}\\cdot a{^{3}}=a{^{2{{+}}3}}{\\rm{=}}{\\rm{a}}{^{5}}$ ，故选项B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C： $(a-b)(b-a)={\\rm{a}}b-a{^{2}}-b{^{2}}+ab{\\rm{=}}2{\\rm{a}}{\\rm{b}}-a{^{2}}-b{^{2}}$ ，故选项C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D： $(a{^{2}}){^{3}}=a{^{2\\times 3}}=a{^{6}}$ ，故选项D正确；"
+    },
+    {
+     "step": 5,
+     "text": "故答案选择D."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "同底数幂的乘法",
+    "knowledge_points": [
+     "同底数幂的乘法",
+     "幂的乘方",
+     "完全平方公式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:753818e7d4324a45b69c20b33b26aa27",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "计算 $-x{^{3}}\\cdot x{^{2}}$ 的结果是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-x{^{5}}$"
+    },
+    {
+     "key": "B",
+     "text": "$x{^{6}}$"
+    },
+    {
+     "key": "C",
+     "text": "$x{^{5}}$"
+    },
+    {
+     "key": "D",
+     "text": "$-x{^{6}}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $-x{^{3}}\\cdot x{^{2}}=-x{^{3+2}}=-x{^{5}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "故此题答案为A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "同底数幂的乘法",
+    "knowledge_points": [
+     "同底数幂的乘法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fa638698f5d6442b868048af8bbea8cb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一道条件缺失的问题情境：一项工程，甲队单独做需要 $12$ 天完成， $\\cdots $ ，还需要几天完成任务． 根据标准答案，老师在黑板上画出线段示意图，设两队合作还需 $x$ 天完成任务，并列方程为  $\\frac {1}{12}\\times 2+\\left ({\\frac {1}{8}+\\frac {1}{12}}\\right )x=1$ 根据上面信息，下面结论不正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "乙队单独完成需要 $8$ 天完成；"
+    },
+    {
+     "key": "B",
+     "text": "${\\rm{D}}$ 处代表的代数式  $\\left ({\\frac {1}{8}+\\frac {1}{12}}\\right )x$"
+    },
+    {
+     "key": "C",
+     "text": "${\\rm{A}}$ 处代表的实际意义：甲先做 $2$ 天的工作量"
+    },
+    {
+     "key": "D",
+     "text": "甲先做 $2$ 天，然后甲乙两队合作 $5$ 天完成了整个工程．"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由图可知：点乙队单独完成需要 $8$ 天完成，故 ${\\rm{A}}$ 说法正确，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "${\\rm{A}}$ 处代表的实际意义：甲先做 $2$ 天的工作量，故 ${\\rm{C}}$ 说法正确，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "${\\rm{D}}$ 处代表的代数式  $\\left ({\\frac {1}{8}+\\frac {1}{12}}\\right )x$ ，故 ${\\rm{B}}$ 说法正确，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "由 $\\frac {1}{12}\\times 2+\\left ({\\frac {1}{8}+\\frac {1}{12}}\\right )x=1$ ，解得 $x=4$ ，甲乙两队再合作 $4$ 天完成了整个工程，故 ${\\rm{D}}$ 说法不正确，符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "故此题答案为 ${\\rm{D}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "工程问题",
+    "knowledge_points": [
+     "工程问题",
+     "解一元一次方程"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

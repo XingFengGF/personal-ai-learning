@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:4b360dedf10548b78e64b953189f862e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "身高两两不同的$$30$$个学生向老师站成一排．其中恰有$$11$$个学生高于自己左侧相邻的同学．那么高于自己右侧相邻学生的学生有（~ ）人．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$11$$"
+    },
+    {
+     "key": "B",
+     "text": "$$12$$"
+    },
+    {
+     "key": "C",
+     "text": "$$18$$"
+    },
+    {
+     "key": "D",
+     "text": "$$19$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$30$$个学生，从左向右数有$$29$$个相邻组$$({{a}_{i}},{{a}_{i+1}})$$，$$i=1$$，$$2$$，$$\\cdots $$，$$29$$．  因为已知$${{a}_{i}}\\textless{}{{a}_{i+1}}$$的有$$11$$对，  所以$${{a}_{i}}\\textgreater{{a}_{i+1}}$$的有$$29-11=18$$（对）．\n$$30$$人有$$29$$对相邻的同学\n其中有$$11$$对右侧高\n则有$$18$$对左侧高"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "容斥原理",
+    "knowledge_points": [
+     "容斥原理"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

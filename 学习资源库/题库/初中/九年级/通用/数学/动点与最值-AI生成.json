@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo077",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在直角三角形ABC中，∠ACB=90°，AC=4，BC=3，AB=5。D是斜边AB上一点，过D作DE⊥AC于点E，DF⊥BC于点F。当矩形CEDF的面积最大时，DE的长度为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "3/2"
+    },
+    {
+     "key": "B",
+     "text": "48/25"
+    },
+    {
+     "key": "C",
+     "text": "2.4"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "把直角顶点C看作坐标原点，令BC在x轴上、AC在y轴上，则A(0,4)、B(3,0)，斜边AB的方程为 y=4-(4/3)x。\n矩形CEDF的面积 S=CE×CF=xy=x[4-(4/3)x]=4x-(4/3)x²。\n这是开口向下的二次函数，顶点在 x= -b/(2a)=3/2 处。\n因为DE是水平方向长度，DE=x，所以面积最大时 DE=3/2，选A。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点与最值",
+    "knowledge_points": [
+     "动点与最值",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

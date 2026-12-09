@@ -1,0 +1,892 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7e1ef10cd0c34cd091956e3adf14629c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "甲、乙两位同学玩转盘游戏，游戏规则：将圆盘平均分成三份，分别涂上红，黄，绿三种颜色，两位同学分别转动转盘两次(若压线，重新转)．若两次指针指到的颜色相同，则甲获胜；​​​​​​​‌若两次指针指到的颜色是黄绿组合则乙获胜；其余情况则视为平局．（1）请用画树状图或列表的方法，写出所有可能出现的结果；（2）试用概率说明游戏是否公平．",
+   "options": [],
+   "answer": {
+    "value": "（1）(红，红)，(红，黄)，(红，绿)，(黄，红)，(黄，黄)，(黄，绿)，(绿，红)，(绿，黄)，(绿，绿)共9种情况；（2）不公平．",
+    "values": [
+     "（1）(红，红)，(红，黄)，(红，绿)，(黄，红)，(黄，黄)，(黄，绿)，(绿，红)，(绿，黄)，(绿，绿)共9种情况；（2）不公平．"
+    ],
+    "expected": "（1）(红，红)，(红，黄)，(红，绿)，(黄，红)，(黄，黄)，(黄，绿)，(绿，红)，(绿，黄)，(绿，绿)共9种情况；（2）不公平．",
+    "reference": "（1）(红，红)，(红，黄)，(红，绿)，(黄，红)，(黄，黄)，(黄，绿)，(绿，红)，(绿，黄)，(绿，绿)共9种情况；（2）不公平．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）树状图，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "(红，红)，(红，黄)，(红，绿)，(黄，红)，(黄，黄)，(黄，绿)，(绿，红)，(绿，黄)，(绿，绿) 共9种情况；"
+    },
+    {
+     "step": 4,
+     "text": "（2） $P{{}_{(甲获胜)}}=\\frac {3}{9}=\\frac {1}{3}$"
+    },
+    {
+     "step": 5,
+     "text": "$P{{}_{(乙获胜)}}=\\frac {2}{9}$"
+    },
+    {
+     "step": 6,
+     "text": "$P{{}_{(甲获胜)}}>P{{}_{(乙获胜)}}$"
+    },
+    {
+     "step": 7,
+     "text": "所以游戏不公平．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率",
+     "游戏的公平性"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:96bc7710e9e642a0b1ff45be63f55cc5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "樱桃番茄又称圣女果，果皮颜色有红、黄色之分，因维生素含量高而广受喜爱．某农科所希望通过杂交育种的方式培育需要的圣女果品种．【知识理解】根据遗传学知识，红色果皮圣女果的基因组成是 ${\\rm{A}}{\\rm{A}}$ 或 ${\\rm{A}}{\\rm{a}}$ ，黄色果皮圣女果的基因组成是 ${\\rm{a}}{\\rm{a}}$ ．若将一株红色果皮圣女果 $\\left ({{\\rm{A}}{\\rm{A}}}\\right )$ 作为父本，与一株黄色果皮圣女果 $\\left ({{\\rm{a}}{\\rm{a}}}\\right )$ 作为母本进行杂交，我们可以通过列表法或树状图法表示子一代圣女果的基因组成．列表法父本基因组成母本基因组成AAaAaAaaAaAa【知识应用】(1)若实验员将一株红色果皮圣女果 $\\left ({{\\rm{A}}{\\rm{a}}}\\right )$ 与一株黄色果皮圣女果 $\\left ({{\\rm{a}}{\\rm{a}}}\\right )$ 进行杂交，请通过列表法或树状图法，求子一代圣女果是红色果皮的概率．(2)农科所计划扩大圣女果杂交规模．将基因组成 $\\left ({{\\rm{A}}{\\rm{a}}}\\right )$ 与基因组成 $\\left ({{\\rm{a}}{\\rm{a}}}\\right )$ 的圣女果进行杂交（排除其他因素干扰），培育得到5000株后代，请估计圣女果是红色果皮的有多少株？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {1}{2}$ ；(2)2500株",
+    "values": [
+     "(1) $\\frac {1}{2}$ ；(2)2500株"
+    ],
+    "expected": "(1) $\\frac {1}{2}$ ；(2)2500株",
+    "reference": "(1) $\\frac {1}{2}$ ；(2)2500株"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：利用树状图求概率如下："
+    },
+    {
+     "step": 3,
+     "text": "由图可知，子一代的基因组成结果共有4种，这些结果出现的可能性相等，恰好是红色果皮的结果有2种，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore P{{}_{(红色果皮)}}=\\frac {2}{4}=\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：由（1）可知，基因组成 $\\left ({{\\rm{A}}{\\rm{a}}}\\right )$ 与基因组成 $\\left ({{\\rm{a}}{\\rm{a}}}\\right )$ 的圣女果进行杂交，后代是红色果皮的概率为 $\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $ 红色果皮的有 $5000\\times \\frac {1}{2}=2500$ （株）．"
+    },
+    {
+     "step": 7,
+     "text": "答：估计是红色果皮的有2500株．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9eceabf0de7d43018d6aba31af887d14",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）甲、乙、丙三只不透明的口袋中都装有1个白球、1个红球，它们除颜色外都相同，搅匀后分别从三只口袋中任意摸出1个球，求从三只口袋摸出的都是红球的概率．（2）甲、乙、丙、丁四位同学分别站在正方形场地的四个顶点A、B、C、D处，每个人都以相同的速度沿着正方形的边同时出发随机走向相邻的顶点处，那么甲、乙、丙、丁四位同学互不相遇的概率是．① $\\frac {1}{2}$ ；​​​​​​​‌ ② $\\frac {1}{4}$ ； ③ $\\frac {1}{8}$ ； ④ $\\frac {1}{16}$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{8}$ ；（2）③．",
+    "values": [
+     "（1） $\\frac {1}{8}$ ；（2）③．"
+    ],
+    "expected": "（1） $\\frac {1}{8}$ ；（2）③．",
+    "reference": "（1） $\\frac {1}{8}$ ；（2）③．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）共有8种等可能结果，而从三只口袋摸出的都是红球的只有1种可能"
+    },
+    {
+     "step": 2,
+     "text": "∴从三只口袋摸出的都是红球的概率是 $\\frac {1}{8}$  ；"
+    },
+    {
+     "step": 3,
+     "text": "（2）共有16种等可能结果，而甲乙丙丁互不相遇要不都是顺时针或者都是逆时针2种情况，所以选择③"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率",
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b5a9276a864f449695725a43416acc9d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "2025年山西省中考体育在原有基础上，增加了足球、篮球、排球考试项目，考生可根据自身实际，从三个项目中选择一项进行考试．某次篮球训练中，甲、乙、丙、丁四人做传球游戏．游戏规则是：第一次传球由持球者甲将球随机传给乙、丙、丁中的某一人，以后的每一次传球都由持球者随机传给其他三人中的某一人．(1)第一次传球后，球恰好在乙手中的概率是_；​​​​​​​‌(2)求第二次传球后，球恰好在甲手中的概率．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析；(2)见解析．",
+    "values": [
+     "(1)见解析；(2)见解析．"
+    ],
+    "expected": "(1)见解析；(2)见解析．",
+    "reference": "(1)见解析；(2)见解析．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：画树状图，如图所示："
+    },
+    {
+     "step": 2,
+     "text": "，"
+    },
+    {
+     "step": 3,
+     "text": "从树状图看出，第一次传球后共有 $3$ 种情况，"
+    },
+    {
+     "step": 4,
+     "text": "球恰好在乙手中的只有 $1$ 种情况，"
+    },
+    {
+     "step": 5,
+     "text": "故球恰好在乙手中的概率是 $\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "答：第一次传球后，球恰好在乙手中的概率是 $\\frac {1}{3}$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：画树状图，如图所示："
+    },
+    {
+     "step": 8,
+     "text": "，"
+    },
+    {
+     "step": 9,
+     "text": "从树状图看出，第二次传球后，共有 $9$ 种情况，"
+    },
+    {
+     "step": 10,
+     "text": "球恰好在甲手中的情况有 $3$ 种情况，"
+    },
+    {
+     "step": 11,
+     "text": "故球恰好在甲手中的概率为 $\\frac {3}{9}=\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "答：第二次传球后，球恰好在甲手中的概率是 $\\frac {1}{3}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率",
+     "简单的概率计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d4b6b3da24bf45f7935bfe9378c3558a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "王朋和李强都想参加学校社团组织的暑假实践活动，但只有一个名额，经过商量，他们计划用转转盘的方式决定，他们制作了如图所示的两个可自由转动的转盘A、转盘B，将A转盘三等分，分别标上1、2、3，将B转盘四等分，分别标上4、5、6、7．游戏规则：同时转动两个转盘，当转盘停止后，指针所指区域内的数字之和大于7，王朋参加；​​​​​​​‌否则，李强参加．如果指针恰好指在分割线上，那么重转一次，直到指针指向某一区域为止．(1)“转动A转盘，转盘停止后，指针所指区域内的数字是6”属于 _事件；（填“必然”“不可能”或“随机”）(2)请用画树状图或列表的方法说明这个游戏对双方公平吗？",
+   "options": [],
+   "answer": {
+    "value": "(1)不可能(2)公平",
+    "values": [
+     "(1)不可能(2)公平"
+    ],
+    "expected": "(1)不可能(2)公平",
+    "reference": "(1)不可能(2)公平"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵A转盘中没有数字6，"
+    },
+    {
+     "step": 2,
+     "text": "∴“转动A转盘，转盘停止后，指针所指区域内的数字是6”属于不可能事件，"
+    },
+    {
+     "step": 3,
+     "text": "故答案为：不可能；"
+    },
+    {
+     "step": 4,
+     "text": "（2）画树状图如下："
+    },
+    {
+     "step": 6,
+     "text": "一共有12种等可能的结果，其中数字之和大于7有6种可能的情况，"
+    },
+    {
+     "step": 7,
+     "text": "∴P（王朋参加） $=\\frac {6}{12}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "P（李强参加） $=1-\\frac {1}{2}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵P（王朋参加） $=P$ （李强参加），"
+    },
+    {
+     "step": 10,
+     "text": "∴这个游戏对双方公平．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率",
+     "随机事件",
+     "游戏的公平性"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:51aa48de70134334bc0dd5d496b1f67e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，小明和小春制作了两个质地均匀、可以自由转动的转盘，A盘被等分为四个扇形，上面分别标有数字1，2，4，5；​​​​​​​‌B盘中圆心角为 $120{}\\degree $ 的扇形上面标有数字3，其余部分上面标有数字 $4．$如图，是两个质地均匀、可以自由转动的转盘，A盘被等分为四个扇形，上面分别标（1）小明转动一次A盘，指针指向数字为2的概率是_；（2）小明和小春用如图所示的两个转盘做游戏，游戏规则如下：分别旋转两个转盘，将A盘转出的数字作为被减数，B盘转出的数字作为减数；如果差为正数，则小春胜；若差为负数，则小明胜．这个游戏对双方公平吗？请用列表或画树状图的方法说明你的理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{4}$（2）这个游戏对双方不公平，理由见详解",
+    "values": [
+     "（1） $\\frac {1}{4}$（2）这个游戏对双方不公平，理由见详解"
+    ],
+    "expected": "（1） $\\frac {1}{4}$（2）这个游戏对双方不公平，理由见详解",
+    "reference": "（1） $\\frac {1}{4}$（2）这个游戏对双方不公平，理由见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：小明转动一次A盘，则指针指向数字为2的概率是 $\\frac {1}{4}．$"
+    },
+    {
+     "step": 2,
+     "text": "（2）解：这个游戏对双方不公平，"
+    },
+    {
+     "step": 3,
+     "text": "理由如下：列表如下："
+    },
+    {
+     "step": 4,
+     "text": "被减数"
+    },
+    {
+     "step": 5,
+     "text": "减数"
+    },
+    {
+     "step": 6,
+     "text": "1"
+    },
+    {
+     "step": 7,
+     "text": "2"
+    },
+    {
+     "step": 8,
+     "text": "4"
+    },
+    {
+     "step": 9,
+     "text": "5"
+    },
+    {
+     "step": 10,
+     "text": "3"
+    },
+    {
+     "step": 11,
+     "text": "$-2$"
+    },
+    {
+     "step": 12,
+     "text": "$-1$"
+    },
+    {
+     "step": 13,
+     "text": "1"
+    },
+    {
+     "step": 14,
+     "text": "2"
+    },
+    {
+     "step": 15,
+     "text": "4"
+    },
+    {
+     "step": 16,
+     "text": "$-3$"
+    },
+    {
+     "step": 17,
+     "text": "$-2$"
+    },
+    {
+     "step": 18,
+     "text": "0"
+    },
+    {
+     "step": 19,
+     "text": "1"
+    },
+    {
+     "step": 20,
+     "text": "4"
+    },
+    {
+     "step": 21,
+     "text": "$-3$"
+    },
+    {
+     "step": 22,
+     "text": "$-2$"
+    },
+    {
+     "step": 23,
+     "text": "0"
+    },
+    {
+     "step": 24,
+     "text": "1"
+    },
+    {
+     "step": 25,
+     "text": "由表知，共有12种等可能结果，其中差为负数的有6种结果，差为正数的有4种结果，"
+    },
+    {
+     "step": 26,
+     "text": "则小明胜的概率是 $\\frac {6}{12}=\\frac {1}{2}$ ，小春胜的概率是 $\\frac {4}{12}=\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\because \\frac {1}{2}>\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore $ 这个游戏对双方不公平．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率",
+     "简单的概率计算",
+     "游戏的公平性"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:484cf45f907549ea90851e10e8dd9fb3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "甲、乙、丙、丁四名选手参加赛跑，赛场共设1、2、3、4四条跑道，选手以随机抽签方式决定各自的跑道，请用画树状图或列表的方法，求甲、丙两位选手抽中相邻跑道的概率．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {1}{2}$",
+    "values": [
+     "$\\frac {1}{2}$"
+    ],
+    "expected": "$\\frac {1}{2}$",
+    "reference": "$\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：列表如下："
+    },
+    {
+     "step": 2,
+     "text": "丙"
+    },
+    {
+     "step": 3,
+     "text": "甲"
+    },
+    {
+     "step": 4,
+     "text": "1"
+    },
+    {
+     "step": 5,
+     "text": "2"
+    },
+    {
+     "step": 6,
+     "text": "3"
+    },
+    {
+     "step": 7,
+     "text": "4"
+    },
+    {
+     "step": 8,
+     "text": "1"
+    },
+    {
+     "step": 9,
+     "text": "—"
+    },
+    {
+     "step": 10,
+     "text": "12"
+    },
+    {
+     "step": 11,
+     "text": "13"
+    },
+    {
+     "step": 12,
+     "text": "14"
+    },
+    {
+     "step": 13,
+     "text": "2"
+    },
+    {
+     "step": 14,
+     "text": "21"
+    },
+    {
+     "step": 15,
+     "text": "—"
+    },
+    {
+     "step": 16,
+     "text": "23"
+    },
+    {
+     "step": 17,
+     "text": "24"
+    },
+    {
+     "step": 18,
+     "text": "3"
+    },
+    {
+     "step": 19,
+     "text": "31"
+    },
+    {
+     "step": 20,
+     "text": "32"
+    },
+    {
+     "step": 21,
+     "text": "—"
+    },
+    {
+     "step": 22,
+     "text": "34"
+    },
+    {
+     "step": 23,
+     "text": "4"
+    },
+    {
+     "step": 24,
+     "text": "41"
+    },
+    {
+     "step": 25,
+     "text": "42"
+    },
+    {
+     "step": 26,
+     "text": "43"
+    },
+    {
+     "step": 27,
+     "text": "—"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore $ 由表格可知，共有 $12$ 中等可能的结果，其中，甲、丙两位选手抽中相邻跑道的结果有 $6$ 种，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore P$ （甲、丙两位选手抽中相邻跑道） $=\\frac {6}{12}=\\frac {1}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f88c0b0554c44925bf49282b7283d0d2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在一个口袋中有4个完全相同的小球，把它们分别标号为1，2，3，4，随机摸出一个小球不放回，再随机摸出一个小球，则两次摸出小球的标号之和为奇数的概率是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {1}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {2}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {1}{4}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {1}{5}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "画树状图为："
+    },
+    {
+     "step": 3,
+     "text": "共有12种等可能的结果数，其中两次摸出的小球的标号的和为奇数的结果数为8，"
+    },
+    {
+     "step": 4,
+     "text": "所以两次摸出的小球的标号的和为奇数的概率为 $\\frac {8}{12}{\\rm{=}}\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:52afb847d38c4f04a402e54196cd1efe",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "两个人做游戏：每个人都从－1，0，1这三个整数中随机选择一个写在纸上，则两人所写整数的绝对值相等的概率为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {5}{9}$",
+    "expected": "$\\frac {5}{9}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题可得到树状图如下图所示："
+    },
+    {
+     "step": 3,
+     "text": "∴ $P=\\frac {5}{9}$ ．"
+    },
+    {
+     "step": 4,
+     "text": "故答案为 $\\frac {5}{9}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dd82e01d6d514878b8d4d607e45d0981",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "化学实验课上，张老师带来了 ${\\rm Mg}$ （镁 $)$ 、 ${\\rm Al}$ （铝 $)$ 、 ${\\rm Zn}$ （锌 $)$ 、 ${\\rm Cu}$ （铜 $)$ 四种金属，这四种金属分别用四个相同的不透明容器装着，让同学们随机选择一种金属与盐酸反应来制取氢气．（根据金属活动顺序可知： ${\\rm Mg}$ 、 ${\\rm Al}$ 、 ${\\rm Zn}$ 可以置换出氢气，而 ${\\rm Cu}$ 不能置换出氢气）(1)小明从四种金属中随机选一种，则选到 ${\\rm Al}$ 的概率为；​​​​​​​‌(2)小明和小红分别从四种金属中随机选一种金属分别进行实验，求二人所选金属均能置换出氢气的概率．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {1}{4}$(2) $\\frac {9}{16}$",
+    "values": [
+     "(1) $\\frac {1}{4}$(2) $\\frac {9}{16}$"
+    ],
+    "expected": "(1) $\\frac {1}{4}$(2) $\\frac {9}{16}$",
+    "reference": "(1) $\\frac {1}{4}$(2) $\\frac {9}{16}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得，选到 ${\\rm Al}$ 的概率为 $\\frac {1}{4}$ ．"
+    },
+    {
+     "step": 2,
+     "text": "（2）列表如下："
+    },
+    {
+     "step": 3,
+     "text": "${\\rm Mg}$"
+    },
+    {
+     "step": 4,
+     "text": "${\\rm Al}$"
+    },
+    {
+     "step": 5,
+     "text": "${\\rm Zn}$"
+    },
+    {
+     "step": 6,
+     "text": "${\\rm Cu}$"
+    },
+    {
+     "step": 7,
+     "text": "${\\rm Mg}$"
+    },
+    {
+     "step": 8,
+     "text": "${\\rm (Mg,Mg)}$"
+    },
+    {
+     "step": 9,
+     "text": "${\\rm (Mg,Al)}$"
+    },
+    {
+     "step": 10,
+     "text": "${\\rm (Mg,Zn)}$"
+    },
+    {
+     "step": 11,
+     "text": "${\\rm (Mg,Cu)}$"
+    },
+    {
+     "step": 12,
+     "text": "${\\rm Al}$"
+    },
+    {
+     "step": 13,
+     "text": "${\\rm (Al,Mg)}$"
+    },
+    {
+     "step": 14,
+     "text": "${\\rm (Al,Al)}$"
+    },
+    {
+     "step": 15,
+     "text": "${\\rm (Al,Zn)}$"
+    },
+    {
+     "step": 16,
+     "text": "${\\rm (Al,Cu)}$"
+    },
+    {
+     "step": 17,
+     "text": "${\\rm Zn}$"
+    },
+    {
+     "step": 18,
+     "text": "${\\rm (Zn,Mg)}$"
+    },
+    {
+     "step": 19,
+     "text": "${\\rm (Zn,Al)}$"
+    },
+    {
+     "step": 20,
+     "text": "${\\rm (Zn,Zn)}$"
+    },
+    {
+     "step": 21,
+     "text": "${\\rm (Zn,Cu)}$"
+    },
+    {
+     "step": 22,
+     "text": "${\\rm Cu}$"
+    },
+    {
+     "step": 23,
+     "text": "${\\rm (Cu,Mg)}$"
+    },
+    {
+     "step": 24,
+     "text": "${\\rm (Cu,Al)}$"
+    },
+    {
+     "step": 25,
+     "text": "${\\rm (Cu,Zn)}$"
+    },
+    {
+     "step": 26,
+     "text": "${\\rm (Cu,Cu)}$"
+    },
+    {
+     "step": 27,
+     "text": "共有16种等可能的结果，其中二人所选金属均能置换出氢气的结果有 ${\\rm (Mg,Mg)}$ ， ${\\rm (Mg,Al)}$ ， ${\\rm (Mg,Zn)}$ ， ${\\rm (Al,Mg)}$ ， ${\\rm (Al,Al)}$ ， ${\\rm (Al,Zn)}$ ， ${\\rm (Zn,Mg)}$ ， ${\\rm (Zn,Al)}$ ， ${\\rm (Zn,Zn)}$ ，共9种，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore $ 二人所选金属均能置换出氢气的概率为 $\\frac {9}{16}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列表法或树状图法求概率",
+    "knowledge_points": [
+     "列表法或树状图法求概率",
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

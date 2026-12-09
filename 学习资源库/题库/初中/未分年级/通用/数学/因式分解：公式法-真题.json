@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:2e56e107a7cc46bb932171a4b3ee3573",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将多项式$${{x}^{2}}-4{{y}^{2}}-9{{z}^{2}}-12yz$$分解成因式的积，结果是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$(x+2y-3z)(x-2y-3z)$$"
+    },
+    {
+     "key": "B",
+     "text": "$$(x-2y-3z)(x-2y+3z)$$"
+    },
+    {
+     "key": "C",
+     "text": "$$(x+2y+3z)(x+2y-3z)$$"
+    },
+    {
+     "key": "D",
+     "text": "$$(x+2y+3z)(x-2y-3z)$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\textasciitilde\\textasciitilde\\textasciitilde\\textasciitilde{{x}^{2}}-4{{y}^{2}}-9{{z}^{2}}-12yz$$  $$={{x}^{2}}-(4{{y}^{2}}+12yz+9{{z}^{2}})$$  $$={{x}^{2}}-{{(2y+3z)}^{2}}$$  $$=[x+(2y+3z)][x-(2y+3z)]$$  $$=(x+2y+3z)(x-2y-3z)$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "因式分解：公式法",
+    "knowledge_points": [
+     "因式分解：公式法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ce90042078714a05a72e8655abd5fa4f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果实数$$x$$，$$y$$满足等式$$2x+{{x}^{2}}+{{x}^{2}}{{y}^{2}}+2=-2xy$$，那么$$x+y$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "等式$$2x+{{x}^{2}}+{{x}^{2}}{{y}^{2}}+2=-2xy$$即$${{(x+1)}^{2}}+{{(xy+1)}^{2}}=0$$，  所以$$x+1=0$$，$$xy+1=0$$，  解得$$x=-1$$，$$y=1$$，则$$x+y=0$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "因式分解：公式法",
+    "knowledge_points": [
+     "因式分解：公式法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

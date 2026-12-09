@@ -1,0 +1,193 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b9c673add57a4d0d97ef4416c37768c5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $\\angle 1=\\angle 2$ ， $∠{\\rm{3}}{\\rm{=}}∠{\\rm{4}}$ ，则图中全等三角形有对．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "6",
+    "expected": "6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：连接 $AC$ ，如图所示，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\angle 1=\\angle 2，BD=BD，\\angle 3=\\angle 4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore △ABD≌△CBD({\\rm{A}}{\\rm{S}}{\\rm{A}})$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore AB=BC，AD=CD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because AB=BC，\\angle 1=\\angle 2，BE=BE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\vartriangle ABE≌\\vartriangle CBE({\\rm{S}}{\\rm{A}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because DF=DF，\\angle 3=\\angle 4$ ， $AD=CD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore △ADF≌△CDF({\\rm{S}}{\\rm{A}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 10,
+     "text": "同理可证： $\\mathrm{△}AED≌\\mathrm{△}CED$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\vartriangle ABF≌\\vartriangle CBF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\vartriangle AEF≌\\vartriangle CEF$ ，则共有6对"
+    },
+    {
+     "step": 13,
+     "text": "故此题答案为：6．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定",
+    "knowledge_points": [
+     "全等三角形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fcc7e29b94f84a158f69c6d9c447f511",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图（1），AB＝4cm，AC⊥AB，BD⊥AB，AC＝BD＝3cm．点P在线段AB上以1cm/s的速度由点A向点B运动，同时，点Q在线段BD上由点B向点D运动．它们运动的时间为t（s）．（1）若点Q的运动速度与点P的运动速度相等，当t＝1时，△ACP与△BPQ是否全等，并判断此时线段PC和线段PQ的位置关系，请分别说明理由；​​​​​​​‌（2）如图（2），将图（1）中的“AC⊥AB，BD⊥AB”为改“∠CAB＝∠DBA＝60°”，其他条件不变．设点Q的运动速度为xcm/s，是否存在实数x，使得△ACP与△BPQ全等？若存在，求出相应的x、t的值；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）全等，理由见详解；PC⊥PQ，理由见解析；（2）存在， $\\begin{cases}t=1\\\\x=1\\end{cases}$ 或 $\\begin{cases}t=2\\\\x=\\frac {3}{2}\\end{cases}$ ．",
+    "values": [
+     "（1）全等，理由见详解；PC⊥PQ，理由见解析；（2）存在， $\\begin{cases}t=1\\\\x=1\\end{cases}$ 或 $\\begin{cases}t=2\\\\x=\\frac {3}{2}\\end{cases}$ ．"
+    ],
+    "expected": "（1）全等，理由见详解；PC⊥PQ，理由见解析；（2）存在， $\\begin{cases}t=1\\\\x=1\\end{cases}$ 或 $\\begin{cases}t=2\\\\x=\\frac {3}{2}\\end{cases}$ ．",
+    "reference": "（1）全等，理由见详解；PC⊥PQ，理由见解析；（2）存在， $\\begin{cases}t=1\\\\x=1\\end{cases}$ 或 $\\begin{cases}t=2\\\\x=\\frac {3}{2}\\end{cases}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）当 $t=1$ 时， $AP=BQ=1$ ， $BP=AC=3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "又 $\\because \\angle A=\\angle B=90{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "在 $ΔACP$ 和 $ΔBPQ$ 中，"
+    },
+    {
+     "step": 4,
+     "text": "$\\begin{cases}AP=BQ\\\\\\angle A=\\angle B\\\\AC=BP\\end{cases}$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore ΔACP\\cong ΔBPQ\\left ({SAS}\\right )$ ．"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle ACP=\\angle BPQ$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle APC+\\angle BPQ=\\angle APC+\\angle ACP=90{}^\\circ $ ．"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle CPQ=90{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "即线段 $PC$ 与线段 $PQ$ 垂直．"
+    },
+    {
+     "step": 10,
+     "text": "（2）①若 $ΔACP\\cong ΔBPC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "则 $AC=BP$ ， $AP=BQ$ ，"
+    },
+    {
+     "step": 12,
+     "text": "则 $\\begin{cases}3=4-t\\\\t=xt\\end{cases}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得： $\\begin{cases}t=1\\\\x=1\\end{cases}$ ；"
+    },
+    {
+     "step": 14,
+     "text": "②若 $\\Delta ACP\\cong \\Delta BQP$ ，"
+    },
+    {
+     "step": 15,
+     "text": "则 $AC=BQ$ ， $AP=BP$ ，"
+    },
+    {
+     "step": 16,
+     "text": "则 $\\begin{cases}3=xt\\\\t=4-t\\end{cases}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "解得： $\\begin{cases}t=2\\\\x=\\frac {3}{2}\\end{cases}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "综上所述，存在 $\\begin{cases}t=1\\\\x=1\\end{cases}$ 或 $\\begin{cases}t=2\\\\x=\\frac {3}{2}\\end{cases}$ 使得 $ΔACP$ 与 $ΔBPQ$ 全等．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定",
+    "knowledge_points": [
+     "全等三角形的判定",
+     "全等三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

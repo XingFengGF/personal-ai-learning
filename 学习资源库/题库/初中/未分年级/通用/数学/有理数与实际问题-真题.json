@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:f2de14725645445b9261447e92eef433",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a$$，$$b$$，$$c$$，$$d$$，$$e$$只能从$$-3$$，$$-2$$，$$-1$$中取值，又$$x=a-b+c-d+e$$，$$y={{a}^{2}}-{{b}^{2}}+{{c}^{2}}-{{d}^{2}}+{{e}^{2}}$$，则．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$x$$的最大值比$$y$$的最大值小"
+    },
+    {
+     "key": "B",
+     "text": "$$x$$的最小值比$$y$$的最小值小"
+    },
+    {
+     "key": "C",
+     "text": "$$x$$的最大值比$$y$$的最小值小"
+    },
+    {
+     "key": "D",
+     "text": "$$x$$的最小值比$$y$$的最大值大"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$${{x}_{\\max }}=(-1)\\times 3+3\\times 2=3$$，  $${{x}_{\\min }}=(-3)\\times 3+1\\times 2=-7$$，  $${{y}_{\\max }}=9\\times 3-1\\times 2=25$$，  $${{y}_{\\min }}=1\\times 3-9\\times 2=-15$$．  ∴$$x$$的最大值比$$y$$的最大值小，  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数与实际问题",
+    "knowledge_points": [
+     "有理数与实际问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:44f4b41516ca4c54b9ed6310ddd2ce4f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某商场对顾客实行优惠，规定：①如一次购物不超过$$200$$元，则不予折扣；②如一次购物超过$$200$$元但不超过$$500$$元的，按标价给予九折优惠；③如一次购物超过$$500$$元的，其中$$500$$元按第②条给予优惠，超过$$500$$元的部分则给予八折优惠．某人两次去购物，分别付款$$168$$元和$$423$$元；如果他只去一次购物同样的商品，则应付款是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$522.8$$元"
+    },
+    {
+     "key": "B",
+     "text": "$$510.4$$元"
+    },
+    {
+     "key": "C",
+     "text": "$$560.4$$元"
+    },
+    {
+     "key": "D",
+     "text": "$$472.8$$元"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "显然，$$168$$小于$$200\\times 0.9=180$$ ，没有经过打折；$$423$$小于$$500\\times 0.9=450$$ ，且大于$$200$$，所以这是经过$$9$$折后的价格；合在一起是$$168+423\\div 0.9=638\\textgreater500$$ ，按照③，可是应付款为：$$500\\times 0.9+138\\times 0.8=560.4$$ 元．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数与实际问题",
+    "knowledge_points": [
+     "有理数与实际问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

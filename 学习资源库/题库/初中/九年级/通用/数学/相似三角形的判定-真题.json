@@ -1,0 +1,388 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4065924a190944de84410819d1edf342",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 与 $\\mathrm{△}EBD$ 中， $\\angle ABC\\mathrm{=}\\angle EBD\\mathrm{=}90{}^\\circ {\\rm{，}}AB\\mathrm{=}6{\\rm{，}}BC\\mathrm{=}3{\\rm{，}}EB\\mathrm{=}2\\sqrt {5}$ ，  $BD=\\sqrt {5}$ ，射线 $AE$ 与直线 $CD$ 交于点P．(1)求证： $\\vartriangle ABE∽\\vartriangle CBD$ ；​​​​​​​‌(2)若 $AB{\\rm{/\\mskip-4mu/}}ED$ ，求 ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle PAC$ 的值；(3)若 $\\mathrm{△}EBD$ 绕点B逆时针旋转一周，直接写出线段 $AP$ 的最大值与最小值．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $\\frac {1}{3}$(3) $AP$ 的最大值为 $3\\sqrt {5}$ ， $AP$ 的最小值为 $4-\\sqrt {5}$ ．",
+    "values": [
+     "(1)见解析(2) $\\frac {1}{3}$(3) $AP$ 的最大值为 $3\\sqrt {5}$ ， $AP$ 的最小值为 $4-\\sqrt {5}$ ．"
+    ],
+    "expected": "(1)见解析(2) $\\frac {1}{3}$(3) $AP$ 的最大值为 $3\\sqrt {5}$ ， $AP$ 的最小值为 $4-\\sqrt {5}$ ．",
+    "reference": "(1)见解析(2) $\\frac {1}{3}$(3) $AP$ 的最大值为 $3\\sqrt {5}$ ， $AP$ 的最小值为 $4-\\sqrt {5}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $\\angle ABC=\\angle EBD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ABE=\\angle ABC-\\angle EBC=\\angle EBD-\\angle EBC=\\angle CBD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB\\mathrm{=}6{\\rm{，}}BC\\mathrm{=}3{\\rm{，}}EB\\mathrm{=}2\\sqrt {5}$ 、 $BD=\\sqrt {5}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\frac {AB}{CB}=\\frac {EB}{DB}=\\frac {2}{1}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\vartriangle ABE∽\\vartriangle CBD$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：∵ $\\angle ABC=\\angle EBD=90{}^\\circ $ 、 $AB\\mathrm{=}6{\\rm{，}}BC\\mathrm{=}3{\\rm{，}}EB\\mathrm{=}2\\sqrt {5}$ 、 $BD=\\sqrt {5}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $DE\\mathrm{=}\\sqrt {BE{^{2}}+BD{^{2}}}=5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $AB{\\rm{/\\mskip-4mu/}}ED$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BN\\bot DE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BN=\\frac {BD\\cdot BE}{DE}=\\frac {2\\sqrt {5}\\times \\sqrt {5}}{5}=2$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $CN=BC-BN=3-2=1$ ， $DN=\\sqrt {BD{^{2}}-BN{^{2}}}=\\sqrt {5{^{2}}-2{^{2}}}=1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $CN=DN$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle PDE=45{}^\\circ $ ，"
+    },
+    {
+     "step": 14,
+     "text": "如图：过点E作 $EM\\bot AB$ ，则 $EM=BN=2{\\rm{，}}BM=EN=5-1=4$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $AM=6-4=2$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AM=EM$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle EAB=45{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle PED=\\angle EAB=45{}^\\circ $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\vartriangle PED{\\rm{，}}\\vartriangle CND{\\rm{，}}\\vartriangle AME$ 都是等腰直角三角形，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $PE=PD=5\\div \\sqrt {2}=\\frac {5}{\\sqrt {2}}$ ， $AE=2\\sqrt {2}$ ， $CD=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $PA=PE+AE=\\frac {9}{2}\\sqrt {2}$ ， $PC=PD-CD=\\frac {3}{2}\\sqrt {2}$  ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle PAC=\\frac {PC}{PA}=\\frac {\\frac {3}{2}\\sqrt {2}}{\\frac {9}{2}\\sqrt {2}}=\\frac {1}{3}$ ．"
+    },
+    {
+     "step": 24,
+     "text": "（3）解：由（2）可知当点P与C重合时， $PA$ 的值最大，最大值 $PA=AC=\\sqrt {AB{^{2}}+BC{^{2}}}=\\sqrt {6{^{2}}+3{^{2}}}=3\\sqrt {5}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "如图: 当 $AE$ 在 $AB$ 的下方且与 $\\odot B$ 相切时， $\\angle CAP$ 的值最大，此时 $PA=AC·{\\rm{c}}{\\rm{o}}{\\rm{s}}\\angle CAP$ 的值最小，"
+    },
+    {
+     "step": 27,
+     "text": "∵ $\\angle BEP\\mathrm{=}\\angle DPE\\mathrm{=}\\angle DBE\\mathrm{=}90{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴四边形 $BEPD$ 是矩形，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $BD\\mathrm{=}PE\\mathrm{=}\\sqrt {5}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∵ $AE=\\sqrt {AB{^{2}}-BE{^{2}}}=\\sqrt {6{^{2}}-{\\left({2\\sqrt {5}}\\right)^{2}}}=4$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $PA=AE-PE=4-\\sqrt {5}$"
+    },
+    {
+     "step": 32,
+     "text": "∴ $PE$ 的最小值为 $4-\\sqrt {5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "相似三角形的判定",
+    "knowledge_points": [
+     "相似三角形的判定",
+     "矩形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7e6d2842f187438bb1302f3ffbffb92e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，正方形ABCD的边长为6，E、F分别是边CD、AD上动点，AE和BF交于点G．（1）如图（1），若E为边CD的中点，AF=2FD，求AG的长．（2）如图（2），若点F在AD上从A向D运动，点E在DC上从D向C运动，两点同时出发，同时到达各自终点，求在运动过程中，点G运动的路径长．（3）如图（3），若E、F分别是边CD、AD上的中点，BD与AE交于点H，求∠FBD的正切值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {3\\sqrt {5}}{2}$ ；（2） $\\frac {3}{2}π$ ；（3） $\\frac {1}{3}$",
+    "values": [
+     "（1） $\\frac {3\\sqrt {5}}{2}$ ；（2） $\\frac {3}{2}π$ ；（3） $\\frac {1}{3}$"
+    ],
+    "expected": "（1） $\\frac {3\\sqrt {5}}{2}$ ；（2） $\\frac {3}{2}π$ ；（3） $\\frac {1}{3}$",
+    "reference": "（1） $\\frac {3\\sqrt {5}}{2}$ ；（2） $\\frac {3}{2}π$ ；（3） $\\frac {1}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）延长AE交BC延长线于M,"
+    },
+    {
+     "step": 3,
+     "text": "在正方形ABCD中，∠DAE =∠M"
+    },
+    {
+     "step": 4,
+     "text": "∵E为DC的中点，AF=2FD,正方形边长为6"
+    },
+    {
+     "step": 5,
+     "text": "∴DE = CE = 3，AF = 4"
+    },
+    {
+     "step": 6,
+     "text": "在△ADE和△MCE中"
+    },
+    {
+     "step": 7,
+     "text": "$\\begin{cases}\\angle DAE{\\rm{ }}=\\angle M\\\\\\angle AED{\\rm{ }}=\\angle MEC\\\\DE=CE\\end{cases}$"
+    },
+    {
+     "step": 8,
+     "text": "∴△ADE≌△MCE（AAS）"
+    },
+    {
+     "step": 9,
+     "text": "∴AD = MC = 6"
+    },
+    {
+     "step": 10,
+     "text": "在△AGF和△MBG中"
+    },
+    {
+     "step": 11,
+     "text": "$\\begin{cases}\\angle FAG{\\rm{ }}=\\angle M\\\\\\angle AFG{\\rm{ }}=\\angle GBM\\end{cases}$"
+    },
+    {
+     "step": 12,
+     "text": "∴△AGF∽△MBG"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\frac {AG}{GM}=\\frac {AF}{MB}=\\frac {4}{12}=\\frac {1}{3}$"
+    },
+    {
+     "step": 14,
+     "text": "AM= $\\sqrt {6{^{2}}+12{^{2}}}=6\\sqrt {5}$"
+    },
+    {
+     "step": 15,
+     "text": "∴AG ${\\rm{=}}\\frac {1}{4}AM{\\rm{=}}\\frac {3\\sqrt {5}}{2}$ ."
+    },
+    {
+     "step": 16,
+     "text": "（2）设AB的中点为点O，则OA = $\\frac {1}{2}$ AB = 3，"
+    },
+    {
+     "step": 18,
+     "text": "由题意知：AF=DE，AB=AD"
+    },
+    {
+     "step": 19,
+     "text": "∴△ABF≌△DAE(HL)"
+    },
+    {
+     "step": 20,
+     "text": "∴∠AFG =∠AED，∠DAE =∠ABF"
+    },
+    {
+     "step": 21,
+     "text": "∵∠AFG +∠ABF=90°，∠DAE +∠AED=90°"
+    },
+    {
+     "step": 22,
+     "text": "∴∠AFG+∠DAE=90°"
+    },
+    {
+     "step": 23,
+     "text": "∴∠AGB=90°"
+    },
+    {
+     "step": 24,
+     "text": "∴点G 在以O为圆心，OA为半径的圆上运动了 $\\frac {1}{4}$ 圆周"
+    },
+    {
+     "step": 25,
+     "text": "∴点G运动的路径长 =  $\\frac {90{}^\\circ }{180{}^\\circ }\\times 3$ π =  $\\frac {3}{2}$ π；"
+    },
+    {
+     "step": 26,
+     "text": "（3）过点F作FN⊥BD于点D，据题意知∠FDN=45°，BD =  $\\sqrt {6{^{2}}+6{^{2}}}=6\\sqrt {2}$"
+    },
+    {
+     "step": 28,
+     "text": "∵E、F分别是边CD、AD上的中点"
+    },
+    {
+     "step": 29,
+     "text": "∴DF =  $\\frac {1}{2}$ ×6 = 3"
+    },
+    {
+     "step": 30,
+     "text": "∴在Rt△DNF中,FN = DN = sin45°•DF  ${\\rm{=}}\\frac {3\\sqrt {2}}{2}$"
+    },
+    {
+     "step": 31,
+     "text": "∴BN = BD–DN = $6\\sqrt {2}-\\frac {3\\sqrt {2}}{2}=\\frac {9\\sqrt {2}}{2}$"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\tan \\angle FBD=\\frac {FN}{BN}=\\frac {\\frac {3\\sqrt {2}}{2}}{\\frac {9\\sqrt {2}}{2}}=\\frac {1}{3}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "相似三角形的判定",
+    "knowledge_points": [
+     "相似三角形的判定",
+     "确定圆的条件",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8e4ce62b4fea4043ad9179d0884e9ade",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $AD\\bot BC,BE\\bot AC$ ，垂足分别为 $D,E,AD$ 与 $BE$ 交于点 $F$ ．请你在图中找出4对相似三角形（不需要写出证明过程）．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\mathrm{△}AEF∽\\mathrm{△}ADC$ ， $\\vartriangle BDF∽\\vartriangle AEF$ ， $\\vartriangle BDF∽\\vartriangle ADC$ ， $\\vartriangle ADC∽\\vartriangle BEC$ ， $\\mathrm{△}BDF\\mathrm{∽}\\mathrm{△}BEC$",
+    "values": [
+     "$\\mathrm{△}AEF∽\\mathrm{△}ADC$ ， $\\vartriangle BDF∽\\vartriangle AEF$ ， $\\vartriangle BDF∽\\vartriangle ADC$ ， $\\vartriangle ADC∽\\vartriangle BEC$ ， $\\mathrm{△}BDF\\mathrm{∽}\\mathrm{△}BEC$"
+    ],
+    "expected": "$\\mathrm{△}AEF∽\\mathrm{△}ADC$ ， $\\vartriangle BDF∽\\vartriangle AEF$ ， $\\vartriangle BDF∽\\vartriangle ADC$ ， $\\vartriangle ADC∽\\vartriangle BEC$ ， $\\mathrm{△}BDF\\mathrm{∽}\\mathrm{△}BEC$",
+    "reference": "$\\mathrm{△}AEF∽\\mathrm{△}ADC$ ， $\\vartriangle BDF∽\\vartriangle AEF$ ， $\\vartriangle BDF∽\\vartriangle ADC$ ， $\\vartriangle ADC∽\\vartriangle BEC$ ， $\\mathrm{△}BDF\\mathrm{∽}\\mathrm{△}BEC$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $AD\\bot BC,BE\\bot AC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle AEF=\\angle BEC=\\angle ADC=\\angle ADB=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle DAC=\\angle FAE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\mathrm{△}AEF∽\\mathrm{△}ADC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle AFE=\\angle BFD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\vartriangle BDF∽\\vartriangle AEF$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle DAC=\\angle DBF$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle BDF∽\\vartriangle ADC$ ， $\\vartriangle ADC∽\\vartriangle BEC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\mathrm{△}BDF\\mathrm{∽}\\mathrm{△}BEC$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "相似三角形的判定",
+    "knowledge_points": [
+     "相似三角形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

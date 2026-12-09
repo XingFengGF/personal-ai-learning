@@ -1,0 +1,312 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5fcd53330e004c6789b192cf9d3ea4fb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "物理学引领着人类对自然奥秘的探究，深化着对自然界的认识。​​​​​​​‌下列生活中的物理现象，解释合理的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "当车逆风行驶时，车外气体流速大于车内，外部空气被压入"
+    },
+    {
+     "key": "B",
+     "text": "当人触摸静电球时，形成“怒发冲冠”的景象，说明了散开的头发丝带有异种电荷"
+    },
+    {
+     "key": "C",
+     "text": "我国自行研制的北斗卫星导航系统，它是利用电磁波来传递信息的"
+    },
+    {
+     "key": "D",
+     "text": "加热过程中，试管中的水在升温过程中是通过做功的方式增加内能的"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．在流体中，流速越大的位置压强越小，当车逆风行驶时，车外气体流速大于车内，车外的压强小于车内压强，内部空气被压出，故A不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．当人触摸静电球时，形成“怒发冲冠”的景象，说明了散开的头发丝带有同种电荷，相互排斥而张开，故B不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．电磁波的传播不需要介质，我国自行研制的北斗卫星导航系统，它是利用电磁波来传递信息的，故C符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．加热过程中，试管中的水在升温过程中是通过热传递的方式增加内能的，故D不符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "流体压强与流速的关系",
+    "knowledge_points": [
+     "流体压强与流速的关系",
+     "热传递改变物体内能",
+     "电荷间的相互作用规律",
+     "电磁波的传播与应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:28063d1961de4870bc4b05b470ae5941",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "扬州中国大运河博物馆展示了各种古代船只模型。​​​​​​​‌若船和货物总质量为 $6\\times 10{^{3}}{\\rm{k}}{\\rm{g}}$ ，船静止在水中时，排开水的体积为${\\rm{m}}{^{3}}$ （g取10 N/ ${\\rm kg，}ρ{{}_{水}}=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ ）；“沙飞船”航速迅捷。同向并排行驶的两条“沙飞船”要保持安全距离，是因为两船较近时，中间流速大，流体压强；游客站在静止的仿制“沙飞船”的船头，能从各个方向观看到投影画面，这是因为光在投影幕上发生了；如果船突然减速，游客会向前倾倒，是由于人具有。",
+   "options": [],
+   "answer": {
+    "value": "6；小；漫反射；惯性",
+    "expected": "6；小；漫反射；惯性"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "船静止在水中时漂浮，浮力等于自身的重力，所以受到的浮力F_{浮}=G=mg=6×10^{3}kg×10 N/kg=6×10^{4}N，由阿基米德原理F_{浮}=ρ_{水}gV_{排}可得，排开水的体积 $V{{}_{排}}=\\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=\\frac {6\\times 10{^{4}}{\\rm{N}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}}=6{\\rm{m}}{^{3}}$ ，由流体的压强与流速之间的关系可知，流速越大，压强越小。两船较近时，中间流速大，压强较小，船外侧的压强大于内侧的压强，使船外侧和内侧存在压力差，从而两条船会向中间靠拢，存在危险，因此同向并排行驶的两条“沙飞船”要保持安全距离。"
+    },
+    {
+     "step": 2,
+     "text": "投影幕布的表面凹凸不平，反射光线会射向不同的方向，能从各个方向观看到投影画面，故光在投影幕布上发生了漫反射。"
+    },
+    {
+     "step": 3,
+     "text": "原来人们都处于运动状态，当船突然减速时，人的下半身运动停止，而人的上身由于惯性继续向前运动，故游客会向前倾倒。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "流体压强与流速的关系",
+    "knowledge_points": [
+     "流体压强与流速的关系",
+     "镜面反射和漫反射",
+     "生活中的惯性现象",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3766be7a74c84a4fbf1b87a6be41e6a7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "阅读短文，回答问题。​​​​​​​‌2021年1月6日，我国拥有自主知识产权的人工影响天气无人机“甘霖- ${\\rm {\\rm{I}}}$ ”首飞成功，它具备远距离气象探测能力、大气数据采集能力、增雨催化剂播撒能力。甘霖- ${\\rm {\\rm{I}}}$ 人工影响天气项目是我国首次利用大型固定翼无人机开展人工影响天气工作，也是世界首创，是人工增雨（雪）工作的里程碑，标志着无人机在人工增雨（雪）工作中的技术和手段实现了突破，如图甲，无人机实施人工增雨雪的方式之一是将干冰“喷”入“冷云”，干冰会很快直接①成气态的二氧化碳，并从周围吸收大量的热，使空气的温度急剧下降，促使“冷云”里的水蒸气②成较大的雪花降落下来，如果地面气温较高，雪降落过程中边熔化边碰撞合并为水滴，最终成为降雨，这就是人工降雨。（1）从图甲中可以看出无人机机翼上凸下平，是利用流体流速大的地方，从而使飞机获得向上的升力；（2）请在文中① ② 两空填上物态变化名称：①；②；（3）飞机利用测距传感器来判断离地高度，若某测距传感器的阻值R_{1}与离地高度h的关系如图乙所示，图丙是检测电路（电源电压恒定，R_{0}为定值电阻），要使高度表（实质是电流表或电压表）的示数能随飞行高度的增大而增大，高度表应选用（选填“电流表”或“电压表”），且安装在（选填“1”、“2”或“3”）位置，判断依据是：。",
+   "options": [],
+   "answer": {
+    "value": "压强小；升华；凝华；电压表；3；见解析；",
+    "values": [
+     "压强小；升华；凝华；电压表；3；见解析；"
+    ],
+    "expected": "压强小；升华；凝华；电压表；3；见解析；",
+    "reference": "压强小；升华；凝华；电压表；3；见解析；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]飞机的机翼上凸下平，空气在相等的时间内，空气经过上方比下方的路程长，上方比下方的空气速度大，上方比下方的压强小，产生了向上的升力作用。"
+    },
+    {
+     "step": 2,
+     "text": "（2）[2][3]人工降雨是飞机在高空投撒干冰，干冰进入冷云层，会迅速升华为气态的二氧化碳，升华会吸收大量的热，使空气的温度急剧下降，促使“冷云”里的水蒸气遇冷凝华成较大的雪花降落下来。"
+    },
+    {
+     "step": 3,
+     "text": "（3）[4][5][6]某测距传感器的阻值R_{1}与离地高度h的关系如图乙所示，从图乙可以看到，随着高度的增加，阻值R_{1}也在增大，而图丙中，电源电压恒定，R_{0}为定值电阻，阻值大小不变，1、3位置的表并联在电阻两端，那么1、3位置的表应该是电压表，2位置的表串联在电路中，那么2位置的表应该是电流表；题中要求，要使高度表的示数能随飞行高度的增大而增大，而高度的增加导致R_{1}阻值的增大，也导致了R_{1}两端电压的增大，R_{0}两端电压的减小，电流表示数的减小，所以高度表的示数是增大的，高度表应选用电压表，且安装在3位置。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "流体压强与流速的关系",
+    "knowledge_points": [
+     "流体压强与流速的关系",
+     "物态变化及其吸放热情况的判断与应用",
+     "电流表的连接",
+     "电压表的连接"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1d398de7a43048848d4d7c9287c9420b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "中国是世界上高铁规模最大、发展速度最快的国家。​​​​​​​‌如图是高速列车的无砟轨道，铁轨和轨枕直接铺在混凝土上，其路基不用碎石填充的原因是当列车高速运行时，列车底部和轨道之间空气流速变，压强变，碎石可能飞起来落到轨道上造成危险。在通往青藏高原的列车中，每节车厢内都配有供氧系统，这是为了预防由于海拔高度升高时，大气压强变，含氧量降低使乘客产生高原缺氧反应。（均选填“大”或“小”）",
+   "options": [],
+   "answer": {
+    "value": "大；小；小",
+    "expected": "大；小；小"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据流体压强与流速的关系：在流体中，流速越大的位置压强越小，流速越小的位置压强越大。 当列车高速运行时，列车底部和轨道之间的空气流速会变大，根据上述规律可知，此时列车底部和轨道之间的压强会变小。"
+    },
+    {
+     "step": 2,
+     "text": "大气压强随海拔高度的升高而减小。在通往青藏高原的列车中，海拔高度不断升高，大气压强会变小。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "流体压强与流速的关系",
+    "knowledge_points": [
+     "流体压强与流速的关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f70a2fb859744efebc6b77833d46e054",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "我国自主设计研制的C919大型客机已经完成全部试飞和前期准备，即将于2023年春季正式投入商业营运。​​​​​​​‌（1）飞机能够升空飞行，是因为机翼上方空气的流速比下方空气的流速（选填“大”或“小”），从而产生较大的升力。（2）C919采用北斗导航系统导航与实时数据共享，北斗导航系统发射和接收信号的载体是（选填“超声波”“红外线”“微波”或“激光”）。（3）某次试飞时，C919大飞机10∶45离开虹桥机场，12∶10到达首都机场，全程1178km，则C919大飞机本次飞行的平均速度约为km/h。（结果保留整数）",
+   "options": [],
+   "answer": {
+    "value": "大；微波；832",
+    "expected": "大；微波；832"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由于机翼上表面弯曲，下表面平直，所以机翼上方的流速大于机翼下方的流速，所以机翼上方的压强小于机翼下方的压强，这样就产生了作用在机翼上的向上的升力。"
+    },
+    {
+     "step": 2,
+     "text": "（2）北斗导航系统通过微波通信的中继站实现发射和接收信号，微波是电磁波的一种，可以在真空中传播。"
+    },
+    {
+     "step": 3,
+     "text": "（3）已知C919大飞机10∶45离开虹桥机场，12∶10到达首都机场，共计飞行时间为"
+    },
+    {
+     "step": 4,
+     "text": "$t=t{{}_{2}}-t{{}_{1}}=12∶10-10∶45={{8}}{{5}}{\\rm{m}}{\\rm{i}}{\\rm{n}}\\approx {{1}}{{.}}{{4}}{{1}}{{6}}{\\rm{h}}$"
+    },
+    {
+     "step": 5,
+     "text": "由 $v=\\frac {s}{t}$ 可得，C919大飞机本次飞行的平均速度约为"
+    },
+    {
+     "step": 6,
+     "text": "$v=\\frac {s}{t}\\approx \\frac {{{1}}{{1}}{{7}}{{8}}{\\rm{k}}{\\rm{m}}}{{{1}}{{.}}{{4}}{\\rm{h}}}\\approx {{8}}{{3}}{{2}}{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "流体压强与流速的关系",
+    "knowledge_points": [
+     "流体压强与流速的关系",
+     "速度公式及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cbfe4413430d4d1bace59b0d1f01eca4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "（1）在A地完成图甲所示的实验，则当地大气压等于m高的液柱A所产生的压强。​​​​​​​‌在B地完成图乙所示的实验，能否比较A、B两地的气压大小?如果能，请写出分析过程；如果不能，请写出原因：（液体A的密度比B大）；（2）如图丙，静止时U形管两侧液面相平。请在图丁中大致画出U形管两侧液面的高度。",
+   "options": [],
+   "answer": {
+    "value": "10.3；见解析；",
+    "expected": "10.3；见解析；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]液体上表面上是空气，压强为大气压强，玻璃管上方是真空，所以应该测量玻璃管内液柱A的高度到水槽中水平面的竖直高度，通过该高度计算压强，所以当地大气压等于10.3m高的液柱A所产生的压强。"
+    },
+    {
+     "step": 2,
+     "text": "[2]液柱A到水平面的高度大于液柱B到水平面的高度，又因为液体A的密度大于液体B的密度，根据 $p=ρgh$ 可知，液柱A的压强大于液柱B的压强，即A地的大气压大于B地的大气压。"
+    },
+    {
+     "step": 3,
+     "text": "（2）[3]由图可知，左管上方的气体流动速度大，根据流速与压强的关系可知，左管上方的气体压强小，右管上方的气体流动速度小，压强大，这样左、右管的上方存在压强差，这样液体会在压强差的作用下向左流动，边的液柱会较高，作图如下："
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "流体压强与流速的关系",
+    "knowledge_points": [
+     "流体压强与流速的关系",
+     "液体压强计算公式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

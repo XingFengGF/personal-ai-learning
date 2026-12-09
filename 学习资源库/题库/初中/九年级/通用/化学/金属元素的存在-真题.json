@@ -1,0 +1,53 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d04d4925cd714d9c964c621617b3dae9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "从某废旧电子产品中可以提炼贵重金属，其工艺流程如图所示。​​​​​​​‌请回答问题：已知：Cu+H_{2}O_{2}+H_{2}SO_{4}=CuSO_{4+}2H_{2}O；不考虑金、铂发生类似反应。（1）所得贵重金属为。（2）写出步骤①中发生反应的化学方程式(写一个)。（3）步骤②中的实验现象是：固体部分溶解，。",
+   "options": [],
+   "answer": {
+    "value": "（1）金、铂/Au、Pt（2）Fe+CuSO_{4}=Cu+FeSO_{4}/2Al+3CuSO_{4}=3Cu+Al_{2}(SO_{4})_{3}（3）溶液由无色变成蓝色",
+    "values": [
+     "（1）金、铂/Au、Pt（2）Fe+CuSO_{4}=Cu+FeSO_{4}/2Al+3CuSO_{4}=3Cu+Al_{2}(SO_{4})_{3}（3）溶液由无色变成蓝色"
+    ],
+    "expected": "（1）金、铂/Au、Pt（2）Fe+CuSO_{4}=Cu+FeSO_{4}/2Al+3CuSO_{4}=3Cu+Al_{2}(SO_{4})_{3}（3）溶液由无色变成蓝色",
+    "reference": "（1）金、铂/Au、Pt（2）Fe+CuSO_{4}=Cu+FeSO_{4}/2Al+3CuSO_{4}=3Cu+Al_{2}(SO_{4})_{3}（3）溶液由无色变成蓝色"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）金、铂在金属活动顺序中排在铜之后，不与硫酸铜反应，根据题中“已知”可知，金、铂不能与H_{2}O_{2}、H_{2}SO_{4}混合物反应，整个流程中，金、铂不与所给试剂发生反应，最终所得贵重金属为金（Au）、铂（Pt）；"
+    },
+    {
+     "step": 2,
+     "text": "（2）步骤①中发生的反应是硫酸铜与铁发生置换反应生成硫酸亚铁和铜、与铝发生置换反应生成硫酸铝和铜、反应的化学方程式分别为Fe+CuSO_{4}=FeSO_{4}+Cu、2Al+3CuSO_{4}=3Cu+Al_{2}(SO_{4})_{3}；"
+    },
+    {
+     "step": 3,
+     "text": "（3）根据是题分别可知，金属混合物中铜、金、铂，Cu+H_{2}O_{2}+H_{2}SO_{4}=CuSO_{4+}2H_{2}O；不考虑金、铂发生类似反应，步骤②中的实验现象是：固体部分溶解，溶液由无色变成蓝色。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "金属元素的存在",
+    "knowledge_points": [
+     "金属元素的存在",
+     "金属活动性顺序"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:e9828e1731d4496f8e5e151f2c94c1ca",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "先化简，再求值： $\\frac {m{^{2}}-9}{3m{^{2}}-6m}+\\left ({1-\\frac {1}{m-2}}\\right )$ ，其中 $m=\\sqrt {3}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {4m{^{2}}-9m-9}{3m(m-2)}$ ， $\\frac {15{\\rm{+}}7\\sqrt {3}}{3}$",
+    "values": [
+     "$\\frac {4m{^{2}}-9m-9}{3m(m-2)}$ ， $\\frac {15{\\rm{+}}7\\sqrt {3}}{3}$"
+    ],
+    "expected": "$\\frac {4m{^{2}}-9m-9}{3m(m-2)}$ ， $\\frac {15{\\rm{+}}7\\sqrt {3}}{3}$",
+    "reference": "$\\frac {4m{^{2}}-9m-9}{3m(m-2)}$ ， $\\frac {15{\\rm{+}}7\\sqrt {3}}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\frac {m{^{2}}-9}{3m{^{2}}-6m}+\\left ({1-\\frac {1}{m-2}}\\right )$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\frac {m{^{2}}-9}{3m(m-2)}+\\left ({\\frac {m-2}{m-2}-\\frac {1}{m-2}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {m{^{2}}-9}{3m(m-2)}+\\frac {m-3}{m-2}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\frac {m{^{2}}-9}{3m(m-2)}+\\frac {3m(m-3)}{3m(m-2)}$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\frac {4m{^{2}}-9m-9}{3m(m-2)}$"
+    },
+    {
+     "step": 6,
+     "text": "当 $m=\\sqrt {3}$ 时，原式 $=\\frac {4\\times 3-9\\sqrt {3}-9}{3\\sqrt {3}\\times (\\sqrt {3}-2)}=\\frac {3\\sqrt {3}-1}{2\\sqrt {3}-3}=\\frac {(3\\sqrt {3}-1)(2\\sqrt {3}+3)}{(2\\sqrt {3}-3)(2\\sqrt {3}+3)}=\\frac {15+7\\sqrt {3}}{3}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次根式的化简求值",
+    "knowledge_points": [
+     "二次根式的化简求值",
+     "分式的加减",
+     "分式化简求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3c3964523dab4fe9868c7482744bca63",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "先化简，再求值： $\\left ({a-1-\\frac {2a-2}{a+1}}\\right )\\div \\frac {a{^{2}}-2a+1}{a}$ ，其中 $a=\\sqrt {3}-1$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {a}{a+1}$ ； $\\frac {3-\\sqrt {3}}{3}$",
+    "values": [
+     "$\\frac {a}{a+1}$ ； $\\frac {3-\\sqrt {3}}{3}$"
+    ],
+    "expected": "$\\frac {a}{a+1}$ ； $\\frac {3-\\sqrt {3}}{3}$",
+    "reference": "$\\frac {a}{a+1}$ ； $\\frac {3-\\sqrt {3}}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\left ({a-1-\\frac {2a-2}{a+1}}\\right )\\div \\frac {a{^{2}}-2a+1}{a}$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\frac {(a-1)(a+1)-(2a-2)}{a+1}\\cdot \\frac {a}{(a-1){^{2}}}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {a{^{2}}-1-2a+2}{a+1}\\cdot \\frac {a}{(a-1){^{2}}}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\frac {(a-1){^{2}}}{a+1}\\cdot \\frac {a}{(a-1){^{2}}}$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\frac {a}{a+1}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "当 $a=\\sqrt {3}-1$ 时，原式 $=\\frac {\\sqrt {3}-1}{\\sqrt {3}-1+1}=\\frac {3-\\sqrt {3}}{3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次根式的化简求值",
+    "knowledge_points": [
+     "二次根式的化简求值",
+     "分式化简求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

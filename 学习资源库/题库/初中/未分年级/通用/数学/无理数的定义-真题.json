@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:4e6843c4e15e46249f597d5f2b9f315a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知四个命题：①$$-1$$是$$1$$的平方根．②负数没有立方根．③无限小数不一定是无理数．④$$\\sqrt{3a}$$一定没有意义．其中正确的命题的个数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "命题①，③是正确的，②，④不正确．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "无理数的定义",
+    "knowledge_points": [
+     "无理数的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:3f1fc556b197469c8bb8f49f765b297d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a$$，$$b$$和$$\\sqrt{a}+\\sqrt{b}$$都是有理数，则．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\sqrt{a}$$，$$\\sqrt{b}$$都是有理数"
+    },
+    {
+     "key": "B",
+     "text": "$$\\sqrt{a}$$，$$\\sqrt{b}$$都是无理数"
+    },
+    {
+     "key": "C",
+     "text": "$$\\sqrt{a}$$，$$\\sqrt{b}$$都是有理数或都是无理数"
+    },
+    {
+     "key": "D",
+     "text": "$$\\sqrt{a}$$，$$\\sqrt{b}$$中有理数和无理数各有一个"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$a$$，$$b$$都是有理数，  ∴$$a-b$$是有理数．  又$$\\sqrt{a}+\\sqrt{b}$$是有理数，  ∴$$\\sqrt{a}-\\sqrt{b}=\\frac{a-b}{\\sqrt{a}+\\sqrt{b}}$$是有理数．  于是$$\\sqrt{a}=\\frac{1}{2}\\left[ (\\sqrt{a}+\\sqrt{b})+(\\sqrt{a}-\\sqrt{6}) \\right]$$是有理数 ，$$\\sqrt{b}=\\frac{1}{2}\\left[ (\\sqrt{a}+\\sqrt{b})-(\\sqrt{a}-\\sqrt{b}) \\right]$$是有理数．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "无理数的定义",
+    "knowledge_points": [
+     "无理数的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d8b5ddeff9fb4989bcd78ede80cb34f0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "给某物体均匀加热，设该物体熔化时吸收的热量与加热时间成正比，得到其温度随时间变化的关系如图所示，下列说法中正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "该物体在BC时段不断吸热"
+    },
+    {
+     "key": "B",
+     "text": "该物体是晶体，它的熔点是 $60{}\\degree {\\rm{C}}$"
+    },
+    {
+     "key": "C",
+     "text": "该物体在固态时的比热容与液态时的比热容之比是 $2:1$"
+    },
+    {
+     "key": "D",
+     "text": "该物体在固态时的比热容与液态时的比热容之比是 $1:4$"
+    }
+   ],
+   "answer": {
+    "value": "ABD",
+    "values": [
+     "A",
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "AB．图中为某物质的熔化图像，熔化吸热。由图可知，物质在2~8min内即BC时段吸收热量但温度保持不变，因此该物质是晶体，它的熔点为60℃，故AB正确；"
+    },
+    {
+     "step": 2,
+     "text": "CD．由图可知，物质在AB时段为固态，在CD时段为液态，物质的质量保持不变，物质在固态与液态时加热时间之比为1∶2，则吸收的热量之比为1∶2，温度升高之比为2∶1，故该物体在固态时的比热容与液态时的比热容之比是 $\\frac {c{{}_{固}}}{c{{}_{液}}}=\\frac {\\frac {Q{{}_{固}}}{m{\\rm{Δ}}t{{}_{固}}}}{\\frac {Q{{}_{液}}}{m{\\rm{Δ}}t{{}_{液}}}}=\\frac {Q{{}_{固}}m{\\rm{Δ}}t{{}_{液}}}{Q{{}_{液}}m{\\rm{Δ}}t{{}_{固}}}=\\frac {Q{{}_{固}}{\\rm{Δ}}t{{}_{液}}}{Q{{}_{液}}{\\rm{Δ}}t{{}_{固}}}=\\frac {1\\times 1}{2\\times 2}=\\frac {1}{4}$ ，故C错误，D正确。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "晶体和非晶体的区别",
+    "knowledge_points": [
+     "晶体和非晶体的区别",
+     "熔点和凝固点",
+     "熔化的温度—时间图像",
+     "比热容的概念及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:82c0e6dc576f42dd87b7ca83db3853af",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "下列物质中，属于非晶体的是    （      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "食盐"
+    },
+    {
+     "key": "B",
+     "text": "海波"
+    },
+    {
+     "key": "C",
+     "text": "蜂蜡"
+    },
+    {
+     "key": "D",
+     "text": "水晶"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "常见晶体物质有：海波、冰、石英、水晶、食盐、明矾、奈、各种金属，常见非晶体物质：松香、石蜡、玻璃、沥青、蜂蜡，所以，题中所列物质中只有蜂蜡是非晶体，故选C．"
+    },
+    {
+     "step": 2,
+     "text": "【点睛】本题考查的是对常见晶体和非晶体的了解情况，是易错题目，难度不大．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "晶体和非晶体的区别",
+    "knowledge_points": [
+     "晶体和非晶体的区别"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9ba00203358b4c4988597ccd57d471c8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "在探究固体熔化规律的实验中，某时刻用摄氏温度计测得的温度如甲图所示，则读数为℃；乙图为A、B两种物质熔化时温度随时间变化的图像，可判断（选填“A”或“B”）物质为非晶体。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "56；B",
+    "expected": "56；B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图甲所示，温度计的分度值为1℃，读数为56℃。"
+    },
+    {
+     "step": 2,
+     "text": "如图乙所示，A物质有固定的熔点，是晶体，B物质没有固定的熔点，是非晶体。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "晶体和非晶体的区别",
+    "knowledge_points": [
+     "晶体和非晶体的区别",
+     "温度计的使用与读数",
+     "熔化的温度—时间图像"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

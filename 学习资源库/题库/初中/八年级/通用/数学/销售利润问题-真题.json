@@ -1,0 +1,76 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0916e8a870aa4b0585a24d9804f03db4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某服装店用 $4400$ 元购进 $A$ ， $B$ 两种新式服装，按标价售出后可获得毛利润 $2800$ 元（毛利润 $=$ 售价 $-$ 进价），这两种服装的进价，标价如表所示．类型/价格A型B型进价（元/件）60100标价（元/件）$100$160（1）请利用二元一次方程组求这两种服装各购进的件数；​​​​​​​‌（2）如果 $A$ 种服装按标价的 $9$ 折出售， $B$ 种服装按标价的 $8$ 折出售，那么这批服装全部售完后，服装店比按标价出售少收入多少元？",
+   "options": [],
+   "answer": {
+    "value": "（1）购进A型服装 $40$ 件，购进B型服装 $20$ 件（2）服装店比按标价出售少收入 $1040$ 元",
+    "values": [
+     "（1）购进A型服装 $40$ 件，购进B型服装 $20$ 件（2）服装店比按标价出售少收入 $1040$ 元"
+    ],
+    "expected": "（1）购进A型服装 $40$ 件，购进B型服装 $20$ 件（2）服装店比按标价出售少收入 $1040$ 元",
+    "reference": "（1）购进A型服装 $40$ 件，购进B型服装 $20$ 件（2）服装店比按标价出售少收入 $1040$ 元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）设购进A种服装x件，购进B种服装y件，"
+    },
+    {
+     "step": 2,
+     "text": "根据题意得： $\\begin{cases}60x+100y=4400\\\\\\left ({100-60}\\right )x+\\left ({160-100}\\right )y=2800\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $\\begin{cases}x=40\\\\y=20\\end{cases}$"
+    },
+    {
+     "step": 4,
+     "text": "答：购进A型服装40件，购进B型服装20件；"
+    },
+    {
+     "step": 5,
+     "text": "（2） $100\\times (1-0.9)\\times 40+160\\times (1-0.8)\\times 20$"
+    },
+    {
+     "step": 6,
+     "text": "$=100\\times 0.1\\times 40+160\\times 0.2\\times 20$"
+    },
+    {
+     "step": 7,
+     "text": "$=400+640$"
+    },
+    {
+     "step": 8,
+     "text": "$=1040$ （元）．"
+    },
+    {
+     "step": 9,
+     "text": "答：服装店比按标价出售少收入 $1040$ 元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "销售利润问题",
+    "knowledge_points": [
+     "销售利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b735f5952fe04741b5e4016107dfdd90",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，AB，CD为两条射线，AB∥CD，连接AC．（1）尺规作图：在CD上找一点E，使得AE平分∠BAC，交CD于点E．(不写作法，保留作图痕迹)．（2）在题（1）所作的图形中，若∠C＝120°，求∠CEA的度数．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）图见解析；（2）30°．",
+    "values": [
+     "（1）图见解析；（2）30°．"
+    ],
+    "expected": "（1）图见解析；（2）30°．",
+    "reference": "（1）图见解析；（2）30°．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图，射线AE即为所求．"
+    },
+    {
+     "step": 3,
+     "text": "（2）∵AB∥CD，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠C+∠CAB＝180°，"
+    },
+    {
+     "step": 5,
+     "text": "∵∠C＝120°，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠CAB＝60°，"
+    },
+    {
+     "step": 7,
+     "text": "∵AE平分∠CAB，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠BAE＝ $\\frac {1}{2}$ ∠CAB＝30°，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠AEC＝∠BAE＝30°．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行同旁内角互补",
+    "knowledge_points": [
+     "两直线平行同旁内角互补",
+     "角平分线",
+     "角平分线的性质",
+     "尺规作图——作角平分线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0bc4b4acb4234a72bc9f5c698728c44a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，直线 $l\\parallel m$ ，等边三角形 $ABC$ 的两个顶点 $B$ ， $C$ 分别落在直线 $l,\\,m$ 上，若 $\\angle ABE=23{}\\degree $ ，则 $\\angle ACD$ 的度数是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$33{}\\degree $"
+    },
+    {
+     "key": "B",
+     "text": "$37{}\\degree $"
+    },
+    {
+     "key": "C",
+     "text": "$27{}\\degree $"
+    },
+    {
+     "key": "D",
+     "text": "$23{}\\degree $"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $l{\\rm{/\\mskip-4mu/}}m$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle EBC+\\angle DCB=180{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "即 $\\angle EBA+\\angle ABC+\\angle ACB+\\angle ACD\\mathrm{=}180{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\vartriangle ABC$ 是等边三角形，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ABC=\\angle ACB=60{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "又∵ $\\angle ABE=23{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $23{}\\degree +60{}\\degree +60{}\\degree +\\angle ACD\\mathrm{=}180{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle ACD=37{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "故此题答案为B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行同旁内角互补",
+    "knowledge_points": [
+     "两直线平行同旁内角互补",
+     "等边三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:46543ba158d14b98b157dc5aba42885c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle CAB=\\angle ACB,\\angle CAB$ 的角平分线交 $BC$ 于点H，与 $∠ABC$ 的外角平分线 $BD$ 相交于点D，连接 $CD$ 并延长交直线 $AB$ 于E，点F、G分别是射线 $BA$ 、 $CA$ 上的点，连接 $FG$ ， $\\angle 1+\\angle 2=180{^{\\circ }}$ ．（1）求证： $BC{\\rm{/\\mskip-4mu/}}FG$ ；​​​​​​​‌（2）若 $\\angle 2=148{}\\degree $ ，求 $∠DHB$ 的度数．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解；（2） $132{}\\degree $ ．",
+    "values": [
+     "（1）见详解；（2） $132{}\\degree $ ．"
+    ],
+    "expected": "（1）见详解；（2） $132{}\\degree $ ．",
+    "reference": "（1）见详解；（2） $132{}\\degree $ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明： $\\because BD$ 平分 $\\angle CBE$ ,"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle CBE=2\\angle 1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\angle CAB=\\angle ACB$ ， $\\angle CBE=\\angle CAB+\\angle ACB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle CBE=2\\angle ACB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle 1=\\angle ACB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because \\angle 1+\\angle 2=180{^{\\circ }}$ ， $\\angle 2+\\angle FGA=180{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle 1=\\angle FGA$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle ACB=\\angle FGA$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore BC{\\rm{/\\mskip-4mu/}}FG$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）解： $\\because \\angle 1+\\angle 2=180{^{\\circ }}$ ， $\\angle 2=148{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle 1=32{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "由（1）可知， $\\angle 1=\\angle ACB$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle CAB=\\angle ACB=\\angle 1=32{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because AH$ 平分 $∠CAB$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle BAH=\\frac {1}{2}\\angle CAB=16{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because BD$ 平分 $\\angle CBE$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\angle CBE=2\\angle 1=64{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle ABC=180{}\\degree -\\angle CBE=116{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\angle DHB=\\angle BAH+\\angle ABC=132{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形的外角性质",
+    "knowledge_points": [
+     "三角形的外角性质",
+     "角平分线",
+     "内错角相等两直线平行"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9efb3f2b7fca4ee9b044ca9c1071935f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $\\vartriangle ABC$ 为等腰直角三角形， $AD\\bot BD,CE\\bot BD$ 于点 $E,AC$ 与 $BD$ 交于点 $F$ ，若 $\\angle BAD=70{}\\degree $ ，则 $\\angle AFB=$${}\\degree $ ；​​​​​​​‌若 $BE=2,CE=7$ ，则 $DE=$．",
+   "options": [],
+   "answer": {
+    "value": "115   ,  5",
+    "expected": "115   ,  5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\vartriangle ABC$ 为等腰直角三角形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ABC=90{}\\degree ,AB=BC,\\angle ACB=45{}\\degree$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AD\\bot BD,CE\\bot BD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ADB=\\angle CEB=90{}\\degree$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ABD=\\angle BCE=90{}\\degree -\\angle CBE$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\vartriangle ABD≌\\vartriangle BCE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle BAD=\\angle CBE=70{}\\degree$ ， $BD=CE=7$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle AFB=\\angle DBC+\\angle BCD=115{}\\degree$ ， $DE=BD-BE=5$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形的外角性质",
+    "knowledge_points": [
+     "三角形的外角性质",
+     "等腰三角形的性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0b04bcfe43d4413e85e795dec256ee89",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在 $\\vartriangle ABC$ 中，外角 $\\angle ACD=100{}\\degree $ ， $\\angle B=40{}\\degree $ ，则 $∠A$ 的度数为 （      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$40{}\\degree $"
+    },
+    {
+     "key": "B",
+     "text": "$50{}\\degree $"
+    },
+    {
+     "key": "C",
+     "text": "$60{}\\degree $"
+    },
+    {
+     "key": "D",
+     "text": "$100{}\\degree $"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\angle ACD=100{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle A=\\angle ACD-\\angle B=100{}\\degree -40{}\\degree =60{}\\degree $ ．"
+    },
+    {
+     "step": 3,
+     "text": "故此题答案为C．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形的外角性质",
+    "knowledge_points": [
+     "三角形的外角性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2faadd1085fd45d58baa70da95c16ca1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，直线 $m{\\rm{/\\mskip-4mu/}}n$ ， $\\vartriangle ABC$ 是等边三角形，顶点 ${\\rm \\mathit{B}}$ 在直线 ${\\rm \\mathit{n}}$ 上，直线 ${\\rm \\mathit{m}}$ 交 $AB$ 于点 ${\\rm \\mathit{E}}$ ，交 $AC$ 于点 ${\\rm \\mathit{F}}$ ，若 $\\angle 1=140{}^\\circ $ ，则 $\\angle 2$ 的度数是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$110{}^\\circ $"
+    },
+    {
+     "key": "B",
+     "text": "$105{}^\\circ $"
+    },
+    {
+     "key": "C",
+     "text": "$100{}^\\circ $"
+    },
+    {
+     "key": "D",
+     "text": "$95{}^\\circ $"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如下图所示："
+    },
+    {
+     "step": 2,
+     "text": "$\\because \\vartriangle ABC$ 为等边三角形，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle A=60{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because \\angle 1$ 是 $\\mathrm{△}AEF$ 的一个外角， $\\angle 1=140{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle 1=\\angle A+\\angle AEF$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle AEF=\\angle 1-\\angle A=140{}^\\circ -\\angle A=140{}^\\circ -60{}^\\circ =80{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle DEB=\\angle AEF=80{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because $ 直线 $m{\\rm{/\\mskip-4mu/}}n$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle DEB+\\angle 2=180{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle 2=180{}^\\circ -\\angle DEB=180{}^\\circ -80{}^\\circ =100{}^\\circ $ ．"
+    },
+    {
+     "step": 11,
+     "text": "故此题答案为C"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形的外角性质",
+    "knowledge_points": [
+     "三角形的外角性质",
+     "两直线平行同旁内角互补",
+     "等边三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:492e961c5eaa460d8d7cfbc013bb741d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle ACB=90{}^\\circ$ ，将 $\\vartriangle ABC$ 绕点 $C$ 顺时针旋转得到 $\\vartriangle DEC$ ，旋转角为 $α$ ，CD，DE分别交AB于点F，G，连接BD．(1)求证： $\\angle AGD=α$ ；​​​​​​​‌(2)若 $BC=2，a=30{}^\\circ$ ， $BD{\\rm{/\\mskip-4mu/}}AC$ ，求AB的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)详见解析；(2) $AB=2\\sqrt {5}$",
+    "values": [
+     "(1)详见解析；(2) $AB=2\\sqrt {5}$"
+    ],
+    "expected": "(1)详见解析；(2) $AB=2\\sqrt {5}$",
+    "reference": "(1)详见解析；(2) $AB=2\\sqrt {5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：由旋转得, $\\angle CDE=\\angle CAB{\\rm{，}}\\angle ACD=α$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because \\angle AFD=\\angle CDE+\\angle AGD=\\angle CAB+\\angle ACD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle AGD=α$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解： $\\because BD{\\rm{/\\mskip-4mu/}}AC{\\rm{，}}\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle CDB{\\rm{=}}\\angle ACD=α=30{}^\\circ {\\rm{，}}\\angle CBD+\\angle ACB=180{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle CBD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore CD=2BC=4$ ，"
+    },
+    {
+     "step": 8,
+     "text": "由旋转得  $AC=CD=4$ ，"
+    },
+    {
+     "step": 9,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $AB=\\sqrt {AC{^{2}}+BC{^{2}}}=\\sqrt {4{^{2}}+2{^{2}}}=2\\sqrt {5}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形的外角性质",
+    "knowledge_points": [
+     "三角形的外角性质",
+     "勾股定理",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a3ebdb7098cc452681c101535dcb7bc9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "随机抽取某校七年级部分同学的跳高测试成绩，得到如下频数分布直方图（每组含前一个边界值，不含后一个边界值）．(1)该组数据中，中位数所在组的频数是多少？请写出该组的边界值．(2)若该校七年级总共有360名学生，那么跳高成绩在1.​​​​​​​‌29m（含1.29m）以上的大约有多少人？",
+   "options": [],
+   "answer": {
+    "value": "(1)20；边界值为：这一组的边界值是 $1.29\\sim 1.39$ ；(2)跳高成绩在1.29m（含1.29m）以上的大约有220人．",
+    "values": [
+     "(1)20；边界值为：这一组的边界值是 $1.29\\sim 1.39$ ；(2)跳高成绩在1.29m（含1.29m）以上的大约有220人．"
+    ],
+    "expected": "(1)20；边界值为：这一组的边界值是 $1.29\\sim 1.39$ ；(2)跳高成绩在1.29m（含1.29m）以上的大约有220人．",
+    "reference": "(1)20；边界值为：这一组的边界值是 $1.29\\sim 1.39$ ；(2)跳高成绩在1.29m（含1.29m）以上的大约有220人．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：参加测试的总人数为 $8+13+20+13=54$ （人 $)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "把这54人的成绩从小到大排列，排在中间的两个数落在 $1.34{\\rm{m}}$ 这一组，"
+    },
+    {
+     "step": 3,
+     "text": "故中位数所在组的频数是20；"
+    },
+    {
+     "step": 4,
+     "text": "组距为 $1.24-1.14=0.10({\\rm{m}})$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore 1.34{\\rm{m}}$ 这一组的边界值是 $1.29\\sim 1.39$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $360\\times \\frac {20+13}{54}=220$ （人），"
+    },
+    {
+     "step": 7,
+     "text": "答：跳高成绩在1.29m（含1.29m）以上的大约有220人．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "频数分布直方图",
+    "knowledge_points": [
+     "频数分布直方图"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:41c4f154d9a94955b84d4fb0bfa22232",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "为了了解2018年北京市乘坐地铁的每个人的月均花费情况，相关部门随机调查了1000人乘坐地铁的月均花费(单位：元)，绘制了如下频数分布直方图.​​​​​​​‌根据图中信息，下面3个推断中，合理的是.①小明乘坐地铁的月均花费是75元，那么在所调查的1000人中至少有一半的人月均花费超过小明；②估计平均每人乘坐地铁的月均花费的范围是60～120元；③如果规定消费达到一定数额可以享受折扣优惠，并且享受折扣优惠的人数控制在20%左右，那么乘坐地铁的月均花费达到120元的人可享受折扣.",
+   "options": [
+    {
+     "key": "A",
+     "text": "①②"
+    },
+    {
+     "key": "B",
+     "text": "①③"
+    },
+    {
+     "key": "C",
+     "text": "②③"
+    },
+    {
+     "key": "D",
+     "text": "①②③"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：①月均花费超过80元的有200+100+80+50+25+25+15+5=500人，小明乘坐地铁的月均花费是75元，∴所调查的1000人中至少有一半以上的人月均花费超过小明；故①正确；"
+    },
+    {
+     "step": 2,
+     "text": "②根据图中信息，可得大多数人乘坐地铁的月均花费在60-120之间，估计平均每人乘坐地铁的月均花费的范围是60-120；故②正确；"
+    },
+    {
+     "step": 3,
+     "text": "③∵1000×20%=200，而80+50+25+25+15+5=00，∴乘坐地铁的月均花费达到120元的人可享受折扣,③正确；故选D．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "频数分布直方图",
+    "knowledge_points": [
+     "频数分布直方图"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

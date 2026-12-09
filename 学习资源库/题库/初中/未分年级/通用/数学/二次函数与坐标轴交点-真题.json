@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:555006cff23348068a7890698715dc3a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知二次函数$$y=a{{x}^{2}}+bx+c$$（$$c\\ne 0$$）的图象与$$x$$轴有唯一交点，则二次函数$$y={{a}^{3}}{{x}^{2}}+{{b}^{3}}x+{{c}^{3}}$$的图象与$$x$$轴的交点个数为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "不确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为二次函数$$y=a{{x}^{2}}+bx+c$$的图象与$$x$$轴有唯一交点，  所以$${{\\Delta }_{1}}={{b}^{1}}-4ac=0$$，  所以$${{b}^{2}}=4ac\\ne 0$$．  故二次函数$$y={{a}^{3}}{{x}^{2}}+{{b}^{3}}x+{{c}^{3}}$$的判别式$${{\\Delta }_{2}}={{({{b}^{3}})}^{2}}-4{{a}^{3}}{{c}^{3}}={{b}^{6}}-\\frac{1}{16}{{(4ac)}^{3}}={{b}^{6}}-\\frac{1}{16}{{({{b}^{2}})}^{3}}=\\frac{15}{16}{{b}^{6}}\\textgreater0$$，  所以，二次函数$$y={{a}^{3}}{{x}^{2}}+{{b}^{3}}x+{{c}^{3}}$$的图象与$$x$$轴有两个交点．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次函数与坐标轴交点",
+    "knowledge_points": [
+     "二次函数与坐标轴交点"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

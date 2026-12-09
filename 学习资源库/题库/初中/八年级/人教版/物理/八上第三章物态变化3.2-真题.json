@@ -1,0 +1,209 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:test:80",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小明希望通过降温将酒精和水的混合物分离。他知道水的凝固点是0℃，而酒精的凝固点是-117℃。所以他把混合液放进了温度为-5℃的冰箱中，经过较长时间，发现水没有凝固，酒精也未分离出来。为什么水在低于0℃的环境中仍未凝固？请对此现象提出一个合理的猜测：__。",
+   "options": [],
+   "answer": {
+    "value": "水的凝固点由于酒精的加入而降低",
+    "expected": "水的凝固点由于酒精的加入而降低",
+    "values": [
+     "水的凝固点由于酒精的加入而降低"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将酒精和水的混合物放在温度为-5℃的冰箱冷冻室中，如果水的凝固点没有改变，那么在这个温度下水应该已经结冰。然而，实际情况是水并没有凝固，这说明酒精的加入降低了水的凝固点。因此，混合液中的水在-5℃的条件下未凝固是因为水的凝固点因酒精的存在而下降。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第三章 物态变化 3.2",
+    "unit": "物质",
+    "knowledge_points": [
+     "熔化和凝固的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1183",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "根据下列表格中的数据，小明得出以下四个结论，其中正确的是（    ）\n物质\n密度ρ/（kg·m-3）（常温常压下）\n冰\n0.9×10^3\n铝\n2.7×10^3\n铁\n7.9×10^3\n铜\n8.9×10^3\n物质\n熔点t/℃（标准大气压下）\n冰\n0\n铝\n660\n铁\n1535\n铜\n1083\n物质\n比热容c/[J·（kg·℃）]\n冰\n4.2×10^3\n铝\n0.88×10^3\n铁\n0.46×10^3\n铜\n0.39×10^3",
+   "options": [
+    {
+     "key": "A",
+     "text": "质量相等的铝块和铁块，如果它们的体积相等，铁块一定是空心的"
+    },
+    {
+     "key": "B",
+     "text": "把-10℃的冰块投入盛有5℃水的密闭隔热容器中一段时间后，水的质量会减少"
+    },
+    {
+     "key": "C",
+     "text": "用铜制成的容器不可以用来熔化铁块"
+    },
+    {
+     "key": "D",
+     "text": "体积相等的铝球和铜球，如果它们的质量相等，铝球一定是空心的"
+    }
+   ],
+   "answer": {
+    "value": "ACD",
+    "values": [
+     "A",
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查热学知识及物理性质的应用。A选项，由于铁的密度为7.9×10^3 kg/m^3 而铝的密度为2.7×10^3 kg/m^3，若体积相同且重量相同，则铁块必须是空心的才能使得它的密度降低，以便与铝块质量相等，正确。B选项，把-10℃的冰块投入5℃的水中，热量会从水传递到冰，导致水的温度下降，进而可能部分结冰，使得冰的总质量增加，错误。C选项，根据表格数据可以看出铜的熔点是1083℃，铁的熔点是1535℃，因此铁的熔点高于铜的熔点，使用铜容器无法熔化铁块，正确。D选项，由于铜的密度为8.9×10^3 kg/m^3 而铝的密度为2.7×10^3 kg/m^3，若体积相同且重量相同，则铝球必须是空心的才能使得它的密度增加，以便与铜球质量相等，正确。综上所述，选项B错误，其他选项正确。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第三章 物态变化 3.2",
+    "unit": "物质",
+    "knowledge_points": [
+     "密度公式的应用",
+     "晶体熔化与凝固的特点",
+     "熔化和凝固的应用",
+     "用比热容解释自然现象及生活中的问题"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1651",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小雨将一瓶装满饮料的玻璃瓶紧盖后放进冰箱冷冻室，妈妈认为这样是不合适的。请用所学的物理知识解释这种做法可能导致的后果和原因。",
+   "options": [],
+   "answer": {
+    "value": "饮料放进冰箱冷冻室会冻结，导致体积膨胀，可能导致玻璃瓶破裂。",
+    "values": [
+     "饮料放进冰箱冷冻室会冻结，导致体积膨胀，可能导致玻璃瓶破裂。"
+    ],
+    "expected": "饮料放进冰箱冷冻室会冻结，导致体积膨胀，可能导致玻璃瓶破裂。",
+    "reference": "饮料放进冰箱冷冻室会冻结，导致体积膨胀，可能导致玻璃瓶破裂。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "水在冷冻过程中变成冰，体积会增大，而质量保持不变。由于冰的体积大于水的体积，瓶中的液体在冻结后会膨胀，这种体积变化会增加瓶内压力。当玻璃瓶无法承受这个压力时，就会破裂。因此，小雨妈妈的担心是有道理的，这样做会带来安全隐患并损坏瓶子。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第三章 物态变化 3.2",
+    "unit": "物质",
+    "knowledge_points": [
+     "温度对密度大小的影响",
+     "密度与社会生活",
+     "熔化和凝固的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1847",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "根据表1、表2提供的信息，下列说法中正确的是\n表1：几种物质的熔点/℃\n（在标准大气压下）\n固态酒精\n-117\n固态水银\n-39\n锡\n232\n金\n1064\n\n表2：几种物质的密度/（kg·m-3）\n（常温常压下）\n酒精\n0.8×103\n铝\n2.7×103\n煤油\n0.8×103\n铁\n7.9×103\n冰\n0.9×103\n铜\n8.9×103\n水\n1.0×103\n水银\n13.6×103",
+   "options": [
+    {
+     "key": "A",
+     "text": "无法在锡制容器中熔化金"
+    },
+    {
+     "key": "B",
+     "text": "质量为90g的水结冰后，体积增大了约1/9"
+    },
+    {
+     "key": "C",
+     "text": "质量和体积相同的铁球和铝球，铁球一定是实心的"
+    },
+    {
+     "key": "D",
+     "text": "在-50℃的极寒环境下，可以使用酒精温度计"
+    }
+   ],
+   "answer": {
+    "value": "ABD",
+    "values": [
+     "A",
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题目通过比较物质的熔点和密度，来判断给定情境下的物理现象是否正确。\n选项A分析：锡的熔点为232°C，而金的熔点为1064°C。在锡熔化的温度下，金仍然是固体，因此不能在锡制的容器中熔化金。\n选项B分析：水的密度为1.0×10^3 kg/m^3，冰的密度为0.9×10^3 kg/m^3。90g水的体积为90cm^3（密度1.0×10^3 kg/m^3），结冰后体积变为100cm^3（密度0.9×10^3 kg/m^3），体积增加了10cm^3，相当于原来的1/9。\n选项C分析：铝的密度比铁小，在相同质量和体积下，铁球必须是实心的判断是错误的，因为题目说铁球和铝球一样大，铝球不是空心的。\n选项D分析：酒精的凝固点是-117°C，在-50°C时，酒精仍然是液态，所以可以使用酒精温度计。综上，正确的选项是A、B和D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第三章 物态变化 3.2",
+    "unit": "物质",
+    "knowledge_points": [
+     "密度公式的应用",
+     "熔化和凝固的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

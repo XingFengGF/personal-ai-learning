@@ -1,0 +1,726 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:589389a238884775911f114270e4b219",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，线段 ${\\rm \\mathit{AB}}$ 上有一点 ${\\rm \\mathit{C}}$ ，已知 $A(a,0),B(1,b),C(0,3)$ ， $a$ ， $b$ 满足 $\\left |{a+3}\\right |+{\\left({b-4}\\right)^{2}}=0$ ．(1)如图1，若点 $P\\left ({0,m}\\right )$ 在线段 $OC$ 上，且三角形 $ABP$ 的面积为 $3$ ，求点 $P$ 的坐标；​​​​​​​‌(2)如图2，将（1）中线段 $AB$ 水平向左平移一个单位，得到线段 $A{{}_{1}}B{{}_{1}}$ ，点 $C$ 随 $AB$ 也向左移动了一个单位，对应点为 $C{{}_{1}}$ ，点 $P\\left ({0,m}\\right )$ 在 $y$ 轴上运动，请用含 $m$ 的代数式表示三角形 $A{{}_{1}}C{{}_{1}}P$ 的面积 $\\left ({m\\ne 4}\\right )$ ，并求出当三角形 $A{{}_{1}}C{{}_{1}}P$ 面积等于 $6$ 时， $m$ 的值；(3)如图3，在（1）的条件下，过点 $B$ 的直线 $BD$ 交 $x$ 轴于 $D\\left ({4,0}\\right )$ ，过点 ${\\rm \\mathit{A}}$ 作 $BD$ 的平行线 $l$ ，点 $Q$ 是直线 $l$ 上的动点，且三角形 $ABQ$ 的面积等于 $ABD$ 面积的 $\\frac {1}{3}$ ，直接写出点 $Q$ 的纵坐标的所有可能的取值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({0,\\frac {3}{2}}\\right )$ ；(2)当 $P$ 位于 $B{{}_{1}}$ 下方时， $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=6-\\frac {3}{2}m$ ，当 $P$ 位于 $B{{}_{1}}$ 上方时， $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=\\frac {3}{2}m-6$ ；$m=8$ 或 $m=0$ ；(3) $\\frac {4}{3}$ 或 $-\\frac {4}{3}$ .",
+    "values": [
+     "(1) $\\left ({0,\\frac {3}{2}}\\right )$ ；(2)当 $P$ 位于 $B{{}_{1}}$ 下方时， $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=6-\\frac {3}{2}m$ ，当 $P$ 位于 $B{{}_{1}}$ 上方时， $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=\\frac {3}{2}m-6$ ；$m=8$ 或 $m=0$ ；(3) $\\frac {4}{3}$ 或 $-\\frac {4}{3}$ ."
+    ],
+    "expected": "(1) $\\left ({0,\\frac {3}{2}}\\right )$ ；(2)当 $P$ 位于 $B{{}_{1}}$ 下方时， $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=6-\\frac {3}{2}m$ ，当 $P$ 位于 $B{{}_{1}}$ 上方时， $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=\\frac {3}{2}m-6$ ；$m=8$ 或 $m=0$ ；(3) $\\frac {4}{3}$ 或 $-\\frac {4}{3}$ .",
+    "reference": "(1) $\\left ({0,\\frac {3}{2}}\\right )$ ；(2)当 $P$ 位于 $B{{}_{1}}$ 下方时， $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=6-\\frac {3}{2}m$ ，当 $P$ 位于 $B{{}_{1}}$ 上方时， $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=\\frac {3}{2}m-6$ ；$m=8$ 或 $m=0$ ；(3) $\\frac {4}{3}$ 或 $-\\frac {4}{3}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由 $B$ 向 $x$ 轴作垂线，垂足为 $D$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $  $\\left |{a+3}\\right |+{\\left({b-4}\\right)^{2}}=0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore a+3=0$ ， $b-4=0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore a=-3$ ， $b=4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "即 $A\\left ({-3,0}\\right )$ ， $B\\left ({1,4}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$S{{}_{\\vartriangle ABP}}=S{{}_{\\vartriangle ABD}}-S{{}_{\\vartriangle AOP}}-S{{}_{▱OPBD}}$"
+    },
+    {
+     "step": 8,
+     "text": "$=\\frac {1}{2}\\times 4\\times 4-\\frac {1}{2}\\times 3\\times m-\\frac {1}{2}\\left ({m+4}\\right )\\times 1$"
+    },
+    {
+     "step": 9,
+     "text": "$=6-2m$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$S{{}_{\\vartriangle ABP}}=6-2m=3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "即 $m=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "故点 $P$ 的坐标为 $\\left ({0,\\frac {3}{2}}\\right )$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（2）根据题意可知，当 $P$ 位于 $B{{}_{1}}$ 下方时，"
+    },
+    {
+     "step": 14,
+     "text": "$A{{}_{1}}\\left ({-4,0}\\right )$ ， $B{{}_{1}}\\left ({0,4}\\right )$ ， $C{{}_{1}}\\left ({-1,3}\\right )$ ， $P\\left ({0,m}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "则 $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=S{{}_{\\vartriangle A{{}_{1}}B{{}_{1}}O}}-S{{}_{\\vartriangle B{{}_{1}}C{{}_{1}}P}}-S{{}_{\\vartriangle A{{}_{1}}OP}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=\\frac {1}{2}\\times 4\\times 4-\\frac {1}{2}\\left ({4-m}\\right )\\times 1-\\frac {1}{2}\\times 4\\times m$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=6-\\frac {3}{2}m$ ，"
+    },
+    {
+     "step": 18,
+     "text": "当三角形 $A{{}_{1}}C{{}_{1}}P$ 面积等于 $6$ 时，"
+    },
+    {
+     "step": 19,
+     "text": "即 $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=6-\\frac {3}{2}m=6$ ，"
+    },
+    {
+     "step": 20,
+     "text": "即 $m=0$ ，"
+    },
+    {
+     "step": 21,
+     "text": "当 $P$ 位于 $B{{}_{1}}$ 上方时，"
+    },
+    {
+     "step": 23,
+     "text": "$S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=S{{}_{\\vartriangle A{{}_{1}}PO}}-S{{}_{\\vartriangle A{{}_{1}}OB{{}_{1}}}}-S{{}_{\\vartriangle PB{{}_{1}}C{{}_{1}}}}$"
+    },
+    {
+     "step": 24,
+     "text": "$=\\frac {1}{2}\\times 4\\times m-\\frac {1}{2}\\times 4\\times 4-\\frac {1}{2}\\times \\left ({m-4}\\right )$"
+    },
+    {
+     "step": 25,
+     "text": "$=\\frac {3}{2}m-6$ ，"
+    },
+    {
+     "step": 26,
+     "text": "即 $S{{}_{\\vartriangle A{{}_{1}}C{{}_{1}}P}}=\\frac {3}{2}m-6$ ，"
+    },
+    {
+     "step": 27,
+     "text": "当三角形 $A{{}_{1}}C{{}_{1}}P$ 面积等于 $6$ 时，"
+    },
+    {
+     "step": 28,
+     "text": "即 $\\frac {3}{2}m-6=6$ ，"
+    },
+    {
+     "step": 29,
+     "text": "解得 $m=8$ ，"
+    },
+    {
+     "step": 30,
+     "text": "即 $m=8$ 或 $m=0$ ；"
+    },
+    {
+     "step": 31,
+     "text": "（3）根据题意，连接 $DQ$ ，作 $DI\\bot AD$ ，垂足为 $I$ ，"
+    },
+    {
+     "step": 33,
+     "text": "可得 $A\\left ({-3,0}\\right )$ ， $B\\left ({1,4}\\right )$ ， $D\\left ({4,0}\\right )$"
+    },
+    {
+     "step": 34,
+     "text": "即 $S{{}_{△ABD}}=\\frac {1}{2}\\times 7\\times 4=14$ ，"
+    },
+    {
+     "step": 35,
+     "text": "因为三角形 $ABQ$ 的面积等于 $ABD$ 面积的 $\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore S{{}_{\\vartriangle ABQ}}=\\frac {14}{3}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "设 $Q$ 点坐标为 $\\left ({m,n}\\right )$ ， $IQ=h$ ，"
+    },
+    {
+     "step": 38,
+     "text": "因为 $\\mathrm{△}ABD$ 和 $\\mathrm{△}ADQ$ 同底同高，"
+    },
+    {
+     "step": 39,
+     "text": "即 $S{{}_{\\vartriangle ABQ}}=S{{}_{\\vartriangle ADQ}}=\\frac {1}{2}AD\\times h$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\because $  $AD=7$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore $  $h=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "当点 $Q$ 在第三象限时，"
+    },
+    {
+     "step": 43,
+     "text": "$n=-h=-\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "当点 $Q$ 在第二象限时，"
+    },
+    {
+     "step": 45,
+     "text": "$n=h=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "即点 $Q$ 的纵坐标为 $\\frac {4}{3}$ 或 $-\\frac {4}{3}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形变化——平移",
+    "knowledge_points": [
+     "坐标与图形变化——平移",
+     "绝对值非负性的应用",
+     "坐标与图形性质",
+     "解一元一次方程"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4dc0c488d6c745faab911e14dd61c1be",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，在平面直角坐标系 $xOy$ 中，点A的坐标为 $\\left ({a,0}\\right )$ ，点B的坐标为 $\\left ({0,b}\\right )$ ，点C的坐标为 $\\left ({2,3}\\right )$ ，连接 $AB$ ．若a，b满足 $\\sqrt {a-4}+\\left |{b+2}\\right |=0$ ．平移线段 $AB$ ，使点A与点C重合，点B对应点为点D．（1）填空： $a=$， $b=$，点D的坐标为；​​​​​​​‌（2）如图2，延长线段 $AB$ 至点 $E\\left ({m,n}\\right )$ ．连接 $OE$ ，请利用 $\\mathrm{△}BOE$ ， $\\vartriangle AOB$ ， $△AOE$ 的面积关系，求出m，n满足的关系式；（3）过点D作射线 $DF{\\rm{/\\mskip-4mu/}}x$ 轴，交y轴于点F，动点P从点D出发沿射线以每秒2个单位的速度向右运动，连接 $OP，BP，BP$ 交x轴于点Q，设运动时间为t秒， $△POQ$ 的面积为S，若 $S\\geqslant \\frac {1}{3}$ ，求t的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1） ${\\rm 4，}-2$ ， $\\left ({-2,1}\\right )$（2） $m=2n+4$（3） $0\\leqslant t\\leqslant \\frac {1}{2}$ 或 $t\\geqslant \\frac {3}{2}$",
+    "values": [
+     "（1） ${\\rm 4，}-2$ ， $\\left ({-2,1}\\right )$（2） $m=2n+4$（3） $0\\leqslant t\\leqslant \\frac {1}{2}$ 或 $t\\geqslant \\frac {3}{2}$"
+    ],
+    "expected": "（1） ${\\rm 4，}-2$ ， $\\left ({-2,1}\\right )$（2） $m=2n+4$（3） $0\\leqslant t\\leqslant \\frac {1}{2}$ 或 $t\\geqslant \\frac {3}{2}$",
+    "reference": "（1） ${\\rm 4，}-2$ ， $\\left ({-2,1}\\right )$（2） $m=2n+4$（3） $0\\leqslant t\\leqslant \\frac {1}{2}$ 或 $t\\geqslant \\frac {3}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because \\sqrt {a-4}+\\left |{b+2}\\right |=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore a-4=0，b+2=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $a=4，b=-2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore A\\left ({4,0}\\right )，B\\left ({0,-2}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵平移线段 $AB$ ，使点A与点C重合，点B对应点为点D、点C的坐标为 $\\left ({2,3}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AB{\\rm{/\\mskip-4mu/}}CD，AB=CD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "从A到C的平移方式是：先向左平移2个单位，再向上平移3个单位，"
+    },
+    {
+     "step": 8,
+     "text": "将 $B\\left ({0,-2}\\right )$ 先向左平移2个单位，再向上平移3个单位，得到 $D\\left ({0-2，-2+3}\\right )$ ，即 $D\\left ({-2,1}\\right )$ ."
+    },
+    {
+     "step": 9,
+     "text": "（2）如图，延长线段 $AB$ 至点 $E\\left ({m,n}\\right )$ ，则E在第三象限，则 $m<0，n<0$ ，过点E作 $EF\\bot y$ 轴于点F，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because A\\left ({4,0}\\right )，B\\left ({0,-2}\\right )，E\\left ({m,n}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore AO=4{\\rm{，}}BO=2，OF=-n，EF=-m$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore S{{}_{\\vartriangle BOE}}=\\frac {1}{2}BO\\times EF=\\frac {1}{2}\\times 2\\times \\left ({-m}\\right )=-m$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$S{{}_{\\vartriangle AOB}}=\\frac {1}{2}AO\\times BO=\\frac {1}{2}\\times 2\\times 4=4$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$S{{}_{\\vartriangle AOE}}=\\frac {1}{2}AO\\times OF=\\frac {1}{2}\\times 4\\times \\left ({-n}\\right )=-2n$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because S{{}_{\\vartriangle AOE}}=S{{}_{\\vartriangle AOB}}+S{{}_{\\vartriangle BOE}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore -2n=4-m$ ，"
+    },
+    {
+     "step": 18,
+     "text": "即 $m=2n+4$ ；"
+    },
+    {
+     "step": 19,
+     "text": "（3）如图所示："
+    },
+    {
+     "step": 21,
+     "text": "$\\because D\\left ({-2,1}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "依题意， $PD=2t$ ，则 $P\\left ({-2+2t,1}\\right )，OF=1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore B\\left ({0,-2}\\right )，$"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore OB=2$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because S{{}_{\\vartriangle BOP}}=S{{}_{\\vartriangle OQP}}+S{{}_{\\vartriangle OQB}}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\frac {1}{2}OB\\times PF=\\frac {1}{2}OQ\\times OF+\\frac {1}{2}OQ\\times OB=\\frac {1}{2}OQ\\times BF$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore OQ=\\frac {OB\\times PF}{BF}=\\frac {2\\times \\left |{-2+2t}\\right |}{3}=\\frac {2}{3}\\left |{-2+2t}\\right |$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore S=\\frac {1}{2}OQ\\times OF=\\frac {1}{2}\\times \\frac {2}{3}\\left |{-2+2t}\\right |\\times 1=\\frac {1}{3}\\left |{-2+2t}\\right |$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$:s\\geqslant \\frac {1}{3}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore \\frac {1}{3}\\left |{-2+2t}\\right |\\geqslant \\frac {1}{3}$ ，即 $-2+2t\\leqslant -1$ 或 $-2+2t\\geqslant 1$ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得： $0\\leqslant t\\leqslant \\frac {1}{2}$ 或 $t\\geqslant \\frac {3}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形变化——平移",
+    "knowledge_points": [
+     "坐标与图形变化——平移",
+     "解一元一次不等式组",
+     "坐标与图形性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:09fadbb84e854d10a35a0d7d2d840f2b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "当点 $P\\left ({x,y}\\right )$ 的坐标满足 $y-x=2$ 时，我们称 $P\\left ({x,y}\\right )$ 为“横和点．(1)判断 $M\\left ({1,2}\\right ),Q\\left ({1,3}\\right )$ 是否为“横和点”，并说明理由．(2)在平面直角坐标系中，将 $\\vartriangle ABC$ 平移得到 $\\mathrm{△}DEF$ ，点A，B，C的对应点分别是点D，E，F．已知点 $A\\left ({m,n}\\right )$ ，点 $B\\left ({0,b}\\right )$ ，点 $D\\left ({t,b}\\right )$ ，其中A是“横和点”，点E的横坐标为m，且 $m>0$ ．①若 $B\\left ({0,b}\\right )$ 是“横和点”，且 $\\mathrm{△}ABD$ 的面积为2，求m的值；​​​​​​​‌②若点C的坐标是 $\\left ({a-m-3{\\rm{,}}a+\\frac {1}{3}m}\\right )$ ，点E恰好落在x轴上，判断F是否为“横和点”，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $M\\left ({1,2}\\right )$ 不是“横和点， $Q\\left ({1,3}\\right )$ 是“横和点”，理由见解析；(2)① $\\sqrt {2}$ ；②点 $F$ 不是“横和点”，理由见解析.",
+    "values": [
+     "(1) $M\\left ({1,2}\\right )$ 不是“横和点， $Q\\left ({1,3}\\right )$ 是“横和点”，理由见解析；(2)① $\\sqrt {2}$ ；②点 $F$ 不是“横和点”，理由见解析."
+    ],
+    "expected": "(1) $M\\left ({1,2}\\right )$ 不是“横和点， $Q\\left ({1,3}\\right )$ 是“横和点”，理由见解析；(2)① $\\sqrt {2}$ ；②点 $F$ 不是“横和点”，理由见解析.",
+    "reference": "(1) $M\\left ({1,2}\\right )$ 不是“横和点， $Q\\left ({1,3}\\right )$ 是“横和点”，理由见解析；(2)① $\\sqrt {2}$ ；②点 $F$ 不是“横和点”，理由见解析."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $M\\left ({1,2}\\right )$ 不是“横和点， $Q\\left ({1,3}\\right )$ 是“横和点”，"
+    },
+    {
+     "step": 2,
+     "text": "理由如下："
+    },
+    {
+     "step": 3,
+     "text": "对于 $M\\left ({1,2}\\right )$ ， $2-1=1\\ne 2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore M\\left ({1,2}\\right )$ 不是“横和点，"
+    },
+    {
+     "step": 5,
+     "text": "对于 $Q\\left ({1,3}\\right )$ ， $3-1=2$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore Q\\left ({1,3}\\right )$ 是“横和点”；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：① $\\because $ 点 $A\\left ({m,n}\\right )$ 是“横和点”，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore n-m=2$ ，即 $n=2+m$ ，"
+    },
+    {
+     "step": 9,
+     "text": "又 $\\because $ 点 $B\\left ({0,b}\\right )$ 是“横和点”，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore b-0=2$ ，即 $b=2$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because $ 将 $\\vartriangle ABC$ 平移得到 $\\mathrm{△}DEF$ ，点 $D$ 与点 $B$ 的纵坐标相同，点 $E$ 与点 $A$ 的横坐标相同，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $  $\\vartriangle ABC$ 向右平移 $m$ 个单位长度，向上平移或向下平移 $\\left |{b-n}\\right |$ 个单位长度得到 $\\mathrm{△}DEF$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore t-m=m$ ，即 $t=2m$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because $  $\\mathrm{△}ABD$ 的面积为2，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $  $\\frac {1}{2}\\cdot t\\cdot \\left |{b-n}\\right |=2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\frac {1}{2}\\times 2m\\cdot \\left |{2-\\left ({2+m}\\right )}\\right |=2$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  $m{^{2}}=2$ ，解得 $m=\\sqrt {2}$ 或 $m=-\\sqrt {2}$ （负值舍去）；"
+    },
+    {
+     "step": 18,
+     "text": "②点 $F$ 不是“横和点”，"
+    },
+    {
+     "step": 19,
+     "text": "理由如下："
+    },
+    {
+     "step": 20,
+     "text": "$\\because $ 点 $E$ 落在 $x$ 轴上，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore E\\left ({m,0}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because $ 将 $\\vartriangle ABC$ 平移得到 $\\mathrm{△}DEF$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore 0-b=b-n$ ，即 $b=\\frac {n}{2}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $  $b-n=-\\frac {n}{2}=-\\frac {m+2}{2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because $ 点 $C$ 的坐标是 $\\left ({a-m-3{\\rm{,}}a+\\frac {1}{3}m}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $ 点 $F$ 的坐标为 $\\left ({a-m-3+m,a+\\frac {1}{3}m-\\frac {m+2}{2}}\\right )$ ，即 $\\left ({a-3,a-\\frac {1}{6}m-1}\\right )$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $  $a-\\frac {1}{6}m-1-\\left ({a-3}\\right )=a-\\frac {1}{6}m-1-a+3=2-\\frac {1}{6}m$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because m>0$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore 2-\\frac {1}{6}m\\ne 2$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore $ 点 $F$ 不是“横和点”．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形变化——平移",
+    "knowledge_points": [
+     "坐标与图形变化——平移",
+     "点的坐标"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d68de169af4c43f4aa8c49e0e35484ea",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平面直角坐标系中，点 $A$ ， $B$ 的坐标分别为 $\\left ({-1,0}\\right )$ ， $\\left ({3,0}\\right )$ ．现将线段 $AB$ 向上平移 $2$ 个单位，再向右平移 $1$ 个单位，得到线段 $AB$ 的对应线段 $CD$ ，连接 $AC$ ， $BD$ ．若在 $y$ 轴上存在一点 $P$ ，连接 $PA$ ， $PB$ ，且 $\\vartriangle PAB$ 的面积是 $\\vartriangle AOC$ 面积的 $2$ 倍，则满足条件的所有点 $P$ 的坐标．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({0，1}\\right )$ 或 $\\left ({0，-1}\\right )$",
+    "expected": "$\\left ({0，1}\\right )$ 或 $\\left ({0，-1}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵点 $A$ ， $B$ 的坐标分别为 $\\left ({-1,0}\\right )$ ， $\\left ({3,0}\\right )$ ．现将线段 $AB$ 向上平移 $2$ 个单位，再向右平移 $1$ 个单位，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $  $C\\left ({0,2}\\right )$  $,$"
+    },
+    {
+     "step": 3,
+     "text": "则 $S{{}_{\\vartriangle AOC}}=\\frac {1}{2}\\times OA\\times OC=\\frac {1}{2}\\times 1\\times 2=1$"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $  $\\vartriangle PAB$ 的面积是 $\\vartriangle AOC$ 面积的 $2$ 倍，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $  $S{{}_{\\vartriangle PAB}}=2$ ，"
+    },
+    {
+     "step": 6,
+     "text": "设点 $P$ 到 $AB$ 的距离为 $h$ ，则 $S{{}_{\\vartriangle PAB}}=$  $\\frac {1}{2}$  $\\times AB\\times h=2h$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because S{{}_{\\vartriangle PAB}}=2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore 2h=2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得： $h=1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore P(0$ ， $1)$ 或 $(0$ ， $-1)$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形变化——平移",
+    "knowledge_points": [
+     "坐标与图形变化——平移",
+     "坐标与图形性质",
+     "点到直线的距离"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f51675a9855f4c93bbcf3da73eb6fccf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，点O为坐标原点，点A的横坐标为a，点A的纵坐标为b，且实数a，b满足 ${\\left({a+2}\\right)^{2}}+\\sqrt {b-3}=0$ ．（1）如图1，求点A的坐标；​​​​​​​‌（2）如图2，过点A作x轴的垂线，点B为垂足．若将点A向右平移5个单位长度，再向下平移4个单位长度可以得到对应点C，连接 $CA$ ， $CB$ ，请直接写出点B，C的坐标并求出三角形 $ABC$ 的面积．（3）在（2）的条件下，点P在y轴上，连接 $PA$ ， $PC$ ，若三角形 $PAC$ 的面积与三角形 $ABC$ 的面积相等，求点P的坐标．",
+   "options": [],
+   "answer": {
+    "value": "（1） $(-2,3)$（2） $B(-2,0)$ ， $C(3,-1)$ ， $\\frac {15}{2}$（3） $(0,-\\frac {8}{5})$ 或 $(0,\\frac {22}{5})$",
+    "values": [
+     "（1） $(-2,3)$（2） $B(-2,0)$ ， $C(3,-1)$ ， $\\frac {15}{2}$（3） $(0,-\\frac {8}{5})$ 或 $(0,\\frac {22}{5})$"
+    ],
+    "expected": "（1） $(-2,3)$（2） $B(-2,0)$ ， $C(3,-1)$ ， $\\frac {15}{2}$（3） $(0,-\\frac {8}{5})$ 或 $(0,\\frac {22}{5})$",
+    "reference": "（1） $(-2,3)$（2） $B(-2,0)$ ， $C(3,-1)$ ， $\\frac {15}{2}$（3） $(0,-\\frac {8}{5})$ 或 $(0,\\frac {22}{5})$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：实数 $a$ ， $b$ 满足 $(a+2){^{2}}+\\sqrt {b-3}=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore a+2=0$ ， $b-3=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore a=-2$ ， $b=3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 点 $A$ 的坐标为 $(-2,3)$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：∵过点 $A$ 作 $x$ 轴的垂线，点 $B$ 为垂足，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore B(-2,0)$ ，"
+    },
+    {
+     "step": 7,
+     "text": "若将点 $A$ 向右平移5个单位长度，再向下平移4个单位长度可以得到对应点 $C$ ，"
+    },
+    {
+     "step": 8,
+     "text": "则点 $C$ 坐标为 $(-2+5,3-4)$ ，即 $C(3,-1)$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$AB=\\left |{y{{}_{A}}-y{{}_{B}}}\\right |=\\left |{3-0}\\right |=3$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore S{{}_{\\vartriangle ABC}}=\\frac {1}{2}AB\\times \\left |{x{{}_{C}}-x{{}_{A}}}\\right |=\\frac {1}{2}\\times 3\\times \\left |{3-(-2)}\\right |=\\frac {1}{2}\\times 3\\times 5=\\frac {15}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "即三角形 $ABC$ 的面积为 $\\frac {15}{2}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（3）解：如图，当点P在y轴负半轴，过点P作 $AB$ 的垂线，垂足为点N，过点C作 $PN$ 的垂线，垂足为点M，"
+    },
+    {
+     "step": 14,
+     "text": "设 $P\\left ({0,m}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $S{{}_{△APC}}=S{{}_{梯形CMNA}}-S{{}_{△ANP}}-S{{}_{△CMP}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\frac {15}{2}=\\frac {1}{2}\\left ({-1-m+3-m}\\right )\\times \\left ({3+2}\\right )-\\frac {1}{2}\\times 2\\times \\left ({3-m}\\right )-\\frac {1}{2}\\times 3\\times \\left ({-1-m}\\right )$ ，"
+    },
+    {
+     "step": 17,
+     "text": "解得： $m=-\\frac {8}{5}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "当点P在y轴正半轴，如图，构造椭圆辅助线，"
+    },
+    {
+     "step": 20,
+     "text": "设 $P\\left ({0,m}\\right )$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $S{{}_{△APC}}=S{{}_{梯形CMNA}}-S{{}_{△ANP}}-S{{}_{△CMP}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\frac {15}{2}=\\frac {1}{2}\\left ({1+m+m-3}\\right )\\times \\left ({3+2}\\right )-\\frac {1}{2}\\times 2\\times \\left ({m-3}\\right )-\\frac {1}{2}\\times 3\\times \\left ({1+m}\\right )$"
+    },
+    {
+     "step": 23,
+     "text": "解得： $m=\\frac {22}{5}$"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $ 点 $P$ 的坐标为 $(0,-\\frac {8}{5})$ 或 $(0,\\frac {22}{5})$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形变化——平移",
+    "knowledge_points": [
+     "坐标与图形变化——平移",
+     "坐标与图形性质",
+     "算术平方根非负性的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

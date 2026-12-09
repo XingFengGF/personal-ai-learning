@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:173a1d329f9b4d769de9d9170223d7b7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小尼、小浩、小莲、小雪四人中的一人书包里有苹果，老师问：谁的书包里有苹果？四人回答如下：  小尼：苹果不在我这里；  小浩：苹果在小雪那里；  小莲：苹果在小浩那里；  小雪：苹果不在我这里．  若其中只有一人说了假话，则书包里有苹果的是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "小尼"
+    },
+    {
+     "key": "B",
+     "text": "小浩"
+    },
+    {
+     "key": "C",
+     "text": "小莲"
+    },
+    {
+     "key": "D",
+     "text": "小雪"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用假设法：  （$$1$$）假设小尼说了假话，那么苹果在小尼那里，小浩和小莲就说的是假话，与题设冲突；  （$$2$$）假设小浩说的是假话，其他人说的都是真话，那么苹果在小浩那里；  （$$3$$）假设小莲说了假话，则小浩说``苹果在小雪那里''与小雪说``苹果不在我这里''都是真话，互相矛盾；  （$$4$$）假设小雪说的是假话，那么小莲说的就是假话，这样小雪、小莲都说假话，与``其中只有一人说的是假话''的题设不符．  因此苹果在小浩那里．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "命题与证明",
+    "knowledge_points": [
+     "命题与证明"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

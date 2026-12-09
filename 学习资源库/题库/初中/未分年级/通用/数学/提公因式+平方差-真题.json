@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:173009f9de154f9482ecc4e79afc9134",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列五个多项式：  ①$${{a}^{2}}{{b}^{2}}-{{a}^{2}}-{{b}^{2}}-1$$；  ②$${{x}^{3}}-9a{{x}^{2}}+27{{a}^{2}}x-27{{a}^{3}}$$；  ③$$x(b+c-d)-y(d-b-c)-2c+2d-2b$$；  ④$$3m(m-n)+6n(n-m)$$；  ⑤$${{(x-2)}^{2}}+4x$$．  其中在有理数范围内可以进行因式分解的有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "①，②，③"
+    },
+    {
+     "key": "B",
+     "text": "②，③，④"
+    },
+    {
+     "key": "C",
+     "text": "③，④，⑤"
+    },
+    {
+     "key": "D",
+     "text": "①，②，④"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "②式$$={{(x-3a)}^{3}}$$，  ③式$$=x(b+c-d)+y(b+c-d)-2(b+c-d)$$  $$=(b+c-d)(x+y-2)$$，  ④式$$=(m-n)(3m-6n)=3(m-n)(m-2n)$$．  所以，②、③、④式合乎要求．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "提公因式+平方差",
+    "knowledge_points": [
+     "提公因式+平方差"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

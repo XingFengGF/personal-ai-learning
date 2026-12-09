@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:55155eddb05e4362a11e55f1bde32222",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$y={{x}^{4}}-4{{x}^{3}}+8{{x}^{2}}-8x+5$$，其中$$x$$为任意实数，则$$y$$的取值范围是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "一切实数"
+    },
+    {
+     "key": "B",
+     "text": "一切正实数"
+    },
+    {
+     "key": "C",
+     "text": "一切大于或等于$$5$$的实数"
+    },
+    {
+     "key": "D",
+     "text": "一切大于或等于$$2$$的实数"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$y={{x}^{4}}-4{{x}^{3}}+8{{x}^{2}}-8x+5$$  $$={{x}^{4}}+4{{x}^{2}}+4-4{{x}^{3}}+4{{x}^{2}}-8x+1$$  $$={{({{x}^{2}}+2)}^{2}}-4x({{x}^{2}}+2)+{{(2x)}^{2}}+1$$  $$={{[({{x}^{2}}+2)-2x]}^{2}}+1$$  $$={{[{{(x-1)}^{2}}+1]}^{2}}+1$$.  因为$${{(x-1)}^{2}}\\geqslant 0$$，所以$${{(x-1)}^{2}}+1\\geqslant 1$$.  所以 当$$x=1$$时，$$y$$取得最小值$$2$$，  即$$y$$的取值范围是一切大于或等于$$2$$的实数．故选$$\\text{D}$$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次函数的最大值与最小值",
+    "knowledge_points": [
+     "二次函数的最大值与最小值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

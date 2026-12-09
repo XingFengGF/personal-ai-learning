@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo080",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在三角形ABC中，AB=AC，∠BAC=120°，AD平分∠BAC交BC于D。P是AD上一动点（异于A、D），PE⊥AB于E，PF⊥AC于F。若AB=6，则PE+PF等于(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "2√3"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "3√3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【面积法——核心技巧】连接PB、PC。\nS△ABP+S△ACP=S△ABC（P总在AD上，左右两三角形面积之和恒等于总面积）。\n左边=(1/2)·AB·PE+(1/2)·AC·PF=(1/2)·6(PE+PF)=3(PE+PF)（因AB=AC=6）。\n右边S△ABC：作CH⊥AB，CH=AC·sin60°=6·(√3/2)=3√3。\nS△ABC=(1/2)·AB·CH=(1/2)·6·3√3=9√3。\n故3(PE+PF)=9√3，PE+PF=3√3（定值，与P的位置无关）。\n干扰项：A=2√3漏系数；B=3缺三角因子；D=4偏离。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "角平分线模型",
+    "knowledge_points": [
+     "角平分线模型",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

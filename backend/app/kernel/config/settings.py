@@ -28,6 +28,9 @@ class Settings(BaseSettings):
 
     database_url: str = "sqlite+aiosqlite:///./dev.db"
     redis_url: str | None = None
+    # 可选 ARQ 异步通道（默认关闭）。关闭时任务创建仍走原来的 BackgroundTasks
+    # + DB 轮询 worker，行为与接线前完全一致；开启但 Redis 不可用时自动回退。
+    arq_enabled: bool = False
 
     jwt_secret: str = "dev-insecure-secret-change-me"
     jwt_algorithm: str = "HS256"
@@ -43,6 +46,12 @@ class Settings(BaseSettings):
     gateway_default_model: str = ""
     # Process-local ``GET /v1/models`` cache TTL in seconds (0 disables caching).
     gateway_models_ttl_s: int = 60
+
+    #: 统计标定回写开关（Wave 1 契约）：默认关闭，通过
+    #: ``APP_CALIBRATION_ENABLED=true`` 显式开启。关闭时既有路径不读取
+    #: ``questions.statistical_difficulty``，也不写 ``calibration_params``，
+    #: 人工 ``difficulty`` 与选题/排程行为保持原样。
+    calibration_enabled: bool = False
 
     # 开发期身份头（``X-User-Id`` / ``X-Space-Id`` / ``X-Role``）开关。默认 True
     # 只是为了「新鲜 checkout 能直接跑」；它**只在非生产环境生效**：

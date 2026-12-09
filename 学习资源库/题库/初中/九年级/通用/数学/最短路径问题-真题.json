@@ -1,0 +1,825 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:35afc082d7664299bf83d80f403490fd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在边长为2的正方形ABCD中，点E为AD的中点，将△CDE沿CE翻折得△CME，点M落在四边形ABCE内．点N为线段CE上的动点，过点N作NP//EM交MC于点P，则MN+NP的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {8}{5}$",
+    "expected": "$\\frac {8}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：作点P关于CE的对称点P′，"
+    },
+    {
+     "step": 3,
+     "text": "由折叠的性质知CE是∠DCM的平分线，"
+    },
+    {
+     "step": 4,
+     "text": "∴点P′在CD上，"
+    },
+    {
+     "step": 5,
+     "text": "过点M作MF⊥CD于F，交CE于点G，"
+    },
+    {
+     "step": 6,
+     "text": "∵MN+NP=MN+NP′⩽MF，"
+    },
+    {
+     "step": 7,
+     "text": "∴MN+NP的最小值为MF的长，"
+    },
+    {
+     "step": 8,
+     "text": "连接DG，DM，"
+    },
+    {
+     "step": 9,
+     "text": "由折叠的性质知CE为线段DM的垂直平分线，"
+    },
+    {
+     "step": 10,
+     "text": "∵AD=CD=2，DE=1，"
+    },
+    {
+     "step": 11,
+     "text": "∴CE= $\\sqrt {1{^{2}}+2{^{2}}}$ = $\\sqrt {5}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $\\frac {1}{2}$CE×DO= $\\frac {1}{2}$CD×DE，"
+    },
+    {
+     "step": 13,
+     "text": "∴DO= $\\frac {2\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴EO= $\\frac {\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵MF⊥CD，∠EDC=90°，"
+    },
+    {
+     "step": 16,
+     "text": "∴DE∥MF，"
+    },
+    {
+     "step": 17,
+     "text": "∴∠EDO=∠GMO，"
+    },
+    {
+     "step": 18,
+     "text": "∵CE为线段DM的垂直平分线，"
+    },
+    {
+     "step": 19,
+     "text": "∴DO=OM，∠DOE=∠MOG=90°，"
+    },
+    {
+     "step": 20,
+     "text": "∴△DOE≌△MOG，"
+    },
+    {
+     "step": 21,
+     "text": "∴DE=GM，"
+    },
+    {
+     "step": 22,
+     "text": "∴四边形DEMG为平行四边形，"
+    },
+    {
+     "step": 23,
+     "text": "∵∠MOG=90°，"
+    },
+    {
+     "step": 24,
+     "text": "∴四边形DEMG为菱形，"
+    },
+    {
+     "step": 25,
+     "text": "∴EG=2OE= $\\frac {2\\sqrt {5}}{5}$ ，GM=DE=1，"
+    },
+    {
+     "step": 26,
+     "text": "∴CG= $\\frac {3\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∵DE∥MF，即DE∥GF，"
+    },
+    {
+     "step": 28,
+     "text": "∴△CFG∽△CDE，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\frac {FG}{DE}=\\frac {CG}{CE}$ ，即 $\\frac {FG}{1}=\\frac {\\frac {3\\sqrt {5}}{5}}{\\sqrt {5}}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴FG= $\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴MF=1+ $\\frac {3}{5}$ = $\\frac {8}{5}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴MN+NP的最小值为 $\\frac {8}{5}$ ．"
+    },
+    {
+     "step": 33,
+     "text": "故此题答案为： $\\frac {8}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "最短路径问题",
+    "knowledge_points": [
+     "最短路径问题",
+     "菱形的判定与性质综合",
+     "正方形的性质",
+     "轴对称的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6139a58fa50b4a3897c8d007e8357899",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，△ABC中， $\\angle ACB=90{^{\\circ }}$ ，AB+BC=8，tanA= $\\frac {3}{4}$ ，点O，D分别是边AB，AC上的动点，则OC+OD的最小值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {24}{5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {26}{5}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {96}{125}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {96}{25}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：如图，作点C关于AB的对称点 $C{{}_{1}}$ ，连接 $CC{{}_{1}}$ ，交AB于点H，则 $OC=OC{{}_{1}}$ ，当点 $C{{}_{1}}$ ，O，D三点共线，并且 $C{{}_{1}}D\\bot AC$ 时，OC+OD的值最小，即 $C{{}_{1}}D$ 的长．∵ $\\angle ACB=90{^{\\circ }}$ ， $CH\\bot AB$ ，∴ $5\\times CH=3\\times 4$ ，∴ $CH=\\frac {12}{5}$ ，∴ $CC{{}_{1}}=\\frac {24}{5}$ ，∵ $\\angle ACB=90{^{\\circ }}$ ， $CH\\bot AB$ ，∴ $4{^{2}}=AH\\cdot 5$ ，∴ $AH=\\frac {16}{5}$ ，∴ $4\\times C{{}_{1}}D=\\frac {24}{5}\\times \\frac {16}{5}$ ，解得 $C{{}_{1}}D=\\frac {96}{25}$ ，故选D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "最短路径问题",
+    "knowledge_points": [
+     "最短路径问题",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b81da04db32842b3b39ec41f397a2e79",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，矩形ABCD中，AB＝6，BC＝9，以D为圆心，3为半径作⊙D，E为⊙D上一动点，连接AE，以AE为直角边作Rt△AEF，使∠EAF＝90°，tan∠AEF＝ $\\frac {1}{3}$  ，则点F与点C的最小距离为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "3 $\\sqrt {10}$ ﹣1．",
+    "expected": "3 $\\sqrt {10}$ ﹣1．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，取AB的中点G，连接FG，"
+    },
+    {
+     "step": 3,
+     "text": "∵AB=4，AD=6，"
+    },
+    {
+     "step": 4,
+     "text": "∴AG=2， $\\frac {AG}{AD}=\\frac {2}{6}=\\frac {1}{3}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "在Rt△AEF，∠EAF＝90°，tan∠AEF＝ $\\frac {1}{3}$  ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\frac {AF}{AE}=\\frac {1}{3}$ ,"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {AF}{AE}=\\frac {AG}{AD}=\\frac {1}{3}$ ,"
+    },
+    {
+     "step": 8,
+     "text": "∵∠EAF＝∠BAD＝90°，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠FAG＝∠EAD，"
+    },
+    {
+     "step": 10,
+     "text": "∴△AFG∽△EAD，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {AF}{AE}=\\frac {FG}{ED}=\\frac {1}{3}$ ,"
+    },
+    {
+     "step": 12,
+     "text": "∵DE=3,"
+    },
+    {
+     "step": 13,
+     "text": "∴FG=1；"
+    },
+    {
+     "step": 14,
+     "text": "∵点E为⊙D上一动点，"
+    },
+    {
+     "step": 15,
+     "text": "∴点F在以点G为圆心，半径为1的圆上，"
+    },
+    {
+     "step": 16,
+     "text": "∴当点F在线段GC上时，点F与点C的距离最小，"
+    },
+    {
+     "step": 17,
+     "text": "在Rt△GBC中，BC=6，GB=3，由勾股定理求得GC=3 $\\sqrt {10}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴FC=3 $\\sqrt {10}$ ﹣1．"
+    },
+    {
+     "step": 19,
+     "text": "即点F与点C的最小距离为3 $\\sqrt {10}$ ﹣1．"
+    },
+    {
+     "step": 20,
+     "text": "故答案为3 $\\sqrt {10}$ ﹣1．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "最短路径问题",
+    "knowledge_points": [
+     "最短路径问题",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bc8eae508e6049c4b6c32738671ba7bc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）如图①，在矩形 $ABCD$ 中， $AB=4$ ， $BC=6$ ，以 $\\mathrm{A}$ 为圆心， $2$ 为半径在矩形 $ABCD$ 内画弧，已知点 $M$ 是该弧上的一动点，点 $N$ 是 $BC$ 边上的动点，则 $MN+ND$ 的最小值为．（2）随着社会发展，人们生活品质日益提升，年轻人对高品质生活的追求愈发强烈．“荒野求生”、“生存大挑战”等栏目在网络上火爆，野外探险成为当下很多人想寻求刺激、提升生活品质的热门选择，图②是一片探险区域，其中四边形 $ABCD$ 是探险途中的必经区域， $AB=6000$ 米， $AD=4800$ 米， $AD{\\rm{/\\mskip-4mu/}}BC$ ， $\\angle B+\\angle C=90{}\\degree $ ，且 ${\\rm{s}}{\\rm{i}}{\\rm{n}}\\angle B=\\frac {4}{5}$ ，点 $\\mathrm{A}$ 是探险入口，边界 $CD$ 上点 $\\mathbf{N}$ 是探险出口，其中 $CN=AB$ ，点 $D$ 方圆 $1000$ 米的圆形区域是危险禁区，严禁探险者进入 $．$ 为了保证探险者的安全，在危险区域边界上设有一个可移动监测点 $E$ ，一旦探险者靠近并跨入危险区，便会触发警报，一支探险小队计划进入此区域探险，为确保队员统一行动、节省体力并高效前行，领队需提前确定两个集结点 $F$ 和点 $M$ ，其中点 $F$ 在探险区域内，且满足 $\\angle EAF=90{}\\degree $ ， $AE=2AF$ ，点 $M$ 在边界 $BC$ 上，探险路线是 $A\\to F\\to M\\to N$ ，请帮助领队计算 $FM+MN$ 的最小值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）8；（2）最小值为 $\\left ({400\\sqrt {481}-500}\\right )$ 米．",
+    "values": [
+     "（1）8；（2）最小值为 $\\left ({400\\sqrt {481}-500}\\right )$ 米．"
+    ],
+    "expected": "（1）8；（2）最小值为 $\\left ({400\\sqrt {481}-500}\\right )$ 米．",
+    "reference": "（1）8；（2）最小值为 $\\left ({400\\sqrt {481}-500}\\right )$ 米．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\because $ 四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore CD=AB=4$ ， $AD=BC=6$ ， $\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "作点 $D$ 关于 $BC$ 的对称点 $D^{′}$ ，连接 $CD^{′}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "则 $CD^{′}=CD=4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "连接 $AM$ ， $ND{^{\\prime }}$ ， $AD^{′}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "则 $AM+MN+ND=AM+MN+ND^{′}>AD^{′}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore MN+ND\\geqslant AD^{′}-AM$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because $ 在 $Rt\\vartriangle ADD^{′}$ 中， $AD=6$ ， $DD^{′}=DC+CD^{′}=4+4=8$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore AD^{′}=\\sqrt {AD{^{2}}+DD^{′}{{^{2}}}}=\\sqrt {6{^{2}}+8{^{2}}}=10$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore MN+ND\\geqslant AD^{′}-AM=10-2=8$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore MN+ND$ 的最小值为 $8$ ，"
+    },
+    {
+     "step": 13,
+     "text": "故答案为： $8$ ；"
+    },
+    {
+     "step": 14,
+     "text": "（2）连接 $DE$ ，过点 $\\mathrm{A}$ 作 $AG\\bot AD$ ，交 $BC$ 于点 $G$ ，在 $AG$ 上取点 $O$ ，使得 $AO=\\frac {1}{2}AD=2400$ 米，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle OAD=\\angle FAE=90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle OAD-\\angle FAD=\\angle FAE-\\angle FAD$ ，即 $\\angle OAF=\\angle DAE$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because AE=2AF$ ， $AO=\\frac {1}{2}AD$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\frac {AE}{AF}=\\frac {AD}{AO}=2$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore △ADE∽△AOF$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\frac {DE}{OF}=\\frac {AD}{AO}=2$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore OF=\\frac {1}{2}DE=\\frac {1}{2}\\times 1000=500$ 米，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 点 $F$ 在以点 $O$ 为圆心，半径为 $500$ 米的圆上运动，"
+    },
+    {
+     "step": 23,
+     "text": "作点 $N$ 关于 $BC$ 的对称点 $N^{′}$ ，连接 $MN^{′}$ ， $ON^{′}$ ，则 $MN=MN^{′}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore FO+FM+MN=FO+FM+MN^{′}{\\geqslant }ON^{′}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore FM+MN\\geqslant ON^{′}-FO$ ，"
+    },
+    {
+     "step": 27,
+     "text": "连接 $NN^{′}$ ，交 $BC$ 于点 $H$ ，延长 $N^{′}N$ ，交 $AD$ 的延长线于点 $K$ ，过点 $O$ 作 $OJ\\bot NN^{′}$ 于点 $J$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because AD{\\rm{/\\mskip-4mu/}}BC$ ， $AG\\bot AD$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore AG{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore $ 在 $Rt\\vartriangle ABG$ 中， $AG=AB\\cdot \\sin B=6000\\times \\frac {4}{5}=4800$ 米，"
+    },
+    {
+     "step": 31,
+     "text": "$BG=\\sqrt {AB{^{2}}-AG{^{2}}}=\\sqrt {6000{^{2}}-4800{^{2}}}=3600$ 米，"
+    },
+    {
+     "step": 32,
+     "text": "$\\because $ 点 $N$ 与 $N^{′}$ 关于 $BC$ 对称，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore NN^{′}{\\bot }BC$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\because OJ\\bot NN^{′}$ ， $AG\\bot AD$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore $ 四边形 $AOJK$ ，四边形 $OGHJ$ ，四边形 $AGHK$ 都是矩形，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore KH=AG=4800$ 米，"
+    },
+    {
+     "step": 37,
+     "text": "$\\because $ 在 $Rt\\vartriangle CNH$ 中， $\\angle C+\\angle CNH=90{}\\degree $ ，又 $\\angle B+\\angle C=90{}\\degree $ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\angle CNH=\\angle B$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore {\\rm{s}}{\\rm{i}}{\\rm{n}}\\angle CNH=\\sin B=\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore $ 在 $Rt\\vartriangle CNH$ 中， $CH=CN\\cdot {\\rm{s}}{\\rm{i}}{\\rm{n}}\\angle CNH=6000\\times \\frac {4}{5}=4800$ 米，"
+    },
+    {
+     "step": 41,
+     "text": "$NH=\\sqrt {CN{^{2}}-CH{^{2}}}=\\sqrt {6000{^{2}}-4800{^{2}}}=3600$ 米，"
+    },
+    {
+     "step": 42,
+     "text": "${\\tan}C=\\frac {NH}{CH}=\\frac {3600}{4800}=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore KN=KH-NH=4800-3600=1200$ 米，"
+    },
+    {
+     "step": 44,
+     "text": "$\\because AD\\parallel BC$ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\therefore \\angle KDN=\\angle C$ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore {\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle KDN={\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle C=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "在 $Rt\\vartriangle DKN$ 中， $DK=\\frac {KN}{{\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle KDN}=\\frac {1200}{\\frac {3}{4}}=1600$ 米，"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore AK=AD+DK=4800+1600=6400$ 米，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore $ 在矩形 $AOJK$ 中， $OJ=AK=6400$ 米， $KJ=AO=2400$ 米，"
+    },
+    {
+     "step": 50,
+     "text": "$\\because $ 点 $N$ 与 $N^{′}$ 关于 $BC$ 对称，"
+    },
+    {
+     "step": 51,
+     "text": "$\\therefore N^{′}H=NH=3600$ 米，"
+    },
+    {
+     "step": 52,
+     "text": "$\\therefore JN^{′}=KN+NH+N^{′}H-KJ=1200+3600+3600-2400=6000$ 米，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore $ 在 $Rt\\vartriangle OJN^{′}$ 中， $ON^{′}=\\sqrt {OJ{^{2}}+JN^{′}{{^{2}}}}=\\sqrt {6400{^{2}}+6000{^{2}}}=400\\sqrt {481}$ 米，"
+    },
+    {
+     "step": 54,
+     "text": "$\\therefore FM+MN\\geqslant ON^{′}-FO=400\\sqrt {481}-500$ ，"
+    },
+    {
+     "step": 55,
+     "text": "即 $FM+MN$ 的最小值为 $\\left ({400\\sqrt {481}-500}\\right )$ 米．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "最短路径问题",
+    "knowledge_points": [
+     "最短路径问题",
+     "矩形的性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:47adf43b78204935ab477cfc8928f1aa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle ACB\\mathrm{=}90{}\\degree $ ， $\\angle ABC=30{}\\degree $ ， $AC=1$ ，点N是 $BC$ 边上的一点，且  $\\frac {BN}{CN}=2$ ，点M是 $AC$ 边上一个动点，连接 $MN$ ，以 $MN$ 为直角边，点M为直角顶点，在 $MN$ 的左侧作等腰直角三角形 $MNQ$ ，则 $CQ$ 的最小值是 （      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {\\sqrt {3}}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {\\sqrt {6}}{6}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt {2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {3}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\angle ACB\\mathrm{=}90{}\\degree $ ， $\\angle ABC=30{}\\degree $ ， $AC=1$ ，点N是 $BC$ 边上的一点，且  $\\frac {BN}{CN}=2$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=2$ ， $BC=\\frac {AC}{{\\tan}30{}\\degree }=\\sqrt {3}$ ， $CN=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "如图，在 $CN$ 的下方作等腰直角 $\\vartriangle CNT$ ，作射线 $TQ$ ，交 $BC$ 的延长线于 $G$ ．"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\frac {CN}{TN}=\\frac {\\sqrt {2}}{2}$ ， $\\angle CNT=\\angle CTN=45{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵等腰直角三角形 $MNQ$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {MN}{NQ}=\\frac {\\sqrt {2}}{2}$ ， $\\angle MNQ=45{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle MNC=\\angle QNT$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\mathrm{△}MNC∽\\mathrm{△}QNT$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle MCN=\\angle QTN=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle CTQ=45{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $Q$ 在射线 $TQ$ 上，"
+    },
+    {
+     "step": 13,
+     "text": "∴当 $CQ\\bot TQ$ 时， $CQ$ 最短，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle ACB=90{}\\degree =\\angle TCN=\\angle TCG$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $CN=CT=TG=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $GT=NT=\\frac {\\sqrt {3}}{3}\\times \\sqrt {2}=\\frac {\\sqrt {6}}{3}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $CQ=\\frac {1}{2}GT=\\frac {\\sqrt {6}}{6}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "故此题答案为B."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "最短路径问题",
+    "knowledge_points": [
+     "最短路径问题",
+     "相似三角形的判定与性质综合",
+     "解直角三角形",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dee09c5c362046ae93b202656f5265e9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $AB=AC$ ， $\\angle A=120{}^\\circ $ ， $BC=12$ ，点D在BC上，且 $CD=2BD$ ，过点D作等腰 ${\\rm{R}}{\\rm{t}}\\mathrm{△}DMN$ ， $DM=DN$ ，当点M在AB上运动时，B、N两点间距离的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2+2\\sqrt {3}$",
+    "expected": "$2+2\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过D作 $DP\\bot BC$ ，且 $DP=BD$ ，连接 $PN$ 交 $OA$ 于 $N\\mathrm{′}$ ， $PD$ 交 $AB$ 于点G，过D作 $DH\\bot AB$ 于H"
+    },
+    {
+     "step": 3,
+     "text": "∵等腰 ${\\rm{R}}{\\rm{t}}\\mathrm{△}DMN$ ， $DM=DN$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle MDN=90{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle BDM\\mathrm{=}\\angle PDN$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\frac {DN}{DP}=\\frac {DM}{BD}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\mathrm{△}PDN∽\\mathrm{△}BDM$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle B=\\angle P$ ，又∵ $\\angle PGA=\\angle BGD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $PN\\bot AB$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ 点N在过点P且与 $AB$ 垂直的直线上，"
+    },
+    {
+     "step": 11,
+     "text": "记 $PN$ 与 $AB$ 的交点为点 $N^{′}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $BN\\geqslant BN^{′}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "当N与 $N\\mathrm{′}$ 重合时，B、N两点间距离最小"
+    },
+    {
+     "step": 14,
+     "text": "∵ $AB=AC$ ， $\\angle A=120{}^\\circ $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle B=\\frac {180{}^\\circ -120{}^\\circ }{2}=30{}^\\circ $"
+    },
+    {
+     "step": 16,
+     "text": "∵ $BC=12$ ， $CD=2BD$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $CD=4$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $BH=BD\\cdot {\\cos}30{}^\\circ =2\\sqrt {3},DH=BD\\cdot {\\sin}30{}^\\circ =2$ ，"
+    },
+    {
+     "step": 19,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}BDG$ 中， $DG=BD\\cdot {\\tan}30{}^\\circ =\\frac {4}{3}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $PG=4-\\frac {4}{3}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle DHG$ 和 ${\\rm{R}}{\\rm{t}}△PGN^{′}$ 中， $HG=\\frac {1}{2}DG=\\frac {2}{3}\\sqrt {3}$ ， $GN^{′}=\\frac {1}{2}PG=2-\\frac {2}{3}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $HN^{′}=2-\\frac {2}{3}\\sqrt {3}+\\frac {2}{3}\\sqrt {3}=2$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $BN^{′}=2\\sqrt {3}+2$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "最短路径问题",
+    "knowledge_points": [
+     "最短路径问题",
+     "等腰三角形的性质",
+     "轴对称的性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

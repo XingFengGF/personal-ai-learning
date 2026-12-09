@@ -1,0 +1,277 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6eeb9dfc50d14455b8f5f845a5b72d8e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，正方形 $ABCD$ 的边长为4，点 $P$ 是 $BC$ 边上的动点，连结 $DP$ ，作 $DP$ 的中垂线交 $BD$ 于点 $Q$ ，则 $BQ$ 的最大值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$8-4\\sqrt {2}$"
+    },
+    {
+     "key": "B",
+     "text": "$8\\sqrt {2}-8$"
+    },
+    {
+     "key": "C",
+     "text": "$2\\sqrt {2}$"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵正方形 $ABCD$ 的边长为4，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle DBC=45{}\\degree ,BD=\\sqrt {AB{^{2}}+DA{^{2}}}=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "如图，过Q作 $QE\\bot BC$ 于E，设 $BE=QE=x$ ， $BP=y$ （ $x<4,y<4$ ），则 $BQ=\\sqrt {2}x$ ， $DQ=4\\sqrt {2}-\\sqrt {2}x$ ， $EP=y-x$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $DP$ 的中垂线交 $BD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $PQ=DQ=4\\sqrt {2}-\\sqrt {2}x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $PQ{^{2}}=QE{^{2}}+PC{^{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ ${\\left({4\\sqrt {2}-\\sqrt {2}x}\\right)^{2}}=x{^{2}}+{\\left({y-x}\\right)^{2}}$ ，整理得 $x=\\frac {32-y{^{2}}}{2\\left ({8-y}\\right )}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "设 $8-y=t$ ，则 $y=8-t$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $x=\\frac {32-{\\left({8-t}\\right)^{2}}}{2t}=\\frac {-32-t{^{2}}+16t}{2t}=8-\\left ({\\frac {16}{t}+\\frac {t}{2}}\\right )\\leqslant 8-2\\sqrt {\\frac {16}{t}\\times \\frac {t}{2}}=8-4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BE$ 的最大值为 $8-4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $BQ$ 的最大值为 $\\sqrt {2}BE=\\sqrt {2}\\left ({8-4\\sqrt {2}}\\right )=8\\sqrt {2}-8$ ．"
+    },
+    {
+     "step": 13,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质",
+     "勾股定理",
+     "正方形的性质",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6d05f4979d7e439083864e49d9fbf6bb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列命题是真命题的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "有一个角是 $60{^{\\circ }}$ 的三角形是等边三角形"
+    },
+    {
+     "key": "B",
+     "text": "若 $a>b$ ，则 $a{^{2}}>b{^{2}}$"
+    },
+    {
+     "key": "C",
+     "text": "用反证法证明：“已知 $\\vartriangle ABC$ ， $AB=AC$ ，求证： $\\angle B90{^{\\circ }}$"
+    },
+    {
+     "key": "D",
+     "text": "在角的内部，到角的两边距离相等的点一定在这个角的平分线上"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A、有一个角是 $60{^{\\circ }}$ 的三角形是等边三角形，是假命题，例如三个角分别为 $30{^{\\circ }}$ 、 $60{^{\\circ }}$ 、 $90{^{\\circ }}$ 的三角形不是等边三角形，故本选项说法错误，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、若 $a>b$ ，则 $a{^{2}}>b{^{2}}$ ，是假命题，例如 $-1>-2$ ，而 ${\\left({-1}\\right)^{2}}<{\\left({-2}\\right)^{2}}$ ，故本选项说法错误，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、用反证法证明：“已知 $\\vartriangle ABC$ ， $AB=AC$ ，求证： $\\angle B<90{^{\\circ }}$ ．”第一步应先假设 $\\angle B\\geqslant 90{^{\\circ }}$ ，故本选项说法错误，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、在角的内部，到角的两边距离相等的点一定在这个角的平分线上，本选项说法正确，符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质",
+     "角平分线的性质",
+     "等边三角形的判定"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:894270fbe9694ec69066951f95ee91e8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "x与y的平方和一定是非负数，用不等式表示为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "x^{2}＋y^{2}⩾0",
+    "expected": "x^{2}＋y^{2}⩾0"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：x与y的平方和一定是非负数，用不等式表示为x^{2}＋y^{2}⩾0．故答案为x^{2}＋y^{2}⩾0．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:20fafc505a1645c3838f20309ee049c1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $a>b$ ， $c\\ne 0$ ，则下列不等式成立的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a-c<b-c$"
+    },
+    {
+     "key": "B",
+     "text": "$ac>bc$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {a}{-c}<\\frac {b}{-c}$"
+    },
+    {
+     "key": "D",
+     "text": "$a+c>b+c$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A项，由 $a-c<b-c$ 可推出 $a<b$ 与题条件不符，故A项错误；"
+    },
+    {
+     "step": 2,
+     "text": "B项，当 $c{\\rm{＜}}0$ 时，由 $ac＞bc$ 可推出 $a<b$ 与题条件不符，故B项错误；"
+    },
+    {
+     "step": 3,
+     "text": "C项，当 $c{\\rm{＜}}0$ 时，由 $\\frac {a}{-c}<\\frac {b}{-c}$ 可推出 $a<b$ 与题条件不符，故C项错误；"
+    },
+    {
+     "step": 4,
+     "text": "D项，由 $a+c＞b+c$ 可推出 $a＞b$ 正确，故D项正确."
+    },
+    {
+     "step": 5,
+     "text": "故此题答案为D．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

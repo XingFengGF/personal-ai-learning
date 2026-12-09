@@ -1,0 +1,110 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:95145a27ce1b45cf96498bf9cc24c9a6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，点 $P$ 在直线 $l$ 外．①在直线 $l$ 上任取一点A，连接 $AP$ ；​​​​​​​‌②以点A为圆心， $AP$ 长为半径画弧，交直线 $l$ 于点 $B$ ；③分别以点 $P$ 和点 $B$ 为圆心，以大于 $\\frac {1}{2}BP$ 的长为半径画弧，两弧在 $\\angle BAP$ 内交于点 $Q$ ，作射线 $AQ$ ；④以点 $P$ 为圆心， $PA$ 长为半径画弧，交射线 $AQ$ 于点 $C$ ；⑤连接 $CB,CP$ ．(1)由②得 $AP$ 与 $AB$ 的数量关系是；由③得到的结论是．(2)求证：四边形 $ABCP$ 是菱形．",
+   "options": [],
+   "answer": {
+    "value": "(1) $AP=AB$ ；射线 $AQ$ 平分 $\\angle BAP$(2)见解析",
+    "values": [
+     "(1) $AP=AB$ ；射线 $AQ$ 平分 $\\angle BAP$(2)见解析"
+    ],
+    "expected": "(1) $AP=AB$ ；射线 $AQ$ 平分 $\\angle BAP$(2)见解析",
+    "reference": "(1) $AP=AB$ ；射线 $AQ$ 平分 $\\angle BAP$(2)见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵以点A为圆心， $AP$ 长为半径画弧，交直线l于点B，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AP=AB$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵步骤③是作角平分线的尺规作图方法，"
+    },
+    {
+     "step": 4,
+     "text": "∴射线 $AQ$ 平分 $\\angle BAP$ ,"
+    },
+    {
+     "step": 5,
+     "text": "故此题答案为 $AP=AB$ ；射线 $AQ$ 平分 $\\angle BAP$ ;"
+    },
+    {
+     "step": 6,
+     "text": "（2）证明：∵以点A为圆心， $AP$ 长为半径画弧，交直线l于点B，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AP=AB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵射线 $AQ$ 平分 $\\angle BAP$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle BAC=\\angle PAC$ ；"
+    },
+    {
+     "step": 10,
+     "text": "在 $\\vartriangle ABC$ 和 $\\mathrm{△}APC$ 中，"
+    },
+    {
+     "step": 11,
+     "text": "$\\begin{cases}AB=AP\\\\\\angle BAC=\\angle PAC\\\\AC=AC\\end{cases}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\vartriangle ABC≌\\vartriangle APC\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $BC=PC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "又∵以点 $P$ 为圆心， $PA$ 长为半径画弧，交射线 $AQ$ 于点 $C$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $PA=PC$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $AP=AB=BC=PC$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴四边形 $ABCP$ 是菱形．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "两直线平行同旁内角互补",
+    "knowledge_points": [
+     "两直线平行同旁内角互补",
+     "角平分线",
+     "平行公理及推论"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

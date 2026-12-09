@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:7264a252206a415d80857d335800c768",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设函数$$y=\\left( \\sqrt{4+x}+\\sqrt{4-x}+1 \\right)\\left( \\sqrt{16-{{x}^{2}}}+2 \\right)$$，则$$y$$的取值范围是（  ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2\\leqslant y\\leqslant 20$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2\\leqslant y\\leqslant 30$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4\\sqrt{2}+2\\leqslant y\\leqslant 20$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4\\sqrt{2}+2\\leqslant y\\leqslant 30$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$\\begin{matrix}y=\\left( \\sqrt{\\left( 4+x \\right)+\\left( 4-x \\right)+2\\sqrt{16-{{x}^{2}}}}+1 \\right)\\left( \\sqrt{16-{{x}^{2}}}+2 \\right)    =\\left( \\sqrt{8+2\\sqrt{16-{{x}^{2}}}}+1 \\right)\\left( \\sqrt{16-{{x}^{2}}}+2 \\right)， ~  \\end{matrix}$$  所以当$$x=\\pm 4$$时，$$y$$的最小值为$$2\\left( \\sqrt{8}+1 \\right)=4\\sqrt{2}+2$$；当$$x=0$$时，$$y$$的最大值为$$30$$．故$$y$$的取值范围为$$4\\sqrt{2}+2\\leqslant y\\leqslant 30$$．故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式有意义的条件",
+    "knowledge_points": [
+     "二次根式有意义的条件"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:301caada2b9045bdb54d8159a1fe68b1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "代数式$$\\sqrt{x}+\\sqrt{x-1}+\\sqrt{x-2}$$的最小值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1+\\sqrt{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "不存在的"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要使代数式$$\\sqrt{x}+\\sqrt{x-1}+\\sqrt{x-2}$$有意义，需满足条件：  当$$\\begin{cases}x\\geqslant 0    x-1\\geqslant 0    x-2\\geqslant 0    \\end{cases}$$，所以$$x\\geqslant 2$$，  当$$x\\geqslant 2$$时，  即$$\\sqrt{x}+\\sqrt{x-1}+\\sqrt{x-2}\\geqslant \\sqrt{2}+\\sqrt{2-1}+\\sqrt{2-2}=\\sqrt{2}+1$$，  即$$x=2$$时，原代数式取得最小值$$\\sqrt{2}+1$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式有意义的条件",
+    "knowledge_points": [
+     "二次根式有意义的条件"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

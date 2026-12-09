@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:7da23e42a2694446a2809d2150664564",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知关于$$x$$，$$y$$的方程组$$\\begin{cases}2x+3y=-5    3x+7y=m   \\end{cases}$$，当$$-20 ~\\textless{} ~m ~\\textless{} ~-10$$时有整数解，则$${{x}^{2}}+xy+{{y}^{2}}$$的值等于~\\uline{~~~~~~~~~~}~．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$5$$"
+    },
+    {
+     "key": "C",
+     "text": "$$6$$"
+    },
+    {
+     "key": "D",
+     "text": "$$7$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解方程组$$\\begin{cases}2x+3y=-5    3x+7y=m    \\end{cases}$$，解得：$$\\begin{cases}x=-\\dfrac{3m+35}{5}    y=\\dfrac{2m+15}{5}    \\end{cases}$$，  当$$-20\\textless{}m\\textless{}-10$$时有整数解，  即$$x$$，$$y$$的值都是整数，则只有当$$m=-15$$时，$$x$$、$$y$$的值是整数，  当$$m=-15$$时，$$x=2$$，$$y=-3$$，  则$${{x}^{2}}+xy+{{y}^{2}}={{2}^{2}}+2\\times (-3)+{{(-3)}^{2}}=7$$．  故答案为：$$7$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "方程组",
+    "knowledge_points": [
+     "方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ef0ec64b8f9b4c11a9cbd02ec364cc1e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有面值为$$10$$元、$$20$$元，$$50$$元的人民币（每种至少一张）共$$24$$张，合计$$1000$$元，那么其中面值为$$20$$元的人民币的张数为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$或$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$4$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$或$$8$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$到$$46$$之间的任意偶数"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$10$$元、$$20$$元、$$50$$元分别有$$x$$，$$y$$，$$24-\\left( x+y \\right)$$张，  则$$10x+20y+50\\left( 24-x-y \\right)=1000$$，  即$$40x+30y=200$$，$$4x+3y=20$$，  其中$$x$$，$$y$$都是正整数，由$$x\\geqslant 1$$知$$3y\\leqslant 16$$，  所以$$1\\leqslant y\\leqslant \\frac{16}{3}$$，  所以，$$y$$只能从$$1$$，$$2$$，$$3$$，$$4$$，$$5$$中取，  又$$3y=4\\left( 5-x \\right)$$，其中$$5-x$$是正整数，$$3$$与$$4$$是互质的，  所以，$$y$$中一定有一个因数$$4$$，  因此$$y$$只能取$$4$$，  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "方程组",
+    "knowledge_points": [
+     "方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:c9e7933551d74c079448ce3f61c30013",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果$$x$$，$$y$$满足$$2x+3y=15$$，$$6x+13y=41$$，则$$x+2y$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$5$$"
+    },
+    {
+     "key": "B",
+     "text": "$$7$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{15}{2}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$9$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$2x+3y=15$$，$$6x+13y=41$$，  由此可得：$$8x+16y=56$$，两边除以$$8$$得到$$x+2y=7$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "方程组",
+    "knowledge_points": [
+     "方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

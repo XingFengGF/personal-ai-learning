@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:b8921956449c46709d498b1bc4c3dec1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$p={{3}^{70}}$$，$$q={{5}^{56}}$$，$$r={{6}^{42}}$$，$$s={{17}^{28}}$$．这$$4$$个数中，最大的是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$p$$"
+    },
+    {
+     "key": "B",
+     "text": "$$q$$"
+    },
+    {
+     "key": "C",
+     "text": "$$r$$"
+    },
+    {
+     "key": "D",
+     "text": "$$s$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "观察到，$$70$$，$$56$$，$$42$$，$$28$$的最大公约数为$$14$$．  ∴题设中的四个数可化为  $$p={{3}^{70}}={{3}^{5\\times 4}}$$，  $$q={{5}^{56}}={{5}^{4\\times 14}}$$，  $$r={{6}^{42}}={{6}^{3\\times 14}}$$，  $$s={{17}^{28}}={{17}^{2\\times 14}}$$．  ∵$${{3}^{5}}=243$$，$${{5}^{4}}=625$$，$${{6}^{3}}=216$$，$${{17}^{2}}=289$$，  ∴这$$4$$个数中，最大的是$$q$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "其他实数的运算",
+    "knowledge_points": [
+     "其他实数的运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

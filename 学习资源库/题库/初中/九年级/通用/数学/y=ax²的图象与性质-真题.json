@@ -1,0 +1,1110 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:95aa646d27d94819b2a71b1307d7c34e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，抛物线的解析式为 $y=x{^{2}}$ ，点 $A{{}_{1}}$ 的坐标为 $\\left ({1,1}\\right )$ ，连接 $OA{{}_{1}}$ ：过A_{1}作 $A{{}_{1}}B{{}_{1}}\\bot OA{{}_{1}}$ ，分别交y轴、抛物线于点 $P{{}_{1}}$ 、 $B{{}_{1}}$ ：过 $B{{}_{1}}$ 作 $B{{}_{1}}A{{}_{2}}\\bot A{{}_{1}}B{{}_{1}}$ ，分别交y轴、抛物线于点 $P{{}_{2}}$ 、 $A{{}_{2}}$ ；​​​​​​​‌过 $A{{}_{2}}$ 作 $A{{}_{2}}B{{}_{2}}\\bot B{{}_{1}}A{{}_{2}}$ ，分别交y轴、抛物线于点 $P{{}_{3}}$ 、 $B{{}_{2}}$ …：按照如此规律进行下去，则点 $P{{}_{n}}$ （n为正整数）的坐标是．",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({0,n{^{2}}+n}\\right )$",
+    "expected": "$\\left ({0,n{^{2}}+n}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵点 $A{{}_{1}}$ 的坐标为 $\\left ({1,1}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴直线 $OA{{}_{1}}$ 的解析式为 $y=x$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $A{{}_{1}}B{{}_{1}}\\bot OA{{}_{1}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OP{{}_{1}}=2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $P{{}_{1}}(0,2)$ ，"
+    },
+    {
+     "step": 6,
+     "text": "设 $A{{}_{1}}P{{}_{1}}$ 的解析式为 $y=kx+b{{}_{1}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\begin{cases}k+b{{}_{1}}=1\\\\b{{}_{1}}=2\\end{cases}$ ，解得 $\\begin{cases}k=-1\\\\b{{}_{1}}=2\\end{cases}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "所以直线 $A{{}_{1}}P{{}_{1}}$ 的解析式为 $y=-x+2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解 $\\begin{cases}y=-x+2\\\\y=x{^{2}}\\end{cases}$ ，求得 $B{{}_{1}}(-2，4)$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $B{{}_{1}}P{{}_{2}}/\\mskip-4mu/OA{{}_{1}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "设 $B{{}_{1}}P{{}_{2}}$ 的解析式为 $y=x+b{{}_{2}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $-2+b{{}_{2}}=4$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $b{{}_{2}}=6$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $P{{}_{2}}(0，6)$ ，"
+    },
+    {
+     "step": 15,
+     "text": "解 $\\begin{cases}y=x+6\\\\y=x{^{2}}\\end{cases}$ 求得 $A{{}_{2}}(3,9)$ ，"
+    },
+    {
+     "step": 16,
+     "text": "设 $A{{}_{2}}P{{}_{3}}$ 的解析式为 $y=-x+b{{}_{3}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $-3+b{{}_{3}}=9$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $b{{}_{3}}=12$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $P{{}_{3}}(0,12)$ ，"
+    },
+    {
+     "step": 20,
+     "text": "．．．"
+    },
+    {
+     "step": 21,
+     "text": "∴ $P{{}_{n}}(0，n{^{2}}+n)$ ，"
+    },
+    {
+     "step": 22,
+     "text": "故答案为： $\\left ({0,n{^{2}}+n}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:81a245b9680f4993a162c6374eca534e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，过一点分别作坐标轴的垂线，若与坐标轴围成的矩形的周长与面积相等，则称这个点为“美好点”，如图，过点P分别作x轴，y轴的垂线，与坐标轴围成的矩形OAPB的周长与面积相等，则P为“美好点”．（1）在点M（2，2），N（4，4），Q（﹣6，3）中，是“美好点”的有；​​​​​​​‌（2）若“美好点”P（a，﹣3）在直线y＝x+b（b为常数）上，求a和b的值；（3）若“美好点”P恰好在抛物线y＝ $\\frac {1}{12}$x^{2}第一象限的图象上，在x轴上是否存在一点Q使得△POQ为直角三角形？若存在，请求出点Q的坐标；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）N、Q；（2）a＝6，b＝﹣9或a＝﹣6，b＝3；（3）存在，点Q的坐标为（6，0）或（ $\\frac {15}{2}$ ，0）．",
+    "values": [
+     "（1）N、Q；（2）a＝6，b＝﹣9或a＝﹣6，b＝3；（3）存在，点Q的坐标为（6，0）或（ $\\frac {15}{2}$ ，0）．"
+    ],
+    "expected": "（1）N、Q；（2）a＝6，b＝﹣9或a＝﹣6，b＝3；（3）存在，点Q的坐标为（6，0）或（ $\\frac {15}{2}$ ，0）．",
+    "reference": "（1）N、Q；（2）a＝6，b＝﹣9或a＝﹣6，b＝3；（3）存在，点Q的坐标为（6，0）或（ $\\frac {15}{2}$ ，0）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）对于M点，对应图形的周长为：2×（2+2）＝8，面积为2×2＝4≠8，故点M不是“美好点”；"
+    },
+    {
+     "step": 2,
+     "text": "对于点N，对应图形的周长为：2×（4+4）＝16，面积为4×4＝16，故点N是“美好点”；"
+    },
+    {
+     "step": 3,
+     "text": "对于点Q，对应图形的周长为：2×（6+3）＝18，面积为6×3＝18，故点Q是“美好点”；"
+    },
+    {
+     "step": 4,
+     "text": "故答案为：N、Q；"
+    },
+    {
+     "step": 5,
+     "text": "（2）对于P点，对应图形的周长为2×（|a|+3）＝2|a|+6，面积为3|a|，"
+    },
+    {
+     "step": 6,
+     "text": "∵点P是“美好点”，"
+    },
+    {
+     "step": 7,
+     "text": "∴2|a|+6＝3|a|，解得：a＝±6，"
+    },
+    {
+     "step": 8,
+     "text": "将P（a，﹣3）代入y＝x+b得：﹣3＝a+b，则b＝﹣3﹣a，"
+    },
+    {
+     "step": 9,
+     "text": "∴当a=6时，b=-9；当a=-6时，b=3，"
+    },
+    {
+     "step": 10,
+     "text": "故a＝6，b＝﹣9或a＝﹣6，b＝3；"
+    },
+    {
+     "step": 11,
+     "text": "（3）存在，理由如下："
+    },
+    {
+     "step": 12,
+     "text": "设点P的坐标为（m，n），则n＝ $\\frac {1}{12}$m^{2}（m＞0，n＞0），"
+    },
+    {
+     "step": 13,
+     "text": "由题意得：2m+2n＝mn，∴2m+ $\\frac {1}{6}$m^{2}＝ $\\frac {1}{12}$m^{3}，"
+    },
+    {
+     "step": 14,
+     "text": "解得：m＝6或﹣4（舍去）或0（舍去），"
+    },
+    {
+     "step": 15,
+     "text": "故点P的坐标为（6，3）；"
+    },
+    {
+     "step": 16,
+     "text": "设点Q的坐标为（x，0），"
+    },
+    {
+     "step": 17,
+     "text": "则PQ^{2}＝（x﹣6）^{2}+3^{2}＝（x﹣6）^{2}+9，"
+    },
+    {
+     "step": 18,
+     "text": "PO^{2}＝36+9＝45，"
+    },
+    {
+     "step": 19,
+     "text": "OQ^{2}＝x^{2}，"
+    },
+    {
+     "step": 20,
+     "text": "当∠POQ=90°时，∵点Q在x轴上，则∠POQ≠90°，此种情况不存在；"
+    },
+    {
+     "step": 21,
+     "text": "当∠PQO=90°时，则PO^{2}=PQ^{2}+OQ^{2}，∴45=（x﹣6）^{2}+9+x^{2}，解得x＝6或x=0（舍去）；"
+    },
+    {
+     "step": 22,
+     "text": "当∠OPQ=90°时，则OQ^{2}=PQ^{2}+OP^{2}，∴x^{2}=（x﹣6）^{2}+9+45，解得x＝ $\\frac {15}{2}$ ；"
+    },
+    {
+     "step": 23,
+     "text": "综上所述，符合条件的点Q的坐标为：（6，0）或（ $\\frac {15}{2}$ ，0）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "因式分解法解一元二次方程",
+     "求自变量的值或函数值",
+     "一次函数的图象和性质",
+     "勾股定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:66c27b9a7e2741d9826553b6f316f38b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，已知直线AB经过点（0，4），与抛物线y= $\\frac {1}{4}$ x^{2}交于A，B两点，其中点A的横坐标是 $-2$ ．(1）求这条直线的函数关系式及点B的坐标．(2）在x轴上是否存在点C，使得△ABC是直角三角形？若存在，求出点C的坐标，若不存在请说明理由．(3）过线段AB上一点P，作PM∥x轴，交抛物线于点M，点M在第一象限，点N（0，1），当点M的横坐标为何值时，MN+3MP的长度最大？最大值是多少？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）直线y= $\\frac {3}{2}$ x+4，点B的坐标为（8，16）；（2）点C的坐标为（﹣ $\\frac {1}{2}$ ，0），（0，0），（6，0），（32，0）；（3）当M的横坐标为6时，MN+3PM的长度的最大值是18．",
+    "values": [
+     "（1）直线y= $\\frac {3}{2}$ x+4，点B的坐标为（8，16）；（2）点C的坐标为（﹣ $\\frac {1}{2}$ ，0），（0，0），（6，0），（32，0）；（3）当M的横坐标为6时，MN+3PM的长度的最大值是18．"
+    ],
+    "expected": "（1）直线y= $\\frac {3}{2}$ x+4，点B的坐标为（8，16）；（2）点C的坐标为（﹣ $\\frac {1}{2}$ ，0），（0，0），（6，0），（32，0）；（3）当M的横坐标为6时，MN+3PM的长度的最大值是18．",
+    "reference": "（1）直线y= $\\frac {3}{2}$ x+4，点B的坐标为（8，16）；（2）点C的坐标为（﹣ $\\frac {1}{2}$ ，0），（0，0），（6，0），（32，0）；（3）当M的横坐标为6时，MN+3PM的长度的最大值是18．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵点A是直线与抛物线的交点，且横坐标为-2，"
+    },
+    {
+     "step": 2,
+     "text": "$y=\\frac {1}{4}\\times (-2){^{2}}=1$ ,A点的坐标为（-2，1），"
+    },
+    {
+     "step": 3,
+     "text": "设直线的函数关系式为y=kx+b，"
+    },
+    {
+     "step": 4,
+     "text": "将（0，4），（-2，1）代入得 $\\begin{cases}b=4\\\\-2k+b=1\\end{cases}$"
+    },
+    {
+     "step": 5,
+     "text": "解得 $\\begin{cases}k=\\frac {3}{2}\\\\b=4\\end{cases}$"
+    },
+    {
+     "step": 6,
+     "text": "∴y＝ $\\frac {3}{2}$x＋4"
+    },
+    {
+     "step": 7,
+     "text": "∵直线与抛物线相交，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\frac {3}{2}x+4=\\frac {1}{4}x{^{2}}$"
+    },
+    {
+     "step": 9,
+     "text": "解得：x=-2或x=8，"
+    },
+    {
+     "step": 10,
+     "text": "当x=8时，y=16，"
+    },
+    {
+     "step": 11,
+     "text": "∴点B的坐标为（8，16）；"
+    },
+    {
+     "step": 12,
+     "text": "（2）存在．"
+    },
+    {
+     "step": 13,
+     "text": "∵由A(－2，1)，B(8，16)可求得AB^{2}＝ $(8+2){^{2}}+(16-1){^{2}}$ =325"
+    },
+    {
+     "step": 14,
+     "text": "设点C(m，0)，"
+    },
+    {
+     "step": 15,
+     "text": "同理可得AC^{2}＝(m＋2)^{2}＋1^{2}＝m^{2}＋4m＋5，"
+    },
+    {
+     "step": 16,
+     "text": "BC^{2}＝(m－8)^{2}＋16^{2}＝m^{2}－16m＋320，"
+    },
+    {
+     "step": 17,
+     "text": "①若∠BAC＝90°，则AB^{2}＋AC^{2}＝BC^{2}，即325＋m^{2}＋4m＋5＝m^{2}－16m＋320，解得m＝－ $\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "②若∠ACB＝90°，则AB^{2}＝AC^{2}＋BC^{2}，即325＝m^{2}＋4m＋5＋m^{2}－16m＋320，解得m＝0或m＝6；"
+    },
+    {
+     "step": 19,
+     "text": "③若∠ABC＝90°，则AB^{2}＋BC^{2}＝AC^{2}，即m^{2}＋4m＋5＝m^{2}－16m＋320＋325，解得m＝32，"
+    },
+    {
+     "step": 20,
+     "text": "∴点C的坐标为(－ $\\frac {1}{2}$ ，0)，(0，0)，(6，0)，(32，0)"
+    },
+    {
+     "step": 21,
+     "text": "（3）设M(a， $\\frac {1}{4}$a^{2})，"
+    },
+    {
+     "step": 22,
+     "text": "则MN＝ $\\sqrt {a{^{2}}+{\\left({\\frac {1}{4}a{^{2}}-1}\\right)^{2}}}=\\frac {1}{4}a{^{2}}+1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "又∵点P与点M纵坐标相同，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\frac {3}{2}$x＋4＝ $\\frac {1}{4}$a^{2}，"
+    },
+    {
+     "step": 25,
+     "text": "∴x= $\\frac {a{^{2}}-16}{6}$  ，"
+    },
+    {
+     "step": 26,
+     "text": "∴点P的横坐标为 $\\frac {a{^{2}}-16}{6}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴MP＝a－ $\\frac {a{^{2}}-16}{6}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴MN＋3PM＝ $\\frac {1}{4}$a^{2}＋1＋3(a－ $\\frac {a{^{2}}-16}{6}$ )＝－ $\\frac {1}{4}$a^{2}＋3a＋9＝－ $\\frac {1}{4}$  (a－6)^{2}＋18，"
+    },
+    {
+     "step": 29,
+     "text": "∵－2⩽6⩽8，"
+    },
+    {
+     "step": 30,
+     "text": "∴当a＝6时，取最大值18，"
+    },
+    {
+     "step": 31,
+     "text": "∴当M的横坐标为6时，MN＋3PM的长度的最大值是18"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "二次函数的综合",
+     "勾股定理的逆定理",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b7c9f76038944836bdd61a4732ce32e6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，二次函数 $y=x{^{2}}-4$ 与 $x$ 轴交于 $A､B$ 两点（点 $A$ 在点 $B$ 左边），与 $y$ 轴交于 $C$ 点，若点 $D$ 坐标为 $\\left ({0,2}\\right )$ ，以 $D$ 点为圆心， $\\mathbf{R}$ 为半径作圆， $P$ 为 $\\odot D$ 上一动点，当 $\\mathrm{△}APC$ 面积最小为5时，则 $\\mathbf{R}=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {\\sqrt {5}}{5}$",
+    "expected": "$\\frac {\\sqrt {5}}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "过点D作DM⊥CA，交CA的延长线于点M，DM交 $\\odot D$ 于点P，此时 $\\mathrm{△}APC$ 面积最小，"
+    },
+    {
+     "step": 3,
+     "text": "∵二次函数 $y=x{^{2}}-4$ 与 $x$ 轴交于 $A､B$ 两点（点 $A$ 在点 $B$ 左边），与 $y$ 轴交于 $C$ 点，"
+    },
+    {
+     "step": 4,
+     "text": "∴A(-2，0)，C(0，-4)，即：OA=2，OC=4，AC= $\\sqrt {2{^{2}}+4{^{2}}}=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵点 $D$ 坐标为 $\\left ({0,2}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴OD=2，"
+    },
+    {
+     "step": 7,
+     "text": "∵∠ACO=∠DCM，"
+    },
+    {
+     "step": 8,
+     "text": "∴sin∠ACO=sin∠DCM，即： $\\frac {OA}{AC}=\\frac {DM}{CD}=\\frac {2}{2\\sqrt {5}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴DM=CD× $\\frac {2}{2\\sqrt {5}}$ =6× $\\frac {2}{2\\sqrt {5}}$ = $\\frac {6}{5}\\sqrt {5}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\mathrm{△}APC$ 面积最小值为5，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {1}{2}\\cdot AC\\cdot MP=\\frac {1}{2}\\times 2\\sqrt {5}\\times \\left ({\\frac {6}{5}\\sqrt {5}-R}\\right )=5$ ，解得：R= $\\frac {\\sqrt {5}}{5}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "故答案为： $\\frac {\\sqrt {5}}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "圆的基本认识"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ee6adb3c065148eebd226d90675cb850",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，对于点 $A(x,y)$ ，如果 $B(x,y^{′})$ 的纵坐标系满足 $y^{′}=x-y$ ，那么称点 $B$ 为点 $A$ 的“友好点”，(1)求点 $(5,3)$ 的“友好点”的坐标；​​​​​​​‌(2)如果点 $M(m,n)$ 的“友好点” $\\mathbf{N}$ 在函数 $y=\\frac {1}{4}x{^{2}}$ 的图象上，当 $0\\leqslant m\\leqslant 6$ 时，求线段 $MN$ 的最大值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({5,2}\\right )$(2)当 $0\\leqslant m\\leqslant 6$ 时，线段 $MN$ 的最大值是12",
+    "values": [
+     "(1) $\\left ({5,2}\\right )$(2)当 $0\\leqslant m\\leqslant 6$ 时，线段 $MN$ 的最大值是12"
+    ],
+    "expected": "(1) $\\left ({5,2}\\right )$(2)当 $0\\leqslant m\\leqslant 6$ 时，线段 $MN$ 的最大值是12",
+    "reference": "(1) $\\left ({5,2}\\right )$(2)当 $0\\leqslant m\\leqslant 6$ 时，线段 $MN$ 的最大值是12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：依题意可知： $A(x,y)$ 的“友好点”的坐标为 $B(x,x-y)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴点 $(5,3)$ 的“友好点”的坐标为： $(5,5-3)$ ，即 $\\left ({5,2}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故此题答案为： $\\left ({5,2}\\right )$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解∶ $\\because $ 点 $M\\left ({m,n}\\right )$ 的“友好点”是点 $N$ ，点 $N$ 在 $y=\\frac {1}{4}x{^{2}}$ 的图象上"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore m-n=\\frac {1}{4}m{^{2}}$"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore n=-\\frac {1}{4}m{^{2}}+m$"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore M\\left ({m,-\\frac {1}{4}m{^{2}}+m}\\right ),N\\left ({m,\\frac {1}{4}m{^{2}}}\\right )$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore MN=\\left |{-\\frac {1}{4}m{^{2}}+m-\\frac {1}{4}m{^{2}}}\\right |=\\left |{-\\frac {1}{2}m{^{2}}+m}\\right |$"
+    },
+    {
+     "step": 9,
+     "text": "①当 $0\\leqslant m<2$ 时， $-\\frac {1}{2}m{^{2}}+m\\geqslant 0$"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore MN=-\\frac {1}{2}m{^{2}}+m=-\\frac {1}{2}(m-1){^{2}}+\\frac {1}{2}$"
+    },
+    {
+     "step": 11,
+     "text": "$\\because -\\frac {1}{2}<0$ ，开口向下"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 当 $m=1$ 时，线段 $MN$ 的最大值为 $\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "②当 $2<m\\leqslant 6$ 时， $-\\frac {1}{2}m{^{2}}+m<0$"
+    },
+    {
+     "step": 14,
+     "text": "$MN=\\frac {1}{2}m{^{2}}-m=\\frac {1}{2}(m-1){^{2}}-\\frac {1}{2}$"
+    },
+    {
+     "step": 15,
+     "text": "$\\because \\frac {1}{2}>0$ ，开口向上．对称轴为直线 $x=1$"
+    },
+    {
+     "step": 16,
+     "text": "当 $m=6$ 时，线段 $MN$ 有最大值， $MN=\\frac {1}{2}\\times (6-1){^{2}}-\\frac {1}{2}=12$"
+    },
+    {
+     "step": 17,
+     "text": "综上所述，当 $0\\leqslant m\\leqslant 6$ 时，线段 $MN$ 的最大值是12．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "两点间的距离公式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:43d0262ca4244a8fb673fdfe53da6884",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知点 $A{{}_{1}}$ ， $A{{}_{2}}$ ， $\\ldots $ ， $A{{}_{2020}}$ 在函数 $y=x{^{2}}$ 位于第二象限的图象上，点 $B{{}_{1}}$ ， $B{{}_{2}}$ ， $\\ldots $ ， $B{{}_{2020}}$ 在函数 $y=x{^{2}}$ 位于第一象限的图象上，点 $C{{}_{1}}$ ， $C{{}_{2}}$ ， $\\ldots $ ， $C{{}_{2020}}$ 在 $y$ 轴的正半轴上，若四边形 $OA{{}_{1}}C{{}_{1}}B{{}_{1}}$ 、 $C{{}_{1}}A{{}_{2}}C{{}_{2}}B{{}_{2}}$ ， $\\ldots $ ， $C{{}_{2021}}A{{}_{2022}}C{{}_{2022}}B{{}_{2022}}$ 都是正方形，则正方形 $C{{}_{2021}}A{{}_{2022}}C{{}_{2022}}B{{}_{2022}}$ 的对角线长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$4044$",
+    "expected": "$4044$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because OA{{}_{1}}C{{}_{1}}B{{}_{1}}$ 是正方形，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore OB{{}_{1}}$ 与 $y$ 轴的夹角为 $45{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore OB{{}_{1}}$ 的解析式为 $y=x$ ，"
+    },
+    {
+     "step": 4,
+     "text": "联立方程组得： $\\begin{cases}y=x\\\\y=x{^{2}}\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得 $\\begin{cases}x=0\\\\y=0\\end{cases}$ 或 $\\begin{cases}x=1\\\\y=1\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore B{{}_{1}}$ 点的坐标是： $(1,1)$ ；"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore OB{{}_{1}}=\\sqrt {1{^{2}}+1{^{2}}}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore OC{{}_{1}}=2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore C{{}_{1}}\\left ({0,2}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because OB{{}_{1}}\\parallel C{{}_{1}}B{{}_{2}}$"
+    },
+    {
+     "step": 11,
+     "text": "∴直线 $C{{}_{1}}B{{}_{2}}$ 的解析式为： $y=x+2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "联立方程组得： $\\begin{cases}y=x+2\\\\y=x{^{2}}\\end{cases}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得 $\\begin{cases}x=-1\\\\y=1\\end{cases}$ 或 $\\begin{cases}x=2\\\\y=4\\end{cases}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore B{{}_{2}}$ 点的坐标是： $(2,4)$ ；"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore C{{}_{1}}B{{}_{2}}=\\sqrt {{\\left({0-2}\\right)^{2}}+{\\left({2-4}\\right)^{2}}}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore C{{}_{1}}C{{}_{2}}=\\sqrt {2}C{{}_{1}}B{{}_{2}}=4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\ldots $"
+    },
+    {
+     "step": 18,
+     "text": "依此类推，则正方形 $C{{}_{2021}}A{{}_{2022}}C{{}_{2022}}B{{}_{2022}}$ 的边长为 $2022\\sqrt {2}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴其对角线长为 $2022\\sqrt {2}\\times \\sqrt {2}=4044$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "规律型：图形的变化类",
+     "正方形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:21c95078250a43fab1e36e1e5573294e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "规定：若函数 $y{{}_{1}}$ 的图像与函数 $y{{}_{2}}$ 的图像有三个不同的公共点，则称这两个函数互为“兄弟函数”，其公共点称为“兄弟点”．(1)下列三个函数① $y=x+1$ ；​​​​​​​‌② $y=-\\frac {3}{x}$ ；③ $y=-x{^{2}}+1$ ，其中与二次函数 $y=2x{^{2}}-4x-3$ 互为“兄弟函数”的是（填写序号）；(2)若函数 $y{{}_{1}}=ax{^{2}}-5x+2\\left ({a\\ne 0}\\right )$ 与 $y{{}_{2}}=-\\frac {1}{x}$ 互为“兄弟函数”， $x=1$ 是其中一个“兄弟点”的横坐标．①求实数a的值；②直接写出另外两个“兄弟点”的横坐标是、；(3)若函数 $y{{}_{1}}=\\left |{x-m}\\right |$ （m为常数）与 $y{{}_{2}}=-\\frac {2}{x}$ 互为“兄弟函数”，三个“兄弟点”的横坐标分别为 $x{{}_{1}}，x{{}_{2}}，x{{}_{3}}$ ，且 $x{{}_{1}}<x{{}_{2}}<x{{}_{3}}$ ，求 $\\left ({x{{}_{2}}+x{{}_{3}}-2x{{}_{1}}}\\right ){^{2}}$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1)②；(2) $a=2$ ； $\\frac {3}{4}+\\frac {\\sqrt {17}}{4}$ 、 $\\frac {3}{4}-\\frac {\\sqrt {17}}{4}$ ；(3) $\\left ({x{{}_{2}}+x{{}_{3}}-2x{{}_{1}}}\\right ){^{2}}>16$",
+    "values": [
+     "(1)②；(2) $a=2$ ； $\\frac {3}{4}+\\frac {\\sqrt {17}}{4}$ 、 $\\frac {3}{4}-\\frac {\\sqrt {17}}{4}$ ；(3) $\\left ({x{{}_{2}}+x{{}_{3}}-2x{{}_{1}}}\\right ){^{2}}>16$"
+    ],
+    "expected": "(1)②；(2) $a=2$ ； $\\frac {3}{4}+\\frac {\\sqrt {17}}{4}$ 、 $\\frac {3}{4}-\\frac {\\sqrt {17}}{4}$ ；(3) $\\left ({x{{}_{2}}+x{{}_{3}}-2x{{}_{1}}}\\right ){^{2}}>16$",
+    "reference": "(1)②；(2) $a=2$ ； $\\frac {3}{4}+\\frac {\\sqrt {17}}{4}$ 、 $\\frac {3}{4}-\\frac {\\sqrt {17}}{4}$ ；(3) $\\left ({x{{}_{2}}+x{{}_{3}}-2x{{}_{1}}}\\right ){^{2}}>16$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：作出 $y=x+1$ ； $y=-\\frac {3}{x}$ ； $y=-x{^{2}}+1$ ； $y=2x{^{2}}-4x-3$ 图像，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore$   $y=-\\frac {3}{x}$ 与 $y=2x{^{2}}-4x-3$ 图像有三个不同的公共点，"
+    },
+    {
+     "step": 4,
+     "text": "根据“兄弟函数”定义，与二次函数 $y=2x{^{2}}-4x-3$ 互为“兄弟函数”的是②；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：① $\\because$ 函数 $y{{}_{1}}=ax{^{2}}-5x+2\\left ({a\\ne 0}\\right )$ 与 $y{{}_{2}}=-\\frac {1}{x}$ 互为“兄弟函数”， $x=1$ 是其中一个“兄弟点”的横坐标，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore y{{}_{1}}=a-3,y{{}_{2}}=-1$ ，则 $a-3=-1$ ，解得 $a=2$ ；"
+    },
+    {
+     "step": 7,
+     "text": "②联立 $\\left \\{\\hspace{-0.5em}\\begin{array}{l}y{{}_{1}}=2x{^{2}}-5x+2\\\\y{{}_{2}}=-\\frac {1}{x}\\end{array}\\hspace{-0.5em}\\right.$ ，即 $2x{^{3}}-5x{^{2}}+2x+1=0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because x=1$ 是其中一个解，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore$ 因式分解得 $\\left ({x-1}\\right )\\left ({2x{^{2}}-3x-1}\\right )=0$ ，则 $2x{^{2}}-3x-1=0$ ，解得 $x=\\frac {3\\pm \\sqrt {17}}{4}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore$ 另外两个“兄弟点”的横坐标是 $\\frac {3}{4}+\\frac {\\sqrt {17}}{4}$ 、 $\\frac {3}{4}-\\frac {\\sqrt {17}}{4}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（3）解：在平面直角坐标系中作出 $y{{}_{1}}=\\left |{x-m}\\right |$ （m为常数）与 $y{{}_{2}}=-\\frac {2}{x}$ 图像，如图所示："
+    },
+    {
+     "step": 13,
+     "text": "联立 $\\left \\{\\hspace{-0.5em}\\begin{array}{l}y{{}_{1}}=\\left |{x-m}\\right |\\\\y{{}_{2}}=-\\frac {2}{x}\\end{array}\\hspace{-0.5em}\\right.$  ，即 $\\left |{x-m}\\right |=-\\frac {2}{x}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "①当 $x-m\\mathrm{\\geqslant }0$ 时， $x-m=-\\frac {2}{x}$ ，即 $x{^{2}}-mx+2=0$ ，当 $Δ=m{^{2}}-8>0$ 时， $x=\\frac {m\\pm \\sqrt {m{^{2}}-8}}{2}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "②当 $x-m0$ ，则 $\\Delta =m{^{2}}+8>0$ ， $x=\\frac {m\\pm \\sqrt {m{^{2}}+8}}{2}$ ；"
+    },
+    {
+     "step": 16,
+     "text": "由图可知，两个函数的交点只能在第二象限，从而 $x<0$ ，再根据三个“兄弟点”的横坐标分别为 $x{{}_{1}}，x{{}_{2}}，x{{}_{3}}$ ，且 $x{{}_{1}}<x{{}_{2}}<x{{}_{3}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore x{{}_{1}}=\\frac {m-\\sqrt {m{^{2}}+8}}{2}$ ， $x{{}_{2}}=\\frac {m-\\sqrt {m{^{2}}-8}}{2}$ ， $x{{}_{3}}=\\frac {m+\\sqrt {m{^{2}}-8}}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore$  $\\left ({x{{}_{2}}+x{{}_{3}}-2x{{}_{1}}}\\right ){^{2}}=\\left ({\\frac {m-\\sqrt {m{^{2}}-8}}{2}+\\frac {m+\\sqrt {m{^{2}}-8}}{2}-2\\times \\frac {m-\\sqrt {m{^{2}}+8}}{2}}\\right ){^{2}}$"
+    },
+    {
+     "step": 19,
+     "text": "$=\\left ({m-m+\\sqrt {m{^{2}}+8}}\\right ){^{2}}$"
+    },
+    {
+     "step": 20,
+     "text": "$=\\left ({\\sqrt {m{^{2}}+8}}\\right ){^{2}}$"
+    },
+    {
+     "step": 21,
+     "text": "$=m{^{2}}+8$ ，"
+    },
+    {
+     "step": 22,
+     "text": "由 $m{^{2}}-8>0$ 得到 $m{^{2}}+8>16$ ，即 $\\left ({x{{}_{2}}+x{{}_{3}}-2x{{}_{1}}}\\right ){^{2}}>16$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "动点问题的函数图象",
+     "一次函数的图象和性质",
+     "二次函数的综合"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:19255619c4ea4bfb877c9d7d1cbbb342",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，在矩形 $ABCD$ 中， $AB=6$ ， $BC=8$ ，对角线 $AC$ 、 $BD$ 交于点 $O$ ．动点 $P$ 以每秒1个单位长度的速度从点 $\\mathrm{A}$ 出发，沿着 $A\\to O\\to B$ 运动，同时动点 $Q$ 从点 $B$ 出发，以相同的速度沿 $B\\to D$ 运动，设点 $P$ 、 $Q$ 运动的时间都为 $x\\left ({0<x<10}\\right )$ ，点 $P$ 到 $AB$ 的距离与点 $P$ 到 $BC$ 的距离的和为 $y{{}_{1}}$ ， $\\vartriangle BQC$ 的面积为 $y{{}_{2}}$ ．图1                              图2(1)请直接写出 $y{{}_{1}}$ ， $y{{}_{2}}$ 关于 $x$ 的函数关系式，并写出自变量的取值范围；(2)在给定的平面直角坐标系中画出 $y{{}_{1}}$ 的图象，并写出函数 $y{{}_{1}}$ 的一条性质；(3)结合函数图象，请直接写出当 $y{{}_{1}}<\\frac {x}{6}\\cdot y{{}_{2}}$ 时 $x$ 的取值范围．（近似值保留小数点后一位，误差不超过0.​​​​​​​‌2）",
+   "options": [],
+   "answer": {
+    "value": "(1) $y{{}_{1}}=\\begin{cases}\\frac {1}{5}x+6\\left ({0<x\\leqslant 5}\\right )\\\\-\\frac {7}{5}x+14\\left ({5<x<10}\\right )\\end{cases}$  $y{{}_{2}}=\\frac {12}{5}x\\left ({0<x<10}\\right )$(2)见解析(3) $4.1<x<10$",
+    "values": [
+     "(1) $y{{}_{1}}=\\begin{cases}\\frac {1}{5}x+6\\left ({0<x\\leqslant 5}\\right )\\\\-\\frac {7}{5}x+14\\left ({5<x<10}\\right )\\end{cases}$  $y{{}_{2}}=\\frac {12}{5}x\\left ({0<x<10}\\right )$(2)见解析(3) $4.1<x<10$"
+    ],
+    "expected": "(1) $y{{}_{1}}=\\begin{cases}\\frac {1}{5}x+6\\left ({0<x\\leqslant 5}\\right )\\\\-\\frac {7}{5}x+14\\left ({5<x<10}\\right )\\end{cases}$  $y{{}_{2}}=\\frac {12}{5}x\\left ({0<x<10}\\right )$(2)见解析(3) $4.1<x<10$",
+    "reference": "(1) $y{{}_{1}}=\\begin{cases}\\frac {1}{5}x+6\\left ({0<x\\leqslant 5}\\right )\\\\-\\frac {7}{5}x+14\\left ({5<x<10}\\right )\\end{cases}$  $y{{}_{2}}=\\frac {12}{5}x\\left ({0<x<10}\\right )$(2)见解析(3) $4.1<x<10$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：在矩形 $ABCD$ 中， $AB=CD=6,BC=AD=8$ ， $\\angle ABC=\\angle BAD=\\angle BCD=\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC=BD=\\sqrt {AB{^{2}}+BC{^{2}}}=\\sqrt {8{^{2}}+6{^{2}}}=10$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $AO=BO=CO=DO=5$ ，"
+    },
+    {
+     "step": 4,
+     "text": "当 $0<x\\leqslant 5$ 时，如图，作 $PF\\bot AB$ ， $PG\\bot BC$ ，垂足分别为点F和点G，"
+    },
+    {
+     "step": 6,
+     "text": "则 $\\angle AFP=\\angle CGP=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\sin \\angle BAC=\\frac {CB}{AC}=\\frac {PF}{AP}$ ， $\\sin \\angle BCA=\\frac {AB}{AC}=\\frac {PG}{PC}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "即 $\\frac {8}{10}=\\frac {PF}{x}$ ， $\\frac {6}{10}=\\frac {PG}{10-x}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $PF=\\frac {4}{5}x$ ， $PG=-\\frac {3}{5}x+6$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴当 $0<x\\leqslant 5$ 时， $y{{}_{1}}=PF+PG=\\frac {4}{5}x-\\frac {3}{5}x+6=\\frac {1}{5}x+6$ ，"
+    },
+    {
+     "step": 11,
+     "text": "当 $5<x<10$ 时，如图，作 $PM\\bot AB$ ， $PN\\bot BC$ ，垂足分别为点M和点N，"
+    },
+    {
+     "step": 13,
+     "text": "则 $\\angle BMP=\\angle PNB=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\sin \\angle ABD=\\frac {AD}{BD}=\\frac {PM}{BP}$ ， $\\sin \\angle CBD=\\frac {CD}{BD}=\\frac {PN}{PB}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "即 $\\frac {8}{10}=\\frac {PM}{10-x}$ ， $\\frac {6}{10}=\\frac {PN}{10-x}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $PM=-\\frac {4}{5}x+8$ ， $PN=-\\frac {3}{5}x+6$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴当 $5<x<10$ 时， $y{{}_{1}}=PN+PM=-\\frac {7}{5}x+14$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $y{{}_{1}}=\\begin{cases}\\frac {1}{5}x+6\\left ({0<x\\leqslant 5}\\right )\\\\-\\frac {7}{5}x+14\\left ({5<x<10}\\right )\\end{cases}$ ；"
+    },
+    {
+     "step": 19,
+     "text": "如图，作 $QE\\bot BC$ ，垂足为点E，"
+    },
+    {
+     "step": 21,
+     "text": "则 $\\angle BCD=\\angle BEQ=90{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\sin \\angle CBD=\\frac {CD}{BD}=\\frac {QE}{BQ}$ ，即 $\\frac {6}{10}=\\frac {QE}{x}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $QE=\\frac {3}{5}x$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵ $S{{}_{\\vartriangle BQE}}=\\frac {1}{2}BC·QE=\\frac {1}{2}\\times 8\\times \\frac {3}{5}x=\\frac {12}{5}x\\left ({0<x<10}\\right )$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $y{{}_{2}}=\\frac {12}{5}x\\left ({0<x<10}\\right )$ ；"
+    },
+    {
+     "step": 26,
+     "text": "（2）解：函数图象如图所示："
+    },
+    {
+     "step": 27,
+     "text": "在 $0<x\\leqslant 5$ 时，函数 $y{{}_{1}}$ 随着x的增大而增大； $5<x<10$ 时，函数 $y{{}_{1}}$ 随着x的增大而减小"
+    },
+    {
+     "step": 29,
+     "text": "（3）解：令 $y{{}_{3}}=\\frac {x}{6}·y{{}_{2}}=\\frac {x}{6}\\times \\frac {12}{5}x=\\frac {2}{5}x{^{2}}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "在（2）函数图象的基础上画出函数 $y{{}_{3}}$ 的图象，"
+    },
+    {
+     "step": 32,
+     "text": "根据图象估计当 $y{{}_{1}}<\\frac {x}{6}·y{{}_{2}}$ 时，即函数 $y{{}_{1}}$ 图象在函数 $y{{}_{3}}$ 图象下方，交点在 $4<x<5$ 之间，"
+    },
+    {
+     "step": 33,
+     "text": "令 $\\frac {1}{5}x+6=\\frac {2}{5}x{^{2}}$ ，即 $2x{^{2}}-x-30=0$ ，"
+    },
+    {
+     "step": 34,
+     "text": "解得： $x{{}_{1}}=\\frac {1+\\sqrt {241}}{4}\\approx 4.1,x{{}_{2}}=\\frac {1-\\sqrt {241}}{4}$ （舍去）"
+    },
+    {
+     "step": 35,
+     "text": "根据图象估计当 $y{{}_{1}}<\\frac {x}{6}·y{{}_{2}}$ 时，x的取值范围是 $4.1<x<10$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "列一次函数解析式",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ab4eadd044e34f939860dd108889931c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，抛物线 $y=x{^{2}}$ 在第一象限内经过的整数点（横坐标、纵坐标都为整数的点）依次为 $A{{}_{1}}$ ， $A{{}_{2}}$ ， $A{{}_{3}}$ … $A{{}_{n}}$ ，将抛物线 $y=x{^{2}}$ 沿直线 $L$ ： $y=x$ 向上平移，得到一系列抛物线，且满足下列条件：①抛物线的顶点 $M{{}_{1}}$ ， $M{{}_{2}}$ ， $M{{}_{3}}$ … $M{{}_{n}}$ ，都在直线 $L$ ： $y=x$ 上；​​​​​​​‌②抛物线依次经过点 $A{{}_{1}}$ ， $A{{}_{2}}$ ， $A{{}_{3}}$ … $A{{}_{n}}$ ；则顶点 $M{{}_{2024}}$ 的坐标为．",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({4047,4047}\\right )$",
+    "expected": "$\\left ({4047,4047}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设 $M{{}_{1}}\\left ({a{{}_{1}},a{{}_{1}}}\\right )$ ， $M{{}_{2}}\\left ({a{{}_{2}},a{{}_{2}}}\\right )$ ， $M{{}_{3}}\\left ({a{{}_{3}},a{{}_{3}}}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∵抛物线 $y=x{^{2}}$ 沿直线 $L$ ： $y=x$ 向上平移，抛物线的顶点 $M{{}_{1}}$ ， $M{{}_{2}}$ ， $M{{}_{3}}$ … $M{{}_{n}}$ ，都在直线 $L$ ： $y=x$ 上，"
+    },
+    {
+     "step": 3,
+     "text": "∴以 $M{{}_{1}}\\left ({a{{}_{1}},a{{}_{1}}}\\right )$ 为顶点的抛物线为 $y={\\left({x-a{{}_{1}}}\\right)^{2}}+a{{}_{1}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $y={\\left({x-a{{}_{1}}}\\right)^{2}}+a{{}_{1}}$ 与 $y=x{^{2}}$ 的交点为 $A{{}_{1}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ ${\\left({x-a{{}_{1}}}\\right)^{2}}+a{{}_{1}}=x{^{2}}$ ，即 $2a{{}_{1}}x=a{{}_{1}}{^{2}}+a{{}_{1}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $x=\\frac {1}{2}\\left ({a{{}_{1}}+1}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $A{{}_{1}}$ 为整数点，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $a{{}_{1}}=1$ ， $M{{}_{1}}\\left ({1,1}\\right )$ ；"
+    },
+    {
+     "step": 9,
+     "text": "∴以 $M{{}_{2}}\\left ({a{{}_{2}},a{{}_{2}}}\\right )$ 为顶点的抛物线为 $y={\\left({x-a{{}_{2}}}\\right)^{2}}+a{{}_{2}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $y={\\left({x-a{{}_{2}}}\\right)^{2}}+a{{}_{2}}$ 与 $y=x{^{2}}$ 的交点为 $A{{}_{2}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ ${\\left({x-a{{}_{2}}}\\right)^{2}}+a{{}_{2}}=x{^{2}}$ ，即 $2a{{}_{2}}x=a{{}_{2}}{^{2}}+a{{}_{2}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "解得： $x=\\frac {1}{2}\\left ({a{{}_{2}}+1}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $A{{}_{2}}$ 为整数点，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $a{{}_{2}}=3$ ， $M{{}_{2}}\\left ({3,3}\\right )$ ；"
+    },
+    {
+     "step": 15,
+     "text": "∴以 $M{{}_{3}}\\left ({a{{}_{3}},a{{}_{3}}}\\right )$ 为顶点的抛物线为 $y={\\left({x-a{{}_{3}}}\\right)^{2}}+a{{}_{3}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $y={\\left({x-a{{}_{3}}}\\right)^{2}}+a{{}_{3}}$ 与 $y=x{^{2}}$ 的交点为 $A{{}_{3}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ ${\\left({x-a{{}_{3}}}\\right)^{2}}+a{{}_{3}}=x{^{2}}$ ，即 $2a{{}_{3}}x=a{{}_{3}}{^{2}}+a{{}_{3}}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "解得： $x=\\frac {1}{2}\\left ({a{{}_{3}}+1}\\right )$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $A{{}_{3}}$ 为整数点，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $a{{}_{3}}=5$ ， $M{{}_{2}}\\left ({5,5}\\right )$ ；"
+    },
+    {
+     "step": 21,
+     "text": "∴ $M{{}_{n}}\\left ({2n-1,2n-1}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $M{{}_{2021}}\\left ({2\\times 2024-1,2\\times 2024-1}\\right )$ ，即 $M{{}_{2021}}\\left ({4047,4047}\\right )$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "y=ax²的图象与性质",
+    "knowledge_points": [
+     "y=ax²的图象与性质",
+     "规律型：图形的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

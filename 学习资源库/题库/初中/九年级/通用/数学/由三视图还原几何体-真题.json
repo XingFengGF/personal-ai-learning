@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:42d8672fc9f3423fbf21822013a483fe",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一个由13个完全相同的小立方块搭成的几何体，其最下面一层摆放了9个小立方块，它的主视图和左视图如图所示，则这个几何体的搭法共有种．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "3",
+    "expected": "3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意俯视图：除了A，B，C不能确定，其余位置上的小立方体是确定的数字如图所示．"
+    },
+    {
+     "step": 3,
+     "text": "∵由13个完全相同的小立方块搭成的几何体，其最下面一层摆放了9个小立方块，"
+    },
+    {
+     "step": 4,
+     "text": "∴A为1，B为2，C为2或A为2，B为2，C为1或A为2，B为1，C为2，"
+    },
+    {
+     "step": 5,
+     "text": "共三种情形，"
+    },
+    {
+     "step": 6,
+     "text": "故答案为：3．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "由三视图还原几何体",
+    "knowledge_points": [
+     "由三视图还原几何体"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

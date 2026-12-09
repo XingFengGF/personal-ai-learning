@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:6106d6148a044ef6904235e3436b1964",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a$$，$$b$$，$$c$$均不为$$0$$，若$$\\frac{x-y}{a}=\\frac{y-z}{b}=\\frac{z-x}{c}=abc ~\\textless{} ~0$$，则$$P\\left( ab,bc \\right)$$不可能在．",
+   "options": [
+    {
+     "key": "A",
+     "text": "第一象限"
+    },
+    {
+     "key": "B",
+     "text": "第二象限"
+    },
+    {
+     "key": "C",
+     "text": "第三象限"
+    },
+    {
+     "key": "D",
+     "text": "第四象限"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$abc \\textless{} 0$$，  ∴$$a$$，$$b$$，$$c$$中三个都是负数或两正数，一个是负数，当三个都是负数时：若``$$\\frac{x-y}{a}=abc$$，则$$x-y=a^{2}bc\\textgreater0$$，即$$x \\textgreater y$$，同理可得：$$y \\textgreater z$$，$$z \\textgreater x$$这三个式子不能同时成立，即$$a$$，$$b$$，$$c$$不能同时是负数．则$$P\\left( ab,bc \\right)$$不可能在第一象限．  所以选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整体思想",
+    "knowledge_points": [
+     "整体思想"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

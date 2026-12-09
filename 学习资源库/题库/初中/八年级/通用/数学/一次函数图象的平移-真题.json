@@ -1,0 +1,868 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6780f39a3ebf431b9d70f048e4b37432",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，直线 $l:y=kx+b$ 分别交x轴和y轴交于点 $A\\left ({a,0}\\right ),B\\left ({0,b}\\right )$ 且 $\\sqrt {a-4}+\\sqrt {3+b}=0$ ．（1）求直线 $AB$ 的解析式；​​​​​​​‌（2）若点P为x轴上一动点，且 $S{{}_{△ABP}}=\\frac {2}{3}S{{}_{△ABO}}$ ，求此时的P点坐标；（3）如图2，将直线 $AB$ 向上平移4个单位得到直线 $l^{′}$ ，平移后的直线 $l^{′}$ 经过点 $C\\left ({-4,m}\\right )$ ，若点M为平面内一点，且以A，B，C，M四点为顶点的四边形为平行四边形，请直接写出所有符合条件的点M的坐标．",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=\\frac {3}{4}x-3$ ；（2） $\\left ({\\frac {4}{3},0}\\right )$ 或 $\\left ({\\frac {20}{3},0}\\right )$ ；（3） $\\left ({0,1}\\right )$ 或 $\\left ({8,-1}\\right )$ 或 $\\left ({-8,-5}\\right )$",
+    "values": [
+     "（1） $y=\\frac {3}{4}x-3$ ；（2） $\\left ({\\frac {4}{3},0}\\right )$ 或 $\\left ({\\frac {20}{3},0}\\right )$ ；（3） $\\left ({0,1}\\right )$ 或 $\\left ({8,-1}\\right )$ 或 $\\left ({-8,-5}\\right )$"
+    ],
+    "expected": "（1） $y=\\frac {3}{4}x-3$ ；（2） $\\left ({\\frac {4}{3},0}\\right )$ 或 $\\left ({\\frac {20}{3},0}\\right )$ ；（3） $\\left ({0,1}\\right )$ 或 $\\left ({8,-1}\\right )$ 或 $\\left ({-8,-5}\\right )$",
+    "reference": "（1） $y=\\frac {3}{4}x-3$ ；（2） $\\left ({\\frac {4}{3},0}\\right )$ 或 $\\left ({\\frac {20}{3},0}\\right )$ ；（3） $\\left ({0,1}\\right )$ 或 $\\left ({8,-1}\\right )$ 或 $\\left ({-8,-5}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $\\sqrt {a-4}+\\sqrt {3+b}=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a-4=0$ ， $3+b=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $a=4$ ， $b=-3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $A\\left ({4,0}\\right )$ ， $B\\left ({0,-3}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "把 $A\\left ({4,0}\\right )$ ， $B\\left ({0,-3}\\right )$ 代入 $y=kx+b$ ，得"
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}4k+b=0\\\\b=-3\\end{cases}$ ，解得， $\\begin{cases}k=\\frac {3}{4}\\\\b=-3\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴直线 $AB$ 的解析式 $y=\\frac {3}{4}x-3$ ．"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：∵ $A\\left ({4,0}\\right )$ ， $B\\left ({0,-3}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $OA=4$ ， $OB=3$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $S{{}_{△ABP}}=\\frac {2}{3}S{{}_{△ABO}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {1}{2}AP\\cdot OB=\\frac {2}{3}\\times \\frac {1}{2}OA\\cdot OB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\left |{4-x{{}_{P}}}\\right |=\\frac {2}{3}\\times 4$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得， $x{{}_{P}}=\\frac {4}{3}$ ， $x{{}_{P}}=\\frac {20}{3}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴点P的坐标为 $\\left ({\\frac {4}{3},0}\\right )$ 或 $\\left ({\\frac {20}{3},0}\\right )$ ．"
+    },
+    {
+     "step": 15,
+     "text": "（3）解：∵直线 $AB$ 的解析式 $y=\\frac {3}{4}x-3$ ，将直线 $AB$ 向上平移4个单位得到直线 $l^{′}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴直线 $l^{′}$ 的解析式为 $y=\\frac {3}{4}x-3+4=\\frac {3}{4}x+1$ ，"
+    },
+    {
+     "step": 17,
+     "text": "把 $C\\left ({-4,m}\\right )$ 代入 $y=\\frac {3}{4}x+1$ ，得"
+    },
+    {
+     "step": 18,
+     "text": "$m=\\frac {3}{4}\\times \\left ({-4}\\right )+1=-2$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $C\\left ({-4,-2}\\right )$ ，"
+    },
+    {
+     "step": 20,
+     "text": "当以 $AC$ 为对角线的平行四边形 $ABCM$ 时，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $B\\left ({0,-3}\\right )$ ， $C\\left ({-4,-2}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $AB$ 向左平移4个单位，向上平移1个单位，可以得到 $MC$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $A\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴点M的坐标为 $\\left ({0,1}\\right )$ ；"
+    },
+    {
+     "step": 25,
+     "text": "当以 $AB$ 为对角线的平行四边形 $ACBM$ 时，"
+    },
+    {
+     "step": 26,
+     "text": "同理可得点M的坐标为 $\\left ({8,-1}\\right )$ ；"
+    },
+    {
+     "step": 27,
+     "text": "当以 $BC$ 为对角线的平行四边形 $ABMC$ 时，"
+    },
+    {
+     "step": 28,
+     "text": "同理可得点M的坐标为 $\\left ({-8,-5}\\right )$ ."
+    },
+    {
+     "step": 29,
+     "text": "综上，点M的坐标为 $\\left ({0,1}\\right )$ 或 $\\left ({8,-1}\\right )$ 或 $\\left ({-8,-5}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数图象的平移",
+    "knowledge_points": [
+     "一次函数图象的平移",
+     "一次函数的图象和性质",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0e029416a552483bb82949561ab9229e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系 $xOy$ 中，对于点 $P$ 和图形 $N$ ，给出如下定义：如果图形 $N$ 上存在点 $Q$ ，使得 $PQ=1$ ，那么称点 $P$ 为图形 $N$ 的“拉手点”．已知点 $A\\left ({-4,0}\\right )$ ， $B\\left ({0,4}\\right )$ ．(1)在点 $P{{}_{1}}\\left ({0,5}\\right )$ ， $P{{}_{2}}\\left ({-4,1}\\right )$ ， $P{{}_{3}}\\left ({-2,0}\\right )$ 中，线段 $AB$ 的“拉手点”是；​​​​​​​‌(2)若直线 $y=x+b$ 上存在线段 $AB$ 的“拉手点”，求 $b$ 的取值范围；(3) $O$ 是边长为 $a$ 的正方形 $CDEF$ 的对角线的交点，若正方形 $CDEF$ 上存在线段 $AB$ 的“拉手点”，直接写出 $a$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $P{{}_{1}},P{{}_{2}}$(2) $4-\\sqrt {2}\\leqslant b\\leqslant 4+\\sqrt {2}$(3) $4\\sqrt {2}-2\\leqslant a\\leqslant 4\\sqrt {2}+2$",
+    "values": [
+     "(1) $P{{}_{1}},P{{}_{2}}$(2) $4-\\sqrt {2}\\leqslant b\\leqslant 4+\\sqrt {2}$(3) $4\\sqrt {2}-2\\leqslant a\\leqslant 4\\sqrt {2}+2$"
+    ],
+    "expected": "(1) $P{{}_{1}},P{{}_{2}}$(2) $4-\\sqrt {2}\\leqslant b\\leqslant 4+\\sqrt {2}$(3) $4\\sqrt {2}-2\\leqslant a\\leqslant 4\\sqrt {2}+2$",
+    "reference": "(1) $P{{}_{1}},P{{}_{2}}$(2) $4-\\sqrt {2}\\leqslant b\\leqslant 4+\\sqrt {2}$(3) $4\\sqrt {2}-2\\leqslant a\\leqslant 4\\sqrt {2}+2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图， $P{{}_{1}}B=1,P{{}_{2}}A=1,$"
+    },
+    {
+     "step": 3,
+     "text": "所以，在点 $P{{}_{1}}\\left ({0,5}\\right )$ ， $P{{}_{2}}\\left ({-4,1}\\right )$ ， $P{{}_{3}}\\left ({-2,0}\\right )$ 中，线段 $AB$ 的“拉手点”是 $P{{}_{1}},P{{}_{2}}$ ,"
+    },
+    {
+     "step": 4,
+     "text": "故答案为 $P{{}_{1}},P{{}_{2}}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：如图，当直线 $y=x+b$ 在点B上方时，延长 $AB$ 交直线 $y=-x+b$ 于点C，设直线 $y=-x+b$ 与y轴交于点 ${\\rm \\mathit{D}，}y=-x+b$ 与x轴交于点N，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $A\\left ({-4,0}\\right )$ ， $B\\left ({0,4}\\right )$ ， $\\angle AOB=90{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OA=4，OB=4，$"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle OBA=\\angle OAB=45{}\\degree ,$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle CBD=45{}\\degree ,$"
+    },
+    {
+     "step": 11,
+     "text": "∵在直线 $y=-x+b$ 中， $x=0，y=b；y=0，x=b$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $DO=ON$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $\\angle DON=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle CDB=45{}\\degree =\\angle CBD$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle DCB=90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "此时点B到直线 $y=-x+b$ 的距离是 $BC$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴当 $BC=CD=1,$"
+    },
+    {
+     "step": 18,
+     "text": "则 $BD=\\sqrt {BC{^{2}}+CD{^{2}}}=\\sqrt {1{^{2}}+1{^{2}}}=\\sqrt {2}$ ,"
+    },
+    {
+     "step": 19,
+     "text": "过点B作 $BH\\bot DF\\left ({DF：y=x+b}\\right )$ ，"
+    },
+    {
+     "step": 20,
+     "text": "则 $BH=CD=1$ ，直线 $y=x+b$ 与线段 $AB$ 有“拉手点”，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $b=OB+BD=4+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "当往下平移也满足条件，即 $b\\leqslant 4+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "假设点 $D{{}_{1}}$ 满足 $DB=D{{}_{1}}B$ ，则符合直线 $y=x+b$ 上存在线段 $AB$ 的“拉手点”，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $DB=D{{}_{1}}B=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $b\\geqslant 4-\\sqrt {2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴直线 $y=x+b$ 上存在线段 $AB$ 的“拉手点”，则 $b$ 的取值范围为 $4-\\sqrt {2}\\leqslant b\\leqslant 4+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "（3）解：当线段 $AB$ 在正方形 $CDEF$ 内部时，如图，"
+    },
+    {
+     "step": 29,
+     "text": "由（2）知， $OD=4+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $OE=4+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "由勾股定理得 $DE=\\sqrt {OD{^{2}}+OE{^{2}}}=\\sqrt {2}OD=4\\sqrt {2}+2$ ,"
+    },
+    {
+     "step": 32,
+     "text": "∴ $a=4\\sqrt {2}+2$ ；"
+    },
+    {
+     "step": 33,
+     "text": "当线段 $AB$ 在正方形 $CDEF$ 外部时，过点E作 $EG\\bot AB$ 于点G，如图，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $\\angle GAE=45{}\\degree =\\angle GEA,$"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\vartriangle GEA$ 是等腰直角三角形，"
+    },
+    {
+     "step": 36,
+     "text": "当 $GE=1$ 时， $AE=\\sqrt {AG{^{2}}+GE{^{2}}}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $OE=OA-AE=4-\\sqrt {2},$"
+    },
+    {
+     "step": 38,
+     "text": "∴ $DE=\\sqrt {2}OE=4\\sqrt {2}-2$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴当正方形 $CDEF$ 上存在线段 $AB$ 的“拉手点”，则 $a$ 的取值范围为 $4\\sqrt {2}-2\\leqslant a\\leqslant 4\\sqrt {2}+2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数图象的平移",
+    "knowledge_points": [
+     "一次函数图象的平移",
+     "一次函数的图象和性质",
+     "勾股定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a16628024efd4c53a52f4580bbcd9375",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "函数 $y=2x$ 的图象向上平移1个单位长度，得到解析式是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$y=2x+1$",
+    "expected": "$y=2x+1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：函数 $y=2x$ 的图象向上平移 $1$ 个单位长度，得到解析式是 $y=2x+1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数图象的平移",
+    "knowledge_points": [
+     "一次函数图象的平移"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:73918a019ff84a1ebf4ff2a9d2805c32",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "观摩、学习是我们生活的一部分，而在观摩中与展览品保持一定的距离是一种文明的表现．某学校数学学习小组在平面直角坐标系有关研讨中，将到线段 $PQ$ 所在的直线距离为 $\\sqrt {3}$ 的直线，称为直线 $PQ$ 的“观察线”，并称观察线上到 $P$ ， $Q$ 两点距离和最小的点 $L$ 为线段 $PQ$ 的“最佳观察点”．（1）如果 $P\\left ({1,\\sqrt {3}}\\right ),Q\\left ({4,\\sqrt {3}}\\right )$ ，那么在点 $A\\left ({1,0}\\right ),B\\left ({\\frac {5}{2},2\\sqrt {3}}\\right ),C\\left ({\\sqrt {3},3}\\right )$ 中，处在直线 $PQ$ 的“观察线”上的是点；​​​​​​​‌（2）求直线 $y=x$ 的“观察线”的表达式．",
+   "options": [],
+   "answer": {
+    "value": "（1）A和B（2） $y=x+\\sqrt {6}$ 或 $y=x-\\sqrt {6}$",
+    "values": [
+     "（1）A和B（2） $y=x+\\sqrt {6}$ 或 $y=x-\\sqrt {6}$"
+    ],
+    "expected": "（1）A和B（2） $y=x+\\sqrt {6}$ 或 $y=x-\\sqrt {6}$",
+    "reference": "（1）A和B（2） $y=x+\\sqrt {6}$ 或 $y=x-\\sqrt {6}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $P\\left ({1,\\,\\sqrt {3}}\\right ),\\,Q\\left ({4,\\,\\sqrt {3}}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $PQ\\mathrm{/\\mskip-4mu/}x$ 轴，"
+    },
+    {
+     "step": 3,
+     "text": "∴到线段 $PQ$ 所在的直线距离为 $\\sqrt {3}$ 的直线为 $y=\\sqrt {3}-\\sqrt {3}=0$ 或 $y=\\sqrt {3}+\\sqrt {3}=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴纵坐标为0或为 $2\\sqrt {3}$ 的点在直线 $PQ$ 的“观察线”上，"
+    },
+    {
+     "step": 5,
+     "text": "∴在直线 $PQ$ 的“观察线”上点A和B；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：∵“观察线”到直线 $y=x$ 的距离为 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴“观察线”与直线 $y=x$ 平行，"
+    },
+    {
+     "step": 8,
+     "text": "设“观察线”的解析式为 $y=x+b$ ，"
+    },
+    {
+     "step": 9,
+     "text": "当“观察线”在直线 $y=x$ 上方时，设“观察线”与y轴交于E，与x轴交于G，过点E作直线 $y=x$ 的垂线，垂足为F，"
+    },
+    {
+     "step": 10,
+     "text": "在 $y=x+b$ 中，当 $x=0$ 时， $y=b$ ，当 $y=x+b=0$ 时， $x=-b$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $E\\left ({0,b}\\right )，G\\left ({-b,0}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $OG=OE=b$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle OEG=45{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $OF\\mathrm{/\\mskip-4mu/}EG$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $∠EOF=∠OEG=45{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\vartriangle EOF$ 是等腰直角三角形，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $OF=EF=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $OE=\\sqrt {EF{^{2}}+OF{^{2}}}=\\sqrt {6}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $b=\\sqrt {6}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴直线 $EG$ 解析式为 $y=x+\\sqrt {6}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "同理可得当“观察线”在直线 $y=x$ 下方时的解析式为 $y=x-\\sqrt {6}$ ；"
+    },
+    {
+     "step": 22,
+     "text": "综上所述，直线 $y=x$ 的“观察线”的表达式为 $y=x+\\sqrt {6}$ 或 $y=x-\\sqrt {6}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数图象的平移",
+    "knowledge_points": [
+     "一次函数图象的平移",
+     "一次函数的图象和性质",
+     "待定系数法求一次函数解析式",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:47819a3139dc4c5da0b1475a078d3809",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，一次函数 $y=-\\frac {1}{2}x+4$ 的图象与 $x$ 轴、 $y$ 轴分别交于点A、点 $B$ ，与正比例函数 $y=\\frac {3}{2}x$ 的图象交于点 $C$ ，将点 $C$ 向右平移1个单位，再向下平移6个单位得到点 $D$ ．(1)求 $OA$ 、 $OB$ 的长度和点 $D$ 的坐标；​​​​​​​‌(2)如图2，点 $P$ 是 $y$ 轴上一动点，当 $CP+PD$ 最小时，求点 $P$ 的坐标；(3)若点 $Q$ 是 $x$ 轴上一动点，当 $\\mathrm{△}OQD$ 为等腰三角形时，求出点 $Q$ 的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1) $OA=8$ ， $OB=4$ ， $D\\left ({3,-3}\\right )$(2)当 $CP+PD$ 最小时，点 $P$ 的坐标为 $\\left ({0,\\frac {3}{5}}\\right )$(3) $\\mathrm{△}OQD$ 为等腰三角形时，点 $Q$ 坐标为 $Q\\left ({-3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3,0}\\right )$ 或 $Q\\left ({6,0}\\right )$",
+    "values": [
+     "(1) $OA=8$ ， $OB=4$ ， $D\\left ({3,-3}\\right )$(2)当 $CP+PD$ 最小时，点 $P$ 的坐标为 $\\left ({0,\\frac {3}{5}}\\right )$(3) $\\mathrm{△}OQD$ 为等腰三角形时，点 $Q$ 坐标为 $Q\\left ({-3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3,0}\\right )$ 或 $Q\\left ({6,0}\\right )$"
+    ],
+    "expected": "(1) $OA=8$ ， $OB=4$ ， $D\\left ({3,-3}\\right )$(2)当 $CP+PD$ 最小时，点 $P$ 的坐标为 $\\left ({0,\\frac {3}{5}}\\right )$(3) $\\mathrm{△}OQD$ 为等腰三角形时，点 $Q$ 坐标为 $Q\\left ({-3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3,0}\\right )$ 或 $Q\\left ({6,0}\\right )$",
+    "reference": "(1) $OA=8$ ， $OB=4$ ， $D\\left ({3,-3}\\right )$(2)当 $CP+PD$ 最小时，点 $P$ 的坐标为 $\\left ({0,\\frac {3}{5}}\\right )$(3) $\\mathrm{△}OQD$ 为等腰三角形时，点 $Q$ 坐标为 $Q\\left ({-3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3,0}\\right )$ 或 $Q\\left ({6,0}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在 $y=-\\frac {1}{2}x+4$ 中，"
+    },
+    {
+     "step": 2,
+     "text": "当 $x=0$ 时， $y=4$ ，当 $y=0$ 时，由 $0=-\\frac {1}{2}x+4$ 得： $x=8$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $A\\left ({8,0}\\right )$ 、 $B\\left ({0,4}\\right )$ ．"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OA=8$ ， $OB=4$ ．"
+    },
+    {
+     "step": 5,
+     "text": "联立 $y=-\\frac {1}{2}x+4$ 与 $y=\\frac {3}{2}x$ ，解得： $\\begin{cases}x=2\\\\y=3\\end{cases}$ ．"
+    },
+    {
+     "step": 6,
+     "text": "∴点 $C\\left ({2,3}\\right )$ ．"
+    },
+    {
+     "step": 7,
+     "text": "由题意得：点 $D\\left ({3,-3}\\right )$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）作点 $D$ 关于 $y$ 轴的对称点 $D^{′}$ ，则 $D^{′}(-3,-3)$ ．"
+    },
+    {
+     "step": 9,
+     "text": "连接 $CD^{′}$ 交 $y$ 轴于点 $P^{′}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "连接 $P^{′}D$ ，此时 $CP^{′}+PD$ 最小．"
+    },
+    {
+     "step": 11,
+     "text": "设直线 $CD^{′}$ 的解析式为 $y=kx+b$ ，把点 $C\\left ({2,3}\\right )$ ， $D^{′}{\\left ({-3,-3}\\right )}$ 代入得："
+    },
+    {
+     "step": 12,
+     "text": "$\\begin{cases}2k+b=3\\\\-3k+b=-3\\end{cases}$ ．解得： $k=\\frac {6}{5}$ ， $b=\\frac {3}{5}$ ．"
+    },
+    {
+     "step": 13,
+     "text": "∴直线 $CD^{′}$ 的解析式为 $y=\\frac {6}{5}x+\\frac {3}{5}$ ．"
+    },
+    {
+     "step": 14,
+     "text": "当 $x=0$ 时， $y=\\frac {3}{5}$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∴点 $P^{′}{\\left ({0,\\frac {3}{5}}\\right )}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "即当 $CP+PD$ 最小时，点 $P$ 的坐标为 $\\left ({0,\\frac {3}{5}}\\right )$ ；"
+    },
+    {
+     "step": 17,
+     "text": "（3）设点 $Q\\left ({x,0}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $D\\left ({3,-3}\\right )$ ， $O\\left ({0,0}\\right )$"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore OD{^{2}}={\\left({3-0}\\right)^{2}}+{\\left({-3-0}\\right)^{2}}=18$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$OQ{^{2}}={\\left({x-0}\\right)^{2}}+{\\left({0-0}\\right)^{2}}=x{^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$DQ{^{2}}={\\left({x-3}\\right)^{2}}+{\\left({0+3}\\right)^{2}}={\\left({x-3}\\right)^{2}}+9$ ，"
+    },
+    {
+     "step": 22,
+     "text": "当 $\\mathrm{△}OQD$ 为等腰三角形时，可分三种情况："
+    },
+    {
+     "step": 23,
+     "text": "当 $OD=OQ$ 时，由 $18=x{^{2}}$ 得： $x=\\pm 3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $Q\\left ({-3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3\\sqrt {2},0}\\right )$ ，"
+    },
+    {
+     "step": 25,
+     "text": "当 $OD=DQ$ 时，由 $18={\\left({x-3}\\right)^{2}}+9$ 得："
+    },
+    {
+     "step": 26,
+     "text": "$x=6$ 或 $x=0$ （与 $O$ 重合，舍去），"
+    },
+    {
+     "step": 27,
+     "text": "∴ $Q\\left ({6,0}\\right )$ ，"
+    },
+    {
+     "step": 28,
+     "text": "当 $OQ=DQ$ 时，由 $x{^{2}}={\\left({x-3}\\right)^{2}}+9$ 得： $x=3$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $Q\\left ({3,0}\\right )$ ，"
+    },
+    {
+     "step": 30,
+     "text": "综上， $\\mathrm{△}OQD$ 为等腰三角形时，点 $Q$ 坐标为 $Q\\left ({-3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3\\sqrt {2},0}\\right )$ ，或 $Q\\left ({3,0}\\right )$ 或 $Q\\left ({6,0}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数图象的平移",
+    "knowledge_points": [
+     "一次函数图象的平移",
+     "一次函数的图象和性质",
+     "等腰三角形的性质",
+     "最短路径问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:470ca0d7e0cb4300bcf9cfc536bac0b9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，直线 $y=-3x-\\frac {5}{2}$ 交x轴于点A，交y轴于点B，直线 $y=-\\frac {3}{4}x+3$ 交x轴于点C，交y轴于点D（1）如图1，连接BC，求 $\\mathrm{△}BCD$ 的面积；​​​​​​​‌（2）如图2，在直线 $y=-\\frac {3}{4}x+3$ 上存在点E，使得 $∠ABE{\\rm{=}}{{4}}{{5}}{}\\degree $ ，求点E的坐标；（3）如图3，在（2）的条件下，连接 $OE$ ，过点E作 $CD$ 的垂线交y轴于点F，点P在直线 $EF$ 上，在平面中存在一点Q，使得以O，E，P，Q为顶点的四边形为矩形，请直接写出点Q的坐标．",
+   "options": [],
+   "answer": {
+    "value": "（1）11；（2） ${\\rm \\mathit{E}}\\left ({2,\\frac {3}{2}}\\right )$ ；（3）点Q的坐标为 $\\left ({\\frac {28}{25},-\\frac {21}{25}}\\right )$ 或 $\\left ({\\frac {3}{2},2}\\right )$ 或 $\\left ({-\\frac {3}{2},-2}\\right )$",
+    "values": [
+     "（1）11；（2） ${\\rm \\mathit{E}}\\left ({2,\\frac {3}{2}}\\right )$ ；（3）点Q的坐标为 $\\left ({\\frac {28}{25},-\\frac {21}{25}}\\right )$ 或 $\\left ({\\frac {3}{2},2}\\right )$ 或 $\\left ({-\\frac {3}{2},-2}\\right )$"
+    ],
+    "expected": "（1）11；（2） ${\\rm \\mathit{E}}\\left ({2,\\frac {3}{2}}\\right )$ ；（3）点Q的坐标为 $\\left ({\\frac {28}{25},-\\frac {21}{25}}\\right )$ 或 $\\left ({\\frac {3}{2},2}\\right )$ 或 $\\left ({-\\frac {3}{2},-2}\\right )$",
+    "reference": "（1）11；（2） ${\\rm \\mathit{E}}\\left ({2,\\frac {3}{2}}\\right )$ ；（3）点Q的坐标为 $\\left ({\\frac {28}{25},-\\frac {21}{25}}\\right )$ 或 $\\left ({\\frac {3}{2},2}\\right )$ 或 $\\left ({-\\frac {3}{2},-2}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：对于直线 $y=-3x-\\frac {5}{2}$ ，令 $x=0$ ，则 $y=-\\frac {5}{2}$ ，故点 $B\\left ({0{\\rm{,}}-\\frac {5}{2}}\\right )$ ；"
+    },
+    {
+     "step": 2,
+     "text": "对于 $y=-\\frac {3}{4}x+3$ ，令 $x=0$ ，则 $y=3$ ，令 $y=0$ ，即 $-\\frac {3}{4}x+3=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x=4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故点 $D(0{\\rm{,}}3)$ 、 $C(4{\\rm{,}}0)$ ，"
+    },
+    {
+     "step": 5,
+     "text": "则 $BD=3+\\frac {5}{2}=\\frac {11}{2}$ ， $OC=4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "所以， $\\mathrm{△}BCD$ 的面积 $=\\frac {1}{2}\\times BD\\times OC=\\frac {1}{2}\\times \\frac {11}{2}\\times 4=11$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：由题意， $∠ABE{\\rm{=}}{{4}}{{5}}{}\\degree $ ，观察图象可知，点E只能直线在 $AB$ 的右侧，过点E作 $BE$ 的垂线交 $AB$ 于点R，过点E作y轴的平行线交过点R与x轴的平行线于点G，交过点B与x轴的平行线于点H，如图2，"
+    },
+    {
+     "step": 9,
+     "text": "设点 $E\\left ({m{\\rm{,}}-\\frac {3}{4}m+3}\\right )$ ，点 $R\\left ({n{\\rm{,}}-3n-\\frac {5}{2}}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $∠ABE{\\rm{=}}{{4}}{{5}}{}\\degree $ ，故 $ER=EB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $\\angle REG+\\angle BEH=90{}\\degree ，\\angle BEH+\\angle EBH=90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle REG=\\angle EBH$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $\\angle EHB=\\angle RGE=90{}\\degree ，EB=ER$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\vartriangle EHB≌\\vartriangle RGE\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $RG=EH，BH=GE$ ，"
+    },
+    {
+     "step": 16,
+     "text": "即 $m=-3n-\\frac {5}{2}+\\frac {3}{4}m-3$ ， $-\\frac {3}{4}m+3+\\frac {5}{2}=m-n$ ，"
+    },
+    {
+     "step": 17,
+     "text": "解得， $\\begin{cases}m=2\\\\n=-2\\end{cases}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "故点 $E\\left ({2{\\rm{,}}\\frac {3}{2}}\\right )$ ；"
+    },
+    {
+     "step": 19,
+     "text": "（3）解：如图3，设 $EF$ 交x轴于点M，"
+    },
+    {
+     "step": 21,
+     "text": "∵点 $E\\left ({2{\\rm{,}}\\frac {3}{2}}\\right ){\\rm{,}}C\\left ({4{\\rm{,}}0}\\right ){\\rm{,}}D\\left ({0{\\rm{,}}3}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $EC=\\sqrt {{\\left({4-2}\\right)^{2}}+{\\left({\\frac {3}{2}}\\right)^{2}}}=\\frac {5}{2}$ ， $CD=\\sqrt {3{^{2}}+4{^{2}}}=5$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵过点E作 $CD$ 的垂线交y轴于点F，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle MEC=90{}\\degree $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\vartriangle CEM∽\\vartriangle COD$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\frac {CM}{CD}=\\frac {CE}{CO}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\frac {CM}{5}=\\frac {\\frac {5}{2}}{4}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "解得： $CM=\\frac {25}{8}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $OM=4-\\frac {25}{8}=\\frac {7}{8}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "设直线 $EF$ 的表达式为 $y=kx+b$ ，"
+    },
+    {
+     "step": 31,
+     "text": "把 $E\\left ({2{\\rm{,}}\\frac {3}{2}}\\right ){\\rm{,}}$  $M\\left ({\\frac {7}{8},0}\\right )$ 代入 $y=kx+b$ ，得："
+    },
+    {
+     "step": 32,
+     "text": "$\\begin{cases}2k+b=\\frac {3}{2}\\\\\\frac {7}{8}k+b=0\\end{cases}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "解得， $\\begin{cases}k=\\frac {4}{3}\\\\b=-\\frac {7}{6}\\end{cases}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "所以，直线 $EF$ 的表达式为 $y=\\frac {4}{3}x-\\frac {7}{6}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "设点 $P\\left ({a{\\rm{,}}\\frac {4}{3}a-\\frac {7}{6}}\\right )$ ，点 $Q(s{\\rm{,}}t)$ ，"
+    },
+    {
+     "step": 36,
+     "text": "点O向右平移2个单位向上平移 $\\frac {3}{2}$ 个单位得到E，"
+    },
+    {
+     "step": 37,
+     "text": "同样点 $P\\left ({Q}\\right )$ 向右平移2个单位向上平移 $\\frac {3}{2}$ 个单位得到 $Q\\left ({P}\\right )$ ，"
+    },
+    {
+     "step": 38,
+     "text": "当点P在点Q的下方时，则 $a+2=s$ 且 $\\frac {4}{3}a-\\frac {7}{6}+\\frac {3}{2}=t$ ①，"
+    },
+    {
+     "step": 39,
+     "text": "$OE=OP$ ，即 $2{^{2}}+{\\left({\\frac {3}{2}}\\right)^{2}}=a{^{2}}+{\\left({\\frac {4}{3}a-\\frac {7}{6}}\\right)^{2}}$ ②，"
+    },
+    {
+     "step": 40,
+     "text": "联立①②并解得：a=2或 $-\\frac {22}{25}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "故点Q的坐标为 $\\left ({\\frac {28}{25}{\\rm{,}}-\\frac {21}{25}}\\right )$ （不合题意的值已舍去）；"
+    },
+    {
+     "step": 42,
+     "text": "当点P在点Q的上方时，"
+    },
+    {
+     "step": 43,
+     "text": "同理可得，点Q的坐标为 $\\left ({\\frac {3}{2}{\\rm{,}}2}\\right )$ 或 $\\left ({-\\frac {3}{2}{\\rm{,}}-2}\\right )$ ．"
+    },
+    {
+     "step": 44,
+     "text": "综上，点Q的坐标为 $\\left ({\\frac {28}{25}{\\rm{,}}-\\frac {21}{25}}\\right )$ 或 $\\left ({\\frac {3}{2}{\\rm{,}}2}\\right )$ 或 $\\left ({-\\frac {3}{2}{\\rm{,}}-2}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数图象的平移",
+    "knowledge_points": [
+     "一次函数图象的平移",
+     "一次函数的图象和性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

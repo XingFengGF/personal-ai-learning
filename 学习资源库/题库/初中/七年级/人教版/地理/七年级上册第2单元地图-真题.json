@@ -1,0 +1,273 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:geography:train:857",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "geography",
+   "question_type": "fill",
+   "stem": "判断题（正确用 T 表示，错误用 F 表示）\n（1）实际上，地球上存在一个假想的地轴。__(判断对错)\n（2）在陡峭的地方，等高线通常比较稀疏。__(判断对错)\n（3）比例尺越大，表示的地理范围越大。__(判断对错)\n（4）世界上最高的山是珠穆朗玛峰。__(判断对错)\n（5）地图上的指向标一般指向南方。__(判断对错)\n（6）地球的公转导致了四季变化、昼夜长短变化和五带的划分。__(判断对错)\n（7）本初子午线又称为赤道。__(判断对错)",
+   "options": [],
+   "answer": {
+    "value": "F；F；F；T；F；T；F",
+    "values": [
+     "F",
+     "F",
+     "F",
+     "T",
+     "F",
+     "T",
+     "F"
+    ],
+    "expected": "F；F；F；T；F；T；F",
+    "reference": "F；F；F；T；F；T；F"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 地球实际上并不存在物理意义上的地轴，所谓地轴是一个假想的轴，用来说明地球的自转。\n(2) 在陡峭的地方，等高线会更密集，因为在单位水平距离内垂直高度的变化更大。\n(3) 比例尺越大，表示图上单位长度代表的实际距离更小，表示的地理范围也就更小。\n(4) 珠穆朗玛峰是世界上最高的山峰，高度为8848.86米。\n(5) 地图上的指向标通常指向北方，而不是南方。\n(6) 地球的公转导致了四季变化、单一半球的昼夜长短变化，同时也是五带划分的基础。\n(7) 本初子午线是0°经线，而赤道是0°纬线，它们的功能和意义不同。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七年级上册 第2单元 地图",
+    "unit": "地球与地图",
+    "knowledge_points": [
+     "纬线和纬度",
+     "学会阅读地图",
+     "等高线与地形图的判读",
+     "地球公转产生的现象"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:geography:train:1232",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "geography",
+   "question_type": "fill",
+   "stem": "比较图幅相同的亚洲地图和中国地图，比例尺更大的地图是__地图；在一幅等高线地形图中，等高线较密的区域比等高线稀疏的区域坡度更__（陡或缓）。",
+   "options": [],
+   "answer": {
+    "value": "中国；陡",
+    "values": [
+     "中国",
+     "陡"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，比较亚洲地图和中国地图，由于它们的图幅大小相同，比例尺越大的地图所表示的范围越小，细节越丰富，因此比例尺较大的是表示范围较小、细节较丰富的中国地图。其次，观察等高线地形图，等高线越密集，表示相邻高度之间的水平距离越短，因此坡度越陡；相反，等高线稀疏则表示坡度较缓。基于上述分析，可以得出结论：比例尺较大的地图是中国地图；在一幅等高线地形图上，等高线密集处的坡度较陡。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七年级上册 第2单元 地图",
+    "unit": "地球与地图",
+    "knowledge_points": [
+     "地图三要素（比例尺、方向、图例和注记）",
+     "等高线与地形图的判读"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:geography:train:1389",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "geography",
+   "question_type": "choice",
+   "stem": "判定以下陈述的对错：地形剖面图能够直观展示地面沿某一方向的高低起伏情况。__",
+   "options": [
+    {
+     "key": "A",
+     "text": "正确"
+    },
+    {
+     "key": "B",
+     "text": "错误"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "地形剖面图是一种通过连接沿某条直线方向上各点的地面高度数据，展示地形变化的图表。因此，它能够清晰地反映出地面在该方向上的高低起伏情况。简单来说，地形剖面图就像切开一个物体后看到的剖面，能够让我们直观地理解地形的起伏变化。这种图表在地理学习和研究中非常重要，有助于理解地形的变化。因此，题目中的陈述是正确的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七年级上册 第2单元 地图",
+    "unit": "地球与地图",
+    "knowledge_points": [
+     "等高线与地形图的判读"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:geography:train:1437",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "geography",
+   "question_type": "fill",
+   "stem": "中心高，边缘低：__位于两座山之间：__相同高度线重叠的地方：__相同高度线向低处凸，表示中间__，为__相同高度线向高处凸，表示中间__，为__．",
+   "options": [],
+   "answer": {
+    "value": "山地；鞍部；陡崖；高；山脊；低；山谷",
+    "values": [
+     "山地",
+     "鞍部",
+     "陡崖",
+     "高",
+     "山脊",
+     "低",
+     "山谷"
+    ],
+    "expected": "山地；鞍部；陡崖；高；山脊；低；山谷",
+    "reference": "山地；鞍部；陡崖；高；山脊；低；山谷"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先要理解相同高度线地图上相同高度线的基本知识：\n1. 当地形中心高于边缘，形成的是山地地形，因此答案的第一部分应为'山地'；\n2. 位于两座山之间的低洼处是鞍部；\n3. 相同高度线之间的距离表示地形的陡峭程度，相同高度线重叠表示该处地形变化非常陡峭，即陡崖；\n4. 当相同高度线向较低的地方凸出，说明凸出的部分地形较高，形成了山脊；\n5. 相反，相同高度线向较高处凸出，表示凸出部分地形较低，这里一般形成山谷。\n综上所述，可以确定答案中的第一部分应修正为'山地'。本题考查的是对相同高度线地形图的基本识图能力，重点是五种地形类型的认识。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七年级上册 第2单元 地图",
+    "unit": "地球与地图",
+    "knowledge_points": [
+     "等高线与地形图的判读"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:geography:train:1484",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "geography",
+   "question_type": "fill",
+   "stem": "在地形图中，如果等高线分布较紧密，则表示坡度较大；如果等高线分布较稀疏，则表示坡度较小。 选项: A. 错误 B. 正确",
+   "options": [],
+   "answer": {
+    "value": "B",
+    "values": [
+     "B"
+    ],
+    "expected": "B",
+    "reference": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在地形图上，等高线的分布密度是判断地形坡度的重要依据。等高线密集的区域表示高度在水平距离内变化较快，也就是坡度较陡；相反，等高线稀疏的区域则表示高度在相同的水平距离内变化较缓，也就是坡度较平缓。因此，这个选项是正确的。在实际应用中，比如登山时，应选择等高线较稀疏的路径，因为那里坡度较缓，更便于行走。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七年级上册 第2单元 地图",
+    "unit": "地球与地图",
+    "knowledge_points": [
+     "等高线与地形图的判读"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:geography:train:1491",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "geography",
+   "question_type": "choice",
+   "stem": "判断以下陈述是否正确：丙位置是山脊，因此容易形成河流。",
+   "options": [
+    {
+     "key": "A",
+     "text": "正确"
+    },
+    {
+     "key": "B",
+     "text": "错误"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "丙位置由于位于等高线向内弯曲的部分，表明这是一个低洼区域，也就是山谷。山谷地形倾向于汇集水流，因此更容易形成河流。而山脊是地势较高的部分，不容易积水，所以不利于河流的发育。因此，该陈述是错误的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七年级上册 第2单元 地图",
+    "unit": "地球与地图",
+    "knowledge_points": [
+     "等高线与地形图的判读"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

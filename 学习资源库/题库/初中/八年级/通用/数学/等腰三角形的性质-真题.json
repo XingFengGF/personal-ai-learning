@@ -1,0 +1,193 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c83774218b9c4cb68bb2aa757ff0e2a9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：如图，在 $\\vartriangle ABC$ 中， $AB=AC=12$ ， $BC=9$ ，点 $D$ 为AB的中点．（1）如果点 $P$ 在线段 $BC$ 上以每秒 $3$ 个单位的速度由 $B$ 点向 $C$ 点运动，同时，点 $Q$ 在线段 $CA$ 上由 $C$ 点向 $A$ 点运动，运动的时间 $t$ 秒．①若点 $Q$ 的运动速度与点 $P$ 的运动速度相等， $t=1$ 时， $\\mathrm{△}BPD$ 与 $\\vartriangle CQP$ 是否全等？请说明理由；​​​​​​​‌②若点 $Q$ 的运动速度与点 $P$ 的运动速度不相等，当 $\\mathrm{△}BPD$ 与 $\\vartriangle CQP$ 全等时，求点 $Q$ 的运动速度．（2）若点 $Q$ 以（1）②中的运动速度从点 $C$ 出发，点 $P$ 以原来的运动速度从点 $B$ 同时出发，都逆时针沿 $\\vartriangle ABC$ 三边运动，则经过多长时间，点 $P$ 与点 $Q$ 第一次在 $\\vartriangle ABC$ 的哪条边上相遇？此时相遇点距离 $B$ 点的路程是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）①△BPD≌△CQP，理由见解析；②点Q的运动速度是4厘米/秒；（2）经过了24秒，点P与点Q第一次在BC边上相遇，此时相遇点距离B点的路程是6厘米．",
+    "values": [
+     "（1）①△BPD≌△CQP，理由见解析；②点Q的运动速度是4厘米/秒；（2）经过了24秒，点P与点Q第一次在BC边上相遇，此时相遇点距离B点的路程是6厘米．"
+    ],
+    "expected": "（1）①△BPD≌△CQP，理由见解析；②点Q的运动速度是4厘米/秒；（2）经过了24秒，点P与点Q第一次在BC边上相遇，此时相遇点距离B点的路程是6厘米．",
+    "reference": "（1）①△BPD≌△CQP，理由见解析；②点Q的运动速度是4厘米/秒；（2）经过了24秒，点P与点Q第一次在BC边上相遇，此时相遇点距离B点的路程是6厘米．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）①∵t=1（秒），"
+    },
+    {
+     "step": 2,
+     "text": "∴BP=CQ=3（厘米），"
+    },
+    {
+     "step": 3,
+     "text": "∵AB=12，D为AB中点，"
+    },
+    {
+     "step": 4,
+     "text": "∴BD=6（厘米），"
+    },
+    {
+     "step": 5,
+     "text": "又∵PC=BC-BP=9-3=6（厘米），"
+    },
+    {
+     "step": 6,
+     "text": "∴PC=BD，"
+    },
+    {
+     "step": 7,
+     "text": "∵AB=AC，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠B=∠C，"
+    },
+    {
+     "step": 9,
+     "text": "在△BPD与△CQP中，"
+    },
+    {
+     "step": 10,
+     "text": "$\\begin{cases}BP=CQ\\\\\\angle B=\\angle C\\\\BD=PC\\end{cases}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴△BPD≌△CQP（SAS）；"
+    },
+    {
+     "step": 12,
+     "text": "②∵VP≠VQ，"
+    },
+    {
+     "step": 13,
+     "text": "∴BP≠CQ，"
+    },
+    {
+     "step": 14,
+     "text": "又∵∠B=∠C，"
+    },
+    {
+     "step": 15,
+     "text": "要使△BPD≌△CPQ，只能BP=CP=4.5，"
+    },
+    {
+     "step": 16,
+     "text": "∵△BPD≌△CPQ，"
+    },
+    {
+     "step": 17,
+     "text": "∴CQ=BD=6．"
+    },
+    {
+     "step": 18,
+     "text": "∴点P的运动时间t= $\\frac {BP}{3}$ = $\\frac {4.5}{3}$ =1.5（秒），"
+    },
+    {
+     "step": 19,
+     "text": "此时VQ= $\\frac {CQ}{t}$ = $\\frac {6}{1.5}$ =4（厘米/秒）；"
+    },
+    {
+     "step": 20,
+     "text": "答：点Q的运动速度是4厘米/秒；"
+    },
+    {
+     "step": 21,
+     "text": "（2）因为VQ＞VP，只能是点Q追上点P，即点Q比点P多走AB+AC的路程，"
+    },
+    {
+     "step": 22,
+     "text": "设经过x秒后P与Q第一次相遇，依题意得4x=3x+2×12，"
+    },
+    {
+     "step": 23,
+     "text": "解得x=24（秒），"
+    },
+    {
+     "step": 24,
+     "text": "此时P运动了24×3=72（厘米），"
+    },
+    {
+     "step": 25,
+     "text": "又∵△ABC的周长为33厘米，72=33×2+6，"
+    },
+    {
+     "step": 26,
+     "text": "∴点P、Q在BC边上相遇，即经过了24秒，点P与点Q第一次在BC边上相遇，此时相遇点距离B点的路程是6厘米．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "等腰三角形的性质",
+    "knowledge_points": [
+     "等腰三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7f02d48ad591451abe0715f0dec4c0c6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "（新考法）如图，在△ABC中，AB＝AC＝13，AD＝12，BC＝10，AD平分∠BAC，E是线段AC上的动点，P是线段AD上的动点，则△ABC的面积为，PC＋PE的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "60；$\\frac{120}{13}$",
+    "values": [
+     "60；$\\frac{120}{13}$"
+    ],
+    "expected": "60；$\\frac{120}{13}$",
+    "reference": "60；$\\frac{120}{13}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵AB＝AC，AD平分∠BAC，∴AD⊥BC，AD为BC边上的中线，∴S_{△}_{ABC}＝ $\\frac{1}{2}$ ×BC×AD＝ $\\frac{1}{2}$ ×10×12＝60.如图，∵AD为BC的垂直平分线，∴E关于AD的对称点E′在AB上，连接CE′交AD于点P，过C作CH⊥AB于H，交AD于P′，PC＋PE＝PE′＋PC＝CE′⩾CH，∴PC＋PE的最小值为CH，此时，E′与H重合，P与P′重合，E为H关于AD的对称点．∵CH⊥AB，∴S_{△}_{ABC}＝ $\\frac{1}{2}$ ×AB×CH＝ $\\frac{1}{2}$ ×13×CH＝ $\\frac{13}{2}$CH，∴ $\\frac{13}{2}$CH＝60，∴CH＝ $\\frac{120}{13}$ ，∴PC＋PE的最小值为 $\\frac{120}{13}$ .故答案为60， $\\frac{120}{13}$ ."
+    },
+    {
+     "step": 3,
+     "text": "【关键点拨】"
+    },
+    {
+     "step": 4,
+     "text": "利用等腰三角形的对称性，将E点转换到AB上，从而利用垂线段最短的性质求得PE＋PC的最小值."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "等腰三角形的性质",
+    "knowledge_points": [
+     "等腰三角形的性质",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

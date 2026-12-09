@@ -1,0 +1,253 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3b6abfa561c54010bc66f2f44aebb18f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在四边形ABCD中，AD∥BC，∠B＝90°，且AD＝12cm，AB＝8cm，DC＝10cm，若动点P从A点出发，以每秒2cm的速度沿线段AD向点D运动；​​​​​​​‌动点Q从C点出发以每秒3cm的速度沿CB向B点运动，当P点到达D点时，动点P、Q同时停止运动，设点P、Q同时出发，并运动了t秒，回答下列问题：（1）BC＝cm；（2）当t＝秒时，四边形PQBA成为矩形．（3）当t为多少时，PQ＝CD？（4）是否存在t，使得 ${\\rm △\\mathit{DQC}}$ 是等腰三角形？若存在，请求出t的值；若不存在，说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）18；（2） $\\frac {18}{5}$ ；（3） $\\frac {12}{5}$ 或 $\\frac {24}{5}$ ；（4）存在t，使得 ${\\rm △\\mathit{DQC}}$ 是等腰三角形，此时t的值为 $\\frac {10}{3}$ 秒或4秒或 $\\frac {25}{9}$ 秒．",
+    "values": [
+     "（1）18；（2） $\\frac {18}{5}$ ；（3） $\\frac {12}{5}$ 或 $\\frac {24}{5}$ ；（4）存在t，使得 ${\\rm △\\mathit{DQC}}$ 是等腰三角形，此时t的值为 $\\frac {10}{3}$ 秒或4秒或 $\\frac {25}{9}$ 秒．"
+    ],
+    "expected": "（1）18；（2） $\\frac {18}{5}$ ；（3） $\\frac {12}{5}$ 或 $\\frac {24}{5}$ ；（4）存在t，使得 ${\\rm △\\mathit{DQC}}$ 是等腰三角形，此时t的值为 $\\frac {10}{3}$ 秒或4秒或 $\\frac {25}{9}$ 秒．",
+    "reference": "（1）18；（2） $\\frac {18}{5}$ ；（3） $\\frac {12}{5}$ 或 $\\frac {24}{5}$ ；（4）存在t，使得 ${\\rm △\\mathit{DQC}}$ 是等腰三角形，此时t的值为 $\\frac {10}{3}$ 秒或4秒或 $\\frac {25}{9}$ 秒．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）根据题意得：PA=2tcm，CQ=3tcm，则 ${\\rm \\mathit{PD}=\\mathit{AD}-\\mathit{PA}=(12-2\\mathit{t})cm，}0\\leqslant t\\leqslant 6$  ，"
+    },
+    {
+     "step": 2,
+     "text": "如图，过D点作 $DE\\bot BC$ 于E，"
+    },
+    {
+     "step": 4,
+     "text": "∵AD∥BC，∠B＝90°，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle A=90\\degree $  ，"
+    },
+    {
+     "step": 6,
+     "text": "∴四边形ABED为矩形，"
+    },
+    {
+     "step": 7,
+     "text": "∴DE=AB=8cm，AD=BE=12cm，"
+    },
+    {
+     "step": 8,
+     "text": "在Rt△CDE中，"
+    },
+    {
+     "step": 9,
+     "text": "∵ ${\\rm ∠\\mathit{CED}=90°，\\mathit{DC}=10cm，\\mathit{DE}=8cm}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $EC=\\sqrt {DC{^{2}}-DE{^{2}}}{\\rm =6cm}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴BC=BE+EC=18cm；"
+    },
+    {
+     "step": 12,
+     "text": "（2）∵ $AD//BC{\\rm ，∠\\mathit{B}=90°}$"
+    },
+    {
+     "step": 13,
+     "text": "∴当PA=BQ时，四边形PQBA为矩形，"
+    },
+    {
+     "step": 14,
+     "text": "即2t=18−3t，解得 ${\\rm \\mathit{t}=}\\frac {18}{5}$ 秒，"
+    },
+    {
+     "step": 15,
+     "text": "故当 ${\\rm \\mathit{t}=}\\frac {18}{5}$ 秒时，四边形PQBA为矩形；"
+    },
+    {
+     "step": 16,
+     "text": "（3）①当 $P^{′}Q^{′}//CD$ 时，如图，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $AD//BC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴四边形 $CDP^{′}Q^{′}$ 是平行四边形，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $P^{′}Q^{′}=CD$ ， $DP^{′}=CQ^{′}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴12−2t=3t，"
+    },
+    {
+     "step": 21,
+     "text": "∴ ${\\rm \\mathit{t}=}\\frac {12}{5}$ 秒；"
+    },
+    {
+     "step": 23,
+     "text": "②如图，梯形PDCQ是等腰梯形时，PQ=CD，"
+    },
+    {
+     "step": 24,
+     "text": "过点P作 $PF\\bot BC$  于点F，则 $\\angle PFE=\\angle DEF=\\angle PDE=90\\degree $  ，"
+    },
+    {
+     "step": 25,
+     "text": "∴四边形PDEF是矩形，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $PF=DE$  ，EF=DP=12−2t，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\vartriangle CDE\\cong \\vartriangle QPF$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴FQ=CE=6cm，"
+    },
+    {
+     "step": 29,
+     "text": "∴CQ=FQ+EF+CE=6+12−2t+6=3t，"
+    },
+    {
+     "step": 30,
+     "text": "∴ ${\\rm \\mathit{t}=}\\frac {24}{5}$ ；"
+    },
+    {
+     "step": 31,
+     "text": "∴当t为 $\\frac {12}{5}$ 或 $\\frac {24}{5}$ 时，PQ＝CD；"
+    },
+    {
+     "step": 32,
+     "text": "（4）△DQC是等腰三角形时，分三种情况讨论："
+    },
+    {
+     "step": 33,
+     "text": "①当QC=DC时，即3t=10，"
+    },
+    {
+     "step": 34,
+     "text": "∴ ${\\rm \\mathit{t}=}\\frac {10}{3}$ ；"
+    },
+    {
+     "step": 35,
+     "text": "②当DQ=DC时， $CQ=2CE$  ，"
+    },
+    {
+     "step": 36,
+     "text": "即 $3t=6\\times 2$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴t=4；"
+    },
+    {
+     "step": 38,
+     "text": "③如图，当QD=QC时，则 $QD=3tcm$  ， $QE=QC-CE=\\left ({3t-6}\\right )cm$  ，"
+    },
+    {
+     "step": 40,
+     "text": "在 $Rt\\vartriangle QDE$  中， $QD{^{2}}=QE{^{2}}+DE{^{2}}$  ，"
+    },
+    {
+     "step": 41,
+     "text": "即 ${\\left({3t}\\right)^{2}}={\\left({3t-6}\\right)^{2}}+8{^{2}}$  ，"
+    },
+    {
+     "step": 42,
+     "text": "解得： ${\\rm \\mathit{t}=}\\frac {25}{9}$ ．"
+    },
+    {
+     "step": 43,
+     "text": "故存在t，使得 ${\\rm △\\mathit{DQC}}$ 是等腰三角形，此时t的值为 $\\frac {10}{3}$ 秒或4秒或 $\\frac {25}{9}$ 秒．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "四边形综合",
+    "knowledge_points": [
+     "四边形综合",
+     "等腰三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4083565b11524186aa18d908f04a95d3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，正方形网格中的每个小正方形边长都是l，每个小格的顶点叫做格点．以格点为顶点分别按下列要求画图：（1）画出一个平行四边形，使其面积为6；​​​​​​​‌（2）画出一个菱形，使其面积为4．（3）画出一个正方形，使其面积为5．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）见解析；（3）见解析",
+    "values": [
+     "（1）见解析；（2）见解析；（3）见解析"
+    ],
+    "expected": "（1）见解析；（2）见解析；（3）见解析",
+    "reference": "（1）见解析；（2）见解析；（3）见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）图形如下,"
+    },
+    {
+     "step": 3,
+     "text": "（2）图形如下,"
+    },
+    {
+     "step": 5,
+     "text": "（3）图形如下,"
+    },
+    {
+     "step": 6,
+     "text": "."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "四边形综合",
+    "knowledge_points": [
+     "四边形综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

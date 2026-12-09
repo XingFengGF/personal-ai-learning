@@ -1,0 +1,101 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:dc6fa6cf5eeb4a7ca96831b538e686b7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB\\mathrm{=}90{}\\degree $ ， $AC=3$ ， $BC=4$ ， $AB=5$ ，将边 $AC$ 沿 $CE$ 翻折，使点 $A$ 落在 $AB$ 上的点 $D$ 处；​​​​​​​‌再将边 $BC$ 沿 $CF$ 翻折，使点 $B$ 落在 $CD$ 的延长线上的点 $B^\\prime $ 处，两条折痕与斜边 $AB$ 分别交于点 $E$ 、 $F$ ，则 $AE+BF$ 的值为（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {13}{5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {12}{5}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {5}{12}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {5}{13}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵翻折，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $CE\\bot AD$ ， $\\angle ACE=\\angle DCE,\\angle BCF=\\angle DCF$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle ACE+\\angle DCE+\\angle DCF+\\angle BCF=2\\left ({\\angle DCE+\\angle DCF}\\right )=2\\angle ECF=\\angle ACB=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ECF=45{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\mathrm{△}ECF$ 为等腰直角三角形，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $CE=EF$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $S{{}_{\\mathrm{△}ABC}}=\\frac {1}{2}AC\\cdot BC=\\frac {1}{2}AB\\cdot CE$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $3\\times 4=5CE$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $CE=\\frac {12}{5}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $EF=CE=\\frac {12}{5}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $AE+BF=AB-EF=5-\\frac {12}{5}=\\frac {13}{5}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

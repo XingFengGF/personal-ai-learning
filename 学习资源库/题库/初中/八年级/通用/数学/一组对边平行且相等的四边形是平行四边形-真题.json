@@ -1,0 +1,254 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ed8050f6a00b4a929db412c33d802346",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $5\\times 5$ 的正方形网格中，每个小正方形的顶点称为格点，每个小正方形的边长均为1，只用无刻度的直尺，在给定的网格中按条件画图，要求所画图形的顶点均在格点上．（1）在图1中以线段 $AB$ 为边画一个面积为12的平行四边形 $ABCD$ ；​​​​​​​‌（2）在图2中以线段 $AB$ 为边画一个面积为8的菱形 $ABEF$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2）见详解",
+    "values": [
+     "（1）见详解（2）见详解"
+    ],
+    "expected": "（1）见详解（2）见详解",
+    "reference": "（1）见详解（2）见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图所示：四边形 $ABCD$ 即为所求的平行四边形；"
+    },
+    {
+     "step": 3,
+     "text": "（2）如图所示，四边形 $ABEF$ 即为所求的菱形；"
+    },
+    {
+     "step": 4,
+     "text": "$AE=\\sqrt {4{^{2}}+4{^{2}}}=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$BF=\\sqrt {2{^{2}}+2{^{2}}}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$S{{}_{四边形ABEF}}=\\frac {1}{2}\\cdot AE\\cdot BF=\\frac {1}{2}\\times 4\\sqrt {2}\\times 2\\sqrt {2}=8$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "勾股定理",
+     "菱形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ec46e204e2134ecba8e0f1eb3556fa3a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle ABC=90{}\\degree $ ， $AB=BC$ ， $P$ 是直线 $AC$ 上的一动点，将线段 $BP$ 绕点 $P$ 逆时针旋转 $90{}\\degree $ 得到 $PD$ ．（1）如图1，当点 $P$ 与点 $C$ 重合时，连接 $BD$ ，根据题意，在图1中画出 $PD$ ， $BD$ ，图中四边形 $ABDC$ 的形状是．（2）当点 $P$ 与点 $\\mathrm{A}$ ， $C$ 都不重合时，连接 $DC$ ，试猜想 $DC$ 与 $BC$ 的位置关系，并利用图2证明你的猜想．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）平行四边形（2） $DC\\bot BC$ ，见详解",
+    "values": [
+     "（1）平行四边形（2） $DC\\bot BC$ ，见详解"
+    ],
+    "expected": "（1）平行四边形（2） $DC\\bot BC$ ，见详解",
+    "reference": "（1）平行四边形（2） $DC\\bot BC$ ，见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，∵点P与点C重合，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle BCD=\\angle ABC=90{}\\degree $ ， $DC=BC=AB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $DC/\\mskip-4mu/AB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴四边形 $ABDC$ 是平行四边形．"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：结论： $DC\\bot BC$ ，理由如下："
+    },
+    {
+     "step": 7,
+     "text": "如图，作 $PE\\bot AC$ 交 $AB$ 于点E，连接 $DE$ ，则 $\\angle APE=90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle EPD=\\angle APB=90{}\\degree +\\angle BPE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\angle ABC=90{}\\degree $ ， $AB=BC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle BAC=\\angle BCA=45{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $∠PEA=∠PAE=45{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $EP=AP$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $PD=PB$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\vartriangle PED≌\\vartriangle PAB\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $ED=AB$ ， $\\angle PED=\\angle PAB=45{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $ED=BC$ ， $\\angle AED=\\angle PEA+\\angle PED=90{}\\degree =\\angle ABC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $ED{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴四边形 $BCDE$ 是平行四边形，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $\\angle EBC=90{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴四边形 $BCDE$ 是矩形，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle BCD=90{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $DC\\bot BC$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "矩形的判定",
+     "旋转的性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:29459bcc419847938d8ff0af8c4dfc17",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "四边形ABCD中，对角线AC、BD相交于点O，给出下列四个条件：①AD∥BC；​​​​​​​‌②AD=BC；③OA=OC；④OB=OD从中任选两个条件，能使四边形ABCD为平行四边形的选法有（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "3种"
+    },
+    {
+     "key": "B",
+     "text": "4种"
+    },
+    {
+     "key": "C",
+     "text": "5种"
+    },
+    {
+     "key": "D",
+     "text": "6种"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①②组合可根据一组对边平行且相等的四边形是平行四边形判定出四边形ABCD为平行四边形；"
+    },
+    {
+     "step": 2,
+     "text": "①③可证明△ADO≌△CBO，进而得到AD=CB，可利用一组对边平行且相等的四边形是平行四边形判定出四边形ABCD为平行四边形；"
+    },
+    {
+     "step": 3,
+     "text": "①④可证明△ADO≌△CBO，进而得到AD=CB，可利用一组对边平行且相等的四边形是平行四边形判定出四边形ABCD为平行四边形；"
+    },
+    {
+     "step": 4,
+     "text": "③④组合可根据对角线互相平分的四边形是平行四边形判定出四边形ABCD为平行四边形．"
+    },
+    {
+     "step": 5,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一组对边平行且相等的四边形是平行四边形",
+    "knowledge_points": [
+     "一组对边平行且相等的四边形是平行四边形",
+     "对角线互相平分的四边形是平行四边形"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3533eb24d7134719b1f557a387f1c4a6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "图甲是一个带开关和指示灯的三孔插座。​​​​​​​‌（1）小明发现当开关断开时指示灯不发光，插孔也不能提供工作电压；当开关闭合时指示灯发光，插孔可以提供工作电压；如果指示灯损坏，开关闭合时插孔也能提供工作电压。请在图乙中画出插座中的开关、指示灯（连限流电阻）和插孔的连接方式，并把插座与电源线接通；（2）已知普通煤的热值是3×107J/kg，水的比热容为4.2×103J/(kg•℃)，小明用煤炉将质量为1kg，初温为20℃的水烧到70℃消耗了20g的煤。则水吸收的热量为J，小明家煤炉的效率是。若用电磁炉代替煤炉，发现家中只有电磁炉工作10分钟时，如丙图所示家中的电能表圆盘转动了200转，则电磁炉的实际电功率为W。",
+   "options": [],
+   "answer": {
+    "value": "；6×105J；35%；2000",
+    "values": [
+     "；6×105J；35%；2000"
+    ],
+    "expected": "；6×105J；35%；2000",
+    "reference": "；6×105J；35%；2000"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]插线板上的指示灯在开关闭合时会发光，插孔正常通电，说明开关同时控制灯泡和插座，灯泡和插座之间可能是串联，也可能是并联，如果两者并联，开关应该在干路上；指示灯损坏，开关闭合时插孔也能正常通电，说明灯泡和插座之间是并联的，开关接在灯泡、插座和火线之间控制火线使用更安全。如图所示"
+    },
+    {
+     "step": 3,
+     "text": "（2）[2]水吸收的热量为"
+    },
+    {
+     "step": 4,
+     "text": "Q吸=cm(t-t0)=4.2×103J/(kg•℃)×1kg×(70℃-20℃)=2.1×105J"
+    },
+    {
+     "step": 5,
+     "text": "[3]煤的质量"
+    },
+    {
+     "step": 6,
+     "text": "m煤=20g=0.02kg"
+    },
+    {
+     "step": 7,
+     "text": "煤完全燃烧放出的热量为"
+    },
+    {
+     "step": 8,
+     "text": "Q放=m煤q=0.02kg×3×107J/kg=6×105J"
+    },
+    {
+     "step": 9,
+     "text": "小明家煤炉的效率为"
+    },
+    {
+     "step": 10,
+     "text": "${\\rm η＝\\frac {Q{{}_{吸}}}{Q{{}_{放}}}\\times 100{\\rm{\\%}}=\\frac {2.1\\times 10{^{5}}{\\rm{J}}}{6\\times 10{^{5}}{\\rm{J}}}\\times 100{\\rm{\\%}}=35{\\rm{\\%}}}$"
+    },
+    {
+     "step": 11,
+     "text": "[4]电能表上的600r/(kW•h)表示电路中用电器每消耗1kW•h电能，电能表的圆盘转过600r，当电能表圆盘转动了200转，电磁炉消耗的电能为"
+    },
+    {
+     "step": 12,
+     "text": "${\\rm W＝\\frac {200r}{600{\\rm{r}}/（{\\rm{k}}{\\rm{W}}•{\\rm{h}}）}=\\frac {1}{3}{\\rm{k}}{\\rm{W}}•{\\rm{h}}}$"
+    },
+    {
+     "step": 13,
+     "text": "电磁炉的实际电功率为"
+    },
+    {
+     "step": 14,
+     "text": "${\\rm P＝\\frac {W}{t{{}_{1}}}=\\frac {\\frac {1}{3}{\\rm{k}}{\\rm{W}}•{\\rm{h}}}{\\frac {10}{60}{\\rm{h}}}=2{\\rm{k}}{\\rm{W}}=2000{\\rm{W}}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "热值及相关计算",
+    "knowledge_points": [
+     "热值及相关计算",
+     "电能表的读数及电能的求解",
+     "电与热综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7c1cc03b85144b01852ee98a0fe15a92",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小林的爸爸最近购买了一辆新型混合动力汽车，小林通过测量获得轿车以不同速度行驶时对应的制动距离（即从操纵制动刹车到车停下来的距离），数据如表所示：速度/（km•h^{－}^{1}）406080100120制动距离/m8185072(1)汽车在行驶过程中，用水冷却发动机，在发动机开始工作后的一段时间内，水箱中水的内能会（选填“增大”、“不变”或“减小”）(2)汽车在上坡时，将档位换成低速档，以减小行驶的速度，这样做的目的是​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "增大；D；32；4×10^{7}J；1.125×10^{8}J；40%；",
+    "values": [
+     "增大；D；32；4×10^{7}J；1.125×10^{8}J；40%；"
+    ],
+    "expected": "增大；D；32；4×10^{7}J；1.125×10^{8}J；40%；",
+    "reference": "增大；D；32；4×10^{7}J；1.125×10^{8}J；40%；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)[1]发动机工作过程中会产生热量，热量传递到水，所以水的内能增加。"
+    },
+    {
+     "step": 2,
+     "text": "(2)[2]由"
+    },
+    {
+     "step": 3,
+     "text": "${\\rm P=\\frac {W}{t}=\\frac {Fs}{t}=Fv}$"
+    },
+    {
+     "step": 4,
+     "text": "可知，汽车的最大功率一定时，减小行驶速度时，可以获得更大的牵引力，故选D。"
+    },
+    {
+     "step": 5,
+     "text": "(3)[3]通过对表中数据的分析可知，速度越大制动距离越大，即制动距离一定与速度有关，但明显不是正比关系，故可以想到可能与速度的平方成正比，通过计算可知制动距离的确与速度的平方成正比，所以有"
+    },
+    {
+     "step": 6,
+     "text": "$\\frac {(40{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}){^{2}}}{8{\\rm{m}}}{\\rm{=}}\\frac {(80{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}){^{2}}}{s}$"
+    },
+    {
+     "step": 7,
+     "text": "s=32m"
+    },
+    {
+     "step": 8,
+     "text": "80km/h的制动距离为32m。"
+    },
+    {
+     "step": 9,
+     "text": "(4)①[4]由图象可知，汽车速度为50km/h时，所受阻力为4000N，由于汽车匀速行驶，汽车的牵引力"
+    },
+    {
+     "step": 10,
+     "text": "F=f=4000N"
+    },
+    {
+     "step": 11,
+     "text": "汽车行驶的路程"
+    },
+    {
+     "step": 12,
+     "text": "s=vt=50km/h×0.2h=10km"
+    },
+    {
+     "step": 13,
+     "text": "则牵引力做功"
+    },
+    {
+     "step": 14,
+     "text": "W=Fs=4000N×10×10^{3}m=4×10^{7}J"
+    },
+    {
+     "step": 15,
+     "text": "②[5]燃料完全燃烧放出的热量"
+    },
+    {
+     "step": 16,
+     "text": "Q_{放}=mq=2.5kg×4.5×10^{7}J/kg=1.125×10^{8}J"
+    },
+    {
+     "step": 17,
+     "text": "③[6]增加的电能"
+    },
+    {
+     "step": 18,
+     "text": "W_{电}=1×10^{8}J×5%=5×10^{6}J"
+    },
+    {
+     "step": 19,
+     "text": "有用能量"
+    },
+    {
+     "step": 20,
+     "text": "W_{有用}=W+W_{电}=4×10^{7}J+5×10^{6}J=4.5×10^{7}J"
+    },
+    {
+     "step": 21,
+     "text": "内燃机的效率"
+    },
+    {
+     "step": 22,
+     "text": "${\\rm η{\\rm{=}}\\frac {W{{}_{有用}}}{Q{{}_{放}}}{\\rm{=}}\\frac {4.5\\times 10{^{7}}{\\rm{J}}}{1.125\\times 10{^{8}}{\\rm{J}}}}$ =40%"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "热值及相关计算",
+    "knowledge_points": [
+     "热值及相关计算",
+     "速度公式及其应用",
+     "热效率的计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:90b6d4b32c1a44e190701f2a41e6cb8a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "天然气是一种热值高、污染小的清洁能源。​​​​​​​‌小明家消耗0.035m^{3}的天然气将5kg的水温度升高50℃。水的比热容 $c=4.2\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{3}}}}{\\rm{J}}{\\rm{/}}\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )$ ，天然气的热值取 $q={\\rm{4}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{7}}}}{\\rm{J}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}$ ，求：(1)完全燃烧0.035m^{3}的天然气放出多少焦的热量？(2)若这些热量完全被水吸收，能使多少千克的水温度升高50℃？(3)天然气烧水的效率是多少？",
+   "options": [],
+   "answer": {
+    "value": "(1)1.4×10^{6}J；(2)6.67 kg；(3)75%",
+    "values": [
+     "(1)1.4×10^{6}J；(2)6.67 kg；(3)75%"
+    ],
+    "expected": "(1)1.4×10^{6}J；(2)6.67 kg；(3)75%",
+    "reference": "(1)1.4×10^{6}J；(2)6.67 kg；(3)75%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)根据 ${\\rm Q=qV}$ 可知，完全燃烧0.035m^{3}的天然气放出热量"
+    },
+    {
+     "step": 2,
+     "text": "${\\rm Q{{}_{放}}=qV={\\rm{4}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{7}}}}{\\rm{J}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}\\times {\\rm{0}}{\\rm{.}}{\\rm{0}}{\\rm{3}}{\\rm{5}}{\\rm{m}}{^{{\\rm{3}}}}={\\rm{1}}{\\rm{.}}{\\rm{4}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{6}}}}{\\rm{J}}}$"
+    },
+    {
+     "step": 3,
+     "text": "(2)根据 ${\\rm Q=cmΔt}$ 可知，这些水的质量"
+    },
+    {
+     "step": 4,
+     "text": "${\\rm m=\\frac {Q{{}_{吸}}}{cΔt}=\\frac {Q{{}_{放}}}{cΔt}=\\frac {{\\rm{1}}{\\rm{.}}{\\rm{4}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{6}}}}{\\rm{J}}}{4.2\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{3}}}}{\\rm{J}}{\\rm{/}}\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )\\times {\\rm{5}}{\\rm{0}}℃}\\approx {\\rm{6}}{\\rm{.}}{\\rm{6}}{\\rm{7}}{\\rm{k}}{\\rm{g}}}$"
+    },
+    {
+     "step": 5,
+     "text": "(3)5kg的水实际吸收的热量"
+    },
+    {
+     "step": 6,
+     "text": "${\\rm Q{{}_{吸实}}=cm{{}_{实}}Δt=4.2\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{3}}}}{\\rm{J}}{\\rm{/}}\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )\\times {\\rm{5}}{\\rm{k}}{\\rm{g}}\\times {\\rm{5}}{\\rm{0}}℃={\\rm{1}}{\\rm{.}}{\\rm{0}}{\\rm{5}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{6}}}}{\\rm{J}}}$"
+    },
+    {
+     "step": 7,
+     "text": "那么天然气烧水的效率"
+    },
+    {
+     "step": 8,
+     "text": "${\\rm η=\\frac {Q{{}_{吸实}}}{Q{{}_{放}}}\\times {\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{\\%}}=\\frac {{\\rm{1}}{\\rm{.}}{\\rm{0}}{\\rm{5}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{6}}}}{\\rm{J}}}{{\\rm{1}}{\\rm{.}}{\\rm{4}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{6}}}}{\\rm{J}}}\\times {\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{\\%}}={\\rm{7}}{\\rm{5}}{\\rm{\\%}}}$"
+    },
+    {
+     "step": 9,
+     "text": "天然气烧水的效率是 ${\\rm{7}}{\\rm{5}}{\\rm{\\%}}$ 。"
+    },
+    {
+     "step": 10,
+     "text": "答：(1)天然气放出的热量是1.4×10^{6}J；(2)大约能使6.67 kg的水温度升高50℃；(3)天然气烧水的效率是75%。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "热值及相关计算",
+    "knowledge_points": [
+     "热值及相关计算",
+     "热效率的计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

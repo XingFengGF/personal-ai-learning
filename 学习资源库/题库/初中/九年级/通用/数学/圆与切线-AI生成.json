@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo075",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "AB是⊙O的直径，点C在⊙O上，过点C作⊙O的切线交AB的延长线于点D。连接OC、BC。已知∠BAC=30°，AC=6，则CD的长为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "2√3"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "6√3"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连接BC。∵AB为直径，∴∠ACB=90°（直径所对圆周角）。Rt△ABC中，∠BAC=30°，AC=6：BC=AC·tan30°=2√3，AB=AC/cos30°=4√3，半径R=OC=OB=2√3。\n∵CD是切线，∴OC⊥CD，∠OCD=90°。又∠COB=2∠CAB=60°（圆心角是圆周角的2倍）。\nRt△OCD中：OC=2√3，∠COD=60°，CD=OC·tan60°=2√3×√3=6。\n另证（切割线定理）：OD=OC/cos60°=4√3，BD=OD−OB=2√3，AD=AB+BD=6√3，CD²=AD·BD=36。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆与切线",
+    "knowledge_points": [
+     "圆与切线",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

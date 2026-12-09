@@ -1,0 +1,171 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ecd1b29f36f042bfbd459c0e32f92905",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "直角三角尺 $ABC$ 的直角顶点 $C$ 在直线 $DE$ 上， $CF$ 平分 $\\angle BCD$ ．(1)在图 $1$ 中，若 $\\angle BCE=40{}\\degree $ ，求 $\\angle ACF$ 的度数；​​​​​​​‌(2)在图 $1$ 中，若 $\\angle BCE=α$ ，直接写出 $\\angle ACF$ 的度数（用含 $α$ 的式子表示）；(3)将图 $1$ 中的三角尺 $ABC$ 绕顶点 $C$ 旋转至图 $2$ 的位置，写出 $\\angle ACF$ 与 $\\angle BCE$ 之间的关系，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\angle ACF=20{}\\degree $(2) $\\angle ACF=\\frac {1}{2}α$(3) $\\angle ACF=\\frac {1}{2}\\angle BCE$ ；理由见详解",
+    "values": [
+     "(1) $\\angle ACF=20{}\\degree $(2) $\\angle ACF=\\frac {1}{2}α$(3) $\\angle ACF=\\frac {1}{2}\\angle BCE$ ；理由见详解"
+    ],
+    "expected": "(1) $\\angle ACF=20{}\\degree $(2) $\\angle ACF=\\frac {1}{2}α$(3) $\\angle ACF=\\frac {1}{2}\\angle BCE$ ；理由见详解",
+    "reference": "(1) $\\angle ACF=20{}\\degree $(2) $\\angle ACF=\\frac {1}{2}α$(3) $\\angle ACF=\\frac {1}{2}\\angle BCE$ ；理由见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because \\angle ACB=90{}\\degree $ ， $\\angle BCE=40{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle ACD=180{}\\degree -\\angle ACB-\\angle BCE=180{}\\degree -90{}\\degree -40{}\\degree =50{}\\degree $ ， $\\angle BCD=180{}\\degree -\\angle BCE=180{}\\degree -40{}\\degree =140{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "又 $\\because CF$ 平分 $\\angle BCD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle DCF=\\angle BCF=\\frac {1}{2}\\angle BCD=70{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle ACF=\\angle DCF-\\angle ACD=70{}\\degree -50{}\\degree =20{}\\degree $ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $\\because \\angle ACB=90{}\\degree $ ， $\\angle BCE=α$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle ACD=180{}\\degree -\\angle ACB-\\angle BCE=180{}\\degree -90{}\\degree -α=90{}\\degree -α$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\angle BCD=180{}\\degree -\\angle BCE=180{}\\degree -α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "又 $\\because CF$ 平分 $\\angle BCD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle DCF=\\angle BCF=\\frac {1}{2}\\angle BCD=90{}\\degree -\\frac {1}{2}α$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle ACF=\\angle DCF-\\angle ACD=90{}\\degree -\\frac {1}{2}α-\\left ({90{}\\degree -α}\\right )=\\frac {1}{2}α$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（3）解： $\\angle ACF=\\frac {1}{2}\\angle BCE$ ．理由如下："
+    },
+    {
+     "step": 13,
+     "text": "$\\because $ 点 $C$ 在直线 $DE$ 上，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle BCD=180{}\\degree -\\angle BCE$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because CF$ 平分 $\\angle BCD$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle BCF=\\frac {1}{2}\\angle BCD=\\frac {1}{2}\\left ({180{}\\degree -\\angle BCE}\\right )=90{}\\degree -\\frac {1}{2}\\angle BCE$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because \\angle ACB=90{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle ACF=\\angle ACB-\\angle BCF=90{}\\degree -\\left ({90{}\\degree -\\frac {1}{2}\\angle BCE}\\right )=\\frac {1}{2}\\angle BCE$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "对顶角、邻补角",
+    "knowledge_points": [
+     "对顶角、邻补角",
+     "角平分线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:09057f887c5b425a99c1ea0d3c125e3c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若4条不同的直线相交于一点,则图中共有几对对顶角?若n条不同的直线相交于一点呢?​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "12对，(n2-n)对",
+    "values": [
+     "12对，(n2-n)对"
+    ],
+    "expected": "12对，(n2-n)对",
+    "reference": "12对，(n2-n)对"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：两条直线相交于一点形成2对对顶角，很明显，三、四、n条不同的直线相交于一点可看成是三、六、 $\\frac {n(n-1)}{2}$ 种两条直线相交于一点的情况，再乘以2，即可得对顶角的对数．"
+    },
+    {
+     "step": 2,
+     "text": "试题解析：两条直线相交于一点形成2对对顶角；"
+    },
+    {
+     "step": 3,
+     "text": "三条直线相交于一点可看成是三种两条直线相交于一点的情况，所以形成6对对顶角；"
+    },
+    {
+     "step": 4,
+     "text": "四条直线相交于一点可看成是六种两条直线相交于一点的情况，所以形成12对对顶角；"
+    },
+    {
+     "step": 5,
+     "text": "n条直线相交于一点可看成是 $\\frac {n(n-1)}{2}$ 种两条直线相交于一点的情况，所以形成n(n−1)对对顶角."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "对顶角、邻补角",
+    "knowledge_points": [
+     "对顶角、邻补角",
+     "平行线",
+     "平行公理及推论"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

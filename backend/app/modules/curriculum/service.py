@@ -590,15 +590,34 @@ class CurriculumService:
                     .order_by(_NODE_QUESTION_READ.c.question_id)
                 )
             ).all()
-        if not mapped:
-            return [], "该节点还没有审核通过的题目映射"
-
         infos: dict[UUID, object] = {}
-        for question_id in mapped:
+        if mapped:
+            for question_id in mapped:
+                try:
+                    infos[question_id] = await bank.get_question(ctx, question_id)
+                except Exception:  # noqa: BLE001 - invisible/removed questions are skipped
+                    continue
+        else:
+            # A2 的 knowledge_node_questions 映射为空时，回退到题目自身的
+            # knowledge_point_ids（Wave 2-E 批量映射的产物），否则导入题只能
+            # 靠人工二次建映射才能进入课程 next。
             try:
-                infos[question_id] = await bank.get_question(ctx, question_id)
-            except Exception:  # noqa: BLE001 - invisible/removed questions are skipped
-                continue
+                fallback = await bank.list_candidates(
+                    ctx,
+                    stage_tag=topic.stage_tag,
+                    knowledge_point_ids=(node_id,),
+                    limit=max(1, min(limit * 10, 50)),
+                )
+            except Exception:  # noqa: BLE001 - a read miss degrades to "no content"
+                fallback = []
+            # 回退路径必须与 A2 审核语义对齐：只展示公共/本空间且已发布的题，
+            # 空间草稿、个人题、未发布公共题不得进入课程 next。
+            infos = {
+                info.question_id: info
+                for info in fallback
+                if getattr(info, "scope", None) in {"public", "space"}
+                and getattr(info, "status", None) == "published"
+            }
         if not infos:
             return [], "映射的题目不存在或当前账号不可见"
 
@@ -613,6 +632,9 @@ class CurriculumService:
                 knowledge_point_ids=(node_id,),
                 stage_tag=getattr(info, "stage_tag", None),
                 quality_grade=getattr(info, "quality_grade", None),
+                statistical_difficulty=getattr(
+                    info, "statistical_difficulty", None
+                ),
             )
             for question_id, info in infos.items()
         ]

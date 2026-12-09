@@ -1,0 +1,412 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac49074e023206014e201bd95d6526",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$n$$是整数，那么被$$3$$整除并且商恰为$$n$$的那个数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{n}{3}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$n+3$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3n$$"
+    },
+    {
+     "key": "D",
+     "text": "$${{n}^{3}}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "被$$3$$整除的商恰好为$$n$$的数是$$3n$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分析和解决问题能力",
+    "knowledge_points": [
+     "分析和解决问题能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2619520d5faf413daedbaf2619cde7fc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将$$1$$，$$2$$，$$3$$，$$4$$，$$5$$，$$6$$，$$7$$，$$8$$这$$8$$个数排成一行，使$$8$$的两边各数的和相等，则不同的排法有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$144$$种"
+    },
+    {
+     "key": "B",
+     "text": "$$288$$种"
+    },
+    {
+     "key": "C",
+     "text": "$$576$$种"
+    },
+    {
+     "key": "D",
+     "text": "$$1152$$种"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为去掉$$8$$以后，余下$$7$$个数的和是$$1+2+3+4+5+6+7=28$$，  所以$$8$$的两边各数的和分别是$$14$$．  因为$$7+6=13$$，  所以$$14$$至少是由$$3$$个数相加而成的，  所以$$8$$的两边分别有$$3$$个数和$$4$$个数．  因为$$(7,6,1)$$，$$(7,5,2)$$，$$(7,4,3)$$，$$(6,5,3)$$这四组数的和都是$$14$$，  每组中的数的排列方法有$$3\\times 2\\times 1=6$$种，  与其对应的另外$$4$$个数（$$8$$除外）有$$4\\times 3\\times 2\\times 1=24$$种排列方法，  当排成横行时，这$$4$$组数有排在$$8$$的左边和右边两种排列方法，  因此，每组数的排列方法有$$2\\times 6\\times 24=288$$（种）．  所以，满足题意的排列方法有$$4\\times 288=1152$$（种）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分析和解决问题能力",
+    "knowledge_points": [
+     "分析和解决问题能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:875ed1005b3d465fb10cd609fd6128f7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在$$\\triangle ABC$$中，$$2\\angle A=3\\angle B$$，且$$\\angle C-30{}^{}\\circ =\\angle A+\\angle B$$，则$$\\triangle ABC$$是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "锐角三角形"
+    },
+    {
+     "key": "B",
+     "text": "钝角三角形"
+    },
+    {
+     "key": "C",
+     "text": "有一个角是$$30{}^{}\\circ $$的直角三角形"
+    },
+    {
+     "key": "D",
+     "text": "等腰直角三角形"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得：$$\\begin{cases}\\angle A=\\dfrac{3}{2}\\angle B    \\angle C=\\angle A+\\angle B+30{}^{}\\circ    \\angle A+\\angle B+\\angle C=180{}^{}\\circ   \\end{cases}$$，  解得$$\\angle A=45{}^{}\\circ $$，$$\\angle B=30{}^{}\\circ $$，$$\\angle C=105{}^{}\\circ $$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分析和解决问题能力",
+    "knowledge_points": [
+     "分析和解决问题能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:cb254cd9d4ec483e9a9378591a650cbf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将$$1$$，$$2$$，$$3$$，$$4$$，$$5$$，$$6$$，$$7$$，$$8$$这$$8$$个数排成一行，要使$$8$$的两边各数的和相等，那么不同的排法一共有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1152$$种"
+    },
+    {
+     "key": "B",
+     "text": "$$576$$种"
+    },
+    {
+     "key": "C",
+     "text": "$$288$$种"
+    },
+    {
+     "key": "D",
+     "text": "$$144$$种"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为去掉$$8$$以后，余下$$7$$个数的和是$$1+2+3+4+5+6+7=28$$，  所以$$8$$的两边各数的和分别是$$14$$．  因为$$7+6=13$$，  所以$$14$$至少是由$$3$$个数相加而成的，  所以$$8$$的两边分别有$$3$$个数和$$4$$个数．  因为$$(7,6,1)$$，$$(7,5,2)$$，$$(7,4,3)$$，$$(6,5,3)$$这四组数的和都是$$14$$，  每组中的数的排列方法有$$3\\times 2\\times 1=6$$种，  与其对应的另外$$4$$个数（$$8$$除外）有$$4\\times 3\\times 2\\times 1=24$$种排列方法，  当排成横行时，这$$4$$组数有排在$$8$$的左边和右边两种排列方法，  因此，每组数的排列方法有$$2\\times 6\\times 24=288$$（种）．  所以，满足题意的排列方法有$$4\\times 288=1152$$（种）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分析和解决问题能力",
+    "knowledge_points": [
+     "分析和解决问题能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:bd26af76fd284ff6b163facd5c4725fd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$${{a}_{1}}$$，$${{a}_{2}}$$，$${{b}_{1}}$$，$${{b}_{2}}$$均为正数，且$${{a}_{1}}\\geqslant {{a}_{2}}$$，$${{a}_{1}}\\leqslant {{b}_{1}}$$，$${{a}_{1}}{{a}_{2}}\\leqslant {{b}_{1}}{{b}_{2}}$$，则$${{a}_{1}}+{{a}_{2}}$$与$${{b}_{1}}+{{b}_{2}}$$的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$${{a}_{1}}+{{a}_{2}}\\leqslant {{b}_{1}}+{{b}_{2}}$$"
+    },
+    {
+     "key": "B",
+     "text": "$${{a}_{1}}+{{a}_{2}}\\geqslant {{b}_{1}}+{{b}_{2}}$$"
+    },
+    {
+     "key": "C",
+     "text": "$${{a}_{1}}+{{a}_{2}}={{b}_{1}}+{{b}_{2}}$$"
+    },
+    {
+     "key": "D",
+     "text": "无法确定的"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$${{a}_{1}}$$，$${{a}_{2}}$$，$${{b}_{1}}$$，$${{b}_{2}}$$均为正数，且$${{a}_{1}}{{a}_{2}}\\leqslant {{b}_{1}}{{b}_{2}}$$．  所以$${{b}_{2}}\\geqslant \\frac{{{a}_{1}}{{a}_{2}}}{{{b}_{1}}}$$，  所以$${{b}_{1}}+{{b}_{2}}\\geqslant {{b}_{1}}+\\frac{{{a}_{1}}{{a}_{2}}}{{{b}_{1}}}$$，  所以$$({{b}_{1}}+{{b}_{2}})-({{a}_{1}}+{{a}_{2}})\\geqslant {{b}_{1}}+\\frac{{{a}_{1}}{{a}_{2}}}{{{b}_{1}}}-{{a}_{1}}-{{a}_{2}}$$  $$=({{b}_{1}}-{{a}_{1}})+\\frac{{{a}_{2}}({{a}_{1}}-{{b}_{1}})}{{{b}_{1}}}=({{b}_{1}}-{{a}_{1}})\\left( 1-\\frac{{{a}_{2}}}{{{b}_{1}}} \\right)$$．  因为$${{a}_{1}}\\leqslant {{b}_{1}}$$，$${{a}_{2}}\\leqslant {{a}_{1}}$$，  所以$$0\\textless{}{{a}_{2}}\\leqslant {{b}_{1}}$$，$$0\\textless{}\\frac{{{a}_{2}}}{{{b}_{1}}}\\leqslant 1$$．  所以$${{b}_{1}}-{{a}_{1}}\\geqslant 0$$，$$\\left( 1-\\frac{{{a}_{2}}}{{{b}_{1}}} \\right)\\geqslant 0$$．  所以$${{b}_{1}}+{{b}_{2}}\\geqslant {{a}_{1}}+{{a}_{2}}$$．  又当$${{a}_{1}}$$，$${{a}_{2}}$$，$${{b}_{1}}$$，$${{b}_{2}}$$均相等时，等号成立．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分析和解决问题能力",
+    "knowledge_points": [
+     "分析和解决问题能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a963448b95b344979d84234fb52c0bcd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某件商品，若按标价的八折出售，可获利$$20 \\%$$，若按原价出售，则可获利（ ~）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$25 \\%$$"
+    },
+    {
+     "key": "B",
+     "text": "$$40 \\%$$"
+    },
+    {
+     "key": "C",
+     "text": "$$50 \\%$$"
+    },
+    {
+     "key": "D",
+     "text": "$$66.7 \\%$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设标价为$$x$$，进价为$$a$$，由题意得$$0.8x-a=0.2a$$解得$$x=1.5a$$，按原价出售可获利$$\\frac{1.5a-a}{a}=0.5$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分析和解决问题能力",
+    "knowledge_points": [
+     "分析和解决问题能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:41be413f8c6848f6a0f91ce2ff3b094d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知不相等的实数$$a$$，$$b$$满足$$a-b^{2}=b-a^{2}=x$$，则$$x$$．",
+   "options": [
+    {
+     "key": "A",
+     "text": "有最大值，又有最小值"
+    },
+    {
+     "key": "B",
+     "text": "有最大值，没有最小值"
+    },
+    {
+     "key": "C",
+     "text": "有最小值，没有最大值"
+    },
+    {
+     "key": "D",
+     "text": "没有最大值，也没有最小值"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$a-b^{2}=b-a^{2}$$，  ∴$$a^{2}-b^{2}=b-a$$，  $$(a+b)(a-b)=b-a$$  $$(a+b+1)(a-b)=0$$，  又∵$$a\\ne b$$，  ∴$$a+b+1=0$$，  ∴$$a=-b-1$$，  ∴$$x=a-b^{2}$$  $$=-b-1-b^{2}$$  $$=-\\left(b+\\frac{1}{2} \\right)^{2}-\\frac{3}{4}$$，  当$$b=-\\frac{1}{2}$$时，$$x$$取最大值$$-\\frac{3}{4}$$，  但此时$$a=-\\left(-\\frac{1}{2}\\right)-1=-\\frac{1}{2}=b$$，  故最大值取不到，也没有最小值，  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分析和解决问题能力",
+    "knowledge_points": [
+     "分析和解决问题能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:616a49db47e74327999ad11b87123606",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "北京景山公园中的景山的相对高度（即从北京的地平面到山顶的垂直距离）是$$45.7$$米，海拔高度是$$94.2$$米，而北京香山公园中的香炉峰（俗称``鬼见愁''）的海拔高度是$$557$$米，则香炉峰的相对高度是（~ ）米．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$508.5$$"
+    },
+    {
+     "key": "B",
+     "text": "$$511.3$$"
+    },
+    {
+     "key": "C",
+     "text": "$$462.8$$"
+    },
+    {
+     "key": "D",
+     "text": "$$605.5$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由景山的资料知道，北京地平面的海拔高度是$$94.2-45.7=48.5$$（米），  而$$557-48.5=508.5$$（米），这就是香炉峰的相对高度．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分析和解决问题能力",
+    "knowledge_points": [
+     "分析和解决问题能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

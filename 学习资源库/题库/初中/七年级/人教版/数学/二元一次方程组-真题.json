@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:611",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在数轴上，点$M$，$N$分别表示数$a$和$b$，将点$M$向右平移$1$个单位长度得到点$P$，若$P$和$N$到原点$O$的距离相等，则$b$与$a$的关系式为（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$b=a$"
+    },
+    {
+     "key": "B",
+     "text": "$b=a+1$或$b=-a-1$"
+    },
+    {
+     "key": "C",
+     "text": "$b=a-1$"
+    },
+    {
+     "key": "D",
+     "text": "$b=a+1$或$b=1-a$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查数轴上两点之间的距离、点的移动及绝对值方程的应用。根据题目，点$M$表示数$a$，点$N$表示数$b$。点$M$向右平移$1$个单位长度得到点$P$，因此点$P$对应的数是$a+1$。根据两点间的距离公式，$PO$的距离是$\\left | a+1 \\right |$，$NO$的距离是$\\left | b \\right |$。由于$P$和$N$到原点$O$的距离相等，得$\\left | a+1 \\right |=\\left | b \\right |$。根据绝对值的性质，解得$b$必须满足$b=a+1$或$b=-\\left ( a+1 \\right )=-a-1$。因此，正确答案是$D$。掌握数轴上点的位置、平移以及绝对值的相关知识是解决此类问题的关键。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "二元一次方程组",
+    "unit": "二元一次方程组",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "数轴上的动点问题",
+     "绝对值方程",
+     "二元一次方程的定义"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

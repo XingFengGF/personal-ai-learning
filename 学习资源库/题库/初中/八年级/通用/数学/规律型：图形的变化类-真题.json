@@ -1,0 +1,108 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0ed1c025fd604cbf85ca9db20159866e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平面直角坐标系中，一动点从原点O出发，沿着箭头所示方向，每次移动一个单位长度，依次得到点 $P{{}_{1}}(0,1)$ ， $P{{}_{2}}(1,1)$ ， $P{{}_{3}}(1,0)$ ， $P{{}_{4}}(1,-1)$ ， $P{{}_{5}}(2,-1)$ ， $P{{}_{6}}(2,0)$  $\\cdots \\cdots $ 则点 $P{{}_{2022}}$ 的坐标是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({674,0}\\right )$",
+    "expected": "$\\left ({674,0}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由图可知 $P{{}_{3}}\\left ({1,0}\\right )$ ， $P{{}_{6}}\\left ({2,0}\\right )$ ， $P{{}_{9}}\\left ({3,0}\\right )$ ，…，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $P{{}_{3n}}\\left ({n,0}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $2022\\div 3=674$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $P{{}_{2022}}\\left ({674,0}\\right )$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "规律型：图形的变化类",
+    "knowledge_points": [
+     "规律型：图形的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2e6bfb91cb084b34bbf578d59b4f1023",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某同学用大小相同的黑色棋子摆成如图所示的图形，图①由5颗棋子组成，图②由12颗棋子组成，图③由21颗棋子组成，……，按照这一规律，图⑦用的棋子数量是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "77"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵第一个图形右面是 $1$ 个棋子，左面是 $4$ 个棋子，第二个图形右面是 $3$ 个棋子，左面是 $9$ 个棋子，第三个图形右面是 $5$ 个棋子，左面是 $16$ 个棋子，…"
+    },
+    {
+     "step": 2,
+     "text": "∴第 $n$ 个图形右面是 $\\left ({2n-1}\\right )$ 个棋子，左面是 ${\\left({n+1}\\right)^{2}}$ 个棋子；"
+    },
+    {
+     "step": 3,
+     "text": "∴第n个图形用的棋子数是 ${\\left({n+1}\\right)^{2}}+2n-1=n{^{2}}+4n$ ；"
+    },
+    {
+     "step": 4,
+     "text": "当 $n=7$ 时， $n{^{2}}+4n=49+28=77$"
+    },
+    {
+     "step": 5,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "规律型：图形的变化类",
+    "knowledge_points": [
+     "规律型：图形的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

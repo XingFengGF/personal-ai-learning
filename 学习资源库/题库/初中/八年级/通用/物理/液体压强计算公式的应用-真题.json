@@ -1,0 +1,445 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a11eb840d54c4389bafff7d5615c6b53",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，用细线将正方体A和物体B相连放入水中，两物体静止后恰好悬浮，此时A上表面到水面的高度差为0.​​​​​​​‌12m．已知A的体积为1.0×10^{﹣3}m^{3}，所受重力为8N；B的体积为0.5×10^{﹣3}m^{3}，水的密度ρ=1.0×10^{3}kg/m^{3}，g取10N/kg，求：（1）A上表面所受水的压强；（2）B所受重力大小；（3）细线对B的拉力大小．",
+   "options": [],
+   "answer": {
+    "value": "（1）1200Pa；（2）7N；（3）2N．",
+    "values": [
+     "（1）1200Pa；（2）7N；（3）2N．"
+    ],
+    "expected": "（1）1200Pa；（2）7N；（3）2N．",
+    "reference": "（1）1200Pa；（2）7N；（3）2N．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由p=ρgh知道，A上表面所受水的压强是：p=ρ_{水}gh=1×10^{3}kg/m^{3}×10N/kg×0.12m=1200Pa；"
+    },
+    {
+     "step": 2,
+     "text": "（2）由阿基米德原理知道，A、B受到的总浮力是："
+    },
+    {
+     "step": 3,
+     "text": "F_{浮}=ρ_{水}gV_{排}=ρ_{水}g（V_{A}+V_{B}）=1×10^{3}kg/m^{3}×10N/kg×（1.0×10^{-3}m^{3}+0.5×10^{-3}m^{3}）=15N；"
+    },
+    {
+     "step": 4,
+     "text": "又因为A、B恰好悬浮，所以F_{浮}=G_{A}+G_{B}，故B的重力是：G_{B}=F_{浮}-G_{A}=15N-8N=7N；"
+    },
+    {
+     "step": 5,
+     "text": "（3）由阿基米德原理知道，B受到的浮力是：F_{浮B}=ρ_{水}gV_{排B}=ρ_{水}gV_{B}=1×10^{3}kg/m^{3}×10N/kg×0.5×10^{-3}m^{3}=5N，"
+    },
+    {
+     "step": 6,
+     "text": "所以，细线对B的拉力是：F_{拉}=G_{B}-F_{浮B}=7N-5N=2N．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "液体压强计算公式的应用",
+    "knowledge_points": [
+     "液体压强计算公式的应用",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:20188623461b4d14802aad56da6b2118",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小强用如图所示的实验装置验证阿基米德原理，通过调节升降台让金属块浸入盛满水的溢水杯中（金属块始终未与容器底接触），溢出的水会流入右侧空桶中，下列说法正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "若实验前溢水杯中未装满水，对实验结果没有影响"
+    },
+    {
+     "key": "B",
+     "text": "金属块浸没在水中的深度越深，弹簧测力计A的示数越小"
+    },
+    {
+     "key": "C",
+     "text": "金属块浸入水中越深，水对溢水杯底部的压力越大"
+    },
+    {
+     "key": "D",
+     "text": "金属块从接触水面至浸入水中某一位置，弹簧测力计A和B的变化量 $ΔF{{}_{A}}=ΔF{{}_{B}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．若实验前溢水杯中未装满水，则测得的F_{浮}不变、G_{排}偏小，对实验结果有影响故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．金属块浸没在水中的深度变化时，排开水的体积不变，根据F_{浮}=ρgV_{排}可知，受到的浮力不变，根据F_{拉}=G_{金}-F_{浮}知，金属块受到的拉力不变，弹簧测力计A的示数不变故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．金属块浸入水中的深度增大时，溢水杯中水的深度不变，根据p=ρgh可知，水对溢水杯底部的压强不变，根据F=pS可知，水对溢水杯底部的压力不变故C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．由图可知，弹簧测力计A的示数F_{A}=G-F_{浮}，弹簧测力计B的示数F_{B}=G_{桶}+G_{排}，则∆F_{A}=∆F_{浮}，∆F_{B}=∆G_{排}，根据阿基米德原理可知∆F_{浮}=∆G_{排}，则∆F_{A}=∆F_{B}故D正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "液体压强计算公式的应用",
+    "knowledge_points": [
+     "液体压强计算公式的应用",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:722d23e988a64de894bfe637f2483d7f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，A、B两个容器用一个带阀门的管子相连，两个容器中装有液面相平的同种液体，则a、b两处的压强大小关系为p_{a}（选填“>”“<”或“=”）p_{b}。​​​​​​​‌当打开阀门时，液体（选填“由A流向B”“由B流向A”或“不流动”）。",
+   "options": [],
+   "answer": {
+    "value": ">；不流动",
+    "expected": ">；不流动"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图所示，两容器内液体密度相同， $h{{}_{{\\rm{a}}}}>h{{}_{{\\rm{b}}}}$ ，根据液体压强公式 $p=ρgh$ 可知 $p{{}_{{\\rm{a}}}}>p{{}_{{\\rm{b}}}}$ 。"
+    },
+    {
+     "step": 2,
+     "text": "当打开阀门时，两容器上端开口，下端相连，形成了一个连通器，液体静止时两液面相平，故液体不会流动。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "液体压强计算公式的应用",
+    "knowledge_points": [
+     "液体压强计算公式的应用",
+     "连通器原理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9726aaf5bd2b4f25a9c5fd418456d7c2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，水平桌面上放置甲、乙两圆柱形容器，两容器底部用细管相连。​​​​​​​‌甲容器底面积为700cm^{2}，水深为20cm；乙容器中放有底面积为200cm^{2}的圆柱形木块。现打开阀门K缓慢向乙容器中注水，水对乙容器底的压强p_{水}与所注水质量m_{水}的关系如图丙所示，木块始终竖直，当注入水的质量等于0.5kg时，木块恰好漂浮，求：（ $ρ{{}_{水}}=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}，g=10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}$ ）(1)求打开阀门前水对甲容器底部的压强；(2)求木块恰好漂浮时下表面所受的液体压力；(3)将木块换成某种新型材料制成的圆柱体，其形状与木块完全相同，重量为木块的0.6倍，直到水静止时，求水对甲容器底部的压强。",
+   "options": [],
+   "answer": {
+    "value": "(1)2000Pa(2)10N(3)1460Pa",
+    "values": [
+     "(1)2000Pa(2)10N(3)1460Pa"
+    ],
+    "expected": "(1)2000Pa(2)10N(3)1460Pa",
+    "reference": "(1)2000Pa(2)10N(3)1460Pa"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）打开阀门前水对甲容器底部的压强"
+    },
+    {
+     "step": 2,
+     "text": "$p{{}_{甲}}=ρ{{}_{水}}gh{{}_{甲}}=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times 20\\times 10{^{﹣}}{^{2}}{\\rm{m}}=2000{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "step": 3,
+     "text": "（2）当注入水的质量等于0.5kg时，木块恰好漂浮，由图丙可知，水对乙容器底压强"
+    },
+    {
+     "step": 4,
+     "text": "$p{{}_{1}}=0.5\\times 10{^{3}}{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "step": 5,
+     "text": "则水对木块下表面的压强"
+    },
+    {
+     "step": 6,
+     "text": "$p{{}_{木}}=p{{}_{1}}=0.5\\times 10{^{3}}{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "step": 7,
+     "text": "木块恰好漂浮时下表面所受的液体压力"
+    },
+    {
+     "step": 8,
+     "text": "$F{{}_{木}}=p{{}_{木}}S{{}_{木}}=0.5\\times 10{^{3}}{\\rm{P}}{\\rm{a}}\\times 200\\times 10{^{﹣4}}{\\rm{m}}{^{{{2}}}}=10{\\rm{N}}$"
+    },
+    {
+     "step": 9,
+     "text": "（3）由于木块恰好漂浮，根据浮力产生的原因和物体的浮沉条件可知此时木块受到的浮力"
+    },
+    {
+     "step": 10,
+     "text": "$F{{}_{浮}}=F{{}_{木}}=10{\\rm{N}}$"
+    },
+    {
+     "step": 11,
+     "text": "木块浸在水中的体积"
+    },
+    {
+     "step": 12,
+     "text": "$V{{}_{排}}=\\frac {F{{}_{浮}}}{ρ{{}_{水}}{\\rm{g}}}=\\frac {10{\\rm{N}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=1\\times 10{^{-3}}{\\rm{m}}{^{{{3}}}}=1000{\\rm{c}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 13,
+     "text": "乙容器中注入水的深度"
+    },
+    {
+     "step": 14,
+     "text": "$h{{}_{水}}=\\frac {V{{}_{排}}}{S{{}_{木}}}=\\frac {1000{\\rm{c}}{\\rm{m}}{^{3}}}{200{\\rm{c}}{\\rm{m}}{^{{{2}}}}}=5{\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "step": 15,
+     "text": "当注入水的质量等于0.5kg时，注入水的体积为"
+    },
+    {
+     "step": 16,
+     "text": "$V{{}_{水}}=\\frac {m{{}_{水}}}{ρ{{}_{水}}}=\\frac {0.5{\\rm{k}}{\\rm{g}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}}=5\\times 10{^{-4}}{\\rm{m}}{^{{{3}}}}=500{\\rm{c}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 17,
+     "text": "乙容器的底面积为"
+    },
+    {
+     "step": 18,
+     "text": "$S{{}_{乙}}=\\frac {V{{}_{水}}+V{{}_{排}}}{h{{}_{水}}}=\\frac {500{\\rm{c}}{\\rm{m}}{^{3}}+1000{\\rm{c}}{\\rm{m}}{^{3}}}{5{\\rm{c}}{\\rm{m}}}=300{\\rm{c}}{\\rm{m}}{^{{{2}}}}$"
+    },
+    {
+     "step": 19,
+     "text": "甲容器中水的体积为"
+    },
+    {
+     "step": 20,
+     "text": "$V{{}_{甲水}}=S{{}_{甲}}h{{}_{甲}}=700{\\rm{c}}{\\rm{m}}{^{{{2}}}}\\times 20{\\rm{c}}{\\rm{m}}=14000{\\rm{c}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 21,
+     "text": "由于将木块换成某种新型材料制成的圆柱体，其形状与木块完全相同，根据 $ρ=\\frac {m}{V}$ 可知，圆柱体的密度是木块的0.6倍，由于木块在水中会漂浮，则圆柱体在水中一定也会漂浮，所以，圆柱体所受重力"
+    },
+    {
+     "step": 22,
+     "text": "$G{{}_{柱}}=0.6G{{}_{木}}=0.6F{{}_{木}}=0.6\\times 10{\\rm{N}}=6{\\rm{N}}$"
+    },
+    {
+     "step": 23,
+     "text": "圆柱体在水中漂浮时"
+    },
+    {
+     "step": 24,
+     "text": "$F{{}_{浮}}\\prime =G{{}_{柱}}=6{\\rm{N}}$"
+    },
+    {
+     "step": 25,
+     "text": "圆柱体排开水的体积"
+    },
+    {
+     "step": 26,
+     "text": "$V{{}_{排}}^{′}=\\frac {F{{}_{浮}}^{′}}{ρ{{}_{水}}{\\rm{g}}}=\\frac {6{\\rm{N}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=6\\times 10{^{-4}}{\\rm{m}}{^{{{3}}}}=600{\\rm{c}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 27,
+     "text": "打开阀门，甲与乙构成连通器，两侧水面相平，此时甲、乙容器内水的深度"
+    },
+    {
+     "step": 28,
+     "text": "$h^{′}=\\frac {V{{}_{甲水}}+V{{}_{排}}^{′}\\;}{S{{}_{甲}}{{+}}S{{}_{乙}}}=\\frac {14000{\\rm{c}}{\\rm{m}}{^{3}}+600{\\rm{c}}{\\rm{m}}{^{{{3}}}}}{700{\\rm{c}}{\\rm{m}}{^{2}}+300{\\rm{c}}{\\rm{m}}{^{2}}}=14.6{\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "step": 29,
+     "text": "甲容器中水对容器底部的压强为"
+    },
+    {
+     "step": 30,
+     "text": "$p{{}_{甲}}\\prime =ρ{{}_{水}}gh^{′}=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times 14.6\\times 10{^{-2}}{\\rm{m}}=1460{\\rm{P}}{\\rm{a}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "液体压强计算公式的应用",
+    "knowledge_points": [
+     "液体压强计算公式的应用",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:df978f9f3a5b4067847270a130ba9490",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，将两块相同的橡皮泥做成实心球形和碗形，分别放入相同的甲、乙两杯水中（若杯中水均没有溢出）。​​​​​​​‌静止时，甲杯中，球形橡皮泥沉底，水面上升高度为h_{1}，放入橡皮泥后容器底部受到水的压强为p_{1}，球形橡皮泥受到水的浮力为F_{1}，杯子对桌面的压力为F_{甲}；乙杯中，碗形橡皮泥漂浮，水面上升高度为h_{2}，放入橡皮泥后容器底部受到水的压强为p_{2}，碗状橡皮泥受到的浮力为F_{2}，杯子对桌面的压力F_{乙}。下列比较不正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "h_{1}<h_{2}"
+    },
+    {
+     "key": "B",
+     "text": "F_{1}<F_{2}"
+    },
+    {
+     "key": "C",
+     "text": "p_{1}>_{ }p_{2}"
+    },
+    {
+     "key": "D",
+     "text": "F_{ }_{甲}=F_{乙}"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "两橡皮泥相同，球形橡皮泥沉底，碗形橡皮泥漂浮，所以 $F{{}_{1}}\\langle F{{}_{2}}$ ，由 $F{{}_{浮}}=ρ{{}_{液}}V{{}_{排}}g$ 得，碗形橡皮泥排开水的体积 $V{{}_{乙}}$ 大于球形橡皮泥排开水的体积 $V{{}_{甲}}$ ，所以由 $V=Sh$ 得，S相同时， $h{{}_{1}}\\langle h{{}_{2}}$ ，所以乙杯水的总高度大于甲杯水的总高度，由 $p=ρgh$ 得 $p{{}_{1}}\\langle p{{}_{2}}$ 。在水平桌面上， $F{{}_{压}}=G$ ，甲乙两杯水放入橡皮泥后，G相等，所以 $F{{}_{甲}}={\\rm{\\;}}F{{}_{乙}}$ 。本题选择的是不正确的，因此ABD正确，都不符合题意；C不正确，符合题意。"
+    },
+    {
+     "step": 2,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "液体压强计算公式的应用",
+    "knowledge_points": [
+     "液体压强计算公式的应用",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cf111281f7fb4cd591653792539eef30",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "水平台面上有两个相同的规则形状容器甲、乙，分别盛有水和另一种液体。​​​​​​​‌两个相同的瓶子A、B中盛有同样多的同种果汁（瓶子和瓶盖的质量、厚度均不计），分别放入两个容器中，静止时两个容器中液面刚好相平，如图所示。此时，A受到的浮力为F_{浮}_{A}，水对容器底部的压强为p_{1}，甲容器对地面压力为F_{1}；B受到的浮力为F_{浮}_{B}，液体对容器底部的压强为p_{2}，乙容器对地面压力为F_{2}，测量出乙图中此时B瓶内、外液面的高度差为△h_{1}。则F_{浮}_{A}（大于/等于/小于）F_{浮}_{B}、p_{1}（大于/等于/小于）p_{2}、F_{1}（大于/等于/小于）F_{2}。若将图乙的瓶子B倒放在液体中，瓶子静止时竖直漂浮，测出此时小瓶B内、外液面的高度差为△h_{2}，则△h_{1}（大于/等于/小于）△h_{2}。",
+   "options": [],
+   "answer": {
+    "value": "等于；小于；小于；大于；",
+    "expected": "等于；小于；小于；大于；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]两个相同的瓶子A、B中盛有同样多的同种果汁（瓶子和瓶盖的质量、厚度均不计），则A、B质量相等，重力相等，A、B在两种液体中均处于漂浮状态，两者受到的浮力都等于重力，而重力相等，则浮力也相等。"
+    },
+    {
+     "step": 2,
+     "text": "[2]由阿基米德公式 $F{{}_{浮}}=ρ{{}_{液}}gV{{}_{排}}$ 可知，瓶子A排开水的体积大于瓶子B排开液体的体积，浮力的大小相等，则水的密度小于乙中液体的密度，由液体的压强公式 $p=ρ{{}_{液}}gh$ 可知，两个容器中液面刚好相平，液体的深度相同，液体密度越大，对容器底部的压强越大，所以p_{1}小于p_{2}。"
+    },
+    {
+     "step": 3,
+     "text": "[3]容器放在水平台面上，容器对地面的压力等于容器和液体的重力，两个相同的规则形状容器甲、乙，容器A、B的质量相等，重力也相等，液体的重力"
+    },
+    {
+     "step": 4,
+     "text": "$G{{}_{液}}{\\rm{=}}m{{}_{液}}g=ρ{{}_{液}}Vg{\\rm{=}}ρ{{}_{液}}Shg$"
+    },
+    {
+     "step": 5,
+     "text": "容器的底面积和液体的深度相等，甲中水的密度小于乙中液体的密度，甲中水的重力小于乙中液体的重力，容器对液体的压力 $F=G{{}_{容器}}{\\rm{+}}G{{}_{液}}$ ，所以F_{1}小于F_{2}。"
+    },
+    {
+     "step": 6,
+     "text": "[4]若将图乙的瓶子B倒放在液体中，瓶子静止时竖直漂浮，瓶子的底面积减小，则瓶子内的液面高度增大，小瓶B内、外液面的高度差减小，故△h_{1}大于△h_{2}。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "液体压强计算公式的应用",
+    "knowledge_points": [
+     "液体压强计算公式的应用",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

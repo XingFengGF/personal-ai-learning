@@ -1,0 +1,84 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2e2d8b892ddb49178acf35b75ab7368b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，△ABC中，∠BAC＝105°，DE、FG分别为AB、AC的垂直平分线，E、G分别为垂足．（1）求 $\\angle DAF$ 的度数；​​​​​​​‌（2）如果BC=8，求△DAF的周长．",
+   "options": [],
+   "answer": {
+    "value": "（1）30°；（2）8",
+    "values": [
+     "（1）30°；（2）8"
+    ],
+    "expected": "（1）30°；（2）8",
+    "reference": "（1）30°；（2）8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设∠B=x，∠C=y．"
+    },
+    {
+     "step": 2,
+     "text": "∵∠BAC+∠B+∠C=180°，"
+    },
+    {
+     "step": 3,
+     "text": "∴105°+∠B+∠C=180°，"
+    },
+    {
+     "step": 4,
+     "text": "∴x+y=75°．"
+    },
+    {
+     "step": 5,
+     "text": "∵AB、AC的垂直平分线分别交BA于E、交AC于G，"
+    },
+    {
+     "step": 6,
+     "text": "∴DA=BD，FA=FC，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠EAD=∠B，∠FAC=∠C．"
+    },
+    {
+     "step": 8,
+     "text": "∴∠DAF=∠BAC-（x+y）=105°-75°=30°．"
+    },
+    {
+     "step": 9,
+     "text": "（2）∵AB、AC的垂直平分线分别交BA于E、交AC于G，"
+    },
+    {
+     "step": 10,
+     "text": "∴DA=BD，FA=FC，"
+    },
+    {
+     "step": 11,
+     "text": "∴△DAF的周长=AD+DF+AF=BD+DF+FC=BC=8．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "等腰三角形",
+    "knowledge_points": [
+     "等腰三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

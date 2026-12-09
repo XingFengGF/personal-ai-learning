@@ -1,0 +1,145 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:test:256",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "劣质油漆中含有大量甲醛，甲醛会释放到空气中，危害人体健康。请你结合所学的物理知识回答：这是什么现象__？这种现象说明了什么__？请再举一个类似的生活现象__。",
+   "options": [],
+   "answer": {
+    "value": "扩散现象；分子在不断地进行无规则运动；春天我们能闻到花园里花香，是因为花的香味分子在空气中扩散",
+    "values": [
+     "扩散现象",
+     "分子在不断地进行无规则运动",
+     "春天我们能闻到花园里花香，是因为花的香味分子在空气中扩散"
+    ],
+    "expected": "扩散现象；分子在不断地进行无规则运动；春天我们能闻到花园里花香，是因为花的香味分子在空气中扩散",
+    "reference": "扩散现象；分子在不断地进行无规则运动；春天我们能闻到花园里花香，是因为花的香味分子在空气中扩散"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，劣质油漆中的甲醛分子从高浓度的油漆层扩散到低浓度的空气中，这是一种典型的扩散现象；其次，这个现象展示了分子在不停地做无规则运动的物理特性；最后，生活中类似的现象是春天我们能闻到不远处花园中的花香味，也是由于花的香味分子通过空气扩散。因此，扩散是分子无序运动导致的自然现象，揭示了分子运动的基本特征。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第11单元 化学与社会",
+    "unit": "化学与社会·跨学科实践",
+    "knowledge_points": [
+     "分子热运动",
+     "能源与可持续发展"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:51",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "（1）将15kg的水从25℃加热到90℃，水需要吸收的热量是多少__J；假如可燃物燃烧产生的热量有60%被水吸收，则完全燃烧多少kg的可燃物．（可燃物的热值为2.0×107J/kg, c水=4.2×103J/（kg·℃））\n（2）若一个锅炉的效率为55%，正常运行每天消耗煤炭600kg，如今改进后效率提高到85%，每天能节省多少kg的煤炭？",
+   "options": [],
+   "answer": {
+    "value": "4.095×10^6；0.273；211.76",
+    "values": [
+     "4.095×10^6",
+     "0.273",
+     "211.76"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：\n①利用公式\\(Q=cm\\Delta t\\)计算水吸收的热量，其中\\(c\\)是水的比热容，\\(m\\)是水的质量，\\(\\Delta t\\)是温度差。水的比热容\\(c=4.2×10^3J/(kg·℃)\\)，质量\\(m=15kg\\)，温度差\\(\\Delta t=(90℃-25℃)=65℃\\)，代入公式得到热量\\(Q=4.2×10^3J/(kg·℃)×15kg×65℃=4.095×10^6J\\)。\n②燃烧产生的热量部分转化为水所吸收的热量，即\\(Q放=Q吸收\\eta\\)。设可燃物的热值\\(q=2.0×10^7J/kg\\)，水吸收可燃物燃烧释放的热量的60%（效率\\(\\eta=60\\%\\)}），则完全燃烧可燃物的质量\\(m\\)通过公式\\(m=Q/(q\\eta)\\)计算，即\\(m=(4.095×10^6J)/(2.0×10^7J/kg×60\\%)\\text{=0.273kg}\\)。\n③对于锅炉部分，效率提高意味着在相同能量消耗情况下，煤炭用量减少。提高效率后的煤耗\\(m提高），公式为\\(m提高=(m正常η正常)/(η提高)\\），原始锅炉每天煤耗\\(m正常=600kg\\），正常效率\\(\\eta正常=55\\%\\），提高效率\\(\\eta提高=85%\\），代入公式得\\(m提高=(600kg×55\\%)/(85\\%)\\text{≈388.235kg}\\)。每天节省煤炭量为\\(m节省=m正常-m提高\\text{≈600kg−388.235kg=211.76kg}\\）。\n考点：热量计算；热值计算；热机效率。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第11单元 化学与社会",
+    "unit": "化学与社会·跨学科实践",
+    "knowledge_points": [
+     "能源与可持续发展"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:516",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "下列选项中哪一个是正确的（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "静电现象表明物体能自动生成电荷"
+    },
+    {
+     "key": "B",
+     "text": "碳纳米管的自重很轻，但其抗拉强度比钢铁高出数百倍。1nm=10^-10m"
+    },
+    {
+     "key": "C",
+     "text": "因为能量守恒，所以能源是无穷无尽的"
+    },
+    {
+     "key": "D",
+     "text": "两块干净的铅块在压紧后，即便挂上重物也不会分开，表明分子间存在引力"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查物理中的基本概念和规律。A项错误，静电现象是通过摩擦使电荷从一个物体转移到另一个物体，不是自动生成电荷。B项错误，1纳米等于10^-9米而非10^-10米，因此数据不准确。C项错误，尽管能量守恒，但这并不意味着所有能源是无穷无尽的，例如石油和煤炭等传统能源是有限的。D项正确，两块表面干净的铅块在压紧后不会容易分开，这表明分子间存在引力，体现了分子间引力的作用。因此，答案选D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第11单元 化学与社会",
+    "unit": "化学与社会·跨学科实践",
+    "knowledge_points": [
+     "长度的单位及换算",
+     "摩擦起电现象",
+     "分子之间存在引力和斥力的现象",
+     "能源与可持续发展"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

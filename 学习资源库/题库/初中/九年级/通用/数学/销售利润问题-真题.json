@@ -1,0 +1,80 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6d044ac0ff6c45f69250699ea53e90fe",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某保健品厂每天生产A，B两种品牌的保健品共600瓶，A，B两种产品每瓶的成本和售价如下表，设每天生产A产品x瓶，生产这两种产品每天共获利y元．AB成本（元）/瓶5035售价（元）/瓶7050（1）请求出y关于x的函数关系；​​​​​​​‌（2）该厂每天生产的A，B两种产品被某经销商全部订购，厂家对B产品不变，对A产品进行让利，每瓶利润降低 $\\frac {x}{100}$ 元，厂家如何生产可使每天获利最大？最大利润是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）y关于x的函数关系为：y＝5x+9000；（2）每天生产A产品250件，B产品350件获利最大，最大利润为9625元．",
+    "values": [
+     "（1）y关于x的函数关系为：y＝5x+9000；（2）每天生产A产品250件，B产品350件获利最大，最大利润为9625元．"
+    ],
+    "expected": "（1）y关于x的函数关系为：y＝5x+9000；（2）每天生产A产品250件，B产品350件获利最大，最大利润为9625元．",
+    "reference": "（1）y关于x的函数关系为：y＝5x+9000；（2）每天生产A产品250件，B产品350件获利最大，最大利润为9625元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由题意得："
+    },
+    {
+     "step": 2,
+     "text": "y＝（70﹣50）x+（50﹣35）（600﹣x）"
+    },
+    {
+     "step": 3,
+     "text": "＝5x+9000"
+    },
+    {
+     "step": 4,
+     "text": "∴y关于x的函数关系为：y＝5x+9000；"
+    },
+    {
+     "step": 5,
+     "text": "（2）由题意得："
+    },
+    {
+     "step": 6,
+     "text": "y＝（70﹣50﹣ $\\frac {x}{100}$ ）x+（50﹣35）（600﹣x）"
+    },
+    {
+     "step": 7,
+     "text": "＝﹣ $\\frac {1}{100}$ （x﹣250）^{2}+9625"
+    },
+    {
+     "step": 8,
+     "text": "∵﹣ $\\frac {1}{100}$ ＜0"
+    },
+    {
+     "step": 9,
+     "text": "∴当x＝250时，y有最大值9625"
+    },
+    {
+     "step": 10,
+     "text": "∴每天生产A产品250件，B产品350件获利最大，最大利润为9625元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "销售利润问题",
+    "knowledge_points": [
+     "销售利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

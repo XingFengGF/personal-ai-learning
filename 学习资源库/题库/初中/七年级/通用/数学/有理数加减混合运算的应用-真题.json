@@ -1,0 +1,82 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:07e1fd8995c74be5ac7cfc7df3959933",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "金秋十月，小鹏家的苹果园喜获丰收，10月1日下午共采摘苹果10筐，经过称重这10筐苹果的质量如下：（单位：千克）48，46，53，57，60，49，51，44，55，47．在没带计算器的情况下，小鹏想帮父亲快速算出苹果的总质量．（1）小鹏通过观察发现，如果以50千克为标准，把超出的质量记为正，不足的质量记为负，将得到的数字填入下表：﹣23710﹣11﹣65﹣3可以得到表中各数之和为；​​​​​​​‌（2）若每千克苹果可以售价6元，这10筐苹果可以售卖多少钱？",
+   "options": [],
+   "answer": {
+    "value": "（1）﹣4，10；（2）3060元．",
+    "values": [
+     "（1）﹣4，10；（2）3060元．"
+    ],
+    "expected": "（1）﹣4，10；（2）3060元．",
+    "reference": "（1）﹣4，10；（2）3060元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由题意，得46﹣50＝﹣4，"
+    },
+    {
+     "step": 2,
+     "text": "则表中各数之和为：（﹣2）+（﹣4）+3+7+10+（﹣1）+1+（﹣6）+5+（﹣3）"
+    },
+    {
+     "step": 3,
+     "text": "＝﹣2﹣4+3+7+10﹣1+1﹣6+5﹣3"
+    },
+    {
+     "step": 4,
+     "text": "＝（﹣2﹣4﹣1﹣6﹣3）+（3+7+10+1+5）"
+    },
+    {
+     "step": 5,
+     "text": "＝﹣16+26"
+    },
+    {
+     "step": 6,
+     "text": "＝10；"
+    },
+    {
+     "step": 7,
+     "text": "（2）这10筐苹果的总重量为："
+    },
+    {
+     "step": 8,
+     "text": "50×10+10＝500+10＝510（千克），"
+    },
+    {
+     "step": 9,
+     "text": "6×510＝3060（元），"
+    },
+    {
+     "step": 10,
+     "text": "答：这10筐苹果可以售卖3060元．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数加减混合运算的应用",
+    "knowledge_points": [
+     "有理数加减混合运算的应用",
+     "正数、负数的意义",
+     "有理数的加法法则"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

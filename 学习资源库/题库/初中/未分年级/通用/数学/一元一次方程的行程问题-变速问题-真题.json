@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:6f3ea325555a499eae368666ba0155c6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一辆汽车从$$A$$地匀速驶往$$B$$地，如果汽车行驶的速度增加$$a \\%$$，则所用时间减少$$b \\%$$，则$$a$$，$$b$$的关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$b=\\frac{100a}{1+a \\%}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$b=\\frac{100}{1+a \\%}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$b=\\frac{a}{1+a}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$b=\\frac{100a}{100+a}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$A$$，$$B$$两地之间的距离为$$s$$，汽车行驶的速度为$$v$$，汽车从$$A$$地到$$B$$地所用的时间为$$t$$，  则有$$s=vt=v(1+a \\%)\\cdot t(1-b \\%)$$，  即$$\\frac{100+a}{100}\\cdot \\frac{100-b}{100}=1$$，  解得$$b=\\frac{100a}{100+a}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的行程问题-变速问题",
+    "knowledge_points": [
+     "一元一次方程的行程问题-变速问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2303af7982004d7ebf4badfd0f676756",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "甲、乙、丙、丁$$4$$名跑步运动员的速度依次是$${{v}_{1}}$$，$${{v}_{2}}$$，$${{v}_{3}}$$，$${{v}_{4}}$$，且$${{v}_{1}}\\textgreater{{v}_{2}}\\textgreater{{v}_{3}}\\textgreater{{v}_{4}}\\textgreater0$$，他们沿直跑道进行追逐赛的规则如下：  ①$$4$$人在同一起跑线上，同时同向出发；  ②经过一段时间后，甲、乙、丙同时反向，谁先遇到丁，谁就是冠军．则（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "冠军是甲"
+    },
+    {
+     "key": "B",
+     "text": "冠军是乙"
+    },
+    {
+     "key": "C",
+     "text": "冠军是丙"
+    },
+    {
+     "key": "D",
+     "text": "甲、乙、丙同时遇到丁"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "出发时间$$t$$后，甲、乙、丙与丁的距离为$${{s}_{i}}=({{v}_{i}}-{{v}_{4}})t$$，$$i=1$$，$$2$$，$$3$$．  甲、乙、丙反向后，遇到丁的时间为$${{t}_{i}}^{\\prime }=\\frac{({{v}_{i}}-{{v}_{4}})t}{{{v}_{i}}+{{v}_{4}}}=\\left( 1-\\frac{2{{v}_{4}}}{{{v}_{i}}+{{v}_{4}}} \\right)t$$．  已知$${{v}_{1}}\\textgreater{{v}_{2}}\\textgreater{{v}_{3}}\\textgreater{{v}_{4}}\\textgreater0$$，  故有$${{t}_{1}}\\textgreater{{t}_{2}}\\textgreater{{t}_{3}}$$，  即丙先遇到丁，丙是冠军．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的行程问题-变速问题",
+    "knowledge_points": [
+     "一元一次方程的行程问题-变速问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

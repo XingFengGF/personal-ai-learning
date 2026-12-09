@@ -1,0 +1,212 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo034",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在正方形ABCD中，E是BC的中点，F是CD上一点且CF=1/4·CD。求AE:EF的比值。(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "sqrt5:1"
+    },
+    {
+     "key": "B",
+     "text": "2:1"
+    },
+    {
+     "key": "C",
+     "text": "5:2"
+    },
+    {
+     "key": "D",
+     "text": "sqrt5:2"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设边长4，BE=2，EC=2，CF=1，FD=3。AE=sqrt(4^2+2^2)=sqrt20=2*sqrt5。EF=sqrt(EC^2+CF^2)=sqrt(2^2+1^2)=sqrt5。故AE:EF=2*sqrt5:sqrt5=2:1。"
+    }
+   ],
+   "difficulty": 0.7,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊四边形",
+    "knowledge_points": [
+     "特殊四边形",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo038",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在正方形ABCD中，边长为4，E是AB的中点，F是BC上一点，且AF⊥EF。则BF的长为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "1.5"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "2.5"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设BF=x，FC=4-x。Rt三角形AFE中AF平方=16+x平方，EF平方=(4-2)平方+(4-x)平方=4+(4-x)平方。AE=2。由勾股：AF平方=AE平方+EF平方→16+x平方=4+4+(4-x)平方=8+16-8x+x平方→16=24-8x→8x=8→x=1。"
+    }
+   ],
+   "difficulty": 0.7,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊四边形",
+    "knowledge_points": [
+     "特殊四边形",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo039",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平行四边形ABCD中，E为DC的中点，连接BE交AC于点O。若AO=3，则OC=(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "4.5"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "1.5"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "AB平行DC，故三角形AOB相似COE(AA相似)。相似比=AB:CE=AB:(DC/2)=2:1。AO:OC=2:1→OC=3/2=1.5。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊四边形",
+    "knowledge_points": [
+     "特殊四边形",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo064",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "等腰梯形ABCD中，AD平行BC，AB=CD=5，AD=4，BC=10，则该梯形的高为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "2*sqrt(21)"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "4*sqrt(6)"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "过A、D分别向BC作垂线，垂足为E、F。BE=(BC-AD)/2=(10-4)/2=3。Rt三角形ABE中高h=sqrt(AB平方-BE平方)=sqrt(25-9)=4。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊四边形",
+    "knowledge_points": [
+     "特殊四边形",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

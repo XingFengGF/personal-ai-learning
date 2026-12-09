@@ -1,0 +1,209 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:019f388d44904ce69e477e887c92bbee",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "2016年8月16日我国成功发射世界上首颗量子卫星﹣﹣墨子号，墨子号在发射过程中相对于运载火箭是的，相对于地面是的。​​​​​​​‌（均选填“运动”或“静止”）",
+   "options": [],
+   "answer": {
+    "value": "静止；运动",
+    "expected": "静止；运动"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "墨子号在发射过程中相对于运载火箭位置没有发生改变，是静止的。"
+    },
+    {
+     "step": 2,
+     "text": "墨子号在发射过程中相对于地面位置发生了改变，是运动的。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "运动和静止的相对性",
+    "knowledge_points": [
+     "运动和静止的相对性"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dd94cb360bfa47e08c503618e4c33ca4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图是汽车速度计，此时汽车的速度是km/h；​​​​​​​‌如图是交通标志，由标志可知汽车从这两个标志牌到西大桥最快要min．以交通标志牌为参照物，此时汽车是的．",
+   "options": [],
+   "answer": {
+    "value": "70；12；运动",
+    "expected": "70；12；运动"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由如图所示汽车速度计可知，此时汽车的速度是70km/h；"
+    },
+    {
+     "step": 2,
+     "text": "由如图甲所示交通标志可知，该路段限速40km/h；由如图乙所示交通标志牌可知，此处距西大桥的距离是8km；根据v= $\\frac {s}{t}$ 可得：汽车从这两个标志牌到西大桥最快要t= $\\frac {s}{v}$ = $\\frac {8km}{40km/h}$ =0.2h=12min；以交通标志牌为参照物，汽车与交通标志牌之间的位置发生了变化，所以汽车是运动的．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "运动和静止的相对性",
+    "knowledge_points": [
+     "运动和静止的相对性",
+     "速度公式及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:49873c287db44c21b6de65a750af542b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "火车（高铁）正在以 $v{{}_{1}}=80{\\rm{m}}/{\\rm{s}}$ 的速度匀速直线运行，这时司机发现正前方出现隧道，于是立即鸣喇叭并同时开始减速，经过 $4{\\rm{s}}$ 听到由隧道口反射的回声，此时观察到速度仪表盘上的速度显示为 $v{{}_{2}}$ ，且 $v{{}_{1}}:v{{}_{2}}=2:1$ 。​​​​​​​‌紧接着司机再次鸣喇叭，并保持 $v{{}_{2}}$ 的速度匀速直线运动下去， $3{\\rm{s}}$ 后司机再次听到回声（声音在空气中的传播速度恒为 $340{\\rm{m}}/{\\rm{s}}$ ）。下列有关说法不正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "以火车头作为参照物，火车行李架上的物品是运动的"
+    },
+    {
+     "key": "B",
+     "text": "火车第一次鸣喇叭时距离隧道口的距离为 $790{\\rm{m}}$"
+    },
+    {
+     "key": "C",
+     "text": "火车第二次听到回声后，再经过 $25{\\rm{s}}$ 火车开始进入隧道"
+    },
+    {
+     "key": "D",
+     "text": "火车在减速过程中运动的路程为 $220{\\rm{m}}$"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．以火车头作为参照物，火车行李架上的物品相对于火车头的位置不发生改变，是静止的，A错误，符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "BD．火车速度为80m/s，因为 $v{{}_{1}}:v{{}_{2}}=2:1$ ，所以第2次的速度是40m/s，列车第1次鸣笛后4s时间内声音传播的路程为 $s{{}_{1}}=v{{}_{声}}t=340{\\rm{m}}/{\\rm{s}}\\times 4{\\rm{s}}=1360{\\rm{m}}$ ，列车第2次鸣笛后3s时间内声音传播的路程为 $s{{}_{2}}=v{{}_{声}}t^{′}=340{\\rm{m}}/{\\rm{s}}\\times 3{\\rm{s}}=1020{\\rm{m}}$ ，列车第2次鸣笛后3s时间内火车移动的距离 $s{{}_{车}}=v{{}_{2}}t^{′}=40{\\rm{m}}/{\\rm{s}}\\times 3{\\rm{s}}=120{\\rm{m}}$ 。"
+    },
+    {
+     "step": 4,
+     "text": "由上图可得，火车在减速过程中走过的路程为 $L=s{{}_{1}}-\\left ({s{{}_{2}}+s{{}_{车}}}\\right )=1360{\\rm{m}}-\\left ({1020{\\rm{m}}+120{\\rm{m}}}\\right )=220{\\rm{m}}$ ，火车第一次鸣笛时距离隧道口的距离为 $d{{}_{1}}=\\frac {s{{}_{1}}+L}{2}=\\frac {1360{\\rm{m}}+220{\\rm{m}}}{2}=790{\\rm{m}}{\\rm ，BD}$ 正确，不符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "C．火车第二次听到回声后，火车距离隧道的距离为 $s=\\frac {s{{}_{2}}-s{{}_{车}}}{2}=\\frac {1020{\\rm{m}}-120{\\rm{m}}}{2}=450{\\rm{m}}$ ，火车进入隧道需要的时间为 $t^{′}{{^{^{′}}}}=\\frac {s}{v{{}_{2}}}=\\frac {450{\\rm{m}}}{40{\\rm{m}}/{\\rm{s}}}=11.25{\\rm{s}}{\\rm ，C}$ 错误，符合题意。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "运动和静止的相对性",
+    "knowledge_points": [
+     "运动和静止的相对性",
+     "速度的综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ea501d4ed7bb432c83f499d56c460d92",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "午后放学，小华骑车回家，在路上体验了一系列与运动有关的现象。​​​​​​​‌已知旗杆安装是有规范的，每根旗杆间的距离均为30米，如图所示。（1）小华在直行道上保持匀速骑行。经过①号旗杆时开始计时，到达④号旗杆时恰好用时5秒。求小华骑车的速度 $v{{}_{车}}$ （写出计算过程）；（2）在骑行过程中，小华以②号旗杆为参照物，则③号旗杆是的（选填“运动”或“静止”）；同时，他发现⑤号旗杆正在向后退，这是以为参照物的；（3）小华以一定的速度从①号旗杆向⑥号旗杆匀速骑行时，发现他车后座上的旗子的飘动方向与旗杆上旗子的飘动方向正好相反。由此可以判断出小华骑行的速度；",
+   "options": [],
+   "answer": {
+    "value": "（1） $18{\\rm{m}}/{\\rm{s}}$ 　（2）静止；自行车　（3）A　（4）15；C；A　（5） $1.25{\\rm{m}}/{\\rm{s}}$",
+    "expected": "（1） $18{\\rm{m}}/{\\rm{s}}$ 　（2）静止；自行车　（3）A　（4）15；C；A　（5） $1.25{\\rm{m}}/{\\rm{s}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①号旗杆到④号旗杆的距离为 $s=3\\times 30{\\rm{m}}=90{\\rm{m}}$ ，则小华骑车的速度为 $v{{}_{车}}=\\frac {s}{t}=\\frac {90{\\rm{m}}}{5{\\rm{s}}}=18{\\rm{m}}/{\\rm{s}}$ 。"
+    },
+    {
+     "step": 2,
+     "text": "（2）以②号旗杆为参照物，③号旗杆的相对位置不变，是静止的；以自行车为参照物，⑤号旗杆的相对位置改变，是正在向后运动的。"
+    },
+    {
+     "step": 3,
+     "text": "（3）如图，根据旗子的飘动方向可知风是从小华身后吹来的，小华在顺风行驶，但车后座上的旗子的飘动方向与旗杆上旗子的飘动方向正好相反，由此可以判断出小华骑行的速度一定大于风速，故选A。"
+    },
+    {
+     "step": 4,
+     "text": "（4）由此s-t图像可得，小华在8s内骑行120m，则速度为 $v=\\frac {s}{t}=\\frac {120{\\rm{m}}}{8{\\rm{s}}}=15{\\rm{m}}/{\\rm{s}}$ ，由此图像可知，小华骑行的路程和时间成正比，是在做匀速直线运动，设该骑行者的速度为 $v$ ，经过30秒后，他们两人之间的距离多了一根旗杆，即两人之间的距离由30m变为60m，若小华速度较大，则有 $\\left ({15{\\rm{m}}/{\\rm{s}}-v}\\right )\\times 30{\\rm{s}}=30{\\rm{m}}+60{\\rm{m}}$ ，解得 $v=12{\\rm{m}}/{\\rm{s}}$ ；若小华速度较小，则有 $\\left ({v-15{\\rm{m}}/{\\rm{s}}}\\right )\\times 30{\\rm{s}}=30{\\rm{m}}$ ，解得 $v=16{\\rm{m}}/{\\rm{s}}$ ，所以该骑行者的速度可能为 $12{\\rm{m}}/{\\rm{s}}$ ，也可能为 $16{\\rm{m}}/{\\rm{s}}$ 。故选A。"
+    },
+    {
+     "step": 5,
+     "text": "（5）设小华速度为 $v{{}_{人}}$ ，风速为 $v{{}_{风}}$ ，从①号旗杆开始计时，到达⑥号旗杆，用时为t；接着，又从⑥号旗杆往回骑行，经过时间t，他恰好到达②号旗杆，则有 $\\frac {5\\times 30{\\rm{m}}}{v{{}_{人}}+v{{}_{风}}}=\\frac {4\\times 30{\\rm{m}}}{v{{}_{人}}-v{{}_{风}}}$     ①，又用时3秒，刚好回到①号旗杆，则有 $\\left ({v{{}_{人}}-v{{}_{风}}}\\right )\\times 3{\\rm{s}}=30{\\rm{m}}$     ②，联立①②，解得风速 $v{{}_{风}}=1.25{\\rm{m}}/{\\rm{s}}$ 。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "运动和静止的相对性",
+    "knowledge_points": [
+     "运动和静止的相对性",
+     "速度的图像问题",
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

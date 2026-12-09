@@ -1,0 +1,393 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b05554c84ce94f9a8e9ceaa00b0e2aae",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读下面材料，解答下列问题：已知： $(x-2)(5-x)=2$  ，求 ${\\left(x-2\\right)^{2}}+{\\left(5-x\\right)^{2}}$  的值．课堂上，两位同学给出了两种不同的解题思路：小王同学的解题思路：∵ $(x-2)(5-x)=2$  ，∴ $5x-{x}^{2}-10+2x=2$  ，∴ ${x}^{2}-7x=-12$  ，∴ ${\\left(x-2\\right)^{2}}+{\\left(5-x\\right)^{2}}$$={x}^{2}-4x+4+25-10x+{x}^{2}=2{x}^{2}-14x+29$$=2({x}^{2}-7x)+29=2×(-12)+29=5$  ，小李同学的解题思路：设 $x-2=m$  ， $5-x=n$  ，则 $(x-2)(5-x)=2=mn$  ， $(x-2)+(5-x)=3=m+n$  ，∴ ${\\left(x-2\\right)^{2}}+{\\left(5-x\\right)^{2}}={m}^{2}+{n}^{2}={\\left(m+n\\right)^{2}}-2mn={3}^{2}-2×2=5$  ，(1)请你根据两位同学的解题思路，任选一种思路解答：已知 ${\\left(x-10\\right)^{2}}+{\\left(x-8\\right)^{2}}=34$  ，求 $(x-10)(x-8)$  的值；​​​​​​​‌(2)如图，已知正方形 $ABCD$  的边长为a，点E，点F分别在 $CD$  ， $BC$  上，且 $DE=2$  ， $BF=6$  ，长方形 $FKEC$  的面积是21，分别以 $CF$  ， $FK$  为边作正方形 $FMNC$  和正方形 $FKHG$  ．求图中阴影部分的面积．",
+   "options": [],
+   "answer": {
+    "value": "(1) $15$(2) $37$",
+    "values": [
+     "(1) $15$(2) $37$"
+    ],
+    "expected": "(1) $15$(2) $37$",
+    "reference": "(1) $15$(2) $37$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：解法1："
+    },
+    {
+     "step": 2,
+     "text": "∵ ${\\left(x-10\\right)^{2}}+{\\left(x-8\\right)^{2}}={x}^{2}-20x+100+{x}^{2}-16x+64=2{x}^{2}-36x+164=34$  ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $2{x}^{2}-36x=-130$  ，"
+    },
+    {
+     "step": 4,
+     "text": "即 ${x}^{2}-18x=-65$  ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $(x-10)(x-8)={x}^{2}-18x+80=-65+80=15$  ，"
+    },
+    {
+     "step": 6,
+     "text": "解法2："
+    },
+    {
+     "step": 7,
+     "text": "设 $x-10=m$  ， $x-8=n$  ，则 ${\\left(x-10\\right)^{2}}+{\\left(x-8\\right)^{2}}={m}^{2}+{n}^{2}=34$  ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $(x-10)-(x-8)=-2=m-n$  ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ ${m}^{2}+{n}^{2}={\\left(m-n\\right)^{2}}+2mn$  ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $34={\\left(-2\\right)^{2}}+2mn$  ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $mn=\\frac{34-4}{2}=15$  ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $(x-10)(x-8)=mn=15$  ．"
+    },
+    {
+     "step": 13,
+     "text": "（2）解法1："
+    },
+    {
+     "step": 14,
+     "text": "由题意可知， $FK=CE=a-2$  ， $CF=EK=a-6$  ，则有 $(a-2)(a-6)=21$  ，"
+    },
+    {
+     "step": 15,
+     "text": "设 $m=a-2$  ， $n=a-6$  ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $m-n=(a-2)-(a-6)=4$  ， $mn=(a-2)(a-6)=21$  ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ ${m}^{2}+{n}^{2}={\\left(m-n\\right)^{2}}+2mn={4}^{2}+2×21=58$  ，"
+    },
+    {
+     "step": 18,
+     "text": "即 ${\\left(a-2\\right)^{2}}+{\\left(a-6\\right)^{2}}={m}^{2}+{n}^{2}=58$  ，"
+    },
+    {
+     "step": 19,
+     "text": "Ｓ_{阴影}＝Ｓ_{正方形}_{FＫHG}＋Ｓ_{正方形}_{FＭＮC}－Ｓ_{长方形}_{FCEＫ}＝（a－2）^{2}＋（a－6）^{2}－21＝58－21＝37，"
+    },
+    {
+     "step": 20,
+     "text": "解法2："
+    },
+    {
+     "step": 21,
+     "text": "由题意可知 $FK=CE=a-2$  ， $CF=a-6$  ，则有 $(a-2)(a-6)={a}^{2}-8a+12=21$  ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ ${a}^{2}-8a=9$  ，"
+    },
+    {
+     "step": 23,
+     "text": "又∵ $EH=KH-EK=(a-2)-(a-6)=4$  ，"
+    },
+    {
+     "step": 24,
+     "text": "Ｓ_{阴影}＝Ｓ_{正方形}_{CEHG}＋Ｓ_{正方形}_{FＭＮC}＝EH•CE＋CF^{2}＝4（a－2）＋（a－6）^{2}＝ａ^{2}－8ａ＋28＝9＋28＝37．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的应用",
+    "knowledge_points": [
+     "整式的应用",
+     "整式的混合运算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1ee2385f12f0409a9bf9e0971b0b2fbc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，一个长方形被分成4部分，其中②号是正方形，③号与④号组成的图形是正方形，若①号与③号图形的周长已知，则下列条件中不能求出大长方形面积的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "①与②的周长之和"
+    },
+    {
+     "key": "B",
+     "text": "②与③的面积之和"
+    },
+    {
+     "key": "C",
+     "text": "④与②的周长之差"
+    },
+    {
+     "key": "D",
+     "text": "④与③的面积之差"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设①的长为 $a$ ，宽为 $b$ ，周长和为 $m$ ；③的宽为 $x$ ，长为 $y$ ，周长和为 $n$ ；其中 $m$ ， $n$ 为已知的常数，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore a+b=\\frac {1}{2}m$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$x+y=\\frac {1}{2}n$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $ ②号是正方形，③号与④号组成的图形是正方形，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $  $y=a+b=\\frac {1}{2}m$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$x=\\frac {1}{2}n-\\frac {1}{2}m$ ，"
+    },
+    {
+     "step": 7,
+     "text": "A.设①与②的周长之和为 $p$ （ $p$ 为已知的常数），则有 $2\\left ({a+b}\\right )+4a=p$ ，"
+    },
+    {
+     "step": 8,
+     "text": "整理得， $3a+b=\\frac {1}{2}p$ ， $a+b=\\frac {1}{2}m$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得 $a=\\frac {1}{4}p-\\frac {1}{4}m$ ， $b=\\frac {3}{4}m-\\frac {1}{4}p$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ 大长方形面积为 $y\\left ({a+y}\\right )=\\frac {1}{2}m\\left ({\\frac {1}{4}p-\\frac {1}{4}m+\\frac {1}{2}m}\\right )$  $=\\frac {1}{2}m\\left ({\\frac {1}{4}p+\\frac {1}{4}m}\\right )$ 是常数，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $ 大长方形面积能求出，故不符合题意；"
+    },
+    {
+     "step": 12,
+     "text": "B.设②与③的面积之和为 $q$ （ $q$ 为已知的常数），"
+    },
+    {
+     "step": 13,
+     "text": "则有 $a{^{2}}+xy=q$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore a=\\sqrt {q-\\frac {1}{2}m\\left ({\\frac {1}{2}m-\\frac {1}{2}n}\\right )}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 大长方形面积为 $y\\left ({a+y}\\right )=\\frac {1}{2}m\\left ({\\sqrt {q-\\frac {1}{2}m\\left ({\\frac {1}{2}m-\\frac {1}{2}n}\\right )}+\\frac {1}{2}m}\\right )$ 是常数，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 大长方形面积能求出，故不符合题意；"
+    },
+    {
+     "step": 17,
+     "text": "C.设④与②的周长之差为 $k$ （ $k$ 为已知的常数），"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore 2\\left ({y+y-x}\\right )-4a=k$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore 2\\left ({m-\\frac {1}{2}m+\\frac {1}{2}n}\\right )-4a=k$ ，"
+    },
+    {
+     "step": 20,
+     "text": "解得， $a=\\frac {1}{4}\\left ({m+n-k}\\right )$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $ 大长方形面积为 $y\\left ({a+y}\\right )=\\frac {1}{2}m\\left ({\\frac {1}{4}n-\\frac {1}{4}k+\\frac {3}{4}m}\\right )$ 是常数，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 大长方形面积能求出，故不符合题意；"
+    },
+    {
+     "step": 23,
+     "text": "D.设④与③的面积之差为 $s$ （ $s$ 为已知的常数），"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $  $y\\left ({y-x}\\right )-xy=s$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore $  $y{^{2}}-2xy=s$ ，"
+    },
+    {
+     "step": 26,
+     "text": "无法求出 $a$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $ 大长方形面积为 $y\\left ({a+y}\\right )$ 无法求出，故符合题意."
+    },
+    {
+     "step": 28,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的应用",
+    "knowledge_points": [
+     "整式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1222bd8a81904f3ab3eaa460d55f0748",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "一个三位数，百位上的数字为 $a$ ，十位上的数字为 $b$ ，个位上的数字为 $c$ ，通常记这个数为 ${\\overline{abc}}$ ，则 ${\\overline{abc}}=100a+10b+c$ ．下面探究能被9整除的三位数的特征．（1）【举例说明】请写出两个能被9整除的三位数．（2）【猜想证明】由特例，提出猜想：如果 $a+b+c$ 能被9整除，那么这个三位数能被9整除．因为 ${\\overline{abc}}=100a+10b+c=99a+a+9b+b+c=\\left ({99a+9b}\\right )+\\left ({a+b+c}\\right )$ ．显然 $99a+9b$ 能被9整除，因此如果 $a+b+c$ 能被9整除，那么 ${\\overline{abc}}$ 就能被9整除，所以猜想成立．（3）【迁移运用】设 ${\\overline{abcd}}$ 是一个四位数，若 $a+b+c+d$ 可以被3整除．求证：这个四位数可以被3整数．（4）【拓展提升】当五位数 ${\\overline{1035x}}$ 能被9整除时，求出 $x$ 的值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $999$ ， $189$ （不唯一）（2）见详解（3）见详解（4） $0$ 或 $9$",
+    "values": [
+     "（1） $999$ ， $189$ （不唯一）（2）见详解（3）见详解（4） $0$ 或 $9$"
+    ],
+    "expected": "（1） $999$ ， $189$ （不唯一）（2）见详解（3）见详解（4） $0$ 或 $9$",
+    "reference": "（1） $999$ ， $189$ （不唯一）（2）见详解（3）见详解（4） $0$ 或 $9$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：能被 $9$ 整除的三位数为 $999$ ， $189$ ."
+    },
+    {
+     "step": 2,
+     "text": "（2）证明： ${\\overline{abc}}=100a+10b+c=99a+a+9b+b+c=9\\left ({11a+b}\\right )+\\left ({a+b+c}\\right )$ ．"
+    },
+    {
+     "step": 3,
+     "text": "∵ $9\\left ({11a+b}\\right )$ 能被9整除，"
+    },
+    {
+     "step": 4,
+     "text": "∴如果 $a+b+c$ 能被9整除，则 ${\\overline{abc}}$ 就能被9整除，"
+    },
+    {
+     "step": 5,
+     "text": "所以猜想成立．"
+    },
+    {
+     "step": 6,
+     "text": "（3）证明： ${\\overline{abcd}}=1000a+100b+10c+d=\\left ({a+b+c+d}\\right )+\\left ({999a+99b+9c}\\right )=\\left ({a+b+c+d}\\right )+3\\left ({333a+33b+3c}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $a$ ， $ b$ ， $ c$ 是整数，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $3\\left ({333a+33b+3c}\\right )$ 能被 $3$ 整除，"
+    },
+    {
+     "step": 9,
+     "text": "又∵ $a+b+c+d$ 能被 $3$ 整除，"
+    },
+    {
+     "step": 10,
+     "text": "∴ ${\\overline{abcd}}$ 能被 $3$ 整除；"
+    },
+    {
+     "step": 11,
+     "text": "（4）解：∵ ${\\overline{1035x}}=10000+300+50+x=9999+297+45+\\left ({1+3+5+x}\\right )=9999+297+45+\\left ({9+x}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "且五位数 ${\\overline{1035x}}$ 能被 $9$ 整除，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $9+x$ 能被 $9$ 整除，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $x$ 是 $0\\sim 9$ 的整数，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $x=0$ 或 $9$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的应用",
+    "knowledge_points": [
+     "整式的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

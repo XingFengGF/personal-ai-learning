@@ -1,0 +1,242 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f68b0182686d40d6b7b9c88583e91e91",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "下面是小明的数学学习笔记，请仔细阅读并完成相应任务．分式与糖水浓度在生活中，有这样司空见惯的现象．现象1：一杯糖水，向其中加入一点水，糖水变淡；​​​​​​​‌向其中加入一点糖，糖水变甜；用数学知识解释：设原来的糖水总质量是 $a{\\rm{g}}$ ，其中含有 $b{\\rm{g}}$ 糖（ $a>b>0$ ），则糖水的浓度为 $\\frac {b}{a}$ ．①如果加入 $m{\\rm{g}}$ 水，糖水的浓度变为．因为糖水变淡，可以得到不等式；②如果加入 $n{\\rm{g}}$ 糖，糖水的浓度变为．因为糖水变甜，可以得到不等式；现象2：两杯浓度相同的糖水混合，糖水甜度不变．用数学知识解释：在两个杯子中分别盛有 $a{{}_{1}}{\\rm{g}}$ ， $a{{}_{2}}{\\rm{g}}$ 糖水，分别含糖 $b{{}_{1}}{\\rm{g}}$ ， $b{{}_{2}}{\\rm{g}}$ ．它们浓度相同，则有 $\\frac {b{{}_{1}}}{a{{}_{1}}}=\\frac {b{{}_{2}}}{a{{}_{2}}}=k$ ．……任务1：直接写出小明笔记当中的“”处空缺的内容．任务2：证明②中的不等式．任务3：将现象2中的两杯糖水倒入一个大空杯中，则大杯糖水的浓度与原来各小杯糖水的浓度相同，请说明其中的道理．任务4：请运用现象1中的结论证明：设a，b，c是 $\\vartriangle ABC$ 三边的长，则 $1<\\frac {a}{b+c}+\\frac {b}{a+c}+\\frac {c}{a+b}<2$ ．",
+   "options": [],
+   "answer": {
+    "value": "任务1：① $\\frac {b}{a+m}$ ， $\\frac {b}{a+m}\\frac {b}{a}$ ；任务2：见详解；任务3：见详解；任务4：见详解",
+    "values": [
+     "任务1：① $\\frac {b}{a+m}$ ， $\\frac {b}{a+m}\\frac {b}{a}$ ；任务2：见详解；任务3：见详解；任务4：见详解"
+    ],
+    "expected": "任务1：① $\\frac {b}{a+m}$ ， $\\frac {b}{a+m}\\frac {b}{a}$ ；任务2：见详解；任务3：见详解；任务4：见详解",
+    "reference": "任务1：① $\\frac {b}{a+m}$ ， $\\frac {b}{a+m}\\frac {b}{a}$ ；任务2：见详解；任务3：见详解；任务4：见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：任务1：① $\\frac {b}{a+m}$ ， $\\frac {b}{a+m}<\\frac {b}{a}$ ．"
+    },
+    {
+     "step": 2,
+     "text": "② $\\frac {b+n}{a+n}$ ， $\\frac {b+n}{a+n}>\\frac {b}{a}$ ．"
+    },
+    {
+     "step": 3,
+     "text": "任务2： $\\frac {b+n}{a+n}-\\frac {b}{a}=\\frac {a(b+n)-b(a+n)}{a(a+n)}=\\frac {n(a-b)}{a(a+n)}$ ．"
+    },
+    {
+     "step": 4,
+     "text": "∵ $a>b>0,n>0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $a-b>0,a+n>0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\frac {n(a-b)}{a(a+n)}>0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {b+n}{a+n}-\\frac {b}{a}>0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\frac {b+n}{a+n}>\\frac {b}{a}$ ．"
+    },
+    {
+     "step": 9,
+     "text": "任务3：∵ $\\frac {b{{}_{1}}}{a{{}_{1}}}=\\frac {b{{}_{2}}}{a{{}_{2}}}=k$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $b{{}_{1}}=a{{}_{1}}k$ ， $b{{}_{2}}=a{{}_{2}}k$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {b{{}_{1}}+b{{}_{2}}}{a{{}_{1}}+a{{}_{2}}}=\\frac {a{{}_{1}}k+a{{}_{2}}k}{a{{}_{1}}+a{{}_{2}}}=\\frac {k(a{{}_{1}}+a{{}_{2}})}{a{{}_{1}}+a{{}_{2}}}k$ ．"
+    },
+    {
+     "step": 12,
+     "text": "任务4：由现象1得： $\\frac {a}{a+b+c}<\\frac {a}{b+c}<\\frac {2a}{a+b+c}$ ①"
+    },
+    {
+     "step": 13,
+     "text": "$\\frac {b}{a+b+c}<\\frac {b}{a+c}<\\frac {2b}{a+b+c}$ ②"
+    },
+    {
+     "step": 14,
+     "text": "$\\frac {c}{a+b+c}<\\frac {c}{a+b}<\\frac {2c}{a+b+c}$ ③"
+    },
+    {
+     "step": 15,
+     "text": "则①＋②＋③得 $\\frac {a+b+c}{a+b+c}<\\frac {a}{b+c}+\\frac {b}{a+c}+\\frac {c}{a+b}<\\frac {2(a+b+c)}{a+b+c}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "即 $1<\\frac {a}{b+c}+\\frac {b}{a+c}+\\frac {c}{a+b}<2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式的加减",
+    "knowledge_points": [
+     "分式的加减",
+     "分式的基本性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:453c2bf56d7e42aa92b0c973af06d2fd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "我们定义：如果两个分式 $\\mathrm{A}$ 与 $B$ 的差为常数，且这个常数为正数，则称 $\\mathrm{A}$ 是 $B$ 的“优式”，这个常数称为 $\\mathrm{A}$ 关于 $B$ 的“优值”．例如：分式 $A=\\frac {x}{x-1}$ ， $B=\\frac {1}{x-1}$ ， $A-B=\\frac {x}{x-1}-\\frac {1}{x-1}=\\frac {x-1}{x-1}=1$ ，则 $\\mathrm{A}$ 是 $B$ 的“优式”， $\\mathrm{A}$ 关于 $B$ 的“优值”为1．(1)已知分式 $C=\\frac {2x}{x+1}$ ， $D=\\frac {-2}{x+1}$ ，判断 $C$ 是否为 $D$ 的“优式”，若不是，请说明理由，若是，请证明，并求出 $C$ 关于 $D$ 的“优值”；​​​​​​​‌(2)已知分式 $P=\\frac {M}{9-x{^{2}}}$ ， $Q=\\frac {x}{3-x}$ ， $P$ 是 $Q$ 的“优式”，且 $P$ 关于 $Q$ 的“优值”是 ${\\rm 1，}x$ 为整数，且 $P$ 的值也为整数，求 $M$ 所代表的代数式及所有符合条件的 $x$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "(1)是；2；证明见解析(2) $M=3x+9$ ； $x=0,2,4,6$",
+    "values": [
+     "(1)是；2；证明见解析(2) $M=3x+9$ ； $x=0,2,4,6$"
+    ],
+    "expected": "(1)是；2；证明见解析(2) $M=3x+9$ ； $x=0,2,4,6$",
+    "reference": "(1)是；2；证明见解析(2) $M=3x+9$ ； $x=0,2,4,6$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：C是 $D$ 的“优式”，优值为2，证明如下："
+    },
+    {
+     "step": 2,
+     "text": "$C-D=\\frac {2x}{x+1}-\\frac {-2}{x+1}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {2x+2}{x+1}$"
+    },
+    {
+     "step": 4,
+     "text": "$=2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore C$ 是 $D$ 的“优式”，“优值”为2．，"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：由题意可得 $P-Q=1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {M}{9-x{^{2}}}-\\frac {x}{3-x}=1$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $M-x\\left ({3+x}\\right )=9-x{^{2}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $M-3x-x{^{2}}=9-x{^{2}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $M-3x=9$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $M=3x+9$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $P=\\frac {3x+9}{9-x{^{2}}}=\\frac {3\\left ({x+3}\\right )}{\\left ({3+x}\\right )\\left ({3-x}\\right )}=\\frac {3}{3-x}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $P$ 的值也为整数，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore 3-x=\\pm 1$ 或 $\\pm 3$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore x=0,2,4,6$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式的加减",
+    "knowledge_points": [
+     "分式的加减",
+     "分式的基本性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:66db0a5f952f472fbf744f38ef930073",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "计算： $\\frac {m{^{2}}}{m-3}+\\frac {9}{3-m}$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "m+3.",
+    "values": [
+     "m+3."
+    ],
+    "expected": "m+3.",
+    "reference": "m+3."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\frac {m{^{2}}}{m-3}+\\frac {9}{3-m}=\\frac {m{^{2}}}{m-3}-\\frac {9}{m-3}=\\frac {m{^{2}}-9}{m-3}=\\frac {\\left ({m-3}\\right )\\left ({m+3}\\right )}{m-3}=m+3$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式的加减",
+    "knowledge_points": [
+     "分式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

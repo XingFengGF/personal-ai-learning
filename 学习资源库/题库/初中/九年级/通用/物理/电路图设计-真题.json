@@ -1,0 +1,136 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:93ac822f71e9488d9880157b31922557",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "为了提高乘客进站的效率，高铁站的自助检票闸机可实现人证核验，如图所示。​​​​​​​‌将身份证放在闸机指定的位置，闸机自动读取信息成功（相当于闭合开关S_{1}），当摄像头扫描出人脸进行识别后，若身份验证成功（相当于闭合开关S_{2}），电动机工作闸机开启，乘客可以通过闸机。下列电路设计符合以上要求的是（      ）",
+   "options": [],
+   "answer": {
+    "value": "A",
+    "values": [
+     "A"
+    ],
+    "expected": "A",
+    "reference": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意可知，只有当身份证和人脸识别都验证成功后，闸机才会开启，即只有开关S_{1}、S_{2}都闭合时电动机才会工作，所以可以知道这两个开关是串联的，故A符合题意，BCD不符合题意。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电路图设计",
+    "knowledge_points": [
+     "电路图设计"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2cc3ead839fa44479139f18737af809e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "某校科创小组为“共享助力车”的安全头盔设计以下方案：扫码成功后开关S_{1}闭合，指示灯L亮，从车头取出头盔并戴上后，头盔内遥控设备遥控S_{2}闭合，电动机通电工作；扫码且戴头盔才能骑行。​​​​​​​‌下列电路符合以上设计要求的是（      ）",
+   "options": [],
+   "answer": {
+    "value": "B",
+    "values": [
+     "B"
+    ],
+    "expected": "B",
+    "reference": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．如图，闭合开关S_{1}，指示灯L不亮，故A不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．如图，闭合开关S_{1}，指示灯L亮，闭合开关S_{2}，电动机工作，且扫码且戴头盔才能骑行，故B符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．如图，闭合开关S_{1}，指示灯L亮，闭合开关S_{2}，电动机工作，但戴头盔后就能骑行，故C不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．如图，闭合开关S_{1}，电动机工作，可以骑行，故D不符合题意。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电路图设计",
+    "knowledge_points": [
+     "电路图设计"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d2f1ddf605f147d5a17b5499cce5b1f1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "智能锁正在逐步走进千家万户。​​​​​​​‌如图所示为某款智能锁，它支持密码与指纹两种认证方式开门，密码正确相当于开关S_{1}闭合，指纹正确相当于开关S_{2}闭合，开门由电动机完成。下列符合该智能锁电路设计的是（      ）",
+   "options": [],
+   "answer": {
+    "value": "B",
+    "values": [
+     "B"
+    ],
+    "expected": "B",
+    "reference": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意，密码开关和指纹开关并联，均能打开锁，因此电动机在干路中。故B符合题意，ACD不符合题意。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电路图设计",
+    "knowledge_points": [
+     "电路图设计"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

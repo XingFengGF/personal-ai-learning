@@ -1,0 +1,312 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:14d01b69296c4819878fda00478e596b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，下列每个三角形中的4个数之间都有相同的规律，根据这种规律，第n个三角形中间的数字用含n的代数式表示为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\sqrt {5n+1}$",
+    "expected": "$\\sqrt {5n+1}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "观察题图可得三角形中上角里面数字的规律为n，左下角里面数字的规律为2n，右下角里面数字的规律为2n+1，中间的数字的规律为三角形中三个角里面的数字和的算术平方根，"
+    },
+    {
+     "step": 2,
+     "text": "∴第n个三角形中间的数字为 $\\sqrt {n+2n+2n+1}=\\sqrt {5n+1}$ ．"
+    },
+    {
+     "step": 3,
+     "text": "故答案为： $\\sqrt {5n+1}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式",
+     "规律型：图形的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:49c5075516d64c5ab329720f0c04ef16",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【发现问题】由 $(a-b){^{2}}\\geqslant 0$ 得， $a{^{2}}+b{^{2}}\\geqslant 2ab$ ；​​​​​​​‌如果两个正数 $a$ ， $b$ ，即 $a>0$ ， $b>0$ ，则有下面的不等式：$a+b\\geqslant 2\\sqrt {ab}$ ，当且仅当 $a=b$ 时取到等号．【提出问题】若 $a>0$ ， $b>0$ ，利用配方能否求出 $a+b$ 的最小值呢？【分析问题】例如：已知 $x>0$ ，求式子 $x+\\frac {4}{x}$ 的最小值．解：令 $a=x,b=\\frac {4}{x}$ ，则由 $a+b\\geqslant 2\\sqrt {ab}$ ，得 $x+\\frac {4}{x}\\geqslant 2\\sqrt {x\\cdot \\frac {4}{x}}=4$ ，当且仅当 $x=\\frac {4}{x}$ 时，即 $x=2$ 时，式子有最小值，最小值为4．【解决问题】请根据上面材料回答下列问题：（1） $2+3$$2\\sqrt {2\\times 3}$ （用“ $=$ ”“ $>$ ”“ $0$ ，式子 $x+\\frac {1}{x}$ 的最小值为；【能力提升】（2）用篱笆围一个面积为32平方米的长方形花园，使这个长方形花园的一边靠墙（墙长20米），问这个长方形的长、宽各为多少时，所用的篱笆最短，最短的篱笆是多少？（3）如图，四边形 $ABCD$ 的对角线 $AC$ 、 $BD$ 相交于点 $O$ ， $\\vartriangle AOB$ 、 $△COD$ 的面积分别是8和14，求四边形 $ABCD$ 面积的最小值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $>{\\rm ，2}$ ；（2）当长、宽分别为8米，4米时，所用的篱笆最短，最短的篱笆是 $16$ 米；（3）四边形 $ABCD$ 面积的最小值为 $22+8\\sqrt {7}$",
+    "values": [
+     "（1） $>{\\rm ，2}$ ；（2）当长、宽分别为8米，4米时，所用的篱笆最短，最短的篱笆是 $16$ 米；（3）四边形 $ABCD$ 面积的最小值为 $22+8\\sqrt {7}$"
+    ],
+    "expected": "（1） $>{\\rm ，2}$ ；（2）当长、宽分别为8米，4米时，所用的篱笆最短，最短的篱笆是 $16$ 米；（3）四边形 $ABCD$ 面积的最小值为 $22+8\\sqrt {7}$",
+    "reference": "（1） $>{\\rm ，2}$ ；（2）当长、宽分别为8米，4米时，所用的篱笆最短，最短的篱笆是 $16$ 米；（3）四边形 $ABCD$ 面积的最小值为 $22+8\\sqrt {7}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵ $2>0,3>0$ ，且 $2\\ne 3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $2+3>2\\sqrt {2\\times 3}$ ；"
+    },
+    {
+     "step": 3,
+     "text": "当 $x>0$ 时， $x+\\frac {1}{x}\\geqslant 2\\sqrt {x\\times \\frac {1}{x}}=2$"
+    },
+    {
+     "step": 4,
+     "text": "（2）设这个长方形花园靠墙的一边的长为 $x$ 米，另一边为 $y$ 米，"
+    },
+    {
+     "step": 5,
+     "text": "则 $xy=32$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore y=\\frac {32}{x}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 这个篱笆长 $=\\frac {32}{x}\\times 2+x=\\left ({\\frac {64}{x}+x}\\right )$ 米，"
+    },
+    {
+     "step": 8,
+     "text": "根据材料可得， $\\frac {64}{x}+x\\geqslant 2\\sqrt {\\frac {64}{x}\\times x}$ ，当 $\\frac {64}{x}=x$ 时， $\\frac {64}{x}+x$ 的值最小，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore x=8$ 或 $-8$ （舍弃），"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore y=\\frac {32}{x}=\\frac {32}{8}=4$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴当长、宽分别为8米，4米时，所用的篱笆最短，最短的篱笆是 $\\frac {64}{x}+x=8+8=16$ 米．"
+    },
+    {
+     "step": 12,
+     "text": "（3）设 $S{{}_{\\mathrm{△}BOC}}=x$ ，已知 $S{{}_{\\mathrm{△}AOB}}=8$ ， $S{{}_{△COD}}=14$ ，"
+    },
+    {
+     "step": 13,
+     "text": "则由等高三角形可知： $S{{}_{\\vartriangle BOC}}:S{{}_{\\vartriangle COD}}=BO:OD=S{{}_{\\vartriangle AOB}}:S{{}_{\\vartriangle AOD}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore x:14=8:S{{}_{\\vartriangle AOD}}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore S{{}_{\\vartriangle AOD}}=\\frac {112}{x}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 四边形 $ABCD$ 面积 $=8+14+x+\\frac {112}{x}\\geqslant 22+2\\sqrt {x\\times \\frac {112}{x}}=22+8\\sqrt {7}$"
+    },
+    {
+     "step": 17,
+     "text": "当且仅当 $x=\\frac {112}{x}$ ，即 $x=4\\sqrt {7}$ 时，取等号，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $ 四边形 $ABCD$ 面积的最小值为 $22+8\\sqrt {7}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:85ffc76c57d946b28ac162ab371b9071",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "某销售商五月份销售A、B、C三种饮料的数量之比为3：2：4，A、B、C三种饮料的单价之比为1：2：1．六月份该销售商加大了宣传力度，并根据季节对三种饮料的价格作了适当的调整，预计六月份三种饮料的销售总额将比五月份有所增加，A饮料增加的销售占六月份销售总额的 $\\frac {1}{15}$ ，B、C饮料增加的销售额之比为2：1．六月份A饮料单价上调20%且A饮料的销售额与B饮料的销售额之比为2：3，则A饮料五月份的销售数量与六月份预计的销售数量之比为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {9}{10}$",
+    "expected": "$\\frac {9}{10}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：某销售商五月份销售A、B、C三种饮料的数量之比为3：2：4，"
+    },
+    {
+     "step": 2,
+     "text": "设销售A饮料的数量为3x，销售B种饮料的数量2x, 销售C种饮料的数量4x，"
+    },
+    {
+     "step": 3,
+     "text": "A、B、C三种饮料的单价之比为1：2：1．,"
+    },
+    {
+     "step": 4,
+     "text": "设A种饮料的单价y．B、C两种饮料的单价分别为2y、y．"
+    },
+    {
+     "step": 5,
+     "text": "六月份A饮料单价上调20%后单价为（1+20%）y,总销售额为m，"
+    },
+    {
+     "step": 6,
+     "text": "A饮料增加的销售占六月份销售总额的 $\\frac {1}{15}$"
+    },
+    {
+     "step": 7,
+     "text": "A饮料销售额为3xy+ $\\frac {1}{15}m$ ，"
+    },
+    {
+     "step": 8,
+     "text": "A饮料的销售额与B饮料的销售额之比为2：3，"
+    },
+    {
+     "step": 9,
+     "text": "B饮料的销售额为 $\\frac {3}{2}\\left ({3xy+\\frac {1}{15}m}\\right ){\\rm{=}}\\frac {9}{2}xy+\\frac {1}{10}m$"
+    },
+    {
+     "step": 10,
+     "text": "B饮料的销售额增加部分为 $\\frac {3}{2}\\left ({3xy+\\frac {1}{15}m}\\right )-4xy$"
+    },
+    {
+     "step": 11,
+     "text": "∴C饮料增加的销售额为 $\\frac {1}{2}\\left [\\frac {3}{2}\\left ({3xy+\\frac {1}{15}m}\\right )-4xy\\right ]$"
+    },
+    {
+     "step": 12,
+     "text": "∴C饮料销售额： $\\frac {1}{2}\\left [\\frac {3}{2}\\left ({3xy+\\frac {1}{15}m}\\right )-4xy\\right ]{\\rm{+}}4xy=\\frac {17}{4}xy+\\frac {1}{20}m$"
+    },
+    {
+     "step": 13,
+     "text": "∴ $3xy+\\frac {1}{15}m+\\frac {9}{2}xy+\\frac {1}{10}m+\\frac {17}{4}xy+\\frac {1}{20}m=m$"
+    },
+    {
+     "step": 14,
+     "text": "∴ $m{\\rm{=}}15xy$"
+    },
+    {
+     "step": 15,
+     "text": "六月份A种预计的销售额 $3xy+\\frac {1}{15}\\times 15xy=4xy$ ，"
+    },
+    {
+     "step": 16,
+     "text": "六月份预计的销售数量 $4xy\\div \\left ({1{\\rm{+}}20{\\rm{\\%}}}\\right ){\\rm{y}}=\\frac {10}{3}x$"
+    },
+    {
+     "step": 17,
+     "text": "∴A饮料五月份的销售数量与六月份预计的销售数量之比 $3x:\\frac {10}{3}x=9:10{\\rm{=}}\\frac {9}{10}$"
+    },
+    {
+     "step": 18,
+     "text": "故答案为 $\\frac {9}{10}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式",
+     "整式的加减",
+     "单项式除以单项式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:404b80719cd64b5aa8a20faf245448ff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "右表被称为“杨辉三角”或“贾宪三角”．其规律是：从第三行起，每行两端的数都是“1”，其余各数都等于该数“两肩”上的数之和．表中两平行线之间的一列数：1，3，6，10，15，……，我们把第一个数记为 $a{{}_{1}}$ ，第二个数记为 $a{{}_{2}}$ ，第三个数记为 $a{{}_{3}}$ ，……，第 $n$ 个数记为 $a{{}_{n}}$ ，则 $a{{}_{4}}+a{{}_{200}}=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "20110",
+    "expected": "20110"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由已知数据1，3，6，10，15，……，可得 $a{{}_{n}}=\\frac {n\\left ({n+1}\\right )}{2}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a{{}_{4}}=\\frac {4\\times 5}{2}=10$ ， $a{{}_{200}}=\\frac {200\\times 201}{2}=20100$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $a{{}_{4}}+a{{}_{200}}=20100{\\rm{+}}10{\\rm{=}}20110$ ．"
+    },
+    {
+     "step": 4,
+     "text": "故答案为20110．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,636 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1acf01fdf5704c0cbe1be61023373950",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，小石同学在 $A，B$ 两点分别测得某建筑物上条幅两端 $C，D$ 两点的仰角均为 $60{}^\\circ $ ，若点 $O,A,B$ 在同一直线上， $A，B$ 两点间距离为3米，则条幅的高 $CD$ 为米（结果可以保留根号）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "3 $\\sqrt {3}$",
+    "expected": "3 $\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "过点C作CE∥AB，交BD于点E，"
+    },
+    {
+     "step": 2,
+     "text": "∵小石同学在 $A，B$ 两点分别测得某建筑物上条幅两端 $C，D$ 两点的仰角均为 $60{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠CAO=∠DBO=60°，"
+    },
+    {
+     "step": 4,
+     "text": "∴AC∥BD，"
+    },
+    {
+     "step": 5,
+     "text": "∴四边形ABEC是平行四边形，"
+    },
+    {
+     "step": 6,
+     "text": "∴CE=AB=3，∠DEC=60°，"
+    },
+    {
+     "step": 7,
+     "text": "∵BO⊥DO，"
+    },
+    {
+     "step": 8,
+     "text": "∴EC⊥DO，"
+    },
+    {
+     "step": 9,
+     "text": "∴在直角 $\\vartriangle DEC$ 中，CD=EC×tan60°=3 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "故答案是：3 $\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形的实际应用",
+    "knowledge_points": [
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a7dd6ddb54914b7b8f3d1de45a368e04",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，要测量楼高 $MN$ ，在距 $MN$ 为 $15{\\rm{m}}$ 的点 $B$ 处坚立一根长为 $5.​​​​​​​‌5{\\rm{m}}$ 的直杆 $AB$ ，恰好使得观测点 $E$ 、直杆顶点 $A$ 和高楼顶点 $N$ 在同一条直线上．若 $DB=5{\\rm{m}},DE=1.5{\\rm{m}}$ ，则楼高 $MN$ 是．",
+   "options": [],
+   "answer": {
+    "value": "$17.5{\\rm{m}}$",
+    "expected": "$17.5{\\rm{m}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：依题意，四边形 $CBDE,FMDE,FMBC$ 都是矩形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $FM=CB=ED=1.5{\\rm{m}}$ ， $EC=DB=5{\\rm{m}}$ ， $FC=BM=15{\\rm{m}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB=5.5{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AC=AB-BC=5.5-1.5=4\\left ({{\\rm{m}}}\\right )$ ,"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AC{\\rm{/\\mskip-4mu/}}MF$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\vartriangle AEC∽\\vartriangle NEF$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {AC}{NF}{\\rm{=}}\\frac {EC}{EF}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "即 $\\frac {4}{NF}=\\frac {5}{5+15}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得： $NF=16{\\rm{m}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $MN=MF+FN=16+1.5=17.5\\left ({{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 11,
+     "text": "故答案为： $17.5{\\rm{m}}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "【点睛】本题考查了相似三角形的的应用，熟练掌握相似三角形的性质与判定是解题的关键．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形的实际应用",
+    "knowledge_points": [
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:87bd6a85be134710a275df30444cf9e0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "五一节期间，小融和小墩相约去动物园 $A$ 玩，小融家 $C$ 在小墩家 $B$ 正北方向，动物园 $A$ 在小墩家 $B$ 的北偏西 $30{}^\\circ $ 方向上、在小融家 $C$ 的北偏西 $75{}^\\circ $ 方向上，在小墩家的正西方向有一个便利店 $D$ 正好在 $AB$ 的中点 $M$ 的正南方．已知动物园 $A$ 与小融家 $C$ 相聚 $8{\\rm{k}}{\\rm{m}}$ ．（结果精确到十分位，参考数据： $\\sqrt {3}=1.​​​​​​​‌73$ ， $\\sqrt {2}\\approx 1.41$ ， $\\sqrt {6}\\approx 2.45$ ）(1)求小墩家 $B$ 与小融家 $C$ 距离为多少千米？(2)若图中的B$C$ 、 $CA$ 、 $BA$ 、 $BD$ 、 $DM$ 都是同一平面内的健身步道， 因 $BM$ 段在施工无法通行，小墩到公园 $A$ 可以走路线 $B\\to C\\to A$ ，也可以走路线 $B\\to D\\to M\\to A$  ，请经过计算说明他走哪一条路线较近？",
+   "options": [],
+   "answer": {
+    "value": "(1) $11.3{\\rm{k}}{\\rm{m}}$(2) $B\\to D\\to M\\to A$ 路线更近",
+    "values": [
+     "(1) $11.3{\\rm{k}}{\\rm{m}}$(2) $B\\to D\\to M\\to A$ 路线更近"
+    ],
+    "expected": "(1) $11.3{\\rm{k}}{\\rm{m}}$(2) $B\\to D\\to M\\to A$ 路线更近",
+    "reference": "(1) $11.3{\\rm{k}}{\\rm{m}}$(2) $B\\to D\\to M\\to A$ 路线更近"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）"
+    },
+    {
+     "step": 2,
+     "text": "解：过点C作 $CH\\bot AB$ 于H， $\\angle A=75{}^\\circ -30{}^\\circ =45{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $CH=AC\\cdot {\\sin}45{}^\\circ =4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BC=\\frac {CH}{{\\sin}30{}^\\circ }=8\\sqrt {2}\\approx 11.{\\rm{3}}{\\rm{k}}{\\rm{m}}$ ．"
+    },
+    {
+     "step": 5,
+     "text": "（2）由（1）得 $AH=CH=4\\sqrt {2}$ ， $BH=\\frac {CH}{{\\tan}30{}^\\circ }=4\\sqrt {6}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$AB=AH+HB=4\\sqrt {2}+4\\sqrt {6}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AM=BM=2\\sqrt {2}+2\\sqrt {6}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $BD=BM\\cdot {\\sin}30{}^\\circ =\\sqrt {2}+\\sqrt {6}$ ， $MD=BM\\cdot {\\cos}30{}^\\circ =\\sqrt {6}+3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AC+BC=8+8\\sqrt {2}\\approx {\\rm{1}}{\\rm{9}}{\\rm{.}}{\\rm{3}}{\\rm{k}}{\\rm{m}}$ ， $BD+MD+MA=6\\sqrt {2}+4\\sqrt {6}\\approx {\\rm{1}}{\\rm{8}}{\\rm{.}}{\\rm{3}}{\\rm{k}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$18.3<19.3$ ．"
+    },
+    {
+     "step": 11,
+     "text": "答：路线 $B\\to D\\to M\\to A$ 路线更近．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形的实际应用",
+    "knowledge_points": [
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:59f8cbdeb64241f58b081bd45ada61fb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "小明和小军两位同学对某河流的宽度进行测量，如图所示，两人分别站在同侧河岸上的点 $A$ ， $B$ 处，选取河对岸的一块石头 $C$ 作为测量点（点 $A，B，C$ 在同一水平面内），小明同学在点 $A$ 处测得 $∠BAC$ 为 $42{}\\degree $ ，小军同学在点 $B$ 处测得 $∠ABC$ 为 $61{}\\degree $ ，两人之间的距离 $AB$ 为60米，求此河流的宽度．（参考数据 ${\\rm{s}}{\\rm{i}}{\\rm{n}}42{}\\degree \\approx 0.​​​​​​​‌67，{\\rm{t}}{\\rm{a}}{\\rm{n}}42{}\\degree \\approx 0.90，{\\rm{s}}{\\rm{i}}{\\rm{n}}61{}\\degree \\approx 0.87，{\\rm{t}}{\\rm{a}}{\\rm{n}}61{}\\degree \\approx 1.80$ ）",
+   "options": [],
+   "answer": {
+    "value": "此河流的宽度为 $36$ 米",
+    "values": [
+     "此河流的宽度为 $36$ 米"
+    ],
+    "expected": "此河流的宽度为 $36$ 米",
+    "reference": "此河流的宽度为 $36$ 米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点 $C$ 作 $CD\\bot AB$ 于点 $D$ ，"
+    },
+    {
+     "step": 3,
+     "text": "设 $AD=x$ ，则由题意得 $BD=60-x$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵在 ${\\rm{R}}{\\rm{t}}\\vartriangle ADC$ 中， $\\angle BAC=42{}\\degree $ ， ${\\tan}A=\\frac {CD}{AD}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $CD={\\tan}A\\cdot AD=0.9x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵在 ${\\rm{R}}{\\rm{t}}△CDB$ 中， $\\angle ABC=61{}\\degree $ ， ${\\tan}B=\\frac {CD}{BD}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $1.8=\\frac {0.9x}{60-x}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $x=40$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $CD=0.9\\times 40=36$ （米），"
+    },
+    {
+     "step": 10,
+     "text": "答：此河流的宽度为 $36$ 米．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形的实际应用",
+    "knowledge_points": [
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a5ada2c98c744ba3a1d02d1893d06616",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，小明在一条东西走向公路的O处，测得图书馆A在他的北偏东 $60^\\circ $ 方向，且与他相距 $200{\\rm{m}}$ ，则图书馆A到公路的距离 $AB$ 为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$100{\\rm{m}}$"
+    },
+    {
+     "key": "B",
+     "text": "$100\\sqrt {2}{\\rm{m}}$"
+    },
+    {
+     "key": "C",
+     "text": "$100\\sqrt {3}{\\rm{m}}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {200\\sqrt {3}}{3}{\\rm{m}}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由已知得，∠AOB=90° $\\mathbf{-}$ 60°=30°，OA=200m．"
+    },
+    {
+     "step": 2,
+     "text": "则AB= $\\frac {1}{2}$ OA=100m．"
+    },
+    {
+     "step": 3,
+     "text": "故选：A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形的实际应用",
+    "knowledge_points": [
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4324184cbf2544e0ab5c723e144e0d4c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "我国一艘巡航船在南海海域 $\\mathrm{A}$ 处巡逻， $B$ 岛上的海军发现点 $\\mathrm{A}$ 在点 $B$ 的正西方向， $C$ 岛上的海军发现点 $\\mathrm{A}$ 在点 $C$ 的南偏东 $30{}\\degree $ 的方向上，已知点 $C$ 在点 $B$ 的北偏西 $60{}\\degree $ 方向上，且 $B$ 、 $C$ 两地相距120海里，如图所示．(1)求此时点 $\\mathrm{A}$ 到 $C$ 岛的距离；​​​​​​​‌(2) $AC$ 上的 $D$ 处有一只渔船发出求救信号，希望 $\\mathrm{A}$ 处的巡航船沿 $AC$ 方向在 $2$ 个小时赶到 $D$ 处进行救援，若巡航船以每小时 $15$ 海里／小时的速度能提前到达吗？已知在 $D$ 岛测得点 $B$ 在 $D$ 的南偏东 $75{}\\degree $ 的方向上．（不计水流速度，结果保留根号）",
+   "options": [],
+   "answer": {
+    "value": "(1)点 $\\mathrm{A}$ 到 $C$ 岛的距离为 $40\\sqrt {3}$ 海里(2)能",
+    "values": [
+     "(1)点 $\\mathrm{A}$ 到 $C$ 岛的距离为 $40\\sqrt {3}$ 海里(2)能"
+    ],
+    "expected": "(1)点 $\\mathrm{A}$ 到 $C$ 岛的距离为 $40\\sqrt {3}$ 海里(2)能",
+    "reference": "(1)点 $\\mathrm{A}$ 到 $C$ 岛的距离为 $40\\sqrt {3}$ 海里(2)能"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：过点 $C$ 作 $CE⊥AB$ ，则： $\\angle BEC=\\angle AEC=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "由题意，得： $\\angle ACE=30{}\\degree ,\\angle CBE=90{}\\degree -60{}\\degree =30{}\\degree $ ， $BC=120$ ，"
+    },
+    {
+     "step": 4,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle BEC$ 中， $CE=BC\\cdot \\sin 30{}\\degree =60$ ，"
+    },
+    {
+     "step": 5,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}AEC$ 中， $AC=CE\\div {\\cos}30{}\\degree =60\\div \\frac {\\sqrt {3}}{2}=40\\sqrt {3}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴点 $\\mathrm{A}$ 到 $C$ 岛的距离为 $40\\sqrt {3}$ 海里；"
+    },
+    {
+     "step": 7,
+     "text": "（2）过点 $D$ 作 $DF\\bot AB,DH\\bot BC$ ，设 $AD=x$ ，则： $CD=AC-AD=40\\sqrt {3}-x$ ，"
+    },
+    {
+     "step": 9,
+     "text": "由题意，得： $\\angle BDF=75{}\\degree ,\\angle ADF=\\angle ACE=30{}\\degree $ ， $\\angle ECB=60{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle DBA=15{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle CBD=\\angle CBA-\\angle ABD=15{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $BD$ 平分 $∠ABC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $DF=DH$ ，"
+    },
+    {
+     "step": 14,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△DAF$ 中， $DF=AD\\cdot {\\cos}30{}\\degree =\\frac {\\sqrt {3}}{2}x$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $DF=DH=\\frac {\\sqrt {3}}{2}x$ ，"
+    },
+    {
+     "step": 16,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}DHC$ 中， $DH=CD\\cdot \\sin 30{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {\\sqrt {3}}{2}x=\\frac {1}{2}\\left ({40\\sqrt {3}-x}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "解得： $x=60-20\\sqrt {3}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $AD=60-20\\sqrt {3}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $15\\times 2=30>60-20\\sqrt {3}\\approx 25$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴巡航船以每小时 $15$ 海里／小时的速度能提前到达．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形的实际应用",
+    "knowledge_points": [
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:aed1a1e4676b4fdd8fe24917c492bf0d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "“腊月二十五，推磨做豆腐”．嵊州市某新农村至今还保留着过除夕前磨豆腐的传统习俗．如图1是磨豆腐用的传统工具老石磨，主要部件为一条磨凳，上下两个磨盘，一根推拉杆以及用拉绳稳定的推拉用的扶手等．图2是老石磨静止时的示意图，推拉杆 $AB$ 及扶手 $CD$ 平行于水平面，E是天花板顶部的拉钩，两根拉绳与扶手 $CD$ 恰好组成等腰三角形 $CDE$ ，此时拉钩E与扶手 $CD$ 的中心点B所在的直线垂直于水平面．现测得推拉杆 $AB$ 距地面的高度为 $1.​​​​​​​‌2\\text{m}$ ，天花板顶部E距地面 $3.1\\text{m}$ ，若 $\\angle BCE=80°$ ，求两根拉绳的总长度至少为多少m．(结果精确到 $0.01\\text{m}$ ．参考数据： $\\sin 80°\\approx 0.98$ ， $\\cos 80°\\approx 0.17$ ， $\\tan 80°\\approx 5.67$ )",
+   "options": [],
+   "answer": {
+    "value": "见详解",
+    "values": [
+     "见详解"
+    ],
+    "expected": "见详解",
+    "reference": "见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意，可得 $EB=3.1-1.2=1.9\\left ({{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∵ $ED=EC{\\rm ，\\mathit{B}}$ 为 $CD$ 的中点，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $EB\\bot CD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle EBC=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle EBC$ 中，∵ $\\sin \\angle BCE=\\frac {EB}{EC}\\approx 0.98$ ， $EB=1.9{\\rm{m}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $EC=\\frac {EB}{0.98}=\\frac {1.9}{0.98}\\left ({{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $2EC=2\\times \\frac {1.9}{0.98}\\approx 3.88\\left ({{\\rm{m}}}\\right )$"
+    },
+    {
+     "step": 8,
+     "text": "答：两根拉绳的总长度至少为 $3.88{\\rm{m}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形的实际应用",
+    "knowledge_points": [
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a2093f01e92d4a1496e21f108d4ad364",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一轮船以15海里/时的速度向正北方向航行，在A处测得灯塔C在北偏东42°方向，航行2小时到达B处，测得灯塔C在南偏东60°方向，求B处与灯塔C的距离BC的长度（结果保留1位小数）.​​​​​​​‌参考数据： ${\\sin}42^\\circ =0.67,{\\cos}42^\\circ =0.74,{\\tan}42^\\circ =0.90,\\sqrt {3}=1.73$",
+   "options": [],
+   "answer": {
+    "value": "B处与灯塔C的距离BC的长度约为20.5海里.",
+    "values": [
+     "B处与灯塔C的距离BC的长度约为20.5海里."
+    ],
+    "expected": "B处与灯塔C的距离BC的长度约为20.5海里.",
+    "reference": "B处与灯塔C的距离BC的长度约为20.5海里."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据题意，有 $\\angle BAC=42^\\circ ,\\quad \\angle ABC=60^\\circ $"
+    },
+    {
+     "step": 2,
+     "text": "$AB=15\\times 2=30$"
+    },
+    {
+     "step": 3,
+     "text": "过C作 $CH\\bot ABN$ ，垂足为H"
+    },
+    {
+     "step": 5,
+     "text": "设 $BH=x$ ."
+    },
+    {
+     "step": 6,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\Delta BCH$ 中， $\\angle CBH=60^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "${\\cos}\\angle CBH=\\frac {BH}{BC},{\\tan}\\angle CBH=\\frac {CH}{BH}$"
+    },
+    {
+     "step": 8,
+     "text": "即 ${\\cos}60^\\circ =\\frac {x}{BC}=\\frac {1}{2},{\\tan}60^\\circ =\\frac {CH}{x}=\\sqrt {3}$"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore BC=2x,\\quad CH=\\sqrt {3}x$"
+    },
+    {
+     "step": 10,
+     "text": "在 $Rt\\Delta ACH$ 中， $\\angle CAH=42^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "${\\tan}\\angle CAH=\\frac {CH}{AH}$ ，即 ${\\tan}42^\\circ =\\frac {\\sqrt {3}{\\rm{x}}}{30-x}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\quad x=\\frac {30{\\tan}42^\\circ }{\\sqrt {3}+{\\tan}42^\\circ }\\approx \\frac {30\\times 0.90}{1.73+0.90}\\approx 10.27$"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\quad BC=2x\\approx 20.5$"
+    },
+    {
+     "step": 14,
+     "text": "答：B处与灯塔C的距离BC的长度约为20.5海里"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形的实际应用",
+    "knowledge_points": [
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

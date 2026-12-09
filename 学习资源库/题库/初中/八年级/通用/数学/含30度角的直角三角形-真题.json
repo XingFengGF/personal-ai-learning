@@ -1,0 +1,419 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:21cdfc64d1c6403f888c2b76008cb5ef",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平行四边形 $ABCD$ 中， $\\angle ABC=60{^{\\circ }}$ ，点 $E$ 为射线 $AD$ 上的动点，连接 $BE$ ，并将 $BE$ 绕点 $B$ 逆时针旋转 $60{^{\\circ }}$ 得到 $BF$ ，连接 $AF$ ，若 $AF$ 的最小值为 $\\sqrt {7}$ ，则 $AB=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {2\\sqrt {21}}{3}$",
+    "expected": "$\\frac {2\\sqrt {21}}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过 $\\mathrm{A}$ 点作 $AH\\bot BC$ 于 $H$ 点，在 $BC$ 上截取 $BG=BA$ ，连接 $EG$ ，如图，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because BE$ 绕点 $B$ 逆时针旋转 $60{^{\\circ }}$ 得到 $BF$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore BF=BE$ ， $\\angle EBF=60{^{\\circ }}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle ABC=60{^{\\circ }}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle EBF-\\angle ABE=\\angle ABC-\\angle ABE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "即 $\\angle ABF=\\angle GBE$ ，"
+    },
+    {
+     "step": 8,
+     "text": "在 $\\mathrm{△}BAF$ 和 $△BGE$ 中，"
+    },
+    {
+     "step": 9,
+     "text": "$\\begin{cases}BF=BE\\\\\\angle ABF=\\angle GBE\\\\BA=BG\\end{cases}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\vartriangle BAF\\cong $  $\\vartriangle BGE\\left ({SAS}\\right )$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore AF=EG$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because GE\\bot AD$ 时， $EG$ 最小，此时 $AF$ 最小，"
+    },
+    {
+     "step": 13,
+     "text": "而 $AF$ 的最小值为 $\\sqrt {7}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore G$ 点到 $AD$ 的距离为 $\\sqrt {7}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because $ 四边形 $ABCD$ 为平行四边形，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore AD//BC$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore AH=\\sqrt {7}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABH$ 中， $\\because \\angle ABH=60{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore BH=\\frac {\\sqrt {3}}{3}AH=\\frac {\\sqrt {3}}{3}\\times \\sqrt {7}=\\frac {\\sqrt {21}}{3}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore AB=2BH=\\frac {2\\sqrt {21}}{3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "平行四边形的对边平行且相等",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fbc4f234b44d4976b94a75e9a33ae097",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在△ABC中，∠C＝90°，∠B＝30°，以A为圆心，任意长为半径画弧分别交AB、AC于点M和N，再分别以M、N为圆心，大于 $\\frac {1}{2}$MN的长为半径画弧，两弧交于点P，连接AP并延长交BC于点D，若CD＝1，则BD的长是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意知：AD是∠BAC的平分线，"
+    },
+    {
+     "step": 2,
+     "text": "过点D作DE⊥AB于点E，如图，则DE=DC=1，"
+    },
+    {
+     "step": 3,
+     "text": "在△BDE中，∵∠BED=90°，∠B=30°，"
+    },
+    {
+     "step": 4,
+     "text": "∴BD=2DE=2，"
+    },
+    {
+     "step": 5,
+     "text": "故此题答案为：2．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "角平分线的性质",
+     "尺规作图——作角平分线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2e6407c225d64791a29cd60b86aeeabf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在等边三角形ABC中，D为AC边的中点，E为边BC延长线上一点 ${\\rm ．}BD=DE$ ， $DF\\bot BE$ 垂足为点F．下列结论：① $AD=CE$ ；​​​​​​​‌② $\\angle BDE=120{}\\degree $ ；③ $CF:BF=1:3$ ；④ $S{{}_{ΔCDE}}=\\frac {1}{6}S{{}_{ΔABE}}$ ．其中正确的有（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "1个"
+    },
+    {
+     "key": "B",
+     "text": "2个"
+    },
+    {
+     "key": "C",
+     "text": "3个"
+    },
+    {
+     "key": "D",
+     "text": "4个"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ ${\\rm △\\mathit{ABC}}$ 是等边三角形，AD＝DC，"
+    },
+    {
+     "step": 2,
+     "text": "∴BD⊥AC，BD平分 ${\\rm ∠\\mathit{ABC}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ ${\\rm ∠\\mathit{ABC}＝∠\\mathit{ACB}＝60°}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\rm ∠\\mathit{DBC}＝30°}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵DB＝DE，"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm ∠\\mathit{DBC}＝∠\\mathit{DEC}＝30°}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ ${\\rm ∠\\mathit{ACB}＝∠\\mathit{CDE}+∠\\mathit{CED}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ ${\\rm ∠\\mathit{CDE}＝∠\\mathit{CED}＝30°}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴CD＝CE＝AD，故①正确；"
+    },
+    {
+     "step": 10,
+     "text": "∵ ${\\rm ∠\\mathit{BDC}＝90°，∠\\mathit{CDE}＝30°}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ ${\\rm ∠\\mathit{BDE}＝∠\\mathit{BDC}+∠\\mathit{CDE}＝120°}$ ，故②正确；"
+    },
+    {
+     "step": 12,
+     "text": "∵DF⊥CB，"
+    },
+    {
+     "step": 13,
+     "text": "∴ ${\\rm ∠\\mathit{CDF}＝30°}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴CD＝2CF，BC＝2CD，"
+    },
+    {
+     "step": 15,
+     "text": "∴BC＝4CF，"
+    },
+    {
+     "step": 16,
+     "text": "∴BF＝3CF，故③正确；"
+    },
+    {
+     "step": 17,
+     "text": "∴BC＝2CE，"
+    },
+    {
+     "step": 18,
+     "text": "∴S_{△}BCD＝2S_{△}DEC，"
+    },
+    {
+     "step": 19,
+     "text": "∵AD＝DC，"
+    },
+    {
+     "step": 20,
+     "text": "∴S_{△}ABD＝S_{△}CBD＝2S_{△}CDE，S_{△}ADC＝S_{△}CDE，"
+    },
+    {
+     "step": 21,
+     "text": "∴S_{△}ABE＝6S_{△}CDE，故④正确．"
+    },
+    {
+     "step": 22,
+     "text": "故选D."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "等腰三角形的判定与性质",
+     "等边三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:caf340e94b0a4300a36af3f99af9fde7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $AB=AC=BC=6$ ，点 $M$ 从点 $B$ 出发向点 $C$ 运动，速度为每秒1个单位长度，点 $N$ 从点 $C$ 出发向点 $A$ 运动，速度为每秒1.​​​​​​​‌5个单位长度，当其中一点到达终点时，另一点随之停止运动，设运动时间为 $t$ 秒，当 $△MCN$ 为直角三角形时， $t=$",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {24}{7}{\\rm{s}}$ 或 $\\frac {3}{2}{\\rm{s}}$",
+    "expected": "$\\frac {24}{7}{\\rm{s}}$ 或 $\\frac {3}{2}{\\rm{s}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because AB=AC=BC=6$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\vartriangle ABC$ 是等边三角形，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle C=60{}\\degree $ ．"
+    },
+    {
+     "step": 4,
+     "text": "∵ $△MCN$ 为直角三角形，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle NMC=90{}\\degree $ 或 $\\angle MNC=90{}\\degree $ ．"
+    },
+    {
+     "step": 6,
+     "text": "①设运动时间为 $t{{}_{1}}{\\rm{s}}$ 时， $\\angle NMC=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because \\angle C=60{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle CNM=30{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore 2CM=CN$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore 2\\left ({6-t{{}_{1}}}\\right )=1.5t{{}_{1}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得 $t{{}_{1}}=\\frac {24}{7}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "②设运动时间为 $t{{}_{2}}{\\rm{s}}$ 时， $\\angle MNC=90{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because \\angle C=60{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle CMN=30{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore 2CN=CM$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore 2\\times 1.5t{{}_{2}}=6-t{{}_{2}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "解得 $t{{}_{2}}=\\frac {3}{2}$ ．"
+    },
+    {
+     "step": 18,
+     "text": "又 $\\because 0\\leqslant t\\leqslant 4$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴经检验， $t{{}_{1}}$ ， $t{{}_{2}}$ 符合题意．"
+    },
+    {
+     "step": 20,
+     "text": "综上所述，当运动时间为 $\\frac {24}{7}{\\rm{s}}$ 或 $\\frac {3}{2}{\\rm{s}}$ 时， $△MCN$ 为直角三角形．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "等边三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

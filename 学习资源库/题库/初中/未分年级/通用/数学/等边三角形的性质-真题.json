@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:0b96a1cb764841b4bd0c9f443c378481",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "用一根长为$$a$$米的线围成一个等边三角形，测知这个等边三角形的面积为$$b$$平方米．现在这个等边三角形内任取一点$$P$$，则点$$P$$到等边三角形三边距离之和为（  ）米．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{2b}{a}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{4b}{a}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{6b}{a}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{8b}{a}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "等边三角形周长为$$a$$，则边长为$$\\frac{a}{3}$$，  设$$P$$到等边三角形的三边分别为$$x$$、$$y$$、$$z$$，  则等边三角形的面积为$$b=\\frac{1}{2}\\times \\frac{a}{3}\\times \\left( x+y+z \\right)$$  解得$$x+y+z=\\frac{6b}{a}$$，  故选C"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "等边三角形的性质",
+    "knowledge_points": [
+     "等边三角形的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1437ce9915bb4fc1a3bd284cd0cbb53f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "阅读材料：$\\sqrt {1}$ 和 $\\sqrt {4}$ 为整数， $4-1=3=2\\times 1+1$ ；​​​​​​​‌$\\sqrt {4}$ 和 $\\sqrt {9}$ 为整数， $9-4=5=2\\times 2+1$ ；$\\sqrt {9}$ 和 $\\sqrt {16}$ 为整数， $16-9=7=2\\times 3+1$ ；…小明发现结论：若 $\\sqrt {a}$ 和 $\\sqrt {b}$ 为相邻的两个整数，其中 $a<b$ ，则有 $b-a=2\\sqrt {a}+1$ ．并给出了证明：$\\because $  $\\sqrt {a}$ 和 $\\sqrt {b}$ 为相邻的两个整数， $\\therefore $  $\\sqrt {a}+1=\\sqrt {b}$ ．等式两边同时平方，得： $a+2\\sqrt {a}+1=b$ ．得：．请根据以上材料，解决以下问题：(1)请补全小明的证明过程．(2)若 $\\sqrt {a}$ 和 $\\sqrt {a+11}$ 为两个相邻整数，则 $a=$．(3)若 $\\sqrt {a}$ 和 $\\sqrt {a+216}$ 为相差4的两个整数，求 $a$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "(1)移项； $b-a=2\\sqrt {a}+1$(2) $25$(3) $a=625$",
+    "values": [
+     "(1)移项； $b-a=2\\sqrt {a}+1$(2) $25$(3) $a=625$"
+    ],
+    "expected": "(1)移项； $b-a=2\\sqrt {a}+1$(2) $25$(3) $a=625$",
+    "reference": "(1)移项； $b-a=2\\sqrt {a}+1$(2) $25$(3) $a=625$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $  $\\sqrt {a}$ 和 $\\sqrt {b}$ 为相邻的两个整数，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $  $\\sqrt {a}+1=\\sqrt {b}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "等式两边同时平方得 $a+2\\sqrt {a}+1=b$ ，"
+    },
+    {
+     "step": 4,
+     "text": "移项得 $b-a=2\\sqrt {a}+1$ ．"
+    },
+    {
+     "step": 5,
+     "text": "故答案: 移项； $b-a=2\\sqrt {a}+1$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $\\because $  $\\sqrt {a}$ 和 $\\sqrt {a+11}$ 为两个相邻整数，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 由（1）的结论可知： $a+11-a=2\\sqrt {a}+1$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $\\sqrt {a}=5$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $  $a=25$ ．"
+    },
+    {
+     "step": 10,
+     "text": "故答案为25；"
+    },
+    {
+     "step": 11,
+     "text": "（3）解： $\\because $  $\\sqrt {a}$ 和 $\\sqrt {a+216}$ 为相差4的两个整数，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $  $\\sqrt {a}+4=\\sqrt {a+216}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "等式两边同时平方得 $a+8\\sqrt {a}+16=a+216$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore $  $\\sqrt {a}=25$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $  $a=625$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "二次根式的应用",
+    "knowledge_points": [
+     "二次根式的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

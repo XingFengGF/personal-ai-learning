@@ -1,0 +1,700 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ebc5636c583445babca42c19b37271cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，在平行四边形 $ABCD$ 中，点O是对角线 $AC$ 的中点，某数学学习小组要在 $AC$ 上找两点E、F，使四边形 $BEDF$ 为平行四边形，现在，甲、乙两个同学给出了两种不同的方案如下：甲方案：分别取 $AO$ ， $CO$ 的中点E，F；​​​​​​​‌乙方案：作 $BE\\bot AC$ 于点 ${\\rm \\mathit{E}，}DF⊥AC$ 于点F．请回答下列问题：（1）你认为甲乙两人的方案哪种得到的四边形是平行四边形_．（2）如果只有一种方案得到平行四边形，就对这一种进行证明；如果这两种方案得到的四边形都是平行四边形，请选择一种给出证明．",
+   "options": [],
+   "answer": {
+    "value": "（1）甲乙两人的方案得到的四边形都是平行四边形（2）选择甲方案，见详解",
+    "values": [
+     "（1）甲乙两人的方案得到的四边形都是平行四边形（2）选择甲方案，见详解"
+    ],
+    "expected": "（1）甲乙两人的方案得到的四边形都是平行四边形（2）选择甲方案，见详解",
+    "reference": "（1）甲乙两人的方案得到的四边形都是平行四边形（2）选择甲方案，见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意可得：甲乙两人的方案得到的四边形都是平行四边形；"
+    },
+    {
+     "step": 2,
+     "text": "（2）证明：甲方案：如图，连接 $BD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $ 在 $▱ABCD$ 中，点 $O$ 是对角线 $AC$ 的中点，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore AO=CO$ ， $BO=DO$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because E{\\rm ，\\mathit{F}}$ 分别为 $AO$ ， $CO$ 的中点，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore EO=FO$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $ 四边形 $BEDF$ 为平行四边形；"
+    },
+    {
+     "step": 9,
+     "text": "乙方案： $\\because $ 四边形 $ABCD$ 是平行四边形，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore AD=BC$ ， $AD/\\mskip-4mu/CB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle EAD=\\angle FCB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because BE\\bot AC$ ， $DF⊥AC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore BE/\\mskip-4mu/DF$ ， $\\angle BEF=\\angle AFD=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because $ 在 $\\mathrm{△}ADF$ 和 $\\mathrm{△}CBE$ 中，"
+    },
+    {
+     "step": 15,
+     "text": "$\\begin{cases}\\angle AFD=\\angle CEB\\\\\\angle DAF=\\angle BCE\\\\AD=CB\\end{cases}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\mathrm{△}ADF≌\\mathrm{△}CBE({\\rm{A}}{\\rm{A}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore BE=DF$ ， $AE=CF$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because BE\\parallel DF$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴四边形 $BEDF$ 为平行四边形．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定与性质",
+    "knowledge_points": [
+     "平行四边形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f44b4b4ccc1341228b16c767ccace426",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平行四边形 $ABCD$ 中， $∠ABC，∠BCD$ 的平分线 $BE，CF$ 分别与 $AD$ 相交于点 ${\\rm \\mathit{E}，\\mathit{F}，}BE$ 与 $CF$ 相交于点G．(1)求证： $BE\\bot CF$ ；​​​​​​​‌(2)若 $AB=3，BC=5，CF=2$ ，求 $BE$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $BE=4\\sqrt {2}$",
+    "values": [
+     "(1)见解析(2) $BE=4\\sqrt {2}$"
+    ],
+    "expected": "(1)见解析(2) $BE=4\\sqrt {2}$",
+    "reference": "(1)见解析(2) $BE=4\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $BE$ 平分 $\\angle ABC$ ， $CF$ 平分 $\\angle BCD$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle CBE=\\frac {1}{2}\\angle ABC，\\angle BCF=\\frac {1}{2}\\angle BCD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 是平行四边形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB/\\mskip-4mu/CD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ABC+\\angle BCD=180\\mathrm{°}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle CBE+\\angle BCF=\\frac {1}{2}\\left ({\\angle ABC+\\angle BCD}\\right )=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle CGB=90{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $BE\\bot CF$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：过点E作 $EP\\mathrm{/\\mskip-4mu/}FC$ ，交 $BC$ 的延长线于点P，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $AD\\mathrm{/\\mskip-4mu/}BC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴四边形 $CPEF$ 是平行四边形，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $EP=CF=2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $BE$ 平分 $\\angle ABC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle ABE=\\angle CBE$ ，"
+    },
+    {
+     "step": 16,
+     "text": "在 $\\mathrm{▱}ABCD$ 中，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $AD\\mathrm{/\\mskip-4mu/}BC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle AEB=\\angle CBE$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle ABE=\\angle AEB$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $AB=AE=3$ ，"
+    },
+    {
+     "step": 21,
+     "text": "同理可得 $DF=DC=3$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $EF=AE+DF-AD=1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $CP=EF=1$ ．"
+    },
+    {
+     "step": 24,
+     "text": "∴ $BP=6$ ，"
+    },
+    {
+     "step": 25,
+     "text": "由（1）知， $BE\\bot CF$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $BE\\bot EP$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}BPE$ 中， $BE{^{2}}+EP{^{2}}=BP{^{2}}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "即 $BE{^{2}}+2{^{2}}=6{^{2}}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "故 $BE=4\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定与性质",
+    "knowledge_points": [
+     "平行四边形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:65d7211084c14e379ccbb99a8a8b68dd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "定义：若端点均在四边形边上的线段平分该四边形的面积，则我们称这条线段为该四边形的等积线．例：如图1，在 $▱ABCD$ 中，连结 $AC$ ，我们可以利用“夹在两条平行线间的垂线段相等”，结合“等底（同底）等高的两个三角形面积相等”来说明 $\\vartriangle ABC$ 与 $△ADC$ 的面积相等，即 $AC$ 是 $▱ABCD$ 的等积线．(1)请利用图1完成例的证明．(2)如图2，在四边形 $ABCD$ 中，连结 $AC，BD$ ．已知点 $D$ 与 $BC$ 上一点 $E$ 的连线段 $DE$ 是四边形 $ABCD$ 的等积线，过点 $E$ 作 $BD$ 的平行线，交 $AC$ 于点 $F$ ，若 $AC=6$ ，求 $CF$ 的长度．(3)如图3，在（2）的条件下，延长 $EF$ ，交 $CD$ 于点 $G$ ．若 $FG=EF$ ，请在图中找出一条不同于 $DE$ 的四边形 $ABCD$ 的等积线，并说明理由．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)证明见解析(2) $CF=3$(3)线段 $AC$ 是四边形 $ABCD$ 的等积线",
+    "values": [
+     "(1)证明见解析(2) $CF=3$(3)线段 $AC$ 是四边形 $ABCD$ 的等积线"
+    ],
+    "expected": "(1)证明见解析(2) $CF=3$(3)线段 $AC$ 是四边形 $ABCD$ 的等积线",
+    "reference": "(1)证明见解析(2) $CF=3$(3)线段 $AC$ 是四边形 $ABCD$ 的等积线"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：过 $\\mathrm{A}$ 作 $AE\\bot BC$ 于 $E$ ，过 $C$ 作 $CF\\bot AD$ 于 $F$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $▱ABCD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AD=BC$ ， $AD{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵夹在两条平行线间的垂线段相等，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AE=CF$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $S{{}_{\\mathrm{△}ABC}}=\\frac {1}{2}AE\\cdot BC$ ， $S{{}_{\\vartriangle ADC}}=\\frac {1}{2}CF\\cdot AD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $S{{}_{\\mathrm{△}ABC}}=S{{}_{\\mathrm{△}ADC}}$ ，即 $AC$ 是 $▱ABCD$ 的等积线．"
+    },
+    {
+     "step": 9,
+     "text": "（2）解，连接 $DF$ ， $BF$ ，过 $B$ 作 $BM\\bot AC$ 于 $M$ ，过 $D$ 作 $DN⊥AC$ 于 $N$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $BD/\\mskip-4mu/EF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $S{{}_{\\vartriangle BDE}}=S{{}_{\\vartriangle BDF}}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵线段 $DE$ 是四边形 $ABCD$ 的等积线，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $S{{}_{\\vartriangle BDE}}+S{{}_{\\vartriangle ABD}}=\\frac {1}{2}S{{}_{ABCD}}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $S{{}_{\\vartriangle BDF}}+S{{}_{\\vartriangle ABD}}=S{{}_{四边形ABED}}=\\frac {1}{2}S{{}_{四边形ABCD}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $S{{}_{\\vartriangle CDF}}+S{{}_{\\vartriangle CBF}}=S{{}_{四边形ABCD}}-S{{}_{四边形ABFD}}=S{{}_{四边形ABCD}}-S{{}_{四边形ABED}}=\\frac {1}{2}S{{}_{四边形ABCD}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $S{{}_{\\vartriangle BDF}}+S{{}_{\\vartriangle ABD}}=S{{}_{四边形ABED}}=S{{}_{\\vartriangle ADF}}+S{{}_{\\vartriangle ABF}}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $S{{}_{\\vartriangle ADF}}+S{{}_{\\vartriangle ABF}}=S{{}_{四边形ABED}}=\\frac {1}{2}S{{}_{四边形ABCD}}=S{{}_{\\vartriangle CDF}}+S{{}_{\\vartriangle CBF}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\frac {1}{2}BM\\cdot AF+\\frac {1}{2}DN\\cdot AF=\\frac {1}{2}BM\\cdot CF+\\frac {1}{2}DN\\cdot CF$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $AF=CF$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $AC=6=AF+CF$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $CF=\\frac {1}{2}AC=3$ ；"
+    },
+    {
+     "step": 23,
+     "text": "（3）连接 $AG$ ， $AE$ ，"
+    },
+    {
+     "step": 25,
+     "text": "由（2）可得 $AF=CF$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $FG=EF$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴四边形 $AECG$ 是平行四边形，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $AE{\\rm{/\\mskip-4mu/}}CG$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $S{{}_{\\vartriangle ADC}}=S{{}_{\\vartriangle EDC}}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∵线段 $DE$ 是四边形 $ABCD$ 的等积线，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $S{{}_{\\vartriangle DEC}}=\\frac {1}{2}S{{}_{四边形ABCD}}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $S{{}_{\\vartriangle ADC}}=S{{}_{\\vartriangle EDC}}=\\frac {1}{2}S{{}_{四边形ABCD}}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴线段 $AC$ 是四边形 $ABCD$ 的等积线．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定与性质",
+    "knowledge_points": [
+     "平行四边形的判定与性质",
+     "平行线之间的距离"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1aac1352aa0b45bead89db7eeb7d3c9c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在等边 $△ABC$ 中， $BC=5\\mathrm{ }\\mathrm{c}\\mathrm{m}$ ，射线 $AG//BC$ ，点 $E$ 从点 $A$ 出发沿射线 $AG$ 以 $1\\mathrm{ }\\mathrm{c}\\mathrm{m}/\\mathrm{s}$ 的速度运动，点 $F$ 从点 $B$ 出发沿射线 $BC$ 以 $2\\mathrm{ }\\mathrm{c}\\mathrm{m}/\\mathrm{s}$ 的速度运动.​​​​​​​‌如果点 $E$ , $F$ 同时出发，设运动时间为 $t\\mathrm{ }\\mathrm{s}$ ，当 $t=$时，以 $A$ , $C$ , $E$ , $F$ 为顶点的四边形是平行四边形.",
+   "options": [],
+   "answer": {
+    "value": "$\\frac{5}{3}$ 或5",
+    "expected": "$\\frac{5}{3}$ 或5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①当点 $F$ 在 $C$ 的左侧时，根据题意得 $AE=t\\mathrm{ }\\mathrm{c}\\mathrm{m}$ ， $BF=2t\\mathrm{ }\\mathrm{c}\\mathrm{m}$ ，则 $CF=BC-BF=(5-2t)\\mathrm{ }\\mathrm{c}\\mathrm{m}$ . $\\because AG//BC$ ， $\\therefore $  当 $AE=CF$ 时，四边形 $AECF$ 是平行四边形，即 $5-2t=t$ ，解得 $t=\\frac{5}{3}.\\mathrm{②}$ 当点 $F$ 在 $C$ 的右侧时，根据题意得 $AE=t\\mathrm{ }\\mathrm{c}\\mathrm{m}$ ， $BF=2t\\mathrm{ }\\mathrm{c}\\mathrm{m}$ ，则 $CF=BF-BC=(2t-5)\\mathrm{ }\\mathrm{c}\\mathrm{m}.\\because AG//BC$ ， $\\therefore $  当 $AE=CF$ 时，四边形 $AEFC$ 是平行四边形，即 $2t-5=t$ ，解得 $t=5$ .故答案为 $\\frac{5}{3}$ 或5."
+    },
+    {
+     "step": 2,
+     "text": "【关键点拨】"
+    },
+    {
+     "step": 3,
+     "text": "紧扣条件中有一组对边平行，由平行四边形的判定方法可知只需补充这组对边相等这一条件即可，再由运动的路程、速度与时间的关系表示出相关线段的长度，从而可列出方程进行求解.同时注意分类讨论思想的应用."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定与性质",
+    "knowledge_points": [
+     "平行四边形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d6fbfaea86494622979390ae94638901",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，四边形 $ABCD$ 是菱形， $AB=10,\\angle B=60{}\\degree $ ，点E是边 $AD$ 上一点，且 $AE=2$ ，点F是边 $CD$ 上一个动点，以 $EF$ 为边作等边 $\\vartriangle EFG$ ，连接 $CG$ ．若 $CG$ 的长度为d，则d的取值范围是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\sqrt {3}\\leqslant d\\leqslant 2\\sqrt {21}$",
+    "expected": "$\\sqrt {3}\\leqslant d\\leqslant 2\\sqrt {21}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：在 $DC$ 上截取 $DQ=DE$ ，连接 $QE$ ，连接 $QG$ ，并延长交 $AB$ 于点 $N$ ，连接 $CN$ ，过点C作 $CM\\bot NQ$ 于点 $M$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $DA=DC=BC=10$ ， $\\angle B=\\angle D=60{}\\degree $ ， $AD\\mathrm{/\\mskip-4mu/}BC$ ， $AB/\\mskip-4mu/CD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AE=2$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $DE=DQ=10-2=8$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CQ=DC-DQ=10-8=2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle DEQ$ 为等边三角形，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $ED=EQ,\\angle DEQ=60{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵等边 $\\mathrm{△}EGF$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $EG=EF$ ， $\\angle GEF=60{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle GEF=\\angle DEQ$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle DEF=\\angle QEG$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\vartriangle DEF≌\\vartriangle QEG\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle EQG=\\angle D=60{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle EQG=\\angle DEQ=60{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $NQ/\\mskip-4mu/AD$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle NQC=\\angle D=60{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $AD\\mathrm{/\\mskip-4mu/}BC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $NQ\\parallel BC$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $AB/\\mskip-4mu/CD$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴四边形 $BNQC$ 是平行四边形，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $NQ=BC=10$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}△CMQ$ 中， $\\angle MCQ=90{}\\degree -\\angle NQC=30{}\\degree $ ，"
+    },
+    {
+     "step": 26,
+     "text": "则 $MQ=\\frac {1}{2}CQ=1,$  $CM=\\sqrt {CQ{^{2}}-MQ{^{2}}}=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $MN=NQ-MQ=10-1=9$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ ${\\rm{R}}{\\rm{t}}\\mathrm{△}CNM$ 中， $CN=\\sqrt {CM{^{2}}+MN{^{2}}}=\\sqrt {{\\left({\\sqrt {3}}\\right)^{2}}+9{^{2}}}=2\\sqrt {21}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $\\angle NQC=60{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴点 $G$ 在线段 $NQ$ 上运动，"
+    },
+    {
+     "step": 31,
+     "text": "∴当点 $G$ 与点 $M$ 重合时， $CG$ 最小为 $\\sqrt {3}$ ，当点 $G$ 与点 $N$ 重合时， $CG$ 最大为 $2\\sqrt {21}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\sqrt {3}\\leqslant d\\leqslant 2\\sqrt {21}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定与性质",
+    "knowledge_points": [
+     "平行四边形的判定与性质",
+     "等边三角形的判定与性质",
+     "菱形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:188e1aaf0f304429860ab2982fc91a23",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "明明在学习了矩形定义及判定定理1后，继续探究其它判定定理．（1）实践与操作①任意作两条相交的直线，交点记为 $O$ ；​​​​​​​‌②以点 $O$ 为圆心，适当长为半径画弧，在两条直线上分别截取相等的四条线段 $OA$ ， $OB$ ， $OC$ ， $OD$ ；③顺次连结所得的四点得到四边形 $ABCD$ ，于是可以直接判定四边形 $ABCD$ 是平行四边形，则依据的判定定理是：．（2）猜想与证明通过和同伴交流，他们一致认为四边形 $ABCD$ 是矩形，于是猜想得到了矩形的另外一种判定方法：对角线相等的平行四边形是矩形．结合下图，请帮助明明完成命题“对角线相等的平行四边形是矩形”的证明．",
+   "options": [],
+   "answer": {
+    "value": "（1）对角线互相平分的四边形是平行四边形（2）见详解",
+    "values": [
+     "（1）对角线互相平分的四边形是平行四边形（2）见详解"
+    ],
+    "expected": "（1）对角线互相平分的四边形是平行四边形（2）见详解",
+    "reference": "（1）对角线互相平分的四边形是平行四边形（2）见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because OA=OC,OB=OD$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $ 四边形 $ABCD$ 是平行四边形（对角线互相平分的四边形是平行四边形）."
+    },
+    {
+     "step": 3,
+     "text": "（2）解：已知：四边形 $ABCD$ 是平行四边形， $AC=BD$ ；"
+    },
+    {
+     "step": 4,
+     "text": "求证：四边形 $ABCD$ 是矩形．"
+    },
+    {
+     "step": 5,
+     "text": "证明： $\\because $ 四边形 $ABCD$ 是平行四边形，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AB{\\rm{/\\mskip-4mu/}}CD$ ， $AB=CD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle ABC+\\angle BCD=180{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because AC=BD$ ， $BC=CB$ ， $AB=CD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\mathrm{△}ABC≌\\mathrm{△}DCB（{\\rm{S}}{\\rm{S}}{\\rm{S}}）$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle ABC=\\angle DCB=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because $ 四边形 $ABCD$ 是平行四边形， $\\angle ABC=90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 四边形 $ABCD$ 是矩形．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定与性质",
+    "knowledge_points": [
+     "平行四边形的判定与性质",
+     "矩形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

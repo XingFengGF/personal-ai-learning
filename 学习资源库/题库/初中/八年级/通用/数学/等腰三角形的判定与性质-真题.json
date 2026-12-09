@@ -1,0 +1,88 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:36e8f16be7354fbe9e0d52ea55d35b72",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $AB=6$ ， $AC=8$ ， $\\angle ABC$ 和 $\\angle ACB$ 的平分线交于 $O$ 点，过点 $O$ 作 $BC$ 的平行线交 $AB$ 于 $M$ 点，交 $AC$ 于 $N$ 点，则 $\\vartriangle AMN$ 的周长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$14$",
+    "expected": "$14$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because BO$ 平分 $\\angle ABC$ ， $CO$ 平分 $\\angle ACB$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle ABO=\\angle OBC$ ， $\\angle ACO=\\angle OCB$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because MN\\parallel BC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle MOB=\\angle OBC$ ， $\\angle NOC=\\angle OCB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle ABO=\\angle MOB$ ， $\\angle ACO=\\angle NOC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore MB=MO$ ， $NO=NC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because $  $AB=6$ ， $AC=8$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\vartriangle AMN$ 的周长 $=AM+MN+AN$"
+    },
+    {
+     "step": 9,
+     "text": "$=AM+MO+ON+AN$"
+    },
+    {
+     "step": 10,
+     "text": "$=AM+MB+NC+AN$"
+    },
+    {
+     "step": 11,
+     "text": "$=AB+AC$"
+    },
+    {
+     "step": 12,
+     "text": "$=6+8$"
+    },
+    {
+     "step": 13,
+     "text": "$=14$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "等腰三角形的判定与性质",
+    "knowledge_points": [
+     "等腰三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

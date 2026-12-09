@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:b8488fb9a0eb4eabb3ddcb487f79cb1d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a$$，$$b$$，$$c$$为三角形的三边长，化简$$\\textbar a+b+c\\textbar-\\textbar a-b-c\\textbar-\\textbar a-b+c\\textbar-\\textbar a+b-c\\textbar$$，结果是（ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2a+2b+2c$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4a$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2b-2c$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为三角形的任意两边之和大于第三边，  所以$$a+b+c\\textgreater0$$，$$a-b-c\\textless{}0$$，$$a-b+c\\textgreater0$$，$$a+b-c\\textgreater0$$，  所以原式$$=a+b+c+(a-b-c)-(a-b+c)-(a+b-c)=0$$，  选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "利用题设条件推理化简绝对值",
+    "knowledge_points": [
+     "利用题设条件推理化简绝对值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac50a74e442d83014e4ccdd0ac1d50",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$\\left\\textbar{} a \\right\\textbar=-a$$，则化简$$\\left\\textbar{} a-1 \\right\\textbar-\\left\\textbar{} a-2 \\right\\textbar$$所得的结果是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2a-3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$3-2a$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$\\left\\textbar{} a \\right\\textbar=-a$$，∴$$a\\leqslant 0$$．  $$\\left\\textbar{} a-1 \\right\\textbar-\\left\\textbar{} a-2 \\right\\textbar=-\\left( a-1 \\right)+\\left( a-2 \\right)=-1$$，选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "利用题设条件推理化简绝对值",
+    "knowledge_points": [
+     "利用题设条件推理化简绝对值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

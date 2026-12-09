@@ -1,0 +1,86 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:bdb46f862fcd4e06aeb211d8ea75a346",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知菱形 $ABCD$ 的边长为 $12$ ，点 $M$ 是对角线 $AC$ 上的一动点，且 $∠ABC=120{}\\degree $ ，则 $MA+MB+MD$ 的最小值是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$12\\sqrt {3}$",
+    "expected": "$12\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，作 $DE⊥AB$ 于E点，连接 $BD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵菱形 $ABCD$ 中， $∠ABC=120{}\\degree $"
+    },
+    {
+     "step": 4,
+     "text": "∴ $∠DAB=60{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\mathrm{△}ABD$ 为等边三角形"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AB=AD=BD=12$ , $\\angle MAE=\\frac {1}{2}\\angle BAD=30{}\\degree $ ， $\\angle ADE=30{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AM=2ME$ ， $AE=\\frac {1}{2}AD=6$"
+    },
+    {
+     "step": 8,
+     "text": "∵ $MD=MB$"
+    },
+    {
+     "step": 9,
+     "text": "∴ $MA+MB+MD=2ME+2MD=2DE$"
+    },
+    {
+     "step": 10,
+     "text": "根据垂线段最短，此时 $DE$ 最短，即 $MA+MB+MD$ 最小"
+    },
+    {
+     "step": 11,
+     "text": "∴ $DE=\\sqrt {AD{^{2}}-AE{^{2}}}=\\sqrt {12{^{2}}-6{^{2}}}=6\\sqrt {3}$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $2DE=12\\sqrt {3}$"
+    },
+    {
+     "step": 13,
+     "text": "∴ $MA+MB+MD$ 最小值为 $12\\sqrt {3}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "垂线段最短",
+    "knowledge_points": [
+     "垂线段最短",
+     "等边三角形的判定与性质",
+     "菱形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

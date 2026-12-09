@@ -1,0 +1,823 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:dd37be0d366c4a699c90f5ced92e894d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平面直角坐标系 $xOy$ 中，直线 $l$ ： $y=kx+2\\left ({k\\ne 0}\\right )$ 经过光点 $M\\left ({m,1}\\right )$ 和点 $N\\left ({1,4}\\right )$ ．（1）则 $\\mathrm{△}MON$ 的面积为；​​​​​​​‌（2）当 $x\\mathrm{>}-\\frac {1}{2}$ 时，对于 $x$ 的每一个值，函数 $y=nx\\left ({n\\ne 0}\\right )$ 的值小于一次函数 $y=kx+2\\left ({k\\ne 0}\\right )$ 的值，请写出满足条件的整数 $n$ 的个数为．",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {3}{2}$       $4$ 个",
+    "expected": "$\\frac {3}{2}$       $4$ 个"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）将点 $N\\left ({1,4}\\right )$ 代入直线 $l$ 解析式得： $4=k+2$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得： $k=2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴直线 $l$ 解析式为 $y=2x+2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "将点 $M\\left ({m,1}\\right )$ 代入得： $1=2m+2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得： $m=-\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $M\\left ({-\\frac {1}{2},1}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "如图，连接 $MO$ 、 $NO$ ，直线 $l$ 与 $y$ 轴交于点 $A$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵当 $x=0$ 时， $y=2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $A\\left ({0,2}\\right )$ ， $OA=2$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $S{{}_{\\vartriangle MON}}=S{{}_{\\vartriangle MOA}}+S{{}_{\\vartriangle NAO}}=\\frac {1}{2}\\times 2\\times \\frac {1}{2}+\\frac {1}{2}\\times 2\\times 1=\\frac {3}{2}$"
+    },
+    {
+     "step": 12,
+     "text": "（2）解：由（1）得直线的解析式为 $y=2x+2$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵当 $x\\mathrm{>}-\\frac {1}{2}$ 时，对于 $x$ 的每一个值，函数 $y=nx\\left ({n\\ne 0}\\right )$ 的值小于一次函数 $y=kx+2\\left ({k\\ne 0}\\right )$ 的值，"
+    },
+    {
+     "step": 14,
+     "text": "∴要保证 $x=-\\frac {1}{2}$ 时，函数 $y=nx$ 的值不大于函数 $y=2x+2$ 的值，"
+    },
+    {
+     "step": 15,
+     "text": "当 $x=-\\frac {1}{2}$ 时， $y=2x+2=1$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $-\\frac {1}{2}n\\leqslant 1$ 即 $n\\geqslant -2$ ，"
+    },
+    {
+     "step": 17,
+     "text": "当 $n=2$ 时，两直线平行，符合题意；"
+    },
+    {
+     "step": 18,
+     "text": "∴ $n$ 的取值范围是 $-2\\leqslant n\\leqslant 2$ ．"
+    },
+    {
+     "step": 19,
+     "text": "∴可取的整数有： $-2$ ， $-1$ ， $1$ ， $2$ ，共 $4$ 个"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "坐标与图形性质",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4e0da18ece724b20af0762b4c924dc67",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，一次函数 $y=ax+b\\left ({a\\ne 0}\\right )$ 的图像与反比例函数 $y=\\frac {k}{x}\\left ({k\\ne 0}\\right )$ 的图像交于点 $A\\left ({1,4}\\right )，B\\left ({n,-1}\\right )$ ．(1)求反比例函数和一次函数的表达式；​​​​​​​‌(2)利用图像，直接写出不等式 $ax+b<\\frac {k}{x}$ 的解集；(3)已知点 ${\\rm \\mathit{D}}$ 在 ${\\rm \\mathit{x}}$ 轴上，点 ${\\rm \\mathit{C}}$ 在反比例函数图像上．若以 ${\\rm \\mathit{A}，\\mathit{B}，\\mathit{C}，\\mathit{D}}$ 为顶点的四边形是平行四边形，求点 ${\\rm \\mathit{C}}$ 的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=\\frac {4}{x}{\\rm ，}$  $y=x+3$ ；(2) $x{\\rm{<}}-{{4}}$ 或 $0<x<1$ ；(3) $\\left ({-\\frac {4}{5},-5}\\right )$ 或 $\\left ({\\frac {4}{5},5}\\right )$ 或 $\\left ({\\frac {4}{3},3}\\right )$",
+    "values": [
+     "(1) $y=\\frac {4}{x}{\\rm ，}$  $y=x+3$ ；(2) $x{\\rm{<}}-{{4}}$ 或 $0<x<1$ ；(3) $\\left ({-\\frac {4}{5},-5}\\right )$ 或 $\\left ({\\frac {4}{5},5}\\right )$ 或 $\\left ({\\frac {4}{3},3}\\right )$"
+    ],
+    "expected": "(1) $y=\\frac {4}{x}{\\rm ，}$  $y=x+3$ ；(2) $x{\\rm{<}}-{{4}}$ 或 $0<x<1$ ；(3) $\\left ({-\\frac {4}{5},-5}\\right )$ 或 $\\left ({\\frac {4}{5},5}\\right )$ 或 $\\left ({\\frac {4}{3},3}\\right )$",
+    "reference": "(1) $y=\\frac {4}{x}{\\rm ，}$  $y=x+3$ ；(2) $x{\\rm{<}}-{{4}}$ 或 $0<x<1$ ；(3) $\\left ({-\\frac {4}{5},-5}\\right )$ 或 $\\left ({\\frac {4}{5},5}\\right )$ 或 $\\left ({\\frac {4}{3},3}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解∶∵ $y=\\frac {k}{x}\\left ({k\\ne 0}\\right )$ 经过 $A\\left ({1,4}\\right ){\\rm ，}$"
+    },
+    {
+     "step": 2,
+     "text": "∴ $4=\\frac {k}{1}{\\rm ，}$ 解得 $k=4{\\rm ，}$"
+    },
+    {
+     "step": 3,
+     "text": "∴ $y=\\frac {4}{x}{\\rm ，}$"
+    },
+    {
+     "step": 4,
+     "text": "把 $B\\left ({n,-1}\\right )$ 代入 $y=\\frac {4}{x}{\\rm ，}$ 得 $-1=\\frac {4}{n}{\\rm ，}$"
+    },
+    {
+     "step": 5,
+     "text": "解得 $n=-4{\\rm ，}$"
+    },
+    {
+     "step": 6,
+     "text": "∴ $B\\left ({-4,-1}\\right ){\\rm ，}$"
+    },
+    {
+     "step": 7,
+     "text": "把 $A\\left ({1,4}\\right ){\\rm ，}$  $B\\left ({-4,-1}\\right )$ 代入 $y=ax+b\\left ({a\\ne 0}\\right ){\\rm ，}$"
+    },
+    {
+     "step": 8,
+     "text": "得 $\\begin{cases}a+b=4\\\\-4a+b=-1\\end{cases}{\\rm ，}$"
+    },
+    {
+     "step": 9,
+     "text": "解得 $\\begin{cases}a=1\\\\b=3\\end{cases}{\\rm ，}$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $y=x+3$ ."
+    },
+    {
+     "step": 11,
+     "text": "（2）解：观察图像得当 $x{\\rm{<}}-{{4}}$ 或 $0<x<1$ 时，一次函数的图像在反比例函数图像的下方，"
+    },
+    {
+     "step": 12,
+     "text": "∴不等式 $ax+b<\\frac {k}{x}$ 的解集为 $x{\\rm{<}}-{{4}}$ 或 $0<x<1$ ."
+    },
+    {
+     "step": 13,
+     "text": "（3）解：设点 ${\\rm \\mathit{C}}$ 的坐标为 $\\left ({c,\\frac {4}{c}}\\right ){\\rm ，}$  $D\\left ({d,0}\\right ){\\rm ，}$"
+    },
+    {
+     "step": 14,
+     "text": "①以 $AC{\\rm ,}$  $BD$ 为对角线，"
+    },
+    {
+     "step": 15,
+     "text": "则 $\\begin{cases}1+c=-4+d\\\\4+\\frac {4}{c}=-1+0\\end{cases}{\\rm ，}$"
+    },
+    {
+     "step": 16,
+     "text": "解得 $\\begin{cases}c=-\\frac {4}{5}\\\\d=\\frac {21}{5}\\end{cases}{\\rm ，}$"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {4}{c}=-5{\\rm ，}$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $C\\left ({-\\frac {4}{5},-5}\\right )$ ；"
+    },
+    {
+     "step": 19,
+     "text": "②以 $BC{\\rm ,}$  $AD$ 为对角线，"
+    },
+    {
+     "step": 20,
+     "text": "则 $\\begin{cases}-4+c=1+d\\\\-1+\\frac {4}{c}=4+0\\end{cases}{\\rm ，}$"
+    },
+    {
+     "step": 21,
+     "text": "解得 $\\begin{cases}c=\\frac {4}{5}\\\\d=-\\frac {21}{5}\\end{cases}{\\rm ，}$"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\frac {4}{c}=5{\\rm ，}$"
+    },
+    {
+     "step": 23,
+     "text": "∴ $C\\left ({\\frac {4}{5},5}\\right )$ ；"
+    },
+    {
+     "step": 24,
+     "text": "③以 $AB{\\rm ,}$  $CD$ 为对角线"
+    },
+    {
+     "step": 25,
+     "text": "则 $\\begin{cases}1-4=c+d\\\\4-1=\\frac {4}{c}+0\\end{cases}{\\rm ，}$"
+    },
+    {
+     "step": 26,
+     "text": "解得 $\\begin{cases}c=\\frac {4}{3}\\\\d=-\\frac {13}{3}\\end{cases}{\\rm ，}$"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\frac {4}{c}=3{\\rm ，}$"
+    },
+    {
+     "step": 28,
+     "text": "∴ $C\\left ({\\frac {4}{3},3}\\right )$ ."
+    },
+    {
+     "step": 29,
+     "text": "综上，当 ${\\rm \\mathit{C}}$ 的坐标为 $\\left ({-\\frac {4}{5},-5}\\right )$ 或 $\\left ({\\frac {4}{5},5}\\right )$ 或 $\\left ({\\frac {4}{3},3}\\right )$ 时，以 ${\\rm \\mathit{A},\\mathit{B},\\mathit{C},\\mathit{D}}$ 为顶点的四边形是平行四边形．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "反比例函数的图象",
+     "反比例函数的性质",
+     "平行四边形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d9991073d5664cd9b1a0e8df5e321c2f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，一次函数 $y=\\frac {1}{2}x-1$ 的图象与反比例函数 $y=\\frac {k}{x}\\left ({k\\ne 0}\\right )$ 的图象交于 $A\\left ({a,1}\\right ),B\\left ({-2,b}\\right )$ 两点，与x轴相交于点C．(1)求反比例函数的表达式；​​​​​​​‌(2)观察图象，直接写出不等式 $\\frac {1}{2}x-1\\leqslant \\frac {k}{x}$ 的解集；(3)若点P为x轴上的一动点，连接 $AP,BP$ ，当 $△APB$ 的面积为 $\\frac {5}{2}$ 时，求点P的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1)反比例函数表达式为： $y=\\frac {4}{x}$(2) $x\\leqslant -{{2}}$ 或 $0{\\rm{<}}x\\leqslant 4$(3) $P\\left ({\\frac {1}{3},0}\\right )$ 或 $\\left ({\\frac {11}{3},0}\\right )$",
+    "values": [
+     "(1)反比例函数表达式为： $y=\\frac {4}{x}$(2) $x\\leqslant -{{2}}$ 或 $0{\\rm{<}}x\\leqslant 4$(3) $P\\left ({\\frac {1}{3},0}\\right )$ 或 $\\left ({\\frac {11}{3},0}\\right )$"
+    ],
+    "expected": "(1)反比例函数表达式为： $y=\\frac {4}{x}$(2) $x\\leqslant -{{2}}$ 或 $0{\\rm{<}}x\\leqslant 4$(3) $P\\left ({\\frac {1}{3},0}\\right )$ 或 $\\left ({\\frac {11}{3},0}\\right )$",
+    "reference": "(1)反比例函数表达式为： $y=\\frac {4}{x}$(2) $x\\leqslant -{{2}}$ 或 $0{\\rm{<}}x\\leqslant 4$(3) $P\\left ({\\frac {1}{3},0}\\right )$ 或 $\\left ({\\frac {11}{3},0}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $ 函数 $y=\\frac {1}{2}x-1$ 的图象经过 $A\\left ({a,1}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore 1=\\frac {1}{2}a-1$ ，解得： $a=4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore A\\left ({4,1}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore k=1\\times 4=4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 反比例函数表达式为： $y=\\frac {4}{x}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $\\because $ 函数 $y=\\frac {1}{2}x-1$ 的图象经过 $B\\left ({-2,b}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore b=\\frac {1}{2}\\times \\left ({-2}\\right )-1=-2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore B\\left ({-2,-2}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $ 由图可得，不等式 $\\frac {1}{2}x-1\\leqslant \\frac {k}{x}$ 的解集是： $x\\leqslant -{{2}}$ 或 $0<x\\leqslant 4$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（3）解：如下图，"
+    },
+    {
+     "step": 12,
+     "text": "设 $P\\left ({m,0}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "在 $y=\\frac {1}{2}x-1$ 中， 当 $y=0$ 时，得 $\\frac {1}{2}x-1=0$ ，"
+    },
+    {
+     "step": 14,
+     "text": "解得： $x=2$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore C\\left ({2,0}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore PC=\\left |{m-2}\\right |$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $S{{}_{\\vartriangle APB}}=S{{}_{\\vartriangle APC}}+S{{}_{\\vartriangle BPC}}=\\frac {1}{2}\\times 1\\times \\left |{m-2}\\right |+\\frac {1}{2}\\times 2\\times \\left |{m-2}\\right |=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "整理得： $\\left |{m-2}\\right |=\\frac {5}{3}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "解得： $m=\\frac {1}{3}$ 或 $\\frac {11}{3}$ ．"
+    },
+    {
+     "step": 20,
+     "text": "∴ $P\\left ({\\frac {1}{3},0}\\right )$ 或 $\\left ({\\frac {11}{3},0}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "反比例函数综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:23362915b70c40ba97335eb6bc73ac68",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若直线  $y=kx+2$ 与直线  $y=-3x+b$ 关于直线  $x=-1$ 对称，则  $k、b$ 值分别为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$k=-3、b=-2$"
+    },
+    {
+     "key": "B",
+     "text": "$k=3、b=-2$"
+    },
+    {
+     "key": "C",
+     "text": "$k=3、b=-4$"
+    },
+    {
+     "key": "D",
+     "text": "$k=3、b=4$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵一次函数 $y=kx+2$ 与y轴交点为 $\\left ({0,2}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴点 $\\left ({0,2}\\right )$ 关于直线 $x=-1$ 的对称点为 $\\left ({-2,2}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "把 $\\left ({-2,2}\\right )$ 代入直线 $y=-3x+b$ ，可得 $2=-3\\times \\left ({-2}\\right )+b$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得 $b=-4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "则 $y=-3x+b=-3x-4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "一次函数 $y=-3x-4$ 与y轴交点为 $\\left ({0,-4}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\left ({0,-4}\\right )$ 关于直线 $x=-1$ 的对称点为 $\\left ({-2,-4}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "代入直线 $y=kx+2$ ，可得 $-4=-2k+2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得 $k=3$ ．"
+    },
+    {
+     "step": 10,
+     "text": "故此题答案为C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2c8b25dce5754bd88d9ec9a1bcfd54db",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中 $,AD$ 是 $BC$ 边上的高， $AD=CD=4,BD=3,P$ 是 $BC$ 上一动点（不与点 $B，C$ 重合），设 $BP$ 的长度为 $x,\\vartriangle ABC$ 与 $\\vartriangle ABP$ 的面积比为 $y{{}_{1}}$ ， $\\mathrm{△}ADP$ 的面积为 $y{{}_{2}}$ ．（1）请直接写出 $y{{}_{1}},y{{}_{2}}$ 分别关于x的函数表达式，并注明自变量x的取值范围；​​​​​​​‌（2）在给定的平面直角坐标系中，画出函数 $y{{}_{1}},y{{}_{2}}$ 的图象，并分别写出函数 $y{{}_{1}},y{{}_{2}}$ 的一条性质；（3）结合函数图象，请直接写出 $y{{}_{1}}\\geqslant y{{}_{2}}$ 时 $x$ 的取值范围．（近似值保留小数点后一位，误差不超过0．2）",
+   "options": [],
+   "answer": {
+    "value": "（1） $y{{}_{1}}=\\frac {7}{x}(0<x<7)$ ， $y{{}_{2}}=\\left \\{{{}_{2x-6(3<x<7)}^{-2x+6(0<x<3)}}\\right.$（2）见详解，① $y{{}_{1}}$ 随 $x$ 的增大而减小；②当 $0<x<3$ 时， $y{{}_{2}}$ 随 $x$ 的增大而减小，当 $3<x<7$ 时 $,y{{}_{2}}$ 随 $x$ 的增大而增大；(答案不唯一)（3） $0<x\\leqslant 3.9$",
+    "values": [
+     "（1） $y{{}_{1}}=\\frac {7}{x}(0<x<7)$ ， $y{{}_{2}}=\\left \\{{{}_{2x-6(3<x<7)}^{-2x+6(0<x<3)}}\\right.$（2）见详解，① $y{{}_{1}}$ 随 $x$ 的增大而减小；②当 $0<x<3$ 时， $y{{}_{2}}$ 随 $x$ 的增大而减小，当 $3<x<7$ 时 $,y{{}_{2}}$ 随 $x$ 的增大而增大；(答案不唯一)（3） $0<x\\leqslant 3.9$"
+    ],
+    "expected": "（1） $y{{}_{1}}=\\frac {7}{x}(0<x<7)$ ， $y{{}_{2}}=\\left \\{{{}_{2x-6(3<x<7)}^{-2x+6(0<x<3)}}\\right.$（2）见详解，① $y{{}_{1}}$ 随 $x$ 的增大而减小；②当 $0<x<3$ 时， $y{{}_{2}}$ 随 $x$ 的增大而减小，当 $3<x<7$ 时 $,y{{}_{2}}$ 随 $x$ 的增大而增大；(答案不唯一)（3） $0<x\\leqslant 3.9$",
+    "reference": "（1） $y{{}_{1}}=\\frac {7}{x}(0<x<7)$ ， $y{{}_{2}}=\\left \\{{{}_{2x-6(3<x<7)}^{-2x+6(0<x<3)}}\\right.$（2）见详解，① $y{{}_{1}}$ 随 $x$ 的增大而减小；②当 $0<x<3$ 时， $y{{}_{2}}$ 随 $x$ 的增大而减小，当 $3<x<7$ 时 $,y{{}_{2}}$ 随 $x$ 的增大而增大；(答案不唯一)（3） $0<x\\leqslant 3.9$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\vartriangle ABC$ 的面积为 $\\frac {1}{2}BC\\cdot AD=\\frac {1}{2}\\left ({BD+CD}\\right )AD=\\frac {1}{2}\\mathrm{×}7\\mathrm{×}4=14$ ；"
+    },
+    {
+     "step": 2,
+     "text": "$\\vartriangle ABP$ 的面积为 $\\frac {1}{2}BP\\cdot AD=\\frac {1}{2}x\\mathrm{×}4=2x$ ，"
+    },
+    {
+     "step": 3,
+     "text": "所以 $y{{}_{1}}=\\frac {14}{2x}=\\frac {7}{x}\\left ({0<x<7}\\right )$ ，即 $y{{}_{1}}=\\frac {7}{x}(0<x<7)$ ；"
+    },
+    {
+     "step": 4,
+     "text": "当点P在线段 $BD$ 上时，则 $PD=3-x$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\mathrm{△}ADP$ 的面积为： $\\frac {1}{2}PD\\cdot AD=\\frac {1}{2}\\left ({3-x}\\right )\\mathrm{×}4=-2x+6\\left ({0\\mathrm{<}x\\mathrm{<}3}\\right )$ ；"
+    },
+    {
+     "step": 6,
+     "text": "当点P在线段 $CD$ 上时，则 $PD=x-3$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\mathrm{△}ADP$ 的面积为： $\\frac {1}{2}PD\\cdot AD=\\frac {1}{2}\\left ({x-3}\\right )\\mathrm{×}4=2x-6\\left ({3\\mathrm{<}x\\mathrm{<}7}\\right )$ ；"
+    },
+    {
+     "step": 8,
+     "text": "综上， $y{{}_{2}}=\\left \\{{{}_{2x-6(3<x<7)}^{-2x+6(0<x<3)}}\\right.$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：画出函数 $y{{}_{1}},y{{}_{2}}$ 的图象如图，"
+    },
+    {
+     "step": 11,
+     "text": "性质：① $y{{}_{1}}$ 随 $x$ 的增大而减小；"
+    },
+    {
+     "step": 12,
+     "text": "②当 $0<x<3$ 时， $y{{}_{2}}$ 随 $x$ 的增大而减小，当 $3<x<7$ 时 $,y{{}_{2}}$ 随 $x$ 的增大而增大；(答案不唯一)"
+    },
+    {
+     "step": 13,
+     "text": "（3）解：∵ $y{{}_{1}}$ 的图象在 $y{{}_{2}}$ 的图象上方时x的取值范围大约为 $0<x\\leqslant 3.9$ ．"
+    },
+    {
+     "step": 14,
+     "text": "∴ $y{{}_{1}}\\geqslant y{{}_{2}}$ 时 $x$ 的取值范围 $0<x\\leqslant 3.9$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "从函数的图象获取信息",
+     "动点问题的函数图象",
+     "反比例函数的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ea4f2107d4c741feac182ac276be8dca",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在平面直角坐标系中，直线 $y=x$ 与双曲线 $y=\\frac {1}{x}$ 交于A、B两点，P是以点 $C\\left ({-4,0}\\right )$ 为圆心，半径长为1的圆上一动点，连接AP，M为AP的中点．则线段OM长度最大值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {\\sqrt {10}+1}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连接BP，OM"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $M为AP的中点，O为AB的中点，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore OM$ 为 $△ABP$ 的中位线，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore OM=\\frac {1}{2}BP$ ．"
+    },
+    {
+     "step": 6,
+     "text": "当点P为BC延长线与⊙C交点时BP最大，即OM最大，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because $ 直线 $y=x$ 与双曲线 $y=\\frac {1}{x}$ 交于A、B两点，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore x=\\frac {1}{x}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得 $x=\\pm 1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore B(-1,-1)$ ．"
+    },
+    {
+     "step": 11,
+     "text": "$\\because C\\left ({-4,0}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore BC=\\sqrt {(-4+1){^{2}}+(-1){^{2}}}=\\sqrt {10}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because $ 圆的半径为1，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore BP=\\sqrt {10}+1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore OM=\\frac {\\sqrt {10}+1}{2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "故选：D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "两点间的距离公式",
+     "反比例函数综合",
+     "三角形中位线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0ac751084d0c4aa888d02ac15a1c48a1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【定义1】如图1所示，像 $∠APB$ 这样顶点在圆外，两边和圆相交的角叫圆外角；​​​​​​​‌【定义2】站在某一位置观察测物体时，视线范围所成的角度称为视角，如图2，在M和N点对矩形 $ABCD$ 观测，会有不同的视角．(1)【判断】如图3，连接 $BC$ ， $∠APB$$∠ACB$ ．（ $>$ ， $<$ ， $=$ ）(2)【问题解决】如图4，在平面直角坐标系中， $A\\left ({-\\sqrt {3}，0}\\right )$ ， $B\\left ({\\sqrt {3}，0}\\right )$ ，直线 $l:y=\\sqrt {3}x+5$ ，P为直线l上一点，连接 $PA,PB$ ，求 $∠APB$ 的最大值．(3)【拓展应用】学校计划组织学生春游，一条北偏东 $45{}^\\circ $ 走向的路上经过紫色大厦时，小明发现在观察紫色大厦时的最大视角为 $45{}^\\circ $ ，小明认为，可以通过将公路和建筑物放在如图所示的平面直角坐标系中，可以计算出此时公路距离紫色大厦的最近距离 $AM$ 的长度．请你协助小明完成计算，直接写出答案．",
+   "options": [],
+   "answer": {
+    "value": "(1)＜(2) $∠APB$ 的最大值为 $60{}^\\circ $(3) $2\\sqrt {2}$",
+    "values": [
+     "(1)＜(2) $∠APB$ 的最大值为 $60{}^\\circ $(3) $2\\sqrt {2}$"
+    ],
+    "expected": "(1)＜(2) $∠APB$ 的最大值为 $60{}^\\circ $(3) $2\\sqrt {2}$",
+    "reference": "(1)＜(2) $∠APB$ 的最大值为 $60{}^\\circ $(3) $2\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $∠ACB=∠APB+∠CBP$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\mathrm{∠}APB<\\mathrm{∠}ACB$ ．"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：当以 $AB$ 为弦的圆，与直线l相切时．P即为切点时， $∠APB$ 最大．"
+    },
+    {
+     "step": 4,
+     "text": "因为此时只有点P在圆上，直线上的其它点都在圆外．如图所示："
+    },
+    {
+     "step": 6,
+     "text": "令直线l与x轴，y轴的交点记为E，F，"
+    },
+    {
+     "step": 7,
+     "text": "因为直线 $l:y=\\sqrt {3}x+5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "则 $E(\\frac {5\\sqrt {3}}{3},0),F(0,5)$ ，与x轴夹角是 $60{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "将这个圆记为 $\\odot M$ ，令 $M\\left ({\\hspace{-0.5em}\\begin{array}{}0&,m\\end{array}\\hspace{-0.5em}}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "则 $MP=MA$ ，即 $MP{^{2}}=MA{^{2}}$ ．"
+    },
+    {
+     "step": 11,
+     "text": "又 $MP=\\frac {1}{2}FM=\\frac {5-m}{2}$ ， $MA{^{2}}=m{^{2}}+(-\\sqrt {3}){^{2}}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "所以 $\\left ({\\frac {5-m}{2}}\\right ){^{2}}=m{^{2}}+3$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得 $m{{}_{1}}=1$ ， $m{{}_{2}}=-\\frac {13}{3}$ （舍去）．"
+    },
+    {
+     "step": 14,
+     "text": "所以 $M(0,1)$ ．"
+    },
+    {
+     "step": 15,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}AMO$ 中， $AO=\\sqrt {3}MO$ ，所以 $\\angle AMO=60{}^\\circ $ ，则 $\\angle AMB=120{}^\\circ $ ．"
+    },
+    {
+     "step": 16,
+     "text": "所以 $∠APB=\\frac {1}{2}∠AMB=60{}^\\circ $ ．"
+    },
+    {
+     "step": 17,
+     "text": "即 $∠APB$ 的最大值为 $60{}^\\circ $ ．"
+    },
+    {
+     "step": 18,
+     "text": "（3）解：令公路与x轴，y轴的交点记为E，F； $AB$ 与y轴交点为Q．如图所示："
+    },
+    {
+     "step": 20,
+     "text": "当以 $AB$ 为弦的圆P与直线 $EF$ 相切时，切点（H）处观察紫色大厦的视角最大．"
+    },
+    {
+     "step": 21,
+     "text": "令 $P(0,a)$ ，则 $PH=PA$ ．"
+    },
+    {
+     "step": 22,
+     "text": "又 $\\angle AHB=45{}^\\circ $ ，所以 $\\angle APB=90{}^\\circ $ ．"
+    },
+    {
+     "step": 23,
+     "text": "则 $\\angle APO=45{}^\\circ $ ，"
+    },
+    {
+     "step": 24,
+     "text": "所以 $△APQ$ 为等腰直角三角形．"
+    },
+    {
+     "step": 25,
+     "text": "所以 $PQ=AQ=2,PA=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "则 $PH=PA=2\\sqrt {2}$ ．"
+    },
+    {
+     "step": 27,
+     "text": "又 $\\vartriangle PHF$ 为等腰直角三角形，"
+    },
+    {
+     "step": 28,
+     "text": "所以 $FP=\\sqrt {2}HP=4$ ．"
+    },
+    {
+     "step": 29,
+     "text": "故 $FO=4+2+1=7$ ．"
+    },
+    {
+     "step": 30,
+     "text": "所以 $E(-7,0)$ ．"
+    },
+    {
+     "step": 31,
+     "text": "过点 $G(-1,0)$ 作 $EF$ 垂线，则垂线经过点A，且垂线段 $GM$ 的长为 $3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "所以最近距离 $AM$ 的长为： $3\\sqrt {2}-\\sqrt {2}=2\\sqrt {2}$ ．"
+    },
+    {
+     "step": 33,
+     "text": "【点睛】本题为一次函数应用的综合题，同时考查了圆的相关知识及解一元二次方程．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数的图象和性质",
+    "knowledge_points": [
+     "一次函数的图象和性质",
+     "切线的性质和判定的综合应用",
+     "圆的综合问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

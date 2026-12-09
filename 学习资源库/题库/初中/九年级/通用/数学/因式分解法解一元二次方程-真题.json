@@ -1,0 +1,741 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b558909858154cc588bb256b63ffffe2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "定义新运算 $a\\otimes b=ab-a$ ，如 $2\\otimes \\left ({-1}\\right )=2\\times \\left ({-1}\\right )-2=-4$ ，则方程 $x\\otimes \\left ({x+2}\\right )=6\\otimes x$ 的解是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x{{}_{1}}=0$ ， $x{{}_{2}}=4$"
+    },
+    {
+     "key": "B",
+     "text": "$x{{}_{1}}=2$ ， $x{{}_{2}}=3$"
+    },
+    {
+     "key": "C",
+     "text": "$x{{}_{1}}=-2$ ， $x{{}_{2}}=-3$"
+    },
+    {
+     "key": "D",
+     "text": "$x{{}_{1}}=2+\\sqrt {6}$ ， $x{{}_{2}}=2-\\sqrt {6}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据题意可得： $x\\otimes \\left ({x+2}\\right )=x\\left ({x+2}\\right )-x$ ， $6\\otimes x=6x-6$  ，"
+    },
+    {
+     "step": 2,
+     "text": "∵ $x\\otimes \\left ({x+2}\\right )=6\\otimes x$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $x\\left ({x+2}\\right )-x=6x-6$ ，"
+    },
+    {
+     "step": 4,
+     "text": "整理得： $x{^{2}}-5x+6=0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得： $x{{}_{1}}=2$ ， $x{{}_{2}}=3$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故此题答案为B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:09faad75e05c43e7a7c772100ce2312e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "我们知道可以用公式 $x{^{2}}+(p+q)x+pq=(x+p)(x+q)$ 来分解因式，解一元二次方程．（1） $x{^{2}}+6x+8=0$ ，方程分解为$=0$ ， $x{^{2}}-7x-30=0$ ，方程分解为$=0$ ．（2）爱钻研的小明同学发现二次项系数不是1的方程也可以借助此方法解一元二次方程．如： $3x{^{2}}-7x+2=0$ ，方程可分解为 $(x-2)(3x-1)=0$ ，从而可以快速求出方程的解．利用此方法解一元二次方程 $4x{^{2}}-8x-5=0$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $(x+2)(x+4)$ ， $(x-10)(x+3)$ ；（2） $x=\\frac {5}{2}$ 或 $x=-\\frac {1}{2}$ ．",
+    "values": [
+     "（1） $(x+2)(x+4)$ ， $(x-10)(x+3)$ ；（2） $x=\\frac {5}{2}$ 或 $x=-\\frac {1}{2}$ ．"
+    ],
+    "expected": "（1） $(x+2)(x+4)$ ， $(x-10)(x+3)$ ；（2） $x=\\frac {5}{2}$ 或 $x=-\\frac {1}{2}$ ．",
+    "reference": "（1） $(x+2)(x+4)$ ， $(x-10)(x+3)$ ；（2） $x=\\frac {5}{2}$ 或 $x=-\\frac {1}{2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $\\because x{^{2}}+6x+8=(x+2)(x+4)$ ， $x{^{2}}-7x-30=(x-10)(x+3)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore x{^{2}}+6x+8=0$ 可分解为 $(x+2)(x+{\\rm{\\;}}{\\rm{4}}{\\rm{)}}{\\rm{\\;}}=0,x{^{2}}-7x-30=0$ 可分解为 $(x-10)(x+3)=0$ ．"
+    },
+    {
+     "step": 3,
+     "text": "故答案为 $(x+2)(x+4)$ ， $(x-10)(x+3)$ ．"
+    },
+    {
+     "step": 4,
+     "text": "（2） $\\because 4x{^{2}}-8x-5=0$ 可分解为 $(2x-5)(2x+1)=0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore 2x-5=0$ 或 $2x+1=0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore x=\\frac {5}{2}$ 或 $x=-\\frac {1}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e45f89de24df4b86ab4e1d1304e6b047",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知 $f\\left ({x}\\right )=a{{}_{1}}x{^{n}}+a{{}_{2}}x{^{n-1}}+\\cdots +a{{}_{n-1}}x{^{2}}+a{{}_{n}}x+c$ （其中 $a{{}_{1}}$ ， $a{{}_{2}}$ ， $\\cdot \\cdot \\cdot $ ， $a{{}_{n}}$ 是各项的系数， $c$ 是常数项），我们规定 $f\\left ({x}\\right )$ 的伴随多项式是 $g\\left ({x}\\right )$ ，且 $g\\left ({x}\\right )=na{{}_{1}}x{^{n-1}}+\\left ({n-1}\\right )a{{}_{2}}x{^{n-2}}+\\cdots +2a{{}_{n-1}}x+a{{}_{n}}$ ．如 $f\\left ({x}\\right )=4x{^{3}}-3x{^{2}}+5x-8$ ，则它的伴随多项式 $g\\left ({x}\\right )=3\\times 4x{^{2}}-2\\times 3x+1\\times 5=12x{^{2}}-6x+5$ ．请根据上面的材料，完成下列问题：（1）已知 $f\\left ({x}\\right )=x{^{5}}$ ，则它的伴随多项式 $g\\left ({x}\\right )=$（2）已知 $f\\left ({x}\\right )=2x{^{3}}-3\\left ({9x{^{2}}-1}\\right )$ ，则它的伴随多项式 $g\\left ({x}\\right )=$；​​​​​​​‌若 $g\\left ({x}\\right )=-120$ ，求 $x$ 的值．（3）已知二次多项式 $f\\left ({x}\\right )=\\left ({a+3}\\right )x{^{2}}+16x+21$ ，并且它的伴随多项式是 $g\\left ({x}\\right )$ ，若关于 $x$ 的方程 $g\\left ({x}\\right )$  $=-2x$ 有正整数解，求 $a$ 的整数值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $5x{^{4}}$ ；（2） $6x{^{2}}-54x$ ， $x=4$ 或 $x=5$ ；（3） $a=-5$ 或 $-6$ 或 $-8$ 或 $-12$ ．",
+    "values": [
+     "（1） $5x{^{4}}$ ；（2） $6x{^{2}}-54x$ ， $x=4$ 或 $x=5$ ；（3） $a=-5$ 或 $-6$ 或 $-8$ 或 $-12$ ．"
+    ],
+    "expected": "（1） $5x{^{4}}$ ；（2） $6x{^{2}}-54x$ ， $x=4$ 或 $x=5$ ；（3） $a=-5$ 或 $-6$ 或 $-8$ 或 $-12$ ．",
+    "reference": "（1） $5x{^{4}}$ ；（2） $6x{^{2}}-54x$ ， $x=4$ 或 $x=5$ ；（3） $a=-5$ 或 $-6$ 或 $-8$ 或 $-12$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $f\\left ({x}\\right )=x{^{5}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $g\\left ({x}\\right )=5x{^{4}}$ ."
+    },
+    {
+     "step": 3,
+     "text": "（2）解：由 $f\\left ({x}\\right )=2x{^{3}}-3\\left ({9x{^{2}}-1}\\right )=2x{^{3}}-27x{^{2}}+3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $g\\left ({x}\\right )=6x{^{2}}-54x$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $g\\left ({x}\\right )=-120$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $6x{^{2}}-54x=-120$ ，整理得 $x{^{2}}-9x+20=0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得： $x=4$ 或 $x=5$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（3）解：∵ $f\\left ({x}\\right )=\\left ({a+3}\\right )x{^{2}}+16x+21$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $g\\left ({x}\\right )=2\\left ({a+3}\\right )x+16$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $g\\left ({x}\\right )$  $=-2x$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $2\\left ({a+3}\\right )x+16=-2x$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $2\\left ({a+4}\\right )x=-16$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\left ({a+4}\\right )x=-8$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵关于 $x$ 的方程 $g\\left ({x}\\right )$  $=-2x$ 有正整数解，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $a+4=-1$ 或 $a+4=-2$ 或 $a+4=-4$ 或 $a+4=-8$ ，"
+    },
+    {
+     "step": 16,
+     "text": "解得： $a=-5$ 或 $-6$ 或 $-8$ 或 $-12$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0ce7c798c07e413f8cd3b8bea74ea201",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）计算： $(-2013){^{0}}+{\\left({-\\frac {1}{2}}\\right)^{-3}}-2\\sin 60{}\\degree -3{\\tan}30{}\\degree +|1-\\sqrt {3}|$ ．（2）解方程： $(x+1)(x+2)=3x+6$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $-8-\\sqrt {3}$ ；（2） $x{{}_{1}}=-2$ ， $x{{}_{2}}=2$",
+    "values": [
+     "（1） $-8-\\sqrt {3}$ ；（2） $x{{}_{1}}=-2$ ， $x{{}_{2}}=2$"
+    ],
+    "expected": "（1） $-8-\\sqrt {3}$ ；（2） $x{{}_{1}}=-2$ ， $x{{}_{2}}=2$",
+    "reference": "（1） $-8-\\sqrt {3}$ ；（2） $x{{}_{1}}=-2$ ， $x{{}_{2}}=2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $(-2013){^{0}}+{\\left({-\\frac {1}{2}}\\right)^{-3}}-2\\sin 60{}\\degree -3{\\tan}30{}\\degree +|1-\\sqrt {3}|$"
+    },
+    {
+     "step": 2,
+     "text": "$=1+\\left ({-8}\\right )-2\\times \\frac {\\sqrt {3}}{2}-3\\times \\frac {\\sqrt {3}}{3}+\\sqrt {3}-1$"
+    },
+    {
+     "step": 3,
+     "text": "$=1+\\left ({-8}\\right )-\\sqrt {3}-\\sqrt {3}+\\sqrt {3}-1$"
+    },
+    {
+     "step": 4,
+     "text": "$=-8-\\sqrt {3}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2） $(x+1)(x+2)=3x+6$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $(x+1)(x+2)-3\\left ({x+2}\\right )=0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\left ({x+2}\\right )\\left ({x-2}\\right )=0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $x+2=0$ 或 $x-2=0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得： $x{{}_{1}}=-2$ ， $x{{}_{2}}=2$ ；"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程",
+     "实数的运算",
+     "负整数指数幂",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ee34841f221f40f293be1ebdcdcf054f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【阅读材料】求解一元一次方程，根据等式的基本性质，把方程转化为 $x=a$ 的形式．求解二元一次方程组，把它转化为一元一次方程来解；​​​​​​​‌类似的，求解三元一次方程组，把它转化为解二元一次方程组；求解一元二次方程，把它转化为两个一元一次方程来解；求解分式方程，把它转化为整式方程来解，由于“去分母”可能产生增根，所以解分式方程必须检验．各类方程的解法不尽相同，但是它们有一个共同的基本数学思想——转化，把未知转化为已知．用“转化”的数学思想，我们还可以解一些新的方程．例如，一元三次方程 $x{^{3}}-6x{^{2}}+8x=0$ ，可以通过因式分解把它转化为 $x\\left ({x{^{2}}-6x+8}\\right )=0$ ，解方程 $x=0$ 和 $x{^{2}}-6x+8=0$ ，可得方程 $x{^{3}}-6x{^{2}}+8x=0$ 的解．【直接应用】方程 $x{^{3}}-6x{^{2}}+8x=0$ 的解是 $x{{}_{1}}=0$ ， $x{{}_{2}}=$， $x{{}_{3}}=$．【类比迁移】解方程： $\\sqrt {x+2}=x$ ．【问题解决】如图，在矩形 $ABCD$ 中， $AD=8$ ， $AB=2$ ，点 $P$ 在 $AD$ 上，若 $PB+PC=10$ ，求 $AP$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）4，2；（2） $x=2$ ；（3） $4+\\frac {5\\sqrt {5}}{3}$ 或 $4-\\frac {5\\sqrt {5}}{3}$",
+    "values": [
+     "（1）4，2；（2） $x=2$ ；（3） $4+\\frac {5\\sqrt {5}}{3}$ 或 $4-\\frac {5\\sqrt {5}}{3}$"
+    ],
+    "expected": "（1）4，2；（2） $x=2$ ；（3） $4+\\frac {5\\sqrt {5}}{3}$ 或 $4-\\frac {5\\sqrt {5}}{3}$",
+    "reference": "（1）4，2；（2） $x=2$ ；（3） $4+\\frac {5\\sqrt {5}}{3}$ 或 $4-\\frac {5\\sqrt {5}}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $x{^{3}}-6x{^{2}}+8x=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$x\\left ({x{^{2}}-6x+8}\\right )=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$x\\left ({x-4}\\right )\\left ({x-2}\\right )=0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $x{{}_{1}}=0$ 或 $x{{}_{2}}=4$ 或 $x{{}_{3}}=2$ ."
+    },
+    {
+     "step": 5,
+     "text": "（2） $\\sqrt {x+2}=x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "方程的两边平方，得 $x+2=x{^{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "即 $x{^{2}}-x-2=0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$(x-2)(x+1)=0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$x{{}_{1}}=2$ 或 $x{{}_{2}}=-1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "当 $x=2$ 时， $\\sqrt {x+2}=\\sqrt {4}=2$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore x=2$ 是原方程的解，"
+    },
+    {
+     "step": 12,
+     "text": "当 $x=-1$ 时，原方程无意义，故舍去，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\sqrt {x+2}=x$ 的解是 $x=2$ ；"
+    },
+    {
+     "step": 14,
+     "text": "（3）因为四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle A=\\angle D=90{}\\degree $ ， $AB=CD=2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "设 $AP=x$ ，则 $PD=8-x$ ，"
+    },
+    {
+     "step": 17,
+     "text": "在 $Rt\\mathrm{△}BAP$ 中， $BP=\\sqrt {AP{^{2}}+AB{^{2}}}=\\sqrt {x{^{2}}+4}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "在 $Rt△CDP$ 中， $CP=\\sqrt {CD{^{2}}+PD{^{2}}}=\\sqrt {4+(8-x){^{2}}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because PB+PC=10$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\sqrt {x{^{2}}+4}+\\sqrt {4+{\\left({8-x}\\right)^{2}}}=10$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\sqrt {4+{\\left({8-x}\\right)^{2}}}=10-\\sqrt {x{^{2}}+4}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "两边平方得： $4+{\\left({8-x}\\right)^{2}}=100-20\\sqrt {x{^{2}}+4}+x{^{2}}+4$ ，"
+    },
+    {
+     "step": 23,
+     "text": "整理得： $5\\sqrt {x{^{2}}+4}=4x+9$ ，"
+    },
+    {
+     "step": 24,
+     "text": "两边平方并整理得： $9x{^{2}}-72x+19=0$ ，"
+    },
+    {
+     "step": 25,
+     "text": "解得： $x=4+\\frac {5\\sqrt {5}}{3}$ 或 $x=4-\\frac {5\\sqrt {5}}{3}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore AP$ 的长为 $4+\\frac {5\\sqrt {5}}{3}$ 或 $4-\\frac {5\\sqrt {5}}{3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a4fc8f9776154bfdbdd8a7b17ffa4f3f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解方程：(1) $x{^{2}}-3x=0$ .​​​​​​​‌(2) $x{^{2}}+2x-2=0$ .",
+   "options": [],
+   "answer": {
+    "value": "(1) $x{{}_{1}}=0$ ， $x{{}_{2}}=3$ ；(2) $x{{}_{1}}=\\sqrt {3}-1$ ， $x{{}_{2}}=-\\sqrt {3}-1$",
+    "values": [
+     "(1) $x{{}_{1}}=0$ ， $x{{}_{2}}=3$ ；(2) $x{{}_{1}}=\\sqrt {3}-1$ ， $x{{}_{2}}=-\\sqrt {3}-1$"
+    ],
+    "expected": "(1) $x{{}_{1}}=0$ ， $x{{}_{2}}=3$ ；(2) $x{{}_{1}}=\\sqrt {3}-1$ ， $x{{}_{2}}=-\\sqrt {3}-1$",
+    "reference": "(1) $x{{}_{1}}=0$ ， $x{{}_{2}}=3$ ；(2) $x{{}_{1}}=\\sqrt {3}-1$ ， $x{{}_{2}}=-\\sqrt {3}-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：因式分解得 $x\\left ({x-3}\\right )=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore x=0$ 或 $x=3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x{{}_{1}}=0$ ， $x{{}_{2}}=3$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：配方得 ${\\left({x+1}\\right)^{2}}=3$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore x+1=\\sqrt {3}$ 或 $x+1=-\\sqrt {3}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得 $x{{}_{1}}=\\sqrt {3}-1$ ， $x{{}_{2}}=-\\sqrt {3}-1$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程",
+     "配方法解一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c54fec972b0a446b8761fa4acf4b9689",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图（1）， $\\vartriangle ABC$ 中， $\\angle ACB=90{}^\\circ $ ，射线 $CD\\bot AB$ 于点D．点P是射线 $CD$ 上一动点，连接 $AP$ 并在 $AP$ 边右侧作 $△APQ$ 使得 $\\angle PAQ=\\angle CAB$ ，且 $\\frac {AC}{AP}=\\frac {AB}{AQ}$ ，连接 $BQ$ ．(1)求证： $BA$ 平分 $\\angle CBQ$ ；​​​​​​​‌(2)当 $AQ{\\rm{/\\mskip-4mu/}}BC$ 时，延长 $AP$ 交 $BC$ 边于点E，求证： $CE\\cdot BC=AD\\cdot AB$ ；(3)若 $AC=3$ ， $BC=4$ ，点P在运动的过程中，直线 $PQ$ 交边 $AB$ 于点F，当 $\\mathrm{△}BQF$ 是等腰三角形时，求线段 $AP$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)见解析(3) $\\frac {3}{5}\\sqrt {10}$ 或 $\\frac {15}{8}$",
+    "values": [
+     "(1)见解析(2)见解析(3) $\\frac {3}{5}\\sqrt {10}$ 或 $\\frac {15}{8}$"
+    ],
+    "expected": "(1)见解析(2)见解析(3) $\\frac {3}{5}\\sqrt {10}$ 或 $\\frac {15}{8}$",
+    "reference": "(1)见解析(2)见解析(3) $\\frac {3}{5}\\sqrt {10}$ 或 $\\frac {15}{8}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $\\angle PAQ=\\angle CAB$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle PAQ-\\angle PAB=\\angle CAB-\\angle PAB$ ，∴ $\\angle BAQ=\\angle CAP$ ；"
+    },
+    {
+     "step": 3,
+     "text": "又∵ $\\frac {AC}{AP}=\\frac {AB}{AQ}$ ，∴ $\\frac {AC}{AB}=\\frac {AP}{AQ}$ ，∴ $\\mathrm{△}CAP{\\rm{∽}}\\mathrm{△}BAQ$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ACP=\\angle ABQ$ ．"
+    },
+    {
+     "step": 5,
+     "text": "又∵ $\\angle ACB=90{}^\\circ $ ， $CD\\bot AB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle ACP+\\angle PCB=90{}^\\circ =\\angle ABC+\\angle PCB$ ．"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle ACP=\\angle ABC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle ABQ=\\angle ABC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BA$ 平分 $\\angle CBQ$ ．"
+    },
+    {
+     "step": 11,
+     "text": "（2）∵ $AQ{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle QAB=\\angle ABC$ ．"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $\\angle QAB=\\angle EAC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle EAC=\\angle ABC$ ；"
+    },
+    {
+     "step": 15,
+     "text": "又∵ $\\angle ECA=\\angle ACB$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\mathrm{△}ECA{\\rm{∽}}\\mathrm{△}ACB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {CE}{CA}=\\frac {CA}{CB}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $CA{^{2}}=CE\\cdot CB$ ；"
+    },
+    {
+     "step": 19,
+     "text": "∵ $\\angle CAD=\\angle BAC$ ，由（1）知 $\\angle ACD=\\angle ABC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\mathrm{△}ACD\\mathrm{∽}\\mathrm{△}ABC$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\frac {AC}{AB}=\\frac {AD}{AC}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $CA{^{2}}=AD\\cdot AB$ ．"
+    },
+    {
+     "step": 23,
+     "text": "∴ $CE\\cdot CB=AD\\cdot AB$ ．"
+    },
+    {
+     "step": 24,
+     "text": "（3）∵ $AC=3$ ， $BC=4$ ，∴ $AB=5$"
+    },
+    {
+     "step": 25,
+     "text": "当 $BF=BQ$ 时，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $\\angle PAQ=\\angle CAB$ ，且 $\\frac {AC}{AP}=\\frac {AB}{AQ}$ ，则 $\\frac {AC}{AB}=\\frac {AP}{AQ}=\\frac {3}{5}$"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\mathrm{△}ACB{\\rm{∽}}\\mathrm{△}APQ$ ，则 $\\angle AQF=\\angle ABC=\\angle ABQ$ ， $\\angle APQ=\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $\\angle AQF=\\angle ABQ$ ， $\\angle QAF=\\angle BAQ$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\mathrm{△}QAF{\\rm{∽}}\\mathrm{△}BAQ$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\frac {AF}{AQ}=\\frac {AQ}{AB}$ ，∴ $AQ{^{2}}=AF\\cdot AB$ ，"
+    },
+    {
+     "step": 31,
+     "text": "设 $AP=3a$ ， $AQ=5a$ ，∴ $AF=5a{^{2}}$ ， $BF=5-5a{^{2}}=BQ$ ；"
+    },
+    {
+     "step": 32,
+     "text": "∴作 $QH\\bot AB$ 于点H，则 $\\mathrm{△}ACB{\\rm{∽}}\\mathrm{△}QHB$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $BQ:HQ:BH=5:3:4$ ；"
+    },
+    {
+     "step": 34,
+     "text": "∴ $QH=3-3a{^{2}}$ ， $BH=4-4a{^{2}}$ ， $FH=1-a{^{2}}$ ，∴ $FQ=\\sqrt {10}\\left ({1-a{^{2}}}\\right )$ ．"
+    },
+    {
+     "step": 35,
+     "text": "又∵ $\\angle AFP=\\angle QHF$ ， $\\angle APF=\\angle FHQ=90{}^\\circ $ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\mathrm{△}APF{\\rm{∽}}\\mathrm{△}QHF$ ；"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\frac {AP}{AF}=\\frac {HQ}{FQ}=\\frac {3}{\\sqrt {10}}=\\frac {3a}{5a{^{2}}}$ ．∴ $a=\\frac {\\sqrt {10}}{5}$ ，∴ $AP=\\frac {3\\sqrt {10}}{5}$ ．"
+    },
+    {
+     "step": 39,
+     "text": "当 $BF=QF$ 时，"
+    },
+    {
+     "step": 40,
+     "text": "∵ $\\angle PAQ=\\angle CAB$ ，且 $\\frac {AC}{AP}=\\frac {AB}{AQ}$ ，则 $\\frac {AC}{AB}=\\frac {AP}{AQ}=\\frac {3}{5}$"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\mathrm{△}ACB{\\rm{∽}}\\mathrm{△}APQ$ ，则 $\\angle AQF=\\angle ABC=\\angle ABQ$ ， $\\angle APQ=\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 42,
+     "text": "∵ $\\angle AQF=\\angle ABQ$ ， $\\angle QAF=\\angle BAQ$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $\\mathrm{△}QAF{\\rm{∽}}\\mathrm{△}BAQ$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\frac {AF}{AQ}=\\frac {AQ}{AB}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $AQ{^{2}}=AF\\cdot AB$ ，"
+    },
+    {
+     "step": 46,
+     "text": "设 $AP=3a$ ， $AQ=5a$ ， $QP=4a$ ，∴ $AF=5a{^{2}}$ ， $BF=5-5a{^{2}}=QF$ ，∴ $PF=5-5a{^{2}}-4a$ ；"
+    },
+    {
+     "step": 47,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle APF$ 中， ${\\left({5a{^{2}}}\\right)^{2}}=(3a){^{2}}+{\\left({5-5a{^{2}}-4a}\\right)^{2}}$ ；"
+    },
+    {
+     "step": 48,
+     "text": "化简得： $8a{^{3}}-5a{^{2}}-8a+5=0$ ，∴ $(8a-5)\\left ({a{^{2}}-1}\\right )=0$ ，得： $a=\\frac {5}{8}$ （舍）；"
+    },
+    {
+     "step": 49,
+     "text": "∴ $AP=\\frac {15}{8}$"
+    },
+    {
+     "step": 50,
+     "text": "综上， $AP=\\frac {3}{5}\\sqrt {10}$ 或 $\\frac {15}{8}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

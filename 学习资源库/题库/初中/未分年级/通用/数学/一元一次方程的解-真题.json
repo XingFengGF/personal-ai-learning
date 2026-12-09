@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:b165a8f3f957411fb438212f43247c7d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若以$$x$$为未知数的方程$$x-2a+4=0$$的根是负数，则（~ ~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\left( a-1 \\right)\\left( a-2 \\right)\\textless{}0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\left( a-1 \\right)\\left( a-2 \\right)\\textgreater0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\left( a-3 \\right)\\left( a-4 \\right)\\textless{}0$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\left( a-3 \\right)\\left( a-4 \\right)\\textgreater0$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$x-2a+4=0$$，得$$x=2a-4=2(a-2)$$，  因为方程$$x-2a+4=0$$的根是负数，  所以$$a\\textless{}2$$，  所以$$a-3\\textless{}0$$，$$a-4\\textless{}0$$，  所以$$\\left( a-3 \\right)\\left( a-4 \\right)\\textgreater0$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的解",
+    "knowledge_points": [
+     "一元一次方程的解"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

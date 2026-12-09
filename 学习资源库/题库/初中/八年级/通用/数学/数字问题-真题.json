@@ -1,0 +1,164 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:58944113a1b04ee5be19dca9aef82445",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如果一个四位数 $M$ 各个数位上的数字互不相等且均不为0，且千位与十位上的数字之差等于百位与个位上的数字之差，则称 $M$ 为“等差数”，将 $M$ 千位上的数字与十位上的数字对调，百位上的数字与个位上的数字对调，得到一个新的四位数 $M^{′}$ ，记 $D\\left ({M}\\right )=\\frac {M-M^{′}}{11{^{2}}}$ ，若 ${\\overline{x65y}}$ 为等差数，且 $D\\left ({{\\overline{x65y}}}\\right )=-27$ ，则数 ${\\overline{x65y}}$ 为；​​​​​​​‌若 $D\\left ({M}\\right )$ 为正数且能表示为两个连续偶数的平方差，则满足条件的最小“等差数” $M$ 是．",
+   "options": [],
+   "answer": {
+    "value": "2659     5612",
+    "expected": "2659     5612"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ ${\\overline{x65y}}$ 为等差数，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $x-5=6-y$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $x+y=11$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $M^{′}={\\overline{5yx6}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $D\\left ({M}\\right )=\\frac {M-M^{′}}{11{^{2}}}=\\frac {1000x+600+50+y-5000-100y-10x-6}{11{^{2}}}=-27$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $990x-99y-4356=-3267$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $10x-y=11$ ，"
+    },
+    {
+     "step": 8,
+     "text": "联立 $\\begin{cases}x+y=11\\\\10x-y=11\\end{cases}$ ，解得 $\\begin{cases}x=2\\\\y=9\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴数 ${\\overline{x65y}}$ 为 $2659$ ；"
+    },
+    {
+     "step": 10,
+     "text": "设M的千位数字，百位数字，十位数字，个位数字分别为a、b、c、d，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $M=1000a+100b+10c+d，M^{′}=1000c+100d+10a+b$ ， $a-c=b-d$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $D\\left ({M}\\right )=\\frac {M-M^{′}}{11{^{2}}}$"
+    },
+    {
+     "step": 13,
+     "text": "$=\\frac {1000a+100b+10c+d-1000c-100d-10a-b}{11{^{2}}}$"
+    },
+    {
+     "step": 14,
+     "text": "$=\\frac {990a+99b-990c-99d}{11{^{2}}}$"
+    },
+    {
+     "step": 15,
+     "text": "$=\\frac {90a+9b-90c-9d}{11}$"
+    },
+    {
+     "step": 16,
+     "text": "$=\\frac {90\\left ({a-c}\\right )+9\\left ({b-d}\\right )}{11}$"
+    },
+    {
+     "step": 17,
+     "text": "$=\\frac {90\\left ({a-c}\\right )+9\\left ({a-c}\\right )}{11}$"
+    },
+    {
+     "step": 18,
+     "text": "$=9\\left ({a-c}\\right )$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $D\\left ({M}\\right )$ 为正数且能表示为两个连续偶数的平方差，"
+    },
+    {
+     "step": 20,
+     "text": "∴可设 $D\\left ({M}\\right )={\\left({2k+2}\\right)^{2}}-{\\left({2k}\\right)^{2}}$ （k为自然数），"
+    },
+    {
+     "step": 21,
+     "text": "∴ $D\\left ({M}\\right )=4k{^{2}}+8k+4-4k{^{2}}=8k+4=4\\left ({2k+1}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $D\\left ({M}\\right )$ 一定是4的倍数，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $a-c$ 一定要是4的倍数，且 $a-c>0$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $a-c=4$ 或 $a-c=8$ ，"
+    },
+    {
+     "step": 25,
+     "text": "又∵要满足M最小，且a、c不为0，"
+    },
+    {
+     "step": 26,
+     "text": "∴要满足a最小，且要满足b最小，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $a=5，c=1$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $b-d=a-c=4$ ，"
+    },
+    {
+     "step": 29,
+     "text": "又∵a、b、c、d互不相同，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $b=6，d=2$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴满足题意的M的值为5612，"
+    },
+    {
+     "step": 32,
+     "text": "故此题答案为：2659；5612．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "数字问题",
+    "knowledge_points": [
+     "数字问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

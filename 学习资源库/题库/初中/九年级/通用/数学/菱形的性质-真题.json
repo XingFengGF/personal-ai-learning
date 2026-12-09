@@ -1,0 +1,326 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:15e996c67a944937860e7b99cf049062",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，四边形ABCD是菱形， $\\angle BAD=60{}^\\circ $ ，点E，F分别在边BC，AD上，且 $BE=EC$ ， $3AD=4DF$ ， $AB=4$ ，则 $EF=$ （       ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点E作EG//CD交AD于点G，过点F作FH⊥EG交EG的延长线于点H，如图，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形ABCD是菱形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AD=BC=AB=4$ ，AB//CD"
+    },
+    {
+     "step": 5,
+     "text": "∴HE//AB"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle DGE=\\angle A=60{}^\\circ $"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle HGF=\\angle DGE=60{}^\\circ $"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle HFG=30{}^\\circ $"
+    },
+    {
+     "step": 9,
+     "text": "∵ $BE=EC$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BE=\\frac {1}{2}BC=2$"
+    },
+    {
+     "step": 11,
+     "text": "∵AG//BE"
+    },
+    {
+     "step": 12,
+     "text": "∴四边形ABEG是平行四边形"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AG=BE=2$ ，GE=AB=4"
+    },
+    {
+     "step": 14,
+     "text": "∵ $3AD=4DF$"
+    },
+    {
+     "step": 15,
+     "text": "∴ $4DF=12$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $DF=3$"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AF=1$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $FG=1$"
+    },
+    {
+     "step": 19,
+     "text": "∴ $HG=\\frac {1}{2}FG=\\frac {1}{2}$"
+    },
+    {
+     "step": 20,
+     "text": "∴ $FH=\\frac {HG}{{\\tan}\\angle HFG}=\\frac {\\frac {1}{2}}{{\\tan}30^\\circ }{\\rm{=}}\\frac {\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 21,
+     "text": "∴ $HE=HG+GE=\\frac {9}{2}$"
+    },
+    {
+     "step": 22,
+     "text": "由勾股定理得， $EF=\\sqrt {FH{^{2}}+HE{^{2}}}=\\sqrt {(\\frac {\\sqrt {3}}{2}){^{2}}+(\\frac {9}{2}){^{2}}}=\\sqrt {21}$"
+    },
+    {
+     "step": 23,
+     "text": "故选：D"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "菱形的性质",
+    "knowledge_points": [
+     "菱形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7e4df302b9e24e64af93eebda92683e6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：如图，菱形 $ABCD$ 中， $AB=10{\\rm{c}}{\\rm{m}}，BD=12{\\rm{c}}{\\rm{m}}$ ，对角线 $AC$ 与 $BD$ 相交于点 $O$ ，直线 $MN$ 以 $1{\\rm{c}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 从点 $D$ 出发，沿 $DB$ 方向匀速运动，运动过程中始终保持 $MN\\bot BD$ ，垂足是点 $P$ ，过点 $P$ 作 $PQ\\bot BC$ ，交 $BC$ 于点 $Q．\\left ({0<t<6}\\right )$（1）求线段 $PQ$ 的长；​​​​​​​‌（用含 $t$ 的代数式表示）（2）设 $\\mathrm{△}MQP$ 的面积为 $y$ （单位： ${\\rm{c}}{\\rm{m}}{^{2}}$ ），求 $y$ 与 $t$ 的函数关系式；（3）是否存在某时刻 $t$ ，使线段 $MQ$ 恰好经过点 $O$ ？若存在求出此时 $t$ 的值；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $PQ=\\frac {48-4t}{5}$ ；（2） $y=-\\frac {32}{75}t{^{2}}+\\frac {128}{25}t\\left ({0<t<6}\\right )$ ；（3）存在某时刻 $t$ ，使线段 $MQ$ 恰好经过点 $O$ ， $t=\\frac {54}{17}$",
+    "values": [
+     "（1） $PQ=\\frac {48-4t}{5}$ ；（2） $y=-\\frac {32}{75}t{^{2}}+\\frac {128}{25}t\\left ({0<t<6}\\right )$ ；（3）存在某时刻 $t$ ，使线段 $MQ$ 恰好经过点 $O$ ， $t=\\frac {54}{17}$"
+    ],
+    "expected": "（1） $PQ=\\frac {48-4t}{5}$ ；（2） $y=-\\frac {32}{75}t{^{2}}+\\frac {128}{25}t\\left ({0<t<6}\\right )$ ；（3）存在某时刻 $t$ ，使线段 $MQ$ 恰好经过点 $O$ ， $t=\\frac {54}{17}$",
+    "reference": "（1） $PQ=\\frac {48-4t}{5}$ ；（2） $y=-\\frac {32}{75}t{^{2}}+\\frac {128}{25}t\\left ({0<t<6}\\right )$ ；（3）存在某时刻 $t$ ，使线段 $MQ$ 恰好经过点 $O$ ， $t=\\frac {54}{17}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵菱形 $ABCD$ 中， $AB=10{\\rm{c}}{\\rm{m}}，BD=12{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC\\mathrm{⊥}BD$ ， $AO=CO=\\frac {1}{2}AC$ ， $BO=DO=\\frac {1}{2}BD=6{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$AB=BC=CD=DA=10{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $CO=AO=\\sqrt {AB{^{2}}-BO{^{2}}}=\\sqrt {10{^{2}}-6{^{2}}}=8\\left ({{\\rm{c}}{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "根据平移可知： $DP=t$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $BP=12-t$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\sin \\angle CBO=\\frac {PQ}{BP}=\\frac {CO}{BC}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\frac {PQ}{12-t}=\\frac {8}{10}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $PQ=\\frac {48-4t}{5}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）解：过点Q作 $QE\\bot BD$ 于点E，如图所示："
+    },
+    {
+     "step": 12,
+     "text": "∵ $MN\\bot BD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle MPD=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ ${\\tan}\\angle MDP=\\frac {MP}{DP}=\\frac {AO}{DO}=\\frac {8}{6}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $MP=\\frac {4}{3}DP=\\frac {4}{3}t$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ ${\\cos}\\angle CBO=\\frac {BQ}{BP}=\\frac {BO}{BC}=\\frac {6}{10}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $BQ=\\frac {3}{5}BP=\\frac {3\\left ({12-t}\\right )}{5}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $\\angle BEQ=90{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ ${\\cos}\\angle EBQ=\\frac {BE}{BQ}=\\frac {BO}{BC}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $BE=\\frac {3}{5}BQ=\\frac {9\\left ({12-t}\\right )}{25}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $PE=BD-BE-PD$"
+    },
+    {
+     "step": 22,
+     "text": "$=12-t-\\frac {9\\left ({12-t}\\right )}{25}$"
+    },
+    {
+     "step": 23,
+     "text": "$=-\\frac {16}{25}t+\\frac {192}{25}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $y=\\frac {1}{2}MP\\cdot EP$"
+    },
+    {
+     "step": 25,
+     "text": "$=\\frac {1}{2}\\times \\frac {4}{3}t\\times \\left ({-\\frac {16}{25}t+\\frac {192}{25}}\\right )$"
+    },
+    {
+     "step": 26,
+     "text": "$=-\\frac {32}{75}t{^{2}}+\\frac {128}{25}t\\left ({0<t<6}\\right )$ ；"
+    },
+    {
+     "step": 27,
+     "text": "（3）解：存在某时刻 $t$ ，使线段 $MQ$ 恰好经过点 $O$ ；"
+    },
+    {
+     "step": 28,
+     "text": "过点Q作 $QE\\bot BD$ 于点E，如图所示："
+    },
+    {
+     "step": 30,
+     "text": "则 $\\angle BEQ=90{}\\degree $ ，"
+    },
+    {
+     "step": 31,
+     "text": "根据解析（2）可知： $BQ=\\frac {3}{5}BP=\\frac {3\\left ({12-t}\\right )}{5}$ ， $MP=\\frac {4}{3}t$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $\\sin \\angle EBQ=\\frac {EQ}{BQ}=\\frac {OC}{BC}=\\frac {8}{10}=\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $EQ=\\frac {4}{5}BQ=\\frac {12\\left ({12-t}\\right )}{25}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "当 $MQ$ 经过点O时， $OP=OD-DP=6-t$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$S{{}_{\\vartriangle MPQ}}=S{{}_{\\vartriangle MOP}}+S{{}_{\\vartriangle QOP}}$"
+    },
+    {
+     "step": 36,
+     "text": "$=\\frac {1}{2}OP\\cdot MP+\\frac {1}{2}OP\\cdot EQ$"
+    },
+    {
+     "step": 37,
+     "text": "$=\\frac {1}{2}OP\\left ({MP+EQ}\\right )$"
+    },
+    {
+     "step": 38,
+     "text": "$=\\frac {1}{2}\\left ({6-t}\\right )\\left [\\frac {4}{3}t+\\frac {12\\left ({12-t}\\right )}{25}\\right ]$"
+    },
+    {
+     "step": 39,
+     "text": "$=-\\frac {32}{75}t{^{2}}-\\frac {8}{25}t+\\frac {432}{25}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "根据解析（2）可知： $S{{}_{\\vartriangle MPQ}}=-\\frac {32}{75}t{^{2}}+\\frac {128}{25}t\\left ({0<t<6}\\right )$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $-\\frac {32}{75}t{^{2}}+\\frac {128}{25}t=-\\frac {32}{75}t{^{2}}-\\frac {8}{25}t+\\frac {432}{25}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "解得， $t=\\frac {54}{17}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "菱形的性质",
+    "knowledge_points": [
+     "菱形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

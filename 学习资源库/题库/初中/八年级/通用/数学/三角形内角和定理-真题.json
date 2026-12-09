@@ -1,0 +1,439 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6e6b1ada6a9e49319d98b01c8173ae72",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，AD，AE分别是 ${\\rm △\\mathit{ABC}}$ 的高和角平分线，若 ${\\rm ∠\\mathit{B}＝30°，∠\\mathit{C}＝50°}$ ，则 ${\\rm ∠\\mathit{DAE}}$ 的度数为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "10°"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ ${\\rm ∠\\mathit{B}＝30°，∠\\mathit{C}＝50°}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ ${\\rm ∠\\mathit{BAC}＝180°}$ ﹣ ${\\rm ∠\\mathit{B}}$ ﹣ ${\\rm ∠\\mathit{C}＝100°}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "又∵AE是 ${\\rm △\\mathit{ABC}}$ 的角平分线，"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\rm ∠\\mathit{BAE}＝}\\frac {1}{2}{\\rm ∠\\mathit{BAC}＝50°}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵AD是 ${\\rm △\\mathit{ABC}}$ 的高，"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm ∠\\mathit{BAD}＝90°}$ ﹣ ${\\rm ∠\\mathit{B}＝90°}$ ﹣30°＝60°，"
+    },
+    {
+     "step": 7,
+     "text": "则 ${\\rm ∠\\mathit{DAE}＝∠\\mathit{BAD}}$ ﹣ ${\\rm ∠\\mathit{BAE}＝10°}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故此题答案为A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理",
+     "三角形的角平分线",
+     "三角形的高线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c9d05e4f638d46ba90f3343c7cbc40cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $\\angle A+\\angle B+\\angle C+\\angle D+\\angle E+\\angle F$ 的度数为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$360{}\\degree $ /360度",
+    "expected": "$360{}\\degree $ /360度"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，连接 $BE$ ．"
+    },
+    {
+     "step": 2,
+     "text": "$\\because \\angle 1=\\angle C+\\angle D$ ， $\\angle 1=\\angle CBE+\\angle DEB$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle C+\\angle D=\\angle CBE+\\angle DEB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle A+\\angle ABC+\\angle C+\\angle D+\\angle DEF+\\angle F$  $=\\angle A+\\angle ABC+\\angle CBE+\\angle DEB+\\angle DEF+\\angle F$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\angle A+\\angle ABE+\\angle BEF+\\angle F$ ．"
+    },
+    {
+     "step": 6,
+     "text": "$\\because \\angle A+\\angle ABE+\\angle BEF+\\angle F=360{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle A+\\angle ABC+\\angle C+\\angle D+\\angle DEF+\\angle F=360{}\\degree $ ．"
+    },
+    {
+     "step": 8,
+     "text": "答案为： $360{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理",
+     "多边形的内角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:66330759318c4a71a4a7547a6c058b2e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在菱形 $ABCD$ 的外侧，作等边三角形 $CDE$ ，连接 $AE$ ．若 $\\angle B=72{}\\degree $ ，则 $∠AED=$度．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "24",
+    "expected": "24"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $ 四边形 $ABCD$ 是菱形， $\\vartriangle CDE$ 是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $  $\\angle ADC=72{}\\degree ,AD=CD,DE=CD$ ， $\\angle CDE=60{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $  $AD=DE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $  $\\vartriangle ADE$ 是等腰三角形，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $  $\\angle ADE=\\angle ADC+\\angle CDE=132{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $  $\\angle DAE=\\angle AED=\\frac {180{}\\degree -\\angle ADE}{2}=24{}\\degree $"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理",
+     "等边三角形的性质",
+     "菱形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:895427f4553e4c0ba8961bf7b1780922",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "满足下列条件的三角形中，不是直角三角形的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "∠A﹣∠B＝∠C"
+    },
+    {
+     "key": "C",
+     "text": "∠A＝2∠B＝3∠C"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、∵ ${\\rm ∠\\mathit{A}−∠\\mathit{B}＝∠\\mathit{C}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ ${\\rm ∠\\mathit{A}＝∠\\mathit{B}＋∠\\mathit{C}＝90°}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴该三角形是直角三角形；"
+    },
+    {
+     "step": 4,
+     "text": "B、∵ ${\\rm ∠\\mathit{A}＝9°，∠\\mathit{B}＝81°}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ ${\\rm ∠\\mathit{C}＝90°}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴该三角形是直角三角形；"
+    },
+    {
+     "step": 7,
+     "text": "C、∵ ${\\rm ∠\\mathit{A}＝2∠\\mathit{B}＝3∠\\mathit{C}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ ${\\rm ∠\\mathit{A}＝180°×}\\frac {6}{11}{\\rm ＞90°}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴该三角形是钝角三角形；"
+    },
+    {
+     "step": 10,
+     "text": "D、∵ ${\\rm ∠\\mathit{A}}$ ： ${\\rm ∠\\mathit{B}}$ ： ${\\rm ∠\\mathit{C}＝3}$ ：4：7，"
+    },
+    {
+     "step": 11,
+     "text": "∴ ${\\rm ∠\\mathit{C}＝180°×}\\frac {7}{14}{\\rm ＝90°}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴该三角形是直角三角形；"
+    },
+    {
+     "step": 13,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:949e94689439445fb4d03f75bc4151b7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "三角形中，如果有一个内角是另外一个内角的3倍，我们把这个三角形叫做“三倍角三角形”．在一个“三倍角三角形”中有一个内角为60°，则另外两个角分别为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "100°，20°或90°，30°",
+    "expected": "100°，20°或90°，30°"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：在△ABC中，不妨设∠A＝60°．"
+    },
+    {
+     "step": 2,
+     "text": "①若∠A＝3∠C，则∠C＝20°，∠B＝100°．"
+    },
+    {
+     "step": 3,
+     "text": "②若∠C＝3∠A，则∠C＝180°（不合题意）．"
+    },
+    {
+     "step": 4,
+     "text": "③若∠B＝3∠C，则∠B＝90°，∠C＝30°，"
+    },
+    {
+     "step": 5,
+     "text": "综上所述，另外两个角的度数为100°，20°或90°，30°．"
+    },
+    {
+     "step": 6,
+     "text": "故答案为：100°，20°或90°，30°．"
+    },
+    {
+     "step": 7,
+     "text": "【点睛】本题考查了三角形的内角和定理的运用，解题的关键是学会用分类讨论的思想思考问题．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:36b522f541b54829ba361384bb4c9818",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $AB$ 的垂直平分线 $MN$ 交 $AB$ 于点E，交 $AC$ 于点D，且 $AC=15{\\rm{c}}{\\rm{m}}，\\mathrm{△}BCD$ 的周长等于 ${{2}}{{5}}{\\rm{c}}{\\rm{m}}$ ．（1）求 $BC$ 的长；​​​​​​​‌（2）若 $\\angle A=36{}\\degree $ ， $\\angle ABC=\\angle C$ ，求 $∠DBC$ 的度数．",
+   "options": [],
+   "answer": {
+    "value": "（1） $BC=10{\\rm{c}}{\\rm{m}}$（2） $36{}\\degree $",
+    "values": [
+     "（1） $BC=10{\\rm{c}}{\\rm{m}}$（2） $36{}\\degree $"
+    ],
+    "expected": "（1） $BC=10{\\rm{c}}{\\rm{m}}$（2） $36{}\\degree $",
+    "reference": "（1） $BC=10{\\rm{c}}{\\rm{m}}$（2） $36{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $AB$ 的垂直平分线 $MN$ 交 $AB$ 于点E，交 $AC$ 于点D，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AD=BD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\mathrm{△}BCD$ 的周长等于 ${{2}}{{5}}{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BC+BD+CD=25{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $BC+AD+CD=25{\\rm{c}}{\\rm{m}}$ ，即 $BC+AC=25{\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "step": 6,
+     "text": "又∵ $AC=15{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $BC=10{\\rm{c}}{\\rm{m}}$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：∵ $\\angle A=36{}\\degree $ ， $\\angle ABC=\\angle C$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ABC=\\angle C=\\frac {180{}\\degree -\\angle A}{2}=72{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $AB$ 的垂直平分线 $MN$ 交 $AB$ 于点E，交 $AC$ 于点D，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $AD=BD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle DBA=\\angle A=36{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle DBC=\\angle ABC-\\angle DBA=36{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形内角和定理",
+    "knowledge_points": [
+     "三角形内角和定理",
+     "等腰三角形的性质",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

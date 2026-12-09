@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo074",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系中，小明想从点A(0,0)沿网格线走到点B(2,3)（每小格边长为1个单位），但他选择了一条捷径——直接从A走到B。这条捷径的长度为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "√13"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考察勾股定理在坐标系中的灵活应用。\n\n从A(0,0)直接走到B(2,3)，不走网格折线而是走直线。\n这相当于求平面上两点之间的直线距离。\n\n应用距离公式（勾股定理的坐标形式）：\n• 横向差距：Δx = |2−0| = 2（单位）\n• 纵向差距：Δy = |3−0| = 3（单位）\n• 直线距离：d = √(Δx² + Δy²) = √(2² + 3²) = √(4+9) = √13\n\n对比：走折线的距离 = 2+3 = 5单位，而直线距离 = √13 ≈ 3.61 < 5\n直观说明：两点之间线段最短！"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "勾股定理",
+    "knowledge_points": [
+     "勾股定理",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

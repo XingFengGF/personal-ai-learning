@@ -1,0 +1,522 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6dbd43a330d64e6e8488cfb2f3784514",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "列方程解以下问题：“书山有路勤为径，学海无涯苦作舟”，某校在初三励志活动中准备向商家订购一批文创产品，其中包括“状元书历”和“二五手环”．若购买3本“状元书历”和4个“二五手环”需花费39元，购买4本“状元书历”和3个“二五手环”需花费45元．（1）请问每本“状元书历”和每个“二五手环”的售价分别为多少元？（2）由于订购数量颇多，商家决定降价酬宾，其中“状元书历”的售价降低 $3a$ 元，“二五手环”的售价降低a元．经测算，学校花5400元购进“状元书历”的数量比花2050元购进“二五手环”的数量还少100个，求出a的值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）每本“状元书历”的售价为9元，每个“二五手环”的售价为3元（2）a的值为 $0.5$",
+    "values": [
+     "（1）每本“状元书历”的售价为9元，每个“二五手环”的售价为3元（2）a的值为 $0.5$"
+    ],
+    "expected": "（1）每本“状元书历”的售价为9元，每个“二五手环”的售价为3元（2）a的值为 $0.5$",
+    "reference": "（1）每本“状元书历”的售价为9元，每个“二五手环”的售价为3元（2）a的值为 $0.5$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设每本“状元书历”的售价为 $x$ 元，每个“二五手环”的售价为 $y$ 元，"
+    },
+    {
+     "step": 2,
+     "text": "根据题意，得 $\\begin{cases}3x+4y=39\\\\4x+3y=45\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $\\begin{cases}x=9\\\\y=3\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "答：每本“状元书历”的售价为9元，每个“二五手环”的售价为3元；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：降价后，书历单价为 $\\left ({9-3a}\\right )$ 元，手环单价为 $\\left ({3-a}\\right )$ 元，"
+    },
+    {
+     "step": 6,
+     "text": "根据题意，得 $\\frac {5400}{9-3a}=\\frac {2050}{3-a}-100$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得： $a=0.5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "经检验，当 $a=0.5$ 时， $9-3a\\ne 0$ ，即 $a=0.5$ 是分式方程的解，"
+    },
+    {
+     "step": 9,
+     "text": "答： $a$ 的值为 $0.5$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式方程的实际应用",
+    "knowledge_points": [
+     "分式方程的实际应用",
+     "和差倍分问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ee0af9038f9841e382abad073d9e8863",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "实行垃圾资源化利用，是社会文明水平的一个重要体现．某环保公司研发的甲、乙两种智能设备可利用最新技术将干垃圾变身为燃料棒．某垃圾处理厂从环保公司购入以上两种智能设备，若干已知购买甲型智能设备花费360万元，购买乙型智能设备花费480万元，购买的两种设备数量相同，且两种智能设备的单价和为140万元．（1）求甲乙两种智能设备单价；​​​​​​​‌（2）垃圾处理厂利用智能设备生产燃料棒，并将产品出售．已知燃料棒的成本由人力成本和物资成本两部分组成，其中物资成本占总成本的40%，且生产每吨燃料棒所需人力成本比物资成本的 $\\frac {5}{4}$ 倍还多10元，调查发现：若燃料棒售价为每吨200元，平均每天可售出350吨，而当销售价每降低1元，平均每天可多售出5吨，但售价在每吨200元基础上降价幅度不超过7%，①垃圾处理厂想使这种燃料棒的销售利润平均每天达到36080元，求每吨燃料棒售价应为多少元？②每吨燃料棒售价应为多少元时，这种燃料棒平均每天的销售利润最大？最大利润是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）甲设备每台60万元，乙设备每台80万元；（2）①每吨燃料棒售价为188元时，②每吨燃料棒售价为186元时，这种燃料棒平均每天的销售利润最大，平均每天最大利润是36120元．",
+    "values": [
+     "（1）甲设备每台60万元，乙设备每台80万元；（2）①每吨燃料棒售价为188元时，②每吨燃料棒售价为186元时，这种燃料棒平均每天的销售利润最大，平均每天最大利润是36120元．"
+    ],
+    "expected": "（1）甲设备每台60万元，乙设备每台80万元；（2）①每吨燃料棒售价为188元时，②每吨燃料棒售价为186元时，这种燃料棒平均每天的销售利润最大，平均每天最大利润是36120元．",
+    "reference": "（1）甲设备每台60万元，乙设备每台80万元；（2）①每吨燃料棒售价为188元时，②每吨燃料棒售价为186元时，这种燃料棒平均每天的销售利润最大，平均每天最大利润是36120元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解:（1）设甲单价为每台x万元，则乙单价为每台(140−x)万元，由题意得："
+    },
+    {
+     "step": 2,
+     "text": "$\\frac {360}{x}=\\frac {480}{140-x}$"
+    },
+    {
+     "step": 3,
+     "text": "解得：x=60，"
+    },
+    {
+     "step": 4,
+     "text": "经检验，x=60是所列方程的根，"
+    },
+    {
+     "step": 5,
+     "text": "∴x=60， $140-x=80$ ，"
+    },
+    {
+     "step": 6,
+     "text": "答：甲设备单价为每台60万元，乙设备单价为每台80万元；"
+    },
+    {
+     "step": 7,
+     "text": "（2）设每吨燃料棒的成本为a元，则其物资成本为40%a，由题意得："
+    },
+    {
+     "step": 8,
+     "text": "$a-40\\%a=\\frac {5}{4}\\times 40\\%a+10$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得a=100，即每吨燃料棒的成本为100元，"
+    },
+    {
+     "step": 10,
+     "text": "①设每吨燃料棒在200元基础上降价x元，由题意得："
+    },
+    {
+     "step": 11,
+     "text": "(200−x−100)(350 +5x) = 36080，"
+    },
+    {
+     "step": 12,
+     "text": "解得： $x{{}_{1}}=12,x{{}_{2}}=18$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $x\\leqslant 200\\times 7\\%$ ，即 $x\\mathrm{\\leqslant }14$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴x=12， $200-x=188$"
+    },
+    {
+     "step": 15,
+     "text": "答：每吨燃料棒售价应为188元；"
+    },
+    {
+     "step": 16,
+     "text": "②设每吨燃料棒在200元基础上降价x元，平均每天的销售利润为y元，由题意得："
+    },
+    {
+     "step": 17,
+     "text": "$y=(200-x-100)(350+5x)=-5x{^{2}}+150x+35000$ ，"
+    },
+    {
+     "step": 18,
+     "text": "可化为： $y=-5(x-15){^{2}}+36125$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $x\\mathrm{\\leqslant }14$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴当x=14时，y取得最大值为 $y=-5\\times (14-15){^{2}}+36125=36125$ ，"
+    },
+    {
+     "step": 21,
+     "text": "此时每吨燃料棒售价为200−14=186（元）"
+    },
+    {
+     "step": 22,
+     "text": "答：每吨燃料棒售价为186元时，平均每天的最大销售利润是36120元."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式方程的实际应用",
+    "knowledge_points": [
+     "分式方程的实际应用",
+     "营销、利润问题",
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:377f6280e1fe482ab355a036911ed9c5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "受疫情影响，某种蔬菜的价格快速上涨，是原价的1.​​​​​​​‌5倍，同样用48元能买到的蔬菜比原来少了2千克．（1）求这种蔬菜的原价是每千克多少元？（2）政府采取增加采购渠道、财政补贴等多种措施，降低特价，方便老百姓的生活．这种蔬菜的批改价两次下调后，由每千克10元降为每千克6.4元．求平均每次下调的百分率．",
+   "options": [],
+   "answer": {
+    "value": "（1）这种蔬菜的原价是每千克8元；（2）平均每次下调的百分率是20%",
+    "values": [
+     "（1）这种蔬菜的原价是每千克8元；（2）平均每次下调的百分率是20%"
+    ],
+    "expected": "（1）这种蔬菜的原价是每千克8元；（2）平均每次下调的百分率是20%",
+    "reference": "（1）这种蔬菜的原价是每千克8元；（2）平均每次下调的百分率是20%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）设蔬菜的原价为每千克 $x$ 元，"
+    },
+    {
+     "step": 2,
+     "text": "依题意列方程得： $\\frac {48}{x}=\\frac {48}{1.5x}+2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得：x=8，"
+    },
+    {
+     "step": 4,
+     "text": "当x=8时，公分母1.5x≠0，则x=8是原方程的解，且符合题意，"
+    },
+    {
+     "step": 5,
+     "text": "∴x=8，"
+    },
+    {
+     "step": 6,
+     "text": "答：这种蔬菜的原价是每千克8元；"
+    },
+    {
+     "step": 7,
+     "text": "（2）设平均每次下调的百分率为y．"
+    },
+    {
+     "step": 8,
+     "text": "由题意得： $10(1-y){^{2}}=6.4$ ．"
+    },
+    {
+     "step": 9,
+     "text": "解得：y_{1}=0.2，y_{2}=1.8（不符合题意，舍去），"
+    },
+    {
+     "step": 10,
+     "text": "∴y=0.2=20%．"
+    },
+    {
+     "step": 11,
+     "text": "答：平均每次下调的百分率是20%．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式方程的实际应用",
+    "knowledge_points": [
+     "分式方程的实际应用",
+     "增长率问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6ade4470c764498bb05306a9bdae7b3b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在“母亲节”前期，某花店购进康乃馨和玫瑰两种鲜花，销售过程中发现康乃馨比玫瑰销售量大，店主决定将玫瑰每枝降价1元促销，降价后30元可购买玫瑰的数量是原来购买玫瑰数量的1.​​​​​​​‌5倍．（1）求降价后每枝玫瑰的售价是多少元？（2）根据销售情况，店主用不多于900元的资金再次购进两种鲜花共500枝，康乃馨进价为2元/枝，玫瑰进价为1.5元/枝，问至少购进玫瑰多少枝？",
+   "options": [],
+   "answer": {
+    "value": "（1）2元；（2）至少购进玫瑰200枝.",
+    "values": [
+     "（1）2元；（2）至少购进玫瑰200枝."
+    ],
+    "expected": "（1）2元；（2）至少购进玫瑰200枝.",
+    "reference": "（1）2元；（2）至少购进玫瑰200枝."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：（1）设降价后每枝玫瑰的售价是x元，然后根据降价后30元可购买玫瑰的数量是原来购买玫瑰数量的1.5倍，列分式方程求解即可，注意检验结果；"
+    },
+    {
+     "step": 2,
+     "text": "（2）根据店主用不多于900元的资金再次购进两种鲜花共500枝，列不等式求解即可."
+    },
+    {
+     "step": 3,
+     "text": "试题解析：(1)设降价后每枝玫瑰的售价是x元，依题意有"
+    },
+    {
+     "step": 4,
+     "text": "＝×1.5."
+    },
+    {
+     "step": 5,
+     "text": "解得x＝2."
+    },
+    {
+     "step": 6,
+     "text": "经检验，x＝2是原方程的解，且符合题意．"
+    },
+    {
+     "step": 7,
+     "text": "答：降价后每枝玫瑰的售价是2元．"
+    },
+    {
+     "step": 8,
+     "text": "(2)设购进玫瑰y枝，依题意有"
+    },
+    {
+     "step": 9,
+     "text": "2(500－y)＋1.5y⩽900."
+    },
+    {
+     "step": 10,
+     "text": "解得y⩾200."
+    },
+    {
+     "step": 11,
+     "text": "答：至少购进玫瑰200枝．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式方程的实际应用",
+    "knowledge_points": [
+     "分式方程的实际应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5d1525fd10d44fcda765bf8808badb19",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "新冠疫情期间，口罩成为了人们出行必备的防护工具．某药店三月份共销售A、B两种型号的口罩4500只，其中A种型号口罩获利润1000元，B种型号口罩获利润1500元．已知每只B型口罩的销售利润是A型口罩的1.​​​​​​​‌2倍．（1）求每只A型口罩和B型口罩的销售利润各是多少元；（2）该药店四月份计划一次性购进两种型号的口罩共6000只，其中B型口罩的进货量不超过A型口罩的2倍，设购进A型口罩m只，才能使销售总利润最大，求m的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）每只A型口罩和B型口罩的销售利润分别为0.5元，0.6元；（2）2000",
+    "values": [
+     "（1）每只A型口罩和B型口罩的销售利润分别为0.5元，0.6元；（2）2000"
+    ],
+    "expected": "（1）每只A型口罩和B型口罩的销售利润分别为0.5元，0.6元；（2）2000",
+    "reference": "（1）每只A型口罩和B型口罩的销售利润分别为0.5元，0.6元；（2）2000"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设每只A型口罩的销售利润为x元，则每只B型口罩的销售利润为1.2x元．"
+    },
+    {
+     "step": 2,
+     "text": "根据题意得： $\\frac {1000}{x}+\\frac {1500}{1.2x}=4500$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得：x=0.5．"
+    },
+    {
+     "step": 4,
+     "text": "经检验：x=0.5是原分式方程的根．"
+    },
+    {
+     "step": 5,
+     "text": "∴每只B型口罩的销售利润为：0.5×1.2=0.6(元)"
+    },
+    {
+     "step": 6,
+     "text": "答：每只A型口罩和B型口罩的销售利润分别为0.5元，0.6元．"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：设销售利润为W，进货A型口罩m只，则B型口罩为（6000-m）只．"
+    },
+    {
+     "step": 8,
+     "text": "根据题意得， $W=0.5m+0.6\\left ({6000-m}\\right )=-0.1m+3600$"
+    },
+    {
+     "step": 9,
+     "text": "∵6000-m⩽2m，"
+    },
+    {
+     "step": 10,
+     "text": "解得：m⩾2000，"
+    },
+    {
+     "step": 11,
+     "text": "∵-0.1<0，"
+    },
+    {
+     "step": 12,
+     "text": "∴W随m的增大而减小，m为正整数，"
+    },
+    {
+     "step": 13,
+     "text": "∴当m=2000时，W取最大值．"
+    },
+    {
+     "step": 14,
+     "text": "故m的值为2000．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式方程的实际应用",
+    "knowledge_points": [
+     "分式方程的实际应用",
+     "解分式方程",
+     "最大利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a1dbfeb953ce4fe9926ff6345dd08246",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某学校整修校门口 $3000{\\rm{m}}$ 的道路，但是在实际施工时，调整了施工进度，设原计划每天整修道路 $x{\\rm{m}}$ ，根据等量关系列出方程  $\\frac {3000}{x}-\\frac {3000}{x+10}=20$ ，则符合这个方程的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "实际每天比原计划多修 $10{\\rm{m}}$ ，结果延期 $20$ 天完成"
+    },
+    {
+     "key": "B",
+     "text": "实际每天比原计划多修 $10{\\rm{m}}$ ，结果提前 $20$ 天完成"
+    },
+    {
+     "key": "C",
+     "text": "实际每天比累计划少修 $10{\\rm{m}}$ ，结果延期 $20$ 天完成"
+    },
+    {
+     "key": "D",
+     "text": "实际每天比原计划少修 $10{\\rm{m}}$ ，结果提前 $20$ 天完成"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设原计划每天整修道路 $x{\\rm{m}}$ ，则 $(x+10)$ 表示：实际施工时，每天比原计划多修 $10{\\rm{m}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because $ 方程 $\\frac {3000}{x}-\\frac {3000}{x+10}=20$ ，其中 $\\frac {3000}{x}$ 表示原计划施工所需时间， $\\frac {3000}{x+10}$ 表示实际施工所需时间，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 原方程所选用的等量关系为实际施工比原计划提前20天完成．"
+    },
+    {
+     "step": 4,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式方程的实际应用",
+    "knowledge_points": [
+     "分式方程的实际应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

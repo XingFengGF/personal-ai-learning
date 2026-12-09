@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:09d46e5115004507b339587ddc230082",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "求证：对角线互相垂直且平分的四边形是菱形．如图，已知①，垂足为 $O$ ， $OA=OC$ ， $OB=OD$ ，连接 $AB$ ， $BC$ ， $CD$ ， $DA$ ．求证：②．嘉琪同学画出了图形，并写出了已知和求证的一部分，请你帮助嘉琪补全已知和求证，并写出证明过程．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "① $AC⊥BD$ ；②四边形 $ABCD$ 是菱形，见详解",
+    "values": [
+     "① $AC⊥BD$ ；②四边形 $ABCD$ 是菱形，见详解"
+    ],
+    "expected": "① $AC⊥BD$ ；②四边形 $ABCD$ 是菱形，见详解",
+    "reference": "① $AC⊥BD$ ；②四边形 $ABCD$ 是菱形，见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：已知① $AC⊥BD$ ，垂足为 $O$ ， $OA=OC$ ， $OB=OD$ ，连接 $AB$ ， $BC$ ， $CD$ ， $DA$ ．"
+    },
+    {
+     "step": 2,
+     "text": "求证：②四边形 $ABCD$ 是菱形．"
+    },
+    {
+     "step": 3,
+     "text": "证明： $\\because OA=OC$ ， $OB=OD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 四边形 $ABCD$ 为平行四边形，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because AC\\bot BD$"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $ 四边形 $ABCD$ 为菱形"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "菱形的判定",
+    "knowledge_points": [
+     "菱形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

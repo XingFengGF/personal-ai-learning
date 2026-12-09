@@ -1,0 +1,185 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:986092a2e8024e2782c60ea1502d41df",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "将皮球从离地某一高度O点处水平抛出，球落地后又弹起。​​​​​​​‌它的部分运动轨迹如图所示．下列说法正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "皮球经过同一高度A、B两点时，动能相等"
+    },
+    {
+     "key": "B",
+     "text": "皮球第一次反弹后到达最高点P时，动能为零"
+    },
+    {
+     "key": "C",
+     "text": "皮球在D点时的机械能大于在C点时的机械能"
+    },
+    {
+     "key": "D",
+     "text": "若将皮球表面涂黑，则在地面M点的黑色圆斑大于N点的黑色圆斑"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由图可知，每次小球反弹后到的最高点都比上一次的最高点要低，说明小球受到空气阻力，机械能逐渐变小，在A点的机械能大于在B点的机械能；机械能是物体动能与势能的总和，在A、B两点高度相同则重力势能相同，所以在A点的动能大于在B点的动能；故A错误。"
+    },
+    {
+     "step": 2,
+     "text": "B．从轨迹来看，小球既有水平方向的速度又有竖直方向的速度。小球在最高点时，竖直方向速度为零，但是仍然能往右运动，说明小球还具有水平方向速度，动能不为零；故B错误。"
+    },
+    {
+     "step": 3,
+     "text": "C．每次小球反弹后到的最高点都比上一次的最高点要低，说明小球受到空气阻力，机械能逐渐变小。在C点在在D点之前，故在D点的机械能小于在C点的机械能；故C错误。"
+    },
+    {
+     "step": 4,
+     "text": "D．弹性势能大小与弹性形变程度有关，黑色圆斑的大小能反应小球弹性形变程度，圆斑越大，形变越大。在M点与在N点小球的动能与重力势能都为零，又因为小球在M点机械能大于N点机械能，故小球在M点的弹性势能大于在N点的弹性势能，故在M点的圆斑要大于在N点的圆斑；故D正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动能的影响因素",
+    "knowledge_points": [
+     "动能的影响因素",
+     "重力势能的影响因素",
+     "弹性势能"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:863fda943dec44fdad0c8dcc184d99cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，质量和形状完全相同的金属线框A和塑料线框B，从同一高度同时自由落下，途中经过某一磁场区域（“×”表示磁场方向垂直纸面向里）。​​​​​​​‌不计空气阻力，下落所花时间分别为t_{A}和t_{B}， 则_{ }t_{A}t_{B}，两线框落地的动能大小分别为E_{A}和E_{B}，则E_{A }E_{B}（均选填“>”“<”“=”）。",
+   "options": [],
+   "answer": {
+    "value": ">；<；",
+    "expected": ">；<；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "金属线框A和塑料线框B质量相等、从同一高度自由下落，那么，在最高点时，两者的重力势能相等。金属线框A经过磁场区域时，做切割磁感线的运动，会产生电流，那么在此过程A的重力势能转为动能和电能；塑料线框B经过磁场区域时，不受任何影响，重力势能全部转化为动能。那么落地时，A的动能小于B的动能，即"
+    },
+    {
+     "step": 2,
+     "text": "E_{A}<E_{B}"
+    },
+    {
+     "step": 3,
+     "text": "那么落地时，A的速度小于B的速度。即整个下落过程，A的速度小于B的速度，而两者通过的距离相同，据 $t=\\frac {s}{v}$ 知，A下落所用的时间比B的多，即"
+    },
+    {
+     "step": 4,
+     "text": "t_{A}>t_{B}"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动能的影响因素",
+    "knowledge_points": [
+     "动能的影响因素",
+     "速度公式及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d24c2df68a1c4f62812dfd746d4e4dfa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图甲所示，我国古代科技著作《天工开物》中记载了用踏碓给稻谷去壳的过程，用脚连续踩横木的一端，另一端的碓头就会连续起落。​​​​​​​‌其简化原理图如图乙所示，F为捣谷人竖直向下踩横木的力。下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "踏碓在应用中属于省力杠杆"
+    },
+    {
+     "key": "B",
+     "text": "碓头被抬至最高处时动能最大"
+    },
+    {
+     "key": "C",
+     "text": "捣谷过程中，F的作用点离O越远越费力"
+    },
+    {
+     "key": "D",
+     "text": "碓头质量越大，脚在同一位置踩动横木所需的力F越大"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．脚踏碓在应用中，如图乙，动力臂小于阻力臂，属于费力杠杆，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．碓头被抬至最高处时重力势能最大，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．捣谷过程中，F的作用点离O越远，动力臂越大，越省力，故C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．根据杠杆的平衡条件知，碓头质量越大，脚在同一位置踩动横木所需的力F越大，故D正确。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动能的影响因素",
+    "knowledge_points": [
+     "动能的影响因素",
+     "杠杆平衡条件的应用",
+     "杠杆的分类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

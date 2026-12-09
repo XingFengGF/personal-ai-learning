@@ -1,0 +1,518 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a585e2ee04d14cd2b1a089a63242b23e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "我们规定：有一组邻边相等，且这组邻边的夹角为 $60{}\\degree $ 的凸四边形叫做“半等边四边形”．(1)如图1，在四边形 $ABCD$ 中， $\\angle A+\\angle C=180{}\\degree $ ， $\\angle B=120{}\\degree $ ， $AD=CD$ ，求证：四边形 $ABCD$ 是“半等边四边形”；​​​​​​​‌(2)如图 ${\\rm 2，}\\vartriangle ABC$ 中 $\\angle A=45{}\\degree $ ， $\\angle ABC=120{}\\degree $ ， $AB=2$①求 $BC$ 、 $AC$ 的长；②设 $D$ 是 $\\vartriangle ABC$ 所在平面内一点，当四边形 $ABCD$ 是“半等边四边形”时，请直接写出四边形 $ABCD$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)① $BC=2\\sqrt {3}+2$ ， $AC=3\\sqrt {3}+3$ ；；② $10\\sqrt {3}+\\frac {33}{2}$ 或 $6\\sqrt {2}+3\\sqrt {6}+3+\\sqrt {3}$ 或 $2\\sqrt {3}+3$",
+    "values": [
+     "(1)见解析(2)① $BC=2\\sqrt {3}+2$ ， $AC=3\\sqrt {3}+3$ ；；② $10\\sqrt {3}+\\frac {33}{2}$ 或 $6\\sqrt {2}+3\\sqrt {6}+3+\\sqrt {3}$ 或 $2\\sqrt {3}+3$"
+    ],
+    "expected": "(1)见解析(2)① $BC=2\\sqrt {3}+2$ ， $AC=3\\sqrt {3}+3$ ；；② $10\\sqrt {3}+\\frac {33}{2}$ 或 $6\\sqrt {2}+3\\sqrt {6}+3+\\sqrt {3}$ 或 $2\\sqrt {3}+3$",
+    "reference": "(1)见解析(2)① $BC=2\\sqrt {3}+2$ ， $AC=3\\sqrt {3}+3$ ；；② $10\\sqrt {3}+\\frac {33}{2}$ 或 $6\\sqrt {2}+3\\sqrt {6}+3+\\sqrt {3}$ 或 $2\\sqrt {3}+3$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）（1）证明：在四边形 $ABCD$ 中， $\\angle A+\\angle B+\\angle C+\\angle D=360{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because \\angle A+\\angle C=180{}\\degree $ ， $\\angle B=120{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle D=360{}\\degree -(\\angle A+\\angle C+\\angle B)=360{}\\degree -(180+120{}\\degree )=60{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because AD=CD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 四边形 $ABCD$ 是“半等边四边形”；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：①如图1，过点 $C$ 作 $CH\\bot AB$ ，交 $AB$ 延长线于 $H$ ，则 $\\angle H=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because \\angle A=45{}\\degree $ ， $\\angle ABC=120{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore △AHC$ 是等腰直角三角形， $\\angle CBH=60\\mathrm{°}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AH=CH$ ， $\\angle BCH=30{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore CB=2BH$ ，"
+    },
+    {
+     "step": 11,
+     "text": "设 $BH=x$ ，则 $CB=2x$ ， $CH=AH=\\sqrt {3}x$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because AB=2$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore 2+x=\\sqrt {3}x$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore x=\\sqrt {3}+1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore BC=2x=2\\sqrt {3}+2$ ， $AC=\\sqrt {3}CH=\\sqrt {3}\\times \\sqrt {3}x=3(\\sqrt {3}+1)=3\\sqrt {3}+3$ ；"
+    },
+    {
+     "step": 16,
+     "text": "②分三种情况："
+    },
+    {
+     "step": 17,
+     "text": "$i)$ 如图 ${\\rm 2，}AD=CD$ ， $\\angle ADC=60{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\vartriangle ACD$ 是等边三角形，"
+    },
+    {
+     "step": 19,
+     "text": "过点 $D$ 作 $DM⊥AC$ 于 $M$ ，过点 $C$ 作 $CH\\bot AB$ 于 $H$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore AM=CM=\\frac {1}{2}AC=\\frac {3\\sqrt {3}+3}{2}$ ， $\\angle ADM=30{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore DM=\\sqrt {3}AM=\\frac {9+3\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 四边形 $ABCD$ 的面积 $=S{{}_{\\mathrm{△}ADC}}+S{{}_{\\mathrm{△}ABC}}$"
+    },
+    {
+     "step": 23,
+     "text": "$=\\frac {1}{2}\\times (3\\sqrt {3}+3)\\times \\frac {9+3\\sqrt {3}}{2}+\\frac {1}{2}\\times 2\\times (3+\\sqrt {3})$"
+    },
+    {
+     "step": 24,
+     "text": "$=10\\sqrt {3}+\\frac {33}{2}$ ；"
+    },
+    {
+     "step": 25,
+     "text": "$ii)$ 如图 ${\\rm 3，}BC=CD$ ， $\\angle BCD=60{}\\degree $ ，"
+    },
+    {
+     "step": 26,
+     "text": "过点 $D$ 作 $DM⊥AC$ 于 $M$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because \\angle ACB=180{}\\degree -45{}\\degree -120{}\\degree =15{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore \\angle ACD=45{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore \\mathrm{△}CDM$ 是等腰直角三角形，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore DM=\\frac {CD}{\\sqrt {2}}=\\frac {2\\sqrt {3}+2}{\\sqrt {2}}=\\sqrt {6}+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore $ 四边形 $ABCD$ 的面积 $=S{{}_{\\mathrm{△}ADC}}+S{{}_{\\mathrm{△}ABC}}$"
+    },
+    {
+     "step": 33,
+     "text": "$=\\frac {1}{2}\\times (3\\sqrt {3}+3)\\times (\\sqrt {6}+\\sqrt {2})+\\frac {1}{2}\\times 2\\times (3+\\sqrt {3})$"
+    },
+    {
+     "step": 34,
+     "text": "$=6\\sqrt {2}+3\\sqrt {6}+3+\\sqrt {3}$ ；"
+    },
+    {
+     "step": 35,
+     "text": "$iii)$ 如图 ${\\rm 4，}AB=AD=2$ ， $\\angle BAD=60{}\\degree $ ，"
+    },
+    {
+     "step": 36,
+     "text": "连接 $BD$ ，过点 $\\mathrm{A}$ 作 $AK\\bot BD$ 于 $K$ ，过点 $C$ 作 $CG\\bot BD$ 于 $G$ ，则 $\\mathrm{△}ABD$ 是等边三角形，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore BD=2$ ， $\\angle ABD=60{}\\degree $ ， $AK=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\because \\angle ABC=120{}\\degree $ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore \\angle CBD=60{}\\degree $ ，"
+    },
+    {
+     "step": 41,
+     "text": "${\\rm{R}}{\\rm{t}}\\vartriangle BCG$ 中， $\\angle BCG=30{}\\degree $ ， $BC=2\\sqrt {3}+2$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore BG=\\frac {1}{2}BC=\\sqrt {3}+1$ ， $CG=\\sqrt {3}BG=3+\\sqrt {3}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore $ 四边形 $ABCD$ 的面积 $=S{{}_{△ADB}}+S{{}_{△DBC}}$"
+    },
+    {
+     "step": 44,
+     "text": "$=\\frac {1}{2}\\times 2\\times \\sqrt {3}+\\frac {1}{2}\\times 2\\times (3+\\sqrt {3})$"
+    },
+    {
+     "step": 45,
+     "text": "$=2\\sqrt {3}+3$ ；"
+    },
+    {
+     "step": 46,
+     "text": "综上所述，四边形 $ABCD$ 的面积是 $10\\sqrt {3}+\\frac {33}{2}$ 或 $6\\sqrt {2}+3\\sqrt {6}+3+\\sqrt {3}$ 或 $2\\sqrt {3}+3$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "多边形的内角",
+    "knowledge_points": [
+     "多边形的内角",
+     "等边三角形的判定与性质",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8dfdc36843d04ac9ad4f5488a24e23ec",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图是一个五边形，图形中 $x$ 的值为${}\\degree $ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$121$",
+    "expected": "$121$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：依题意， $x+70+x+x-30+x+16=\\left ({5-2}\\right )\\times 180$"
+    },
+    {
+     "step": 2,
+     "text": "解得： $x=121$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "多边形的内角",
+    "knowledge_points": [
+     "多边形的内角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2360bac41a9d4e72bb9c3c955c629c3f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，如图，∠A+∠B+∠C+∠D+∠E+∠F+∠G=．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$540{}^\\circ $",
+    "expected": "$540{}^\\circ $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，连接BC、AD．"
+    },
+    {
+     "step": 3,
+     "text": "在四边形BCEG中，得∠E+∠G+∠ECB+∠GBC=360°，"
+    },
+    {
+     "step": 4,
+     "text": "又因为∠1+∠2=∠3+∠4，∠5+∠6+∠F=180°，"
+    },
+    {
+     "step": 5,
+     "text": "∠4+∠5+∠3+∠6=∠CAF+∠BDF，即∠1+∠2+∠5+∠6=∠CAF+∠BDF，"
+    },
+    {
+     "step": 6,
+     "text": "所以∠CAF+∠B+∠C+∠BDF+∠E+∠F+∠G=540°，"
+    },
+    {
+     "step": 7,
+     "text": "即∠A+∠B+∠C+∠D+∠E+∠F+∠G=540°．"
+    },
+    {
+     "step": 8,
+     "text": "故答案为：540°．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "多边形的内角",
+    "knowledge_points": [
+     "多边形的内角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:532fe5f373b046a8ad675748e3f60fde",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知在四边形 $ABCD$ 中， $\\angle A=x$ ， $\\angle C=y$ （ $0{}^\\circ <x<180{}^\\circ $ ， $0{}^\\circ <y<180{}^\\circ $ ）．(1) $\\angle ABC+\\angle ADC=$（用含 $x$ 、 $y$ 的代数式表示）．(2)如图①，若 $x=y=90{}^\\circ $ ， $DE$ 平分 $∠ADC$ ， $BF$ 平分与 $∠ABC$ 相邻的外角，请写出 $DE$ 与 $BF$ 的位置关系，并说明理由．(3)如图②， $\\angle DFB$ 为与 $∠ABC$ 、 $∠ADC$ 相邻的外角平分线所在直线构成的锐角．①当 $x<y$ 时，若 $x+y=140{}^\\circ $ ， $\\angle DFB=30{}^\\circ $ 试求 $x$ 、 $y$ ；​​​​​​​‌②小明在作图时，发现 $\\angle DFB$ 不一定存在，请指出 $x$ 、 $y$ 满足什么条件时， $\\angle DFB$ 不存在．",
+   "options": [],
+   "answer": {
+    "value": "(1) $360{}^\\circ -x-y$ ；(2) $DE\\bot BF$ ，理由见解析；(3)① $x=40{}^\\circ $ ， $y=100{}^\\circ $ ；②当 $0{}^\\circ <x<180{}^\\circ $ 且 $x=y$ 时， $\\angle DFB$ 不存在．",
+    "values": [
+     "(1) $360{}^\\circ -x-y$ ；(2) $DE\\bot BF$ ，理由见解析；(3)① $x=40{}^\\circ $ ， $y=100{}^\\circ $ ；②当 $0{}^\\circ <x<180{}^\\circ $ 且 $x=y$ 时， $\\angle DFB$ 不存在．"
+    ],
+    "expected": "(1) $360{}^\\circ -x-y$ ；(2) $DE\\bot BF$ ，理由见解析；(3)① $x=40{}^\\circ $ ， $y=100{}^\\circ $ ；②当 $0{}^\\circ <x<180{}^\\circ $ 且 $x=y$ 时， $\\angle DFB$ 不存在．",
+    "reference": "(1) $360{}^\\circ -x-y$ ；(2) $DE\\bot BF$ ，理由见解析；(3)① $x=40{}^\\circ $ ， $y=100{}^\\circ $ ；②当 $0{}^\\circ <x<180{}^\\circ $ 且 $x=y$ 时， $\\angle DFB$ 不存在．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵在四边形 $ABCD$ 中，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ABC+\\angle ADC{\\rm{+}}\\angle A+\\angle C=360{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle A=x$ ， $\\angle C=y$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ABC+\\angle ADC=360{}^\\circ -x-y$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解： $DE\\bot BF$ ，理由：如答图①，延长 $DE$ 交 $BF$ 于点 $G$ ，"
+    },
+    {
+     "step": 7,
+     "text": "由（1）知： $∠ABC+∠ADC=360{}^\\circ -\\left ({∠A+∠C}\\right )=360{}^\\circ -x-y$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴当 $x=y=90{}^\\circ $ 时， $\\angle ABC+\\angle ADC=180{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $\\angle ABC+\\angle CBM=180{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle CBM=\\angle ADC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $DE$ 平分 $∠ADC$ ， $BF$ 平分 $\\angle CBM$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle EDC=\\angle CBF$ ，"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $\\angle C=90{}^\\circ $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore ∠EDC+∠DEC=180{}^\\circ -∠C=90{}^\\circ $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $\\angle BEG=\\angle DEC$ ， $\\angle EDC=\\angle CBF$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $∠CBF+∠BEG=90{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": ".∴ $∠EGB=180{}^\\circ -90{}^\\circ =90{}^\\circ $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $DE\\bot BF$ ；"
+    },
+    {
+     "step": 19,
+     "text": "（3）解：①如答图②，连接 $FC$ 并延长至点 $H$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $x+y=140{}^\\circ $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $∠ABC+∠ADC=360{}^\\circ -\\left ({∠A+∠C}\\right )==360{}^\\circ -x-y=220{}^\\circ $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $DF$ 平分 $\\angle NDC$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $∠FDC=\\frac {1}{2}∠NDC=\\frac {1}{2}\\left ({180{}^\\circ -∠ADC}\\right )=90{}^\\circ -\\frac {1}{2}∠ADC$"
+    },
+    {
+     "step": 25,
+     "text": "同理可证， $∠FBC=90{}^\\circ -\\frac {1}{2}∠ABC$ ."
+    },
+    {
+     "step": 26,
+     "text": "∵ $\\angle DCH=\\angle CDF+\\angle DFC$ ， $\\angle HCB=\\angle CBF+\\angle HFB$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle DCB=\\angle DCH+\\angle HCB=\\angle CDF+\\angle CBF+∠DFB=210{}^\\circ -\\frac {1}{2}\\left ({∠ADC+∠ABC}\\right )=100{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore y=100{}^\\circ $ ， $x=40{}^\\circ $ ；"
+    },
+    {
+     "step": 29,
+     "text": "②如答图③，过点 $C$ 作 $KQ\\mathrm{/\\mskip-4mu/}DE$ ，"
+    },
+    {
+     "step": 31,
+     "text": "由①得： $∠EDC=90{}^\\circ -\\frac {1}{2}∠ADC$ ， $∠CBF=90{}^\\circ -\\frac {1}{2}∠ABC$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $KQ\\mathrm{/\\mskip-4mu/}DE$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $∠EDC=∠DCK=90{}^\\circ -\\frac {1}{2}∠ADC$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $∠BCK=∠DCB-∠DCK=y-\\left ({90{}^\\circ -\\frac {1}{2}∠ADC}\\right )$ ."
+    },
+    {
+     "step": 35,
+     "text": "又∵ $∠ABC+∠ADC=360{}^\\circ -\\left ({∠A+∠C}\\right )=360{}^\\circ -x-y$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴当 $x=y$ 时， $∠ABC+∠ADC=360{}^\\circ -2y$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $∠ABC=360{}^\\circ -2y-∠ADC$ ."
+    },
+    {
+     "step": 38,
+     "text": "∴，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore ∠KCB=∠CBF$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore KQ\\mathrm{/\\mskip-4mu/}BF$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore DE\\parallel BF$ ，"
+    },
+    {
+     "step": 42,
+     "text": "此时， $DE$ 与 $BF$ 没有交点，"
+    },
+    {
+     "step": 43,
+     "text": "∴当 $0{}^\\circ <x<180{}^\\circ $ 且 $x=y$ 时， $\\angle DFB$ 不存在；"
+    },
+    {
+     "step": 44,
+     "text": "【点睛】本题考查根据角平分线求解，四边形内角和定理，平行线性质与判定，解题的关键是作出辅助线及注意整体代换的思想．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "多边形的内角",
+    "knowledge_points": [
+     "多边形的内角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

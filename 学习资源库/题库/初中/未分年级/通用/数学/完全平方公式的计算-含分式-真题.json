@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:cbc065c0f3534caa9d2236faf758a6a9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$${{x}^{2}}-13x+1=0$$，则$${{x}^{4}}+{{x}^{-4}}$$的个位数字是（  ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$"
+    },
+    {
+     "key": "C",
+     "text": "$$5$$"
+    },
+    {
+     "key": "D",
+     "text": "$$7$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$${{x}^{2}}-13x+1$$可得到$$x+\\dfrac{1}{x}=13$$，所以$${{x}^{2}}+\\dfrac{1}{{{x}^{2}}}={{(x+\\dfrac{1}{x})}^{2}}-2={{13}^{2}}-2=167$$．  同样的$${{x}^{4}}+\\dfrac{1}{{{x}^{4}}}={{({{x}^{2}}+\\dfrac{1}{{{x}^{2}}})}^{2}}-2$$，可以根据个位数字可以直接判断结果的个位数字为$$7$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "完全平方公式的计算-含分式",
+    "knowledge_points": [
+     "完全平方公式的计算-含分式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

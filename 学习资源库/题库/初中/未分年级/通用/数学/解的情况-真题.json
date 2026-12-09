@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac49074e724b45014e87c836655131",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设关于$$x$$的方程$$a\\left( x-a \\right)+b\\left( x+b \\right)=0$$有无穷多个解，则（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a+b=0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a-b=0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$ab=0$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{a}{b}=0$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "整理原方程得$$\\left( a+b \\right)x={{a}^{2}}-{{b}^{2}}$$．  要使该方程有无穷多解，只当$$a+b=0$$且$${{a}^{2}}-{{b}^{2}}=0$$，  当$$a+b=0$$时$$a=-b$$，$${{a}^{2}}-{{b}^{2}}=0$$．  所以当$$a+b=0$$时，原方程有无穷多个解，选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "解的情况",
+    "knowledge_points": [
+     "解的情况"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

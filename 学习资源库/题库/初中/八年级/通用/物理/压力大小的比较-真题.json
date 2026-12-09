@@ -1,0 +1,431 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b4d76abd5222459d93849ffc9d4b8eac",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，在两个完全相同的容器中，盛有质量相等的水和酒精（密度ρ_{酒精}<ρ_{水}），下列说法正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲盛的是酒精，乙盛的是水"
+    },
+    {
+     "key": "B",
+     "text": "在距各自液面相同深度的A、B两点压强相等"
+    },
+    {
+     "key": "C",
+     "text": "甲容器比乙容器底部受到的压力小"
+    },
+    {
+     "key": "D",
+     "text": "甲、乙两容器底部受到的压强相等"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．根据 $ρ{\\rm{=}}\\frac {m}{V}$ 得，物体的体积"
+    },
+    {
+     "step": 2,
+     "text": "$V{\\rm{=}}\\frac {m}{ρ}$"
+    },
+    {
+     "step": 3,
+     "text": "当质量相等时，物体的密度越大，体积越小；水的密度大于酒精的密度，液体的体积小为水，故A错误；"
+    },
+    {
+     "step": 4,
+     "text": "B．根据液体压强公式 $p=ρ{{}_{液}}gh$ 得，密度越大，深度越深压强越大，故B错误；"
+    },
+    {
+     "step": 5,
+     "text": "C．甲容器和乙容器底部受到的压力大小都等于液体的重力大小，水和酒精的质量相同的，所受重力相同，所以甲容器和乙容器底部受到的压力大小相等，故C错误；"
+    },
+    {
+     "step": 6,
+     "text": "D．甲、乙两容器底部受到的压力相同，相同的容器受力面积相同，根据 $p=\\frac {F}{S}$ 得，压强相等，故D正确。"
+    },
+    {
+     "step": 7,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力大小的比较",
+    "knowledge_points": [
+     "压力大小的比较",
+     "密度公式的应用",
+     "压强大小的比较",
+     "液体压强计算公式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4bcec9949bb94f12b42410dd27c2997a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "有一未装满水的瓶子如图，先正立在桌面上，然后再倒立在桌面上，则水对容器底的压强，水对容器底的压力。​​​​​​​‌（以上两空均选填“变大”“变小”或“不变”）",
+   "options": [],
+   "answer": {
+    "value": "变大；变小",
+    "expected": "变大；变小"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "不论正立、还是倒立，瓶子中装的都是水，液体密度相同，由图可知，倒放时的水的深度变大，根据 $p=ρ{{}_{水}}gh$ 可知，倒放时对杯底的压强变大。"
+    },
+    {
+     "step": 2,
+     "text": "正放时，瓶中的水柱是上下粗细一样的，水对容器底的压力等于水的重力，倒放时，瓶中的水柱上面粗、下面细，一部分水压的是瓶壁，所以瓶底受到的压力小于瓶中水的重力，所以，水对瓶底的压力变小。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力大小的比较",
+    "knowledge_points": [
+     "压力大小的比较",
+     "液体压强计算公式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6d5ed70187804eaeaf2d026ab5d01d1a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图（a）所示，同种材料制成的甲、乙两个正立方体，放在水平桌面上，甲、乙两物体对桌面的压强分别为30帕和10帕，则对桌面压力较大的为（选填“甲”或“乙”），如果把甲放在乙的上面，如图（b）所示，则乙对桌面的压强大小为帕。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "甲；280；",
+    "expected": "甲；280；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因甲、乙两物体对桌面的压强分别为30Pa和10Pa，且由图知甲的受力面积大于乙的受力面积，所以由F=pS可知，对桌面压力较大的为甲。"
+    },
+    {
+     "step": 2,
+     "text": "将质量分布均匀的正方体放在水平桌面上对桌面产生压强"
+    },
+    {
+     "step": 3,
+     "text": "$p=\\frac {F}{S}=\\frac {G}{S}=\\frac {mg}{S}=\\frac {ρVg}{S}=\\frac {ρghS}{S}=ρgh$"
+    },
+    {
+     "step": 4,
+     "text": "设甲正方体的边长为a，乙正方体的边长为b，把同种材料制成的甲、乙两个正立方体，放在水平桌面上，甲、乙对桌面的压强分别为p_{1}和p_{2}，则甲乙的压强可表示为"
+    },
+    {
+     "step": 5,
+     "text": "p_{1}=ρga，p_{2}=ρgb"
+    },
+    {
+     "step": 6,
+     "text": "甲乙的边长可表示为"
+    },
+    {
+     "step": 7,
+     "text": "$a=\\frac {p{{}_{1}}}{ρg}$ ， $b=\\frac {p{{}_{2}}}{ρg}$"
+    },
+    {
+     "step": 8,
+     "text": "现在把甲放在乙的上面，则甲、乙对桌面的压力为"
+    },
+    {
+     "step": 9,
+     "text": "$F{{}_{总}}=ρga{^{3}}+ρgb{^{3}}=(a{^{3}}+b{^{3}})ρg=\\left [(\\frac {p{{}_{1}}}{ρg}){^{3}}+(\\frac {p{{}_{2}}}{ρg}){^{3}}\\right ]ρg=\\frac {p{{}_{1}^{3}}}{ρ{^{2}}g{^{2}}}+\\frac {p{{}_{2}^{3}}}{ρ{^{2}}g{^{2}}}=\\frac {p{{}_{1}^{3}}+p{{}_{2}^{3}}}{ρ{^{2}}g{^{2}}}$"
+    },
+    {
+     "step": 10,
+     "text": "乙与桌面的接触面积为"
+    },
+    {
+     "step": 11,
+     "text": "$S{{}_{乙}}=b{^{2}}=(\\frac {p{{}_{2}}}{ρg}){^{2}}=\\frac {p{{}_{2}^{2}}}{ρ{^{2}}g{^{2}}}$"
+    },
+    {
+     "step": 12,
+     "text": "乙对桌面的压强为"
+    },
+    {
+     "step": 13,
+     "text": "$p{{}_{乙}}{\\rm{=}}\\frac {\\frac {p{{}_{1}}{^{3}}+p{{}_{2}}{^{3}}}{ρ{^{2}}g{^{2}}}}{\\frac {p{{}_{2}}{^{2}}}{ρ{^{2}}g{^{2}}}}=\\frac {p{{}_{1}}{^{3}}+p{{}_{2}}{^{3}}}{p{{}_{2}}{^{2}}}=\\frac {(30{\\rm{P}}{\\rm{a}}){^{3}}{\\rm{+}}(10{\\rm{P}}{\\rm{a}}){^{3}}}{(10{\\rm{P}}{\\rm{a}}){^{2}}}{\\rm{=}}$ 280Pa"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力大小的比较",
+    "knowledge_points": [
+     "压力大小的比较",
+     "压强的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6062c75792ee4480be18ccad47ac1225",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，水平桌面上放置一个电子秤，电子秤上有一盛水的溢水杯，杯内水面跟溢水口相平。​​​​​​​‌现用弹簧测力计悬挂一个圆柱体铝块，将铝块缓缓地浸入水中，直到铝块完全浸没在水中为止，整个过程铝块未接触杯底和侧壁。则从铝块下表面开始接触水面到上表面刚没入水中的过程中（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "测力计的示数变小，电子秤的示数变大"
+    },
+    {
+     "key": "B",
+     "text": "测力计的示数变小，电子秤的示数不变"
+    },
+    {
+     "key": "C",
+     "text": "测力计的示数变大，电子秤的示数变小"
+    },
+    {
+     "key": "D",
+     "text": "测力计的示数变大，电子秤的示数不变"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据阿基米德原理可知，浸入液体中的物体受到的浮力的大小等于其排开的液体受到的重力，将铝块缓缓地浸入水中，直到铝块完全浸没在水中为止，整个过程铝块未接触杯底和侧壁，排开水的体积先变大后不变，由阿基米德原理可知从铝块下表面开始接触水面到上表面刚没入水中的过程中受到的浮力变大，根据"
+    },
+    {
+     "step": 2,
+     "text": "F=G-F_{浮}"
+    },
+    {
+     "step": 3,
+     "text": "可得测力计的示数变小；由于溢水杯中装满水，铝块浸没在水中静止时，根据阿基米德原理可知铝块受到的浮力等于排开的水重，铝块对水的压力大小与浮力相等，根据力的作用是相互的，铝块给杯底一个压力，大小等于浮力所以溢水杯对电子秤的压力不变，即电子秤示数不变。"
+    },
+    {
+     "step": 4,
+     "text": "故选B。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力大小的比较",
+    "knowledge_points": [
+     "压力大小的比较",
+     "浮力大小的计算",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3c46ef94135e4084b559f6f8a3ba4ce3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，正方体物块A、B密度均匀，其边长之比为1∶2，分别按甲、乙所示放在水平地面上，则两种放法对水平地面的压力之比是，压强之比是。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "1∶1；1∶4；",
+    "expected": "1∶1；1∶4；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将A、B看作一个整体，在甲、乙两种情况下，它们的总重相同，则对地面的压力相同，所以两种放法对水平地面的压力之比是1∶1。"
+    },
+    {
+     "step": 2,
+     "text": "两种放法对水平地面的压强之比"
+    },
+    {
+     "step": 3,
+     "text": "$\\frac {p{{}_{甲}}}{p{{}_{乙}}}=\\frac {\\frac {F{{}_{甲}}}{S{{}_{甲}}}}{\\frac {F{{}_{乙}}}{S{{}_{乙}}}}=\\frac {\\frac {G{{}_{总}}}{S{{}_{甲}}}}{\\frac {G{{}_{总}}}{S{{}_{乙}}}}=\\frac {S{{}_{乙}}}{S{{}_{甲}}}=\\frac {l{{}_{{\\rm{A}}}^{2}}}{l{{}_{{\\rm{B}}}^{2}}}=\\frac {1{^{2}}}{2{^{2}}}=\\frac {1}{4}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力大小的比较",
+    "knowledge_points": [
+     "压力大小的比较",
+     "压强大小的比较"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7b82d5c789364f5f925a100abac72fda",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，放在同一水平桌面上的甲、乙两个相同的容器盛有不同的液体，现将两个完全相同的物块分别放入两容器中，当两物块静止时所处的位置如图，此时两容器中液面恰好相平。​​​​​​​‌下列说法正确的是（      ）①甲容器中液体对容器底部的压强较大②甲、乙两容器底部受到液体的压力相等③甲、乙两容器中物块排开液体的重力相等④乙容器中液体对容器底部的压力较大",
+   "options": [
+    {
+     "key": "A",
+     "text": "①③"
+    },
+    {
+     "key": "B",
+     "text": "②④"
+    },
+    {
+     "key": "C",
+     "text": "③④"
+    },
+    {
+     "key": "D",
+     "text": "①②"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①②④由图可知，物块在甲容器悬浮，则"
+    },
+    {
+     "step": 2,
+     "text": "ρ_{甲}＝ρ_{物}"
+    },
+    {
+     "step": 3,
+     "text": "物块在乙容器的漂浮，则"
+    },
+    {
+     "step": 4,
+     "text": "ρ_{乙}＞ρ_{物}"
+    },
+    {
+     "step": 5,
+     "text": "故两种液体的密度关系为"
+    },
+    {
+     "step": 6,
+     "text": "ρ_{甲}＜ρ_{乙}"
+    },
+    {
+     "step": 7,
+     "text": "两容器液面等高，根据p＝ρgh可知，两种液体对容器底压强关系为"
+    },
+    {
+     "step": 8,
+     "text": "p_{甲}＜p_{乙}"
+    },
+    {
+     "step": 9,
+     "text": "容器的底面积相同，根据F＝pS可知，乙容器中液体对容器底部的压力较大，故①②错误，④正确；"
+    },
+    {
+     "step": 10,
+     "text": "③两个相同的物块，在甲容器的物块悬浮，在乙容器的物块漂浮，则两个相同的物块受到的浮力关系为"
+    },
+    {
+     "step": 11,
+     "text": "F_{甲}＝F_{乙}＝G"
+    },
+    {
+     "step": 12,
+     "text": "根据阿基米德原理可知"
+    },
+    {
+     "step": 13,
+     "text": "G_{甲排}＝G_{乙排}"
+    },
+    {
+     "step": 14,
+     "text": "故③正确；"
+    },
+    {
+     "step": 15,
+     "text": "故选：C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力大小的比较",
+    "knowledge_points": [
+     "压力大小的比较",
+     "液体压强的大小及其计算",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,708 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:09eaf4308fbc4b8ba318dd622c5d952c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "读短文,回答问题：贫民窟中的黑科技   单靠重力工作的电灯当我们在受电灯带来的各种便利时,身处在发展中国家贫困地区的人们却在依靠极度危险的煤油灯进行照明．针对发展中国家普遍用不上电的情况,2012年12月,英国伦敦设计师马丁瑞德福和吉姆里弗斯发明了一款实用的“重力灯”( Gravity Light),顾名思义,它靠重力发电,在灯身上挂着的一重物,重物下落时,它会拉动灯中心的一根绳子,从而启动一台发电机,发电机把下落重物产生的能量为灯供电．这和手摇式发电装置的原理一样,只不过重力灯的运动方向更垂直,这种重力灯和苹果手机一起被为21世纪最伟大的发明现在，重力灯迎来了第三代“重力LED灯GL02”,其亮度相当于一个12瓦的日光灯(如图甲),使用寿命可以达到200年．“重力LED灯GL02”挂于大约2米高,通过拉几下珠绳把重物吊起,松开后,重物因重力的关系会慢慢下降(每秒大约2mm,如图乙),重力灯的内部结构如图丙所示,以一系列的齿轮带动一个直流发电机,发电时间约为20分钟．“重力LED灯GL02”采用了全新的保护机制,可以确保超重的物体安全地着陆地面,当沙包落到地面时,只要将沙包再提离至原来位置,又可以继续发电,这样就能拥有绿色、不用电池,无污染、使用“零”成本、源源不断的光线,而且“重力LED灯GL02”机身上有DC插座,还可以为收音机等设备进行供电,其他类似的装置——比如电池充电器也能用同样的方式工作·重力LFD灯的照明时间取决于安装的高度,正常情况下,实于1.​​​​​​​‌8米的高度,可以维持约20分钟的照明,当然你实装高度的越高,维持时间越长．（1）重力灯的主要构件是直流发电机,它的工作原理是（2）重力灯工作过中主要的能量转化形式是：将能转化成能再转化成光能．（3）如果某一次使用重力灯,将质量为20kg的重物吊起到1.8m的高度释放,重物以2mm/s速度匀速竖直下降,整个过程中可使10只并联的标有3V 10mALED灯正常发光．则整个过程中重物的重力做功J(g=10N/kg);重力灯的能量转化效率为（4）重力灯是绿色、无污染的清洁照明工具，使用“零”成本．但它也有不足之处，请说出使用重力灯的一点不足：",
+   "options": [],
+   "answer": {
+    "value": "电磁感应；机械；电；360；75%；功率小、供电时间短；不能持续供电",
+    "values": [
+     "电磁感应；机械；电；360；75%；功率小、供电时间短；不能持续供电"
+    ],
+    "expected": "电磁感应；机械；电；360；75%；功率小、供电时间短；不能持续供电",
+    "reference": "电磁感应；机械；电；360；75%；功率小、供电时间短；不能持续供电"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）发电机的工作原理是电磁感应现象，即闭合电路中的一部分导体切割磁感线时，电路会产生感应电流；"
+    },
+    {
+     "step": 2,
+     "text": "（2）重力灯工作过程中主要的能量转化形式是：将机械能转化为电能，电能转化为光能；"
+    },
+    {
+     "step": 3,
+     "text": "（3）重力所做的功： $W=Gh=mgh=20{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}\\times 1.8{\\rm{m}}=360{\\rm{J}}$ ；利用 $v=\\frac {s}{t}$ 知，下落时间： $t=\\frac {s}{v}=\\frac {1800{\\rm{m}}{\\rm{m}}}{2{\\rm{m}}{\\rm{m}}/{\\rm{s}}}=900{\\rm{s}}$ ；10只3V、10mALED灯消耗的电能： $W{{}_{电}}=10\\times UIt=10\\times 3{\\rm{V}}\\times 0.01{\\rm{A}}\\times 900{\\rm{s}}=270{\\rm{J}}$ ；重力灯的能量转化效率： $η=\\frac {W{{}_{电}}}{W}=\\frac {270{\\rm{J}}}{360{\\rm{J}}}\\times 100\\%=75\\%$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（4）使用时把悬挂在绳子末端的重物提至灯的顶端，因此悬挂的高度有一定的局限性．同时，功率小；供电时间短；不能持续供电．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算",
+     "能量的转化",
+     "能量利用效率",
+     "发电机的构造和原理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:18c9ea90dd494f7b92d3260ad7d7a299",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "某小轿车连同司机的质量为1400kg，轮胎与地面的总接触面积为 $2.8\\times 10{^{-2}}{\\rm{m}}{^{2}}$ ，该轿车只有司机一人，在水平地面上以1500N的恒定牵引力匀速行驶80km，消耗汽油8kg。​​​​​​​‌汽油的热值为 $4.6\\times 10{^{7}}{\\rm{J}}/{\\rm{k}}{\\rm{g}}{\\rm ，\\mathit{g}}$ 取 $10{\\rm{N}}/{\\rm{k}}{\\rm{g}}$ 。求：（1）汽车静止在水平地在上时，对水平地面的压强；（2）司机匀速行驶80km，牵引力所做的功；（3）汽车发动机的效率。",
+   "options": [],
+   "answer": {
+    "value": "（1）5×10^{5}Pa（2）1.2×10^{8}J（3）32.6%",
+    "values": [
+     "（1）5×10^{5}Pa（2）1.2×10^{8}J（3）32.6%"
+    ],
+    "expected": "（1）5×10^{5}Pa（2）1.2×10^{8}J（3）32.6%",
+    "reference": "（1）5×10^{5}Pa（2）1.2×10^{8}J（3）32.6%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "汽车静止在水平地在上时，对水平地面的压力F＝G_{总}＝（m_{车}＋m_{人}）g＝1400kg×10N/kg＝1.4×10^{4}N汽车对水平地面的压强 $p=\\frac {F}{S}=\\frac {1.4\\times 10{^{4}}{\\rm{N}}}{2.8\\times 10{^{-2}}{\\rm{m}}{^{2}}}=5\\times 10{^{5}}{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "step": 2,
+     "text": "牵引力做的功W＝F_{牵}s＝1500N×80×10^{3}m＝1.2×10^{8}J"
+    },
+    {
+     "step": 3,
+     "text": "8kg汽油完全燃烧释放的热量 $Q{{}_{放}}=m{{}_{油}}q=8{\\rm{k}}{\\rm{g}}\\times 4.6\\times 10{^{7}}{\\rm{J}}/{\\rm{k}}{\\rm{g}}=3.68\\times 10{^{8}}{\\rm{J}}$ 汽车发动机的效率 $η=\\frac {W}{Q{{}_{放}}}\\times 100{\\rm{\\%}}=\\frac {{{1}}{{.}}{{2}}{\\rm{×}}{{1}}{{0}}{^{{{8}}}}{\\rm{J}}}{3.68\\times 10{^{8}}{\\rm{J}}}\\times 100{\\rm{\\%}}=32.6\\%$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算",
+     "压强的计算",
+     "有关热机效率的计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:998551c3837f49ef9b1c043d555a9a93",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "在2025年4月举办的中国自由式小轮车联赛第一站比赛中，运动员黄江在比赛过程中展现出了高超的技巧。​​​​​​​‌已知黄江和他的小轮车总质量为 $60{\\rm{k}}{\\rm{g}}$ ，在某一水平骑行阶段，小轮车每个轮胎与地面的接触面积为 $50{\\rm{c}}{\\rm{m}}{^{2}}$ ，黄江在 $10{\\rm{s}}$ 内沿直线骑行通过了 $100{\\rm{m}}$ 的距离；在后续的一个跳跃动作中，他和小轮车克服重力做功450J。求：（1）黄江在水平骑行阶段的平均速度是多少 ${\\rm{k}}{\\rm{m}}/{\\rm{h}}$ ？（2）黄江在水平骑行阶段小轮车对地面的压强是多少Pa？（3）黄江跳跃时上升的高度是多少 ${\\rm{m}}$ ？",
+   "options": [],
+   "answer": {
+    "value": "（1） $36{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}$（2） ${{6}}\\times {{1}}{{0}}{^{{{4}}}}{\\rm{P}}{\\rm{a}}$（3） $0.75{\\rm{m}}$",
+    "values": [
+     "（1） $36{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}$（2） ${{6}}\\times {{1}}{{0}}{^{{{4}}}}{\\rm{P}}{\\rm{a}}$（3） $0.75{\\rm{m}}$"
+    ],
+    "expected": "（1） $36{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}$（2） ${{6}}\\times {{1}}{{0}}{^{{{4}}}}{\\rm{P}}{\\rm{a}}$（3） $0.75{\\rm{m}}$",
+    "reference": "（1） $36{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}$（2） ${{6}}\\times {{1}}{{0}}{^{{{4}}}}{\\rm{P}}{\\rm{a}}$（3） $0.75{\\rm{m}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）平均速度等于总路程与总时间之比，黄江在水平骑行阶段的平均速度是 $v=\\frac {s}{t}=\\frac {{{1}}{{0}}{{0}}{\\rm{m}}}{{{1}}{{0}}{\\rm{s}}}{\\rm{=}}{{1}}{{0}}{\\rm{m}}{\\rm{/}}{\\rm{s}}{\\rm{=}}{{1}}{{0}}\\times {{3}}{{.}}{{6}}{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}{\\rm{=}}{{3}}{{6}}{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}$"
+    },
+    {
+     "step": 2,
+     "text": "（2）小轮车在骑行时双轮着地，因此受力面积为 $S=2\\times 50{\\rm{c}}{\\rm{m}}{^{{{2}}}}{\\rm{=}}{{2}}\\times {{5}}{{0}}\\times {{1}}{{0}}{^{{{-}}{{4}}}}{\\rm{m}}{^{{{2}}}}{\\rm{=}}{{1}}{{0}}{^{{{-}}{{2}}}}{\\rm{m}}{^{{{2}}}}$"
+    },
+    {
+     "step": 3,
+     "text": "小轮车对地面的压力大小等于人和小轮车的总重力 $F=G=mg=60{\\rm{k}}{\\rm{g}}\\times {{1}}{{0}}{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}{\\rm{=}}{{6}}{{0}}{{0}}{\\rm{N}}$"
+    },
+    {
+     "step": 4,
+     "text": "对地面的压强为 $p=\\frac {F}{S}=\\frac {G}{S}=\\frac {{{6}}{{0}}{{0}}{\\rm{N}}}{{{1}}{{0}}{^{{{-}}{{2}}}}{\\rm{m}}{^{{{2}}}}}{\\rm{=}}{{6}}\\times {{1}}{{0}}{^{{{4}}}}{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "step": 5,
+     "text": "（3）上升时，克服重力所做的功是克服人和小轮车总重所做的功，故人和小轮车上升的高度为 $h=\\frac {W}{G}=\\frac {{{4}}{{5}}{{0}}{\\rm{J}}}{{{6}}{{0}}{{0}}{\\rm{N}}}{\\rm{=}}{{0}}{{.}}{{7}}{{5}}{\\rm{m}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算",
+     "平均速度及其计算",
+     "压强的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ea95c1f247da4c8fa24af8d0f81a33e6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，一个边长为0.1m的正方体质量为9kg，放在水平地面上，已知动滑轮的重力为6N，不计摩擦和绳重，用如图所示的滑轮组将正方体竖直向上匀速提升20cm。​​​​​​​‌ $g$ 取10N/kg。求：（1）该正方体平放在水平地面上时，对地面的压强为多大?（2）求拉力F所做的功？（3）该轮组机械效率是多少?",
+   "options": [],
+   "answer": {
+    "value": "（1）9000Pa　（2） $19.2{\\rm{J}}$ 　（3）93.75%",
+    "values": [
+     "（1）9000Pa　（2） $19.2{\\rm{J}}$ 　（3）93.75%"
+    ],
+    "expected": "（1）9000Pa　（2） $19.2{\\rm{J}}$ 　（3）93.75%",
+    "reference": "（1）9000Pa　（2） $19.2{\\rm{J}}$ 　（3）93.75%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）该正方体平放在水平地面上时，对地面的压强为 $p=\\frac {F}{S}=\\frac {G}{S}=\\frac {mg}{S}=\\frac {9{\\rm{k}}{\\rm{g}}\\times 10Ν/{\\rm{k}}{\\rm{g}}}{0.1{\\rm{m}}\\times 0.1{\\rm{m}}}=9\\times 10{^{3}}{\\rm{P}}{\\rm{a}}$ 。"
+    },
+    {
+     "step": 2,
+     "text": "（2）拉力F大小为 $F=\\frac {1}{n}(G{{}_{物}}+G{{}_{动}})=\\frac {1}{2}（9{\\rm{k}}{\\rm{g}}\\times 10Ν/{\\rm{k}}{\\rm{g}}+6Ν）=48Ν$ ，绳子自由端移动的距离为 $s=nh=2\\times 20{\\rm{c}}{\\rm{m}}{\\rm{=}}{{4}}{{0}}{\\rm{c}}{\\rm{m}}{\\rm{=}}{{0}}{{.}}{{4}}{\\rm{m}}$ ，拉力F所做的功为 $W=Fs=48Ν\\times 0.4{\\rm{m}}=19.2{\\rm{J}}$ 。"
+    },
+    {
+     "step": 3,
+     "text": "（3）该轮组机械效率是 $η=\\frac {G{{}_{物}}}{G{{}_{物}}+G{{}_{动}}}=\\frac {9{\\rm{k}}{\\rm{g}}\\times 10Ν/{\\rm{k}}{\\rm{g}}}{9{\\rm{k}}{\\rm{g}}\\times 10Ν/{\\rm{k}}{\\rm{g}}+6Ν}=93.75\\%$ 。"
+    },
+    {
+     "step": 4,
+     "text": "答：（1）该正方体平放在水平地面上时，对地面的压强为9000Pa；"
+    },
+    {
+     "step": 5,
+     "text": "（2）求拉力F所做的功 $19.2{\\rm{J}}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（3）该轮组机械效率是93.75%。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算",
+     "压强的计算",
+     "滑轮（组）的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:37673a0ec074495b9134bcd005e863d9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "一辆物流运输车如图所示，该运输车空载时质量为2×10^{3}kg，最大载重3t。​​​​​​​‌某次运输过程中，该运输车满载，以40km/h的速度水平匀速直线行驶了30min。此时该车受到的平均阻力为1.8×10^{3}N，车轮与地面的总接触面积为0.25m^{2}。（g取10N/kg）（1）此时该车对地面的压强为多少？（2）牵引力在这段路程中做功为多少？（3）此过程该车共消耗柴油2kg，则该车效率为多少？（q_{汽油}＝4.6×10^{7}J/kg）",
+   "options": [],
+   "answer": {
+    "value": "（1）2×10^{5}Pa；（2）3.6×10^{7}J；（3）39.1%（1）运输车满载时对地面的压力等于满载时的总重力，由 $p=\\frac {F}{S}$ 即可求出压强。（2）运输车匀速行驶，因此牵引力等于车受到的平均阻力，由s＝vt求出运输车行驶的距离，再由W＝Fs计算牵引力做功。（3）牵引力做的功为有用功，由Q＝mq计算出柴油燃烧释放出的总能量，即可求出热机效率。",
+    "values": [
+     "（1）2×10^{5}Pa；（2）3.6×10^{7}J；（3）39.1%（1）运输车满载时对地面的压力等于满载时的总重力，由 $p=\\frac {F}{S}$ 即可求出压强。（2）运输车匀速行驶，因此牵引力等于车受到的平均阻力，由s＝vt求出运输车行驶的距离，再由W＝Fs计算牵引力做功。（3）牵引力做的功为有用功，由Q＝mq计算出柴油燃烧释放出的总能量，即可求出热机效率。"
+    ],
+    "expected": "（1）2×10^{5}Pa；（2）3.6×10^{7}J；（3）39.1%（1）运输车满载时对地面的压力等于满载时的总重力，由 $p=\\frac {F}{S}$ 即可求出压强。（2）运输车匀速行驶，因此牵引力等于车受到的平均阻力，由s＝vt求出运输车行驶的距离，再由W＝Fs计算牵引力做功。（3）牵引力做的功为有用功，由Q＝mq计算出柴油燃烧释放出的总能量，即可求出热机效率。",
+    "reference": "（1）2×10^{5}Pa；（2）3.6×10^{7}J；（3）39.1%（1）运输车满载时对地面的压力等于满载时的总重力，由 $p=\\frac {F}{S}$ 即可求出压强。（2）运输车匀速行驶，因此牵引力等于车受到的平均阻力，由s＝vt求出运输车行驶的距离，再由W＝Fs计算牵引力做功。（3）牵引力做的功为有用功，由Q＝mq计算出柴油燃烧释放出的总能量，即可求出热机效率。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）汽车对地面的压力"
+    },
+    {
+     "step": 2,
+     "text": "$F=G{{}_{满载}}=m{{}_{满载}}g=\\left ({3\\times 10{^{3}}{\\rm{k}}{\\rm{g}}+2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}}\\right )\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}=5\\times 10{^{4}}{\\rm{N}}$"
+    },
+    {
+     "step": 3,
+     "text": "所以车对地面的压强"
+    },
+    {
+     "step": 4,
+     "text": "$p=\\frac {F}{S}=\\frac {5\\times 10{^{4}}{\\rm{N}}}{0.25{\\rm{m}}{^{2}}}=2\\times 10{^{5}}{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "step": 5,
+     "text": "（2）汽车运动时间"
+    },
+    {
+     "step": 6,
+     "text": "$t=30{\\rm{m}}{\\rm{i}}{\\rm{n}}=0.5{\\rm{h}}$"
+    },
+    {
+     "step": 7,
+     "text": "因此车行驶的距离"
+    },
+    {
+     "step": 8,
+     "text": "$s=vt=40{\\rm{k}}{\\rm{m}}/{\\rm{h}}\\times 0.5{\\rm{h}}=20{\\rm{k}}{\\rm{m}}=2\\times 10{^{4}}{\\rm{m}}$"
+    },
+    {
+     "step": 9,
+     "text": "运输车匀速行驶，则车的牵引力"
+    },
+    {
+     "step": 10,
+     "text": "$F{{}_{牵}}=f=1.8\\times 10{^{3}}{\\rm{N}}$"
+    },
+    {
+     "step": 11,
+     "text": "因此，牵引力做的功"
+    },
+    {
+     "step": 12,
+     "text": "$W=F{{}_{牵}}s=1.8\\times 10{^{3}}{\\rm{N}}\\times 2\\times 10{^{4}}{\\rm{m}}=3.6\\times 10{^{7}}{\\rm{J}}$"
+    },
+    {
+     "step": 13,
+     "text": "（3）柴油放出的总热量"
+    },
+    {
+     "step": 14,
+     "text": "$Q=mq=2{\\rm{k}}{\\rm{g}}\\times 4.6\\times 10{^{7}}{\\rm{J}}/{\\rm{k}}{\\rm{g}}=9.2\\times 10{^{7}}{\\rm{J}}$"
+    },
+    {
+     "step": 15,
+     "text": "因此，柴油发动机的效率"
+    },
+    {
+     "step": 16,
+     "text": "$η=\\frac {W}{Q}\\times 100\\%=\\frac {3.6\\times 10{^{7}}{\\rm{J}}}{9.2\\times 10{^{7}}{\\rm{J}}}\\times 100\\%\\approx 39.1\\%$"
+    },
+    {
+     "step": 17,
+     "text": "答：（1）运输车满载静止在水平地面上对地面的压强为2×10^{5}Pa。"
+    },
+    {
+     "step": 18,
+     "text": "（2）运输车牵引力在这段路程中做功为3.6×10^{7}J。"
+    },
+    {
+     "step": 19,
+     "text": "（3）运输车柴油发动机的效率为39.1%。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算",
+     "压强的计算",
+     "有关热机效率的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9dfbb500799844888afc243c274dacf3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图甲所示，水平放置的方形容器里有一个重为8N，棱长为10cm的立方体物块M，M与容器底部不密合，容器中水的深度h随时间t的变化关系如图乙所示。​​​​​​​‌(1)当t=140s时，容器底部受到水的压强为多少？(2)在0~140s的过程中，浮力对物体M做功多少？(3)在140s时，在物体M上放置一个体积为25cm^{3}的物体A后，物体M下表面所受的液体压强为1000Pa。请求出物体A的密度大小。",
+   "options": [],
+   "answer": {
+    "value": "(1)1200Pa；(2)0.32J；(3) $8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$",
+    "values": [
+     "(1)1200Pa；(2)0.32J；(3) $8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    ],
+    "expected": "(1)1200Pa；(2)0.32J；(3) $8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$",
+    "reference": "(1)1200Pa；(2)0.32J；(3) $8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)由图像可知，当t=140s时，水的深度为"
+    },
+    {
+     "step": 2,
+     "text": "$h=12{\\rm{c}}{\\rm{m}}=0.12{\\rm{m}}$"
+    },
+    {
+     "step": 3,
+     "text": "容器底部受到水的压强"
+    },
+    {
+     "step": 4,
+     "text": "$p=ρgh=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times 0.12{\\rm{m}}=1200{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "step": 5,
+     "text": "(2)当t=40s时，正好是物块M处于刚刚开始漂浮的状态，则"
+    },
+    {
+     "step": 6,
+     "text": "$F{{}_{浮}}=G{{}_{{\\rm{M}}}}=8N$"
+    },
+    {
+     "step": 7,
+     "text": "由阿基米德原理可知，此时排开液体的体积"
+    },
+    {
+     "step": 8,
+     "text": "$V{{}_{排}}=\\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=\\frac {8{\\rm{N}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=8\\times 10{^{-4}}{\\rm{m}}{^{3}}=800{\\rm{c}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 9,
+     "text": "所以深度"
+    },
+    {
+     "step": 10,
+     "text": "$a=\\frac {V{{}_{排}}}{S{{}_{{\\rm{M}}}}}=\\frac {800{\\rm{c}}{\\rm{m}}{^{3}}}{{\\left({10{\\rm{c}}{\\rm{m}}}\\right)^{2}}}=8{\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "step": 11,
+     "text": "在0~40s阶段，由于物体M没有升高，则上升的高度为0，所以"
+    },
+    {
+     "step": 12,
+     "text": "$W=0{\\rm{J}}$"
+    },
+    {
+     "step": 13,
+     "text": "在40~140s阶段，物块M上升的高度"
+    },
+    {
+     "step": 14,
+     "text": "$h＇=12{\\rm{c}}{\\rm{m}}-8{\\rm{c}}{\\rm{m}}=4{\\rm{c}}{\\rm{m}}={\\rm{0}}{\\rm{.}}{\\rm{0}}{\\rm{4}}{\\rm{m}}$"
+    },
+    {
+     "step": 15,
+     "text": "则浮力对物体做的功"
+    },
+    {
+     "step": 16,
+     "text": "$W=F{{}_{浮}}h＇=8{\\rm{N}}\\times 0.04{\\rm{m}}=0.32{\\rm{J}}$"
+    },
+    {
+     "step": 17,
+     "text": "(3)物块M的体积为"
+    },
+    {
+     "step": 18,
+     "text": "$V={\\left({0.1{\\rm{m}}}\\right)^{3}}=0.001{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 19,
+     "text": "物块M的质量"
+    },
+    {
+     "step": 20,
+     "text": "$m=\\frac {G}{g}=\\frac {8{\\rm{N}}}{10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=0.8{\\rm{k}}{\\rm{g}}$"
+    },
+    {
+     "step": 21,
+     "text": "物块M的密度"
+    },
+    {
+     "step": 22,
+     "text": "$ρ{{}_{{\\rm{M}}}}=\\frac {m}{V}=\\frac {0.8{\\rm{k}}{\\rm{g}}}{0.001{\\rm{m}}{^{3}}}=0.8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 23,
+     "text": "物块的密度小于水的密度，根据浮沉条件可知，物块M在水中将漂浮；在物体M上放置一个体积为25cm^{3}的物体A后，物体M下表面所受的液体压强为1000Pa，则此时物体M浸入水中的深度"
+    },
+    {
+     "step": 24,
+     "text": "$h{{}_{1}}=\\frac {p{{}_{1}}}{ρ{{}_{水}}g}=\\frac {1000{\\rm{P}}{\\rm{a}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=0.1{\\rm{m}}$"
+    },
+    {
+     "step": 25,
+     "text": "由此可知，在物体M上放置一个体积为25cm^{3}的物体A后，物体M和物体A整体处于漂浮状态，此时"
+    },
+    {
+     "step": 26,
+     "text": "$F{{}_{浮}}＇=G{{}_{{\\rm{M}}}}+G{{}_{{\\rm{A}}}}$"
+    },
+    {
+     "step": 27,
+     "text": "即"
+    },
+    {
+     "step": 28,
+     "text": "$ρ{{}_{水}}gV{{}_{排}}＇=8N+ρ{{}_{{\\rm{A}}}}gV{{}_{{\\rm{A}}}}$"
+    },
+    {
+     "step": 29,
+     "text": "即"
+    },
+    {
+     "step": 30,
+     "text": "$ρ{{}_{水}}gSh{{}_{1}}=8N+ρ{{}_{{\\rm{A}}}}gV{{}_{{\\rm{A}}}}$"
+    },
+    {
+     "step": 31,
+     "text": "即"
+    },
+    {
+     "step": 32,
+     "text": "$1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times {\\left({0.1{\\rm{m}}}\\right)^{2}}\\times 0.1{\\rm{m}}=8N+ρ{{}_{{\\rm{A}}}}g\\times 25\\times 10{^{-6}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 33,
+     "text": "解得"
+    },
+    {
+     "step": 34,
+     "text": "$ρ{{}_{{\\rm{A}}}}=8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 35,
+     "text": "答：(1)当t=140s时，容器底部受到水的压强为1200Pa；"
+    },
+    {
+     "step": 36,
+     "text": "(2)在0~140s的过程中，浮力对物体M做功为0.32J；"
+    },
+    {
+     "step": 37,
+     "text": "(3)物体A的密度为 $8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$ 。"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算",
+     "密度、压强和浮力的综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5478a973cb8147d29ac55df1aa8b6102",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "在新冠肺炎暴发期间，为了控制疫情居民尽量在家减少外出，有的村庄动用航拍无人机对村里公共场所进行监控。​​​​​​​‌某村使用的无人机整机质量约 200g，采用 3.7V 的锂离子电池。某次航拍连续飞行 20min，飞行 1500m，消耗 2.22×10^{4}J 的能量，假设无人机消耗的功率恒定。（g取 10N/kg）求：（1）无人机飞行的平均速度；（2）无人机在这段时间内的电流；（3）无人机上升 50m，克服重力所做的功。",
+   "options": [],
+   "answer": {
+    "value": "（1） $1.25{\\rm{m}}{\\rm{/}}{\\rm{s}}$ ；（2） ${\\rm 5{\\rm{A}}}$ ；（3）100J",
+    "values": [
+     "（1） $1.25{\\rm{m}}{\\rm{/}}{\\rm{s}}$ ；（2） ${\\rm 5{\\rm{A}}}$ ；（3）100J"
+    ],
+    "expected": "（1） $1.25{\\rm{m}}{\\rm{/}}{\\rm{s}}$ ；（2） ${\\rm 5{\\rm{A}}}$ ；（3）100J",
+    "reference": "（1） $1.25{\\rm{m}}{\\rm{/}}{\\rm{s}}$ ；（2） ${\\rm 5{\\rm{A}}}$ ；（3）100J"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)无人机飞行的平均速度"
+    },
+    {
+     "step": 2,
+     "text": "$v=\\frac {s}{t}=\\frac {1500{\\rm{m}}}{20\\times 60{\\rm{s}}}=1.25{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 3,
+     "text": "(2)据W=UIt得"
+    },
+    {
+     "step": 4,
+     "text": "${\\rm I=\\frac {W}{Ut}=\\frac {2.22\\times 10{^{4}}{\\rm J}}{3.7V\\times 20\\times 60{\\rm{s}}}=5{\\rm{A}}}$"
+    },
+    {
+     "step": 5,
+     "text": "(3)无人机上升50m克服重力所做的功"
+    },
+    {
+     "step": 6,
+     "text": "W_{1}=Gh=mgh=0.2kg×10N/kg×50m=100J"
+    },
+    {
+     "step": 7,
+     "text": "答：(1)无人机飞行的平均速度为1.25m/s；"
+    },
+    {
+     "step": 8,
+     "text": "(2)无人机在这段时间内的电流是5A；"
+    },
+    {
+     "step": 9,
+     "text": "(3)克服重力所做的功是100J。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算",
+     "速度公式及其应用",
+     "电功与电能的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cb81485c758042fc98ee92e98d33745c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "对一名普通中学生的有关数据，下列估测最接近实际的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "一名普通中学生体重大约为 $500{\\rm{N}}$"
+    },
+    {
+     "key": "B",
+     "text": "一名普通中学生从教室一楼走到三楼所做的功约 $3\\times 10{^{4}}{\\rm{J}}$"
+    },
+    {
+     "key": "C",
+     "text": "一名普通中学生双脚站立时对地面压强约 $5\\times 10{^{5}}{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "key": "D",
+     "text": "现在考场内的大气压约为 $1000{\\rm{P}}{\\rm{a}}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．一名普通中学生质量约为50kg，重力约为 $G=mg=50{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}=500{\\rm{N}}$ ，故A符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．一名普通中学生从教室一楼走到三楼上升的高度约为6m，所做的功约为 $W=Gh=500{\\rm{N}}\\times 6{\\rm{m}}=3000{\\rm{J}}$ ，故B不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．一名普通中学生双脚站立时与地面接触面积约为 $500{\\rm{c}}{\\rm{m}}{^{2}}$ ，则对地面压强约为 $p=\\frac {F}{S}=\\frac {G}{S}=\\frac {500{\\rm{N}}}{500\\times 10{^{-4}}{\\rm{m}}{^{2}}}=1\\times 10{^{4}}{\\rm{P}}{\\rm{a}}$ ，故C不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．考场内的大气压接近标准大气压，约为 $1\\times 10{^{5}}{\\rm{P}}{\\rm{a}}$ ，故D不符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算",
+     "重力大小的估测",
+     "压强的计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:266d60e3e82846b784af7e7ad74a9da5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "骑自行车是一项有益的健身运动。​​​​​​​‌周末，徐教师骑自行车在平直的公路上匀速行驶，他的功率为300W，则他骑车20min所做的功是J。",
+   "options": [],
+   "answer": {
+    "value": "3.6×10^{5}",
+    "expected": "3.6×10^{5}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意，根据公式 $P=\\frac {W}{t}$ 可得，骑车20min所做的功为"
+    },
+    {
+     "step": 2,
+     "text": "$W=Pt{\\rm{=}}300{\\rm{W}}\\times 20\\times 60{\\rm{s}}{\\rm{=}}3.6\\times 10{^{5}}{\\rm{J}}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功的计算和估算",
+    "knowledge_points": [
+     "功的计算和估算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

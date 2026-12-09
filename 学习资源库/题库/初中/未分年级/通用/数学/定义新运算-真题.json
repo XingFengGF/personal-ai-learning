@@ -1,0 +1,259 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:74a562c360f6460a8b159aa224a3e5e9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于数$$x$$，符号[$$x$$]表示不大于$$x$$的最大整数．例如$$[3.14]=3$$，$$[-7.59]=-8$$，则满足关系式$$\\left[ \\frac{3x+7}{7} \\right]=4$$的$$x$$的整数值有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$6$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$5$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$3$$个"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意可得不等式$$4\\leqslant \\frac{3x+7}{7} \\textless{} 5$$，得$$7\\leqslant x \\textless{} \\frac{28}{3}$$因为$$x$$取整数值，解得$$x=7$$，$$8$$，$$9$$，故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "定义新运算",
+    "knowledge_points": [
+     "定义新运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:1e5f973e56024445812adfbfcb56bf96",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对实数$$a$$，$$b$$，定义运算``$$*$$''如下：  $$a*b=\\begin{cases}{{a}^{2}}b\\quad a\\geqslant b    a{{b}^{2}}\\quad a\\textless{}b    \\end{cases}$$．  现已知$$3*m=36$$，则实数$$m$$等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2\\sqrt{3}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$4$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\pm 2\\sqrt{3}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$或$$\\pm 2\\sqrt{3}$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$3\\geqslant m$$时，有  $$3*m={{3}^{2}}\\cdot m=9m=36$$，  解得$$m=4$$，与$$3\\geqslant m$$予盾，舍去．  当$$3\\textless{}m$$时，有$$3*m=3{{m}^{2}}=36$$，  解得$$m=\\pm 2\\sqrt{3}$$，因为$$3\\textless{}m$$，故舍去$$m=-2\\sqrt{3}$$．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "定义新运算",
+    "knowledge_points": [
+     "定义新运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:030080857e2e4df6a00941b9bc290295",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$[t]$$表示不超过实数$$t$$的最大整数，令$$ {t }=t-[t]$$．已知实数$$x$$满足$${{x}^{3}}+\\frac{1}{{{x}^{3}}}=18$$，则$$ {x }+\\left { \\frac{1}{x} \\right }=$$（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3-\\sqrt{5}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{1}{2}(3-\\sqrt{5})$$"
+    },
+    {
+     "key": "D",
+     "text": "$$1$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$x+\\frac{1}{x}=a$$，  则$${{x}^{3}}+\\frac{1}{{{x}^{3}}}=\\left( x+\\frac{1}{x} \\right)\\left( {{x}^{2}}+\\frac{1}{{{x}^{2}}}-1 \\right)=\\left( x+\\frac{1}{x} \\right)\\left[ {{\\left( x+\\frac{1}{x} \\right)}^{2}}-3 \\right]=a({{a}^{2}}-3)$$，  所以$$a({{a}^{2}}-3)=18$$，  因式分解得$$(a-3)({{a}^{2}}+3a+6)=0$$，  所以$$a=3$$．  由$$x+\\frac{1}{x}=3$$解得$$x=\\frac{1}{2}(3\\pm \\sqrt{5})$$，  显然$$0\\textless{} {x }\\textless{}1$$，$$0\\textless{}\\left { \\frac{1}{x} \\right }\\textless{}1$$，  所以$$ {x }+\\left { \\frac{1}{x} \\right }=1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "定义新运算",
+    "knowledge_points": [
+     "定义新运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a1876fd351224cd68cb7e47d70f4e387",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "用$$\\left[ x \\right]$$表示不超过$$x$$的最大整数，把$$x-\\left[ x \\right]$$称为$$x$$的小数部分．已知$$t=\\frac{1}{2-\\sqrt{3}}$$，$$a$$是$$t$$的小数部分，$$b$$是$$-t$$的小数部分，则$$\\frac{1}{2b}-\\frac{1}{a}=$$．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{\\sqrt{3}}{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\sqrt{3}$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$t=\\frac{1}{2-\\sqrt{3}}=2+\\sqrt{3}$$，$$1\\textless{}\\sqrt{3}\\textless{}2$$，  ∴$$3\\textless{}2+\\sqrt{3}\\textless{}4$$，即$$3\\textless{}t\\textless{}4$$，  ∴$$a=t-3=\\sqrt{3}-1$$．  又$$-t=-2-\\sqrt{3}$$，$$-2\\textless{}-\\sqrt{3}\\textless{}-1$$，  ∴$$-4\\textless{}-2-\\sqrt{3}\\textless{}-3$$，  ∴$$b=-t-(-4)=2-\\sqrt{3}$$，  ∴$$\\frac{1}{2b}-\\frac{1}{a}=\\frac{1}{2(2-\\sqrt{3})}-\\frac{1}{\\sqrt{3}-1}=\\frac{2+\\sqrt{3}}{2}-\\frac{\\sqrt{3}+1}{2}=\\frac{1}{2}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "定义新运算",
+    "knowledge_points": [
+     "定义新运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2c2cffc0a2684b2d8c969539da8617b2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于任意实数$$x$$，$$y$$，$$z$$，定义运算``$$*$$''为：$$x*y=\\frac{3{{x}^{3}}y+3{{x}^{2}}{{y}^{2}}+x{{y}^{3}}+45}{{{\\left( x+1 \\right)}^{3}}+{{\\left( y+1 \\right)}^{3}}-60}$$，且$$x*y*z=\\left( x*y \\right)*z$$，则$$2013*2012*\\cdots *3*2$$的值为（~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{607}{967}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{1821}{967}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{5463}{967}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{16389}{967}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$2013*2012*\\cdots *4=m$$，  则$$\\left( 2013*2012*\\cdots *4 \\right)*3=m*3$$，  $$=\\frac{3{{m}^{3}}\\times 3+3{{m}^{2}}\\times 9+m\\times 27+45}{{{m}^{3}}+3{{m}^{2}}+3m+1+64-60}=9$$，  于是$$\\left( 2013*2012*\\cdots *3 \\right)*2=9*2$$，  $$=\\frac{3\\times {{9}^{3}}\\times 2+3\\times {{9}^{2}}\\times {{2}^{2}}+9\\times {{2}^{3}}+45}{{{10}^{3}}+{{3}^{3}}-60}$$，  $$=\\frac{5463}{967}$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "定义新运算",
+    "knowledge_points": [
+     "定义新运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

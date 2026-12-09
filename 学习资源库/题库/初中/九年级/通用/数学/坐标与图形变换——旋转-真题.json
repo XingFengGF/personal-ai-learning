@@ -1,0 +1,319 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5aed40344a8e44cfa4e0f454d249a076",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系 $xOy$ 中，四边形 $ABCD$ 的顶点坐标分别为 $A\\left ({-1,1}\\right )$ ， $B\\left ({-1,-1}\\right )$ ， $C\\left ({1,-1}\\right )$ ， $D\\left ({1,1}\\right )$ ．对于线段 $PQ$ 与x轴上的点T，给出如下定义：将线段 $PQ$ 绕点T旋转 $180{}\\degree $ 得到线段 $P^{′}Q^{′}$ （ $P^{′}$ ， $Q^{′}$ 分别是P，Q的对应点），若线段 $P^{′}Q^{′}$ 的两个端点都在四边形 $ABCD$ 的边上，则称线段 $PQ$ 是四边形 $ABCD$ 的以点T为中心的“关联线段”．（1）如图，点 $E\\left ({-3,1}\\right )$ ， $F\\left ({-3,-1}\\right )$ ， $G\\left ({-3,2}\\right )$ ， $H\\left ({-2,0}\\right )$ ．在线段 $EF{\\rm{，}}AG{\\rm{，}}FH$ 中，四边形 $ABCD$ 的以点T为中心的“关联线段”是；​​​​​​​‌（2）已知点 $M\\left ({-6,1}\\right )$ ，若线段 $MN$ 是四边形 $ABCD$ 的以点T为中心的“关联线段”，则点N的横坐标的最小值为；（3）点 $P\\left ({m,1}\\right )$ ，若直线 $y=mx-6$ 上存在点Q，使得线段 $PQ$ 是四边形 $ABCD$ 的以点T为中心的“关联线段”直接写出m的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1） $EF，FH$（2） $-8$（3） $-1+\\sqrt {6}\\leqslant m\\leqslant 1+2\\sqrt {2}$ 或 $-1-2\\sqrt {2}\\leqslant m\\leqslant 1-\\sqrt {6}$",
+    "values": [
+     "（1） $EF，FH$（2） $-8$（3） $-1+\\sqrt {6}\\leqslant m\\leqslant 1+2\\sqrt {2}$ 或 $-1-2\\sqrt {2}\\leqslant m\\leqslant 1-\\sqrt {6}$"
+    ],
+    "expected": "（1） $EF，FH$（2） $-8$（3） $-1+\\sqrt {6}\\leqslant m\\leqslant 1+2\\sqrt {2}$ 或 $-1-2\\sqrt {2}\\leqslant m\\leqslant 1-\\sqrt {6}$",
+    "reference": "（1） $EF，FH$（2） $-8$（3） $-1+\\sqrt {6}\\leqslant m\\leqslant 1+2\\sqrt {2}$ 或 $-1-2\\sqrt {2}\\leqslant m\\leqslant 1-\\sqrt {6}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： 由定义可知， $EF$ 可绕 $\\left ({-2{\\rm{,}}0}\\right )$ 旋转 $180{}\\degree $ 得到“关联线段” $BA$ ；"
+    },
+    {
+     "step": 2,
+     "text": "$AG$ 无法绕x轴上点T旋转到正方形边上；"
+    },
+    {
+     "step": 3,
+     "text": "$FH$ 可以绕点 $\\left ({-\\frac {3}{2}{\\rm{,}}0}\\right )$ 旋转 $180{}\\degree $ 得到“关联线段” $MN$ ；"
+    },
+    {
+     "step": 4,
+     "text": "故四边形 $ABCD$ 的以点T为中心的“关联线段”是  $EF，FH$ ．"
+    },
+    {
+     "step": 5,
+     "text": "故答案为； $EF，FH$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解： 由定义可知， $M\\left ({-6{\\rm{,}}1}\\right )$ 绕T旋转 $180{}\\degree $ 到正方形 $ABCD$ 上，"
+    },
+    {
+     "step": 8,
+     "text": "则 $M$ 的对应点一定在线段 $BC$ 上，"
+    },
+    {
+     "step": 9,
+     "text": "要使得N点横坐标有最小值，"
+    },
+    {
+     "step": 10,
+     "text": "则M绕T旋转后的对应点为B，N绕T旋转后的点横坐标有最大值为1，"
+    },
+    {
+     "step": 11,
+     "text": "故此时T为 $\\left ({-\\frac {7}{2}{\\rm{,}}0}\\right )$ 时， $x{{}_{N}}$ 最小为 $-8$ ．"
+    },
+    {
+     "step": 13,
+     "text": "（3）解： 当 $m>0$ 时，在 $y=1$ 上任取一点P，如图，"
+    },
+    {
+     "step": 14,
+     "text": "由定义知，P关于x轴上的点T旋转 $180{}\\degree $ 到正方形 $ABCD$ 上，"
+    },
+    {
+     "step": 15,
+     "text": "∴只能在 $BC$ 边上，"
+    },
+    {
+     "step": 16,
+     "text": "连接 $BP，CP$ 与x轴分别交于E，F两点，"
+    },
+    {
+     "step": 17,
+     "text": "则T一定在线段 $EF$ 上．"
+    },
+    {
+     "step": 18,
+     "text": "∵ $P\\left ({m,1}\\right )，B\\left ({-1,-1}\\right )，C\\left ({1,-1}\\right )$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $E\\left ({\\frac {m-1}{2}{\\rm{,}}0}\\right )$ ， $F\\left ({\\frac {m+1}{2}{\\rm{,}}0}\\right )$ ，"
+    },
+    {
+     "step": 20,
+     "text": "要使得Q点关于T旋转 $180{}\\degree $ 能在正方形 $ABCD$ 上，但是此时我们并不知道Q的具体位置，"
+    },
+    {
+     "step": 21,
+     "text": "那么不妨将正方形 $ABCD$ 绕着点T旋转 $180{}\\degree {\\rm ，\\mathit{Q}}$ 一定在旋转后的正方形上．"
+    },
+    {
+     "step": 22,
+     "text": "∵T在 $EF$ 上可以移动，"
+    },
+    {
+     "step": 23,
+     "text": "∴将正方形 $ABCD$ 分别绕E、F旋转 $180{}\\degree $ 得到两个正方形 $A{{}_{1}}PC{{}_{1}}D{{}_{1}}$ ， $A{{}_{2}}B{{}_{2}}PA{{}_{1}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "则点Q一定在矩形 $A{{}_{2}}B{{}_{2}}C{{}_{1}}D{{}_{1}}$ 上．"
+    },
+    {
+     "step": 25,
+     "text": "要使得直线 $y=mx-6$ 上存在点Q，则该矩形需要与直线 $y=mx-6$ 有交点，临界状态即分别为过点 $C{{}_{1}}$ 与 $A{{}_{2}}$ ．"
+    },
+    {
+     "step": 26,
+     "text": "∵ $2\\times \\frac {m-1}{2}-1=m-2$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $C{{}_{1}}\\left ({m-2{\\rm{,}}1}\\right )$ ，"
+    },
+    {
+     "step": 28,
+     "text": "将 $C{{}_{1}}\\left ({m-2{\\rm{,}}1}\\right )$ 代入 $y=mx-6$ 中，"
+    },
+    {
+     "step": 29,
+     "text": "得 $m{^{2}}-2m-6=1$ ，"
+    },
+    {
+     "step": 30,
+     "text": "解得 $m=1+2\\sqrt {2}$ 或 $m=1-2\\sqrt {2}$ （舍去）．"
+    },
+    {
+     "step": 31,
+     "text": "∵ $2\\times \\frac {m+1}{2}-\\left ({-1}\\right )=m+2$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $A{{}_{2}}\\left ({m+2{\\rm{,}}-1}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "将 $A{{}_{2}}\\left ({m+2{\\rm{,}}-1}\\right )$ 代入 $y=mx-6$ 中，"
+    },
+    {
+     "step": 34,
+     "text": "得 $m{^{2}}+2m-6=-1$ ，"
+    },
+    {
+     "step": 35,
+     "text": "解得 $m=-1+\\sqrt {6}$ 或  $m=-1-\\sqrt {6}$  (舍去)．"
+    },
+    {
+     "step": 36,
+     "text": "∴ $-1+\\sqrt {6}\\leqslant m\\leqslant 1+2\\sqrt {2}$ ．"
+    },
+    {
+     "step": 37,
+     "text": "当 $m<0$ 时，将正方形 $ABCD$ 分别绕F、E旋转 $180{}\\degree $ 得到两个正方形 $A{{}_{3}}B{{}_{3}}PA{{}_{4}}$ ， $A{{}_{4}}PC{{}_{4}}D{{}_{4}}$ ，则点Q一定在矩形 $A{{}_{3}}B{{}_{3}}C{{}_{4}}D{{}_{4}}$ 上．"
+    },
+    {
+     "step": 38,
+     "text": "要使得直线 $y=mx-6$ 上存在点Q，则该矩形需要与直线 $y=mx-6$ 有交点，临界状态即分别为过点 $B{{}_{3}}$ 与 $D{{}_{4}}$ ．"
+    },
+    {
+     "step": 39,
+     "text": "∵ $2\\times \\frac {m+1}{2}-\\left ({-1}\\right )=m+2$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $B{{}_{3}}\\left ({m+2{\\rm{,}}1}\\right )$"
+    },
+    {
+     "step": 41,
+     "text": "将 $B{{}_{3}}\\left ({m+2{\\rm{,}}1}\\right )$ 代入 $y=mx-6$ 中，"
+    },
+    {
+     "step": 42,
+     "text": "得 $m{^{2}}+2m-6=1$ ，"
+    },
+    {
+     "step": 43,
+     "text": "解得 $m=-1-2\\sqrt {2}$ ，或 $m=-1+2\\sqrt {2}$ （舍去）．"
+    },
+    {
+     "step": 44,
+     "text": "∵ $2\\times \\frac {m-1}{2}-1=m-2$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $D{{}_{4}}\\left ({m-2,-1}\\right )$ ，"
+    },
+    {
+     "step": 46,
+     "text": "将 $D{{}_{4}}\\left ({m-2,-1}\\right )$ 代入 $y=mx-6$ 中，"
+    },
+    {
+     "step": 47,
+     "text": "得 $m{^{2}}-2m-6=-1$ ，"
+    },
+    {
+     "step": 48,
+     "text": "解得 $m=1-\\sqrt {6}$ ，或 $m=1+\\sqrt {6}$  (舍去)．"
+    },
+    {
+     "step": 49,
+     "text": "∴ $-1-2\\sqrt {2}\\leqslant m\\leqslant 1-\\sqrt {6}$ ．"
+    },
+    {
+     "step": 50,
+     "text": "综上所述， $-1+\\sqrt {6}\\leqslant m\\leqslant 1+2\\sqrt {2}$ 或 $-1-2\\sqrt {2}\\leqslant m\\leqslant 1-\\sqrt {6}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "坐标与图形变换——旋转",
+    "knowledge_points": [
+     "坐标与图形变换——旋转",
+     "正方形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ac005b62ea224c28b2af2508e7932255",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平面直角坐标系中， $\\vartriangle ABC$ 的顶点坐标分别为： $A\\left ({-2,0}\\right )$ ， $B\\left ({1,2}\\right )$ ， $C\\left ({1,-2}\\right )$ ．已知 $N\\left ({-1,0}\\right )$ ，作点 $N$ 关于点 $A$ 的对称点 $N{{}_{1}}$ ，点 $N{{}_{1}}$ 关于点 $B$ 的对称点 $N{{}_{2}}$ ，点 $N{{}_{2}}$ 关于点 $C$ 的对称点 $N{{}_{3}}$ ，点 $N{{}_{3}}$ 关于点 $A$ 的对称点 $N{{}_{4}}$ ，点 $N{{}_{4}}$ 关于点 $B$ 的对称点 $N{{}_{5}}$ ，…，依此类推，则点 $N{{}_{2020}}$ 的坐标为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(-1,8)",
+    "expected": "(-1,8)"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意得，作出如下图形："
+    },
+    {
+     "step": 3,
+     "text": "N点坐标为(-1,0)，"
+    },
+    {
+     "step": 4,
+     "text": "N点关于A点对称的N_{1}点的坐标为(-3,0)，"
+    },
+    {
+     "step": 5,
+     "text": "N_{1}点关于B点对称的N_{2}点的坐标为(5,4)，"
+    },
+    {
+     "step": 6,
+     "text": "N_{2}点关于C点对称的N_{3}点的坐标为(-3,8)，"
+    },
+    {
+     "step": 7,
+     "text": "N_{3}点关于A点对称的N_{4}点的坐标为(-1,8)，"
+    },
+    {
+     "step": 8,
+     "text": "N_{4}点关于B点对称的N_{5}点的坐标为(3,-4)，"
+    },
+    {
+     "step": 9,
+     "text": "N_{5}点关于C点对称的N_{6}点的坐标为(-1,0)，此时刚好回到最开始的点N处，"
+    },
+    {
+     "step": 10,
+     "text": "∴其每6个点循环一次，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $2020\\div 6{\\rm{=}}336\\cdots \\cdots 4$ ，"
+    },
+    {
+     "step": 12,
+     "text": "即循环了336次后余下4，"
+    },
+    {
+     "step": 13,
+     "text": "故 $N{{}_{2020}}$ 的坐标与N_{4}点的坐标相同，其坐标为(-1,8) ．"
+    },
+    {
+     "step": 14,
+     "text": "故答案为：(-1,8) ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "坐标与图形变换——旋转",
+    "knowledge_points": [
+     "坐标与图形变换——旋转",
+     "旋转中的规律性问题",
+     "归纳与类比"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

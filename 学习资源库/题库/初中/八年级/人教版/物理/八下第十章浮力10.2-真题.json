@@ -1,0 +1,794 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:train:427",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "将一个重为$0.5\\text{N}$的鸡蛋放入装满水的容器中，待其静止后，排出的水的质量为$40\\text{g}$，则鸡蛋受到的浮力是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0.46\\text{N}$"
+    },
+    {
+     "key": "B",
+     "text": "$0.5\\text{N}$"
+    },
+    {
+     "key": "C",
+     "text": "$0.1\\text{N}$"
+    },
+    {
+     "key": "D",
+     "text": "$0.4\\text{N}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题目考查了阿基米德原理和浮力的计算。根据阿基米德原理，物体受到的浮力等于其排开液体的重力。已知排开水的质量为$40\\text{g}$，换算为$40\\times10^{-3}\\text{kg}$。根据重力计算公式$G=mg$，重力加速度$g$取$10\\text{N/kg}$，排开水的重力为$G=40\\times10^{-3}\\text{kg} \\times 10\\text{N/kg} = 0.4\\text{N}$。因此，鸡蛋受到的浮力为$0.4\\text{N}$。选项A的$0.46\\text{N}$超过了鸡蛋的重量，B的$0.5\\text{N}$等于鸡蛋的重量，C的$0.1\\text{N}$则过小，都不符合浮力的计算结果，所以正确答案是D。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:632",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "海滨城市在夏季是旅游的热门选择，它会吸引大量游客前来戏水。如果一位游客从浅水区进入深水区。在这一过程中，游客所受的浮力__，她的脚对海底的压强__，脚受到海水的压强__（以上三空分别填“变大”、“变小”或“不变”）。",
+   "options": [],
+   "answer": {
+    "value": "变大；变小；变大",
+    "values": [
+     "变大",
+     "变小",
+     "变大"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当游客从浅水区向深水区移动时，她排开的水体积增大。根据浮力公式F浮=ρgV排（其中ρ为液体密度，g为重力加速度，V排为排开液体的体积），我们可以知道浮力增大。同时，因为排开的水体积增大了，而游客的体重不变，结果是游客对海底的压力减少。而压力p=F/S，因此脚对海底的压强变小。最后，随着深度的增加，由于水压公式p=ρgh（h为水的深度），可以看出脚受到的海水压强增大。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "压强",
+     "压力与压强",
+     "压强公式及其计算",
+     "压强公式的简单应用",
+     "液体压强",
+     "液体压强的计算和比较",
+     "液体压强公式的简单应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "应用阿基米德原理解释生活中的现象"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:761",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一个盛满水的溢水杯中，轻轻放入一个边长为4厘米的正方体木块，木块在水中漂浮且静止不动时，用量筒测得溢出杯外的水的体积为32立方厘米。请计算：（1）木块露出水面的体积是多少立方厘米；（2）木块受到的重力是多少牛顿；（3）木块的密度是多少克每立方厘米（g取10N/kg）。",
+   "options": [],
+   "answer": {
+    "value": "32；0.32；0.5",
+    "values": [
+     "32",
+     "0.32",
+     "0.5"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1] 计算木块浸入水中的体积：木块排开的水的体积等于溢出的水的体积，即 V浸=V排=V溢=32立方厘米。木块的总容积 V=4厘米×4厘米×4厘米=64立方厘米，所以木块露出水面的体积 V露=V-V浸=64立方厘米-32立方厘米=32立方厘米。\n[2] 木块受到的浮力等于其排开的水的重力，即 F浮=G排=ρ水gV排=1×10^3千克/立方米×10牛顿/千克×32×10^-6立方米=0.32牛顿。根据阿基米德原理，木块静止漂浮时浮力等于重力，因此木块受到的重力 G=F浮=0.32牛顿。\n[3] 计算木块的密度：ρ'=m/V=G/g/V=0.32牛顿/(10牛顿/千克)/(64×10^-6立方米)=0.5×10^3千克/立方米=0.5克/立方厘米。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1078",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "航舰的命名对于相关省市来说是一张流动的名片。国产航母辽宁舰自2019年12月17日正式开始执役。该航母的长度为320米，宽度为76米，满载时排水量达68000t，最高航速为58km/h。已知海水的密度为1.0×10^3kg/m^3，重力加速度g取10N/kg。求：\n（1）该航母以最高速度航行4小时的距离；\n（2）满载时该航母受到的浮力；\n（3）在海面下5米深处的舰体上有一个面积为250cm^2的观察窗，求此观察窗上受到的海水压力。",
+   "options": [],
+   "answer": {
+    "value": "232km；6.8×10^8N；1250N",
+    "values": [
+     "232km",
+     "6.8×10^8N",
+     "1250N"
+    ],
+    "expected": "232km；6.8×10^8N；1250N",
+    "reference": "232km；6.8×10^8N；1250N"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解析：\n（1）根据速度和时间计算路程的公式s=vt，该航母以最高速58km/h行驶4小时，故路程为：$s=58\\text{km/h} \\times 4 \\text{h} = 232 \\text{km}$。\n（2）根据阿基米德原理，物体在液体中所受的浮力等于其排开的液体的重量。首先，计算排开水的质量$m_{排}=68000 \\text{t} = 6.8 \\times 10^7 \\text{kg}$，然后求浮力$F_{浮}=m_{排}g=6.8 \\times 10^7 \\text{kg} \\times 10 \\text{N/kg} = 6.8 \\times 10^8 \\text{N}$。\n（3）利用压强公式$p=\\rho gh$，计算海面下5m处的压强$p=1.0 \\times 10^3 \\text{kg/m}^3 \\times 10 \\text{N/kg} \\times 5 \\text{m} = 5 \\times 10^4 \\text{Pa}$。然后计算观察窗上受到的压力$F=pS=5 \\times 10^4 \\text{Pa} \\times 250 \\times 10^{-4} \\text{m}^2 = 1250 \\text{N}$。\n结论：（1）航母在最高速度下行驶4小时的路程为232km；\n（2）满载时航母所受的浮力为$6.8 \\times 10^8 \\text{N}$；\n（3）观察窗上受到的海水压力为1250N。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "机械运动",
+     "压强",
+     "液体压强",
+     "液体压强的计算和比较",
+     "液体压强公式的简单应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1090",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一个弹簧测力计悬挂着一块质量为600克、密度为2.70×10³千克/立方米的铝块，求（取g=10牛顿/千克）\n（1）当铝块完全浸入水中时，它所受到的浮力是多少？\n（2）当铝块完全浸入密度为0.8克/立方厘米的煤油中时，弹簧测力计的读数是多少？",
+   "options": [],
+   "answer": {
+    "value": "2.22N；3.78N",
+    "values": [
+     "2.22N",
+     "3.78N"
+    ],
+    "expected": "2.22N；3.78N",
+    "reference": "2.22N；3.78N"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解析：\n（1）首先计算铝块的体积。已知铝块的质量为m=600g，密度ρ铝=2.70×10³kg/m³。根据公式$V=\\\\frac{m}{\\\\rho_{\\\\mathrm{铝}}}$，代入数值得到$V=\\\\frac{600\\\\text{g}}{2.7\\\\text{g/cm}^{3}}=2.22×10^{-4}\\\\text{m}^{3}$。\n然后，根据阿基米德原理计算浮力。已知水的密度ρ水=1.0×10³kg/m³，重力加速度g=10N/kg，铝块体积V，浮力的计算公式为$F_{\\\\text{浮}}=\\\\rho_{\\\\text{水}}gV$，代入相应数值得到$F_{\\\\text{浮}}=1.0×10³kg/m³ × 10N/kg × 2.22×10^{-4}m³ = 2.22N$。\n（2）接着，计算铝块在煤油中的浮力。已知煤油的密度ρ煤油=0.8×10³kg/m³，其余条件不变，使用相同公式计算，得到$F_{\\\\text{浮}}'=0.8×10³kg/m³ × 10N/kg × 2.22×10^{-4}m³ = 1.78N$。\n最后，根据弹簧测力计读数的计算公式$F=G-F_{\\\\text{浮}}'$，代入铝块的重量mg=0.60kg×10N/kg和浮力$F_{\\\\text{浮}}'$，得到$F=mg-F_{\\\\text{浮}}'=0.60kg×10N/kg-1.78N=3.78N$。\n答案：（1）铝块完全浸入水中时受到的浮力是2.22N；（2）铝块完全浸在密度为0.8克/立方厘米的煤油中时弹簧测力计的读数是3.78N。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "浮力大小的计算",
+     "称重法测浮力的大小",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1136",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "在一个夏季的黄昏，有位学生​​在海边散步。由于沙滩布满了砂石，他发现在岸上行走时，脚感到非常疼痛。然而，当他走入海水中（三分之一的体积浸入海水中时），疼痛感减轻了。利用所学的知识，他找到了答案。已知该学生的体重为70kg，每只脚与砂石接触的面积大约为150cm2，人体的密度大约为1×10^3kg/m3，海水的密度大约为1.03×10^3kg/m3。\n（1）计算他在岸上行走时砂石对脚的压强；\n（2）计算当他三分之一体积浸入海水时受到的浮力；\n（3）通过分析解释为何在海水中行走时，脚的疼痛感减轻。",
+   "options": [],
+   "answer": {
+    "value": "2.333×10^4Pa；240.5N；由于浮力减少了脚部受到的压强，结果疼痛感减轻了。",
+    "values": [
+     "2.333×10^4Pa",
+     "240.5N",
+     "由于浮力减少了脚部受到的压强，结果疼痛感减轻了。"
+    ],
+    "expected": "2.333×10^4Pa；240.5N；由于浮力减少了脚部受到的压强，结果疼痛感减轻了。",
+    "reference": "2.333×10^4Pa；240.5N；由于浮力减少了脚部受到的压强，结果疼痛感减轻了。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）首先计算该学生的重力：G=mg=70kg×10N/kg=700N。因为有两只脚，所以每只脚承受一半重力，即350N。然后使用压强的计算公式：p=F/S。每只脚与砂石的接触面积约为150cm2，即150×10^-4m2。代入数值得到砂石对脚的压强：p=350N/(150×10^-4m2)=2.333×10^4Pa。\n（2）计算身体三分之一浸入海水中时受到的浮力，即排水的体积产生的作用力。首先求出人体的体积：V=m/ρ=70kg/(1×10^3kg/m3)=7×10^-2m3。浸入海水中的体积为人体总体积的三分之一，所以V排=1/3×V=1/3×7×10^-2m3。海水的密度为1.03×10^3kg/m3，浮力F浮=ρ液gV排=1.03×10^3kg/m3×10N/kg×1/3×7×10^-2m3=240.5N。\n（3）解释进入海水中后，脚被硌痛感减弱的原因：当人体进入海水中后，由于受到水的浮力作用，脚部受地面的压力减小，从而压强也相应减小，导致脚相对于在岸上行走时感到的痛感减轻。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "压强",
+     "压力与压强",
+     "压强公式及其计算",
+     "压强公式的简单应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1166",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "材料：使用弹簧测力计在空气中测量鹅卵石，测得重量为20N，将其完全浸入水中，弹簧测力计的读数为10N，求：\n（1）鹅卵石的体积是多少？\n（2）鹅卵石的密度是多少？\n（3）若弹簧测力计最大量程为50N，用该测力计在水中最大能提起多重的鹅卵石？",
+   "options": [],
+   "answer": {
+    "value": "10^-3 m^3；2 × 10^3 kg/m^3；100N",
+    "values": [
+     "10^-3 m^3",
+     "2 × 10^3 kg/m^3",
+     "100N"
+    ],
+    "expected": "10^-3 m^3；2 × 10^3 kg/m^3；100N",
+    "reference": "10^-3 m^3；2 × 10^3 kg/m^3；100N"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：\n（1）先计算鹅卵石的浮力：\n浮力 = 重力 - 水中测力计读数 = 20N - 10N = 10N\n鹅卵石完全浸入水中时，排开的水体积等于鹅卵石体积：\n体积 = 排开水的体积 = 浮力 / (水的密度 × 重力加速度) = 10N / (1.0 × 10^3 kg/m^3 × 10 N/kg) = 10^-3 m^3\n\n（2）接下来计算鹅卵石的质量：\n质量 = 重力 / 重力加速度 = 20N / 10N/kg = 2kg\n由鹅卵石的质量和体积计算其密度：\n密度 = 质量 / 体积 = 2kg / 10^-3 m^3 = 2 × 10^3 kg/m^3\n\n（3）最后计算在水中最大能提起的鹅卵石体积：\n假设最大体积为V1，根据浮力与重力的关系可知：\n水的密度 × 重力加速度 × V1 = 鹅卵石密度 × 重力加速度 × V1 - 水中测力计读数\n解得V1 = 水中测力计读数 / [(鹅卵石密度 - 水的密度) × 重力加速度] = 50N / [(2 × 10^3 kg/m^3 - 1.0 × 10^3 kg/m^3) × 10N/kg] = 5 × 10^-3 m^3\n然后计算在水中最大能提起的鹅卵石重量：\n最大重力 = 质量1 × 重力加速度 = 鹅卵石密度 × V1 × 重力加速度 = 2 × 10^3 kg/m^3 × 5 × 10^-3 m^3 × 10 N/kg = 100N\n\n答：（1）鹅卵石的体积是10^-3 m^3；\n（2）鹅卵石的密度是2 × 10^3 kg/m^3；\n（3）该测力计在水中最大能提起100N重的鹅卵石。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "浮力大小的计算",
+     "称重法测浮力的大小",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1181",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一物体的体积为0.05立方米，计算当它完全浸入水中时所受到的浮力F。",
+   "options": [],
+   "answer": {
+    "value": "490N",
+    "values": [
+     "490N"
+    ],
+    "expected": "490N",
+    "reference": "490N"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据阿基米德原理，物体在液体中受到的浮力等于它所排开液体的重力。此题中，物体的体积V为0.05立方米，水的密度ρ为1.0×10^3千克/立方米，重力加速度g为9.8牛顿/千克。计算公式为：\\n\\nF = ρ × V × g \\n\\n将数值代入，F = 1.0×10^3 kg/m^3 × 0.05 m^3 × 9.8 N/kg，计算得出F = 490N。\\n\\n因此，物体浸入水中时所受到的浮力是490牛顿。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1190",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一个不规则的固体，质量为60g，将其放入装满水的容器中，物体完全沉入水底，排出0.6N的水。（假设g=10N/kg）求：\n（1）物体在水中受到的浮力是多少；\n（2）物体的密度是多少。",
+   "options": [],
+   "answer": {
+    "value": "0.6N；1.0×10^3 kg/m^3",
+    "values": [
+     "0.6N",
+     "1.0×10^3 kg/m^3"
+    ],
+    "expected": "0.6N；1.0×10^3 kg/m^3",
+    "reference": "0.6N；1.0×10^3 kg/m^3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）按照阿基米德原理，物体在水中受到的浮力等于它排出的水的重量。题目给出了排出水的重量是0.6N，所以浮力 F浮 = 0.6N。\\n（2）物体完全浸没在水中时，根据排水定律，物体排出的水的体积等于物体本身的体积。可以通过排出的水的体积来计算物体的体积 V。排出的水的体积 V排 可以用公式 V排 = F浮 / (ρ水 * g) 计算，其中ρ水是水的密度（1.0×10^3 kg/m^3），g是重力加速度（10 N/kg）。代入已知数值得到 V排 = 0.6N / (1.0×10^3 kg/m^3 * 10 N/kg) = 6×10^-5 m^3。已知物体的质量 m = 60g = 0.06kg，用密度公式 ρ = m / V，将物体的质量和体积代入公式得到物体的密度 ρ = 0.06kg / 6×10^-5 m^3 = 1.0×10^3 kg/m^3。答案：（1）浮力是0.6N；（2）物体的密度是1.0×10^3 kg/m^3。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1197",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "一个铜制小球重$44.5\\text{N}$，完全浸没在装满水的容器中时，排开的水重$10\\text{N}$。求：（已知铜的密度$\\rho _{\\mathrm{铜}~ }=8.9\\times 10^{3}\\text{kg/m}^{3}$）\n（1）小球在水中受到的浮力是多少？\n（2）小球的总体积是多少？\n（3）判断该小球是实心还是空心的？若是空心的，求空心部分的体积。",
+   "options": [],
+   "answer": {
+    "value": "10N；10^-3m^3；空心，5×10^-4m^3",
+    "values": [
+     "10N",
+     "10^-3m^3",
+     "空心，5×10^-4m^3"
+    ],
+    "expected": "10N；10^-3m^3；空心，5×10^-4m^3",
+    "reference": "10N；10^-3m^3；空心，5×10^-4m^3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：\n（1）基于阿基米德原理，小球浸没在水中时受到的浮力等于其排开的水重，因此浮力为10N。\n（2）小球的总体积V可以通过公式 V=F_{浮}/(ρg) 计算，将浮力F_{浮} 和水的密度ρ代入公式，V=10N/(10^3kg/m^3×10N/kg)=10^-3m^3。\n（3）为了判断小球是实心还是空心，我们计算假设小球是实心时的体积V1，V1=G/(ρ_{铜}g)，将小球重力G和铜的密度ρ_铜代入，得V1=44.5N/(8.9×10^3kg/m^3×10N/kg)=5×10^-4m^3。计算出的体积V1小于小球的总体积V，因此小球是空心的，空心部分体积V2为V-V1=10^-3m^3-5×10^-4m^3=5×10^-4m^3。\n答：（1）小球在水中受到的浮力是10N；\n（2）小球的总体积是10^-3m^3；\n（3）该小球是空心的，空心部分体积是5×10^-4m^3。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1224",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "将一个体积为 V 立方米的苹果放入水中。当它静止时，露出水面的体积占总苹果体积的 \\( \\frac{1}{10} \\)。求解：\n（1）苹果所受的浮力是多少？\n（2）苹果的密度是多少？",
+   "options": [],
+   "answer": {
+    "value": "0.9{{\\rho}_{水}}gV；0.9{{\\rho}_{水}}",
+    "values": [
+     "0.9{{\\rho}_{水}}gV",
+     "0.9{{\\rho}_{水}}"
+    ],
+    "expected": "0.9{{\\rho}_{水}}gV；0.9{{\\rho}_{水}}",
+    "reference": "0.9{{\\rho}_{水}}gV；0.9{{\\rho}_{水}}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "对于本题中两个计算问题，可以按照以下思路进行解决：\n\n（1）苹果在水中静止时，露出水面的体积占总苹果体积的 \\( \\frac{1}{10} \\)，因此被水排开的体积占总体积的 \\( \\frac{9}{10} \\)。根据阿基米德原理，浮力等于排开液体的重力，浮力计算公式为 \\( F_{\\text{浮}} = \\rho g V_{\\text{排}} \\)。代入排开水的体积 \\( V_{\\text{排}} = \\frac{9}{10}V \\)，得到浮力为：\n\\[ F_{\\text{浮}} = {{\\rho}_{水}}g \\times \\frac{9}{10}V = 0.9{{\\rho}_{水}}gV \\]\n\n（2）计算苹果的密度。由于苹果处于静止状态，浮力等于苹果的重力，即 \\( G = F_{\\text{浮}} \\)。苹果的质量 \\( m \\) 可以通过浮力公式表示为：\n\\[ m = \\frac{F_{\\text{浮}}}{g} = \\frac{0.9{{\\rho}_{水}}gV}{g} = 0.9{{\\rho}_{水}}V \\]\n苹果的密度 \\( \\rho \\) 是其质量与体积的比值，故：\n\\[ \\rho = \\frac{m}{V} = \\frac{0.9{{\\rho}_{水}}V}{V} = 0.9{{\\rho}_{水}} \\]\n\n综上所述，通过应用阿基米德原理和物体平衡条件，我们得到了苹果所受的浮力和其密度的计算结果。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "重力的大小与质量的关系，重力的计算与估算",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1467",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "下列问题中，哪些是可以通过科学探究的方法来研究的？（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "声音是如何产生的？"
+    },
+    {
+     "key": "B",
+     "text": "超声波有哪些具体的应用？"
+    },
+    {
+     "key": "C",
+     "text": "温度变化会影响物质的密度吗？"
+    },
+    {
+     "key": "D",
+     "text": "浸没在液体中的物体排开的液体体积越大，受到的浮力会更大吗？"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考查的是对可探究科学问题的理解。选项A提出的问题较为广泛，没有明确涉及具体的量之间的关系，因此不适合科学探究。选项B涉及的是超声波的应用，属于知识性的描述而非科学探究问题。选项C讨论了温度和密度的关系，这是一个具体的物理现象，可以通过实验验证和理论分析来研究，因此是可探究的科学问题。选项D探讨了浮力和排开液体体积的关系，这是可以通过实验方法进行验证的具体问题，因此也是可探究的科学问题。综上，选项A和B不符合题意，而选项C和D符合题意。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "温度对密度大小的影响",
+     "密度与社会生活",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量",
+     "声音是怎样产生的",
+     "超声波的利用、次声波的危害"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1671",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小阳在学习了物理后，经常利用课余时间到实验室进行实验。有一次，他从家里带来一个土豆，测得其质量为56g，体积为52cm³。他将土豆轻轻放入装满盐水的烧杯中，发现土豆下沉到烧杯底部，同时有盐水从烧杯中溢出。他测得溢出盐水的质量为54g (g=10N/kg)，求：\n(1)土豆的密度是多少？\n(2)此时土豆受到的浮力有多大。",
+   "options": [],
+   "answer": {
+    "value": "1.08g/cm³；0.54N",
+    "values": [
+     "1.08g/cm³",
+     "0.54N"
+    ],
+    "expected": "1.08g/cm³；0.54N",
+    "reference": "1.08g/cm³；0.54N"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)根据密度的定义，密度是指单位体积的质量。已知土豆的质量为56g，体积为52cm³，可以计算得出土豆的密度：\n\n\\[\\rho = \\frac{m}{V} = \\frac{56\\text{g}}{52\\text{cm}^3} = 1.08\\text{g/cm}^3\\]\n\n(2)根据阿基米德原理，当土豆放入烧杯中时，它的浮力等于它所排开的液体的重力。由于土豆沉到烧杯底部，说明土豆完全浸入盐水中，排开的盐水体积即土豆的体积。溢出盐水的质量为54g，转化为千克是0.054kg，故土豆受到的浮力 $F_\\text{浮}$ 等于排开的盐水的重力 $G_\\text{排}$，即：\n\n\\[F_\\text{浮} = G_\\text{排} = m_\\text{排} g = 0.054\\text{kg} \\times 10\\text{N/kg} = 0.54\\text{N}\\]\n\n答案：(1)土豆的密度是1.08\\text{g/cm}^3；(2)土豆受到的浮力是0.54N。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1673",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "今年家乡的橘子大丰收，小明想知道橘子的密度。他把橘子带到学校实验室，利用天平和溢水杯测量橘子的密度。首先，他用天平称得一个橘子的质量为120 g，再称得装满水的溢水杯的总质量是350 g；然后用细线将这个橘子完全浸没在溢水杯中，当溢水杯中的水排完后，他取出橘子，测得溢水杯的总质量是230 g。请根据上述实验过程回答下列问题：\n(1)溢水杯中排出水的质量是多少？\n(2)这个橘子的体积和密度各是多少？\n(3)小明用这种方法测出的这个橘子的密度与其实际密度相比，是偏大还是偏小？（请解释理由）",
+   "options": [],
+   "answer": {
+    "value": "120g；120cm^3；1.00 g/cm^3；偏小",
+    "values": [
+     "120g",
+     "120cm^3；1.00 g/cm^3",
+     "偏小"
+    ],
+    "expected": "120g；120cm^3；1.00 g/cm^3；偏小",
+    "reference": "120g；120cm^3；1.00 g/cm^3；偏小"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)排出水的质量等于排水前后溢水杯的总质量差。排水前总质量是350g，排水后是230g，因此排出的水质量是350g - 230g = 120g。\\n(2)排出的水质量等于水的体积（假设水的密度为1g/cm^3）。橘子的体积即为排水质量除以水的密度，V = 120g / 1g/cm^3 = 120cm^3。橘子的质量为120g，应用密度公式ρ = m / V得到橘子的密度为120g / 120cm^3 = 1.00g/cm^3。\\n(3)在实验过程中，橘子浸没时会附着一些水滴，导致测得的体积稍大，从而测算出的密度偏小。因此，测量出的橘子密度比实际密度偏小。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "直接测量固体的密度",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1706",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "在“阿基米德的王冠谜团”中，假设王冠的质量为0.5 kg，浸没于水中时，排开的水的体积为5×10^{-5} m^3。请计算：\n(1) 王冠的密度是多少kg/m^3？\n(2) 当王冠完全浸没在水中时，它受到的浮力是多少N？",
+   "options": [],
+   "answer": {
+    "value": "1.0×10^{4}kg/m^{3}；0.5N",
+    "values": [
+     "1.0×10^{4}kg/m^{3}",
+     "0.5N"
+    ],
+    "expected": "1.0×10^{4}kg/m^{3}；0.5N",
+    "reference": "1.0×10^{4}kg/m^{3}；0.5N"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 计算王冠的密度。密度公式为 $\\rho = \\frac{m}{V}$，其中 $m$ 是王冠的质量，$V$ 是排开的水的体积。给定的质量为 $0.5\\,kg$，排水体积为 $5\\times 10^{-5}\\,m^{3}$，计算密度得到 $\\rho = \\frac{0.5\\,kg}{5\\times 10^{-5}\\,m^{3}} = 1.0\\times 10^{4}\\,kg/m^{3}$。\n(2) 计算浮力。根据阿基米德原理，浮力等于排开水的重量。浮力公式为 $F_{浮} = \\rho_{水} g V_{排}$，其中水的密度 $\\rho_{水} = 1\\times 10^3\\,kg/m^3$，重力加速度 $g = 10\\,N/kg$，排水体积 $V_{排} = 5\\times 10^{-5}\\,m^3$。计算得浮力 $F_{浮} = 1\\times 10^3\\,kg/m^3 \\times 10\\,N/kg \\times 5\\times 10^{-5}\\,m^3 = 0.5\\,N$。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度的定义",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1740",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "某空瓶的质量为150克，装满冰后总质量为600克，经过一段时间后，冰全部融化成水。已知冰的密度为0.9×10^3千克/立方米，求：\n(1) 空瓶的容积是多少？\n(2) 还需向瓶中加入多少克的水才能再次装满？\n(3) 将质量为81克的一种金属小球缓慢放入装满水的瓶中，小球完全浸没，待水不再溢出，擦干瓶外的水后，测得瓶子的总质量为701克，则该金属小球的密度是多少？",
+   "options": [],
+   "answer": {
+    "value": "5 x 10^-4 m^3；50g；2.7g/cm^3",
+    "values": [
+     "5 x 10^-4 m^3",
+     "50g",
+     "2.7g/cm^3"
+    ],
+    "expected": "5 x 10^-4 m^3；50g；2.7g/cm^3",
+    "reference": "5 x 10^-4 m^3；50g；2.7g/cm^3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 冰的质量为总质量减去瓶子的质量，即600克 - 150克 = 450克，转化为千克是0.45千克。根据密度公式ρ = m/V，我们可以求出空瓶的容积V为0.45千克 / (0.9 × 10^3千克/立方米) = 5 × 10^-4立方米。\n(2) 由于冰融化成水后质量不变，冰融化成水后的体积为0.45千克 / (1 × 10^3千克/立方米) = 4.5 × 10^-4立方米。要重新装满此瓶，需要加入的水的体积是空瓶容积减去融化后水的体积，即5 × 10^-4立方米 - 4.5 × 10^-4立方米 = 5 × 10^-5立方米。将体积换算为质量，用水的密度乘以需要加入的水的体积，得出需再加的水的质量为1 × 10^3千克/立方米 × 5 × 10^-5立方米 = 0.05千克 = 50克。\n(3) 金属小球完全浸没后水溢出，溢出水的质量等于最后测得的质量减去原本的质量加上金属小球的质量，也就是701克 - (600克 + 50克) - 81克 = 30克。溢出水的体积等于其质量除以水的密度，得30克 / (1克/立方厘米) = 30立方厘米。因为溢出的水体积等于金属小球的体积，所以金属小球的体积也是30立方厘米。金属小球的密度是其质量除以体积，即81克 / 30立方厘米 = 2.7克/立方厘米。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.2",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "二次称重法测量密度"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

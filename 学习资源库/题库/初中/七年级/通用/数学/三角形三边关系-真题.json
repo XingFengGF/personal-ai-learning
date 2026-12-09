@@ -1,0 +1,287 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:cf0cbe56278b45a48a464b04bbccdb82",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "【初步感知】（1）如图 1，已知 $\\vartriangle ABC$为等边三角形，点D为边$BC$  上一动点（点D不与点B，点C重合）．以  $AD$ 为边向右侧作等边 $\\vartriangle ADE$ ，连接$CE$ ．求证： $\\mathrm{△}ABD≌\\mathrm{△}ACE$ ；​​​​​​​‌【类比探究】（2）如图 2，若点D在边  $BC$的延长线上，随着动点D的运动位置不同，猜想并证明：①  $AB$与  $CE$的位置关系为：_；②线段  $EC$、  $AC$、  $CD$之间的数量关系为：_ ．【拓展应用】（3）如图 3，在等边  $\\vartriangle ABC$中， $AB=5$ ，点P是边  $AC$上一定点且$AP=2$ ，若点D为射线  $BC$上动点，以 $DP$  为边向右侧作等边 $\\vartriangle DPE$  ，连接  $CE$、 $BE$  ．请问：$PE$   $+BE$  是否有最小值？若有，请直接写出其最小值；若没有，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析（2）平行； $CE=AC+CD$（3）有最小值，5",
+    "values": [
+     "（1）见解析（2）平行； $CE=AC+CD$（3）有最小值，5"
+    ],
+    "expected": "（1）见解析（2）平行； $CE=AC+CD$（3）有最小值，5",
+    "reference": "（1）见解析（2）平行； $CE=AC+CD$（3）有最小值，5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $\\vartriangle ABC$ 和 $\\vartriangle ADE$ 是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=AC$ ， $AD=AE$ ， $\\angle BAC=\\angle DAE=60{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle BAC=\\angle DAE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BAC-\\angle DAC=\\angle DAE-\\angle DAC$"
+    },
+    {
+     "step": 5,
+     "text": "即 $\\angle BAD=\\angle CAE$"
+    },
+    {
+     "step": 6,
+     "text": "在 $\\mathrm{△}ABD$ 和 $△ACE$ 中，"
+    },
+    {
+     "step": 7,
+     "text": "$\\begin{cases}AB=AC\\\\\\angle BAD=\\angle CAE\\\\AD=AE\\end{cases}$  ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle ABD{\\rm{≌}}\\vartriangle ACE{\\rm{（}}{\\rm{S}}{\\rm{A}}{\\rm{S}}{\\rm{）}}$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）平行， $EC=AC+CD$ ，理由如下："
+    },
+    {
+     "step": 10,
+     "text": "由（1）得 $\\vartriangle ABD{\\rm{≌}}\\vartriangle ACE{\\rm{（}}{\\rm{S}}{\\rm{A}}{\\rm{S}}{\\rm{）}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle B=\\angle ACE=60{}^\\circ $ ， $CE{\\rm{=}}BD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle BAC=\\angle ACE=60{}^\\circ $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AB{\\rm{/\\mskip-4mu/}}CE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $CE=BD$ ， $AC=BC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $CE=BD=BC+CD=AC+CD$ ；"
+    },
+    {
+     "step": 16,
+     "text": "（3）有最小值，理由如下："
+    },
+    {
+     "step": 17,
+     "text": "如图，在射线 $BC$ 上取一点 $M$ ，使得 $DM=PC$ ，连接 $EM$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $\\vartriangle ABC$ 和 $\\vartriangle DPE$ 是等边三角形，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $PE=ED$ ， $\\angle DEP=\\angle ACB=60{}^\\circ $ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle ACD=180{}^\\circ -\\angle ACB=180{}^\\circ -60{}^\\circ =120{}^\\circ $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle ACD+\\angle DEP=120{}^\\circ +60{}^\\circ =180{}^\\circ $ ，"
+    },
+    {
+     "step": 23,
+     "text": "由三角形内角和为 $180{}^\\circ $ ，可知： $\\angle PCE+\\angle CEP+\\angle EPC=180{}^\\circ $ ， $\\angle ECD+\\angle CDE+\\angle CED=180{}^\\circ $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle PCE+\\angle CEP+\\angle EPC+\\angle ECD+\\angle CDE+\\angle CED=360{}^\\circ $ ，"
+    },
+    {
+     "step": 25,
+     "text": "又∵ $\\angle PCE+\\angle ECD+\\angle CEP+\\angle CED=\\angle ACD+\\angle DEP=180{}^\\circ $ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle EPC+\\angle CDE=360{}^\\circ -180{}^\\circ =180{}^\\circ $ ，"
+    },
+    {
+     "step": 27,
+     "text": "∵ $\\angle EDM+\\angle CDE=180{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $∠EPC=∠EDM$ ，"
+    },
+    {
+     "step": 29,
+     "text": "在 $ΔEPC$ 和 $ΔEDM$ 中，"
+    },
+    {
+     "step": 30,
+     "text": "$\\begin{cases}PE=ED\\\\\\angle EPC=\\angle EDM\\\\PC=DM\\end{cases}$  ，"
+    },
+    {
+     "step": 31,
+     "text": "$△EPC{\\rm{≌}}△EDM{\\rm{（}}{\\rm{S}}{\\rm{A}}{\\rm{S}}{\\rm{）}}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $EC{\\rm{=}}EM$ ， $\\angle PEC{\\rm{=}}\\angle DEM$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $\\angle PEC+\\angle CED{\\rm{=}}\\angle DEP=60{}^\\circ $ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle CEM=\\angle DEM+\\angle CED=60{}^\\circ $ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $ΔCEM$ 是等边三角形，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle ECD=60{}^\\circ $ ， $\\angle ACE=180{}^\\circ -\\angle ECD-\\angle ACB={{1}}{{8}}{{0}}{}^\\circ -60{}^\\circ -60{}^\\circ =60{}^\\circ $ ，"
+    },
+    {
+     "step": 37,
+     "text": "即点E在 $∠ACD$ 的角平分线上运动，"
+    },
+    {
+     "step": 38,
+     "text": "在射线 $CD$ 上截取 $CP^{′}=CP$ ，连接 $EP^{′}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "在 $ΔCEP$ 和 $ΔCEP^{′}$ 中，"
+    },
+    {
+     "step": 40,
+     "text": "$\\begin{cases}PC=P^{′}C\\\\\\angle PCE=\\angle P^{′}CE=60{}^\\circ \\\\CE=CE\\end{cases}$  ，"
+    },
+    {
+     "step": 41,
+     "text": "$△CEP{\\rm{≌}}△CEP^{′}{{\\rm{（}}}{\\rm{S}}{\\rm{A}}{\\rm{S}}{\\rm{）}}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $PE=P^{′}E$ ，"
+    },
+    {
+     "step": 43,
+     "text": "则 $BE+PE=BE+P^{′}E$ ，"
+    },
+    {
+     "step": 44,
+     "text": "由三角形三边关系可知， $BE+P^{′}E\\geqslant BP^{′}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "即当点E与点C重合， $BE+P^{′}E=BP^{′}$ 时， $PE+BE$ 有最小值 $BP^{′}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∵ $BP^{′}=BE+CP^{′}=BC+CP=3+2=5$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $BE+PE=BE+P^{′}E\\geqslant BP^{′}=5$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $BE+PE$ 最小值为5．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三角形三边关系",
+    "knowledge_points": [
+     "三角形三边关系",
+     "等边三角形的判定与性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a60dc848144d4b078f806345e3c3246a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $AB=3$ ， $AC=4$ ， $EF$ 垂直平分线段 $BC{\\rm ，\\mathit{P}}$ 是直线 $EF$ 上的任意一点，则 $\\vartriangle ABP$ 周长的最小值是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "7",
+    "expected": "7"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，连接 $PC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $EF$ 垂直平分线段 $BC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore PB=PC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore PA+PB=PA+PC\\geqslant AC=4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore PA+PB$ 的最小值为4，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\vartriangle ABP$ 的周长的最小值为 $3+4=7$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三角形三边关系",
+    "knowledge_points": [
+     "三角形三边关系",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

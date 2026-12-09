@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:15148aa5e85c4ef89858dcce3d23a7f3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设实数$$x$$，$$y$$，$$z$$，满足$$x+y+z=1$$，则$$M=xy+2yz+3xz$$的最大值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{2}{3}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{3}{4}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$1$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$M=xy+(2y+3x)z$$  $$=xy+(2y+3x)(1-x-y)$$  $$=-3{{x}^{2}}-4xy-2{{y}^{2}}+3x+2y$$  $$=-2\\left[ {{y}^{2}}+2\\left( x-\\frac{1}{2} \\right)y+{{\\left( x-\\frac{1}{2} \\right)}^{2}} \\right]-3{{x}^{2}}+3x+2{{\\left( x-\\frac{1}{2} \\right)}^{2}}$$  $$=-2{{\\left( y+x-\\frac{1}{2} \\right)}^{2}}-{{x}^{2}}+x+\\frac{1}{2}$$  $$=-2{{\\left( y+x-\\frac{1}{2} \\right)}^{2}}-{{\\left( x-\\frac{1}{2} \\right)}^{2}}+\\frac{3}{4}$$  $$\\leqslant \\frac{3}{4}$$．  当且仅当$$x=\\frac{1}{2}$$，$$y=0$$时，不等式取等号，  故$${{M}_{\\max }}=\\frac{3}{4}$$．  令$$y=1-x-z$$，代入$$M$$，则：  $$M=x\\left( 1-x-z \\right)+2\\left( 1-x-z \\right)z+3xz=x-{{x}^{2}}-xz+2z-2xz-2{{z}^{2}}+3xz$$  $$=-{{x}^{2}}+x-2{{z}^{2}}+2z=-{{\\left( x-\\frac{1}{2} \\right)}^{2}}-2{{\\left( z-\\frac{1}{2} \\right)}^{2}}+\\frac{3}{4}$$，$${{M}_{\\min }}=\\frac{3}{4}$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "题型：整体代入化简求值",
+    "knowledge_points": [
+     "题型：整体代入化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

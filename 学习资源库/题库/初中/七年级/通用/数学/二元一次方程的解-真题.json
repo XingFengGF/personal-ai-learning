@@ -1,0 +1,483 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:72f088f27d5e4df8a7aa385ea519553a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $\\begin{cases}x=1\\\\y=2\\end{cases}$ 是方程 $3x+my=5$ 的解，则 $m$ 的值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "$-1$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：将 $x=1$ ， $y=2$ 代入方程 $3x+my=5$ ，得"
+    },
+    {
+     "step": 2,
+     "text": "$3\\times 1+m\\times 2=5$ ,"
+    },
+    {
+     "step": 3,
+     "text": "$3+2m=5$ ,"
+    },
+    {
+     "step": 4,
+     "text": "解得 $m=1$ ，"
+    },
+    {
+     "step": 5,
+     "text": "因此，m的值为1，"
+    },
+    {
+     "step": 6,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "二元一次方程的解",
+    "knowledge_points": [
+     "二元一次方程的解"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:282adacd7f5b4895a6c60aa04d8581f3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【长沙市华益中学以公仆仁毅为魂，培育胸怀天下的担当；​​​​​​​‌让生命温暖而幸福，构建浸润心灵的港湾，在华益这里，每个梦想都被悉心呵护，每段青春都能璀璨生辉！】我们约定：如果 $\\begin{cases}x=x{{}_{0}}\\\\y=y{{}_{0}}\\end{cases}$ 是关于x，y的二元一次方程 $ax+by=c\\left ({a\\ne 0,b\\ne 0}\\right )$ 的一组解，我们不妨把这样的解写成点的坐标的形式 $P{{}_{0}}\\left ({x{{}_{0}},y{{}_{0}}}\\right )$ ，并把这样的点称为该方程的“解点”，若将“解点” $P{{}_{0}}\\left ({x{{}_{0}},y{{}_{0}}}\\right )$ 作关于x轴对称，得到对称点 $P{{}_{1}}$ ，再将 $P{{}_{1}}$ 向左移2个单位，向上移4个单位，得到点 $P{{}_{2}}$ ，若此时点 $P{{}_{2}}$ 也是二元一次方程 $ax+by=c$ 的一个“解点”，则把 $P{{}_{0}}\\left ({x{{}_{0}},y{{}_{0}}}\\right )$ 称为“温暖点”， $P{{}_{2}}$ 称为“幸福点”，一般地，一个二元一次方程存在无数个“解点”．（1）判断正误(真命题的打√，假命题的打×)①点 $\\left ({2,-4}\\right )$ 是二元一次方程 $3x+2y=2$ 的一个“解点”(_)；②若点 $M\\left ({m,m-2}\\right )$ 是二元一次方程 $2x-y=7$ 的一个“解点”，则点M与点 $\\left ({9,-11}\\right )$ 关于y轴对称．(_)；③点 $\\left ({2,0}\\right )$ 是二元一次方程 $2x+y=4$ 的“温暖点”(_)．（2）已知点 $T\\left ({a,b}\\right )$ 既是方程 $x-y=1$ 的“解点”又是方程 $x+2y=10$ 的“解点”，求关于x，y的二元一次方程 $ax+by=6$ 的“幸福点”；（3）已知 $P{{}_{0}}\\left ({x{{}_{0}},y{{}_{0}}}\\right )$ 是二元一次方程 $ax+by=c\\left ({a\\ne 0,b\\ne 0}\\right )$ 的“温暖点”．①请用含有字母a，b，c的代数式表示 $x{{}_{0}}$ ；②若 $x{{}_{0}}=2$ ，且 $b+c=3a-1$ ， $b\\leqslant 0$ ， $c\\geqslant 0$ ，求a的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1）① $\\times $ ；② $\\times $ ；③√（2） $\\left ({-1,\\frac {10}{3}}\\right )$（3）① $x{{}_{0}}=\\frac {a-2b+c}{a}$ ；② $\\frac {2}{7}\\leqslant a<\\frac {1}{2}$",
+    "values": [
+     "（1）① $\\times $ ；② $\\times $ ；③√（2） $\\left ({-1,\\frac {10}{3}}\\right )$（3）① $x{{}_{0}}=\\frac {a-2b+c}{a}$ ；② $\\frac {2}{7}\\leqslant a<\\frac {1}{2}$"
+    ],
+    "expected": "（1）① $\\times $ ；② $\\times $ ；③√（2） $\\left ({-1,\\frac {10}{3}}\\right )$（3）① $x{{}_{0}}=\\frac {a-2b+c}{a}$ ；② $\\frac {2}{7}\\leqslant a<\\frac {1}{2}$",
+    "reference": "（1）① $\\times $ ；② $\\times $ ；③√（2） $\\left ({-1,\\frac {10}{3}}\\right )$（3）① $x{{}_{0}}=\\frac {a-2b+c}{a}$ ；② $\\frac {2}{7}\\leqslant a<\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①当 $x=2$ ， $y=-4$ 时， $3x+2y=3\\times 2+2\\times \\left ({-4}\\right )=-2$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\begin{cases}x=2\\\\y=-4\\end{cases}$ 不是 $3x+2y=2$ 的解，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 点 $\\left ({2,-4}\\right )$ 不是二元一次方程 $3x+2y=2$ 的“解点”，"
+    },
+    {
+     "step": 4,
+     "text": "故答案为： $\\times $ ；"
+    },
+    {
+     "step": 5,
+     "text": "② $\\because $ 点 $M\\left ({m,m-2}\\right )$ 是二元一次方程 $2x-y=7$ 的一个“解点”，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore 2m-\\left ({m-2}\\right )=7$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $m=5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore M\\left ({5,3}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $ 点M与点 $\\left ({-5,3}\\right )$ 关于y轴对称，即点M与点 $\\left ({9,-11}\\right )$ 不关于y轴对称，"
+    },
+    {
+     "step": 10,
+     "text": "故答案为： $\\times $ ；"
+    },
+    {
+     "step": 11,
+     "text": "③ $\\because \\begin{cases}x=2\\\\y=0\\end{cases}$ 是二元一次方程 $2x+y=4$ 的解，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 点 $\\left ({2,0}\\right )$ 是二元一次方程 $2x+y=4$ 的“解点”，"
+    },
+    {
+     "step": 13,
+     "text": "点 $\\left ({2,0}\\right )$ 关于x轴对称的对称点为 $\\left ({2,0}\\right )$ ，"
+    },
+    {
+     "step": 14,
+     "text": "将点 $\\left ({2,0}\\right )$ 向左移2个单位，向上移4个单位可得点 $\\left ({0,4}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "又 $\\begin{cases}x=0\\\\y=4\\end{cases}$ 是二元一次方程 $2x+y=4$ 的解，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 点 $\\left ({2,0}\\right )$ 是二元一次方程 $2x+y=4$ 的“温暖点”；"
+    },
+    {
+     "step": 17,
+     "text": "故答案为：√；"
+    },
+    {
+     "step": 18,
+     "text": "（2）解：∵点 $T\\left ({a,b}\\right )$ 既是方程 $x-y=1$ 的“解点”又是方程 $x+2y=10$ 的“解点”，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\begin{cases}a-b=1\\\\a+2b=10\\end{cases}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "解得 $\\begin{cases}a=4\\\\b=3\\end{cases}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $ 二元一次方程 $ax+by=6$ 为 $4x+3y=6$ ，"
+    },
+    {
+     "step": 22,
+     "text": "设点 $\\left ({p,q}\\right )$ 是 $4x+3y=6$ 的“解点”，则 $4p+3q=6($ Ⅰ $)$ ，"
+    },
+    {
+     "step": 23,
+     "text": "点 $\\left ({p,q}\\right )$ 关于x轴对称点为 $\\left ({p,-q}\\right )$ ，将点 $\\left ({p,-q}\\right )$ 向左移2个单位，向上移4个单位可得点 $\\left ({p-2,-q+4}\\right )$ ，"
+    },
+    {
+     "step": 24,
+     "text": "根据题意，点 $\\left ({p-2,-q+4}\\right )$ 也是 $4x+3y=6$ 的“解点”，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore 4\\left ({p-2}\\right )+3\\left ({-q+4}\\right )=6($ Ⅱ $)$ ，"
+    },
+    {
+     "step": 26,
+     "text": "由 $($ Ⅰ $)$ ， $($ Ⅱ $)$ 解得 $\\begin{cases}p=1\\\\q=\\frac {2}{3}\\end{cases}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore p-2=1-2=-1$ ， $-q+4=-\\frac {2}{3}+4=\\frac {10}{3}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore $ 二元一次方程 $4x+3y=6$ 的“幸福点”为 $\\left ({-1,\\frac {10}{3}}\\right )$ ；"
+    },
+    {
+     "step": 29,
+     "text": "（3）解：① $P{{}_{0}}\\left ({x{{}_{0}},y{{}_{0}}}\\right )$ 关于x轴的对称点为 $\\left ({x{{}_{0}},-y{{}_{0}}}\\right )$ ，将点 $\\left ({x{{}_{0}},-y{{}_{0}}}\\right )$ 向左移2个单位，向上移4个单位可得点 $\\left ({x{{}_{0}}-2,-y{{}_{0}}+4}\\right )$ ，"
+    },
+    {
+     "step": 30,
+     "text": "根据题意， $P{{}_{0}}\\left ({x{{}_{0}}，y{{}_{0}}}\\right )$ 和点 $\\left ({x{{}_{0}}-2,-y{{}_{0}}+4}\\right )$ 都是 $ax+by=c$ 的“解点”，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore \\begin{cases}ax{{}_{0}}+by{{}_{0}}=c\\\\a\\left ({x{{}_{0}}-2}\\right )+b\\left ({-y{{}_{0}}+4}\\right )=c\\end{cases}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "解得 $x{{}_{0}}=\\frac {a-2b+c}{a}$ ；"
+    },
+    {
+     "step": 33,
+     "text": "② $\\because x{{}_{0}}=2$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore \\frac {a-2b+c}{a}=2$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore -2b+c=a$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\because b+c=3a-1$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore b=\\frac {2a-1}{3}$ ， $c=\\frac {7a-2}{3}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\because b\\leqslant 0$ ， $c\\geqslant 0$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore \\frac {2a-1}{3}\\leqslant 0$ 且 $\\frac {7a-2}{3}\\geqslant 0$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore \\frac {2}{7}\\leqslant a\\leqslant \\frac {1}{2}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\because a\\ne 0$ ， $b\\ne 0$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore \\frac {2}{7}\\leqslant a<\\frac {1}{2}.$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "二元一次方程的解",
+    "knowledge_points": [
+     "二元一次方程的解",
+     "加减消元法解二元一次方程组",
+     "坐标与图形变化——平移",
+     "坐标与图形变化——轴对称"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fbada2feb7b146f7b08458513a9bbc0c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某科研团队对两款仿生机器人A，B进行步行性能测试，计划让一台A型机器人和一台B型机器人共同完成步行接力任务，A型机器人走一段路程后立即由B型机器人接着走．在接力测试中发现：A型机器人走10步，接着B型机器人走8步，共需要14秒；​​​​​​​‌A型机器人走15步，接着B型机器人走20步，共需要27秒．（1）求A型机器人和B型机器人走一步各需要多少秒？（2）已知A型机器人的单步步长为75厘米，B型机器人的单步步长为65厘米，在一次接力测试中，一台A型机器人和一台B型机器人需共同完成一段30米的接力任务，每台机器人的总步数均为整数，求完成这次接力任务的时间可能是多少秒？",
+   "options": [],
+   "answer": {
+    "value": "（1）A型机器人走一步需要 $0.8$ 秒，B型机器人走一步需要 $0.75$ 秒；（2）完成接力任务的时间可能为 $32.85$ 秒， $33.7$ 秒， $34.55$ 秒．",
+    "values": [
+     "（1）A型机器人走一步需要 $0.8$ 秒，B型机器人走一步需要 $0.75$ 秒；（2）完成接力任务的时间可能为 $32.85$ 秒， $33.7$ 秒， $34.55$ 秒．"
+    ],
+    "expected": "（1）A型机器人走一步需要 $0.8$ 秒，B型机器人走一步需要 $0.75$ 秒；（2）完成接力任务的时间可能为 $32.85$ 秒， $33.7$ 秒， $34.55$ 秒．",
+    "reference": "（1）A型机器人走一步需要 $0.8$ 秒，B型机器人走一步需要 $0.75$ 秒；（2）完成接力任务的时间可能为 $32.85$ 秒， $33.7$ 秒， $34.55$ 秒．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设A型机器人走一步需要a秒，B型机器人走一步需要b秒"
+    },
+    {
+     "step": 2,
+     "text": "由题意可得 $\\begin{cases}10a+8b=14\\\\15a+20b=27\\end{cases}$"
+    },
+    {
+     "step": 3,
+     "text": "解得 $\\begin{cases}a=0.8\\\\b=0.75\\end{cases}$"
+    },
+    {
+     "step": 4,
+     "text": "答：A型机器人走一步需要 $0.8$ 秒，B型机器人走一步需要 $0.75$ 秒；"
+    },
+    {
+     "step": 5,
+     "text": "（2）设A型机器人走了m步，B型机器人走了n步"
+    },
+    {
+     "step": 6,
+     "text": "由题意可得 $75m+65n=3000$"
+    },
+    {
+     "step": 7,
+     "text": "$m=40-\\frac {13}{15}n$"
+    },
+    {
+     "step": 8,
+     "text": "因为m、n为正整数，n为15的整数倍，"
+    },
+    {
+     "step": 9,
+     "text": "$\\begin{cases}m=27\\\\n=15\\end{cases}$ ， $\\begin{cases}m=14\\\\n=30\\end{cases}$ ， $\\begin{cases}m=1\\\\n=45\\end{cases}$"
+    },
+    {
+     "step": 10,
+     "text": "当 $\\begin{cases}m=27\\\\n=15\\end{cases}$ 时，完成接力任务的时间为 $27\\times 0.8+15\\times 0.75=32.85$ （秒）"
+    },
+    {
+     "step": 11,
+     "text": "当 $\\begin{cases}m=14\\\\n=30\\end{cases}$ 时，完成接力任务的时间为 $14\\times 0.8+30\\times 0.75=33.7$ （秒）"
+    },
+    {
+     "step": 12,
+     "text": "当 $\\begin{cases}m=1\\\\n=45\\end{cases}$ 时，完成接力任务的时间为 $1\\times 0.8+45\\times 0.75=34.55$ （秒）"
+    },
+    {
+     "step": 13,
+     "text": "答：完成接力任务的时间可能为 $32.85$ 秒， $33.7$ 秒， $34.55$ 秒．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "二元一次方程的解",
+    "knowledge_points": [
+     "二元一次方程的解",
+     "行程问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a4c9c2727b9943eea9a4d29efad758f4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知关于 $x$ ， $y$ 的方程组 $\\begin{cases}x+2y=k\\\\2x+3y=3k-1\\end{cases}$ ，以下结论：①当 $k=0$ 时，方程组的解也是方程 $3x+5y=1$ 的解；​​​​​​​‌②存在实数 $k$ ，使得 $x+y=0$ ；③不论 $k$ 取什么实数， $x+3y$ 的值始终不变；④若将方程组的每一组解都写成有序数对 $\\left ({x,y}\\right )$ ，并在坐标系中描出所有点，则这些点不可能落在第三象限．其中正确的序号是．",
+   "options": [],
+   "answer": {
+    "value": "②③④",
+    "expected": "②③④"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：当 $k=0$ 时，"
+    },
+    {
+     "step": 2,
+     "text": "方程组为 $\\begin{cases}x+2y=0\\left ({1}\\right )\\\\2x+3y=-1\\left ({2}\\right )\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "（1）+（2）得： $3x+5y=-1$ ；故①不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\begin{cases}x+2y=k\\left ({3}\\right )\\\\2x+3y=3k-1\\left ({4}\\right )\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "（4） $-$ （3）得： $x+y=2k-1$ ；"
+    },
+    {
+     "step": 6,
+     "text": "∵ $x+y=0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $2k-1=0$ ，解得 $k=\\frac {1}{2}$ ，故②符合题意；"
+    },
+    {
+     "step": 8,
+     "text": "∵ $\\begin{cases}x+2y=k\\left ({3}\\right )\\\\2x+3y=3k-1\\left ({4}\\right )\\end{cases}$"
+    },
+    {
+     "step": 9,
+     "text": "∴（3）+（4）得： $3x+5y=4k-1$ ；"
+    },
+    {
+     "step": 10,
+     "text": "而 $x+y=2k-1$ 可得 $2x+2y=4k-2$ ；"
+    },
+    {
+     "step": 11,
+     "text": "∴ $3x+5y-2x-2y=4k-1-4k+2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $x+3y=1$ ，故③符合题意；"
+    },
+    {
+     "step": 13,
+     "text": "∵ $\\begin{cases}x+2y=k\\\\2x+3y=3k-1\\end{cases}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "解方程组可得： $\\begin{cases}x=3k-2\\\\y=1-k\\end{cases}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "当 $\\begin{cases}3k-2<0\\\\1-k<0\\end{cases}$ 时，"
+    },
+    {
+     "step": 16,
+     "text": "解 $3k-2<0$ 可得： $k<\\frac {2}{3}$ ；"
+    },
+    {
+     "step": 17,
+     "text": "解 $1-k}}1$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴不等式组无解，"
+    },
+    {
+     "step": 19,
+     "text": "∴将方程组的每一组解都写成有序数对 $\\left ({x,y}\\right )$ ，并在坐标系中描出所有点，则这些点不可能落在第三象限；故④符合题意"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "二元一次方程的解",
+    "knowledge_points": [
+     "二元一次方程的解",
+     "加减消元法解二元一次方程组",
+     "解一元一次不等式组",
+     "点的坐标"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

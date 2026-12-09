@@ -1,0 +1,182 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3545579de37c40aaa8550e797332101c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知：线段 ${\\rm \\mathit{a}，}∠AOB$ ，求作：等腰 $△COD$ ，使得点 $C$ 、 $D$ 分别在 $OA$ 、 $OB$ 上，且底边 $CD$ 上的高长为 $3a$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "见详解",
+    "values": [
+     "见详解"
+    ],
+    "expected": "见详解",
+    "reference": "见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图， $\\vartriangle OCD$ 即为所求；"
+    },
+    {
+     "step": 3,
+     "text": "理由：由作图可得： $OQ=3a$ ， $\\angle AOQ=\\angle BOQ$ ， $CD\\bot OQ$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle OQC=\\angle OQD=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $OQ=OQ$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\vartriangle COQ≌\\vartriangle DOQ$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $OC=OD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle OCD$ 即为所求."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "尺规作图——作角平分线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:34ce792fdbd54766880c3acc9ae6fd2a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "以点A为顶点作两个等腰直角三角形（ $\\vartriangle ABC$ ， $\\vartriangle ADE$ ），如图1所示放置，使得一直角边重合，连接 $BD$ ， $CE$ ．(1)说明 $BD=CE$ ；​​​​​​​‌(2)延长 $BD$ ，交 $CE$ 于点F，求证： $BD\\bot CE$ ；(3)若如图2放置，上面的结论还成立吗？请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1)证明见解析(2)证明见解析(3)成立，理由见解析",
+    "values": [
+     "(1)证明见解析(2)证明见解析(3)成立，理由见解析"
+    ],
+    "expected": "(1)证明见解析(2)证明见解析(3)成立，理由见解析",
+    "reference": "(1)证明见解析(2)证明见解析(3)成立，理由见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：在 $\\vartriangle ADB$ 和 $\\mathrm{△}AEC$ 中，"
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}AD=AE\\\\\\angle DAB=\\angle EAC=90{}\\degree \\\\AB=AC\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\vartriangle ADB≌\\vartriangle AEC\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BD=CE$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：∵ $△ADB\\mathrm{≌}△AEC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle DBA=\\angle ECA$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle BDA=\\angle CDF$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle BFC=180{}\\degree -\\angle ACE-\\angle CDF=180{}\\degree -\\angle DBA-\\angle BDA=\\angle DAB=90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BD\\bot CE$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（3）证明： $BD\\bot CE$ ， $BD=CE$ 成立，"
+    },
+    {
+     "step": 11,
+     "text": "理由如下：∵ $\\vartriangle ABC$ ， $\\vartriangle ADE$ 是等腰直角三角形，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AB=AC,AD=AE,\\angle BAC=\\angle EAD=90{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle BAC+\\angle CAD=\\angle EAD+\\angle CAD$ ，即 $\\angle BAD=\\angle CAE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "在 $\\vartriangle ADB$ 和 $\\mathrm{△}AEC$ 中，"
+    },
+    {
+     "step": 15,
+     "text": "$\\begin{cases}AD=AE\\\\\\angle DAB=\\angle EAC\\\\AB=AC\\end{cases}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\vartriangle ADB≌\\vartriangle AEC\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle ABF=\\angle ACF$ ， $BD=CE$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle BFC=\\angle BAC=90{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $BD\\bot CE$ ， $BD=CE$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

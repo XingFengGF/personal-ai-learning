@@ -1,0 +1,870 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0fd92519ddc84e648bc3fa27b26ea61b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，菱形 $ABCD$ 中， $\\angle A=60{}^\\circ $ ，F，E分别为 $AD,BD$ 边上的点，且 $DE=AF,CF$ 交 $BD$ 于点G， $AD=2$ ．（1）求证： $CE=BF$ ；​​​​​​​‌（2）当E点和G点重合时，求 $DF$ 的长；（3）如图2，延长 $CE$ 交 $BF$ 于点H，连接 $HG$ ，当F为 $AD$ 的中点时，求证： $GH\\bot BF$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2） $\\sqrt {5}-1$ ；（3）见解析",
+    "values": [
+     "（1）见解析；（2） $\\sqrt {5}-1$ ；（3）见解析"
+    ],
+    "expected": "（1）见解析；（2） $\\sqrt {5}-1$ ；（3）见解析",
+    "reference": "（1）见解析；（2） $\\sqrt {5}-1$ ；（3）见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵四边形 $ABCD$ 为菱形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=BC=CD=DA$ ， $\\angle DCB=\\angle A=60{}^\\circ $ ．"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\mathrm{△}ABD$ 与 $\\mathrm{△}BCD$ 是等边三角形"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB=BC=CD=DA=BD=2$ ， $\\angle EDC=60{}^\\circ $ ．"
+    },
+    {
+     "step": 5,
+     "text": "∵ $DE=AF,\\angle EDC=\\angle A=60{}^\\circ ,AB=CD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\mathrm{△}ABF\\mathrm{≌}\\mathrm{△}DCE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CE=BF$ ．"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：设 $DF=x$ ．"
+    },
+    {
+     "step": 9,
+     "text": "∵四边形 $ABCD$ 为菱形，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $DF//BC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {DF}{BC}=\\frac {DE}{BE}$ ，即 $\\frac {x}{2}=\\frac {2-x}{x}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "解得 $x=\\sqrt {5}-1$ 或 $x=-\\sqrt {5}-1$ （舍去）．"
+    },
+    {
+     "step": 13,
+     "text": "故 $DF$ 的长是 $\\sqrt {5}-1$ ．"
+    },
+    {
+     "step": 14,
+     "text": "（3）证明：证明：∵F为 $AD$ 的中点， $\\mathrm{△}ABD$ 是等边三角形"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle DBF=30\\mathrm{°}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle FBC=\\angle FBD+\\angle DBC=90{}^\\circ $ ．"
+    },
+    {
+     "step": 17,
+     "text": "∵ $DF//BC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\frac {DF}{BC}=\\frac {DG}{GB}$"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\frac {DF}{BC}=\\frac {DG}{BD-DG}$ 即： $\\frac {1}{2}=\\frac {DG}{2-DG}$ ,解得 $DG=\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $DE=AF=\\frac {1}{2}AD=1$ ， $\\mathrm{△}ABD$ 与 $\\mathrm{△}BCD$ 是等边三角形，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $GE=DE-DG=1-\\frac {2}{3}=\\frac {1}{3}$ ． $\\angle DBH=\\angle ECB=30{}^\\circ $ , $\\angle HBC=\\angle CEB=90{}^\\circ $"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\vartriangle HEB∽\\vartriangle BEC$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {HE}{BE}=\\frac {BE}{CE}=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $HE=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {GE}{HE}=\\frac {\\frac {1}{3}}{\\frac {\\sqrt {3}}{3}}=\\frac {\\sqrt {3}}{3}$ ，即 ${\\tan}\\angle GHE=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle GHE=30{}^\\circ $ ．"
+    },
+    {
+     "step": 27,
+     "text": "又∵ $\\angle HCB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $GH//BC$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $GH\\bot BF$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值",
+     "相似三角形的综合问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:968e8b417594441391aae608ea283157",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $\\vartriangle ABC$ 是等腰直角三角形， $∠ACB=90{^{\\circ }}$ ，以BC为边向外作等边三角形 ${\\rm \\mathit{BCD}，}CE\\bot AB$ ，连接AD交CE于点F，交BC于点G，过点C作 $CH\\bot AD$ 交AB于点H．下列结论： $①CF=CG$ ； $②\\vartriangle CFG{\\rm ∽}$  $\\vartriangle DBG$ ； $③CF=\\left ({\\sqrt {3}-1}\\right )EF$ ； $④{\\rm{t}}{\\rm{a}}{\\rm{n}}∠CDA=2-\\sqrt {3}.​​​​​​​‌$ 则正确的结论是$.($ 填序号 $)$",
+   "options": [],
+   "answer": {
+    "value": "②③④",
+    "expected": "②③④"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题可知,∠CAE=∠ACE=45°,∠BCD=60°,AC=CD=BD=BC,"
+    },
+    {
+     "step": 2,
+     "text": "∴ ${\\rm ∠\\mathit{ACD}=150°}$ ,"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\rm ∠\\mathit{CDA}=∠\\mathit{CAD}=15°}$ ,"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\rm ∠\\mathit{FCG}=∠\\mathit{BDG}=45°}$ ,"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\vartriangle CFG\\,∽\\vartriangle DBG$ , ②正确, ①错误,"
+    },
+    {
+     "step": 6,
+     "text": "∵易证 ${\\rm ∠\\mathit{FAE}=30°}$ ,设EF=x,则 ${\\rm \\mathit{AE}=\\mathit{CE}=}\\sqrt {3}x$ ,"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CF=\\left ({\\sqrt {3}-1}\\right )EF$ , ③正确,"
+    },
+    {
+     "step": 8,
+     "text": "设CH与AD交点为O,易证 ${\\rm ∠\\mathit{FCO}=30°}$ ,"
+    },
+    {
+     "step": 9,
+     "text": "设OF=y,则CF=2y,由③可知,"
+    },
+    {
+     "step": 10,
+     "text": "EF=（ $\\sqrt {3}+1$ ）y,"
+    },
+    {
+     "step": 11,
+     "text": "∴AF=（ $2\\sqrt {3}+2$ ）y,"
+    },
+    {
+     "step": 12,
+     "text": "在Rt△AOC中, ${{ }}{\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle CDA=\\frac {OC}{OA}=2-\\sqrt {3}$ ."
+    },
+    {
+     "step": 13,
+     "text": "故②③④正确."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值",
+     "相似三角形的判定",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b70931f48e2242ea852cba28ed3226ca",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在菱形 $ABCD$ 中， ${\\tan}A=\\sqrt {3}$ ，点 $E$ 、 $F$ 分别是 $AB$ 、 $AD$ 上任意的点（不与端点重合），且 $AE=DF$ ，连接 $BF$ 与 $DE$ 相交于点 $G$ ，连接 $CG$ 与 $BD$ 相交于点 $H$ ，给出如下几个结论：① $△AED≌△DFB$ ；​​​​​​​‌② $\\angle BGE$ 的大小为定值；③ $\\frac {GH}{DH}=\\frac {BH}{BG}$ ；④若 $AF=2DF$ ，则 $BF=7GF$ ．其中正确结论的序号为．",
+   "options": [],
+   "answer": {
+    "value": "①②④",
+    "expected": "①②④"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：①∵ABCD为菱形，"
+    },
+    {
+     "step": 2,
+     "text": "∴AB=AD．"
+    },
+    {
+     "step": 3,
+     "text": "∵ ${\\tan}A=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠A=∠BCD==60°．"
+    },
+    {
+     "step": 5,
+     "text": "∵AB=BD，"
+    },
+    {
+     "step": 6,
+     "text": "∴△ABD为等边三角形，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠A=∠BDF=60°，AD=BD．"
+    },
+    {
+     "step": 8,
+     "text": "在△AED和△DFB中，"
+    },
+    {
+     "step": 9,
+     "text": "$\\begin{cases}AE=DF\\\\\\angle A=\\angle BDF\\\\AD=BD\\end{cases}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴△AED≌△DFB，正确；"
+    },
+    {
+     "step": 11,
+     "text": "②∵△AED≌△DFB，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠ADE=∠DBF，"
+    },
+    {
+     "step": 13,
+     "text": "∴∠BGE=∠BDG+∠DBG=∠BDG+∠ADE=60°，正确．"
+    },
+    {
+     "step": 14,
+     "text": "③∵∠BGE=60°，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠BGD =120°，"
+    },
+    {
+     "step": 16,
+     "text": "∴∠BGD+∠BCD=180°，"
+    },
+    {
+     "step": 17,
+     "text": "∴点B、C、D、G四点共圆，"
+    },
+    {
+     "step": 18,
+     "text": "∴∠BCG=∠BDG，"
+    },
+    {
+     "step": 19,
+     "text": "∵∠BHC=∠GHD，"
+    },
+    {
+     "step": 20,
+     "text": "∴△GHD∽△BHC，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\frac {GH}{DH}=\\frac {BH}{CH}$ ，故③错误；"
+    },
+    {
+     "step": 22,
+     "text": "④过点F作FP//AE于P点．"
+    },
+    {
+     "step": 24,
+     "text": "∵AF=2FD，"
+    },
+    {
+     "step": 25,
+     "text": "∴FP：AE=DF：DA=1：3，"
+    },
+    {
+     "step": 26,
+     "text": "∵AE=DF，AB=AD，"
+    },
+    {
+     "step": 27,
+     "text": "∴BE=AF，"
+    },
+    {
+     "step": 28,
+     "text": "∴BE=2AE，"
+    },
+    {
+     "step": 29,
+     "text": "∴FP：BE=1：6=FG：BG，"
+    },
+    {
+     "step": 30,
+     "text": "即BG=6GF，"
+    },
+    {
+     "step": 31,
+     "text": "∴BF=7GF，正确．"
+    },
+    {
+     "step": 32,
+     "text": "综上所述，正确的结论有①②④．"
+    },
+    {
+     "step": 33,
+     "text": "故答案为：①②④．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值",
+     "菱形的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:88e9aed0e73e4df3af6c1075cef274d8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "计算： $-1{^{2018}}$ + $\\sqrt {12}$ -（π-3）^{0}- $\\left |{{\\rm{ }}{\\rm{t}}{\\rm{a}}{\\rm{n}}60{}^\\circ -2}\\right |$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "3 $\\sqrt {3}-4$",
+    "values": [
+     "3 $\\sqrt {3}-4$"
+    ],
+    "expected": "3 $\\sqrt {3}-4$",
+    "reference": "3 $\\sqrt {3}-4$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式=-1+ $2\\sqrt {3}$ -1- $\\left |{\\sqrt {3}-2}\\right |$"
+    },
+    {
+     "step": 2,
+     "text": "=-2+ $2\\sqrt {3}$ + $\\sqrt {3}$ -2"
+    },
+    {
+     "step": 3,
+     "text": "=3 $\\sqrt {3}$ -4."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值",
+     "零指数幂",
+     "负整数指数幂"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a5c456eb11a84d3eb0e7322edcab365f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "计算：（1）3tan^{2}30°＋ $\\sqrt {3}$tan60°－2sin^{2}45°；​​​​​​​‌（2）(2019－π)^{0}－4cos30°＋ ${\\left({\\frac {1}{2}}\\right)^{-2}}$ ＋|1－ $\\sqrt {3}$ |．",
+   "options": [],
+   "answer": {
+    "value": "（1）3；（2） $4-\\sqrt {3}$",
+    "values": [
+     "（1）3；（2） $4-\\sqrt {3}$"
+    ],
+    "expected": "（1）3；（2） $4-\\sqrt {3}$",
+    "reference": "（1）3；（2） $4-\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）原式= $3\\times {\\left({\\frac {\\sqrt {3}}{3}}\\right)^{2}}+\\sqrt {3}\\times \\sqrt {3}-2\\times {\\left({\\frac {\\sqrt {2}}{2}}\\right)^{2}}=1+3-1=3$ ；"
+    },
+    {
+     "step": 2,
+     "text": "（2）原式= $1-4\\times \\frac {\\sqrt {3}}{2}+4+\\sqrt {3}-1=4-\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4364a60b38cd40e38a3d2adedbd2476c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某阶梯的形状如图所示，其中线段 $AB=BC$ ， $AB$ 部分的坡角为 $45{}^\\circ $ ， $BC$ 部分的坡角为 $30{}^\\circ $ ， $AD=1.​​​​​​​‌5{\\rm{m}}$ ．如果每个台阶的高不超过 $20{\\rm{c}}{\\rm{m}}$ ，那么这一阶梯至少有多少个台阶？（最后一个台阶的高不足 $20{\\rm{c}}{\\rm{m}}$ 时，按一个台阶计算）",
+   "options": [],
+   "answer": {
+    "value": "至少有13个台阶",
+    "values": [
+     "至少有13个台阶"
+    ],
+    "expected": "至少有13个台阶",
+    "reference": "至少有13个台阶"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵AB部分的坡角为45°，AD＝1.5m，"
+    },
+    {
+     "step": 2,
+     "text": "∴BD＝AD＝1.5m，"
+    },
+    {
+     "step": 3,
+     "text": "∴AB＝ $\\frac {3}{2}\\sqrt {2}$  m，"
+    },
+    {
+     "step": 4,
+     "text": "∵AB＝BC，"
+    },
+    {
+     "step": 5,
+     "text": "∴BC＝ $\\frac {3}{2}\\sqrt {2}$  m，"
+    },
+    {
+     "step": 6,
+     "text": "∵BC部分的坡角为30°，"
+    },
+    {
+     "step": 7,
+     "text": "∴EC＝ $\\frac {1}{2}$BC＝ $\\frac {3\\sqrt {2}}{4}$ m，"
+    },
+    {
+     "step": 8,
+     "text": "∴BD＋CE＝ $\\frac {3}{2}{{+}}\\frac {3\\sqrt {2}}{4}$ （m），"
+    },
+    {
+     "step": 9,
+     "text": "∵每个台阶的高不超过20cm，"
+    },
+    {
+     "step": 10,
+     "text": "∴至少有台阶的数量为（ $\\frac {3}{2}{{+}}\\frac {3\\sqrt {2}}{4}$ ）×100÷20≈13．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a9eebd850fa04ae1855dfd41bdd976ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1， $\\vartriangle ABC$ 中， $AB=AC$ ， ${\\sin}B=\\frac {3}{5}$ ， $D$ 为 $BC$ 上一动点，且 $\\angle ADE=\\angle B$ ， $DE$ 与 $BA$ 的延长线交于点 $F$ ，连接 $CF$ ．（1）①求证： $\\mathrm{△}ABD\\mathrm{∽}\\mathrm{△}DCE$ ；​​​​​​​‌②若 $AB=10$ ，当 $AD\\bot AB$ 时，求 $EF$ 的长；（2）如图2，当 $AD=AF$ 时，求证： $AC$ 平分 $\\angle BCF$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1）①详见解析；② $EF=\\frac {27}{4}$ ；（2）详见解析",
+    "values": [
+     "（1）①详见解析；② $EF=\\frac {27}{4}$ ；（2）详见解析"
+    ],
+    "expected": "（1）①详见解析；② $EF=\\frac {27}{4}$ ；（2）详见解析",
+    "reference": "（1）①详见解析；② $EF=\\frac {27}{4}$ ；（2）详见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①证明：∵ $AB=AC$"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle B=\\angle ACB$ ．"
+    },
+    {
+     "step": 3,
+     "text": "又∵ $\\angle ADE=\\angle B$ ， $\\angle ADC=\\angle B+\\angle BAD=\\angle ADE+\\angle CDE,$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle EDC=\\angle BAD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\mathrm{△}ABD\\mathrm{∽}\\mathrm{△}DCE$ ．"
+    },
+    {
+     "step": 6,
+     "text": "②解：如图，取 $BC$ 中点 $G$ ，连接 $AG$ ，则 $AG⊥BC$ ．"
+    },
+    {
+     "step": 8,
+     "text": "∵ $AB=10$ ， ${\\sin}B=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AG=10{\\sin}B=6$ ， $BG=\\sqrt {10{^{2}}-6{^{2}}}=8$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BC=16$ ．"
+    },
+    {
+     "step": 11,
+     "text": "∵ $AG⊥BC$ ， $AD\\bot AB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle AGB=\\angle AGD=\\angle BAD=90{}^\\circ ,$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle B+\\angle BAG=90{}^\\circ =\\angle BAG+\\angle DAG,$"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle B=\\angle DAG$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $△AGB∽△DGA$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\frac {AG}{GD}=\\frac {BG}{AG}$ ，即 $\\frac {6}{GD}=\\frac {8}{6}$ ， $GD=\\frac {9}{2}$ ．"
+    },
+    {
+     "step": 17,
+     "text": "∴ $BD=\\frac {25}{2}$ ， $DC=16-\\frac {25}{2}=\\frac {7}{2}$ ．"
+    },
+    {
+     "step": 18,
+     "text": "∵ $\\angle ADE=\\angle B$ ，∴ $\\angle BDF=90{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $AG/\\mskip-4mu/DF$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\frac {BG}{BD}=\\frac {AG}{FD}$ ，即 $\\frac {8}{\\frac {25}{2}}=\\frac {6}{FD}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $FD=\\frac {75}{8}$ ．"
+    },
+    {
+     "step": 22,
+     "text": "∵ $DE/\\mskip-4mu/GA$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {DC}{GC}=\\frac {DE}{GA}$ ，即 $\\frac {\\frac {7}{2}}{8}=\\frac {DE}{6}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $DE=\\frac {21}{8}$ ．"
+    },
+    {
+     "step": 25,
+     "text": "∴ $EF=\\frac {75}{8}-\\frac {21}{8}=\\frac {27}{4}$ ．"
+    },
+    {
+     "step": 26,
+     "text": "（2）证明：∵ $AD=AF$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle ADF=\\angle AFD$ ．"
+    },
+    {
+     "step": 28,
+     "text": "∵ $\\angle B=\\angle ADE$ ， $\\angle B=\\angle ACB$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\angle DCE=\\angle AFE$ ．"
+    },
+    {
+     "step": 30,
+     "text": "又∵ $\\angle AEF=\\angle DEC$ ．"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\mathrm{△}AEF\\mathrm{∽}\\mathrm{△}DEC$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\frac {AE}{DE}=\\frac {EF}{EC}$ ．"
+    },
+    {
+     "step": 33,
+     "text": "又∵ $\\angle AED=\\angle FEC$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $△AED∽△FEC$ ．"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\angle ADE=\\angle FCE$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle FCE=\\angle ACB$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $AC$ 平分 $\\angle BCF$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4b1642d29989432089f91ae42ffe0dd7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "计算： $\\left |{-\\sqrt {3}}\\right |-2{\\rm{s}}{\\rm{i}}{\\rm{n}}60{}\\degree +π{^{0}}$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "1",
+    "values": [
+     "1"
+    ],
+    "expected": "1",
+    "reference": "1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：原式 $=\\sqrt {3}-2\\times \\frac {\\sqrt {3}}{2}+1$  $=\\sqrt {3}-\\sqrt {3}+1$  $=1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值",
+     "零指数幂"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:40e8dfa8e984449abcea037e6a71b57a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某校“综合与实践”小组采用无人机辅助的方法测量一座桥的长度．如图，桥AB是水平并且笔直的，测量过程中，小组成员遥控无人机飞到桥AB的上方120米的点C处悬停，此时测得桥两端A，B两点的俯角分别为60°和45°，则桥AB的长度是米（结果保留根号）．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({40\\sqrt {3}+120}\\right )$",
+    "values": [
+     "$\\left ({40\\sqrt {3}+120}\\right )$"
+    ],
+    "expected": "$\\left ({40\\sqrt {3}+120}\\right )$",
+    "reference": "$\\left ({40\\sqrt {3}+120}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图示：过点C作CD⊥AB，垂足为D，"
+    },
+    {
+     "step": 3,
+     "text": "由题意得，∠MCA=∠A=60°，∠NCB=∠B=45°，CD=120（米），"
+    },
+    {
+     "step": 4,
+     "text": "在Rt△ACD中， $AD=\\frac {CD}{{\\tan}60{}^\\circ }=\\frac {120}{\\sqrt {3}}=40\\sqrt {3}$ （米），"
+    },
+    {
+     "step": 5,
+     "text": "在Rt△BCD中，"
+    },
+    {
+     "step": 6,
+     "text": "∵∠CBD=45°，"
+    },
+    {
+     "step": 7,
+     "text": "∴BD=CD=120（米），"
+    },
+    {
+     "step": 8,
+     "text": "∴AB=AD+BD=（ $40\\sqrt {3}$ +120）（米）．"
+    },
+    {
+     "step": 9,
+     "text": "答：桥AB的长度为（ $40\\sqrt {3}$ +120）米．"
+    },
+    {
+     "step": 10,
+     "text": "故答案是： $\\left ({120+40\\sqrt {3}}\\right )$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "特殊角的三角函数值",
+    "knowledge_points": [
+     "特殊角的三角函数值",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

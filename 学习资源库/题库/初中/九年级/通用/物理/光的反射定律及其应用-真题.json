@@ -1,0 +1,115 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a7f1dd972f014af5838659be9567eb19",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "（1）如图所示，木块的长度是cm；（2）如图所示，电阻箱的示数为Ω；（3）如图所示，MN是平面镜，OP是法线。​​​​​​​‌一束光入射到平面镜上的O点后沿OC方向射出，已知ÐPOA=ÐMOB=ÐNOC=30°。则这束光是沿着图中的（选填“AO”或“BO”）方向射入，它的入射角大小等于°。",
+   "options": [],
+   "answer": {
+    "value": "2.20；1973；BO；60",
+    "expected": "2.20；1973；BO；60"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]由图可知，刻度尺的分度值是1mm，木块的左端从0刻度开始，右端刻度值是2.20cm，因此木块的长度为2.20cm。"
+    },
+    {
+     "step": 2,
+     "text": "（2）[2]该电阻箱的示数"
+    },
+    {
+     "step": 3,
+     "text": "R=1×1000Ω+9×100Ω+7×10Ω+3×1Ω=1973Ω"
+    },
+    {
+     "step": 4,
+     "text": "（3）[3][4]反射角是反射光线与法线的夹角，由图可知，反射角"
+    },
+    {
+     "step": 5,
+     "text": "∠POC=90°-∠NOC=90°-30°=60°"
+    },
+    {
+     "step": 6,
+     "text": "由图可知"
+    },
+    {
+     "step": 7,
+     "text": "∠POB=90°-∠MOB=90°-30°=60°"
+    },
+    {
+     "step": 8,
+     "text": "在光的反射中，由于反射角等于入射角，所以入射角为∠POB=60°，所以这束光是沿着图中的BO方向射入。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "光的反射定律及其应用",
+    "knowledge_points": [
+     "光的反射定律及其应用",
+     "刻度尺的使用",
+     "电阻箱的使用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5d42ebbc263e44eba48d82ac9be8eb99",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，底面积为1m^{2}的圆柱形容器装满水，一光束沿AO射向水面，方向保持不变，反射光线在水平光屏EF上形成光点Q，打开水阀K，水流出，水位下降，光点在光屏上向移动，当光点移了10cm时，入射角（选填“变大”、“变小”或“不变”），容器中的水已流出kg（ρ_{水}=1×10^{3}kg/m^{3}）。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "右；不变；50",
+    "expected": "右；不变；50"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据光的反射规律，作出液面下降后，光的反射光路图。入射光线AO射到水面，水面将光线反射到Q点，反射光OQ和入射光AO满足反射定律，入射角为45°，反射角也为45°；当水面下降时，入射光线AO保持不变，入射点将随着水面下降而移到O′，M为法线O'M与原来界面的交点，如下图，由于入射光AO没变，入射角也没变，故反射角也不变，仍为45°，则在O′点反射的光线O′Q′∥OQ右移，O′Q′与原来的水面交于P点，如图："
+    },
+    {
+     "step": 3,
+     "text": "根据几何关系，QQ′∥OP，OQ∥PQ′，四边形OPQ′Q为平行四边形，所以OP=QQ′，因为入射角为45°，所以∠OO'M=45°，O'M为法线垂直于界面，由光的反射定律可知，反射角∠PO'M=45°，所以△OO′P、△O′MP都是等腰直角三角形，则 $O\\prime M=MP=\\frac {1}{2}OP$ ，所以当光斑在EF上向右移动s=QQ'=OP=10cm，水面将下降 $h=O\\prime M=\\frac {1}{2}s=\\frac {1}{2}\\times 10{\\rm{c}}{\\rm{m}}=5{\\rm{c}}{\\rm{m}}=0.05{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "由 $ρ=\\frac {m}{V}$ 得，流出水的质量m_{水}=ρ_{水}V_{水}=ρ_{水}Sh=1.0×10^{3}kg/m^{3}×1m^{2}×0.05m=50kg。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "光的反射定律及其应用",
+    "knowledge_points": [
+     "光的反射定律及其应用",
+     "密度公式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

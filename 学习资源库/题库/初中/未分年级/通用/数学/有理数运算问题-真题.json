@@ -1,0 +1,718 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:2436caeb223041db8fc8aa427fdb0c7f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "计算：$$1-{{(-1)}^{2}}+\\frac{-1\\times {{(-1)}^{3}}-2}{2\\times (-1)+1}=$$．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式$$=1-1+\\frac{-1\\times (-1)-2}{-2+1}$$  $$=\\frac{1-2}{-1}$$  $$=1$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:e1efb646307a4796b1c72c12425084b4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果$$a$$，$$b$$，$$c$$都是大于$$-\\frac{1}{2}$$的负数，那么下列式子成立的是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a+c-b ~\\textless{} ~0$$"
+    },
+    {
+     "key": "B",
+     "text": "$${{a}^{2}}-{{b}^{2}}-{{c}^{2}}\\textgreater0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$abc\\textgreater-\\frac{1}{8}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\left\\textbar{} abc \\right\\textbar\\textgreater\\frac{1}{8}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\text{A}$$．取$$a=c=-\\frac{1}{12}$$，$$b=-\\frac{1}{3}$$，则有：$$a+c+b=-\\frac{1}{12}-\\frac{1}{12}+\\frac{1}{3}=\\frac{1}{6}\\textgreater0$$，故$$\\text{A}$$错误；  $$\\text{BD}$$．取$$a=b=c=-\\frac{1}{3}$$，则有：$${{a}^{2}}-{{b}^{2}}-{{c}^{2}}=-\\frac{1}{9} ~\\textless{} ~0$$，$$\\left\\textbar{} abc \\right\\textbar=\\frac{1}{27} ~\\textless{} ~\\frac{1}{8}$$，故$$\\text{BD}$$错误；  因为$$a$$，$$b$$为负数，所以$$ab\\textgreater0$$．因为$$c\\textgreater-\\frac{1}{2}$$，所以$$abc\\textgreater-\\frac{1}{2}ab$$．  又因为$$b\\textgreater-\\frac{1}{2}$$，所以$$-\\frac{1}{2}ab ~\\textless{} ~\\frac{1}{4}$$，所以$$-\\frac{1}{2}ab\\textgreater\\frac{1}{4}a\\textgreater-\\frac{1}{8}$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:067a24d2698c45bbb391f458c720dd79",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在$$100\\sim 1000$$的整数中（含$$100$$和$$1000$$），既不是完全平方数，也不是完全立方数的数有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$890$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$884$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$874$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$864$$个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用$$A(n)$$表示不大于$$n$$的非零自然数中既不是完全平方数，也不是完全立方数的数的个数．  由于$$9 ~\\textless{} ~\\sqrt{99} ~\\textless{} ~10$$，$$4 ~\\textless{} ~\\sqrt[3]{99} ~\\textless{} ~5$$，$$2 ~\\textless{} ~\\sqrt[6]{99} ~\\textless{} ~3$$，  所以$$A(99)=99-(9+4-2)=88$$．  由于$$31 ~\\textless{} ~\\sqrt{1000} ~\\textless{} ~32$$，$$\\sqrt[3]{1000}=10$$，$$3 ~\\textless{} ~\\sqrt[6]{1000} ~\\textless{} ~4$$，  所以$$A(1000)=1000-(31+10-3)=962$$．  故有$$A(1000)-A(99)=962-88=874$$．  即在$$100\\sim 1000$$的整数中（含$$100$$和$$1000$$），既不是完全平方数也不是完全立方数的数有$$874$$个．  故选$$\\text{C}$$．\n因为$$100={{10}^{2}}$$，$${{31}^{2}}  \n所以，$$100\\sim 1000$$中，完全平方数有$${{10}^{2}}$$，$${{11}^{2}}$$，$${{12}^{2}}$$，$$\\cdots $$，$${{31}^{2}}$$，共$$22$$个．\n因为$${{4}^{3}}  \n所以，$$100\\sim 1000$$中，完全立方数有$${{5}^{3}}$$，$${{6}^{3}}$$，$$\\cdots $$，$${{9}^{3}}$$，$${{10}^{3}}$$共$$6$$个，\n其中$${{9}^{3}}={{3}^{6}}={{27}^{2}}$$既是完全平方数，也是完全立方数．\n所以，在$$100\\sim 1000$$的整数中（含$$100$$和$$1000$$），既不是完全平方数也不是完全立方数的数有$$901-22-6+1=874$$（个）．\n故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b165b5a3e6714a3487f9d4fe386f8c82",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$ab\\textless{}0$$，$$a-b\\textgreater0$$，则$$a$$，$$b$$两数的正负情况为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\textgreater0$$，$$b\\textless{}0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a\\textgreater0$$，$$b\\textgreater0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$a\\textless{}0$$，$$b\\textgreater0$$"
+    },
+    {
+     "key": "D",
+     "text": "$$a\\textgreater0$$，$$b\\textless{}0$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$ab\\textless{}0$$，  所以$$a\\textgreater0$$，$$b\\textgreater0$$，或$$a\\textless{}0$$，$$b\\textgreater0$$．  又因为$$a-b\\textgreater0$$，  所以$$a\\textgreater0$$，$$-b\\textgreater0$$，  即$$a\\textgreater0$$，$$b\\textless{}0$$．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:d3f1ef6f47264eb1b46195cf688cce07",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果正整数$$x$$与$$y$$使得$$\\frac{x{{y}^{2}}}{x+y}$$的值为质数，那么$$x+y$$共有种可能的值．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$(x,y)=d$$，则存在正整数$$a$$，$$b$$，使得$$x=da$$，$$y=db$$，不妨设$$a\\geqslant b$$．  于是质数：  $$p=\\frac{x{{y}^{2}}}{x+y}=\\frac{da{{(db)}^{2}}}{ad+db}=\\frac{{{d}^{2}}a{{b}^{2}}}{a+b}$$，即$${{d}^{2}}a{{b}^{2}}=p(a+b)$$．①  由于$$(a,a+b)=(b,a+b)=(a,b)=1$$，且$$a{{b}^{2}}\\textbar p(a+b)$$，  所以，$$a{{b}^{2}}\\textbar p$$，进而$$a=p$$，$$b=1$$，或$$a=b=1$$．  ①当$$a=p$$，$$b=1$$时，$${{d}^{2}}=p+1$$．  所以$$(d+1)(d-1)=p$$．进而，$$d-1=1$$，$$d+1=p$$，$$d=2$$，$$p=3$$．  此时$$x=6$$，$$y=2$$，$$x+y=8$$．  ②当$$a=b=1$$时，$${{d}^{2}}=2p$$．所以$$d=2$$，$$p=2$$．  此时$$x=2$$，$$y=2$$．$$x+y=4$$．  所以$$x+y$$共有两种可能的值．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2bcac3fe58f64092ba12d22405639b45",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a$$、$$b$$、$$c$$都是大于$$1$$的自然数，且$${{a}^{c}}=252b$$，则$$a$$的最小值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$42$$"
+    },
+    {
+     "key": "B",
+     "text": "$$24$$"
+    },
+    {
+     "key": "C",
+     "text": "$$21$$"
+    },
+    {
+     "key": "D",
+     "text": "$$15$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$252={{2}^{2}}\\times {{3}^{2}}\\times 7$$，  所以，要使$${{a}^{c}}=252b$$成立，$$a$$中一定含有$$2$$，$$3$$，$$7$$这三个因数，  所以$$a$$的最小值是$$2\\times 3\\times 7=42$$，  如取$$a=42$$，$$b=7$$，$$c=2$$，  得$${{42}^{2}}=252\\times 7$$，  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b9d8daf27a2f41c080ab0b5e0b64361d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a+b+c=0$$，$$abc\\textgreater0$$，则$$\\frac{b+c}{\\left\\textbar{} a \\right\\textbar}+\\frac{c+a}{\\left\\textbar{} b \\right\\textbar}+\\frac{a+b}{\\left\\textbar{} c \\right\\textbar}$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-3$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$或$$-1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-3$$或$$1$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为 $$a+b+c=0$$，$$abc\\textgreater0$$，  所以$$a$$，$$b$$，$$c$$中有两个负数．  由$$a+b+c=0$$，可得$$b+c=-a$$，$$c+a=-b$$，$$a+b=-c$$，  所以原式变形为$$\\frac{-a}{\\left\\textbar{} a \\right\\textbar}+\\frac{-b}{\\left\\textbar{} b \\right\\textbar}+\\frac{-c}{\\left\\textbar{} c \\right\\textbar}$$ ．  而$$\\frac{-a}{\\left\\textbar{} a \\right\\textbar}$$ ， $$\\frac{-b}{\\left\\textbar{} b \\right\\textbar}$$ ，$$\\frac{-c}{\\left\\textbar{} c \\right\\textbar}$$ ，  必有两个式子的值为$$1$$，另一个式子的值为$$-1$$，  所以原式的值为$$1$$．\n特殊值法．\n由$$a+b+c=0$$，$$abc>0$$，\n可设$$a=2$$，$$b=c=-1$$，\n将其代入原式，得原式$$=\\frac{-2}{2}+\\frac{1}{1}+\\frac{1}{1}=1$$ ．\n故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:cab476bd1c4f4eae94bc6e2c1d7c9692",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个两位数，用它的个位、十位上的两个数之和的$$3$$倍减去$$-2$$，仍得原数，这个两位数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$26$$"
+    },
+    {
+     "key": "B",
+     "text": "$$28$$"
+    },
+    {
+     "key": "C",
+     "text": "$$36$$"
+    },
+    {
+     "key": "D",
+     "text": "$$38$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设这个两位数为$$\\overline{ab}$$，则$$3(a+b)+2=10a+b$$，  即$$7a=2b+2$$，  可见$$a$$只能为偶数，$$b+1$$是$$7$$的倍数．  ∴这个两位数是$$28$$，  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a67bdc2b5f054819a6f18dc4fee38cdd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "两个正数$$m$$，$$n$$的比是$$t\\left( t~ \\textgreater~ 1 \\right)$$．若$$m+n=s$$，则$$m$$，$$n$$中较小的数可以表示为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$ts$$"
+    },
+    {
+     "key": "B",
+     "text": "$$s-ts$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{ts}{1+s}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{s}{1+t}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$m=3$$，$$n=1$$，则$$t=3$$，$$s=4$$，只有$$\\frac{s}{1+t}=\\frac{4}{1+3}=1=n$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:c73fd71416df4e498c6a575f53f2f938",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a$$，$$b\\left( b\\textgreater a \\right)$$是两个任意质数，那么下列四个分数、  ① $$\\frac{a+b}{ab}$$~ ②$$\\frac{b-a}{b+a}$$~ ③$$\\frac{{{b}^{2}}-{{a}^{2}}}{{{a}^{2}}+{{b}^{2}}}$$~ ~④$$\\frac{ab}{{{a}^{2}}+{{b}^{2}}}$$中，总是最简分数的有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$个"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$a=3$$，$$b=5$$，  则$$\\frac{a+b}{ab}=\\frac{3+5}{3\\times 5}=\\frac{8}{15}$$是最简分数．  $$\\frac{b-a}{b+a}=\\frac{5-3}{5+3}=\\frac{2}{8}$$不是最简分数．  $$\\frac{{{b}^{2}}-{{a}^{2}}}{{{a}^{2}}+{{b}^{2}}}==\\frac{{{5}^{2}}-{{3}^{2}}}{{{3}^{2}}+{{5}^{2}}}=\\frac{16}{34}$$不是最简分数．  $$\\frac{ab}{{{a}^{2}}+{{b}^{2}}}=\\frac{3\\times 5}{{{3}^{2}}+{{5}^{2}}}=\\frac{15}{34}$$是最简分数．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b1834863ac8847fcb1043437660fa837",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在$$10\\square 10\\square 10\\square 10\\square 10$$的四个``$$\\square $$''中分别填入``$$+$$''、``$$-$$''、``$$\\times $$''、``$$\\div $$''运算符号各一次，所成的算式的值的最小值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-84$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-89$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-94$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-99$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要使算式的值尽可能小，应当减去一个较大的数，此时应使商尽可能小．如下式所示，所成的算式的值最小：$$10\\div 10\\times 10+10=-89$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:7d6777976eaa4386b5e9c287af53e279",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$77$$可以表示成$$n$$（$$n\\geqslant 2$$）个连续自然数的和，则$$n$$的值的个数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$77=\\frac{11\\times 7\\times 2}{2}$$．  $$77=\\frac{(11\\times 7)\\times 2}{2}=\\frac{(38+39)\\times 2}{2}=38+39$$；  $$77=\\frac{(11\\times 2)\\times 7}{2}=\\frac{(8+14)\\times 7}{2}=8+9+10+11+12+13+14$$；  $$77=\\frac{(2\\times 7)\\times 11}{2}=\\frac{(2+12)\\times 11}{2}=2+3+4+5+6+7+8+9+10+11+12$$．  综上，$$n$$的值的个数是$$3$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:1aedc073565b4968aed8ffdb0fb73e90",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$\\frac{1}{a}$$是有理数，则它的相反数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-a$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-\\frac{1}{a}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{1}{a}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由相反数定义可知，$$\\frac{1}{a}$$的相反数是$$-\\frac{1}{a}$$，  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:abc47ab2859e42e4bffe60ff257e568a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a=\\left( -\\frac{1}{6} \\right)+\\left( -\\frac{1}{5} \\right)-\\left( -\\frac{1}{4} \\right)$$．则$$a$$的相反数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-\\frac{17}{60}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-\\frac{7}{60}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{17}{60}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{7}{60}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$a=\\left( -\\frac{1}{6} \\right)+\\left( -\\frac{1}{5} \\right)-\\left( -\\frac{1}{4} \\right)$$  $$\\textasciitilde\\textasciitilde=\\frac{(-10)+(-12)-(-15)}{60}$$  $$\\textasciitilde\\textasciitilde=\\frac{-10-12+15}{60}=-\\frac{7}{60}$$．  所以$$a$$的相反数是$$\\frac{7}{60}$$，选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数运算问题",
+    "knowledge_points": [
+     "有理数运算问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ef8e8ed98410464a8e7aec57954da043",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图甲所示，闭合开关S，调节滑动变阻器的滑片P从最右端滑至小灯泡正常发光的位置，电流表示数与两电压表示数的关系如图乙所示。​​​​​​​‌则小灯泡的额定功率为W。",
+   "options": [],
+   "answer": {
+    "value": "8.4",
+    "expected": "8.4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "U=UL1+U滑=1.5V+13.5V=15V"
+    },
+    {
+     "step": 2,
+     "text": "根据题意可知，当电流表示数最大时，灯泡正常发光，由图乙可知，此时电路电流为0.8A，滑动变阻器两端电压为4.5V，因串联电路两端电压等于各部分电压之和，所以灯泡的额定电压为"
+    },
+    {
+     "step": 3,
+     "text": "UL=U-U滑1=15V-4.5V=10.5V"
+    },
+    {
+     "step": 4,
+     "text": "灯泡的额定功率为"
+    },
+    {
+     "step": 5,
+     "text": "PL=ULI最大=10.5V×0.8A=8.4W"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电功率的计算及应用",
+    "knowledge_points": [
+     "电功率的计算及应用",
+     "电路的动态分析"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bc673286a56a44d5a43d29aa71a82976",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小明断开家中所有用电器后，观察到此时电能表示数如图所示，根据电能表参数分析，此电路中的用电器总功率不能超过W。​​​​​​​‌然后接入“220V  1210W”的电热器单独工作30min，电能表示数变为，则电热器实际工作时两端的电压为V，在30min内电能表转盘转过r。",
+   "options": [],
+   "answer": {
+    "value": "6600；200；1500",
+    "expected": "6600；200；1500"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据电能表参数分析，电能表平时允许通过的最大电流为30A，此电路中的用电器总功率不能超过 $P=UI=220{\\rm{V}}\\times 30{\\rm{A}}=6600{\\rm{W}}{\\rm ，}$ 标有“220V   1210W”的电热器单独工作30min消耗的电能为 $W=530.8{\\rm kW}·{\\rm{h}}-530.3{\\rm kW}·{\\rm{h}}=0.5{\\rm kW}·{\\rm{h}}{\\rm ，}$ 其功率为 $P{{}_{实际}}=\\frac {W}{t}=\\frac {0.5{\\rm kW}·{\\rm{h}}}{\\frac {30}{60}{\\rm{h}}}=1{\\rm kW}=1000{\\rm{W}}{\\rm ，}$ 用电器的电阻为 $R=\\frac {U{^{2}}}{P}=\\frac {{\\left({220{\\rm{V}}}\\right)^{2}}}{1210{\\rm{W}}}=40{\\rm{Ω}}{\\rm ，}$ 电热器实际工作电压为 $U{{}_{实际}}\\sqrt {P{{}_{实际}}R}=\\sqrt {1000{\\rm{W}}\\times 40{\\rm{Ω}}}=200{\\rm{V}}{\\rm ，}$ 在30min内电能表转盘转过 $n=3000r/{\\rm kW}·{\\rm{h}}\\times 0.5{\\rm kW}·{\\rm{h}}=1500{\\rm{r}}$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电功率的计算及应用",
+    "knowledge_points": [
+     "电功率的计算及应用",
+     "电能表的读数及电能的求解"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4b083c8362ed496088bff12eb59281a3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "(1)安装额定功率为1500W的电热水器时，需加装一个开关便于控制热水器的工作。​​​​​​​‌现有两种开关S_{1}（250V  6A）、S_{2}（250V  16A），为了安全和实用。应选用开关和图1中（填“甲”或“乙”）插座；(2)家庭电路用电器漏电时，通过火线与零线的电流不相等，漏电保护器中检测装置（在图中虚线框内，未画出）检测到这一差异后，便切断电源，起到保护作用。漏电保护器中另有试验电路，由开关S与电阻R组成，如图2，电路正常时用电器两端的电压为220V，当开关S（填“断开”或“闭合”）时就能模拟用电器漏电，此时通过A、B两处的电流I_{A}I_{B}（填“＞”“＝”或“＜”）；(3)电冰箱使用时外壳一定要地线，以保证安全。夏天，为了节能，可将冰箱的设置温度适当调（填“高”或“低”），有一台冰箱铭牌上标有“220V  150W”字样，测得其一天消耗的电能为 ${\\rm{1}}{\\rm{.}}{\\rm{2}}{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}$ ，假设冰箱在压缩机停止工作时不消耗电能，估算该冰箱压缩机在一天内工作的总时间为h。",
+   "options": [],
+   "answer": {
+    "value": "S_{2}；甲；闭合；<；高；8；",
+    "values": [
+     "S_{2}；甲；闭合；<；高；8；"
+    ],
+    "expected": "S_{2}；甲；闭合；<；高；8；",
+    "reference": "S_{2}；甲；闭合；<；高；8；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)[1][2]电热水器正常工作时的功率"
+    },
+    {
+     "step": 2,
+     "text": "$P=P{{}_{额}}={\\rm{1}}{\\rm{5}}{\\rm{0}}{\\rm{0}}{\\rm{W}}$"
+    },
+    {
+     "step": 3,
+     "text": "正常工作时的电流是"
+    },
+    {
+     "step": 4,
+     "text": "$I=\\frac {P}{U}=\\frac {{\\rm{1}}{\\rm{5}}{\\rm{0}}{\\rm{0}}{\\rm{W}}}{{\\rm{2}}{\\rm{2}}{\\rm{0}}{\\rm{V}}}\\approx {\\rm{6}}{\\rm{.}}{\\rm{8}}{\\rm{A}}$"
+    },
+    {
+     "step": 5,
+     "text": "开关S_{1}允许的最大电流是6A，这个不合适，应该选择开关S_{2}；因为电热水器的外壳是金属外壳且在潮湿环境使用，为了防止其外壳带电时而发生的触电事故，应该选择三孔插座甲。"
+    },
+    {
+     "step": 6,
+     "text": "(2)[3]假设当开关S闭合时，会有电流流过电阻R，开关S，从图2可以看到，这情况下，流过火线的电流只有用电器的电流，而流过零线的电流即包括用电器的电流，也包括电阻R的电流，通过火线与零线的电流不相等，这时能模拟用电器漏电，所以当开关S闭合时就能模拟用电器漏电。"
+    },
+    {
+     "step": 7,
+     "text": "[4]通过A处的电流大小等于用电器的电流，通过B处的电流大小等于用电器的电流加上电阻R的电流，可知 $I{{}_{A}}<I{{}_{B}}$ 。"
+    },
+    {
+     "step": 8,
+     "text": "(3)[5]夏天为了节能，可将冰箱的设置温度适当调高些。"
+    },
+    {
+     "step": 9,
+     "text": "[6]由题意可知，冰箱的额定功率是150W，其一天消耗的电能是"
+    },
+    {
+     "step": 10,
+     "text": "$W={\\rm{1}}{\\rm{.}}{\\rm{2}}{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}=4.32\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{6}}}}{\\rm{J}}$"
+    },
+    {
+     "step": 11,
+     "text": "其一天工作的时间是"
+    },
+    {
+     "step": 12,
+     "text": "$t=\\frac {W}{P}=\\frac {4.32\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{6}}}}{\\rm{J}}}{{\\rm{1}}{\\rm{5}}{\\rm{0}}{\\rm{W}}}=2.88\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{4}}}}{\\rm{s}}={\\rm{8}}{\\rm{h}}$"
+    },
+    {
+     "step": 13,
+     "text": "则该冰箱压缩机在一天内工作的总时间为8h。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电功率的计算及应用",
+    "knowledge_points": [
+     "电功率的计算及应用",
+     "电路的动态分析"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:10e1ad7527ad4f0db0e0af92d5f5f645",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "某品牌智能电热毯能够根据环境温度自动实现多挡位加热，以增强人体舒适度。​​​​​​​‌其等效电路简化图如图甲所示，R_{1}、R_{2}均为加热电阻，R_{1}>R_{2}，S为智能开关，可根据实际选择不同电阻接入电路。某段工作过程，加热功率随环境温度变化如图乙所示。下列说法中正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "环境温度为25℃时，开关S连接接线柱1和2"
+    },
+    {
+     "key": "B",
+     "text": "环境温度为35℃时，开关S连接接线柱2和3"
+    },
+    {
+     "key": "C",
+     "text": "开关S连接接线柱1和2，工作1h产生的热量为0.1kW•h"
+    },
+    {
+     "key": "D",
+     "text": "开关S连接接线柱2和3，电路总电阻为484Ω"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．环境温度为25℃时，观察图乙，可知，这时加热功率为100W，功率较大，根据电功率公式 $P=\\frac {U{^{2}}}{R}$ 可知，电路的总电阻较小，观察图甲，智能开关S连接接线柱1和2时，只有电阻R_{1}接入电路，智能开关S连接接线柱2和3时，R_{1}和R_{2}并联接入电路，电路的总电阻比智能开关S连接接线柱1和2时的，还要小，则环境温度为25℃时，应该是智能开关S连接接线柱2和3，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．环境温度为35℃时，观察图乙，可知，这时加热功率为44W，功率较小，根据电功率公式 $P=\\frac {U{^{2}}}{R}$ 可知，电路的总电阻较大，由A解析可知，只有仅仅电阻R_{1}接入电路时，电路的总电阻才较大，则智能开关S是连接接线柱1和2，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．开关S连接接线柱1和2，只有电阻R_{1}接入电路，电路的总电阻较大，加热功率较小，为44W=0.044kW，则工作1h产生的热量为 $Q=W=Pt={{0}}{{.}}{{0}}{{4}}{{4}}{\\rm{k}}{\\rm{W}}\\times {{1}}{\\rm{h}}={{0}}{{.}}{{0}}{{4}}{{4}}{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}$"
+    },
+    {
+     "step": 4,
+     "text": "工作1h产生的热量为 ${{0}}{{.}}{{0}}{{4}}{{4}}{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}$ ，故C错误；"
+    },
+    {
+     "step": 5,
+     "text": "D．开关S连接接线柱2和3时，加热功率较大，为100W，电源电压为220V，根据电功率公式 $P=\\frac {U{^{2}}}{R}$ 可知，电路的总电阻为 $R{{}_{总}}=\\frac {U{^{2}}}{P{^{^{′}}}}=\\frac {{\\left({{{2}}{{2}}{{0}}{\\rm{V}}}\\right)^{2}}}{{{1}}{{0}}{{0}}{\\rm{W}}}={{4}}{{8}}{{4}}{\\rm{Ω}}$"
+    },
+    {
+     "step": 6,
+     "text": "电路总电阻为484Ω，故D正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电功率的计算及应用",
+    "knowledge_points": [
+     "电功率的计算及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:915ae4da365341669937166ad6864001",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "在日常生活中，用电器在一段时间内消耗的电能可以用电能表测出，电能表表盘上有几个重要参数：（1）“220V，20A\"；​​​​​​​‌它可以用在最大功率为的家庭电路中．（2）“3000转/kW·h\"是指每消耗1kW·h的电能，电能表的转盘转转；若接入一个用电器，转盘在1分钟内转了30转，共消耗kW·h电，该用电器的功率为W．",
+   "options": [],
+   "answer": {
+    "value": "4400W     3000     0.01     600",
+    "expected": "4400W     3000     0.01     600"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）“220V”是指这个电能表的工作电压为220V，“20A”是指这个电能表平时工作允许通过的最大电流为20A，电路最大功率为：P=UI=220V×20A=4400W；"
+    },
+    {
+     "step": 2,
+     "text": "（2）“3000r/kW•h”表示每消耗1kW•h的电能，电能表上的转盘转过3000转；电能表转盘转30转消耗的电能：，该用电器的功率：．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电功率的计算及应用",
+    "knowledge_points": [
+     "电功率的计算及应用",
+     "电能表参数的理解"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cc1b8c0c753f4c6ebba187ddef9371ff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，甲、乙分别为小明家7月底和8月底电能表的读数，则小明家8月份消耗的电能是${\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}$ 。​​​​​​​‌己知 ${\\rm{5}}{\\rm{m}}{\\rm{i}}{\\rm{n}}$ 内，小明家电能表铝盘转动100转，则可估算出小明家这段时间内用电器平均功率为${\\rm{W}}$ 。",
+   "options": [],
+   "answer": {
+    "value": "150；2000；",
+    "expected": "150；2000；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意可知，8月份消耗的电能为8月底电能表的示数减去7月底电能表的示数，即"
+    },
+    {
+     "step": 2,
+     "text": "W=366.3kW•h-216.3kW•h=150kW•h"
+    },
+    {
+     "step": 3,
+     "text": "由电能表表盘信息可知，电能表铝盘转动100转消耗的电能为"
+    },
+    {
+     "step": 4,
+     "text": "$W=\\frac {100{\\rm{r}}}{600{\\rm{r}}/{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}}=\\frac {1}{6}{\\rm{k}}{\\rm{w}}\\cdot {\\rm{h}}$"
+    },
+    {
+     "step": 5,
+     "text": "用电器工作时间为"
+    },
+    {
+     "step": 6,
+     "text": "$t=5{\\rm \\min }=\\frac {1}{12}{\\rm{h}}$"
+    },
+    {
+     "step": 7,
+     "text": "故用电器的平均功率为"
+    },
+    {
+     "step": 8,
+     "text": "$P=\\frac {W}{t}=\\frac {\\frac {1}{6}{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}}{\\frac {1}{12}{\\rm{h}}}=2{\\rm{k}}{\\rm{W}}=2000{\\rm{W}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电功率的计算及应用",
+    "knowledge_points": [
+     "电功率的计算及应用",
+     "电能表的读数及电能的求解"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d5c3f88106db48f489562e7f2648db84",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "节能灯具有宽工作电压、长寿命、无噪音、无频闪、比普通白炽灯泡省电80%等优点。​​​​​​​‌有资料显示，全国推广使用12亿只节能灯，一年的节电量相当于三峡电站的年发电量。小明的卧室里装有“220V  11W”的节能灯一盏，节能灯正常工作时的电流是A。小明家的电能表标有“ $600\\{\\rm{r}}{\\rm{e}}{\\rm{v}}{\\rm{s}}/({\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}})$ ”字样，该节能灯正常工作10h，消耗的电能可以使电能表的转盘转过转。",
+   "options": [],
+   "answer": {
+    "value": "0.05；66",
+    "expected": "0.05；66"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "节能灯正常工作时的电流是 $I=\\frac {P}{U}=\\frac {11{\\rm{W}}}{220{\\rm{V}}}=0.05{\\rm{A}}$"
+    },
+    {
+     "step": 2,
+     "text": "该节能灯正常工作10h，消耗的电能为 $W=Pt=11\\times 10{^{-3}}{\\rm{k}}{\\rm{W}}\\times 10{\\rm{h}}=0.11{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}$ ，消耗的电能可以使电能表的转盘转过的圈数为 $0.11{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}\\times \\frac {600{\\rm{r}}{\\rm{e}}{\\rm{v}}{\\rm{s}}}{1{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}}{\\rm{=}}{\\rm{6}}{\\rm{6}}{\\rm{r}}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电功率的计算及应用",
+    "knowledge_points": [
+     "电功率的计算及应用",
+     "电能表参数的理解"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,698 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:bf07794239924da58f69bfcda762466a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图是由小正方形组成的 $7\\times 6$ 网格，每个小正方形的顶点叫做格点，A，B，C是格点，仅用无刻度的直尺在给定网格中完成如下两个问题．（1）在图1中，先在 $AB$ 上画点D，使 $\\angle ADC=90{}\\degree $ ，再作 $∠ADC$ 的平分线 $DE$ ．（2）如图2 ，P是线段 $AC$ 上一点（非格点），先作平行四边形 $ACBM$ ；​​​​​​​‌再将 $AP$ 绕 $AC$ 的中点旋转 $180{}\\degree $ 得对应线段 $CQ$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2）见详解",
+    "values": [
+     "（1）见详解（2）见详解"
+    ],
+    "expected": "（1）见详解（2）见详解",
+    "reference": "（1）见详解（2）见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图： $∠ADC$ 、 $DE$ 即为所求作，"
+    },
+    {
+     "step": 2,
+     "text": "，"
+    },
+    {
+     "step": 3,
+     "text": "取格点 $F$ ，连接 $CF$ 交 $AB$ 于 $D$ ，由网格特点可得， $AB\\bot CF$ ，即 $\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "取格点 $E$ ，连接 $AE$ 、 $CE$ 、 $DE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "由勾股定理可得： $AE=CE=\\sqrt {1{^{2}}+3{^{2}}}=\\sqrt {10}$ ， $AC=\\sqrt {2{^{2}}+4{^{2}}}=\\sqrt {20}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AE{^{2}}+CE{^{2}}=AC{^{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $△ACE$ 为等腰直角三角形， $\\angle AEC=90{}\\degree $ ， $\\angle ACE=\\angle CAE=45{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $\\angle AEC+\\angle ADC=180{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴点 $\\mathrm{A}$ 、 $D$ 、 $C$ 、 $E$ 四点共圆，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle ADE=\\angle ACE=\\angle CDE=\\angle CAE=45{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $DE$ 平分 $∠ADC$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2）解：如图：平行四边形 $ACBM$ 、 $CQ$ 即为所求作，"
+    },
+    {
+     "step": 13,
+     "text": "，"
+    },
+    {
+     "step": 14,
+     "text": "取格点 $M$ ，由网格特点可得 $AM=BC=3$ ， $AM{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴四边形 $ACBM$ 为平行四边形，"
+    },
+    {
+     "step": 16,
+     "text": "取格点 $D$ 、 $E$ ，则 $E$ 为 $AC$ 的中点， $D$ 为 $BM$ 的中点，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AE=CE$ ，"
+    },
+    {
+     "step": 18,
+     "text": "取格点 $G$ 、 $F$ ，由网格特点可得 $G$ 、 $F$ 关于 $D$ 成中心对称，"
+    },
+    {
+     "step": 19,
+     "text": "连接 $PG$ 交 $DE$ 于 $H$ ，连接 $FH$ 并延长交 $AC$ 于 $Q$ ，"
+    },
+    {
+     "step": 20,
+     "text": "则由中心对称的性质可得， $P$ 、 $Q$ 关于点 $E$ 成中心对称，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $PE=QE$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $AE-PE=CE-QE$ ，即 $AP=CQ$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中心对称的性质",
+    "knowledge_points": [
+     "中心对称的性质",
+     "勾股定理",
+     "圆周角定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:25ba48a6b47f48329e30bfe03a21de34",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，抛物线 $y=a{\\left({x-1}\\right)^{2}}-4a$ 与x轴交于A，B两点，与y轴负半轴交于点 ${\\rm \\mathit{C}，}OC=\\frac {3}{2}$ ．(1)直接写出抛物线的解析式为；​​​​​​​‌(2)如图1，若 $D\\left ({0,\\frac {1}{2}}\\right )$ 为y轴上一点，M是直线 $AD$ 上一点（不与D重合），点N是抛物线上一点．若线段 $MN$ 与 $CD$ 恰好关于平面内一点P成中心对称，求点P的横坐标；(3)如图2，平移抛物线使其顶点为原点，过 $K\\left ({2,0}\\right )$ 的直线交平移后的抛物线于E，F两点， $T\\left ({0,t}\\right )$ 是y轴正半轴上一点，直线 $ET$ 交抛物线于另一点G，直线 $FT$ 交抛物线于另一点H，设直线 $HG$ 的解析式为 $y=px+q$ ，试求 $\\frac {t}{p}$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=\\frac {1}{2}x{^{2}}-x-\\frac {3}{2}$ 或 $y=\\frac {1}{2}{\\left({x-1}\\right)^{2}}-2$ ；(2) $\\frac {3}{2}$ 或 $\\frac {3+\\sqrt {41}}{4}$ 或 $\\frac {3-\\sqrt {41}}{4}$ ；(3) $\\frac {t}{p}=-2$ .",
+    "values": [
+     "(1) $y=\\frac {1}{2}x{^{2}}-x-\\frac {3}{2}$ 或 $y=\\frac {1}{2}{\\left({x-1}\\right)^{2}}-2$ ；(2) $\\frac {3}{2}$ 或 $\\frac {3+\\sqrt {41}}{4}$ 或 $\\frac {3-\\sqrt {41}}{4}$ ；(3) $\\frac {t}{p}=-2$ ."
+    ],
+    "expected": "(1) $y=\\frac {1}{2}x{^{2}}-x-\\frac {3}{2}$ 或 $y=\\frac {1}{2}{\\left({x-1}\\right)^{2}}-2$ ；(2) $\\frac {3}{2}$ 或 $\\frac {3+\\sqrt {41}}{4}$ 或 $\\frac {3-\\sqrt {41}}{4}$ ；(3) $\\frac {t}{p}=-2$ .",
+    "reference": "(1) $y=\\frac {1}{2}x{^{2}}-x-\\frac {3}{2}$ 或 $y=\\frac {1}{2}{\\left({x-1}\\right)^{2}}-2$ ；(2) $\\frac {3}{2}$ 或 $\\frac {3+\\sqrt {41}}{4}$ 或 $\\frac {3-\\sqrt {41}}{4}$ ；(3) $\\frac {t}{p}=-2$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $OC=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $C\\left ({0,-\\frac {3}{2}}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "将 $C\\left ({0,-\\frac {3}{2}}\\right )$ 代入 $y=a{\\left({x-1}\\right)^{2}}-4a$ 得 $a-4a=-\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得 $a=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴抛物线的解析式为 $y=\\frac {1}{2}{\\left({x-1}\\right)^{2}}-2=\\frac {1}{2}x{^{2}}-x-\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故答案为 $y=\\frac {1}{2}x{^{2}}-x-\\frac {3}{2}$ 或 $y=\\frac {1}{2}{\\left({x-1}\\right)^{2}}-2$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：令 $y=\\frac {1}{2}{\\left({x-1}\\right)^{2}}-2=0$ ，解得 $x{{}_{1}}=3,x{{}_{2}}=-1$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $A\\left ({-1,0}\\right )$ ， $B\\left ({3,0}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "设直线 $AD$ 解析式为 $y=k{{}_{4}}x+b{{}_{4}}$ ，代入 $D\\left ({0,\\frac {1}{2}}\\right )$ ， $A\\left ({-1,0}\\right )$ 得 $\\begin{cases}\\frac {1}{2}=b{{}_{4}}\\\\0=-k{{}_{4}}+b{{}_{4}}\\end{cases}$ ，解得 $k{{}_{4}}=b{{}_{4}}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴直线 $AD$ 解析式为 $y=\\frac {1}{2}x+\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵线段 $MN$ 与 $CD$ 恰好关于平面内一点P成中心对称， $CD$ 都在 $y$ 轴上，"
+    },
+    {
+     "step": 12,
+     "text": "∴点P是以 $MN$ 和 $CD$ 为对边的平行四边形的对角线交点，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $MN\\bot x$ 轴，且 $MN=CD=2$ ，点P的横坐标为 $\\frac {x{{}_{M}}}{2}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵M是直线 $AD$ 上一点（不与D重合），点N是抛物线上一点，"
+    },
+    {
+     "step": 15,
+     "text": "∴设 $M\\left ({m,\\frac {1}{2}m+\\frac {1}{2}}\\right )$ ， $N\\left ({m,\\frac {1}{2}m{^{2}}-m-\\frac {3}{2}}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $MN=\\left |{\\frac {1}{2}m+\\frac {1}{2}-\\left ({\\frac {1}{2}m{^{2}}-m-\\frac {3}{2}}\\right )}\\right |=\\left |{-\\frac {1}{2}m{^{2}}+\\frac {3}{2}m+2}\\right |$ ，点P的横坐标为 $\\frac {m}{2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $MN=CD=2$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\left |{-\\frac {1}{2}m{^{2}}+\\frac {3}{2}m+2}\\right |=2$ ，"
+    },
+    {
+     "step": 19,
+     "text": "分以下两种情况："
+    },
+    {
+     "step": 20,
+     "text": "当 $-\\frac {1}{2}m{^{2}}+\\frac {3}{2}m+2=2$ 时，解得 $m{{}_{1}}=0$ （不合题意，舍去）， $m{{}_{2}}=3$ ，此时点P的横坐标为 $\\frac {3}{2}$ ；"
+    },
+    {
+     "step": 21,
+     "text": "当 $-\\frac {1}{2}m{^{2}}+\\frac {3}{2}m+2=-2$ 时，解得 $m{{}_{1}}=\\frac {3+\\sqrt {41}}{2}$ ， $m{{}_{2}}=\\frac {3-\\sqrt {41}}{2}$ ，此时点P的横坐标为 $\\frac {3+\\sqrt {41}}{4}$ ， $\\frac {3-\\sqrt {41}}{4}$ ；"
+    },
+    {
+     "step": 22,
+     "text": "综上所述，点P的横坐标为 $\\frac {3}{2}$ 或 $\\frac {3+\\sqrt {41}}{4}$ 或 $\\frac {3-\\sqrt {41}}{4}$ ；"
+    },
+    {
+     "step": 23,
+     "text": "（3）解：依题意，平移后的抛物线为 $y=\\frac {1}{2}x{^{2}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "设直线 $EF$ 的解析式为 $y=kx+b$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $K\\left ({2,0}\\right )$ 在直线 $EF$ 上，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $0=2k+b$ ，解得 $b=-2k$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴直线 $EF$ 的解析式为 $y=kx-2k$ ，"
+    },
+    {
+     "step": 28,
+     "text": "联立 $\\begin{cases}y=\\frac {1}{2}x{^{2}}\\\\y=kx-2k\\end{cases}$ ，消去y得 $\\frac {1}{2}x{^{2}}-kx+2k=0$ ，"
+    },
+    {
+     "step": 29,
+     "text": "由根与系数的关系，得 $x{{}_{E}}+x{{}_{F}}=2k$ ， $x{{}_{E}}\\cdot x{{}_{F}}=4k$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∵ $T\\left ({0,t}\\right )$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴设直线 $ET$ 的解析式为 $y=k{{}_{1}}x+t$ ，直线 $FT$ 的解析式为 $y=k{{}_{2}}x+t$ ，"
+    },
+    {
+     "step": 32,
+     "text": "联立 $\\begin{cases}y=\\frac {1}{2}x{^{2}}\\\\y=k{{}_{1}}x+t\\end{cases}$ ，消去y得 $\\frac {1}{2}x{^{2}}-k{{}_{1}}x-t=0$ ，"
+    },
+    {
+     "step": 33,
+     "text": "由根与系数的关系得 $x{{}_{E}}\\cdot x{{}_{G}}=-2t$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $x{{}_{G}}=-\\frac {2t}{x{{}_{E}}}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "同理可得 $x{{}_{H}}=-\\frac {2t}{x{{}_{F}}}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "联立 $\\begin{cases}y=\\frac {1}{2}x{^{2}}\\\\y=px+q\\end{cases}$ ，消去y得 $\\frac {1}{2}x{^{2}}-px-q=0$ ，"
+    },
+    {
+     "step": 37,
+     "text": "由根与系数的关系得 $x{{}_{G}}+x{{}_{H}}=2p$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $-\\frac {2t}{x{{}_{E}}}-\\frac {2t}{x{{}_{F}}}=2p$ ，即 $-\\frac {2t\\left ({x{{}_{E}}+x{{}_{F}}}\\right )}{x{{}_{E}}\\cdot x{{}_{F}}}=2p$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\frac {2t\\cdot 2k}{4k}=2p$ ，"
+    },
+    {
+     "step": 40,
+     "text": "整理得 $\\frac {t}{p}=-2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中心对称的性质",
+    "knowledge_points": [
+     "中心对称的性质",
+     "二次函数图象的平移",
+     "二次函数的综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bf0627c7c4954deabe8c3155d5c8d4e4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，点  $O$ 为坐标原点，抛物线 $y=ax{^{2}}+x+6$ 交 $x$ 轴负半轴于A交正半轴于 $B$ ，交  $y$ 轴于  $C$ ， $OB=OC$ ．(1)求抛物线的解析式；​​​​​​​‌(2)如图1，点 $P$ 是第三象限抛物线上一点，连接 $BP$ 交  $y$ 轴于点 $D$ ，设点 $P$ 横坐标为 $t$ ，线段 $CD$ 长为 $d$ ，求 $d$ 与 $t$ 的函数关系；(3)如图2，在（2）的条件下，过点 $C$ 作 $BP$ 的垂线，交 $x$ 轴于点  $F$ ，垂足为点 $G$ ， $E$ 为  $CF$ 上一点，连接$BE$ ，若 $BE=BD$ ， $\\angle BEG=2\\angle PBA$ ，求点 $P$ 坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-\\frac {1}{3}x{^{2}}+x+6$(2) $d=-2t$(3) $P\\left ({-4,-\\frac {10}{3}}\\right )$",
+    "values": [
+     "(1) $y=-\\frac {1}{3}x{^{2}}+x+6$(2) $d=-2t$(3) $P\\left ({-4,-\\frac {10}{3}}\\right )$"
+    ],
+    "expected": "(1) $y=-\\frac {1}{3}x{^{2}}+x+6$(2) $d=-2t$(3) $P\\left ({-4,-\\frac {10}{3}}\\right )$",
+    "reference": "(1) $y=-\\frac {1}{3}x{^{2}}+x+6$(2) $d=-2t$(3) $P\\left ({-4,-\\frac {10}{3}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $ 抛物线 $y=ax{^{2}}+x+6$ 交 $y$ 轴于点 $C$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $  $C\\left ({0,6}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $  $OC=6$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $  $OB=OC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $  $B\\left ({6,0}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because $  $B\\left ({6,0}\\right )$ 在抛物线 $y=ax{^{2}}+x+6$ 上，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $  $0=36a+6+6$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $a=-\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $  $y=-\\frac {1}{3}x{^{2}}+x+6$ ．"
+    },
+    {
+     "step": 10,
+     "text": "（2） $\\because $ 点 $P$ 是第三象限抛物线上一点，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $  $P\\left ({t,-\\frac {1}{3}t{^{2}}+t+6}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "设直线 $PB$ 的解析式为 $y=kx+b\\left ({k\\ne 0}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $  $\\begin{cases}6k+b=0\\\\kt+b=-\\frac {1}{3}t{^{2}}+t+6\\end{cases}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore $  $\\begin{cases}k=-\\frac {1}{3}\\left ({t+3}\\right )\\\\b=2\\left ({t+3}\\right )\\end{cases}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 直线 $PB$ 的解析式为 $y=-\\frac {1}{3}\\left ({t+3}\\right )x+2\\left ({t+3}\\right )$ ．"
+    },
+    {
+     "step": 16,
+     "text": "令 $x=0$ ，得 $y=2\\left ({t+3}\\right )=2t+6$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  $D\\left ({0,2t+6}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $CD=6-\\left ({2t+6}\\right )=-2t$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because $ 线段  $CD$ 长为  $d$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $  $d=-2t$ ；"
+    },
+    {
+     "step": 21,
+     "text": "（3）解：找点 $F$ 关于原点的对称点 $F^{′}$ ，连接 $CF^{′}$ ，过点 $F^{′}$ 作 $F^{′}K\\bot GE$ 于 $K$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\because $  $CG\\bot BP$ ， $OB\\bot OC$ ， $\\angle CFO=\\angle BFG$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $  $\\angle COF=\\angle BOD=90{}^\\circ $ ， $\\angle FCO=\\angle PBA$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because $  $OC=OB$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $  $\\vartriangle COF≌\\vartriangle BOD$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $  $CF=BD$ ， $OF=OD$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because $ 点 $F$ 关于原点的对称点 $F^{′}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore $  $\\angle FCO=\\angle F^{′}CO$ ， $OF=OF^{′}$ ， $CF=CF^{′}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore $  $\\angle F^{′}CK=2\\angle PBA$ ， $CF^{′}=BD$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\because $  $\\angle BEG=2\\angle PBA$ ， $BE=BD$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore $  $\\angle F^{′}CK=\\angle BEG$ ， $CF^{′}=BE$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because $  $F^{′}K\\bot CG$ ， $CG\\bot BP$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore $  $\\vartriangle CF^{′}K≌\\vartriangle EBG$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore $  $F^{′}K=BG$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\because $  $F^{′}K\\bot CG$ ， $CG\\bot BP$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore $  $\\angle FKF^{′}=\\angle FGB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\because $  $\\angle F^{′}FK=\\angle BFG$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore $  $\\vartriangle F^{′}FK≌\\vartriangle BFG$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore $  $F^{′}F=BF$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore $  $OB=3OF$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore $  $OD=OF=\\frac {1}{3}OB=2$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore $  $D\\left ({0,-2}\\right )$ ，"
+    },
+    {
+     "step": 44,
+     "text": "设直线 $BD$ 的解析式是 $y=mx+n$ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\therefore $  $\\begin{cases}-2=0\\times m+n\\\\0=8m+n\\end{cases}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore $  $\\begin{cases}m=\\frac {1}{3}\\\\n=-2\\end{cases}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "$\\therefore $ 直线 $BD$ 的解析式是 $y=\\frac {1}{3}x-2$ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\because $ 点 $P$ 在直线 $BD$ 上，也在抛物线 $y=-\\frac {1}{3}x{^{2}}+x+6$ 上，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore $  $\\begin{cases}y=\\frac {1}{3}x-2\\\\y=-\\frac {1}{3}x{^{2}}+x+6\\end{cases}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "$\\therefore $  $\\begin{cases}x=-4\\\\y=-\\frac {10}{3}\\end{cases}$ ，"
+    },
+    {
+     "step": 51,
+     "text": "$\\therefore $  $P\\left ({-4,-\\frac {10}{3}}\\right )$ ；"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中心对称的性质",
+    "knowledge_points": [
+     "中心对称的性质",
+     "二次函数与一元二次方程",
+     "二次函数的综合",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:59ea662ffee845d6b04c5ae050aa9173",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某校数学活动小组在一次活动中，对一个数学问题作如下探究．（1）如图①，在等边 $\\vartriangle ABC$ 中，点 $P$ 是边 $BC$ 上一点，连接 $AP$ ，以 $AP$ 为边作等边 $△APQ$ ，连接 $CQ$ ．则 $CQ$ 与 $BP$ 的数量关系是：；​​​​​​​‌【问题提出】（2）如图②，在等腰 $\\vartriangle ABC$ 中， $AB=BC$ ，点 $P$ 是边 $BC$ 上任意一点，以 $AP$ 为腰作等腰 $△APQ$ ，使 $AP=PQ$ ， $\\angle APQ=\\angle ABC$ ，连接 $CQ$ ．试说明： $PB\\cdot AQ=AP\\cdot CQ$ ；【问题解决】（3）如图③，在正方形 $ADBC$ 中，点 $P$ 是边 $BC$ 上一点，以 $AP$ 为边作正方形 $APEF$ ，点 $Q$ 是正方形 $APEF$ 的对称中心，连接 $CQ$ ．若正方形 $APEF$ 的边长为 ${\\rm 8，}CQ=3\\sqrt {2}$ ，求正方形 $ADBC$ 的边长．",
+   "options": [],
+   "answer": {
+    "value": "（1） $CQ=BP$（2）见详解（3） $3+\\sqrt {23}$",
+    "values": [
+     "（1） $CQ=BP$（2）见详解（3） $3+\\sqrt {23}$"
+    ],
+    "expected": "（1） $CQ=BP$（2）见详解（3） $3+\\sqrt {23}$",
+    "reference": "（1） $CQ=BP$（2）见详解（3） $3+\\sqrt {23}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $\\because \\vartriangle ABC$ 和 $△APQ$ 是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle BAP=60{}\\degree -\\angle CAP=\\angle CAQ$ ．"
+    },
+    {
+     "step": 3,
+     "text": "在 $\\mathrm{△}BAP$ 和 $\\vartriangle CAQ$ 中，"
+    },
+    {
+     "step": 4,
+     "text": "$\\begin{cases}AB=AC，\\\\\\angle BAP=\\angle CAQ，\\\\AP=AQ，\\end{cases}$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\vartriangle BAP≌\\vartriangle CAQ\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ．"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore CQ=BP$ ．"
+    },
+    {
+     "step": 7,
+     "text": "（2） $\\because \\vartriangle ABC$ 和 $△APQ$ 是等腰三角形，且 $\\angle APQ=\\angle ABC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $ 两个等腰三角形的底角也相等．"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\vartriangle ABC∽\\vartriangle APQ$ ．"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\frac {AB}{AP}=\\frac {AC}{AQ}$ ，即 $\\frac {AB}{AC}=\\frac {AP}{AQ}$ ．"
+    },
+    {
+     "step": 11,
+     "text": "$\\because \\angle BAC=\\angle PAQ$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle BAP=\\angle BAC-\\angle CAP=\\angle PAQ-\\angle PAC=\\angle CAQ$ ．"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\vartriangle ABP∽\\vartriangle ACQ$ ．"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\frac {PB}{CQ}=\\frac {AP}{AQ}$ ，即 $PB\\cdot AQ=AP\\cdot CQ$"
+    },
+    {
+     "step": 15,
+     "text": "（3）如图，连接 $AB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "根据正方形的性质， $\\angle BAC=\\angle PAQ=45{}\\degree $ ， $\\frac {AB}{AC}=\\frac {AP}{AQ}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle BAP=45{}\\degree -\\angle CAP=\\angle CAQ$ ．"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\vartriangle ABP∽\\vartriangle ACQ$ ．"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore BP=\\sqrt {2}CQ=6$ ．"
+    },
+    {
+     "step": 21,
+     "text": "设 $AC=BC=m$ ，则 $CP=m-6$ ．"
+    },
+    {
+     "step": 22,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ACP$ 中， $AP{^{2}}=AC{^{2}}+CP{^{2}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore 8{^{2}}=m{^{2}}+{\\left({m-6}\\right)^{2}}$ ，解得 $m{{}_{1}}=3-\\sqrt {23}$ （舍去）， $m{{}_{2}}=3+\\sqrt {23}$ ．"
+    },
+    {
+     "step": 24,
+     "text": "故正方形 $ADBC$ 的边长为 $3+\\sqrt {23}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中心对称的性质",
+    "knowledge_points": [
+     "中心对称的性质",
+     "等腰三角形的性质",
+     "正方形的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

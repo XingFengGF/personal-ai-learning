@@ -1,0 +1,158 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:50190e6e2a9d4e2ea2b7f848a6f6366b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：如图，在菱形 $ABCD$ 中， $AC=2$ ， $\\angle B=60{}^\\circ $ ．点 $E$ 为边 $BC$ 上的一个动点（与点 $B$ 、 $C$ 不重合）， $\\angle EAF=60{}^\\circ $ ， $AF$ 与边 $CD$ 相交于点 $F$ ，联结 $EF$ 交对角线 $AC$ 于点 $G$ ．设 $CE=x$ ， $EG=y$ ．（1）求证： $\\vartriangle AEF$ 是等边三角形；​​​​​​​‌（2）求 $y$ 关于 $x$ 的函数解析式，并写出 $x$ 的取值范围；（3）点 $O$ 是线段 $AC$ 的中点，联结 $EO$ ，当 $EG=EO$ 时，求 $x$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）y= $\\frac {\\sqrt {x{^{4}}-2x{^{3}}+4x{^{2}}}}{2}$ （0＜x＜2）；（3） $\\sqrt {2}$ ．",
+    "values": [
+     "（1）见解析；（2）y= $\\frac {\\sqrt {x{^{4}}-2x{^{3}}+4x{^{2}}}}{2}$ （0＜x＜2）；（3） $\\sqrt {2}$ ．"
+    ],
+    "expected": "（1）见解析；（2）y= $\\frac {\\sqrt {x{^{4}}-2x{^{3}}+4x{^{2}}}}{2}$ （0＜x＜2）；（3） $\\sqrt {2}$ ．",
+    "reference": "（1）见解析；（2）y= $\\frac {\\sqrt {x{^{4}}-2x{^{3}}+4x{^{2}}}}{2}$ （0＜x＜2）；（3） $\\sqrt {2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵四边形ABCD是菱形，"
+    },
+    {
+     "step": 2,
+     "text": "∴AB=BC=CD=AD，∠B=∠D=60°，"
+    },
+    {
+     "step": 3,
+     "text": "∴△ABC，△ACD都是等边三角形，"
+    },
+    {
+     "step": 4,
+     "text": "∴AB=AC，∠B=∠ACF=60°，"
+    },
+    {
+     "step": 5,
+     "text": "∵∠BAC=∠EAF=60°，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠BAE=∠CAF，"
+    },
+    {
+     "step": 7,
+     "text": "∴△BAE≌△CAF（ASA），"
+    },
+    {
+     "step": 8,
+     "text": "∴AE=AF，又∠EAF=60°，"
+    },
+    {
+     "step": 9,
+     "text": "∴△AEF为等边三角形．"
+    },
+    {
+     "step": 10,
+     "text": "（2）解：过点E作EH⊥AC于点H，过点F作FM⊥AC于点M，"
+    },
+    {
+     "step": 12,
+     "text": "∵∠ECH=60°，∴CH= $\\frac {x}{2}$ ，EH= $\\frac {\\sqrt {3}}{2}$ x，"
+    },
+    {
+     "step": 13,
+     "text": "∵∠FCM=60°，由（1）知，CF=BE=2-x，∴CM= $\\frac {1}{2}$ （2-x），FM= $\\frac {\\sqrt {3}}{2}$ （2-x），"
+    },
+    {
+     "step": 14,
+     "text": "∴HM=CH-CM= $\\frac {x}{2}$ - $\\frac {1}{2}$ （2-x）=x-1．"
+    },
+    {
+     "step": 15,
+     "text": "∵∠EHG=∠FMG=90°，∠EGH=∠FGM，"
+    },
+    {
+     "step": 16,
+     "text": "∴△EGH∽△FGM，∴ $\\frac {GM}{HG}=\\frac {FM}{EH}=\\frac {2-x}{x}$ ，∴ $\\frac {HM-HG}{HG}=\\frac {2-x}{x}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {x-1-HG}{HG}=\\frac {2-x}{x}$ ，∴HG= $\\frac {x(x-1)}{2}$ ．"
+    },
+    {
+     "step": 18,
+     "text": "在Rt△EHG中，EG^{2}=EH^{2}+HG^{2}，"
+    },
+    {
+     "step": 19,
+     "text": "∴y^{2}=（ $\\frac {\\sqrt {3}}{2}$ x）^{2}+[ $\\frac {x(x-1)}{2}$ ]^{2}，∴y^{2}= $\\frac {x{^{4}}-2x{^{3}}+4x{^{2}}}{4}$ ，∴y= $\\frac {\\sqrt {x{^{4}}-2x{^{3}}+4x{^{2}}}}{2}$ （舍去负值），"
+    },
+    {
+     "step": 20,
+     "text": "故y关于x的解析式为y= $\\frac {\\sqrt {x{^{4}}-2x{^{3}}+4x{^{2}}}}{2}$ （0＜x＜2）．"
+    },
+    {
+     "step": 21,
+     "text": "（3）解：如图，"
+    },
+    {
+     "step": 23,
+     "text": "∵O为AC的中点，∴CO= $\\frac {1}{2}$ AC=1．"
+    },
+    {
+     "step": 24,
+     "text": "∵EO=EG，EH⊥OC，∴OH=GH，∠EOG=∠EGO，∴∠CGF=∠EOG．"
+    },
+    {
+     "step": 25,
+     "text": "∵∠ECG=60°，EC=x，∴CH= $\\frac {x}{2}$ ，∴OH=GH=OC-CH=1- $\\frac {x}{2}$ ，∴OG=2OH=2-x，"
+    },
+    {
+     "step": 26,
+     "text": "∴CG=OC-OG=x-1．"
+    },
+    {
+     "step": 27,
+     "text": "∵∠CGF=∠EOC，∠ECO=∠GCF=60°，"
+    },
+    {
+     "step": 28,
+     "text": "∴△COE∽△CGF，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\frac {CO}{CG}=\\frac {CE}{CF}$ ，∴ $\\frac {1}{x-1}=\\frac {x}{2-x}$ ，整理得x^{2}=2，"
+    },
+    {
+     "step": 30,
+     "text": "∴x= $\\sqrt {2}$ （舍去负值），经检验x是原方程的解．"
+    },
+    {
+     "step": 31,
+     "text": "故x的值为 $\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定",
+    "knowledge_points": [
+     "全等三角形的判定",
+     "等边三角形的判定与性质",
+     "菱形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

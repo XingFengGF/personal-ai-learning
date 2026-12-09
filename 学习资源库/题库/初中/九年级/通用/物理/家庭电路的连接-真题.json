@@ -1,0 +1,373 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:79146129209645449eedb83b72d9527f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图甲是家庭电路的一部分。​​​​​​​‌（1）请用笔画线，将图甲中的台灯、开关和插座按照安全用电的原则接入家庭电路中。要求：S1（旋转开关）单独控制台灯，S2单独控制插座；（2）台灯的灯泡标着“220V 44W”，闭合开关，求：①灯泡正常发光时电阻是多少？②调节旋转开关，测得当灯两端的电压为110V时，灯的实际功率为12.1W，求此时通过灯的电流是多少？通电200s灯消耗的电能是多少？（忽略温度对灯丝电阻的影响）（3）关闭其他用电器，单独接入电热水壶（具体参数见下面表格）工作6min，此过程中如图乙所示的电能表一共闪了250次，求电热水壶这段时间内消耗的电能是多少？（忽略温度对灯丝电阻的影响）",
+   "options": [],
+   "answer": {
+    "value": "（1）；（2）①1100Ω；②0.11A，2420J；（3）3.6×105J",
+    "values": [
+     "（1）；（2）①1100Ω；②0.11A，2420J；（3）3.6×105J"
+    ],
+    "expected": "（1）；（2）①1100Ω；②0.11A，2420J；（3）3.6×105J",
+    "reference": "（1）；（2）①1100Ω；②0.11A，2420J；（3）3.6×105J"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）据题目可知，此时变阻器必须与台灯串联，S1开关与火线相连，台灯与零线相连。从安全用电的角度分析，S2为单独三孔插座的开关，则S2应与三孔插座串联，三孔插座的接法：上孔接地线；左孔接零线；右孔接火线。如下图："
+    },
+    {
+     "step": 3,
+     "text": "（2）①灯泡正常发光时的电压为220V，功率为44W；由P＝UI可得正常发光时的电流"
+    },
+    {
+     "step": 4,
+     "text": "$I=\\frac {P}{U}{\\rm{=}}\\frac {44{\\rm{W}}}{220{\\rm{V}}}=0.2{\\rm{A}}$"
+    },
+    {
+     "step": 5,
+     "text": "则正常发光的电阻"
+    },
+    {
+     "step": 6,
+     "text": "$R=\\frac {U}{I}{\\rm{=}}\\frac {220{\\rm{V}}}{0.2{\\rm{A}}}=1100\\Omega $"
+    },
+    {
+     "step": 7,
+     "text": "②灯两端电压为110V时，灯的电功率"
+    },
+    {
+     "step": 8,
+     "text": "$P\\prime ＝12.1{\\rm{W}}{\\rm{=}}U^{′}I^{′}=110{\\rm{V}}\\times I^{′}$"
+    },
+    {
+     "step": 9,
+     "text": "通过灯的电流"
+    },
+    {
+     "step": 10,
+     "text": "$I^{′}=\\frac {P\\prime }{U^{′}}＝\\frac {12.1{\\rm{W}}}{110{\\rm{V}}}=0.11{\\rm{A}}$"
+    },
+    {
+     "step": 11,
+     "text": "通电200s灯消耗的电能为"
+    },
+    {
+     "step": 12,
+     "text": "$W＝P\\prime t＝12.1{\\rm{W}}\\times 200{\\rm{s}}＝2420{\\rm{J}}$"
+    },
+    {
+     "step": 13,
+     "text": "（3）2500imp/（kW•h）表示的是电路中每消耗1kW•h的电能，指示灯闪烁2500次，"
+    },
+    {
+     "step": 14,
+     "text": "所以指示灯闪烁250次消耗的电能为"
+    },
+    {
+     "step": 15,
+     "text": "$W=\\frac {250{\\rm{i}}{\\rm{m}}{\\rm{p}}}{2500{\\rm{i}}{\\rm{m}}{\\rm{p}}/{\\rm{k}}{\\rm{W}}·{\\rm{h}}}{\\rm{=}}{\\rm{0}}{\\rm{.}}{\\rm{1}}{\\rm{k}}{\\rm{W}}·{\\rm{h}}=3.6\\times 10{^{5}}{\\rm{J}}$"
+    },
+    {
+     "step": 16,
+     "text": "答：（1）；"
+    },
+    {
+     "step": 17,
+     "text": "（2）①灯泡正常发光时电阻是1100Ω；②通电200s灯消耗的电能是2420J；"
+    },
+    {
+     "step": 18,
+     "text": "（3）电热水壶这段时间内消耗的电能是3.6×105J。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "家庭电路的连接",
+    "knowledge_points": [
+     "家庭电路的连接",
+     "欧姆定律的应用",
+     "电功与电能的计算",
+     "电能表的读数及电能的求解",
+     "电功率的计算及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4fdf379459f147a79fc4916e38c00b1b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "下列说法中正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "负电荷定向移动也能形成电流"
+    },
+    {
+     "key": "B",
+     "text": "家庭电路中，工作的各用电器的连接方式是并联"
+    },
+    {
+     "key": "C",
+     "text": "导体的电阻是由导体的长度、横截面积及电压决定的"
+    },
+    {
+     "key": "D",
+     "text": "实际电功率大的用电器消耗的电能一定多"
+    }
+   ],
+   "answer": {
+    "value": "AB",
+    "values": [
+     "A",
+     "B"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．电荷的定向移动形成电流，正电荷的定向移动和负电荷的定向移动都能形成电流，故A正确；"
+    },
+    {
+     "step": 2,
+     "text": "B．家庭电路中，各用电器独立工作、互不影响，所以各用电器是并联的，故B正确；"
+    },
+    {
+     "step": 3,
+     "text": "C．导体的电阻与电压和电流无关，是导体本身的一种性质，与材料、横截面积和长度有关，故C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．由W=Pt可知消耗的电能与实际功率和通电时间有关，实际功率大，通电时间小，消耗的电能不一定多，故D错误。"
+    },
+    {
+     "step": 5,
+     "text": "故选AB。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "家庭电路的连接",
+    "knowledge_points": [
+     "家庭电路的连接",
+     "电流的形成",
+     "影响电阻大小的因素"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:25c31caaa6f140198efcb52c86a18fef",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "利用如图所示的装置进行实验，对实验现象解释正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲图中用毛皮摩擦过的橡胶棒带了电，是因为在摩擦过程中创造了电荷"
+    },
+    {
+     "key": "B",
+     "text": "乙图中接通电源后小磁针会发生偏转，原理是电磁感应"
+    },
+    {
+     "key": "C",
+     "text": "丙图中闭合开关后金属棒运动起来，说明磁场对电流有力的作用"
+    },
+    {
+     "key": "D",
+     "text": "丁图中控制灯泡的开关应该接到a处"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．当毛皮与橡胶棒摩擦，毛皮上的电子转移到橡胶棒上，橡胶棒得到电子带负电，电荷只是转移了，没有创造电荷，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．磁场的基本性质是对放入其中的磁体产生磁力的作用，导线通电后小磁针发生偏转，说明通电导线周围存在磁场，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．通电金属棒在磁场中运动起来，是力改变了其运动状态，说明磁场对电流有力的作用，故C正确。"
+    },
+    {
+     "step": 4,
+     "text": "D．家庭电路中控制用电器的开关必须接在与火线相连的一侧，因为与b相连的导线装有保险丝，是火线，故开关应该接到b处，故D错误。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "家庭电路的连接",
+    "knowledge_points": [
+     "家庭电路的连接",
+     "摩擦起电的实质",
+     "磁场对通电导线的作用",
+     "电流的磁效应"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:df21c786c24547cd9bb250b73606e9fc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图甲所示，插头中较长的插脚应该插入三孔插座的（选填“L”“N”或“E”）孔；小明同学想在家里安装一盏照明灯，图乙所示是他设计的电路，图中虚线框1和2应连入开关和电灯，则开关应装在方框（选填“1”或“2”）中。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "E；2",
+    "expected": "E；2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "三脚插头中，较长的插脚是为了安全设计的，它代表的是接地线，因此插头中较长的插脚应该插入三孔插座的E孔。"
+    },
+    {
+     "step": 2,
+     "text": "根据家庭电路的连接规则，开关应该接在火线上，所以开关应该安装在2上。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "家庭电路的连接",
+    "knowledge_points": [
+     "家庭电路的连接",
+     "插座和插头的接线及作用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bcf9742fbcac4f35af059a9b9494138b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "阅读短文，回答问题家用除湿机湿度是指空气的干湿程度，或含有的水蒸气的多少，天气预报中最常用的是相对温度，相对湿度是空气中实际水汽含量与同温度下的最大可容纳水汽含量的百分比值。​​​​​​​‌人体感觉舒适的湿度一般为40%~70%．相对湿度为100%时，称为饱和状态，在饱和状态下，水分不再蒸发。夏季遇到这种天气，人体分泌的汗水难以蒸发，感到闷热难以忍受。冬天的南方，潮湿的空气不仅让人感觉“湿冷”，还会使衣物非常难干。温度低、相对湿度高，蒸发慢，所以南方的冬季经常会出现衣物久晾不干甚至发出异味的情况。南方地区的朋友应对阴冷的主要手段之一就是利用除湿机，在干燥的北方天天开加湿器的朋友是不是觉得很不可思议？如图，家用除湿机由压缩机、热交换器（蒸发器、冷凝器）、风机、水箱、机壳及控制器组成。由风机将潮湿空气抽入机内，由毛细管中流出的液态冷媒通过蒸发器汽化，此时空气中的水蒸气变成水珠，汇聚到水箱中，干燥的空气由风机排出机外，从蒸发器流出的冷媒被抽入压缩机压缩，经冷凝器冷却后再次从毛细管流入蒸发器，如此循环使室内湿度降低。加湿机一般都内置湿度传感器以实现恒湿功能，当湿度传感器检测到湿度达到设定值时，会自动断开压缩机与风机。水箱中还设有水位控制开关，当水箱水满时，也会自动断开电源。(1)六月的盐城阴雨绵绵，经常出现衣物久晾不干甚至发出异味，这是因为；(2)为防止除湿机漏电造成事故，需要用（两线/三线）插头对其供电；(3)除湿机工作时，水箱中的水是（填物态变化名称）形成的；(4)下列关于除湿机的说法正确的是；",
+   "options": [],
+   "answer": {
+    "value": "温度低、相对湿度高，蒸发慢； 三线； 液化； C； D",
+    "values": [
+     "温度低、相对湿度高，蒸发慢； 三线； 液化； C； D"
+    ],
+    "expected": "温度低、相对湿度高，蒸发慢； 三线； 液化； C； D",
+    "reference": "温度低、相对湿度高，蒸发慢； 三线； 液化； C； D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)[1]根据文中“温度低、相对湿度高，蒸发慢，所以南方的冬季经常会出现衣物久晾不干甚至发出异味的情况”，可以得知此问的答案。"
+    },
+    {
+     "step": 2,
+     "text": "(2)[2]三孔插座的第三个孔接地线，地线接用电器的金属外壳，当用电器漏电时，使用三线插头是为了防止漏电时对人体造成伤害。"
+    },
+    {
+     "step": 3,
+     "text": "(3)[3]根据文中“由风机将潮湿空气抽入机内，由毛细管中流出的液态冷媒通过蒸发器汽化，此时空气中的水蒸气变成水珠，汇聚到水箱中”，可知水箱中的水是由水蒸气液化形成的。"
+    },
+    {
+     "step": 4,
+     "text": "(4)[4]A．压缩机与风机总是同时启动同时关闭，不能说明它们是串联的，也可能并联在电路中，由干路开关同时控制两用电器，故A错误。"
+    },
+    {
+     "step": 5,
+     "text": "B．当水位过高或湿度达到设定值时，电路都需要断开，所以两开关需要串联连接在电路中，故B错误"
+    },
+    {
+     "step": 6,
+     "text": "C．蒸发器中的冷媒汽化，需要从空气中吸收热量，导致空气的温度降低，会造成环境温度下降，故C正确。"
+    },
+    {
+     "step": 7,
+     "text": "D．进风口的空气被蒸发器吸收热量，所以除湿机工作时出风口的温度会低于进风口的温度，故D错误。"
+    },
+    {
+     "step": 8,
+     "text": "故选C。"
+    },
+    {
+     "step": 9,
+     "text": "(5)[5]湿度设置的越低，除湿器将空气湿度降至设定值所用的时间越多，除湿器工作的时间越长，由于室外的空气湿度很大，室内空气湿度极易变化，所以除湿器工作的间隔时间会变短，故D符合题意。"
+    },
+    {
+     "step": 10,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "家庭电路的连接",
+    "knowledge_points": [
+     "家庭电路的连接",
+     "物态变化及其吸放热情况的判断与应用",
+     "物理常识及物理学史"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:3b41d4ddc8cd4e138a0757f1c174e640",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$${{x}_{1}}$$，$${{x}_{2}}$$，$${{x}_{3}}$$，$$\\cdots $$，$${{x}_{9}}$$均为正整数，且$${{x}_{1}}\\textless{}{{x}_{2}}\\textless{}\\cdots \\textless{}{{x}_{9}}$$，$${{x}_{1}}+{{x}_{2}}+\\cdots +{{x}_{9}}=220$$，则当$${{x}_{1}}+{{x}_{2}}+{{x}_{3}}+{{x}_{4}}+{{x}_{5}}$$的值最大时，$${{x}_{9}}-{{x}_{1}}$$的最小值是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$8$$"
+    },
+    {
+     "key": "B",
+     "text": "$$9$$"
+    },
+    {
+     "key": "C",
+     "text": "$$10$$"
+    },
+    {
+     "key": "D",
+     "text": "$$11$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先证$${{x}_{1}}+{{x}_{2}}+\\cdots +{{x}_{5}}\\leqslant 110$$．  若不然，设$${{x}_{1}}+{{x}_{2}}+\\cdots +{{x}_{5}}\\textgreater110$$，则$${{x}_{5}}=25$$，从而$${{x}_{6}}\\geqslant 26$$，$${{x}_{7}}\\geqslant 27$$，$${{x}_{8}}\\geqslant 28$$，$${{x}_{9}}\\geqslant 29$$．于是，与假设矛盾．  若取$${{x}_{1}}=20$$，$${{x}_{2}}=21$$，$${{x}_{3}}=22$$，$${{x}_{4}}=23$$，$${{x}_{5}}=24$$，则所以当$${{x}_{1}}+{{x}_{2}}+\\cdots +{{x}_{5}}$$取得最大值时，$${{x}_{1}}$$最大的值是$$20$$．  若取$${{x}_{6}}=27$$，$${{x}_{7}}=27$$，$${{x}_{8}}=28$$，$${{x}_{9}}=29$$，则$${{x}_{6}}+{{x}_{7}}+{{x}_{8}}+{{x}_{9}}=110$$．  所以，当$${{x}_{1}}+{{x}_{2}}+\\cdots +{{x}_{5}}$$取得最大值时，$${{x}_{9}}$$最小的值是$$29$$．  因此$${{x}_{9}}-{{x}_{1}}$$的最小值是$$29-20=9$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数加法运算",
+    "knowledge_points": [
+     "有理数加法运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac49074e724b45014e87c9ad1d5141",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "从$$\\frac{1}{2}+\\frac{1}{4}+\\frac{1}{6}+\\frac{1}{8}+\\frac{1}{10}+\\frac{1}{12}$$中删去两个加数后使余下的四个加数之和恰等于$$1$$，那么删去的两个加数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1}{4}$$，$$\\frac{1}{6}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{1}{4}$$，$$\\frac{1}{12}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{1}{6}$$，$$\\frac{1}{10}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{1}{10}$$，$$\\frac{1}{8}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "易知$$\\frac{1}{4}+\\frac{1}{6}+\\frac{1}{12}=\\frac{1}{2}$$，所以$$\\frac{1}{2}+\\frac{1}{4}+\\frac{1}{6}+\\frac{1}{12}=1$$，  因此删去的两个加数为$$\\frac{1}{8}$$和$$\\frac{1}{10}$$，选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数加法运算",
+    "knowledge_points": [
+     "有理数加法运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

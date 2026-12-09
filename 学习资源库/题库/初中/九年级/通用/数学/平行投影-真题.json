@@ -1,0 +1,88 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0f259cab853d41e3b0c0172e81986e35",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）计算： $2\\tan {^{2}}60{^{\\circ }}-(\\tan 45{^{\\circ }}-\\sqrt {3}){}^\\circ +\\left |{\\frac {\\sqrt {2}}{2}-\\cos 30{^{\\circ }}}\\right |-{\\left({\\frac {1}{2}\\sin 45{^{\\circ }}}\\right)^{-1}}$ ．（2）如图，正方形纸板 $ABCD$ 在投影面 $a$ 上的正投影为 $A{{}_{1}}B{{}_{1}}C{{}_{1}}D{{}_{1}}$ ，其中边 $AB、CD$ 与投影面平行， $AD,BC$ 与投影面不平行.​​​​​​​‌若正方形 $ABCD$ 的边长为 $5$ 厘米， $\\angle BCC{{}_{1}}=45{^{\\circ }}$ ，求其投影 $A{{}_{1}}B{{}_{1}}C{{}_{1}}D{{}_{1}}$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "（1） $5+\\frac {\\sqrt {3}}{2}-\\frac {5\\sqrt {2}}{2}$ ；（2） $\\frac {25\\sqrt {2}}{2}$ ．",
+    "values": [
+     "（1） $5+\\frac {\\sqrt {3}}{2}-\\frac {5\\sqrt {2}}{2}$ ；（2） $\\frac {25\\sqrt {2}}{2}$ ．"
+    ],
+    "expected": "（1） $5+\\frac {\\sqrt {3}}{2}-\\frac {5\\sqrt {2}}{2}$ ；（2） $\\frac {25\\sqrt {2}}{2}$ ．",
+    "reference": "（1） $5+\\frac {\\sqrt {3}}{2}-\\frac {5\\sqrt {2}}{2}$ ；（2） $\\frac {25\\sqrt {2}}{2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)  $2\\tan {^{2}}60{^{\\circ }}-(\\tan 45{^{\\circ }}-\\sqrt {3}){}^\\circ +\\left |{\\frac {\\sqrt {2}}{2}-\\cos 30{^{\\circ }}}\\right |-{\\left({\\frac {1}{2}\\sin 45{^{\\circ }}}\\right)^{-1}}$"
+    },
+    {
+     "step": 2,
+     "text": "${\\rm{=}}2{\\left({\\sqrt {3}}\\right)^{2}}-1+\\left |{\\frac {\\sqrt {2}}{2}-\\frac {\\sqrt {3}}{2}}\\right |-(\\frac {\\sqrt {2}}{4}){^{-1}}$"
+    },
+    {
+     "step": 3,
+     "text": "${\\rm{=}}2{\\left({\\sqrt {3}}\\right)^{2}}-1+(\\frac {\\sqrt {3}}{2}-\\frac {\\sqrt {2}}{2})-2\\sqrt {2}$"
+    },
+    {
+     "step": 4,
+     "text": "${\\rm{=}}5+\\frac {\\sqrt {3}}{2}-\\frac {5\\sqrt {2}}{2}$  ；"
+    },
+    {
+     "step": 5,
+     "text": "(2)过点B作BE⊥CC_{1}于点E，"
+    },
+    {
+     "step": 7,
+     "text": "在 $RtΔBCE$ 中， $\\angle BCE=45{}^\\circ $ ， $BC=5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $BE=BC{\\sin}45{}^\\circ =\\frac {5\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $BB{{}_{1}}$ ⊥ $B{{}_{1}}C{{}_{1}}$ ， $CC{{}_{1}}$ ⊥ $B{{}_{1}}C{{}_{1}}$ ，且BE⊥CC_{1}，"
+    },
+    {
+     "step": 10,
+     "text": "∴四边形 $BB{{}_{1}}C{{}_{1}}E$ 为矩形，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $B{{}_{1}}C{{}_{1}}=BE=\\frac {5\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $C{{}_{1}}D{{}_{1}}=CD=5$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $S{{}_{四边形A{{}_{1}}B{{}_{1}}C{{}_{1}}D{{}_{1}}}}=B{{}_{1}}C{{}_{1}}�C{{}_{1}}D{{}_{1}}=\\frac {5\\sqrt {2}}{2}�5=\\frac {25\\sqrt {2}}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行投影",
+    "knowledge_points": [
+     "平行投影"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

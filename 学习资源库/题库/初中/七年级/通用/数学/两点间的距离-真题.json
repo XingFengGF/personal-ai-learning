@@ -1,0 +1,198 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1fb5e905cb784b318589feeb7e0d5160",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "对于数轴上的两条线段，给出如下定义：若其中一条线段的中点恰好是另一条线段的一个三等分点，则称这两条线段互为友好线段．(1)在数轴上，点A表示的数为 $-4$ ，点 $B$ 表示的数为2，点 $C{{}_{1}}$ 表示的数为 $-\\frac {5}{2}$ ，点 $C{{}_{2}}$ 表示的数为 $-2$ ，点 $C{{}_{3}}$ 表示的数为4，在线段 $BC{{}_{1}},BC{{}_{2}},BC{{}_{3}}$ 中，与线段 $AB$ 互为友好线段的是；​​​​​​​‌(2)在数轴上，点 $A,B,C,D$ 表示的数分别为 $x,-2-x,\\frac {3-x}{2},\\frac {9-x}{2}$ ，且 $A,B$ 不重合．若线段 $AB,CD$ 互为友好线段，直接写出 $x$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $BC{{}_{1}},BC{{}_{2}}$(2) $\\frac {22}{5}$ ，7，9，26",
+    "values": [
+     "(1) $BC{{}_{1}},BC{{}_{2}}$(2) $\\frac {22}{5}$ ，7，9，26"
+    ],
+    "expected": "(1) $BC{{}_{1}},BC{{}_{2}}$(2) $\\frac {22}{5}$ ，7，9，26",
+    "reference": "(1) $BC{{}_{1}},BC{{}_{2}}$(2) $\\frac {22}{5}$ ，7，9，26"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵点 $B$ 表示的数为2，点 $C{{}_{1}}$ 表示的数为 $-\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $BC{{}_{1}}=2-\\left ({-\\frac {5}{2}}\\right )=\\frac {9}{2}$ ， $\\frac {1}{3}BC{{}_{1}}=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $BC{{}_{1}}$ 的中点表示的数是 $\\left ({2-\\frac {5}{2}}\\right )\\div 2=-\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "三等分点表示的数是 $-\\frac {5}{2}+\\frac {3}{2}=-1$ 或 $2-\\frac {3}{2}=\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 5,
+     "text": "∵点A表示的数为 $-4$ ，点 $B$ 表示的数为2，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AB=2-\\left ({-4}\\right )=6$ ， $\\frac {1}{3}AB=2$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AB$ 的中点表示的数是 $\\left ({2-4}\\right )\\div 2=-1$ ，"
+    },
+    {
+     "step": 8,
+     "text": "三等分点表示的数是 $-4+2=-2$ 或 $2-2=0$ ．"
+    },
+    {
+     "step": 9,
+     "text": "∵点 $B$ 表示的数为2，点 $C{{}_{2}}$ 表示的数为 $-2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BC{{}_{2}}=2-\\left ({-2}\\right )=4$ ， $\\frac {1}{3}BC{{}_{2}}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $BC{{}_{2}}$ 的中点表示的数是 $\\left ({2-2}\\right )\\div 2=0$ ，"
+    },
+    {
+     "step": 12,
+     "text": "三等分点表示的数是 $-2+\\frac {4}{3}=-\\frac {2}{3}$ 或 $2-\\frac {4}{3}=\\frac {2}{3}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "∵ $AB$ 的中点是 $BC{{}_{1}}$ 的一个三等分点， $BC{{}_{2}}$ 的中点是 $AB$ 的一个三等分点，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BC{{}_{1}}$ ， $BC{{}_{2}}$ 与 $AB$ 互为友好线段．"
+    },
+    {
+     "step": 15,
+     "text": "∵ $BC{{}_{3}}$ 与 $AB$ 无重叠部分，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $BC{{}_{3}}$ 与 $AB$ 不可能是互为友好线段．"
+    },
+    {
+     "step": 17,
+     "text": "故此题答案为： $BC{{}_{1}}$ ， $BC{{}_{2}}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "（2）∵ $\\frac {3-x}{2}-\\frac {9-x}{2}=-3<0$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\frac {3-x}{2}<\\frac {9-x}{2}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $CD=\\frac {9-x}{2}-\\frac {3-x}{2}=3$ ， $\\frac {1}{3}CD=1$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $CD$ 的中点表示的数是 $\\left ({\\frac {3-x}{2}+\\frac {9-x}{2}}\\right )\\div 2=3-\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 22,
+     "text": "三等分点表示的数是 $\\frac {3-x}{2}+1=\\frac {5-x}{2}$ 或 $\\frac {9-x}{2}-1=\\frac {7-x}{2}$ ；"
+    },
+    {
+     "step": 23,
+     "text": "∵点 $A,B$ 表示的数分别为 $x,-2-x$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $AB$ 的中点表示的数是 $\\left ({x-2-x}\\right )\\div 2=-1$ ．"
+    },
+    {
+     "step": 25,
+     "text": "当 $AB$ 的中点是 $CD$ 的一个三等分点时，"
+    },
+    {
+     "step": 26,
+     "text": "则 $\\frac {5-x}{2}=-1$ 或 $\\frac {7-x}{2}=-1$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $x=7$ 或 $x=9$ ．"
+    },
+    {
+     "step": 28,
+     "text": "当 $CD$ 的中点是 $AB$ 的一个三等分点时，"
+    },
+    {
+     "step": 29,
+     "text": "若 $x>-2-x$ ，即 $x>-1$ 时，"
+    },
+    {
+     "step": 30,
+     "text": "$AB=x-\\left ({-2-x}\\right )=2x+2$ ， $\\frac {1}{3}AB=\\frac {2}{3}x+\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $AB$ 三等分点表示的数是 $-2-x+\\frac {2}{3}x+\\frac {2}{3}=-\\frac {1}{3}x-\\frac {4}{3}$ 或 $x-\\left ({\\frac {2}{3}x+\\frac {2}{3}}\\right )=\\frac {1}{3}x-\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $-\\frac {1}{3}x-\\frac {4}{3}=3-\\frac {1}{2}x$ 或 $\\frac {1}{3}x-\\frac {2}{3}=3-\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 33,
+     "text": "解得 $x=26$ 或 $x=\\frac {22}{5}$ ．"
+    },
+    {
+     "step": 34,
+     "text": "若 $x<-2-x$ ，即 $x<-1$ 时，"
+    },
+    {
+     "step": 35,
+     "text": "$AB=-2-x-x=-2x-2$ ， $\\frac {1}{3}AB=-\\frac {2}{3}x-\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $AB$ 三等分点表示的数是 $x+\\left ({-\\frac {2}{3}x-\\frac {2}{3}}\\right )=\\frac {1}{3}x-\\frac {2}{3}$ 或 $-2-x-\\left ({-\\frac {2}{3}x-\\frac {2}{3}}\\right )=-\\frac {1}{3}x-\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\frac {1}{3}x-\\frac {2}{3}=3-\\frac {1}{2}x$ 或 $-\\frac {1}{3}x-\\frac {4}{3}=3-\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 38,
+     "text": "解得 $x=\\frac {22}{5}$ （舍去）或 $x=26$ （舍去）．"
+    },
+    {
+     "step": 39,
+     "text": "综上可知，x的值为 $\\frac {22}{5}$ ，7，9，26．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "两点间的距离",
+    "knowledge_points": [
+     "两点间的距离",
+     "整式的加减",
+     "线段的和差"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

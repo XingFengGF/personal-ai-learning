@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo084",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在直角三角形ABC中，∠BAC=90°，AB=3，AC=4。以AB、AC为边分别向外作正方形ABDE和ACFG，M、N分别为两个正方形的中心（对角线交点）。则MN的长为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "5√2/2"
+    },
+    {
+     "key": "B",
+     "text": "5/2"
+    },
+    {
+     "key": "C",
+     "text": "3√2"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【建系】A(0,0)，B(3,0)，C(0,4)（∠BAC=90°）。\n【正方形中心】ABDE向外：A(0,0), B(3,0), D(3,3), E(0,3)。中心M=((0+3)/2,(0+3)/2)=(1.5,1.5)。\nACFG向外：A(0,0), C(0,4), G(−4,4), F(−4,0)。中心N=((0+(−4))/2,(0+4)/2)=(−2,2)。\n【求MN】MN=√[(1.5−(−2))²+(1.5−2)²]=√[3.5²+(−0.5)²]=√[12.25+0.25]=√12.5=√(25/2)=5/√2=5√2/2。\n干扰项：B=5/2遗漏√2；C=3√2仅用AB；D=5=BC长度。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形与坐标综合",
+    "knowledge_points": [
+     "正方形与坐标综合",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

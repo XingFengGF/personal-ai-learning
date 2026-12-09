@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814cfa9b24014cff6b19470fb8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a\\textgreater b\\textgreater c$$，$$M={{a}^{2}}b+{{b}^{2}}c+{{c}^{2}}a$$，$$N=a{{b}^{2}}+b{{c}^{2}}+c{{a}^{2}}$$，则$$M$$与$$N$$的大小关系是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$M\\textless{}N$$"
+    },
+    {
+     "key": "B",
+     "text": "$$M\\textgreater N$$"
+    },
+    {
+     "key": "C",
+     "text": "$$M=N$$"
+    },
+    {
+     "key": "D",
+     "text": "不能确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$M-N={{a}^{2}}b+{{b}^{2}}c+{{c}^{2}}a-(a{{b}^{2}}+b{{c}^{2}}+c{{a}^{2}})$$  $$=(b-c){{a}^{2}}-({{b}^{2}}-{{c}^{2}})a+({{b}^{2}}c-b{{c}^{2}})$$  $$=(b-c){{a}^{2}}-(b+c)(b-c)a+bc(b-c)$$  $$=(b-c)\\left[ {{a}^{2}}-(b+c)a+bc \\right]$$  $$=(b-c)(a-b)(a-c)$$，  ∵$$a\\textgreater b\\textgreater c$$，  ∴$$b-c\\textgreater0$$，$$a-b\\textgreater0$$，$$a-c\\textgreater0$$，  ∴$$M-N=(b-c)(a-b)(a-c)\\textgreater0$$，  ∴$$M\\textgreater N$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "因式分解的应用",
+    "knowledge_points": [
+     "因式分解的应用"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814cfa9b24014d02c616cf13b3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "黑板上写有$$1$$，$$\\frac{1}{2}$$，$$\\cdots$$，$$\\frac{1}{100}$$共$$100$$个数字，每次操作先从黑板上的数中选取两个数$$a$$，$$b$$，然后删去$$a$$，$$b$$，并在黑板上写上数$$a+b+ab$$，则经过$$99$$次操作后黑板上剩下的数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2012$$"
+    },
+    {
+     "key": "B",
+     "text": "$$101$$"
+    },
+    {
+     "key": "C",
+     "text": "$$100$$"
+    },
+    {
+     "key": "D",
+     "text": "$$99$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$a+b+ab+1=(a+1)(b+1)$$得，每次操作前和操作后，黑板上的每个数加$$1$$后的乘积不变，  设经过$$99$$次操作后黑板上剩下的数为$$x$$，  则$$x+1=(1+1)( \\frac{1}{2}+1)(\\frac{1}{3}+1)\\cdots (\\frac{1}{100}+1)$$，  解得$$x=100$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "因式分解的应用",
+    "knowledge_points": [
+     "因式分解的应用"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

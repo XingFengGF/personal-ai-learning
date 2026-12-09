@@ -1,0 +1,947 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:70103f1f81d142f5a91823a8078edc49",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在边长为1个单位长度的小正方形组成的网格中，给出了格点三角形ABC（顶点是网格线的交点）．（1）先将 ${\\rm △\\mathit{ABC}}$ 竖直向上平移6个单位，再水平向右平移3个单位得到 ${\\rm △\\mathit{A}_{1}\\mathit{B}_{1}\\mathit{C}_{1}}$ ，请画出 ${\\rm △\\mathit{A}_{1}\\mathit{B}_{1}\\mathit{C}_{1}}$ ；​​​​​​​‌（2）将 ${\\rm △\\mathit{A}_{1}\\mathit{B}_{1}\\mathit{C}_{1}}$ 绕B_{1}点顺时针旋转90°，得 ${\\rm △\\mathit{A}_{2}\\mathit{B}_{1}\\mathit{C}_{2}}$ ，请画出 ${\\rm △\\mathit{A}_{2}\\mathit{B}_{1}\\mathit{C}_{2}}$ ；（3）线段B_{1}C_{1}变换到B_{1}C_{2}的过程中扫过区域的面积为．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）见解析；（3）线段B_{1}C_{1}变换到B_{1}C_{2}的过程中扫过区域的面积为 $\\frac {9}{4}\\mathrm{π}$ ．",
+    "values": [
+     "（1）见解析；（2）见解析；（3）线段B_{1}C_{1}变换到B_{1}C_{2}的过程中扫过区域的面积为 $\\frac {9}{4}\\mathrm{π}$ ．"
+    ],
+    "expected": "（1）见解析；（2）见解析；（3）线段B_{1}C_{1}变换到B_{1}C_{2}的过程中扫过区域的面积为 $\\frac {9}{4}\\mathrm{π}$ ．",
+    "reference": "（1）见解析；（2）见解析；（3）线段B_{1}C_{1}变换到B_{1}C_{2}的过程中扫过区域的面积为 $\\frac {9}{4}\\mathrm{π}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 如图所示；"
+    },
+    {
+     "step": 2,
+     "text": "(2) 如图所示；"
+    },
+    {
+     "step": 4,
+     "text": "（3）∵BC=3，"
+    },
+    {
+     "step": 5,
+     "text": "∴线段B_{1}C_{1}变换到B_{1}C_{2}的过程中扫过区域的面积为 $\\frac {90\\mathrm{π}\\times 3{^{2}}}{360}=\\frac {9}{4}\\mathrm{π}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平移的性质",
+    "knowledge_points": [
+     "平移的性质",
+     "扇形面积的计算",
+     "画旋转图形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9002d64910f94d1b8b1b9b2aacffdc43",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，将 $ΔABC$ 沿 $BC$ 所在的直线平移得到 $ΔDEF$ ，如果 $AB=7$ ， $GC=2$ ， $DF=5$ ，那么 $GE=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {14}{5}$",
+    "expected": "$\\frac {14}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵△ABC沿着射线BC的方向平移得到△DEF，AB=7，"
+    },
+    {
+     "step": 2,
+     "text": "∴DE=7，∠A=∠CGE，∠B=∠DEC，"
+    },
+    {
+     "step": 3,
+     "text": "∴△DEF∽△GEC，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\frac {EG}{ED}=\\frac {GC}{DF}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $GC=2$ ， $DF=5$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\frac {EG}{7}=\\frac {2}{5}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴EG= $\\frac {14}{5}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故填： $\\frac {14}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平移的性质",
+    "knowledge_points": [
+     "平移的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:03859315680944bd86337b70d483bcd9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "综合与探究问题情境：如图，在矩形 $ABCD$ 中， $AD=8，AB=6$ ，将矩形 $ABCD$ 沿对角线 $BD$ 剪开，再将 $\\mathrm{△}BCD$ 沿 $DA$ 方向平移（平移距离小于8），得到 $\\vartriangle B^{′}C^{′}D^{′}，B^{′}D^{′}$ 交 $AB$ 于点 $M，C^{′}D^{′}$ 交 $BD$ 于点 $N$ ．初步探究：（1）如图2，当四边形 $ABC^{′}D^{′}$ 为正方形时，线段 $DD^{′}$ 的长为．（2）判断四边形 $BMD^{′}N$ 的形状，并说明理由．（3）深入探究：如图3，当四边形 $BMD^{′}N$ 是菱形时．①求线段 $DD^{′}$ 的长；​​​​​​​‌②将 $\\vartriangle B{^{\\prime }}C{^{\\prime }}D{^{\\prime }}$ 绕点 $D^{′}$ 顺时针转过一定的角度，使得线段 $B^{′}D^{′}$ 经过 $\\vartriangle ADB$ 一个顶点且 $\\vartriangle B{^{\\prime }}C{^{\\prime }}D{^{\\prime }}$ 与 $\\mathrm{△}ABD$ 有重叠部分，直接写出重叠部分的面积．",
+   "options": [],
+   "answer": {
+    "value": "（1）2；（2）四边形 $BMD^{′}N$ 是平行四边形，理由见详解；（3）① $DD^{′}=5$ ；②重叠部分的面积为6或 $\\frac {90}{11}$ ．",
+    "values": [
+     "（1）2；（2）四边形 $BMD^{′}N$ 是平行四边形，理由见详解；（3）① $DD^{′}=5$ ；②重叠部分的面积为6或 $\\frac {90}{11}$ ．"
+    ],
+    "expected": "（1）2；（2）四边形 $BMD^{′}N$ 是平行四边形，理由见详解；（3）① $DD^{′}=5$ ；②重叠部分的面积为6或 $\\frac {90}{11}$ ．",
+    "reference": "（1）2；（2）四边形 $BMD^{′}N$ 是平行四边形，理由见详解；（3）① $DD^{′}=5$ ；②重叠部分的面积为6或 $\\frac {90}{11}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵四边形 $ABC^{′}D^{′}$ 为正方形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AD^{′}=AB=6$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $DD^{′}=AD-AD^{′}=8-6=2$ ."
+    },
+    {
+     "step": 4,
+     "text": "（2）四边形 $BMD^{′}N$ 是平行四边形．"
+    },
+    {
+     "step": 5,
+     "text": "理由： $\\because $ 四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore CD\\mathrm{/\\mskip-4mu/}AB$ ．"
+    },
+    {
+     "step": 7,
+     "text": "由平移的性质得 $C^{′}D^{′}/\\mskip-4mu/CD，B^{′}D^{′}/\\mskip-4mu/BD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore C^{′}D^{′}/\\mskip-4mu/AB$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $ 四边形 $BMD^{′}N$ 是平行四边形．"
+    },
+    {
+     "step": 10,
+     "text": "（3）① $\\because $ 四边形 $BMD^{′}N$ 是菱形，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore BM=MD^{′}=D^{′}N=BN$ ．"
+    },
+    {
+     "step": 12,
+     "text": "设 $DD^{′}$ 的长为 $m$ ，则 $AD^{′}=AD-DD^{′}=8-m$ ．"
+    },
+    {
+     "step": 13,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△ABD$ 中， $AD=8，AB=6$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore BD=10$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore {\\rm{t}}{\\rm{a}}{\\rm{n}}∠ADB=\\frac {3}{4}，{\\rm{s}}{\\rm{i}}{\\rm{n}}∠ADB=\\frac {3}{5}，{\\rm{c}}{\\rm{o}}{\\rm{s}}∠ADB=\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore D^{′}N=DD^{′}{\\cdot }{\\rm{t}}{\\rm{a}}{\\rm{n}}∠ADB=\\frac {3}{4}m$ ．"
+    },
+    {
+     "step": 17,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△AMD^{′}$ 中， $D^{′}M=\\frac {AD^{′}}{{\\rm{c}}{\\rm{o}}{\\rm{s}}\\angle AD^{′}M}=\\frac {5\\times \\left ({8-m}\\right )}{4}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\frac {3}{4}m=\\frac {5\\times \\left ({8-m}\\right )}{4}$ ，解得 $m=5$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore DD^{′}=5$ ．"
+    },
+    {
+     "step": 20,
+     "text": "②6或 $\\frac {90}{11}$ ．"
+    },
+    {
+     "step": 21,
+     "text": "如图1，当线段 $B^{′}D^{′}$ 经过点 $\\mathrm{A}$ 时，令 $AB$ 与 $C{^{\\prime }}D{^{\\prime }}$ 的交点为 $P$ ．"
+    },
+    {
+     "step": 23,
+     "text": "由①知， $DD^{′}=5$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore AD^{′}=3$"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AP=AD^{′}{\\cdot }{\\rm{t}}{\\rm{a}}{\\rm{n}}∠B^{′}D^{′}C^{′}=3\\times \\frac {4}{3}=4$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore S{{}_{\\vartriangle AD^{′}P}}=\\frac {1}{2}AD^{′}{\\cdot }AP=\\frac {1}{2}\\times 3\\times 4=6$ ；"
+    },
+    {
+     "step": 27,
+     "text": "如图2，当线段 $B^{′}D^{′}$ 经过点 $B$ 时，令 $BD$ 与 $C{^{\\prime }}D{^{\\prime }}$ 的交点为 $Q$ ．过点 $D^{′}$ 作 $D^{′}E\\bot BD$ 于点 $E$ ，过点 $Q$ 作 $QH\\bot B^{′}D^{′}$ 于点 $H$ ．"
+    },
+    {
+     "step": 29,
+     "text": "$D^{′}E=DD^{′}{\\cdot }{\\rm{s}}{\\rm{i}}{\\rm{n}}D=5\\times \\frac {3}{5}=3，$"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore AD^{′}=D^{′}E$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore ∠ABD^{′}=∠EBD^{′}$ ．"
+    },
+    {
+     "step": 32,
+     "text": "$\\because ∠A=∠BHQ=90{^{\\circ }}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore \\vartriangle ABD{^{{\\rm{^{′}}}}}∽\\vartriangle HBQ$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore \\frac {HQ}{BH}=\\frac {AD^{′}}{AB}=\\frac {3}{6}=\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 35,
+     "text": "设 $HQ$ 的长为 $b$ ，则 $D^{′}H=\\frac {HQ}{{\\rm{t}}{\\rm{a}}{\\rm{n}}∠HD^{′}Q}=\\frac {3}{4}b，BH=2b$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore BD^{′}=BH+HD^{′}=2b+\\frac {3}{4}b=\\frac {11}{4}b$ ．"
+    },
+    {
+     "step": 37,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABD^{′}$ 中，由勾股定理得 $BD^{′}=\\sqrt {AB{^{2}}+AD{^{{\\rm{^{′}}}2}}}=3\\sqrt {5}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\frac {11}{4}b=3\\sqrt {5}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "解得 $b=\\frac {12\\sqrt {5}}{11}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore S{{}_{\\vartriangle BD^{′}Q}}=\\frac {1}{2}BD^{′}{\\cdot }HQ=\\frac {1}{2}\\times 3\\sqrt {5}\\times \\frac {12\\sqrt {5}}{11}=\\frac {90}{11}$ ．"
+    },
+    {
+     "step": 41,
+     "text": "综上所述，重叠部分的面积为6或 $\\frac {90}{11}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平移的性质",
+    "knowledge_points": [
+     "平移的性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6717fbb58c824f7d94f2a483ee63bff2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "“综合与实践”课上，同学们通过剪拼图形，用数学的眼光看问题，感受图形的变换美！【特例感知】(1)如图1，纸片 $ABCD$ 为矩形，且 $AD=20$ 厘米， $AB=10$ 厘米，点 $E$ ， $F$ 分别为边 $AD$ ， $BC$ 的中点，沿 $EF$ 将纸片剪成两部分，将纸片 $DEFC$ 沿纸片 $ABFE$ 的对角线 $EB$ 方向向上平移．①当纸片 $DEFC$ 平移至点 $E^{′}$ 与 $EB$ 的中点 $O$ 重合时，两个纸片重叠部分 $FGE^{′}H$ 的面积与原矩形纸片 $ABCD$ 的面积之比是；​​​​​​​‌②当两个纸片重叠部分 $FGE^{′}H$ 的面积与原矩形纸片 $ABCD$ 的面积之比是 $\\frac {1}{16}$ 时，则平移距离 $EE^{′}$ 为；【类比探究】(2)如图2，当纸片 $KLMN$ 为菱形， $KN=a\\left ({a>2}\\right )$ ， $\\angle N=60{^{\\circ }}$ 时，将纸片 $KLMN$ 沿其对角线 $KM$ 剪开，将纸片 $F(\\frac {π}{6})\\cdot F(\\frac {7π}{6})<0$ 沿 $KM$ 方向向上平移．当两个纸片重叠部分 $K^{′}PM$ 的面积与纸片 $F(\\frac {π}{6})\\cdot F(\\frac {7π}{6})<0$ 的面积之比为 $\\frac {1}{2}$ 时，求平移距离 $KK^{′}$ （用含 $a$ 的式子表示）；【拓展延伸】(3)如图3，在直角三角形纸片 $\\vartriangle ABC$ 中， $∠C=90{^{\\circ }}$ ， $AC=18$ 厘米， $BC=24$ 厘米，取 $AB$ ， $BC$ 中点 $D$ ， $E$ ，将 $\\vartriangle ABC$ 沿 $DE$ 剪开，得到四边形 $ACED$ 和 $\\vartriangle DEB$ ，将 $\\vartriangle DEB$ 绕点 $D$ 顺时针旋转得到 $\\vartriangle DFG$ ．在 $\\vartriangle DFG$ 旋转一周的过程中，求 $\\mathrm{△}CFG$ 面积的最大值．",
+   "options": [],
+   "answer": {
+    "value": "(1)① $\\frac {1}{8}$ ；② $5\\sqrt {2}-5$ 或 $5\\sqrt {2}+5$(2) $\\frac {2-\\sqrt {2}}{2}a$(3)144平方厘米",
+    "values": [
+     "(1)① $\\frac {1}{8}$ ；② $5\\sqrt {2}-5$ 或 $5\\sqrt {2}+5$(2) $\\frac {2-\\sqrt {2}}{2}a$(3)144平方厘米"
+    ],
+    "expected": "(1)① $\\frac {1}{8}$ ；② $5\\sqrt {2}-5$ 或 $5\\sqrt {2}+5$(2) $\\frac {2-\\sqrt {2}}{2}a$(3)144平方厘米",
+    "reference": "(1)① $\\frac {1}{8}$ ；② $5\\sqrt {2}-5$ 或 $5\\sqrt {2}+5$(2) $\\frac {2-\\sqrt {2}}{2}a$(3)144平方厘米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：① $\\because ABCD$ 为矩形，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore BC=AD=20$ 厘米， $\\angle A=90{}\\degree $ ， $BC{\\rm{/\\mskip-4mu/}}AD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 点 $E$ ， $F$ 分别为边 $AD$ ， $BC$ 的中点，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore BF=\\frac {1}{2}BC=10$ 厘米， $AE=\\frac {1}{2}AD=10$ 厘米，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore BF=AE$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because BF{\\rm{/\\mskip-4mu/}}AE$ ， $\\angle A=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 四边形 $ABFE$ 是矩形，"
+    },
+    {
+     "step": 8,
+     "text": "又 $\\because BF=AB=10$ 厘米，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $ 矩形 $ABFE$ 是正方形，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle EBF=\\angle BEF=45{}\\degree $ ， $\\angle EFB=90{}\\degree $ ， $BE=\\sqrt {2}AB=10\\sqrt {2}$ 厘米，"
+    },
+    {
+     "step": 11,
+     "text": "由平移的性质得， $E^{′}F^{′}{{\\rm{/\\mskip-4mu/}}}EF$ ， $D^{′}E^{′}{{\\rm{/\\mskip-4mu/}}}DE$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because DE{\\rm{/\\mskip-4mu/}}FH$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore D^{′}E^{′}{{\\rm{/\\mskip-4mu/}}}FH$ ，"
+    },
+    {
+     "step": 14,
+     "text": "又 $\\because \\angle GFH=90{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 四边形 $FGE^{′}H$ 是矩形，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because $ 点 $E^{′}$ 与 $EB$ 的中点 $O$ 重合，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore BE^{′}=EE^{′}=\\frac {1}{2}BE=5\\sqrt {2}$ 厘米，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because \\angle E^{′}HB=\\angle E^{′}GE=90{}\\degree $ ， $\\angle EBF=\\angle BEF=45{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\vartriangle BE^{′}H$ 和 $\\vartriangle E^{′}EG$ 都是等腰直角三角形， $HE^{′}=\\frac {BE^{′}}{\\sqrt {2}}=5$ 厘米， $E^{′}G=\\frac {EE^{′}}{\\sqrt {2}}=5$ 厘米，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore S{{}_{矩形FGE^{′}H}}=HE^{′}{\\cdot }E^{′}G=25$ 平方厘米，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because S{{}_{矩形ABCD}}=AD\\cdot AB=200$ 平方厘米，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore FGE^{′}H$ 的面积与原矩形纸片 $ABCD$ 的面积之比是 $\\frac {25}{200}=\\frac {1}{8}$ ．"
+    },
+    {
+     "step": 23,
+     "text": "故答案为： $\\frac {1}{8}$ ．"
+    },
+    {
+     "step": 24,
+     "text": "②由①中的结论得，四边形 $FGE^{′}H$ 是矩形， $\\vartriangle BE^{′}H$ 和 $\\vartriangle E^{′}EG$ 都是等腰直角三角形，"
+    },
+    {
+     "step": 25,
+     "text": "设 $EE^{′}=a$ 厘米，则 $BE^{′}=\\left ({10\\sqrt {2}-a}\\right )$ 厘米，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore E^{′}G=\\frac {EE^{′}}{\\sqrt {2}}=\\frac {a}{\\sqrt {2}}$ 厘米， $HE^{′}=\\frac {BE^{′}}{\\sqrt {2}}=\\left ({10-\\frac {a}{\\sqrt {2}}}\\right )$ 厘米，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore S{{}_{矩形FGE^{′}H}}=HE^{′}{\\cdot }E^{′}G=\\frac {a}{\\sqrt {2}}\\left ({10-\\frac {a}{\\sqrt {2}}}\\right )$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because FGE^{′}H$ 的面积与原矩形纸片 $ABCD$ 的面积之比是 $\\frac {1}{16}$ ， $S{{}_{矩形ABCD}}=200$ 平方厘米，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore \\frac {\\frac {a}{\\sqrt {2}}\\left ({10-\\frac {a}{\\sqrt {2}}}\\right )}{200}=\\frac {1}{16}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "解得： $a{{}_{1}}=5\\sqrt {2}-5$ ， $a{{}_{1}}=5\\sqrt {2}+5$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore $ 平移距离 $EE^{′}$ 为 $5\\sqrt {2}-5$ 或 $5\\sqrt {2}+5$ ．"
+    },
+    {
+     "step": 32,
+     "text": "故答案为： $5\\sqrt {2}-5$ 或 $5\\sqrt {2}+5$ ．"
+    },
+    {
+     "step": 33,
+     "text": "（2）解： $\\because $ 纸片 $KLMN$ 为菱形， $\\angle N=60{^{\\circ }}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore S{{}_{\\vartriangle MNK}}=S{{}_{\\vartriangle MKL}}=\\frac {1}{2}S{{}_{菱形KLMN}}$ ， $\\mathrm{△}MNK$ 和 $\\mathrm{△}MKL$ 为等边三角形，"
+    },
+    {
+     "step": 35,
+     "text": "$\\because $ 纸片 $F(\\frac {π}{6})\\cdot F(\\frac {7π}{6})<0$ 沿 $KM$ 方向向上平移，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore K^{′}P{\\rm{/\\mskip-4mu/}}KL$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore \\vartriangle MK^{′}P∽\\vartriangle MKL$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\because $ 两个纸片重叠部分 $K^{′}PM$ 的面积与纸片 $F(\\frac {π}{6})\\cdot F(\\frac {7π}{6})<0$ 的面积之比为 $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore \\frac {S{{}_{\\vartriangle MK^{′}P}}}{S{{}_{\\vartriangle MNK}}}={\\left({\\frac {MK^{′}}{MK}}\\right)^{2}}={\\left({\\frac {MK^{′}}{a}}\\right)^{2}}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore MK^{′}=\\frac {\\sqrt {2}}{2}a$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore KK^{′}=MK-MK^{′}=a-\\frac {\\sqrt {2}}{2}a=\\frac {2-\\sqrt {2}}{2}a$ ．"
+    },
+    {
+     "step": 42,
+     "text": "（3）解：如图，过点 $C$ 作 $CN\\bot FG$ 于点 $N$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\because \\angle C=90{^{\\circ }}$ ， $AC=18$ 厘米， $BC=24$ 厘米，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore AB=\\sqrt {AC{^{2}}+BC{^{2}}}=\\sqrt {18{^{2}}+24{^{2}}}=30$ 厘米，"
+    },
+    {
+     "step": 45,
+     "text": "$\\because $ 点 $D$ ， $E$ 是 $AB$ ， $BC$ 的中点，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore CD=\\frac {1}{2}AB=15$ 厘米， $BE=\\frac {1}{2}BC=12$ 厘米， $DE=\\frac {1}{2}AC=9$ 厘米，"
+    },
+    {
+     "step": 47,
+     "text": "由旋转的性质得， $FG=BE=12$ 厘米， $DF=DE=9$ 厘米，"
+    },
+    {
+     "step": 48,
+     "text": "$\\because S{{}_{\\vartriangle CFG}}=\\frac {1}{2}FG\\cdot CN=6CN$ ，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore $ 当 $FG$ 上的高线 $CN$ 最大时，则 $\\mathrm{△}CFG$ 面积最大，"
+    },
+    {
+     "step": 50,
+     "text": "$\\because CN\\leqslant CF$ ，"
+    },
+    {
+     "step": 51,
+     "text": "$\\therefore $ 当点 $N$ 和点 $F$ 重合时，且 $\\vartriangle DFG$ 旋转到 $AB$ 外侧时，此时 $CN$ 最大，"
+    },
+    {
+     "step": 52,
+     "text": "$\\because DF\\bot FG$ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore $ 此时 $C$ 、 $D$ 、 $F$ 三点共线，"
+    },
+    {
+     "step": 54,
+     "text": "即 $CN=CF=CD+DF=15+9=24$ 厘米，"
+    },
+    {
+     "step": 55,
+     "text": "$\\therefore S{{}_{\\vartriangle CFG}}=\\frac {1}{2}FG\\cdot CN=\\frac {1}{2}\\times 12\\times 24=144$ 平方厘米，"
+    },
+    {
+     "step": 56,
+     "text": "即 $\\mathrm{△}CFG$ 面积的最大值为144平方厘米．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平移的性质",
+    "knowledge_points": [
+     "平移的性质",
+     "旋转的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b895c63ac63244c29ac0b3341eb7299b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中， $\\vartriangle CDO$ 为等边三角形，点 $D$ 在第二象限，点 $C$ 在 $x$ 轴负半轴上， $\\vartriangle ABO$ 为直角三角形，点 $A$ 在 $y$ 轴正半轴上，点 $B$ 在 $x$ 轴正半轴上， $OB=OC$ ， $\\angle ABO=30{}^\\circ $ ， $OA=2$ ．(1)如图①，求点 $D$ 的坐标；​​​​​​​‌(2)将 $\\vartriangle CDO$ 沿 $x$ 轴向右平移，得到 $\\mathrm{△}C^{′}D^{′}O^{′}$ ，点 $C$ ， $D$ ， $O$ 的对应点分别为 $C^{′}$ ， $D^{′}$ ， $O^{′}$ ，设 $OO^{′}=t$ ， $\\mathrm{△}C^{′}D^{′}O^{′}$ 与 $\\vartriangle ABO$ 重叠部分的面积为 $S$ ．①如图②，当 $\\mathrm{△}C^{′}D^{′}O^{′}$ 与 $\\vartriangle ABO$ 重叠的部分为四边形时， $D^{′}O^{′}$ 与 $AB$ 相交于点 $E$ ，试用含有 $t$ 的式子表示 $S$ ，并直接写出 $t$ 的取值范围；②当 $\\frac {10\\sqrt {3}}{9}\\leqslant t\\leqslant \\frac {16\\sqrt {3}}{9}$ 时，求 $S$ 的取值范围（直接写出结果即可）．",
+   "options": [],
+   "answer": {
+    "value": "(1) $(-\\sqrt {3},3)$ ；(2)① $S=-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-\\sqrt {3}$  ， $（\\frac {2\\sqrt {3}}{3}＜t\\leqslant \\frac {4\\sqrt {3}}{3}）$ ；② $\\frac {38\\sqrt {3}}{27}\\leqslant S\\leqslant \\frac {9\\sqrt {3}}{5}$",
+    "values": [
+     "(1) $(-\\sqrt {3},3)$ ；(2)① $S=-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-\\sqrt {3}$  ， $（\\frac {2\\sqrt {3}}{3}＜t\\leqslant \\frac {4\\sqrt {3}}{3}）$ ；② $\\frac {38\\sqrt {3}}{27}\\leqslant S\\leqslant \\frac {9\\sqrt {3}}{5}$"
+    ],
+    "expected": "(1) $(-\\sqrt {3},3)$ ；(2)① $S=-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-\\sqrt {3}$  ， $（\\frac {2\\sqrt {3}}{3}＜t\\leqslant \\frac {4\\sqrt {3}}{3}）$ ；② $\\frac {38\\sqrt {3}}{27}\\leqslant S\\leqslant \\frac {9\\sqrt {3}}{5}$",
+    "reference": "(1) $(-\\sqrt {3},3)$ ；(2)① $S=-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-\\sqrt {3}$  ， $（\\frac {2\\sqrt {3}}{3}＜t\\leqslant \\frac {4\\sqrt {3}}{3}）$ ；② $\\frac {38\\sqrt {3}}{27}\\leqslant S\\leqslant \\frac {9\\sqrt {3}}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)解：如图①，在Rt $\\vartriangle ABO$ 中， $\\angle ABO=30{}^\\circ $ ， $OA=2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $OB=\\sqrt {3}OA=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OC=OB=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "过点D作 $DF\\bot CO$ 于点 $F$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\vartriangle CDO$ 为等边三角形，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle DOF=60{}^\\circ $ ， $OF=\\frac {1}{2}OC=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $DF=\\sqrt {3}OF=3$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴点D的坐标 $\\left ({-\\sqrt {3},3}\\right )$ ；"
+    },
+    {
+     "step": 10,
+     "text": "(2)①如图②，过点E作 $EM\\bot BO$ 于点M，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $\\mathrm{△}C^{′}D^{′}O^{′}$ 为等边三角形，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle D^{′}O^{′}C^{′}=60{}^\\circ $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle O^{′}EB+\\angle ABO=60{}^\\circ $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $\\angle ABO=30{}^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle O^{′}EB=\\angle ABO=30{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $O^{′}E=O^{′}B$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $OO^{′}=t$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $O^{′}E=O^{′}B=OB-OO^{′}=2\\sqrt {3}-t$ ，"
+    },
+    {
+     "step": 20,
+     "text": "在Rt $\\vartriangle O^{′}EM$ 中， $\\angle EMO^{′}=90{}^\\circ $ ， $\\angle EO^{′}M=60{}^\\circ $ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $EM=O^{′}E\\cdot {\\rm{s}}{\\rm{i}}{\\rm{n}}60{}^\\circ =\\frac {\\sqrt {3}}{2}（2\\sqrt {3}-t）$ ．"
+    },
+    {
+     "step": 22,
+     "text": "∴ $S{{}_{\\vartriangle O^{′}BE}}=\\frac {1}{2}EM\\cdot O^{′}B=\\frac {\\sqrt {3}}{4}（2\\sqrt {3}-t）{^{2}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $S=S{{}_{\\vartriangle ABO}}-S{{}_{\\vartriangle O^{′}BE}}=\\frac {1}{2}\\times 2\\times 2\\sqrt {3}-\\frac {\\sqrt {3}}{4}（2\\sqrt {3}-t）{^{2}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $S=-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-\\sqrt {3}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "在平移过程中，线段 $D^{′}O^{′}$ 经过A点之后，到线段 $D^{′}C$ 经过A点之前，重叠部分为四边形，"
+    },
+    {
+     "step": 26,
+     "text": "当线段 $D^{′}O^{′}$ 经过A点时， $OO^{′}=\\frac {OA}{{\\tan}30{}^\\circ }=\\frac {2\\sqrt {3}}{3}$ ,"
+    },
+    {
+     "step": 27,
+     "text": "当线段 $D^{′}C$ 经过A点时， $OC^{′}=\\frac {OA}{{\\tan}30{}^\\circ }=\\frac {2\\sqrt {3}}{3}$ ， $OO^{′}=O^{′}C^{′}-OC^{′}=2\\sqrt {3}-\\frac {2\\sqrt {3}}{3}=\\frac {4\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $S=-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-\\sqrt {3}$ ， $（\\frac {2\\sqrt {3}}{3}＜t\\leqslant \\frac {4\\sqrt {3}}{3}）$  ；"
+    },
+    {
+     "step": 29,
+     "text": "②∵ $\\frac {10\\sqrt {3}}{9}\\leqslant t\\leqslant \\frac {16\\sqrt {3}}{9}$ ，且 $\\frac {2\\sqrt {3}}{3}＜\\frac {10\\sqrt {3}}{9}＜\\frac {4\\sqrt {3}}{3}＜\\frac {16\\sqrt {3}}{9}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "当 $\\frac {10\\sqrt {3}}{9}\\leqslant t\\leqslant \\frac {4\\sqrt {3}}{3}$ 时， $S=-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-\\sqrt {3}=-\\frac {\\sqrt {3}}{4}(t{^{2}}-2\\sqrt {3}){^{2}}+2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$t=\\frac {4\\sqrt {3}}{3}$ 时，取得最大值，为 $S=-\\frac {\\sqrt {3}}{4}\\times {\\left({\\frac {4\\sqrt {3}}{3}}\\right)^{2}}+3\\times \\frac {4\\sqrt {3}}{3}-\\sqrt {3}=\\frac {5\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴当 $t=\\frac {10\\sqrt {3}}{9}$ 时，取得最小值， $S=-\\frac {\\sqrt {3}}{4}\\times {\\left({\\frac {10\\sqrt {3}}{9}}\\right)^{2}}+3\\times \\frac {10\\sqrt {3}}{9}-\\sqrt {3}=\\frac {38\\sqrt {3}}{27}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "当 $\\frac {4\\sqrt {3}}{3}\\leqslant t\\leqslant \\frac {16\\sqrt {3}}{9}$ 时，设 $C^{′}D^{′}$ 与AO交于点G，与AB交于点H，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $O^{′}C^{′}=OC=OB=2\\sqrt {3}$ ， $O^{′}O=t$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $O^{′}B=OC^{′}=2\\sqrt {3}-t$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $OG=\\sqrt {3}OC^{′}=6-\\sqrt {3}t$ ,"
+    },
+    {
+     "step": 38,
+     "text": "∴ $AG=OA-OG=\\sqrt {3}t-4$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $AH=\\frac {1}{2}AG=\\frac {\\sqrt {3}t-4}{2}$ ， $GH=\\frac {\\sqrt {3}}{2}AG=\\frac {\\sqrt {3}}{2}(\\sqrt {3}t-4)$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $S=S{{}_{四边形AOO^{′}E}}-S{{}_{\\vartriangle AGH}}$"
+    },
+    {
+     "step": 41,
+     "text": "$=\\frac {1}{2}OA\\cdot OB-\\frac {1}{2}AH\\cdot GH-\\frac {1}{2}O^{′}B\\cdot EM$"
+    },
+    {
+     "step": 42,
+     "text": "$=-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-\\sqrt {3}-\\frac {1}{2}\\cdot \\frac {\\sqrt {3}t-4}{2}\\cdot \\frac {\\sqrt {3}}{2}(\\sqrt {3}t-4)$"
+    },
+    {
+     "step": 43,
+     "text": "$=-\\frac {5\\sqrt {3}}{8}t{^{2}}+6t-3\\sqrt {3}$  $（\\frac {4\\sqrt {3}}{3}＜t\\leqslant 2\\sqrt {3}）$"
+    },
+    {
+     "step": 44,
+     "text": "对称轴为 $x=-\\frac {6}{2\\times (-\\frac {5\\sqrt {3}}{8})}=\\frac {8\\sqrt {3}}{5}<\\frac {16\\sqrt {3}}{9}$ ，开口向下"
+    },
+    {
+     "step": 45,
+     "text": "当 $x=\\frac {8\\sqrt {3}}{5}$ 时取得最大值为 $\\frac {9\\sqrt {3}}{5}$ ，当 $x=2\\sqrt {3}$ 时取得最小值为 $\\frac {3\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∵ $\\frac {38\\sqrt {3}}{27}<\\frac {3\\sqrt {3}}{2}<\\frac {5\\sqrt {3}}{3}<\\frac {9\\sqrt {3}}{5}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\frac {38\\sqrt {3}}{27}\\leqslant S\\leqslant \\frac {9\\sqrt {3}}{5}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴当 $\\frac {10\\sqrt {3}}{9}\\leqslant t\\leqslant \\frac {16\\sqrt {3}}{9}$ ，时，S的取值范围是 $\\frac {38\\sqrt {3}}{27}\\leqslant S\\leqslant \\frac {9\\sqrt {3}}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平移的性质",
+    "knowledge_points": [
+     "平移的性质",
+     "等边三角形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8e5b22034b2f48be8f5190ca960a6cdf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，正方形 $ABCD$ 的边长为4，点 $E、F$ 是对角线 $BD$ 上两动点，且 $EF=2$ ，将点 $C$ 沿 $EF$ 的方向平移2个单位得到点 $H$ ，连接 $CH$ 、 $FH$ ．(1)①四边形 $ECHF$ 的形状为；​​​​​​​‌②连接 $AC$ 、 $AF$ ，当点 $\\mathrm{A}$ ， $F$ ， $H$ 共线时， $CE+CF$ 的值为．(2)自古以来，黄河就享有“母亲河”的美誉，是中华文明的发源地之一，也是中华民族生生不息、赖以生存的摇篮．如图2，某地黄河的一段出现了分叉，形成了“ $Y$ ”字型支流，分叉口有一片三角形地带的湿地，在支流1的左上方有一村庄 $\\mathrm{A}$ ，支流2的右下方有一开发区 $B$ ，为促进当地的经济发展，经政府决定在支流1和支流2上分别修建一座桥梁 $PQ$ 、 $MN$ （支流1的两岸互相平行，支流2的两岸也互相平行，桥梁均与河岸垂直），你能帮助政府计算一下由村庄 $\\mathrm{A}$ 到开发区 $B$ 理论上的最短路程吗？（即 $AP+PQ+QM+MN+NB$ 和的最小值）．经测量， $\\mathrm{A}$ 、 $B$ 两地的直线距离为2000米，支流1、支流2的宽度分别为 $150\\sqrt {3}$ 米、250米，且与线段 $AB$ 所夹的锐角分别为 $60{}\\degree $ 、 $30{}\\degree $ ．",
+   "options": [],
+   "answer": {
+    "value": "(1)①平行四边形；②6．(2) $\\left ({100\\sqrt {273}+150\\sqrt {3}+250}\\right )$ 米",
+    "values": [
+     "(1)①平行四边形；②6．(2) $\\left ({100\\sqrt {273}+150\\sqrt {3}+250}\\right )$ 米"
+    ],
+    "expected": "(1)①平行四边形；②6．(2) $\\left ({100\\sqrt {273}+150\\sqrt {3}+250}\\right )$ 米",
+    "reference": "(1)①平行四边形；②6．(2) $\\left ({100\\sqrt {273}+150\\sqrt {3}+250}\\right )$ 米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①由平行的性质可得 $CH/\\mskip-4mu/EF，CH=EF=2$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴四边形 $ECHF$ 是平行四边形，"
+    },
+    {
+     "step": 3,
+     "text": "故答案为：平行四边形；"
+    },
+    {
+     "step": 4,
+     "text": "②∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ACD=\\angle BDC=45{}\\degree $ ， $AD=CD=4，\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AC=\\sqrt {AD{^{2}}+CD{^{2}}}=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $CH/\\mskip-4mu/EF$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $∠DCH=∠BDC=45{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ACH=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $AH=\\sqrt {AC{^{2}}+CH{^{2}}}=6$ ，"
+    },
+    {
+     "step": 11,
+     "text": "由正方形的对称性可得 $AF=CF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "由平行四边形的性质可得 $CE=FH$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $CE+CF=FH+AF=AH=6$ ，"
+    },
+    {
+     "step": 14,
+     "text": "故答案为：6；"
+    },
+    {
+     "step": 15,
+     "text": "（2）解：如图所示，将点A沿着垂直于支流1的河岸的方向平移 $150\\sqrt {3}$ 米得到 $A^{′}$ ，连接 $A^{′}Q$ ，将点B沿着垂直于支流2的河岸的方向平移 $250$ 米得到 $B^{′}$ ，连接 $B^{′}M$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴四边形 $APQA^{′}$ 和四边形 $BB^{′}MN$ 都是平行四边形，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $A^{′}Q=AP，B^{′}M=BN$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $AP+PQ+QM+MN+NB=A^{′}Q+QM+B^{′}M+150\\sqrt {3}+250$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴当 $A^{′}、Q、M、B^{′}$ 四点共线时， $A^{′}Q+QM+B^{′}M$ 最小，即此时 $AP+PQ+QM+MN+NB$ 最小；"
+    },
+    {
+     "step": 20,
+     "text": "如图所示， 分别延长 $AA^{′}、BB^{′}$ 交于H，"
+    },
+    {
+     "step": 21,
+     "text": "∵支流1和支流2与线段 $AB$ 所夹的锐角分别为 $60{}\\degree $ 、 $30{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $∠BAH=30{}\\degree ，∠ABH=60{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle H=90{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $BH=\\frac {1}{2}AB=1000$ 米，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AH=\\sqrt {AB{^{2}}-BH{^{2}}}=1000\\sqrt {3}$ 米，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $A^{′}H=850\\sqrt {3}$ 米， $B^{′}H=750$ 米，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $A^{′}B^{′}=\\sqrt {B^{′}H{^{2}}+A^{′}H{^{2}}}=100\\sqrt {273}$ 米，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $AP+PQ+QM+MN+NB$ 的最小值为 $\\left ({100\\sqrt {273}+150\\sqrt {3}+250}\\right )$ 米．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平移的性质",
+    "knowledge_points": [
+     "平移的性质",
+     "平行四边形的判定与性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:dfb31ec6198b4030978d74a2d89f9bcf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某出版社计划出版一套百科全书，固定成本为$$8$$万元，每印刷一套需增加成本$$20$$元．如果每套书定价$$100$$元，卖出后有$$3$$成收入给承销商，出版社要盈利$$10 \\%$$，那么该书至少应发行．（精确到千位）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$千套"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$千套"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$千套"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$千套"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设出版社发行$$x$$套书，  则$$100\\left( 1-0.3 \\right)x\\geqslant \\left( 80000+20x \\right)\\left( 1+10 \\% \\right)$$，  $$70x\\geqslant 88000+22x$$，  $$x\\geqslant 1833\\frac{1}{3}$$，  至少应发行$$2$$千套．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程",
+    "knowledge_points": [
+     "一元一次方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a7f6815b70ea4e149982e6622ddc5f3b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某工厂生产的灯泡中有$$\\frac{1}{5}$$是次品，实际在检查时，只发现其中的$$\\frac{4}{5}$$被剔除，另有$$\\frac{1}{20}$$的正品也被误以为是次品而剔除，其余的灯泡全部上市出售，那么该工厂出售的灯泡中次品所占的百分率是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4 \\%$$"
+    },
+    {
+     "key": "B",
+     "text": "$$5 \\%$$"
+    },
+    {
+     "key": "C",
+     "text": "$$6.25 \\%$$"
+    },
+    {
+     "key": "D",
+     "text": "$$7.25 \\%$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设工厂的总产量为$$M$$，则次品为$$\\frac{1}{5}M$$；正品为$$\\frac{4}{5}M$$；  检查时，被剔除的次品数为$$\\frac{1}{5}M\\times \\frac{4}{5}=\\frac{4}{25}M$$，  被剔除的正品数为$$\\frac{4}{5}M\\times \\frac{1}{20}=\\frac{1}{25}M$$．  所以出售的产品中次品数为$$\\frac{1}{5}M-\\frac{4}{25}M=\\frac{1}{25}M$$．  而出售产品的总量为$$\\dfrac{1}{25}M+\\left( \\dfrac{4}{5}M-\\frac{1}{25}M \\right)=\\frac{4}{5}M$$．  所以该工厂出售的灯泡中次品所占的百分率为$$\\frac{\\dfrac{1}{25}M}{\\dfrac{4}{5}M}\\times 100 \\%=5 \\%$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程",
+    "knowledge_points": [
+     "一元一次方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a38b3d4287ac473a8ce0dc8499553f26",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$${{x}_{0}}$$是方程$$\\left\\textbar{} \\frac{1+x}{2} \\right\\textbar-\\left\\textbar{} -x \\right\\textbar=0$$的一个不为$$1$$的根，则．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$${{x}_{0}}\\textgreater2{{x}_{0}}\\textgreater x_{0}^{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x_{0}^{2}\\textgreater{{x}_{0}}\\textgreater2{{x}_{0}}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$x_{0}^{2}\\textgreater2{{x}_{0}}\\textgreater{{x}_{0}}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2{{x}_{0}}\\textgreater x_{0}^{2}\\textgreater{{x}_{0}}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原方程变为$$\\left\\textbar{} \\frac{1+x}{2} \\right\\textbar=\\left\\textbar{} x \\right\\textbar$$，即$$\\frac{1+x}{2}=\\pm x$$，解得$$x=1$$或$$x=-\\frac{1}{3}$$，由题意知$${{x}_{0}}=-\\frac{1}{3}$$，于是$$x_{0}^{2}\\textgreater{{x}_{0}}\\textgreater2{{x}_{0}}$$，故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程",
+    "knowledge_points": [
+     "一元一次方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:62a2f56439594578aea26609b021b35e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某人沿正在向下运动的自动扶梯从楼上走到楼下，用了$$24$$秒；若他站在自动扶梯上不动，从楼上到楼下要用$$56$$秒．若扶梯停止运动，他从楼上走到楼下要用．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$32$$秒"
+    },
+    {
+     "key": "B",
+     "text": "$$38$$秒"
+    },
+    {
+     "key": "C",
+     "text": "$$42$$秒"
+    },
+    {
+     "key": "D",
+     "text": "$$48$$秒"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设从楼上到楼下的路程为$$s$$，则自动扶梯每秒向下运动$$\\frac{s}{56}$$的路程．  人沿向下运动的扶梯向下走，经过$$24$$秒，扶梯向下运动了$$24\\times \\frac{s}{56}=\\frac{3s}{7}$$的路程，  人向下走了$$s-\\frac{3}{7}s=\\frac{4}{7}s$$的路程，  所以，人每秒向下走$$\\frac{4}{7}s\\div 24=\\frac{s}{42}$$的路程，  那么，人走$$s$$的路程要用$$42$$秒，  即人沿不动的扶梯从楼上走到楼下要用$$42$$秒．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程",
+    "knowledge_points": [
+     "一元一次方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b6a22ba0ac904419b2f9791ca3456668",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知小明家距学校 $1200{\\rm{m}}$ ，一天，小明从家出发匀速步行前往学校， $4{\\rm{m}}{\\rm{i}}{\\rm{n}}$ 后，小明的爸爸发现他忘了带数学书．于是，爸爸立即出发沿同一路线匀速追赶小明，在中途追上了小明后，爸爸以原速原路返回家中．小明与爸爸之间的距离 $y({\\rm{m}})$ 与小明出发的时间 $x({\\rm{m}}{\\rm{i}}{\\rm{n}})$ 之间的关系如图所示，请解答下列问题：(1)小明步行的速度是${\\rm{m}}{\\rm{/}}{\\rm{m}}{\\rm{i}}{\\rm{n}}$ ，爸爸的速度是${\\rm{m}}{\\rm{/}}{\\rm{m}}{\\rm{i}}{\\rm{n}}$ ．a的值为；​​​​​​​‌(2)当小明与爸爸相距 $120{\\rm{m}}$ 时，求小明出发后的时间．",
+   "options": [],
+   "answer": {
+    "value": "(1)90，180，12；(2) $\\frac {4}{3}{\\rm \\min }$ 或 $\\frac {20}{3}{\\rm \\min }$ 或 $\\frac {76}{9}{\\rm \\min }$",
+    "values": [
+     "(1)90，180，12；(2) $\\frac {4}{3}{\\rm \\min }$ 或 $\\frac {20}{3}{\\rm \\min }$ 或 $\\frac {76}{9}{\\rm \\min }$"
+    ],
+    "expected": "(1)90，180，12；(2) $\\frac {4}{3}{\\rm \\min }$ 或 $\\frac {20}{3}{\\rm \\min }$ 或 $\\frac {76}{9}{\\rm \\min }$",
+    "reference": "(1)90，180，12；(2) $\\frac {4}{3}{\\rm \\min }$ 或 $\\frac {20}{3}{\\rm \\min }$ 或 $\\frac {76}{9}{\\rm \\min }$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由图象可得，"
+    },
+    {
+     "step": 2,
+     "text": "小明的速度为  $360\\div 4=90({\\rm{m}}{\\rm{/}}{\\rm{m}}{\\rm{i}}{\\rm{n}})$ ，"
+    },
+    {
+     "step": 3,
+     "text": "爸爸的速度为  $90\\times 8\\div (8-4)=180({\\rm{m}}{\\rm{/}}{\\rm{m}}{\\rm{i}}{\\rm{n}})$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$a=8+4=12$ ，"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：当小明与爸爸相距 $120{\\rm{m}}$ 时，设小明出发后的时间为 $m{\\rm{m}}{\\rm{i}}{\\rm{n}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "爸爸出发前： $90m=120$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $m=\\frac {4}{3}$ ；"
+    },
+    {
+     "step": 8,
+     "text": "爸爸出发后与小明相遇之前： $90m-180(m-4)=120$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得 $m=\\frac {20}{3}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "小明与爸爸相遇之后： $(90+180)(m-8)=120$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得 $m=\\frac {76}{9}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "答：当小明与爸爸相距 $120{\\rm{m}}$ 时，小明出发后的时间是 $\\frac {4}{3}{\\rm \\min }$ 或 $\\frac {20}{3}{\\rm \\min }$ 或 $\\frac {76}{9}{\\rm \\min }$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "从函数的图象获取信息",
+    "knowledge_points": [
+     "从函数的图象获取信息",
+     "分段函数",
+     "行程问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:524c402d07c94888ab42caec9eb30bf7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一水果贩子在批发市场按每千克1.​​​​​​​‌8元批发了若干千克的西瓜进城出售，为了方便，他带了一些零钱备用．他先按市场价售出一些后，又降价出售．售出西瓜千克数 $x$ 与他手中持有的钱数 $y$ 元（含备用零钱）的关系如图所示，结合图象回答下列问题：（1）农民自带的钱是多少？（2）降价前他每千克西瓜出售的价格是多少？（3）随后他按每千克下降0.5元将剩余的西瓜售完，这时他手中的钱（含备用的钱）是390元，问他一共批发了多少千克的西瓜？（4）请问这个水果贩子一共赚了多少钱？",
+   "options": [],
+   "answer": {
+    "value": "（1）50元；（2）3元；（3）他一共批发了120千克的西瓜；（4）一共赚了124元钱．",
+    "values": [
+     "（1）50元；（2）3元；（3）他一共批发了120千克的西瓜；（4）一共赚了124元钱．"
+    ],
+    "expected": "（1）50元；（2）3元；（3）他一共批发了120千克的西瓜；（4）一共赚了124元钱．",
+    "reference": "（1）50元；（2）3元；（3）他一共批发了120千克的西瓜；（4）一共赚了124元钱．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由图可得农民自带的零钱为50元，"
+    },
+    {
+     "step": 2,
+     "text": "（2）降价前他每千克西瓜出售的价格是3元；"
+    },
+    {
+     "step": 3,
+     "text": "$(290-50)\\div 80=240\\div 80=3$ 元，"
+    },
+    {
+     "step": 4,
+     "text": "（3）他一共批发了120千克的西瓜；"
+    },
+    {
+     "step": 5,
+     "text": "$(390-290)\\div (3-0.5)=100\\div 2.5=40$ （千克），"
+    },
+    {
+     "step": 6,
+     "text": "$80+40=120$ 千克，"
+    },
+    {
+     "step": 7,
+     "text": "（4）这个水果贩子一共赚了124元钱"
+    },
+    {
+     "step": 8,
+     "text": "$390-120\\times 1.8-50=124$ 元，"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "从函数的图象获取信息",
+    "knowledge_points": [
+     "从函数的图象获取信息"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5d47fe7dbdcb4679bb812459c9462002",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "将 $\\frac {3a}{{\\left({2a-b}\\right)^{2}}}$ 写成不含分母的形式，其结果为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$3a{\\left({2a-b}\\right)^{-2}}$",
+    "expected": "$3a{\\left({2a-b}\\right)^{-2}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：将分式 $\\frac {3a}{{\\left({2a-b}\\right)^{2}}}$ 表示成不含分母的形式： $3a{\\left({2a-b}\\right)^{-2}}$ ．"
+    },
+    {
+     "step": 2,
+     "text": "故答案为： $3a{\\left({2a-b}\\right)^{-2}}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "负整数指数幂",
+    "knowledge_points": [
+     "负整数指数幂"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:edbb6067d19c4e16917345756029485c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "教材重读：小明在学完第12章《证明》后，对数学推理证明有了进一步的认识，在回顾第8章《幂的运算》过程中，小明又仔细阅读七下教材P57如下的一段话：规定了零指数幂、负整数指数幂的意义后，同底数幂的除法运算性质扩展为：$a{^{m}}\\div a{^{n}}=a{^{m-n}}$ （ $a\\ne 0{\\rm ，\\mathit{m}}$ 、n是整数）．小明注意到当m、n是正整数， $m>n$ 时，教材给出根据幂的定义证明 $a{^{m}}\\div a{^{n}}=a{^{m-n}}$ （ $a\\ne 0{\\rm ，\\mathit{m}}$ 、n是正整数， $m>n$ ）成立，但对于幂运算性质适用一切整数指数幂，并未给出相应的解释．为此，小明进行了如下的探究：(1)根据幂的定义证明同底数幂的除法法则： $a{^{m}}\\div a{^{n}}=a{^{m-n}}$ （ $a\\ne 0{\\rm ，\\mathit{m}}$ 、n是正整数， $m>n$ ）．(2)当 $m=3$ ， $n=-2$ 时，根据负整数指数幂的定义，得 $a{^{3}}\\div a{^{-2}}=a{^{3}}\\div $$=a{^{3}}\\cdot a{^{2}}=a{^{5}}$ ，∵ $a{^{3-(-2)}}=a{^{5}}$ ，∴ $a{^{3}}\\div a{^{-2}}=a{^{3-(-2)}}$ ．(3)当m、n是正整数时，根据负整数指数幂的定义，证明： $a{^{m}}\\cdot a{^{-n}}=a{^{m-n}}(a\\ne 0)$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)证明见解析(2) $\\frac {1}{a{^{2}}}$(3)证明见解析",
+    "values": [
+     "(1)证明见解析(2) $\\frac {1}{a{^{2}}}$(3)证明见解析"
+    ],
+    "expected": "(1)证明见解析(2) $\\frac {1}{a{^{2}}}$(3)证明见解析",
+    "reference": "(1)证明见解析(2) $\\frac {1}{a{^{2}}}$(3)证明见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $a\\ne 0{\\rm ，\\mathit{m}}$ 、n是正整数， $m>n$"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a{^{m}}\\div a{^{n}}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\left ({\\underbrace{a\\cdot a\\cdot a\\cdot \\cdot \\cdot \\cdot \\cdot a}_{m个}}\\right )\\div \\left ({\\underbrace{a\\cdot a\\cdot a\\cdot \\cdot \\cdot \\cdot \\cdot a}_{n个}}\\right )$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\underbrace{a\\cdot a\\cdot \\cdot \\cdot \\cdot \\cdot a}_{\\left ({m-n}\\right )个}$"
+    },
+    {
+     "step": 5,
+     "text": "$=a{^{m-n}}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：当 $m=3$ ， $n=-2$ 时，根据负整数指数幂的定义，"
+    },
+    {
+     "step": 7,
+     "text": "得 $a{^{3}}\\div a{^{-2}}=a{^{3}}\\div \\frac {1}{a{^{2}}}$  $=a{^{3}}\\cdot a{^{2}}=a{^{5}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $a{^{3-(-2)}}=a{^{5}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $a{^{3}}\\div a{^{-2}}=a{^{3-(-2)}}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "（3）解：∵m、n是正整数时，"
+    },
+    {
+     "step": 11,
+     "text": "$a{^{m}}\\cdot a{^{-n}}=a{^{m}}\\cdot \\frac {1}{a{^{n}}}=a{^{m}}\\div a{^{n}}=a{^{m-n}}(a\\ne 0)$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "负整数指数幂",
+    "knowledge_points": [
+     "负整数指数幂"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

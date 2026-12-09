@@ -1,0 +1,327 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f3ea9979fb584885b2a4ba9462882e56",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图斜面长6m、高1.5m，工人用沿斜面向上500N的力，以1.5m/s的速度把重1600N的箱子匀速推到车上，则推力的功率是W；该斜面机械效率是％。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "750；80",
+    "expected": "750；80"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "推力为F=500N，推力的速度为v=1.5m/s，则推力的功率为P=Fv=500N×1.5m/s=750W，该斜面机械效率是 $η{\\rm{=}}\\frac {W{{}_{有}}}{W{{}_{总}}}\\times 100{\\rm{\\%}}{\\rm{=}}\\frac {Gh}{FS}\\times 100{\\rm{\\%}}{\\rm{=}}\\frac {{{1}}{{6}}{{0}}{{0}}{\\rm{N}}\\times {{1}}{{.}}{{5}}{\\rm{m}}}{{{5}}{{0}}{{0}}{\\rm{N}}\\times {{6}}{\\rm{m}}}\\times 100{\\rm{\\%}}{\\rm{=}}80\\%$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:909cefca00de4b04a84bee6a3c2e7a39",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "用如图所示滑轮组提升重物。​​​​​​​‌人用50N的拉力F，10s内使重为90N的物体匀速上升了3m。不计绳重和摩擦，求：（1）动滑轮的重力；（2）人拉绳子做功的功率；（3）滑轮组的机械效率；（4）如果把重为110N的物体匀速提升3m，此时拉力做的功是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）10N；（2）30W；（3）90%；（4）360J",
+    "values": [
+     "（1）10N；（2）30W；（3）90%；（4）360J"
+    ],
+    "expected": "（1）10N；（2）30W；（3）90%；（4）360J",
+    "reference": "（1）10N；（2）30W；（3）90%；（4）360J"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由图中可知，动滑轮上有两股绳子承重，故有："
+    },
+    {
+     "step": 2,
+     "text": "$F=\\frac {1}{2}\\left ({G{{}_{物}}+G{{}_{动}}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "解得动滑轮的重力为"
+    },
+    {
+     "step": 4,
+     "text": "$G{{}_{动}}=2F-G{{}_{物}}=2\\times 50{\\rm{N}}-90{\\rm{N}}=10{\\rm{N}}$"
+    },
+    {
+     "step": 5,
+     "text": "（2）由题意可知，绳子自由端移动的距离为："
+    },
+    {
+     "step": 6,
+     "text": "s=2h=2×3m=6m"
+    },
+    {
+     "step": 7,
+     "text": "故拉力做的功为"
+    },
+    {
+     "step": 8,
+     "text": "W_{总}=Fs=50N×6m=300J"
+    },
+    {
+     "step": 9,
+     "text": "解得拉力做功的功率为"
+    },
+    {
+     "step": 10,
+     "text": "$P=\\frac {W}{t}=\\frac {300{\\rm{J}}}{10{\\rm{s}}}=30{\\rm{W}}$"
+    },
+    {
+     "step": 11,
+     "text": "（3）由题意可知，使用滑轮组做的有用功为"
+    },
+    {
+     "step": 12,
+     "text": "W_{有}=Gh=90N×3m=270J"
+    },
+    {
+     "step": 13,
+     "text": "故滑轮组的机械效率为"
+    },
+    {
+     "step": 14,
+     "text": "$η=\\frac {W{{}_{有}}}{W{{}_{总}}}\\times 100{\\rm{\\%}}=\\frac {270{\\rm{J}}}{300{\\rm{J}}}\\times 100{\\rm{\\%}}=90{\\rm{\\%}}$"
+    },
+    {
+     "step": 15,
+     "text": "（4）如果把重为110N的物体匀速提升，则此时绳子自由端的拉力为"
+    },
+    {
+     "step": 16,
+     "text": "$F^{′}=\\frac {1}{2}\\left ({G{{}_{物}^{^{′}}}+G{{}_{动}}}\\right )=\\frac {1}{2}\\times \\left ({110{\\rm{N}}+10{\\rm{N}}}\\right )=60{\\rm{N}}$"
+    },
+    {
+     "step": 17,
+     "text": "拉力做的功为"
+    },
+    {
+     "step": 18,
+     "text": "$W{{}_{总}^{^{′}}}=F^{′}s^{′}=60{\\rm{N}}\\times 2\\times 3{\\rm{m}}=360{\\rm{J}}$"
+    },
+    {
+     "step": 19,
+     "text": "答：（1）动滑轮重为10N；"
+    },
+    {
+     "step": 20,
+     "text": "（2）人拉绳子做功的功率为30W；"
+    },
+    {
+     "step": 21,
+     "text": "（3）滑轮组的机械效率为90%；"
+    },
+    {
+     "step": 22,
+     "text": "（4）如果把重为110N的物体匀速提升3m，此时拉力做的功是360J。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:19f8a49d6b9747bd86c29242ee5c6a26",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图甲所示，用一个动滑轮匀速竖直提升重为4500N的物体A，在卷扬机拉力F的作用下，物体A竖直移动的距离随时间变化的关系如图乙中图线a所示，卷扬机的恒定功率为1000W；用该装置匀速提升物体B时，物体B竖直移动的距离随时间变化的关系如图乙中图线b所示，不计绳重和轮与轴间的摩擦。​​​​​​​‌下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "物体A竖直移动的速度为20cm/s"
+    },
+    {
+     "key": "B",
+     "text": "动滑轮的重力大小为400N"
+    },
+    {
+     "key": "C",
+     "text": "2秒内滑轮对物体B做的有用功为1900J"
+    },
+    {
+     "key": "D",
+     "text": "提升物体B时动滑轮的机械效率为95%"
+    }
+   ],
+   "answer": {
+    "value": "ACD",
+    "values": [
+     "A",
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由图象可知，提升物体A时，物体A竖直移动的距离h=40cm，速度为"
+    },
+    {
+     "step": 2,
+     "text": "v_{物}= $\\frac {s}{t}=\\frac {40{\\rm{c}}{\\rm{m}}}{2.0{\\rm{s}}}$ =20cm/s=0.2m/s"
+    },
+    {
+     "step": 3,
+     "text": "故A正确；"
+    },
+    {
+     "step": 4,
+     "text": "B．拉力的功率"
+    },
+    {
+     "step": 5,
+     "text": "P= $\\frac {W}{t}=\\frac {Fs}{t}$ =Fv"
+    },
+    {
+     "step": 6,
+     "text": "拉力的大小"
+    },
+    {
+     "step": 7,
+     "text": "$F=\\frac {P}{v}=\\frac {P}{2v{{}_{物}}}{\\rm{=}}\\frac {1000{\\rm{W}}}{2\\times 0.2{\\rm{m}}{\\rm{/}}{\\rm{s}}}$ =2500N"
+    },
+    {
+     "step": 8,
+     "text": "动滑轮的重力大小"
+    },
+    {
+     "step": 9,
+     "text": "G_{动}=2F-G_{物}=2×2500N-4500N=500N"
+    },
+    {
+     "step": 10,
+     "text": "故B错误；"
+    },
+    {
+     "step": 11,
+     "text": "C．由图象可知，提升物体B时，2s内物体B上升的距离是20cm，绳子自由端移动的距离"
+    },
+    {
+     "step": 12,
+     "text": "s_{B}=2×20cm=0.4m"
+    },
+    {
+     "step": 13,
+     "text": "绳子自由端的速度"
+    },
+    {
+     "step": 14,
+     "text": "$v{{}_{{\\rm{B}}}}{\\rm{=}}\\frac {s{{}_{{\\rm{B}}}}}{t}=\\frac {0.4{\\rm{m}}}{2{\\rm{s}}}{\\rm{=}}0.2{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 15,
+     "text": "在这两次提升物体的过程中，卷扬机拉力F的功率保持不变，物体B时的拉力"
+    },
+    {
+     "step": 16,
+     "text": "$F{{}_{{\\rm{B}}}}{\\rm{=}}\\frac {P}{v{{}_{{\\rm{B}}}}}{\\rm{=}}\\frac {1000{\\rm{W}}}{0.2{\\rm{m}}{\\rm{/}}{\\rm{s}}}$ =5000N"
+    },
+    {
+     "step": 17,
+     "text": "物体B受到的重力"
+    },
+    {
+     "step": 18,
+     "text": "G_{B}=2F_{B}-G_{动}=2×5000N-500N=9500N"
+    },
+    {
+     "step": 19,
+     "text": "2秒内滑轮对物体B做的有用功为"
+    },
+    {
+     "step": 20,
+     "text": "W_{有}=G_{B}h=9500N×0.2m=1900J"
+    },
+    {
+     "step": 21,
+     "text": "故C正确；"
+    },
+    {
+     "step": 22,
+     "text": "D．提升物体B时拉力做的总功"
+    },
+    {
+     "step": 23,
+     "text": "W_{总}=F_{B}s_{B}=5000N×0.4m=2000J"
+    },
+    {
+     "step": 24,
+     "text": "提升物体B时动滑轮的机械效率为"
+    },
+    {
+     "step": 25,
+     "text": "$η{\\rm{=}}\\frac {W{{}_{有}}}{W{{}_{总}}}{\\rm{=}}\\frac {1900{\\rm{J}}}{2000{\\rm{J}}}$ =95%"
+    },
+    {
+     "step": 26,
+     "text": "故D正确。"
+    },
+    {
+     "step": 27,
+     "text": "故选ACD。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算",
+     "动滑轮拉力的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,517 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:146",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知b是满足其自身立方等于自身的唯一负整数，且a、b满足${{\\left(a+3b\\right)}^{2}}+\\left|d+\\frac{1}{3}\\right|=0$，请回答下列问题：（1）直接写出a、b、d的值：$a=$__，$b=$__，$d=$__；（2）a、b、d在数轴上所对应的点分别为P、Q、R，点S是Q、R之间的一个动点（不包括Q、R两点），其对应的数为n，化简$\\left|n+\\frac{1}{3}\\right|-|n-3|+|n+2|$；（3）在上述条件下，点P、Q、R开始在数轴上运动，若点Q以每秒一个单位距离向左移动，同时点P、点R都以每秒2个单位距离向右移动，假设t秒钟过后，若点P与点Q之间的距离为$PQ$，点Q与点R之间的距离为$QR$，请问：$PQ-QR$的值是否随着t的变化而改变？如若变化，请说明理由；如若不变，请求出$PQ-QR$的值。",
+   "options": [],
+   "answer": {
+    "value": "6；-1；-\\frac{1}{3}；n-\\frac{10}{3}；不变；\\frac{8}{3}",
+    "values": [
+     "6",
+     "-1",
+     "-\\frac{1}{3}",
+     "n-\\frac{10}{3}",
+     "不变",
+     "\\frac{8}{3}"
+    ],
+    "expected": "6；-1；-\\frac{1}{3}；n-\\frac{10}{3}；不变；\\frac{8}{3}",
+    "reference": "6；-1；-\\frac{1}{3}；n-\\frac{10}{3}；不变；\\frac{8}{3}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)由于b是满足其自身立方等于自身的唯一负整数，因此可能的值只有-1，因为-1的三次方等于-1。观察等式${{(a+3b)}^2}+|d+\\frac{1}{3}|=0$。由于任何实数平方项和绝对值项都非负，所以这个等式要求两个项都为0，即$ (a+3b)^2=0$ 和$|d+\\frac{1}{3}|=0$。由第一个等式得出$a+3b=0$，代入$b=-1$，得到$a=3$。由第二个等式得出$d+\\frac{1}{3}=0$，解得$d=-\\frac{1}{3}$。因此，a、b、d的值分别是3，-1和$-\\frac{1}{3}$。 (2)因为S点代表的数n在Q、R之间，不包括Q、R，所以-1-1，$n+\\frac{1}{3}$为正数，所以$|n+\\frac{1}{3}|$直接变为$n+\\frac{1}{3}$。其次在$|n-3|$中，n在区间中小于3，所以此表达式为$3-n$。最后在$|n+2|$中，n>-1，因此绝对值可直接去掉，得到$n+2$。化简原表达式得到$ (n+\\frac{1}{3})-(3-n)+(n+2)=n-\\frac{10}{3}$。 (3)计算PQ和QR的长度，确定P、Q和R随时间变化的位置。点Q向左移动，每秒1个单位距离，即位置为-1-t。点P向右移动，每秒2个单位距离，位置为3+2t。点R也向右移动，每秒2个单位距离，位置为$-\\frac{1}{3}+2t$。计算PQ的长度为P点位置减去Q点位置，得$(3+2t)-(-1-t)=4t+4$。QR的长度为Q点位置减去R点位置，得$(-1-t)-(-\\frac{1}{3}+2t)=4t+\\frac{2}{3}$。最后计算$PQ-QR=(4t+4)-(4t+\\frac{2}{3})$，可以看出4t的项相互抵消，剩下的为$\\frac{8}{3}$。这表明无论t如何变化，$PQ-QR$的值始终是$\\frac{8}{3}$。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上的动点问题",
+     "化简绝对值",
+     "整式加减的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:325",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$a0$，并且$|a| > |b|$，求$|b+2| - |a-b|$的值为（   ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2b-a+2$"
+    },
+    {
+     "key": "B",
+     "text": "$2+a$"
+    },
+    {
+     "key": "C",
+     "text": "$a-2$"
+    },
+    {
+     "key": "D",
+     "text": "$-2-a$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考查正负数、绝对值和合并同类项的知识。首先，由于$a0$，所以$b+2>0$，因此$|b+2| = b+2$。另外，由于$|a| > |b|$且$a<0$，我们知道$a-b < 0$，所以$|a-b| = -(a-b) = b-a$。根据绝对值的运算，我们得到$|b+2| - |a-b| = (b+2) - (b-a) = 2 + a$。综上所述，正确答案是B。解题的关键是熟练掌握正负数和绝对值的概念以及合并同类项的方法，这样就可以快速得出答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正数、负数的意义",
+     "求一个数的绝对值",
+     "合并同类项"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:327",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "初始时点A位于数轴上的4。点A在数轴上可以向右每次移动2单位或向左每次移动3单位，经过20次移动后，当点A离原点的距离最小时，点A向右移动的次数是__次。",
+   "options": [],
+   "answer": {
+    "value": "11",
+    "expected": "11",
+    "values": [
+     "11"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "我们可以逐步解决这个问题：\\n1. 最初，点A位于数轴上的位置是4。\\n2. 点A每次可以移动的方式是：向右移动+2个单位，向左移动-3个单位。\\n3. 总共进行了20次移动，设向右移动了x次，则向左移动的次数为（20-x）次。\\n4. 通过公式，点A的最终位置可以用以下表达式表示：4 + 2x - 3(20-x)。\\n5. 将这些数值代入公式得：4 + 2x - 3(20-x) = 5x - 56。\\n6. 为了使点A距离原点的绝对值最小，我们需要找到使5x - 56的绝对值最小的x值。\\n7. 通过代数计算，当x=11时，终点的位置离原点最近，结果为5 * 11 - 56 = -1。\\n8. 因此，当点A与原点的距离最近时，点A向右移动了11次。\\n理解数轴上点的表示和移动规则是解答这类题目的关键。此外，构建正确的数学表达式并通过代数方法找到最优解是解决实际问题的有效策略。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上的动点问题",
+     "整式加减的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:381",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在数轴上，点$A$和点$B$分别对应数值$a$和$b$，且满足$\\left | a+3 \\right | + {{\\left ( b-7 \\right )}^{2}} = 0$。点$E$以每秒1个单位的速度从原点$O$出发向右运动，同时点$M$从点$A$出发以每秒6个单位的速度向左运动，点$N$从点$B$出发，以每秒9个单位的速度向右运动，$P$，$Q$分别为$ME$，$ON$的中点。请计算，在运动过程中，$\\frac {MN-OE}{PQ}$的值__。",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】首先，根据非负数性质确定点$A$和点$B$的数值。然后，设定运动时间$t$，并根据运动速率计算出点$M$、$E$、$N$在$t$秒后的数值位置。最后，利用中点坐标求法确定点$P$和点$Q$的数值，进一步求出$MN$、$OE$和$PQ$的表达式，再通过代数运算得出最终结果。\\n【详解】因为$\\left | a+3 \\right | + {{(b-7)}^{2}} = 0$，可以得到$a = -3$，$b = 7$。因此，点$A$的数值为-3，点$B$的数值为7。假设运动时间为$t$秒，点$E$运动后的数值为$t$。同时，点$M$向左运动6$t$个单位，数值为$-3 - 6t$；点$N$向右运动9$t$个单位，数值为$7 + 9t$。\\n中点$P$是$ME$的中点，数值为$\\frac{t + (-3 - 6t)}{2} = -1.5 - 2.5t$；中点$Q$是$ON$的中点，数值为$\\frac{0 + (7 + 9t)}{2} = 3.5 + 4.5t$。\\n所以，线段$MN$的长度为$(7 + 9t) - (-3 - 6t) = 10 + 15t$，$OE$的长度为$t$，$PQ$的长度为$(3.5 + 4.5t) - (-1.5 - 2.5t) = 5 + 7t$。\\n因此$\\frac{MN - OE}{PQ} = \\frac{10 + 15t - t}{5 + 7t} = 2$。\\n本题考查数轴上动点问题及整式的加减，能够正确表示线段的长度是解题关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上的动点问题",
+     "整式加减的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:506",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若数轴上表示数$x$的点位于-1到3之间，则$\\left| x-3 \\right|+\\left| x+1 \\right|=$__．",
+   "options": [],
+   "answer": {
+    "value": "4",
+    "expected": "4",
+    "values": [
+     "4"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意，数$x$位于-1到3之间，可以表示为-10$，则$|a|=a$；若$a0$。因此，原式$\\left|x-3\\right|+\\left|x+1\\right|$可以改写为$-(x-3)+x+1$。接下来，我们简化表达式，$-(x-3)$变为$-x+3$，合并同类项得到$-x+3+x+1$。最终简化为$4$。这个过程展示了绝对值的定义和合并同类项的算术操作，只要熟练掌握绝对值的性质和同类项合并技巧，就可以轻松解答这类题目。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "用数轴上的点表示有理数",
+     "绝对值的意义",
+     "合并同类项"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:933",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一辆出租车从A地出发，在一条东西方向的街道上来回行驶，记录它每次的行驶距离（记向东为正）如下表（单位：km）第1次第2次第3次第4次$x$$-\\frac{1}{2}x$$x-5$$\\frac{1}{2}(8-x)$。（1）当$x$=12时，写出这辆出租车每次行驶的方向；（2）当$x>8$时，计算该出租车总共行驶的路程（以$x$的代数式表示）",
+   "options": [],
+   "answer": {
+    "value": "出租车第一次向东，第二次向西，第三次向东，第四次向西。；出租车总共行驶了$(3x - 9)$km。",
+    "values": [
+     "出租车第一次向东，第二次向西，第三次向东，第四次向西。",
+     "出租车总共行驶了$(3x - 9)$km。"
+    ],
+    "expected": "出租车第一次向东，第二次向西，第三次向东，第四次向西。；出租车总共行驶了$(3x - 9)$km。",
+    "reference": "出租车第一次向东，第二次向西，第三次向东，第四次向西。；出租车总共行驶了$(3x - 9)$km。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】本题分两部分，第一部分要通过$x$的值确定出租车的行驶方向，第二部分要求在$x>8$条件下，求出出租车的总行驶路程。\\n【详解】（1）将$x=12$代入每次行驶距离公式中，通过结果的正负确定方向。\\na. 第一次：$x=12$，行驶距离为$12$km，即向东行驶。\\nb. 第二次：$-\\frac{1}{2}x=-6$km，即向西行驶。\\nc. 第三次：$x-5=7$km，即向东行驶。\\nd. 第四次：$\\frac{1}{2}(8-x)=-2$km，即向西行驶。\\n（2）总行驶路程为各次行驶距离的绝对值之和。\\na. 第一次：$|x|=|12|=12$km。\\nb. 第二次：$|-\\frac{1}{2}x|=|-6|=6$km。\\nc. 第三次：$|x-5|=|7|=7$km。\\nd. 第四次：$|\\frac{1}{2}(8-x)|=|-2|=2$km。\\n所以，当$x>8$时，总路程为$12+6+7+2=27$km，即$(3x-9)$km。\\n【考点】本题考察了正负数和绝对值的意义以及代数表达式的应用，关键在于掌握相关概念和计算规则。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正负数在实际生活中的应用",
+     "整式加减的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1214",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知点$A$和点$B$在数轴上分别表示数$p$和$q$。\n（1）请填写下表：\np$4$ $-6$$-8$$-8$\nq404$-4$\n点$A$和点$B$之间的距离\n（2）假设点$A$和点$B$之间的距离为$d$，则$d=$__（用含$p$和$q$的表达式表示）\n（3）结合（2）的结果，可以知道：$\\left     | y-1 \\right     |$的意义是数轴上表示数$y$的点到表示__的点的距离\n（4）如果动点$D$表示的数为$y$，则$\\left     | y-1 \\right     |+\\left     | y+4 \\right     |$的最小值是__。",
+   "options": [],
+   "answer": {
+    "value": "0；6；4；8；|p-q|；1；5",
+    "values": [
+     "0",
+     "6",
+     "4",
+     "8",
+     "|p-q|",
+     "1",
+     "5"
+    ],
+    "expected": "0；6；4；8；|p-q|；1；5",
+    "reference": "0；6；4；8；|p-q|；1；5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据数轴上两点间距离的定义，点$A$和点$B$的距离是它们所对应数值的绝对值差，即$|p-q|$。因此计算表中每一组数的绝对值差，即为点$A$和点$B$的距离。例如，第一组数据为$|4-0|=4$，第二组数据为$|-6-0|=6$，第三组数据为$|-8-4|=12$，第四组数据为$|-8-(-4)|=|-8+4|=4$。\n（2）由（1）的分析可得，点$A$和点$B$的距离$d$为它们对应数值的绝对值差，即$d=|p-q|$。\n（3）从（2）得出的结论$|y-1|$可以表示为数轴上表示数$y$的点到表示数1的点的距离。\n（4）$\\left | y-1 \\right |+\\left | y+4 \\right |$可以表示为点$D$表示数$y$到表示数1的点与-4的点的距离之和。要使该距离和最小，$y$应该位于1和-4之间，这样其距离和为1和-4之间的距离，即$|-4-1|=5$。因此$\\left | y-1 \\right |+\\left | y+4 \\right |$的最小值为5。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值的意义",
+     "整式加减的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1345",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下方显示了李华的考试答案，他应得的分数是（   ）姓名__得分__填空（每小题20分，共100分）①绝对值为$3$的数是$\\pm 3$②倒数不变的数是$\\pm 1$③$-b-b=$$-2b$④ 自然数，负整数统称整数⑤$23.45$四舍五入到十分位23.5",
+   "options": [
+    {
+     "key": "A",
+     "text": "$60$分"
+    },
+    {
+     "key": "B",
+     "text": "$80$分"
+    },
+    {
+     "key": "C",
+     "text": "$40$分"
+    },
+    {
+     "key": "D",
+     "text": "$100$分"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察绝对值、倒数、代数式的合并、整数分类及近似数运算等数学概念。通过分析各小题：①绝对值为$3$的数是$\\pm 3$，这个答案是正确的；②倒数不变的数只有$1$和$-1$，此答案亦正确；③$-b - b$应等于$-2b$，这是正确的；④自然数加上负整数不能涵盖所有的有理数，答案错误；⑤$23.45$四舍五入到十分位是$23.5$，所以这是正确的。因此，李华答对了四个问题，总共得分为$80$分，正确选项为B。了解每个数学概念的基础以及如何应用于实际问题是解答这些问题的关键。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "绝对值的意义",
+     "倒数",
+     "合并同类项"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1857",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "同学们都知道，$\\left | 5-(-3) \\right |$表示5和-3之间的绝对差值，其实这也可以理解为5和-3在数轴上所对应的两个点之间的距离。同样地，$\\left | y-4 \\right |$也可以理解为y和4在数轴上所对应的点之间的距离，$\\left | y+2 \\right |$表示y到-2的距离。根据以上绝对值的几何意义，解答以下问题：（1）求$\\left | 5-(-3) \\right |=$___。 （2）若$\\left | y-1 \\right |=6$，则y=___。 （3）找出所有符合条件的整数y，使得$\\left | 0-y \\right | + \\left | y+3 \\right | = 4$。 （4）求$\\left | y-4 \\right | + \\left | y+1 \\right | + \\left | y+5 \\right |$的最小值，并说明此时y的取值。",
+   "options": [],
+   "answer": {
+    "value": "8；7或-5；-3、-2、-1、0；最小值为8，y=-1",
+    "values": [
+     "8",
+     "7或-5",
+     "-3、-2、-1、0",
+     "最小值为8，y=-1"
+    ],
+    "expected": "8；7或-5；-3、-2、-1、0；最小值为8，y=-1",
+    "reference": "8；7或-5；-3、-2、-1、0；最小值为8，y=-1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）求5与-3的差，即$5-(-3)=8$，因此绝对值就是这个差的正值，即$|5-(-3)|=8$。\n（2）$\\left | y-1 \\right |=6$表示y在数轴上到1这个点的距离是6，所以y可以是在1的右边6个单位，即$1+6=7$，或者在1的左边6个单位，即$1-6=-5$。因此，$y=7$或$y=-5$。\n（3）$\\left | 0-y \\right | + \\left | y+3 \\right | = 4$表示在数轴上，点y到0和到-3的距离总和是4。距离之和为4，而且$|0+3|=3$，因此这个点y必须在-3和0之间，包含这两个端点。所以，符合条件的整数y是-3、-2、-1、0。\n（4）通过分段讨论确定y的取值以最小化$\\left | y-4 \\right | + \\left | y+1 \\right | + \\left | y+5 \\right |$的值。\n当$y \\le -5$时，表达式变为$(-y+4)+(-y-1)+(-y-5)=-3y-2$；\n当$-5 < y < -1$时，表达式变为$(-y+4)+(y+1)+(-y-5)=10-y$；\n当$y=-1$时，表达式的值为$|-1-4|+|-1+1|+|-1+5|=5+0+4=9$；\n当$-1 < y < 4$时，表达式变为$(y-4)+(y+1)+(-y-5)=y-8$；\n当$y \\ge 4$时，表达式变为$(y-4)+(y+1)+(y+5)=3y+2$。\n通过观察可见，当$y=-1$时，表达式取得最小值8。\n【点睛】绝对值的几何意义及其与数轴上点的距离关系对解决此类问题至关重要，特别是对表达式分段讨论是求解绝对值问题的有效方法。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值的其他应用",
+     "合并同类项",
+     "解一元一次方程（一）——合并同类项与移项"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2035",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "为响应国家节能减排的号召，鼓励居民节约用电，某市实施了用电“阶梯价格”收费制度。具体收费标准如下表所示：\n\n居民每月用电量 单价（元/度）\n不超过60度的部分 0.4\n超过60度但不超过180度的部分 0.5\n超过180度的部分 0.7\n\n已知小刚家上半年的用电情况如下表（以180度为基准，超出180度记为正、低于180度记为负）：\n\n一月份 二月份 三月份 四月份 五月份 六月份\n-30 +20 -16 -35 +26 +15\n\n根据上述数据，解答下列问题：\n（1）小刚家用电量最多的是__月份，实际用电量为__度；\n（2）小刚家一月份应交纳电费__元；\n（3）若小刚家七月份用电量为y度，求小刚家七月份应交纳的电费（用含y的代数式表示）。",
+   "options": [],
+   "answer": {
+    "value": "五月, 206；72；当0180时，电费为(0.7y-54)元",
+    "values": [
+     "五月, 206",
+     "72",
+     "当0180时，电费为(0.7y-54)元"
+    ],
+    "expected": "五月, 206；72；当0180时，电费为(0.7y-54)元",
+    "reference": "五月, 206；72；当0180时，电费为(0.7y-54)元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解答思路如下：\n（1）比较正负数的大小，负数绝对值越小实际用电量越大，正数越大实际用电量越大，所以找出上半年用电量高于180度的月份并计算出具体的用电量。\n（2）对于一月份用电量，先计算用电量的具体数值，然后根据价格制度，头60度电以0.4元/度计价，剩余的电量以0.5元/度计价，求出总电费。\n（3）七月份用电电费的计算依据用电量y划分为三个区间；每个区间的电费计算方法不同，根据所给的表格中的单价定价，列出含y的代数式。\n\n（1）小刚家五月份用电量最多，实际用电量为：180+26=206（度）；\n（2）一月份用电量为：180-30=150（度），应缴电费为0.4×60+0.5×(150-60)=72(元)；\n（3）当0180时，电费为0.4×60+0.5×120+(y-180)×0.7=24+60+0.7y-126=0.7y-54元。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正数、负数的意义",
+     "列代数式",
+     "整式加减的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2084",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一个点从数轴上的原点出发，先向右移动1个单位到达A点，再向左移动2个单位到达B点，然后向右移动5个单位到达C点。 （1）直接写出点A、B、C的坐标；（2）若点A和点B分别以每秒2个单位和5个单位的速度向左移动，同时点C以每秒1个单位的速度向右移动，若移动时间为2秒，记点A到点B的距离为AB，点A到点C的距离为AC，求$AC-AB$的值；（3）如果移动时间为$t$秒，那么$AC-AB$的值会随着$t$的变化而变化吗？如果会，请说明理由；如果不会，请求出其值。",
+   "options": [],
+   "answer": {
+    "value": "1，-1，4；1；不变，1",
+    "values": [
+     "1，-1，4",
+     "1",
+     "不变，1"
+    ],
+    "expected": "1，-1，4；1；不变，1",
+    "reference": "1，-1，4；1；不变，1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）点A向右移动1个单位，则A点的坐标是1。点A再向左移动2个单位，则B点的坐标是$1-2=-1$。点B再向右移动5个单位，则C点的坐标是$-1+5=4$。综上，点A、B、C三点的坐标分别是1，-1，4。\\n（2）2秒后，点A向左运动的距离是$2\\times 2=4$个单位，所以A的位置是$1-4=-3$。点B向左运动的距离是$5\\times 2=10$个单位，所以B的位置是$-1-10=-11$。点C向右运动的距离是$1\\times 2=2$个单位，所以C的位置是$4+2=6$。于是，$AC=6-(-3)=9$，$AB=-3-(-11)=8$，所以$AC-AB=9-8=1$。\\n（3）对于任意时间$t$秒，点A和点B的速度都是向左，而点C的速度是向右。点A的位置是$1-2t$，点B的位置是$-1-5t$，点C的位置是$4+t$。则$AC=4+t-(1-2t)=3+3t$，$AB=1-2t-(-1-5t)=2+3t$，所以$AC-AB=(3+3t)-(2+3t)=1$。由此可见，$AC-AB$始终不变，恒为1。\\n本题考查了数轴上点的移动问题，熟练掌握数轴上点的移动遵循“左减右加”原则，距离是非负的，所以用数轴上右边的数减去左边的数就可以得到两点之间的距离。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第四章 整式的加减 4.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "数轴上的动点问题",
+     "列代数式",
+     "整式加减的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

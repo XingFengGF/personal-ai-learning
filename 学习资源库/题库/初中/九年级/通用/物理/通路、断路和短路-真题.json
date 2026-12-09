@@ -1,0 +1,48 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c0267a6da70e4d03958533043da0f52c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示为某定时炸弹的引爆电路工作原理图，当起爆器中有电流通过时就会引爆炸弹。​​​​​​​‌请你结合所学知识进行排爆分析。（1）定时器（时钟）安装在（选填“a”或“b”）导线上。在定时阶段，该导线是（选填“通”或“断”）路，所以在定时阶段起爆器不会爆炸引爆炸弹；（2）为使该定时爆炸装置停止工作，在定时阶段应立即剪断导线（选填“a”或“b”）。",
+   "options": [],
+   "answer": {
+    "value": "b；通；a",
+    "expected": "b；通；a"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]装置在拆除前，起爆器被短路，所以不工作，起爆器上没有电流通过，因此定时器（钟表）应该安装在b导线上。"
+    },
+    {
+     "step": 2,
+     "text": "[2]在定时阶段，该导线是通路，此时起爆噐被短路，电流不能通过起爆器，所以在定时阶段起爆器不会爆炸引爆炸弹。"
+    },
+    {
+     "step": 3,
+     "text": "[3]定时器（时钟）接在b导线上，在定时阶段，电路是通路，所以相当于是闭合的开关；为使爆炸装置停止工作，应剪断线a，这样电路就会因没有电源而处于断路状态。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "通路、断路和短路",
+    "knowledge_points": [
+     "通路、断路和短路"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

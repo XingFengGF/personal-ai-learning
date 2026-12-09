@@ -1,0 +1,90 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b780aef104614a2786dce6e4827d408c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图所示的正方形网格，点A、 $B$ 、 $C$ 都在格点上，(1)利用网格作图：①过点 $C$ 画直线 $AB$ 的平行线 $CD$ ，并标出平行线所经过的格点 $D$ ；​​​​​​​‌②过点 $C$ 画直线 $AB$ 的垂线 $CE$ ，并标出垂线所经过的格点 $E$ ，垂足为点 $F$ ；(2)线段的长度是点 $C$ 到直线 $AB$ 的距离；(3)比较大小： $CF$$CB$ (填 $>$ 、 $<$ 或 $=$ )．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $CF$(3) $<$",
+    "values": [
+     "(1)见解析(2) $CF$(3) $<$"
+    ],
+    "expected": "(1)见解析(2) $CF$(3) $<$",
+    "reference": "(1)见解析(2) $CF$(3) $<$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①如图， $AB$ 的平行线 $CD$ 即为所求；"
+    },
+    {
+     "step": 3,
+     "text": "②如图， $AB$ 的垂线 $CE$ 即为所求；"
+    },
+    {
+     "step": 5,
+     "text": "连接 $DE$ ，勾股定理可得 $CD{^{2}}=CE{^{2}}=1{^{2}}+3{^{2}}=10$ ， $DE{^{2}}=2{^{2}}+4{^{2}}=20$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $CD{^{2}}+CE{^{2}}=DE{^{2}}$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle DCE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $CE\\bot CD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $AB{\\rm{/\\mskip-4mu/}}CD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $CE⊥AB$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（2）线段 $CF$ 的长度是点 $C$ 到直线 $AB$ 的距离；"
+    },
+    {
+     "step": 12,
+     "text": "故此题答案为： $CF$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（3）根据垂线段最短可知： $CF<CB$ ．"
+    },
+    {
+     "step": 14,
+     "text": "故此题答案为： $<$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "勾股定理",
+    "knowledge_points": [
+     "勾股定理",
+     "点到直线的距离",
+     "平行线的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:biology:train:64",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "biology",
+   "question_type": "choice",
+   "stem": "以下哪些疾病是由于激素过量分泌引起的（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "糖尿病"
+    },
+    {
+     "key": "B",
+     "text": "侏儒症"
+    },
+    {
+     "key": "C",
+     "text": "甲亢"
+    },
+    {
+     "key": "D",
+     "text": "呆小症"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目涉及内分泌系统相关疾病的知识。首先，需要理解激素的作用——激素是由内分泌腺或细胞分泌，通过调节细胞代谢活动来影响生理功能，对代谢、生长、发育等多种生理活动具有调节作用。\n\nA项：糖尿病主要是由于胰岛素分泌不足或胰岛素作用受限导致的，与激素过量无关。\n\nB项：侏儒症主要是由于生长激素分泌不足引起的，这与题目中提到的激素过量不符。\n\nC项：甲亢（甲状腺功能亢进症）表现为甲状腺激素分泌过多，导致机体代谢率显著增加，符合题目的描述。\n\nD项：呆小症是由于甲状腺发育不全或功能低下导致甲状腺激素分泌过少，和题目描述的激素过量不符。\n\n综上所述，只有C项甲亢是由激素过量引起的疾病，因此答案是C。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八年级上册 第4单元 人体生理与健康（二）",
+    "unit": "人体生理与健康",
+    "knowledge_points": [
+     "激素的调节作用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:biology:train:67",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "biology",
+   "question_type": "fill",
+   "stem": "请用生物学原理解释表中的成语或诗句。 成语或诗句 生物学原理 例：蜘蛛结网 动物的本能行为 ①面红耳赤 __ ②一枝红杏出墙来 __",
+   "options": [],
+   "answer": {
+    "value": "肾上腺较大量分泌肾上腺素的结果（也可说是“神经调节与激素调节共同作用的结果”）；生物对环境刺激作出反应",
+    "values": [
+     "肾上腺较大量分泌肾上腺素的结果（也可说是“神经调节与激素调节共同作用的结果”）",
+     "生物对环境刺激作出反应"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题要求我们运用生物学原理解释特定的成语或诗句。\n首先，分析①'面红耳赤'：当人紧张或者激动时，大脑皮层特别活跃，此活跃状态通过受控的神经传到肾上腺，促使其分泌较大量的肾上腺素。肾上腺素增加会使心跳加快、血压升高，并扩张皮肤的血管，从而使人的面部和耳朵变红，即‘面红耳赤’。这个反应是神经调节和激素调节共同作用的结果。\n然后，分析②'一枝红杏出墙来'：植物能回应外界环境变化。例如，红杏树由于墙外阳光的刺激生长得更好，冒出新枝越过墙头，表现出了植物对外界刺激的反应能力。\n本题考查了人体的神经调节和激素调节作用以及植物对环境的应激性，这些都是生物的基本特征和调节机制。这使我们更好地理解生物体如何调节和适应内外环境的变化。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八年级上册 第4单元 人体生理与健康（二）",
+    "unit": "人体生理与健康",
+    "knowledge_points": [
+     "生物的特征",
+     "激素的调节作用",
+     "动物行为的类型与特点",
+     "区分先天性行为和学习行为"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:biology:train:1459",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "biology",
+   "question_type": "fill",
+   "stem": "判断题\n胰岛位于胰腺中。科学家使用狗作为实验对象，探究糖尿病的发病原因，实验结果如下表所示。\n实验\n实验操作\n实验结果\n甲\n切除胰腺\n出现糖尿症状\n乙\n结扎胰管，胰腺大部分萎缩，胰岛细胞仍正常分泌\n无糖尿症状\n丙\n切除胰腺，注射胰岛提取液\n无糖尿症状\n\n依据实验结果，判断以下说法是否正确。\n（1）根据实验甲和乙的结果，胰腺细胞的分泌物能够引发糖尿症。__\n（2）根据实验甲和丙的结果，切除胰腺与糖尿症的发生是无关的。__\n（3）根据实验乙和丙的结果，胰岛提取液与胰岛细胞的分泌物具有相同的功能。__\n（4）该实验表明胰岛细胞分泌的胰岛素会导致糖尿病。__",
+   "options": [],
+   "answer": {
+    "value": "F；F；T；F",
+    "values": [
+     "F",
+     "F",
+     "T",
+     "F"
+    ],
+    "expected": "F；F；T；F",
+    "reference": "F；F；T；F"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 对比实验甲和乙，可知甲实验中由于切除胰腺，导致出现糖尿症状，而乙实验中，尽管胰腺萎缩，但胰岛细胞正常分泌，没有出现糖尿症状。这说明胰岛细胞的分泌物（胰岛素）对于防止糖尿症是至关重要的。（1）的说法是错误的。\n(2) 甲实验中切除胰腺，动物出现糖尿症，而丙实验中尽管切除了胰腺，但注射了胰岛提取液（含胰岛素），动物依然没有出现糖尿症，这表明胰岛的存在是防止糖尿的重要因素，因此（2）的说法是错误的。\n(3) 根据乙实验和丙实验中，动物均没有出现糖尿症，我们可以推断出胰岛提取液和胰岛细胞的分泌物具有相同的功能，即胰岛素的作用，因此（3）的说法是正确的。\n(4) 依据乙实验和丙实验中动物没有出现糖尿症，可以得出胰岛素的存在是防止糖尿出现的重要因素，而不是引发糖尿病的原因，因此（4）的说法是错误的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八年级上册 第4单元 人体生理与健康（二）",
+    "unit": "人体生理与健康",
+    "knowledge_points": [
+     "科学探究的基本过程",
+     "激素的调节作用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:biology:train:2089",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "biology",
+   "question_type": "choice",
+   "stem": "科学家屠呦呦因为发现青蒿素（源自植物黄花蒿的提取物）可以治疗疟疾而获得了诺贝尔奖。疟疾是一种由单细胞生物疟原虫引起的疾病。以下叙述正确的是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "增强黄花蒿的蒸腾作用有助于增加其对无机盐的吸收"
+    },
+    {
+     "key": "B",
+     "text": "疟疾是一种传染病，因为它由病原体引起，并具有传染性、流行性和免疫性"
+    },
+    {
+     "key": "C",
+     "text": "引起疟疾的疟原虫是疟疾的传染源"
+    },
+    {
+     "key": "D",
+     "text": "疟原虫的细胞结构与黄花蒿的细胞结构相同"
+    }
+   ],
+   "answer": {
+    "value": "ABC",
+    "values": [
+     "A",
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查疟疾相关知识和植物生理学。首先要明确疟疾是一种由疟原虫引起的传染病，其传播具有传染性、流行性和免疫性特点。A选项中，增强黄花蒿的蒸腾作用可以促进水和无机盐的吸收和运输，因此选项A正确。B选项，因为疟疾由疟原虫这种病原体引起，并能够在人群中传播，符合传染病的特征，因此选项B正确。C选项，引起疟疾的疟原虫是疾病的传染源，因此选项C正确。D选项错误，因为疟原虫是单细胞原生动物，而黄花蒿是植物，它们的细胞结构不同。综上所述，选项A、B、C是正确的，D是错误的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八年级上册 第4单元 人体生理与健康（二）",
+    "unit": "人体生理与健康",
+    "knowledge_points": [
+     "动植物细胞的异同",
+     "蒸腾作用的过程及其对植物生活的意义",
+     "传染病及其预防"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:biology:train:2131",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "biology",
+   "question_type": "choice",
+   "stem": "孔雀开屏和筑巢等复杂的生殖行为受到什么系统的调控？（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "内分泌系统"
+    },
+    {
+     "key": "B",
+     "text": "运动系统"
+    },
+    {
+     "key": "C",
+     "text": "生殖系统"
+    },
+    {
+     "key": "D",
+     "text": "神经系统"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考察动物调控生殖行为的系统理解。生殖行为，例如孔雀开屏和筑巢，需要多系统的协调。选项A，内分泌系统，通过激素调节身体的多种功能，包括生殖行为，因此A选项正确。选项B，运动系统，主要由骨骼和肌肉组成，虽然参与运动，但不直接调控生殖行为，B选项错误。选项C，生殖系统，主要功能是产生生殖细胞、繁殖个体、分泌性激素和维持性征，并不直接调控生殖行为，C选项错误。选项D，神经系统，包含中枢神经和周围神经，负责接收刺激和指挥反应，因此孔雀开屏等行为受到神经系统的调控，D选项正确。综上所述，正确答案为A和D。解答的关键在于理解动物行为的神经调节和激素调节方式。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八年级上册 第4单元 人体生理与健康（二）",
+    "unit": "人体生理与健康",
+    "knowledge_points": [
+     "动物系统的形成",
+     "神经系统的组成及各部分的功能",
+     "激素的调节作用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:biology:train:2134",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "biology",
+   "question_type": "choice",
+   "stem": "以下各组病症中，由同一种激素分泌异常所导致的是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "糖尿病和坏血病"
+    },
+    {
+     "key": "B",
+     "text": "呆小症和甲亢"
+    },
+    {
+     "key": "C",
+     "text": "侏儒症和肢端肥大症"
+    },
+    {
+     "key": "D",
+     "text": "呆小症和巨人症"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查不同激素及其分泌异常引起的症状。A选项中，糖尿病是由于胰岛素分泌不足引起的，而坏血病是由于缺乏维生素C引起的，因此不符合题意。B选项中，呆小症和甲亢都是由甲状腺激素分泌异常引起的，前者是分泌不足，后者是分泌过多，因此符合题意。C选项中，侏儒症是由于生长激素分泌不足造成的，而肢端肥大症是由于生长激素分泌过多造成的，因此符合题意。D选项中，呆小症是由于甲状腺激素分泌不足引起的，而巨人症是由于生长激素分泌过多引起的，因此不符合题意。因此正确答案是B和C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八年级上册 第4单元 人体生理与健康（二）",
+    "unit": "人体生理与健康",
+    "knowledge_points": [
+     "激素的调节作用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:biology:train:2144",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "biology",
+   "question_type": "choice",
+   "stem": "关于人体对生命活动调节的描述，下列哪项不正确？",
+   "options": [
+    {
+     "key": "A",
+     "text": "脑干负责调控心率、呼吸及血压等生命活动，而小脑保持身体平衡"
+    },
+    {
+     "key": "B",
+     "text": "“望梅止渴”和“谈虎色变”等现象是人类独有的复杂反射"
+    },
+    {
+     "key": "C",
+     "text": "垂体分泌的生长激素能够促进蛋白质合成和骨骼发育"
+    },
+    {
+     "key": "D",
+     "text": "激动时引发胰岛素分泌增加，导致心跳加速、血压升高、脸红耳赤"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题目测试的是人体生命活动调节的相关知识。选项A提到脑干和小脑的功能，脑干调控基础生命活动如心跳、呼吸、血压，而小脑负责保持身体平衡，这是正确的，所以A是对的。选项B中，“望梅止渴”是通过联想缓解不适感的反应，不是人类独有的。“谈虎色变”涉及语言和理解能力，是复杂的条件反射体系，需要大脑皮层的参与，不是只有人类才有的条件反射，所以B是错误的。选项C中说垂体分泌的生长激素促进蛋白质合成和骨骼发育，这符合科学事实，因此C是对的。选项D指出情绪激动时胰岛素分泌增加而导致心跳加快、血压升高等现象，这不准确，实际上应是由于肾上腺素分泌增加引起这些生理反应，所以D是错误的。综上所述，不正确的选项为B和D。最终答案是BD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八年级上册 第4单元 人体生理与健康（二）",
+    "unit": "人体生理与健康",
+    "knowledge_points": [
+     "人体主要内分泌腺及其功能",
+     "激素的调节作用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

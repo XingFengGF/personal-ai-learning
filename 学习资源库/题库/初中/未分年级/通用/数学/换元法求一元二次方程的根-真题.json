@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:dbd6d50d7327435cb9d06170422bcbea",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知实数$$x$$，$$y$$满足关系式$$xy-x-y=1$$，则$${{x}^{2}}+{{y}^{2}}$$的最小值为（~ ~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3-2\\sqrt{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$6-4\\sqrt{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$6+4\\sqrt{2}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$x+y=t$$，  则$$xy=x+y+1=t+1$$，  ∴$$x$$，$$y$$是关于$$m$$的一元二次方程$${{m}^{2}}-tm+t+1=0$$的两个实数根，  ∴$$\\Delta ={{t}^{2}}-4(t+1)\\geqslant 0$$，  解得$$t\\geqslant 2+2\\sqrt{2}$$或$$t\\leqslant 2-2\\sqrt{2}$$．  ∵$${{x}^{2}}+{{y}^{2}}={{(x+y)}^{2}}-2xy={{t}^{2}}-2(t+1)={{(t-1)}^{2}}-3$$，  ∴当$$t=2-2\\sqrt{2}$$（即$$x=y=1-\\sqrt{2}$$）时，$${{x}^{2}}+{{y}^{2}}$$取得最小值，最小值为$$6-4\\sqrt{2}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "换元法求一元二次方程的根",
+    "knowledge_points": [
+     "换元法求一元二次方程的根"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

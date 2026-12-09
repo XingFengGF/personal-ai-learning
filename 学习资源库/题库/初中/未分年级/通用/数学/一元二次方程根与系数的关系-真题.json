@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:3d8dd65473a6490d90d7c509f7315610",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知实数$$a\\ne b$$，且满足$${{\\left( a+1 \\right)}^{2}}=3-3\\left( a+1 \\right)$$，$$3\\left( b+1 \\right)=3-{{\\left( b+1 \\right)}^{2}}$$，则$$b\\sqrt{\\frac{b}{a}}+a\\sqrt{\\frac{a}{b}}$$的值为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$23$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-23$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-13$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "容易知道$$a,b$$是方程$${{\\left( x+1 \\right)}^{2}}=3-3\\left( x+1 \\right)$$的两个根，  整理得$${{x}^{2}}+5x+1=0$$，  于是有$$a+b=-5,ab=1$$，于是$$a\\textless{}0,b\\textless{}0$$，  $$b\\sqrt{\\frac{b}{a}}+a\\sqrt{\\frac{a}{b}}$$，  $$=b\\sqrt{\\frac{{{b}^{2}}}{ab}}+a\\sqrt{\\frac{{{a}^{2}}}{ab}}$$，  $$=\\frac{b\\left\\textbar{} b \\right\\textbar+a\\left\\textbar{} a \\right\\textbar}{\\sqrt{ab}}$$，  $$=-\\frac{\\left( {{a}^{2}}+{{b}^{2}} \\right)}{\\sqrt{ab}}$$，  $$=-\\frac{{{\\left( a+b \\right)}^{2}}-2ab}{\\sqrt{ab}}$$，  $$=-23$$，  故答案为$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac50a75139269a0151679842a2626a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$${{a}^{2}}+1=3a$$，$${{b}^{2}}+1=3b$$，且$$a\\ne b$$，则代数式$$\\frac{1}{{{a}^{2}}}+\\frac{1}{{{b}^{2}}}$$的值为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$5$$"
+    },
+    {
+     "key": "B",
+     "text": "$$7$$"
+    },
+    {
+     "key": "C",
+     "text": "$$9$$"
+    },
+    {
+     "key": "D",
+     "text": "$$11$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题设条件可知$${{a}^{2}}-3a+1=0$$，$${{b}^{2}}-3b+1=0$$，且$$a\\ne b$$，所以$$ab$$是一元二次方程$${{x}^{2}}-3x+1=0$$的两根，故$$a+b=3$$，$$ab=1$$，因此$$\\frac{1}{{{a}^{2}}}+\\frac{1}{{{b}^{2}}}=\\frac{{{a}^{2}}+{{b}^{2}}}{{{a}^{2}}{{b}^{2}}}=\\frac{{{(a+b)}^{2}}-2ab}{{{(ab)}^{2}}}=\\frac{{{3}^{2}}-2\\times 1}{{{1}^{2}}}=7$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:556c0998702840b9b3d9894e9da6dd59",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程$$\\textbar{{x}^{2}}-1\\textbar=\\frac{1}{10}\\left( x+\\frac{9}{10} \\right)$$的实根的个数为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$1$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$\\textbar x\\textbar\\textgreater1$$时，有方程$${{x}^{2}}-1=\\frac{1}{10}\\left( x+\\frac{9}{10} \\right)$$，由根与系数关系可知，方程有一正根一负根，且正根符合要求；当$$\\textbar x\\textbar\\textless{}1$$时，有方程$$1-{{x}^{2}}=\\frac{1}{10}\\left( x+\\frac{9}{10} \\right)$$，同理可知也是一正根一负根，正根符合要求，所以共有$$2$$个根．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

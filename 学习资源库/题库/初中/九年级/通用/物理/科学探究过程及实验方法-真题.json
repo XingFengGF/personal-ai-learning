@@ -1,0 +1,152 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b9de1fbeab2b458a9734c32bad48a7ae",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "人类在探索自然规律的过程中，总结出了许多科学研究方法。​​​​​​​‌下面是初中物理中的几个研究实例：①研究电流时，把电流比作水流；②研究磁场时，引入“磁感线”；③研究光的传播时，引入“光线”；④研究动能与速度的关系时，保持质量不变。其中，采用了相同研究方法的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "①和②"
+    },
+    {
+     "key": "B",
+     "text": "②和③"
+    },
+    {
+     "key": "C",
+     "text": "②和④"
+    },
+    {
+     "key": "D",
+     "text": "③和④"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①研究电流时，把电流比作水流，运用的是类比法；②研究磁场时，引入“磁感线”，运用的是理想模型法；③研究光的传播时，引入“光线”，运用的是理想模型法；④研究动能与速度的关系时，保持质量不变，运用的是控制变量法。采用了相同研究方法的是②和③，故A、C、D不符合题意，B符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "科学探究过程及实验方法",
+    "knowledge_points": [
+     "科学探究过程及实验方法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ba904e63a83f4016ab6a7b1a021f4ca9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小李同学观看跳水比赛，听主持人说平掌姿势（如图甲）入水溅起的水花高度较小；他则认为用双手合十的姿势（如图乙）入水溅起的水花高度可能更小。​​​​​​​‌查阅资料得知，物体从高处下落至水面时溅起的水花高度可能与物体的质量、形状、入水速度以及入水方向有关。为探究哪种入水姿势更合理（即水溅起的高度与物体形状的关系），他用橡皮泥制作了如图丙所示的A、B两个物体模拟平掌姿势与双手合十姿势，制作过程中应控制两物体的相同。提起A物体从水面上方某一位置自由释放，记录下水花溅起的最大高度 $h{{}_{1}}$ ，接下来的操作是：，然后。若，则说明平掌入水姿势更合理。",
+   "options": [],
+   "answer": {
+    "value": "质量；提起B物体在与A相同的位置（高度）自由释放；记录下水花溅起的最大高度 $h{{}_{2}}$ ； $h{{}_{2}}>h{{}_{1}}$",
+    "expected": "质量；提起B物体在与A相同的位置（高度）自由释放；记录下水花溅起的最大高度 $h{{}_{2}}$ ； $h{{}_{2}}>h{{}_{1}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "物体从高处下落至水面时溅起的水花高度可能与物体的质量、形状、入水速度以及入水方向有关，研究与形状关系必须控制入水方向不变、质量、速度（动能）制作过程中应控制两物体的质量必须相同。"
+    },
+    {
+     "step": 2,
+     "text": "提起A物体从水面上方某一位置自由释放，记录下水花溅起的最大高度h_{1}，接在要控制速度不变，改变形状，接下来的操作是：提起B物体在与A相同的位置（高度）自由释放，然后记录下水花溅起的最大高度h_{2}，若B的水花高度，即h_{2}＞h_{1}，则说明平掌入水姿势更合理。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "科学探究过程及实验方法",
+    "knowledge_points": [
+     "科学探究过程及实验方法"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5b108bea551f47d7bca93ae647e97b32",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在物理学习的过程中，经常会用到一些科学研究方法。​​​​​​​‌列事例中运用相同科学研究方法的是（      ）(1)用水流比作电流(2)探究同一直线上二力的合成(3)探究液体内部压强规律(4)用浮力替代浸在液体中的物体下上表面受到的压力",
+   "options": [
+    {
+     "key": "A",
+     "text": "（1）与（3）"
+    },
+    {
+     "key": "B",
+     "text": "（2）与（4）"
+    },
+    {
+     "key": "C",
+     "text": "（2）与（3）"
+    },
+    {
+     "key": "D",
+     "text": "（1）与（4）"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用水流比作电流运用了类比法，探究同一直线上二力的合成运用了等效替代法，探究液体内部压强规律运用了控制变量法，用浮力替代浸在液体中的物体下上表面受到的压力运用了等效替代法。"
+    },
+    {
+     "step": 2,
+     "text": "故选B。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "科学探究过程及实验方法",
+    "knowledge_points": [
+     "科学探究过程及实验方法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,766 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cnmath:cnm_111_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "三边为 3、4、x，x 的取值范围？",
+   "options": [
+    {
+     "key": "A",
+     "text": "x>1"
+    },
+    {
+     "key": "B",
+     "text": "x<7"
+    },
+    {
+     "key": "C",
+     "text": "3<x<4"
+    },
+    {
+     "key": "D",
+     "text": "1<x<7"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由 4-3<x<4+3 得 1<x<7。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形三边关系"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_111_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列各组线段中，能构成三角形的是哪一组？",
+   "options": [
+    {
+     "key": "A",
+     "text": "3、4、5"
+    },
+    {
+     "key": "B",
+     "text": "2、3、5"
+    },
+    {
+     "key": "C",
+     "text": "1、2、4"
+    },
+    {
+     "key": "D",
+     "text": "4、4、9"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A 中 3+4>5 且最大边 5 小于另两边之和；B 中 2+3=5，C 中 1+2<4，D 中 4+4<9，都不能构成三角形。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形三边关系"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_111_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "三角形的两边长分别为 5 和 9，第三边长为整数，则第三边最大是多少？",
+   "options": [],
+   "answer": {
+    "value": "13",
+    "expected": "13"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "第三边 x 满足 9-5<x<9+5，即 4<x<14，整数最大为 13。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形三边关系"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_111_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "等腰三角形的两边长分别为 4 和 9，求它的周长。",
+   "options": [],
+   "answer": {
+    "value": "22",
+    "expected": "22"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "若腰为 4，则三边 4、4、9，4+4<9 不能构成三角形；若腰为 9，则三边 9、9、4，可以构成，周长 9+9+4=22。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形三边关系"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_112_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "钝角三角形的高在三角形外部吗？下列说法哪一个正确？",
+   "options": [
+    {
+     "key": "A",
+     "text": "三条高都在三角形内部"
+    },
+    {
+     "key": "B",
+     "text": "钝角所对边上的高在三角形内部，另外两条在外部"
+    },
+    {
+     "key": "C",
+     "text": "三条高都在三角形外部"
+    },
+    {
+     "key": "D",
+     "text": "只有一条高在三角形外部"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "钝角所对的边上的高落在三角形内部，从两个锐角顶点向对边（的延长线）作的高落在三角形外部。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的高"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_112_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "直角三角形的三条高中，有几条高恰好落在三角形的边上？",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "两条直角边互相垂直，各自是对方上的高，所以有 2 条高与直角边重合，斜边上的高在三角形内部。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的高"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_112_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "△ABC 的面积为 24 cm²，BC=8 cm，AD 是 BC 边上的高，求 AD 的长（单位：cm）。",
+   "options": [],
+   "answer": {
+    "value": "6",
+    "expected": "6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "面积=BC×AD÷2，所以 AD=2×24÷8=6。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的高"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_112_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "Rt△ABC 中，∠C=90°，AC=6 cm，BC=8 cm，AB=10 cm，CD 是斜边 AB 上的高，求 CD 的长（单位：cm，可写成小数）。",
+   "options": [],
+   "answer": {
+    "value": "4.8",
+    "expected": "4.8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用面积的两种算法：AC×BC÷2=AB×CD÷2，得 CD=6×8÷10=4.8。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的高"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_112_q5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "钝角三角形三条高所在直线的交点在什么位置？",
+   "options": [
+    {
+     "key": "A",
+     "text": "三角形内部"
+    },
+    {
+     "key": "B",
+     "text": "某一边的中点"
+    },
+    {
+     "key": "C",
+     "text": "三角形外部"
+    },
+    {
+     "key": "D",
+     "text": "某一个顶点"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "三角形三条高所在直线交于一点；锐角三角形交点在内部，直角三角形在直角顶点，钝角三角形在外部。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的高"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_113_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "△ABC 中 AD 是 BC 边中线，△ABD 与 △ACD 面积关系？",
+   "options": [
+    {
+     "key": "A",
+     "text": "△ABD 的面积较大"
+    },
+    {
+     "key": "B",
+     "text": "相等"
+    },
+    {
+     "key": "C",
+     "text": "△ACD 的面积较大"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "两个三角形等底（BD=CD）且高相同（都是 A 到 BC 的距离），所以面积相等。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的中线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_113_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "AD 是 △ABC 中 BC 边上的中线，BC=10 cm，求 BD 的长（单位：cm）。",
+   "options": [],
+   "answer": {
+    "value": "5",
+    "expected": "5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "中线把对边分成相等的两段，BD=BC÷2=5。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的中线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_113_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "AD 是 △ABC 中 BC 边上的中线，△ABC 的面积为 30 cm²，求 △ABD 的面积（单位：cm²）。",
+   "options": [],
+   "answer": {
+    "value": "15",
+    "expected": "15"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "中线把三角形分成面积相等的两部分，△ABD 的面积=30÷2=15。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的中线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_113_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "AD 是 △ABC 中 BC 边上的中线，AB=7 cm，AC=5 cm，则 △ABD 的周长比 △ACD 的周长大多少（单位：cm）？",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "两三角形周长之差=(AB+BD+AD)-(AC+CD+AD)，BD=CD，AD 公共，故差为 AB-AC=2。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的中线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_114_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "△ABC 中 AD 平分 ∠A=60°，∠BAD 多大？（单位：度）",
+   "options": [],
+   "answer": {
+    "value": "30",
+    "expected": "30"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "角平分线把角分成相等的两部分，∠BAD=60°÷2=30°。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的角平分线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_114_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "AD 是 △ABC 的角平分线，∠BAD=25°，则 ∠BAC 是多少度？",
+   "options": [],
+   "answer": {
+    "value": "50",
+    "expected": "50"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "AD 平分 ∠BAC，所以 ∠BAC=2∠BAD=50°。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的角平分线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_114_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "△ABC 中，∠B=50°，∠C=70°，AD 平分 ∠BAC 交 BC 于 D，求 ∠ADB 的度数。",
+   "options": [],
+   "answer": {
+    "value": "100",
+    "expected": "100"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∠BAC=180°-50°-70°=60°，∠BAD=30°；在 △ABD 中 ∠ADB=180°-50°-30°=100°。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的角平分线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_114_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "三角形三条角平分线交于一点，这个点位于哪里？",
+   "options": [
+    {
+     "key": "A",
+     "text": "三角形内部"
+    },
+    {
+     "key": "B",
+     "text": "三角形外部"
+    },
+    {
+     "key": "C",
+     "text": "三角形的一条边上"
+    },
+    {
+     "key": "D",
+     "text": "三角形的一个顶点"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "三角形三条内角平分线都在三角形内部，它们的交点（内心）也在三角形内部。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的角平分线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_114_q5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "△ABC 中，∠A=80°，BD 平分 ∠ABC，CE 平分 ∠ACB，BD、CE 相交于点 O，求 ∠BOC 的度数。",
+   "options": [],
+   "answer": {
+    "value": "130",
+    "expected": "130"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∠ABC+∠ACB=100°，∠OBC+∠OCB=50°，所以 ∠BOC=180°-50°=130°。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十三章 三角形 13.2",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "三角形的角平分线"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  }
+ ]
+}

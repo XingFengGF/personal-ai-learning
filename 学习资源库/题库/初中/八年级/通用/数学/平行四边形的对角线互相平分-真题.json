@@ -1,0 +1,95 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1a8f910e44c446bca4b9f1cf98b9541d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，平行四边形 $ABCD$ 中， $AC=11$ ， $BD=5$ ，以 $AB$ 为边作正方形 $ABEF$ ，再以 $BC$ 为边作正方形 $BCGH$ ，若正方形 $ABEF$ 的面积为46，则正方形 $BCGH$ 的面积为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "27",
+    "expected": "27"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，设 $AC$ 交 $BD$ 于点 $O$ ，作 $DI\\perp AC$ 于点 $I$ ，则 $\\mathrm{\\angle }AID=\\mathrm{\\angle }CID={90}^{\\circ }.\\because $  四边形 $ABCD$ 是平行四边形， $\\therefore AB=CD$ ， $AD=BC$ ， $OD=OB=\\frac{1}{2}BD$ ， $OA=OC=\\frac{1}{2}AC.\\because A{D}^{2}-A{I}^{2}=O{D}^{2}-O{I}^{2}=D{I}^{2}$ ， $C{D}^{2}-C{I}^{2}=O{D}^{2}-O{I}^{2}=D{I}^{2}$ ， $\\therefore A{D}^{2}+C{D}^{2}=A{I}^{2}+C{I}^{2}+2O{D}^{2}-2O{I}^{2}.\\because A{I}^{2}+C{I}^{2}=(OA-OI)^{2}+(OA+OI)^{2}=2O{A}^{2}+2O{I}^{2}$ ， $\\therefore A{D}^{2}+C{D}^{2}=2O{A}^{2}+2O{I}^{2}+2O{D}^{2}-2O{I}^{2}=2O{A}^{2}+2O{D}^{2}.\\because 2O{A}^{2}+2O{D}^{2}=2×{\\left(\\frac{1}{2}AC\\right)^{2}}+2×{\\left(\\frac{1}{2}BD\\right)^{2}}=\\frac{1}{2}A{C}^{2}+\\frac{1}{2}B{D}^{2}$ ， $\\therefore A{D}^{2}+C{D}^{2}=\\frac{1}{2}A{C}^{2}+\\frac{1}{2}B{D}^{2}.\\because AC=11$ ， $BD=5$ ， $A{B}^{2}=C{D}^{2}={S}_{正方形ABEF}=46$ ， $\\therefore {S}_{正方形BCGH}=B{C}^{2}=A{D}^{2}=\\frac{1}{2}A{C}^{2}+\\frac{1}{2}B{D}^{2}-C{D}^{2}=\\frac{1}{2}×{11}^{2}+\\frac{1}{2}×{5}^{2}-46=27$ ， $\\therefore $  正方形 $BCGH$ 的面积为27.故答案为27．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的对角线互相平分",
+    "knowledge_points": [
+     "平行四边形的对角线互相平分",
+     "平行四边形的对边平行且相等"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7953cd08529f4654a9283900ff6ad466",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $▱ABCD$ 的周长为 $8\\mathrm{c}\\mathrm{m}$ ，对角线 $AC$ 与 $BD$ 相交于点 $O$ ， $OE\\perp AC$ 交 $AD$ 于 $E$ ，连接 $CE$ ，则 $△DCE$ 的周长为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2\\mathrm{c}\\mathrm{m}$"
+    },
+    {
+     "key": "B",
+     "text": "$4\\mathrm{c}\\mathrm{m}$"
+    },
+    {
+     "key": "C",
+     "text": "$6\\mathrm{c}\\mathrm{m}$"
+    },
+    {
+     "key": "D",
+     "text": "$8\\mathrm{c}\\mathrm{m}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because $  四边形 $ABCD$ 是平行四边形，对角线 $AC$ 与 $BD$ 相交于点 $O$ ， $\\therefore AO=CO$ ， $AD=BC$ ， $AB=CD.\\because $  平行四边形 $ABCD$ 周长为 $8\\mathrm{c}\\mathrm{m}$ ， $\\therefore DC+AD=4\\mathrm{c}\\mathrm{m}$ . $\\because OE\\perp AC$ ， $\\therefore AE=CE$ ， $\\therefore △DCE$ 的周长为 $DC+DE+CE=DC+DE+AE=DC+AD=4\\mathrm{c}\\mathrm{m}$ ，故选 $\\mathrm{B}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的对角线互相平分",
+    "knowledge_points": [
+     "平行四边形的对角线互相平分",
+     "平行四边形的对边平行且相等",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -28,6 +28,12 @@ class KnowledgeNodeInfo:
     code: str
     name: str
     parent_id: UUID | None
+    #: ``public``（共享图谱）或 ``course``（某空间课程私有节点）。
+    scope: str = "public"
+    #: 课程节点所属空间；公共节点为 ``None``。调用方据此做空间隔离判定。
+    space_id: UUID | None = None
+    #: 课程节点所属课程；公共节点为 ``None``。
+    topic_id: UUID | None = None
 
 
 class KnowledgeGraphService(ABC):

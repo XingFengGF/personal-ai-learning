@@ -1,0 +1,585 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b0ec3fc9bb2142b9a5b0ae72e2761ead",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "疫情期间，医院急诊室用氧气瓶给病人供氧。​​​​​​​‌已知使用前氧气瓶总质量为50kg，瓶内压缩氧气密度为200kg/m^{3}，当用去一半质量的氧气时瓶内氧气的密度为kg/m^{3}，此时氧气瓶的总质量为46kg，氧气瓶空瓶质量为kg，当氧气瓶的总质量为44kg时，瓶内的氧气密度变为kg/m^{3}。",
+   "options": [],
+   "answer": {
+    "value": "100；42；50",
+    "expected": "100；42；50"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "氧气瓶中的氧气用去一半后质量减半，但剩余气体的体积不变，由 $ρ=\\frac {m}{V}$ 可知，瓶内剩余氧气的密度将变为原来的一半，所以瓶内剩余氧气的密度"
+    },
+    {
+     "step": 2,
+     "text": "$ρ\\prime =\\frac {{{1}}}{{{2}}}ρ=\\frac {{{1}}}{{{2}}}\\times 200{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}=100{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 3,
+     "text": "设空瓶的体积为V，空瓶的质量为m_{瓶}，则使用前瓶和氧气的总质量"
+    },
+    {
+     "step": 4,
+     "text": "$m{{}_{总}}=m+m{{}_{瓶}}=ρV+m{{}_{瓶}}=200{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times V+m{{}_{瓶}}=50{\\rm{k}}{\\rm{g}}$ ①"
+    },
+    {
+     "step": 5,
+     "text": "用去一半后瓶和氧气的总质量"
+    },
+    {
+     "step": 6,
+     "text": "$m{{}_{总}}\\prime =m\\prime +m{{}_{瓶}}=ρ\\prime V+m{{}_{瓶}}=100{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times V+m{{}_{瓶}}=46{\\rm{k}}{\\rm{g}}$ ②"
+    },
+    {
+     "step": 7,
+     "text": "联立①②可得"
+    },
+    {
+     "step": 8,
+     "text": "$V=0.04{\\rm{m}}{^{3}}$ ， $m{{}_{瓶}}=42{\\rm{k}}{\\rm{g}}$"
+    },
+    {
+     "step": 9,
+     "text": "当氧气瓶的总质量为44kg时，瓶内氧气的质量"
+    },
+    {
+     "step": 10,
+     "text": "$m\\prime\\prime =m{{}_{总}}\\prime\\prime \\mathrm{-}m{{}_{瓶}}=44{\\rm{k}}{\\rm{g}}\\mathrm{-}42{\\rm{k}}{\\rm{g}}=2{\\rm{k}}{\\rm{g}}$"
+    },
+    {
+     "step": 11,
+     "text": "瓶内的氧气密度"
+    },
+    {
+     "step": 12,
+     "text": "$ρ\\prime\\prime =\\frac {m\\prime\\prime }{V}\\mathrm{=}\\frac {{{2}}{\\rm{k}}{\\rm{g}}}{{{0}}{{.}}{{0}}{{4}}{\\rm{m}}{^{{{3}}}}}\\mathrm{=}{{5}}{{0}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{{{3}}}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:66c266f17ad54e5689b559a685d1e912",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "底面积为50cm^{2}、高为12cm的薄壁圆柱形容器（质量忽略不计），里面装有一定量的液体，液面高度为10cm，将其放于电子秤上，示数如图甲所示。​​​​​​​‌现将一质量为1.17kg的不吸水金属球轻轻放入杯中沉底后，发现有液体溢出杯口，待液面稳定后将容器外壁的液体擦干再平稳地放在电子秤上，其示数如图乙所示。若该金属球空心部分注满水，则其总质量为1.22kg，则下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "图乙中液体的体积为400cm^{3}"
+    },
+    {
+     "key": "B",
+     "text": "溢出液体的体积为80cm^{3}"
+    },
+    {
+     "key": "C",
+     "text": "该金属球的体积是180cm^{3}"
+    },
+    {
+     "key": "D",
+     "text": "该金属球注满水后的平均密度是12.2×10^{3}kg/m^{3}"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "ABC．由图甲可知，液体的体积为 $V{{}_{甲液}}{\\rm{=}}50{\\rm{c}}{\\rm{m}}{^{2}}\\times 10{\\rm{c}}{\\rm{m}}{\\rm{=}}500{\\rm{c}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 2,
+     "text": "则液体的密度为 $ρ{{}_{液}}=\\frac {m{{}_{甲液}}}{V{{}_{甲液}}}=\\frac {{{0}}{{.}}{{4}}{\\rm{k}}{\\rm{g}}}{{{5}}{{0}}{{0}}\\times {{1}}{{0}}{^{{{-}}{{6}}}}{\\rm{m}}{^{{{3}}}}}{\\rm{=}}{{0}}{{.}}{{8}}\\times {{1}}{{0}}{^{{{3}}}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 3,
+     "text": "由图乙可知，溢出液体的质量为 $m{{}_{溢}}{\\rm{=}}{{1}}{{.}}{{1}}{{7}}{\\rm{k}}{\\rm{g}}{{+}}{{0}}{{.}}{{4}}{\\rm{k}}{\\rm{g}}{{-}}{{1}}{{.}}{{4}}{{9}}{\\rm{k}}{\\rm{g}}{\\rm{=}}{{0}}{{.}}{{0}}{{8}}{\\rm{k}}{\\rm{g}}$"
+    },
+    {
+     "step": 4,
+     "text": "则溢出液体的体积为 $V{{}_{溢}}{\\rm{=}}\\frac {m{{}_{溢}}}{ρ{{}_{液}}}{\\rm{=}}\\frac {{{0}}{{.}}{{0}}{{8}}{\\rm{k}}{\\rm{g}}}{0.8\\times {{1}}{{0}}{^{{{3}}}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}}{\\rm{=}}{{1}}{{0}}{{0}}{\\rm{c}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 5,
+     "text": "则金属球排开液体的体积为 $V{{}_{排}}{\\rm{=}}{{1}}{{0}}{{0}}{\\rm{c}}{\\rm{m}}{^{{{3}}}}{{+}}{{5}}{{0}}{\\rm{c}}{\\rm{m}}{^{{{2}}}}\\times {\\rm{(}}{{1}}{{2}}{\\rm{c}}{\\rm{m}}{{-}}{{1}}{{0}}{\\rm{c}}{\\rm{m}}{\\rm{)}}{\\rm{=}}{{2}}{{0}}{{0}}{\\rm{c}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 6,
+     "text": "即金属球的体积为 $V{{}_{金属球}}{\\rm{=}}V{{}_{排}}{\\rm{=}}{{2}}{{0}}{{0}}{\\rm{c}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 7,
+     "text": "图乙中液体的体积为 $V{{}_{乙液}}{\\rm{=}}V{{}_{容}}{{-}}V{{}_{金属球}}{\\rm{=}}50{\\rm{c}}{\\rm{m}}{^{2}}\\times 12{\\rm{c}}{\\rm{m}}{{-}}200{\\rm{c}}{\\rm{m}}{^{3}}{\\rm{=}}400{\\rm{c}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 8,
+     "text": "故A正确，BC错误；"
+    },
+    {
+     "step": 9,
+     "text": "D．根据 $ρ{\\rm{=}}\\frac {m}{V}$ 可得，该金属球注满水后的平均密度是 $ρ^{′}{{\\rm{=}}}\\frac {m^{′}}{V{{}_{金属球}}}=\\frac {{{1}}{{.}}{{2}}{{2}}{\\rm{k}}{\\rm{g}}}{{{2}}{{0}}{{0}}{\\rm{c}}{\\rm{m}}{^{{{3}}}}}{\\rm{=}}{{6}}{{.}}{{1}}\\times {{1}}{{0}}{^{{{3}}}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 10,
+     "text": "故D错误。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:136ffe2b31734389a479a108d1ac7f6a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，两个完全相同圆柱形容器A和B放在水平桌面上，容器的底面积为 $2\\times 10{^{﹣2}}{\\rm{m}}{^{2}}$ ，容器内水的深度为0.2m，且两容器中水和酒精的质量相等。​​​​​​​‌（已知 $ρ{{}_{酒精}}=0.8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$ ， $ρ{{}_{铁}}=7.9\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}$ ， $ρ{{}_{铝}}=2.7\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$ ）（1）求A容器中水的质量m_{水}。（2）求B容器中酒精的体积V_{酒精}。（3）将5400g铝块浸没在水中，质量未知的铁块浸没在酒精中后，发现两个容器中的液面一样高，求铁块的质量。",
+   "options": [],
+   "answer": {
+    "value": "（1）4kg　（2） $5\\times 10{^{﹣3}}{\\rm{m}}{^{3}}$ 　（3）7.9kg",
+    "values": [
+     "（1）4kg　（2） $5\\times 10{^{﹣3}}{\\rm{m}}{^{3}}$ 　（3）7.9kg"
+    ],
+    "expected": "（1）4kg　（2） $5\\times 10{^{﹣3}}{\\rm{m}}{^{3}}$ 　（3）7.9kg",
+    "reference": "（1）4kg　（2） $5\\times 10{^{﹣3}}{\\rm{m}}{^{3}}$ 　（3）7.9kg"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）容器中水的体积 $V{{}_{水}}=Sh{{}_{水}}=2\\times 10{^{﹣2}}{\\rm{m}}{^{3}}\\times 0.2{\\rm{m}}=4\\times 10{^{﹣3}}{\\rm{m}}{^{3}}$ ，水的质量"
+    },
+    {
+     "step": 2,
+     "text": "$m{{}_{水}}=ρ{{}_{水}}V{{}_{水}}=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{8}}\\times 4\\times 10{^{﹣3}}{\\rm{m}}{^{3}}=4{\\rm{k}}{\\rm{g}}$"
+    },
+    {
+     "step": 3,
+     "text": "（2）B容器中酒精的质量 $m{{}_{酒精}}=m{{}_{水}}=4{\\rm{k}}{\\rm{g}}$ ，则酒精的体积 $V{{}_{酒精}}=\\frac {m{{}_{酒精}}}{ρ{{}_{酒精}}}=\\frac {4kg}{0.8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}}=5\\times 10{^{﹣3}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 4,
+     "text": "（3）5400克的铝块的体积 $V{{}_{铝}}=\\frac {m{{}_{铝}}}{ρ{{}_{铝}}}=\\frac {5400\\times 10{^{-3}}{\\rm{k}}{\\rm{g}}}{2.7\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}}=2\\times 10{^{﹣}}{^{3}}{\\rm{m}}{^{3}}$ ，因为两个容器中的液面一样高，且液体均没有溢出，所以 $V{{}_{铝}}+V{{}_{水}}=V{{}_{铁}}+V{{}_{酒精}}$ ，铁块的体积 $V{{}_{铁}}=V{{}_{铝}}+V{{}_{水}}﹣V{{}_{酒精}}=2\\times 10{^{﹣3}}{\\rm{m}}{^{3}}+4\\times 10{^{-3}}{\\rm{m}}{^{3}}-5\\times 10{^{﹣3}}m{^{3}}=1\\times 10{^{-3}}{\\rm{m}}{^{3}}$ ，则铁块的质量 $m{{}_{铁}}=ρ{{}_{铁}}V{{}_{铁}}=7.9\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 1\\times 10{^{﹣}}{^{3}}{\\rm{m}}{^{3}}=7.9{\\rm{k}}{\\rm{g}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8afa08f691584dd1a87b620bf52daa1c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "某医院急诊室的氧气瓶中，氧气的密度为10kg/m³，给急救病人供氧用去了氧气质量的 $\\frac {1}{5}$ ；则瓶内剩余氧气的密度是kg/m^{3}。​​​​​​​‌病人需要用冰块进行物理降温，取360mL水凝固成冰后使用，冰的质量为g；其体积增大了m^{3}。若有一结满冰的水桶（冰面与桶口相平），当冰完全熔化，再倒入0.4kg的水恰好桶满，假如用该桶装满酒精，最多能装酒精的质量是kg。（ρ_{冰}＝0.9g/cm^{3}，ρ_{酒精}＝0.8g/cm^{3}）",
+   "options": [],
+   "answer": {
+    "value": "8；360；4×10^{-5}；3.2",
+    "values": [
+     "8；360；4×10^{-5}；3.2"
+    ],
+    "expected": "8；360；4×10^{-5}；3.2",
+    "reference": "8；360；4×10^{-5}；3.2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "一瓶氧气的密度为10kg/m^{3}，给病人供氧用去了氧气质量的 $\\frac {1}{5}$ ，质量为原来的 $1-\\frac {1}{5}$ ，而体积保持不变，根据 $ρ=\\frac {m}{V}$ 可知，瓶内剩余氧气的密度变为原来的 $1-\\frac {1}{5}$ ，即 $ρ^{′}=\\left ({1-\\frac {1}{5}}\\right )\\times 10{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}=8{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 2,
+     "text": "水的体积为 ${\\rm 360mL=360}{\\rm{c}}{\\rm{m}}{^{3}}$ ，水凝固成冰后，其质量不变，即 $m{{}_{水}}=m{{}_{冰}}=ρ{{}_{水}}V{{}_{水}}=1{\\rm{g}}{\\rm{/}}{\\rm{c}}{\\rm{m}}{^{3}}\\times 360{\\rm{c}}{\\rm{m}}{^{3}}=360{\\rm{g}}$"
+    },
+    {
+     "step": 3,
+     "text": "冰的体积为 $V{{}_{冰}}=\\frac {m{{}_{冰}}}{ρ{{}_{冰}}}=\\frac {{{3}}{{6}}{{0}}{\\rm{g}}}{{{0}}{{.}}{{9}}{\\rm{g}}{\\rm{/}}{\\rm{c}}{\\rm{m}}{^{{{3}}}}}=400{\\rm{c}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 4,
+     "text": "则其体积增大值为 $400{\\rm{c}}{\\rm{m}}{^{3}}-360{\\rm{c}}{\\rm{m}}{^{3}}=40{\\rm{c}}{\\rm{m}}{^{3}}=4\\times 10{^{-5}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 5,
+     "text": "冰完全熔化为水时，状态变化，但质量不变，即 $m{{}_{水1}}=m{{}_{冰1}}$"
+    },
+    {
+     "step": 6,
+     "text": "$ρ{{}_{水}}V{{}_{水1}}=ρ{{}_{冰}}V{{}_{冰1}}$"
+    },
+    {
+     "step": 7,
+     "text": "$1{\\rm{g}}{\\rm{/}}{\\rm{c}}{\\rm{m}}{^{3}}\\times V{{}_{水1}}=0.9{\\rm{g}}{\\rm{/}}{\\rm{c}}{\\rm{m}}{^{3}}\\times V{{}_{冰1}}$"
+    },
+    {
+     "step": 8,
+     "text": "则有 $V{{}_{水1}}：V{{}_{冰1}}=9：10$"
+    },
+    {
+     "step": 9,
+     "text": "冰熔化成水时体积减小值为 $\\vartriangle V=\\frac {1}{10}V{{}_{冰}}$"
+    },
+    {
+     "step": 10,
+     "text": "由题意可得，减少的体积为 $\\vartriangle V=\\frac {\\vartriangle m}{ρ{{}_{水}}}=\\frac {0.4{\\rm{k}}{\\rm{g}}}{1\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}}=4\\times 10{^{-4}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 11,
+     "text": "则瓶子的容积为 $V=V{{}_{冰1}}=10\\times 4\\times 10{^{-4}}{\\rm{m}}{^{3}}=4\\times 10{^{-3}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 12,
+     "text": "装满酒精后酒精的质量为 $m{{}_{酒精}}=ρ{{}_{酒精}}V=0.8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 4\\times 10{^{-3}}{\\rm{m}}{^{3}}=3.2{\\rm{k}}{\\rm{g}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4c64db9d2c2745a7b7b67b73a6cf9510",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "某兴趣小组对黄河水进行抽样测定密度和含砂量，含砂量为每立方米河水中所含砂的质量，—次抽样中，采集样品的体积为 $V{{}_{0}}$ 。​​​​​​​‌称得其质量为 $m{{}_{0}}$ ，已知砂的密度为 $ρ{{}_{砂}}$ ，水的密度为 $ρ{{}_{水}}$ 。下列结果正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "样品中含砂的质量为 $V{{}_{0}}ρ{{}_{砂}}$"
+    },
+    {
+     "key": "B",
+     "text": "该黄河水的密度为 $\\frac {m{{}_{0}}}{V{{}_{0}}}$"
+    },
+    {
+     "key": "C",
+     "text": "该黄河水的含砂量为 $\\frac {ρ{{}_{砂}}\\left ({m{{}_{0}}-V{{}_{0}}ρ{{}_{水}}}\\right )}{V{{}_{0}}\\left ({ρ{{}_{砂}}-ρ{{}_{水}}}\\right )}$"
+    },
+    {
+     "key": "D",
+     "text": "该黄河水的含砂量为 $\\frac {ρ{{}_{水}}\\left ({m{{}_{0}}-V{{}_{0}}ρ{{}_{砂}}}\\right )}{V{{}_{0}}\\left ({ρ{{}_{砂}}-ρ{{}_{水}}}\\right )}$"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设每立方米黄河水中含有砂的质量为T，则体积为V_{0}的河水中，砂的质量为V_{0}T，水的质量 $m{{}_{0}}-V{{}_{0}}T$ ，砂的体积 $\\frac {V{{}_{0}}T}{ρ{{}_{砂}}}$ ，根据混合的体积等于砂和水的体积之和可知，水的体积 $V{{}_{0}}-\\frac {V{{}_{0}}T}{ρ{{}_{砂}}}$ ，由此可知 $\\frac {m{{}_{0}}-V{{}_{0}}T}{ρ{{}_{水}}}=V{{}_{0}}-\\frac {V{{}_{0}}T}{ρ{{}_{砂}}}$ ，解得 $T=\\frac {ρ{{}_{砂}}(m{{}_{0}}-ρ{{}_{水}}V{{}_{0}})}{V{{}_{0}}(ρ{{}_{砂}}-ρ{{}_{水}})}$ ，样品中含砂的质量 $m{{}_{砂}}{\\rm{=}}V{{}_{0}}T{\\rm{=}}\\frac {ρ{{}_{砂}}(m{{}_{0}}-ρ{{}_{水}}V{{}_{0}})}{ρ{{}_{砂}}-ρ{{}_{水}}}$ ，故AD错误，C正确；黄河水的密度等于黄河水的总质量除以总体积即 $\\frac {m{{}_{0}}}{V{{}_{0}}}$ ，故B正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b8195607f9b5498aae03592d6eaa075d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "现有a、b两个小球，分别由 $ρ{{}_{a}}=5{\\rm{g}}{\\rm{/}}{\\rm{c}}{\\rm{m}}{^{3}}$ 、 $ρ{{}_{b}}=4{\\rm{g}}{\\rm{/}}{\\rm{c}}{\\rm{m}}{^{3}}$ 的两种材料制成，两小球质量之比 $m{{}_{a}}︰m{{}_{b}}=3︰2$ ，体积之比 $V{{}_{a}}：V{{}_{b}}=3︰5$ 。​​​​​​​‌则下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "若只有一个球是空心，则a球是空心的"
+    },
+    {
+     "key": "B",
+     "text": "若两球均是空心的，a球的空心部分体积可以比b球的空心部分体积大"
+    },
+    {
+     "key": "C",
+     "text": "若只有一个球是空心的，则空心球的空心部分与实心部分的体积之比为5：6"
+    },
+    {
+     "key": "D",
+     "text": "若只有一个球是空心的，将空心球的空心部分装满水后，该球的总质量与实心球的质量之比为5：6"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由 $ρ=\\frac {m}{V}$ 可得两种材料实心部分的体积之比 $\\frac {V{{}_{a实}}}{V{{}_{b实}}}=\\frac {\\frac {m{{}_{a}}}{ρ{{}_{a}}}}{\\frac {m{{}_{b}}}{ρ{{}_{b}}}}=\\frac {m{{}_{a}}}{m{{}_{b}}}\\times \\frac {ρ{{}_{b}}}{ρ{{}_{a}}}=\\frac {3}{2}\\times \\frac {4{\\rm{g}}/{\\rm{c}}{\\rm{m}}{^{3}}}{5{\\rm{g}}/{\\rm{c}}{\\rm{m}}{^{3}}}=\\frac {6}{5}$ ，两球的实际体积之比 $V{{}_{a}}：V{{}_{b}}=3︰5=6︰10$ ；若只有一个球是空心的，则一定是b球空心、a球实心；若两球均是空心的，b球的空心部分体积应比a球的空心部分体积大；故A、B错误。若只有一个球是空心的，根据两球实际体积之比，设实心球a球的体积为3V，则空心球b球的体积为5V，由 $\\frac {V{{}_{a实}}}{V{{}_{b实}}}=\\frac {6}{5}$ 可得，b球实心部分的体积为2.5V，所以空心球空心部分的体积与实心部分的体积之比 $\\frac {V{{}_{b空}}}{V{{}_{b实}}}=\\frac {V{{}_{b}}-V{{}_{b实}}}{V{{}_{b实}}}=\\frac {5V-2.5V}{2.5V}=\\frac {1}{1}$ ；将空心球b球的空心部分装上水，该球的总质量与实心球a球的质量之比 $\\frac {m{{}_{b总}}}{m{{}_{a}}}=\\frac {m{{}_{b}}+m{{}_{水}}}{m{{}_{a}}}=\\frac {ρ{{}_{b}}V{{}_{b实}}+ρ{{}_{水}}V{{}_{b空}}}{ρ{{}_{a}}V{{}_{a}}}=\\frac {4{\\rm{g}}/{\\rm{c}}{\\rm{m}}{^{3}}\\times 2.5V+1{\\rm{g}}/{\\rm{c}}{\\rm{m}}{^{3}}\\times 2.5V}{5{\\rm{g}}/{\\rm{c}}{\\rm{m}}{^{3}}\\times 3V}=\\frac {5}{6}$ ；故C错误，D正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:67cebf6745d3422e9856d0b3b33083b5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "王慧同学利用所学知识，测量一件用合金制成的实心构件中铝所占比例．她首先用天平测出构件质量为374g，用量杯测出构件的体积是100cm^{3}。​​​​​​​‌已知合金由铝与钢两种材料合成，且铝的密度为2.7×10^{3}kg/m^{3}，钢的密度为7.9×10^{3}kg/m^{3}。如果构件的体积等于原来两种金属体积之和．求：（1）这种合金的平均密度；（2）这种合金中铝的质量占总质量的百分比。",
+   "options": [],
+   "answer": {
+    "value": "（1）3.74×10^{3}kg/m^{3}（2）57.8%",
+    "values": [
+     "（1）3.74×10^{3}kg/m^{3}（2）57.8%"
+    ],
+    "expected": "（1）3.74×10^{3}kg/m^{3}（2）57.8%",
+    "reference": "（1）3.74×10^{3}kg/m^{3}（2）57.8%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）这种合金的平均密度： $\\rho=\\frac{m}{V}=\\frac{374\\mathrm g}{100\\mathrm{cm}^3}==3.74\\mathrm g$ /cm^{3}＝3.74×10^{3}kg/m^{3}；"
+    },
+    {
+     "step": 2,
+     "text": "（2）设铝的质量为m铝，钢的质量为m钢，则m_{铝}+m_{钢}＝374g--------①"
+    },
+    {
+     "step": 3,
+     "text": "由 ${\\rm \\mathit{ρ}}=\\frac {m}{V}$ 可得 ${\\rm \\mathit{V}}=\\frac {m}{ρ}$ ，且构件的体积等于原来两种金属体积之和，则 $\\frac{m_{\\mathrm 铝}}{\\rho_{\\mathrm 铝}}+\\frac{m_{\\mathrm 钢}}{\\rho_{\\mathrm 钢}}=100\\mathrm{cm}^3$ 即 $\\frac{m_{\\mathrm 铝}}{2.7\\mathrm g/\\mathrm{cm}^3}+\\frac{m_{\\mathrm 钢}}{7.9\\mathrm g/\\mathrm{cm}^3}=100\\mathrm{cm}^3---------$ ②联立①②式，解得m_{铝}＝216g，则这种合金中铝的质量占总质量的百分比为 $\\frac{216\\mathrm g}{374\\mathrm g}\\times100\\%\\approx57.8\\%$ 。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ba111bc55d48460c82727de26f278369",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "空气的成分按体积计算，氮气约占78%，氧气约占21%，根据下表中一些气体密度估算你所在教室里空气的质量，合理的是（      ）一些气体的密度（0℃，标准大气压）物质氦气氧气二氧化碳氢气密度/（kg•m^{﹣}^{3}）1.​​​​​​​‌251.431.980.09",
+   "options": [
+    {
+     "key": "A",
+     "text": "20kg"
+    },
+    {
+     "key": "B",
+     "text": "200kg"
+    },
+    {
+     "key": "C",
+     "text": "2000kg"
+    },
+    {
+     "key": "D",
+     "text": "20000kg"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设教室里空气的体积为V，为方便计算，空气中其他气体可忽略不计，根据 $ρ=\\frac {m}{V}$ 可得，氮气的质量 $m{{}_{氮}}=ρ{{}_{氮}}\\times \\frac {78}{100}V$ ，氧气的质量 $m{{}_{氧}}=ρ{{}_{氧}}\\times \\frac {21}{100}V$ ，则空气的质量约为 $m=ρ{{}_{氮}}\\times \\frac {78}{100}V+ρ{{}_{氧}}\\times \\frac {21}{100}V$ ，空气的密度约为 $ρ=\\frac {m}{V}=\\frac {ρ{{}_{氮}}\\times \\frac {78}{100}V+ρ{{}_{氧}}\\times \\frac {21}{100}V}{V}=ρ{{}_{氮}}\\times \\frac {78}{100}+ρ{{}_{氧}}\\times \\frac {21}{100}$  $=1.25{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}\\times \\frac {78}{100}+1.43{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}\\times \\frac {21}{100}=1.2753{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ ，一间教室的体积约为 $V\\prime =9\\mathrm{m}\\times 6\\mathrm{m}\\times 3\\mathrm{m}=162\\mathrm{m}{^{3}}$ 。所以，教室里空气的质量约为 $m\\prime =ρV\\prime =1.2753\\mathrm{k}\\mathrm{g}/\\mathrm{m}{^{3}}\\times 162\\mathrm{m}{^{3}}\\approx 207\\mathrm{k}\\mathrm{g}$ ，只有B选项与此计算结果最为接近，故B符合题意，ACD不符合题意。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1844b772c5b54ac48c0c885ead74789e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "建筑工地需要400m^{3}的沙石，为了估测沙石的密度，用一只空桶平平装满一桶沙石，测得桶中的沙石的质量为52kg，再用这只桶装满一桶水，测得桶中水的质量为20kg，ρ_{水}＝1.​​​​​​​‌0×10^{3}kg/m^{3}，g取10N/kg，求：（1）桶的容积是多少？（2）沙石的密度是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）0.02m^{3}；（2） $2.6\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$",
+    "values": [
+     "（1）0.02m^{3}；（2） $2.6\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$"
+    ],
+    "expected": "（1）0.02m^{3}；（2） $2.6\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$",
+    "reference": "（1）0.02m^{3}；（2） $2.6\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）因桶装满一桶水时水的体积和桶的容积相等，所以，桶的容积"
+    },
+    {
+     "step": 2,
+     "text": "$V=V{{}_{水}}=\\frac {m{{}_{水}}}{ρ{{}_{水}}}=\\frac {20{\\rm{k}}{\\rm{g}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}}=0.02{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 3,
+     "text": "（2）用一只空桶平装满一桶沙石的体积"
+    },
+    {
+     "step": 4,
+     "text": "V_{沙}=V=0.02m^{3}"
+    },
+    {
+     "step": 5,
+     "text": "沙石的密度"
+    },
+    {
+     "step": 6,
+     "text": "$ρ{{}_{沙}}=\\frac {m{{}_{沙}}}{V{{}_{沙}}}=\\frac {{{5}}{{2}}{\\rm{k}}{\\rm{g}}}{{{0}}{{.}}{{0}}{{2}}{\\rm{m}}{^{{{3}}}}}=2.6\\times 10{^{{{3}}}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 7,
+     "text": "答：（1）桶的容积是0.02m^{3}；"
+    },
+    {
+     "step": 8,
+     "text": "（2）沙石的密度是2.6×10^{3}kg/m^{3}。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "密度综合计算",
+    "knowledge_points": [
+     "密度综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

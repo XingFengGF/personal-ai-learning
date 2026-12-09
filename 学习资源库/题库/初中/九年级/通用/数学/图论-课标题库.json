@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:3154",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(本题 3 分) (2021 浙江$\\cdot$翠苑中学九年级期中) 下列每个选项中的两个图形一定相似的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "任意两个矩形"
+    },
+    {
+     "key": "B",
+     "text": "任意两个正五边形"
+    },
+    {
+     "key": "C",
+     "text": "任意两个平行四边形"
+    },
+    {
+     "key": "D",
+     "text": "任意两个等腰三角形"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "B【分析】根据题意,任意正多边形是相似图形,其余不是,据此分析即可.【详解】A.任意两个矩形,不一定相似,故该选项不正确,不符合题意;B.任意两个正五边形,一定相似,故该选项正确,符合题意;C.任意两个平行四边形，不一定相似，故该选项不正确，不符合题意;D.任意两个等腰三角形，不一定相似，故该选项不正确，不符合题意；故选B【点睛】本题考查了相似图形的判定，理解任意正多边形是相似图形是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图论",
+    "knowledge_points": [
+     "图论"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:282",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "计算机处理任务时, 经常会以圆形进度条的形式显示任务完成的百分比,下面是同一个任务进行到不同阶段时进度条的示意图：当任务完成的百分比为 $x$ 时，线段 $M N$的长度记为 $d(x)$. 下列描述正确的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "当 $x_{1}>x_{2}$ 时, $d\\left(x_{1}\\right)>d\\left(x_{2}\\right)$"
+    },
+    {
+     "key": "B",
+     "text": "当 $d\\left(x_{1}\\right)>d\\left(x_{2}\\right)$ 时, $x_{1}>x_{2}$"
+    },
+    {
+     "key": "C",
+     "text": "当 $x_{1}+x_{2}=1$ 时, $d\\left(x_{1}\\right)=d\\left(x_{2}\\right)$"
+    },
+    {
+     "key": "D",
+     "text": "当 $x_{1}=2 x_{2}$ 时, $d\\left(x_{1}\\right)=2 d\\left(x_{2}\\right)$\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据弧、弦、圆心角的关系, 即可求解.\n\n【详解】解: A、当 $x_{1}>x_{2}$ 时, $d\\left(x_{1}\\right)$ 可能大于 $d\\left(x_{2}\\right)$, 故本选项不符合题意;\n\nB、当 $d\\left(x_{1}\\right)>d\\left(x_{2}\\right)$ 时, $x_{1}$ 可能大于 $x_{2}$, 故本选项不符合题意;\n\nC、当 $x_{1}+x_{2}=1$ 时, $d\\left(x_{1}\\right)=d\\left(x_{2}\\right)$, 故本选项符合题意;\n\nD、当 $x_{1}=2 x_{2}$ 时, $d\\left(x_{1}\\right)$ 不一定等于 $2 d\\left(x_{2}\\right)$, 故本选项不符合题意;\n\n故选: C\n\n【点睛】本题主要考查了弧、弦、圆心角的关系, 熟练掌握弧、弦、圆心角的关系是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图论",
+    "knowledge_points": [
+     "图论"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

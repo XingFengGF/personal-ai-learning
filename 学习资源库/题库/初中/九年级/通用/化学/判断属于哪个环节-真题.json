@@ -1,0 +1,122 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a60f362b1af946c58e32a6ed8bb06c66",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "某化学小组利用如图所示装置测定铜锌合金样品中锌的质量分数（图中固定装置已略去）．探究过程如下：Ⅰ．连接实验装置并检查装置气密性．Ⅱ．向B中加入质量为m的铜锌合金粉末，由注射器A向B中缓缓加入稀硫酸．待B中不再有气体产生时，夹紧弹簧夹，立即移出D中导管，准确读取并记录量筒内水的体积．Ⅲ．经过滤等操作，准确称量并记录B中剩余固体物质的质量．Ⅳ．该小组的甲同学根据反应前后B中固体物质的质量计算样品中锌的质量分数；​​​​​​​‌乙同学认定量筒内测得水的体积即为反应生成气体的体积，并利用该气体在常温下的密度，根据化学方程式进行相关计算，得到样品中锌的质量分数．请回答下列问题：（1）B中发生反应的化学方程式是．（2）Ⅲ中，正确的操作顺序是：过滤、、、称量．（3）通过误差分析，化学小组发现乙同学所用数据不可靠．造成该数据不可靠的原因及其对计算结果的影响是：①Ⅱ中，移出D中的导管内留存有水，导致计算结果偏小．②，导致计算结果偏．",
+   "options": [],
+   "answer": {
+    "value": "）Zn＋H_{2}SO_{4}＝ZnSO_{4}＋H_{2}↑；洗涤；干燥；未考虑B中液体所占体积（或未待装置B冷却就读取D的数据等）；大",
+    "values": [
+     "）Zn＋H_{2}SO_{4}＝ZnSO_{4}＋H_{2}↑；洗涤；干燥；未考虑B中液体所占体积（或未待装置B冷却就读取D的数据等）；大"
+    ],
+    "expected": "）Zn＋H_{2}SO_{4}＝ZnSO_{4}＋H_{2}↑；洗涤；干燥；未考虑B中液体所占体积（或未待装置B冷却就读取D的数据等）；大",
+    "reference": "）Zn＋H_{2}SO_{4}＝ZnSO_{4}＋H_{2}↑；洗涤；干燥；未考虑B中液体所占体积（或未待装置B冷却就读取D的数据等）；大"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）锌与稀硫酸反应生成硫酸锌和氢气．"
+    },
+    {
+     "step": 2,
+     "text": "（2）过滤后，滤渣上沾有硫酸锌等，用蒸馏水洗涤后，再干燥滤渣并称量．"
+    },
+    {
+     "step": 3,
+     "text": "（3）稀硫酸滴入B中，占有一定体积，将B中气体排出，导致生成气体体积偏大；锌与稀硫酸反应放出热量，应等到冷却后再读出D的数据，否则导致测得生成气体体积偏大，以上原因导致计算结果偏大．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "判断属于哪个环节",
+    "knowledge_points": [
+     "判断属于哪个环节",
+     "化学方程式的书写与配平",
+     "实验室制取氢气"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:31e32e2603284fe591b06c64b3f800a3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "某同学在点燃蜡烛时，提出固体石蜡可能变成蒸气才能燃烧。​​​​​​​‌就此看法而言，应属于科学探究环节中的",
+   "options": [
+    {
+     "key": "A",
+     "text": "提出问题"
+    },
+    {
+     "key": "B",
+     "text": "作出猜想"
+    },
+    {
+     "key": "C",
+     "text": "进行实验"
+    },
+    {
+     "key": "D",
+     "text": "获得结论"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、提出问题是在问题的思考上，进行初始化的提问，力求问题得到最原始的提问，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、作出猜想是对于一个未知事物进行理论性上的猜想，以便于接下来进行情景的假设，固体石蜡可能变成蒸气才能燃烧，属于提出猜想，符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、根据猜想和相关资料，设计实验，进行实验操作，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、根据相关资料和实验过程中的现象得出结论，不符合题意。"
+    },
+    {
+     "step": 5,
+     "text": "故选B。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "判断属于哪个环节",
+    "knowledge_points": [
+     "判断属于哪个环节"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

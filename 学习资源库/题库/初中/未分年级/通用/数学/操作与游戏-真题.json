@@ -1,0 +1,110 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:5db5e22431124ee0959658d3c9c44596",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将$$100$$以内的质数从小到大排成一个数字串，依次完成以下五项工作叫做一次操作：  （$$1$$）将左边第一个数码移到数字串的最右边；  （$$2$$）从左到右两位一节组成若干个两位数；  （$$3$$）从这些两位数中划去合数；  （$$4$$）所剩的两位质数中有相同者，保留左边的一个，其余划去；  （$$5$$）所余的两位质数保持数码次序又组成一个新的数字串．  问：经过$$1997$$次操作，所得到数字串是什么？",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1173$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1731$$"
+    },
+    {
+     "key": "C",
+     "text": "$$7311$$"
+    },
+    {
+     "key": "D",
+     "text": "$$3117$$"
+    },
+    {
+     "key": "E",
+     "text": "$$1713$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "第$$1$$次操作得数字串$$711131737$$；第$$2$$次操作得数字串$$11133173$$；第$$3$$次操作得数字串$$111731$$；第$$4$$次操作得数字串$$1173$$；第$$5$$次操作得数字串$$1731$$；第$$6$$次操作得数字串$$7311$$；第$$7$$次操作得数字串$$3117$$；第$$8$$次操作得数字串$$1173$$，以下以$$4$$为周期循环，即$$4k$$次操作所得数字串均为$$1173$$．$$1996=4\\times 499$$，所以第$$1996$$次操作得数字串$$1173$$，因此，第$$1997$$次操作得数字串$$1731$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "操作与游戏",
+    "knowledge_points": [
+     "操作与游戏"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:09ec479e6a4e4ad1997850d617081bad",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有男女两个运动队，男队有队员$$m$$人，女队有队员$$n$$人（$$m\\textgreater10$$，$$n\\textgreater10$$），先从男队中调$$10$$人到女队帮助训练，训练后又从女队中调$$10$$人（这$$10$$人中可以有原来男队中的队员）去男队参加总结．这时，男队中有$$a$$个女队员，女队中有$$b$$个男队员，那么$$a$$，$$b$$的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\textgreater b$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a\\textless{}b$$"
+    },
+    {
+     "key": "C",
+     "text": "$$a=b$$"
+    },
+    {
+     "key": "D",
+     "text": "当$$m\\geqslant n$$时，$$a\\geqslant b$$，当$$m\\textless{}n$$时，$$a\\textless{}b$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设训练后回男队的$$10$$人中有$$c$$个女队员，则男队中女队员的人数$$a=c$$．此时，女队中应有男队员的人数为$$b=10-(10-c)=c$$（人）．  所以$$a=b$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "操作与游戏",
+    "knowledge_points": [
+     "操作与游戏"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

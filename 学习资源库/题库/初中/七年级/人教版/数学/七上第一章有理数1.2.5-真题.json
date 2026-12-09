@@ -1,0 +1,1184 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:61",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "$\\sqrt[3]{7}$，$-\\pi$，2，0这四个数中，哪个数最大？__．",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2",
+    "values": [
+     "2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】要比较这些数的大小，可以利用数轴上的位置。原点左边的数比原点右边的数小，同时比较各个数的实际大小关系。【详解】在数轴上，负数位于0的左侧，因此$-\\pi  0$。考虑$\\sqrt[3]{7}$，因为$7 < 8$，所以可以推断出$\\sqrt[3]{7} < \\sqrt[3]{8} = 2$。综上所述，四个数中2是最大的，因为$-\\pi < 0 < \\sqrt[3]{7} < 2$。【考点】本题考查了数的比较大小和应用不等式性质进行数的排序。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "利用数轴比较有理数的大小",
+     "实数的大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:131",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下说法中正确的是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "正数和负数都属于整数"
+    },
+    {
+     "key": "B",
+     "text": "对于任何实数$a$，$a > -a$"
+    },
+    {
+     "key": "C",
+     "text": "$-5$是单项式，$\\frac{x-2y}{3}$是多项式"
+    },
+    {
+     "key": "D",
+     "text": "绝对值为$1$的数是最小的有理数"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考察的是整数、整式的定义，以及有理数和绝对值的概念。\nA选项错误，因为整数不仅包括正数和负数，还包括0。\nB选项错误，因为只有当$a$为正数时，$a > -a$才成立；若$a$为负数，则$a < -a$；若$a$为0，则$a = -a$。\nC选项正确，$-5$确实是一个单项式，而$\\frac{x-2y}{3}$可以分解为$\\frac{x}{3} - \\frac{2y}{3}$，即是一个多项式。\nD选项错误，因为绝对值最小的有理数是0。综上所述，正确答案是C选项。掌握这些概念和性质有助于快速准确地解答问题。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "绝对值的意义",
+     "有理数大小比较",
+     "整式的判断"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:161",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在大于$-3.0$且小于3.0$的范围内，符合条件的整数有几个？（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "4个"
+    },
+    {
+     "key": "B",
+     "text": "5个"
+    },
+    {
+     "key": "C",
+     "text": "6个"
+    },
+    {
+     "key": "D",
+     "text": "7个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题目要求找出在大于-3.0且小于3.0的范围内的整数数量。首先，范围确定为大于-3.0且小于3.0，列出位于该区间内的整数为：-2、-1、0、1、2，共有6个整数符合要求。因此，根据整数和有理数大写比较的性质可知，在指定的范围内，共有6个整数。综上所述，选项C是正确的。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:169",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下哪个数字是最小的非负数？（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "-1"
+    },
+    {
+     "key": "D",
+     "text": "-2"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查非负数的概念及其比较。非负数是指大于或等于0的数。选项中，C和D是负数，不是非负数；A选项的0是非负数，且是最小的；B选项的1也是非负数，但比0大。因此，最小的非负数是0。所以，正确答案是A。理解非负数的定义对于解决此类题目非常重要。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正数、负数的意义",
+     "有理数的初步认识",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:200",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在数轴上比-2大且小于等于2的所有整数是__ ．",
+   "options": [],
+   "answer": {
+    "value": "-1、0、1、2",
+    "expected": "-1、0、1、2",
+    "values": [
+     "-1、0、1、2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解题思路】 根据题目描述要求，我们需要找出数轴上比-2大且小于等于2的所有整数。首先在数轴上标记出-2和2的位置。然后，在这两个标记之间的整数包括-1、0、1和2，这些整数符合题目所有条件。根据数轴上的位置关系，这些整数就是符合条件的解。【详细过程】分析题意，比-2大的整数有-1、0、1、2，这些数都在2及其以内，因此符合条件的整数是-1、0、1、2。【结论】答案是-1、0、1和2。综上所述，正确答案为：-1、0、1、2。【理解深化】此题考察了对数轴的基本理解和实际操作能力。通过用数轴直观地表示符号，可以将抽象的数学概念转化为具体的视觉图象，这种数形结合的思维是学习数学的重要技巧，应该多加训练和应用。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "用数轴上的点表示有理数",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:396",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "比较大小：$-3$ __ $-2.1$（填写“$>$”，“$<$”或“$=$”）；用两种方法解释你的比较过程。",
+   "options": [],
+   "answer": {
+    "value": "$<$",
+    "expected": "$<$",
+    "values": [
+     "$<$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】有两种方法可以比较负数的大小：第一种方法是通过计算两数之差的正负来判断两数的大小；第二种方法是比较两个负数绝对值的大小来得出结论。【详解】解法一：计算$-3 - (-2.1) = -3 + 2.1 = -0.9$，由于$-0.9  2.1$，根据负数值的大小关系，其绝对值小的负数实际上更大，即$-3 < -2.1$。【点睛】本题考查了有理数大小比较的方法，从绝对值的角度来看，我们要清楚以下事实：正数都大于0；负数都小于0；正数大于所有负数；两个负数相比，绝对值大者，其值实际上小。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正数、负数的意义",
+     "求一个数的绝对值",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:525",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "介于$-3$到5（包括5）的整数有（   ）",
+   "options": [
+    {
+     "key": "B",
+     "text": "6个"
+    },
+    {
+     "key": "A",
+     "text": "8个"
+    },
+    {
+     "key": "C",
+     "text": "7个"
+    },
+    {
+     "key": "D",
+     "text": "5个"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题的目的是检查对有理数的大小比较以及整数概念的理解。要求找出大于-3且包含5在内的所有整数。通过逐一列出这些整数：-2，-1，0，1，2，3，4，5，总共有8个符合条件的整数。因此，选项A（8个）是正确的；选项C（7个）少了一个整数；选项B（6个）少了两个整数；选项D（5个）少了三个整数。特别要注意题干中的“包括5”，因此5也算在内。本题考察有理数的大小以及整数概念，需要注意“包括”一词的含义。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正数、负数的意义",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:575",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知以下三个有理数$a$、$b$、$c$，其中$a=-( -3\\frac{1}{2})$，$b$是$-4$的相反数，$c$是在$-7\\frac{1}{13}$和$-6\\frac{2}{3}$之间的整数。请回答以下问题： （1）这三个数分别是多少？（2）用“$>$”号将这三个数排列起来。 （3）这三个数中，哪个数在数轴上离原点的距离最近？",
+   "options": [],
+   "answer": {
+    "value": "a=3\\frac{1}{2}；b=4；c=-7；b>a>c；a",
+    "values": [
+     "a=3\\frac{1}{2}",
+     "b=4",
+     "c=-7",
+     "b>a>c",
+     "a"
+    ],
+    "expected": "a=3\\frac{1}{2}；b=4；c=-7；b>a>c；a",
+    "reference": "a=3\\frac{1}{2}；b=4；c=-7；b>a>c；a"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）根据相反数的定义，$a$是$-3\\frac{1}{2}$的相反数，所以$a=3\\frac{1}{2}$；$b$是$-4$的相反数，因此$b=4$；在$-7\\frac{1}{13}$和$-6\\frac{2}{3}$之间的整数只有$-7$，所以$c=-7$。| （2）比较这三个数的大小，显然$4 > 3\\frac{1}{2} > -7$，因此$b > a > c$。| （3）通过数轴上的位置可以看出，数的绝对值越小，离原点越近。$|a|=3\\frac{1}{2}$，$|b|=4$，$|c|=7$，因此$a$离原点最近。| 本题考查有理数的大小比较以及数轴上表示点与原点距离的判断，要求掌握有理数及其相反数的相关知识。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "用数轴上的点表示有理数",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:620",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设a为最小的正整数，b为绝对值最小的负整数，c为绝对值最小的数，则$\\frac {b}{a}-c=$（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-1$"
+    },
+    {
+     "key": "B",
+     "text": "0"
+    },
+    {
+     "key": "C",
+     "text": "$-2$"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查的是有理数的应用，包括有理数的大小比较和绝对值的意义。由于a是最小的正整数，所以$a=1$；b是绝对值最小的负整数，因此$b=-1$；c是绝对值最小的数，即$c=0$（因为绝对值最小的数为0）。将这些值代入公式$\\frac {b}{a}-c$中，得到$\\frac {-1}{1}-0=-1$。因此，选项A是正确的。掌握有理数的大小比较和绝对值的意义对于解答此题至关重要。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "绝对值的意义",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:686",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下说法中，正确的是（）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "正数和负数都称为有理数"
+    },
+    {
+     "key": "B",
+     "text": "没有绝对值最大的数，但有绝对值最小的数"
+    },
+    {
+     "key": "C",
+     "text": "绝对值相等的两个数之和为零"
+    },
+    {
+     "key": "D",
+     "text": "数字既没有最大值，也没有最小值"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查对有理数性质的理解。A选项中，正数和负数是有理数的一部分，但不完整，因为有理数还包括零和分数。B选项提到没有绝对值最大的数是正确的，但绝对值最小的数是0，因此说没有绝对值最小的数是错误的。C选项中，绝对值相等的两个数是相反数时和为零，若不是相反数，则和不为零。D选项正确，数字没有最大值和最小值，是有理数的一个特性。因此，正确答案为D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "绝对值的意义",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:737",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下关于0的描述，正确的有多少个（   ） ①0不是正数也不是负数；②0是自然数中最小的；③0是最小的正数；④0是非负数中最小的；⑤0不是奇数也不是偶数．",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考查对0的性质的理解。①0是正数和负数的分界线，所以它既不是正数也不是负数，这个说法是对的；②自然数包含所有非负整数，意味着0是最小的自然数，这个说法是对的；③因为0不大于任何正数，它不能被认为是最小的正数，这个说法是错的；④非负数包括所有正数和0，因此0是最小的非负数，这个说法是对的；⑤根据奇数和偶数的定义，0可以被2整除，所以它是偶数，这个说法是错的。综上所述，正确的说法有①②④，共3个，所以答案选D。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:831",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "小于0.5的非负整数是__。",
+   "options": [],
+   "answer": {
+    "value": "0",
+    "expected": "0",
+    "values": [
+     "0"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，我们需要确定小于0.5的数中包含哪些非负整数。非负整数是指0和所有正整数。根据比较大小的原则，0.5以下的非负整数中不包含任何正整数，因此唯一满足条件的数是0。综上所述，小于0.5的非负整数是0。这道题目帮助我们回顾了整数的分类以及数的大小比较的知识点。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:833",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如果|a|=5，那么a的可能值是__。绝对值小于4的所有非负整数是__。",
+   "options": [],
+   "answer": {
+    "value": "±5；0、1、2、3",
+    "values": [
+     "±5",
+     "0、1、2、3"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】根据绝对值的定义，我们可以确定a的值。绝对值指的是一个数到零的距离，不考虑方向。因此，|a|=5表示a可能是5或-5。接下来，我们要找出绝对值小于4的非负整数。绝对值小于4的整数有：-3、-2、-1、0、1、2、3，其中非负的整数是：0、1、2、3。因此，正确答案是a=±5；绝对值小于4的非负整数是0、1、2、3。【详解】根据绝对值的定义：|a|=5意味着a可以是5或-5，绝对值小于4的整数包括-3到3，其中非负的整数有0、1、2、3。【考点】本题考查了绝对值的定义和有理数概念的理解。解决这类题目的关键在于熟悉绝对值的性质及其应用。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "化简绝对值",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:954",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "“垃圾分类”在全国范围内已经深入人心。某回收公司有四包可回收垃圾，每包的标准重量是50千克，超过部分记作正数，少于部分记作负数。下列数据记录了每包垃圾的实际重量，哪一包的重量最接近标准重量（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "+2"
+    },
+    {
+     "key": "B",
+     "text": "-0.5"
+    },
+    {
+     "key": "C",
+     "text": "0"
+    },
+    {
+     "key": "D",
+     "text": "-1"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察了正数和负数的概念及其绝对值的应用，以及有理数的大小比较法则。根据题意：超过标准重量记为正数，不足记为负数，实际重量最接近标准重量的数即为绝对值最小的数。分析各选项：A选项与标准重量相差2千克，绝对值是2；B选项不足标准重量0.5千克，绝对值是0.5；C选项等于标准重量，绝对值是0；D选项与标准重量相差1千克，绝对值是1。因此，C选项的绝对值最小，即0，表示实际重量与标准重量完全一致，所以最接近标准重量。故正确答案选C。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正负数在实际生活中的应用",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:958",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在以下有理数中，哪个是最小的数？（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "0"
+    },
+    {
+     "key": "C",
+     "text": "-2"
+    },
+    {
+     "key": "D",
+     "text": "-1"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考察的是有理数之间的大小比较。首先，根据有理数的大小关系，正数大于零，零大于负数。题目中给出的数分别是1、0、-2和-1。首先，1是正数，最大；0是中性数，大于所有负数；在负数中，-1大于-2。因此，-2是最小的数。由此得出答案选C。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "有理数的分类",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1028",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下哪种说法是正确的（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "任何有理数的绝对值都不是负数"
+    },
+    {
+     "key": "B",
+     "text": "0是所有数中最小的"
+    },
+    {
+     "key": "C",
+     "text": "绝对值相等的两个数要么是相反数，要么是相同的数"
+    },
+    {
+     "key": "D",
+     "text": "最大的负有理数是-0.1"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】两个数的绝对值相等，那么它们要么是相反数，要么是同一个数。因此，分析每个选项的正确性。【详解】A选项错误，因为0的绝对值是0，不是正数。B选项错误，因为0不是最小的数，负数比0小。C选项正确，因为绝对值相等的两个数要么是相反数，要么是同一个数。D选项错误，因为没有最大的负有理数，负有理数可以无限接近0但总是小于0。【点评】关键在于理解有理数的基本性质以及绝对值的定义。需要注意，0既不是正数也不是负数，而是一个特殊的整数。正确理解正数和负数的区别，以及最大或最小数的概念，尤其是在无限集合（如负有理数集合）中，不存在最大或最小数。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "相反数的定义及求一个数的相反数",
+     "绝对值的意义",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1042",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在有理数集合中，下列选择中正确的是（   ）答案",
+   "options": [
+    {
+     "key": "A",
+     "text": "较大的数"
+    },
+    {
+     "key": "B",
+     "text": "不可以确定"
+    },
+    {
+     "key": "C",
+     "text": "最小的绝对值的数"
+    },
+    {
+     "key": "D",
+     "text": "较小的数"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察了有理数及其绝对值的相关概念。选项A中，有理数集合是无界的，因此不存在较大的数。选项B是错误的，因为可以确定有绝对值最小的数存在。选项C中，绝对值最小的数是0，这个数在有理数集合中存在。选项D错误，和选项A类似，有理数集合也是无界的，没有较小的数。因此，正确答案是选项C。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1064",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某工厂生产一种螺母，要求是在螺母内径允许有0.02毫米的误差。从6个随机挑选的螺母中，测量结果如下：\n1. +0.029\n2. -0.018\n3. +0.020\n4. +0.015\n5. -0.022\n6. -0.018\n请回答:\n（1）这6个螺母中有多少个符合要求？分别是哪几个？\n（2）将这些数按照从小到大的顺序用“<”连接起来。",
+   "options": [],
+   "answer": {
+    "value": "3；2, 4, 6；-0.022 < -0.018 < -0.018 < +0.015 < +0.020 < +0.029",
+    "values": [
+     "3",
+     "2, 4, 6",
+     "-0.022 < -0.018 < -0.018 < +0.015 < +0.020 < +0.029"
+    ],
+    "expected": "3；2, 4, 6；-0.022 < -0.018 < -0.018 < +0.015 < +0.020 < +0.029",
+    "reference": "3；2, 4, 6；-0.022 < -0.018 < -0.018 < +0.015 < +0.020 < +0.029"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）首先确保误差在0.02毫米以内。第1个螺母误差为+0.029，超过0.02，不符合；第2个为-0.018，绝对值小于0.02，符合；第3个为+0.020，等于0.02，不符合；第4个为+0.015，小于0.02，符合；第5个为-0.022，绝对值大于0.02，不符合；第6个为-0.018，绝对值小于0.02，符合。因此，第2、4、6个螺母符合要求。\n（2）将这些数按大小顺序排列：首先排列负数：-0.022、-0.018、-0.018（从小到大），再排列正数：+0.015、+0.020、+0.029（从小到大）。连接后得到：-0.022 < -0.018 < -0.018 < +0.015 < +0.020 < +0.029。这一步主要利用了有理数大小比较的法则。\n本题考点是有理数的大小比较，以及理解正数和负数的实际意义。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正负数在实际生活中的应用",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1158",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "绝对值介于1和4之间（不包括4)的负整数之和是多少__。",
+   "options": [],
+   "answer": {
+    "value": "-6",
+    "expected": "-6",
+    "values": [
+     "-6"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据绝对值的定义，满足条件的整数的绝对值范围为(1, 4)且整数范围是 -3、-2、-1、1、2、3。由于题目只要求考虑负整数，因此负整数是-3、-2、-1。将这些负整数相加得 -3 + (-2) + (-1) = -6。由此所有符合条件的负整数之和是-6。考点：绝对值的性质。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "绝对值的意义",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1445",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下有理数-2，0，3，$-\\frac {3}{2}$中，那个数值最小?（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "$-\\frac {3}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "-2"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考查有理数的大小比较。我们首先需要明确，正有理数都大于0，而0大于负有理数。给定的四个数中，3是正有理数，0是中性数，而-2和 $-\\frac {3}{2}$ 都是负有理数。对于负有理数来说，绝对值大的数反而小。因此有 $-2<-\\frac {3}{2}<0<3$。由此可知最小的数是-2。因此，正确答案选择D。通过这道题，我们需要理解在有理数中，任意两个数都可以比较大小，并且要掌握正有理数与负有理数之间的大小关系，以及负有理数之间是如何比较大小的。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1533",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "利用数轴和绝对值知识回答以下问题：(1)数轴上表示4和1的两点之间的距离是 __ ；表示-3和2两点之间的距离是 __ ；通常情况下，数轴上表示的数m和n的两点之间的距离为|m-n|。(2)若|a-2|=5， |b+1|=4，且数a､b在数轴上表示的数分别是点A､点B，则A､B两点间的最大距离是 __ ，最小距离是 __ 。(3)若数轴上表示数x的点位于-5与6之间，则|x+5|+|x-6|= __ 。(4)当x= __ 时，|x-2|+|x+6|+|x-3|的值最小，最小值是 __ 。",
+   "options": [],
+   "answer": {
+    "value": "3；5；13；3；11；2；11",
+    "values": [
+     "3",
+     "5",
+     "13",
+     "3",
+     "11",
+     "2",
+     "11"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】(1)应用两点间距离公式，用右边点的数减去左边点的数，直接计算距离。(2)用a、b分别表示点A、B在数轴上的数值，根据|a-2|=5和|b+1|=4设置不等式分类讨论，解出a、b的可能值，然后计算|a-b|的最大值和最小值。(3)给定x的范围，直接代入绝对值公式。(4)通过分类讨论来确定在不同的x的取值区间内，|x-2|+|x+6|+|x-3|的表达式形式，从而找出最小值和对应的x。【详解】(1)'4-1=3，2-(-3)=2+3=5'。 (2)第一种情况为'a  2'，得到'a-2=5'。解得'a=-3或a=7'。类似地，对b的情况分'若b  -1'，得到'b+1=4'。解得'b=-5或b=3'。计算得到'|a-b|的最大值为7-(-5)=12'，最小值为'(-3)-(-5)=-3+5=2'。(3)由于'x位于-5与6之间，确定'|x+5|=x+5'，'|x-6|=6-x'。代入计算得'|x+5|+|x-6|=x+5-(x-6)=x+5-x+6=11'。(4)当'x < -6'时，公式变为'2-x-x-6+3-x=-3x'；当'-6≤x < 2'时，公式简化为'2-x+x+6+3-x=11-x'；当'2≤x < 3'时，公式简化为'x-2+x+6+3-x=x+7'；当'x ≥ 3'时，公式简化为'x-2+x+6+x-3=3x+1'。综上，当'x=2'时，三个绝对值表达式的总和取得最小值，即'11'。【点睛】本题考察数轴与绝对值知识，重点在于绝对值的理解和比较大小的方法。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "用数轴上的点表示有理数",
+     "数轴上两点之间的距离",
+     "绝对值的其他应用",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1582",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：在下列数字中$\\text{-}\\frac{1}{3}$，-2.525252…，$\\sqrt{2}$，3.1415，$\\frac{5}{7}$，1，$3^3$，$(-1)^{2m}$，-2.525252525…中，（1）写出所有有理数；（2）写出所有无理数；（3）按从小到大的顺序排列这些数字，并用“<”连接。",
+   "options": [],
+   "answer": {
+    "value": "-\\frac{1}{3}；-2.525252…；3.1415；1；$\\frac{5}{7}$；$3^3$；$(-1)^{2m}$；$\\sqrt{2}$；-2.525252525…",
+    "values": [
+     "-\\frac{1}{3}",
+     "-2.525252…",
+     "3.1415",
+     "1",
+     "$\\frac{5}{7}$",
+     "$3^3$",
+     "$(-1)^{2m}$",
+     "$\\sqrt{2}$",
+     "-2.525252525…"
+    ],
+    "expected": "-\\frac{1}{3}；-2.525252…；3.1415；1；$\\frac{5}{7}$；$3^3$；$(-1)^{2m}$；$\\sqrt{2}$；-2.525252525…",
+    "reference": "-\\frac{1}{3}；-2.525252…；3.1415；1；$\\frac{5}{7}$；$3^3$；$(-1)^{2m}$；$\\sqrt{2}$；-2.525252525…"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据有理数的定义，有理数包括整数、分数及循环小数。-2.525252…为循环小数，所以是有理数。$3^3$是整数27，也是有理数。$(-1)^{2m}$是整数1，因为偶数次幂必为正数。其他给出的分数和有限小数都是有理数。\\n（2）无理数指无法表示为简单分数的数，即无限不循环小数，比如$\\sqrt{2}$。\\n（3）进行排序时，负数比0小，有理数的大小可以精确比较，无理数通过近似值来比较。如：-2.525252… < -$\\frac{1}{3}$ < 0 < $\\frac{5}{7}$ < $(-1)^{2m}$ (1) < 3.1415 < $\\sqrt{2}$ < $3^3$"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "实数的大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1837",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如果整数 $x$ 满足 $-90 < x < 100$，请问满足条件的整数有多少个？",
+   "options": [],
+   "answer": {
+    "value": "189个",
+    "values": [
+     "189个"
+    ],
+    "expected": "189个",
+    "reference": "189个"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先要理解题目要求找到在给定范围内的整数数量。根据题意，$x$ 的取值范围为 $(-90, 100)$，这是一个开区间，不包括边界值 -90 和 100。计算方法是用公式 $100 - (-90) - 1$ 来求出区间内整数的数量，其中 -1 是为了排除边界值。计算得：$100 - (-90) - 1 = 190 - 1 = 189$。因此，在这个区间内共有 189 个整数。这道题目主要考查了对开区间和整数个数计算的理解。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2149",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "找出符合以下条件的数：\n（1）大于-4且小于3的所有整数；\n（2）绝对值介于2到5之间的所有负整数；\n（3）在数轴上，与-2距离为1的数；",
+   "options": [],
+   "answer": {
+    "value": "-3, -2, -1, 0, 1, 2；-3, -4；-1, -3",
+    "values": [
+     "-3, -2, -1, 0, 1, 2",
+     "-3, -4",
+     "-1, -3"
+    ],
+    "expected": "-3, -2, -1, 0, 1, 2；-3, -4；-1, -3",
+    "reference": "-3, -2, -1, 0, 1, 2；-3, -4；-1, -3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "针对每一小题，按以下思路进行解析：\n（1）要找出大于-4且小于3的所有整数，可以逐个检查在该范围内的整数，符合这些条件的所有整数为：-3, -2, -1, 0, 1, 2。\n（2）寻找符合绝对值介于2到5之间的所有负整数，了解绝对值的定义是数在数轴上的距离，介于2到5之间的绝对值取值间(-5, -2)，因此，符合这些条件的负整数为：-3, -4。\n（3）确定在数轴上与-2的点距离为1的数，可设该数为x，满足|x - (-2)| = 1，即|x + 2| = 1。解此绝对值方程，得到x = -1或x = -3。因此，在数轴上，与-2的点距离为1的数是-1和-3。进一步考查了学生对有理数比较、数轴及绝对值应用的理解，准确掌握有理数的特性是解题关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第一章 有理数 1.2.5",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值的其他应用",
+     "有理数大小比较"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

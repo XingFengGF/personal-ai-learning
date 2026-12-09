@@ -1,0 +1,454 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:chemistry:test:11",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "自2019年4月起，为防控非洲猪瘟，海南省防疫部门使用化学物质二氯异氰脲酸钠（化学式：C3Cl2N3O3Na）进行杀菌消毒。请计算以下内容（直接写出答案）：\n（1）二氯异氰脲酸钠中氯元素与氧元素的质量比是多少？\n（2）现需要配制5000克溶质质量分数为0.1%的二氯异氰脲酸钠溶液，需要多少克二氯异氰脲酸钠？",
+   "options": [],
+   "answer": {
+    "value": "71:48；5g",
+    "values": [
+     "71:48",
+     "5g"
+    ],
+    "expected": "71:48；5g",
+    "reference": "71:48；5g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据化合物中各元素的质量比公式=各原子的相对原子质量×原子个数之比，可计算出C3Cl2N3O3Na中氯和氧的质量比。氯元素(Cl)的相对原子质量为35.5，氯原子个数为2，氧元素(O)的相对原子质量为16，氧原子个数为3。据此可得，氯和氧的质量比=（35.5×2）：（16×3）=71：48。\n（2）溶液的总质量为5000克，溶质（二氯异氰脲酸钠）的质量分数为0.1%。根据质量分数的公式，计算所需的二氯异氰脲酸钠的质量为：5000克×0.1%=5克。掌握化学式的计算和溶液中溶质质量分数的计算是解答此类题目的关键。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第9单元 溶液",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "根据化学式计算组成化合物各元素的质量比",
+     "溶质质量分数概念"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:289",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下选项中，哪些描述是正确的?",
+   "options": [
+    {
+     "key": "A",
+     "text": "盐酸和稀硫酸均能使石蕊试液变红，这是因为酸性溶液中含有氢离子"
+    },
+    {
+     "key": "B",
+     "text": "混合2mL氢氧化钠溶液和1mL硫酸溶液后，它们一定能完全反应"
+    },
+    {
+     "key": "C",
+     "text": "使用洗涤剂的水可以去除餐具上的油脂，是因为洗涤剂能溶解油脂形成溶液"
+    },
+    {
+     "key": "D",
+     "text": "将某种固体物质的不饱和溶液转化为饱和溶液时，溶质的质量分数可能保持不变"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题测试学生对酸碱反应、溶液性质和溶解度等概念的理解。A选项中，盐酸和稀硫酸都含有氢离子，因此显示酸性，可以使石蕊试液变红，选项正确。B选项未提供溶液的浓度和反应物的量，无法确定是否完全反应，因此错误。C选项中洗涤剂通过乳化作用而非溶解作用去除油脂，所以不正确。D选项中，某些溶质在一定条件下由不饱和溶液变为饱和溶液时，溶质的质量分数可能保持不变，如氢氧化钙溶液在某一温度下，选项正确。因此，正确答案是AD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第9单元 溶液",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "乳化的概念及常见的乳化剂及其应用",
+     "溶质质量分数的涵义",
+     "酸的通性的微观实质",
+     "中和反应相关实验与计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:294",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下表显示了不同温度下KNO3的溶解度，请选择正确的说法\n温 度/℃\n25\n35\n45\n溶解度/g\n35.5\n50.0\n68.0",
+   "options": [
+    {
+     "key": "A",
+     "text": "45℃时，100g水中最多能溶解68.0g KNO3"
+    },
+    {
+     "key": "B",
+     "text": "25℃时，100g水中饱和溶液的溶质质量为35.5g"
+    },
+    {
+     "key": "C",
+     "text": "35℃时，KNO3的溶质质量分数为50.0%"
+    },
+    {
+     "key": "D",
+     "text": "35℃时，加入50g KNO3到100g水中完全溶解，所得溶液质量小于150g"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题主要考察了KNO3的溶解度与温度的关系。选项A是正确的，因为在45℃时，100g水可以溶解68.0g的KNO3。选项B是错误的，正确的理解应为在25℃时，100g水中可以溶解35.5g的KNO3，饱和溶液的总质量为135.5g，因此溶质的质量为35.5g。选项C是错误的，35℃时的溶质质量分数应计算为$\\frac{50.0g}{50.0g + 100g} \\times 100\\%$，结果小于50.0%。选项D是正确的，因为在35℃时，50g KNO3中只能有50.0g溶解在100g水中，因此溶液的总质量为150g，但实际中会因部分KNO3未溶解而少于150g。综上所述，正确答案为AD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第9单元 溶液",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "m溶质+m溶剂=m溶液的应用",
+     "固体溶解度概念",
+     "溶解度的相关计算",
+     "溶质质量分数概念"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:295",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "医用酒精中乙醇的体积分数为75%，它通常用于皮肤和物体表面的消毒灭菌，可有效杀灭新型冠状病毒。关于乙醇溶液的以下说法正确的是(    )",
+   "options": [
+    {
+     "key": "A",
+     "text": "乙醇溶液的溶剂是水"
+    },
+    {
+     "key": "B",
+     "text": "乙醇溶液是均匀的、稳定的"
+    },
+    {
+     "key": "C",
+     "text": "95%的酒精有更好的消毒效果"
+    },
+    {
+     "key": "D",
+     "text": "医用酒精中乙醇的质量分数超过75%"
+    }
+   ],
+   "answer": {
+    "value": "AB",
+    "values": [
+     "A",
+     "B"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考查对乙醇溶液性质的理解。A选项正确，乙醇溶液的溶剂是水，因为医用酒精是乙醇和水的混合物。B选项也正确，乙醇溶液是均匀的、稳定的溶液。C选项不正确，尽管95%的酒精浓度更高，但75%的酒精因水的存在可以更好地渗透微生物细胞，使其脱水而死亡，因此75%的乙醇溶液消毒效果最佳。D选项不正确，乙醇的密度小于水，因此其质量分数小于体积分数。综上所述，正确答案是A和B。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第9单元 溶液",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "溶液、溶质和溶剂概念",
+     "溶液的基本特征",
+     "溶质质量分数的涵义",
+     "乙醇"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:304",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下说法正确的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "医用碘酒的主要成分是乙醇"
+    },
+    {
+     "key": "B",
+     "text": "洗涤剂能清除油污，因为它具有乳化作用"
+    },
+    {
+     "key": "C",
+     "text": "将不饱和溶液转变为饱和溶液，其溶质的质量分数不可能减少"
+    },
+    {
+     "key": "D",
+     "text": "配制100g10%氯化钠溶液的主要步骤是：计算、溶解、装瓶、贴标签"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查化学中溶液的概念及相关操作步骤。A选项，医用碘酒的主要成分是碘，而不是乙醇，所以A选项错误。B选项，洗涤剂能清除油污，因为它通过乳化作用使油污分散在水中被清洗掉，故B选项正确。C选项，不饱和溶液转变为饱和溶液，通常通过增加溶质或减少溶剂实现，这样溶质的质量分数会增加。即使通过改变温度实现饱和，溶质质量分数也不会减少，因此C选项正确。D选项，正确的步骤包括计算氯化钠的质量、准确称量、溶解于水、转移到量瓶并定容到标线、充分摇匀后装瓶并贴标签。D选项缺少关键步骤，如称量溶质、定容和摇匀，因此是错误的。综上，正确答案是BC。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第9单元 溶液",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "溶液、溶质和溶剂概念",
+     "乳化的概念及常见的乳化剂及其应用",
+     "溶质质量分数的涵义",
+     "用固体配制一定质量分数溶液的步骤、操作及误差分析"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:329",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "现有溶质质量分数为10%的NaCl溶液100g，要将其质量分数提升到20%，可采用的方法是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "蒸发掉50g水"
+    },
+    {
+     "key": "B",
+     "text": "蒸发掉45g水"
+    },
+    {
+     "key": "C",
+     "text": "加入10gNaCl"
+    },
+    {
+     "key": "D",
+     "text": "加入12gNaCl"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查了溶液的质量分数变化问题。根据题意，原来溶质NaCl的质量为100g×10%=10g。选项A中，蒸发掉50g水后，剩余50g水，NaCl的质量不变，所以质量分数变为10g/(50g+10g)×100%=20%，符合条件。选项B中，蒸发掉45g水后，剩余55g水，NaCl的质量不变，质量分数是10g/(55g+10g)×100%<20%，不符合条件。选项C中，加入10g NaCl后，NaCl总质量为20g，在原有100g溶液中，质量分数为20g/110g×100%<20%，不符合条件。选项D中，加入12g NaCl后，总质量为22g，质量分数变为22g/(100g+12g)×100%=20%，符合条件。因此，正确答案是选项AD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第9单元 溶液",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "溶质质量分数概念",
+     "有关溶液浓缩、稀释的计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:753",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "已知在20℃时，KCl的溶解度为34g，KNO3的溶解度为31.6g。现配制以下四种溶液，每种溶液在20℃下的配制情况如下：\n溶液编号\n①\n②\n③\n④\n固体种类\nKCl\nKCl\nKNO3\nKNO3\n加入固体的质量/g\n20\n33\n20\n33\n水的质量/g\n100\n100\n100\n100\n(1)在上述溶液中，属于饱和溶液的有__(请填写对应编号)。\n(2)在这些溶液中，溶质的质量分数相等的是__。",
+   "options": [],
+   "answer": {
+    "value": "④；①和③",
+    "values": [
+     "④",
+     "①和③"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)根据已知的溶解度数据，20℃时，100g水中最多能溶解34g KCl和31.6g KNO3。对于溶液①和②，由于KCl的加入量分别为20g和33g，均未超过其溶解度，因此都不是饱和溶液。而溶液③中的KNO3，加入量为20g，也未超过其溶解度，因此也不是饱和溶液。只有溶液④中的KNO3加入了33g，正好达到其溶解度，因此是饱和溶液。\n(2)要比较溶液中溶质的质量分数，分别计算出溶液①、②、③和④的溶质质量分数。溶液①的质量分数为$\\frac{20g}{100g+20g}\\times 100\\%$，溶液②的质量分数为$\\frac{33g}{100g+33g}\\times 100\\%$，溶液③的质量分数为$\\frac{20g}{100g+20g}\\times 100\\%$，溶液④的质量分数为$\\frac{31.6g}{100g+31.6g}\\times 100\\%$。比较这些值可以发现，溶液①和溶液③的溶质质量分数相同，所以它们的溶质质量分数相等。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第9单元 溶液",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "饱和溶液和不饱和溶液概念及判断方法",
+     "固体溶解度概念",
+     "溶解度的相关计算",
+     "溶质质量分数的涵义"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2056",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "请选出以下叙述中正确的",
+   "options": [
+    {
+     "key": "A",
+     "text": "2.4g的镁和某金属X的混合物与足量稀盐酸反应，生成0.22g氢气，此时金属X有可能是Zn"
+    },
+    {
+     "key": "B",
+     "text": "在t°C时，饱和氢氧化钙溶液中加入少量生石灰并恢复至同一温度后，溶液的溶质质量分数保持不变"
+    },
+    {
+     "key": "C",
+     "text": "农业科研人员使用一定量的NH4NO3和KH2PO4固体混合物制作无土栽培营养液，已知混合物中氮元素质量占比为28%，则KH2PO4占该混合物质量的20%"
+    },
+    {
+     "key": "D",
+     "text": "某样品含有氢氧化钾、碳酸钾及水，在室温下加入浓度为14.6%的稀盐酸100g，反应后得到中性溶液，蒸干后固体质量为7.45g"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目旨在检查学生对化学反应定量关系及物质溶解度概念的掌握。A项涉及氢气生成量的计算，已知镁的摩尔质量为24g/mol，结合氢气摩尔质量（2g/mol），若2.4g镁产生0.22g氢气，则金属X的摩尔质量需比镁小，但通过计算锌未达到要求，故A项错误。B项考察溶解度与温度的关系，氢氧化钙在t°C时的溶解度特性导致溶质质量分数不变，因此B正确。C项考察的是混合物中氮元素与个别物质氮含量之间的关系，若氮元素质量占比为28%，则KH2PO4的质量占比20%正确。D项涉及盐酸和样品中物质的中和反应，通过对质量关系的核实，得出加入14.6%稀盐酸100g后固体质量不匹配，因此D错误。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级下册 第9单元 溶液",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "质量守恒定律内容及适用范围",
+     "根据化学式计算化合物中某元素的质量分数",
+     "有关金属性质的计算",
+     "溶质质量分数概念"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

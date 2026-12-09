@@ -1,0 +1,110 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:1bc3f60399c24acab04618331e135c61",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程$${{x}^{2}}-xy-5x+5y-1=0$$的整数解有几组？？",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$3$$"
+    },
+    {
+     "key": "E",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$${{x}^{2}}-xy-5x+5y-1=0$$可得$$x\\left( x-y \\right)-5\\left( x-y \\right)-1=0$$，  即有$$\\left( x-y \\right)\\left( x-5 \\right)=1$$．  因为$$x$$，$$y$$都是整数，  所以$$\\begin{cases}x-y=1    x-5=1   \\end{cases}$$或$$\\begin{cases}x-y=-1    x-5=-1   \\end{cases}$$．  即$$\\begin{cases}x=6    y=5   \\end{cases}$$或$$\\begin{cases}x=4    y=5   \\end{cases}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二元二次方程组",
+    "knowledge_points": [
+     "二元二次方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:7cc87d2132b24abb8167950d217e67ff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程$$\\left\\textbar{} xy \\right\\textbar-2\\left\\textbar{} x \\right\\textbar+\\left\\textbar{} y \\right\\textbar=4$$的整数解有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$组"
+    },
+    {
+     "key": "B",
+     "text": "$$4$$组"
+    },
+    {
+     "key": "C",
+     "text": "$$6$$组"
+    },
+    {
+     "key": "D",
+     "text": "$$8$$组"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原方程变形为$$\\left( \\left\\textbar{} x \\right\\textbar+1 \\right)\\left( \\left\\textbar{} y \\right\\textbar-2 \\right)=2$$，  因为$$\\left\\textbar{} x \\right\\textbar+1\\geqslant 1$$，  所以$$\\begin{cases}\\left\\textbar{} x \\right\\textbar+1=1    \\left\\textbar{} y \\right\\textbar-2=2   \\end{cases}$$①，或$$\\begin{cases}\\left\\textbar{} x \\right\\textbar+1=2    \\left\\textbar{} y \\right\\textbar-2=1   \\end{cases}$$②，  解①得$$\\begin{cases}x=0    y=4   \\end{cases}$$，或$$\\begin{cases}x=0    y=-4   \\end{cases}$$，  解②得$$\\begin{cases}x=1    y=3   \\end{cases}$$，或$$\\begin{cases}x=1    y=-3   \\end{cases}$$，或$$\\begin{cases}x=-1    y=-3   \\end{cases}$$，或$$\\begin{cases}x=-1    y=3   \\end{cases}$$．  综上所述，原方程组的整数解有$$6$$组．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二元二次方程组",
+    "knowledge_points": [
+     "二元二次方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -25,6 +25,7 @@ from app.kernel.contracts.retrieval import (
 )
 from app.kernel.errors import Forbidden, ValidationFailed
 from app.kernel.http.security import require_user, space_guard
+from app.modules.ingestion.arq_queue import enqueue_parse_task
 from app.modules.ingestion.factory import build_pipeline, build_retrieval
 from app.modules.ingestion.confirmations import is_parse_failure_row
 from app.modules.ingestion.pipeline import DocumentPipeline, DocumentRecord, TaskSnapshot
@@ -330,7 +331,13 @@ async def submit_parse(
         parse_generation=payload.parse_generation,
         profile=payload.profile,
     )
-    background.add_task(_advance, pipeline, snapshot.id)
+    # ARQ is opt-in (APP_ARQ_ENABLED): a disabled/unreachable channel returns
+    # False and the historical in-process background advance still runs.
+    enqueued = await enqueue_parse_task(
+        snapshot.id, settings=getattr(request.app.state, "settings", None)
+    )
+    if not enqueued:
+        background.add_task(_advance, pipeline, snapshot.id)
     return ParseSubmitOut(
         task_id=snapshot.id,
         channel=snapshot.channel,
@@ -390,7 +397,11 @@ async def retry_parse_task(
 ) -> ParseTaskOut:
     pipeline = _pipeline(request)
     snapshot = await pipeline.retry(ctx, task_id)
-    background.add_task(_advance, pipeline, snapshot.id)
+    enqueued = await enqueue_parse_task(
+        snapshot.id, settings=getattr(request.app.state, "settings", None)
+    )
+    if not enqueued:
+        background.add_task(_advance, pipeline, snapshot.id)
     return _task_out(snapshot)
 
 

@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1e6004b665b84702a37542f396172f29",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "将一个两位数的十位和个位数字交换，得到的新两位数比原数大 $63$ ，这样的两位数有（      ）个．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设原两位数的十位数字为 $a$ ，个位数字为 $b$ ，且 $a$ 、 $b$ 均为整数， $1\\leqslant a\\leqslant 9$ ， $1\\leqslant b\\leqslant 9$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$10b+a-(10a+b)=63$"
+    },
+    {
+     "step": 3,
+     "text": "$9(b-a)=63$"
+    },
+    {
+     "step": 4,
+     "text": "$b-a=7$ ，"
+    },
+    {
+     "step": 5,
+     "text": "当 $b=9$ 时， $a=2$ ，此时原两位数为 $29$ ，"
+    },
+    {
+     "step": 6,
+     "text": "当 $b=8$ 时， $a=1$ ，此时原两位数为 $18$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数字问题",
+    "knowledge_points": [
+     "数字问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

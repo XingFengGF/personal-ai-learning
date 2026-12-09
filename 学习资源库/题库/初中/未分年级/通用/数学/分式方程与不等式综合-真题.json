@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:5eed8813ab244a7d8208aa35e598193a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若数$$a$$使关于$$x$$的不等式组$$\\begin{cases}\\dfrac{x-1}{2}\\textless{}\\dfrac{1+x}{3}    5x-2\\geqslant x+a \\end{cases}$$有且只有四个整数解，且使关于$$y$$的方程$$\\frac{y+a}{y-1}+\\frac{2a}{1-y}=2$$的解为非负数，则符合条件的所有整数$$a$$的和为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-3$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\begin{cases}\\dfrac{x-1}{2}\\textless{}\\dfrac{1+x}{3}    5x-2\\geqslant x+a \\end{cases}$$，  不等式组整理得：$$\\begin{cases}x\\textless{}5    x\\geqslant \\dfrac{a+2}{4} \\end{cases}$$，  由不等式组有且只有四个整数解，得到$$0\\textless{}\\frac{a+2}{4}\\leqslant 1$$，  解得：$$-2\\textless{}a\\leqslant 2$$，即整数$$a=-1$$，$$0$$，$$1$$，$$2$$，  $$\\frac{y+a}{y-1}+\\frac{2a}{1-y}=2$$，  分式方程去分母得：$$y+a-2a=2(y-1)$$，  解得：$$y=2-a$$，  由分式方程的解为非负数以及分式有意义的条件，得到$$a$$为$$-1$$，$$0$$，$$2$$，之和为$$1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式方程与不等式综合",
+    "knowledge_points": [
+     "分式方程与不等式综合"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

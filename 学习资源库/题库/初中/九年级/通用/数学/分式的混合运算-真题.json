@@ -1,0 +1,342 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2c75135dd71f42f0906253412c0e9c0f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "观察以下等式：第1个等式： $\\frac {2}{1}-\\frac {1}{1}=\\frac {1}{2\\times 1-1}$ ，第2个等式： $\\frac {2}{3}-\\frac {1}{2}=\\frac {1}{2\\times 4-2}$ ，第3个等式： $\\frac {2}{5}-\\frac {1}{3}=\\frac {1}{2\\times 9-3}$第4个等式： $\\frac {2}{7}-\\frac {1}{4}=\\frac {1}{2\\times 16-4}$ ，…按照以上规律，解决下列问题：（1）写出第6个等式：．（2）写出你猜想的第 $n$ 个等式：（用含 $n$ 的等式表示），并证明．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {2}{11}-\\frac {1}{6}=\\frac {1}{2\\times 6{^{2}}-6}$ ；（2） $\\frac {2}{1{\\rm{+}}2\\left ({n-1}\\right )}-\\frac {1}{n}=\\frac {1}{2n{^{2}}-n}$ ．",
+    "values": [
+     "（1） $\\frac {2}{11}-\\frac {1}{6}=\\frac {1}{2\\times 6{^{2}}-6}$ ；（2） $\\frac {2}{1{\\rm{+}}2\\left ({n-1}\\right )}-\\frac {1}{n}=\\frac {1}{2n{^{2}}-n}$ ．"
+    ],
+    "expected": "（1） $\\frac {2}{11}-\\frac {1}{6}=\\frac {1}{2\\times 6{^{2}}-6}$ ；（2） $\\frac {2}{1{\\rm{+}}2\\left ({n-1}\\right )}-\\frac {1}{n}=\\frac {1}{2n{^{2}}-n}$ ．",
+    "reference": "（1） $\\frac {2}{11}-\\frac {1}{6}=\\frac {1}{2\\times 6{^{2}}-6}$ ；（2） $\\frac {2}{1{\\rm{+}}2\\left ({n-1}\\right )}-\\frac {1}{n}=\\frac {1}{2n{^{2}}-n}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）写出第6个等式： $\\frac {2}{11}-\\frac {1}{6}=\\frac {1}{2\\times 6{^{2}}-6}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "（2）猜想的第n个等式： $\\frac {2}{1{\\rm{+}}2(n-1)}-\\frac {1}{n}=\\frac {1}{2n{^{2}}-n}$ ．"
+    },
+    {
+     "step": 3,
+     "text": "证明：左边= $\\frac {2}{1{\\rm{+}}2(n-1)}-\\frac {1}{n}=\\frac {2}{2n-1}-\\frac {1}{n}$ = $\\frac {2n-2n+1}{2n{^{2}}-n}$ = $\\frac {1}{2n{^{2}}-n}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "则左边=右边，即原等式成立．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式的混合运算",
+    "knowledge_points": [
+     "分式的混合运算",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ebd265da9dd548d7bd430a1f3fc5418a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "由浅入深是学习数学的重要方法．已知权方和不等式为 $\\frac {a{^{2}}}{x}+\\frac {b{^{2}}}{y}\\geqslant \\frac {\\left ({a+b}\\right ){^{2}}}{x+y}$ ，当且仅当 $\\frac {a}{x}=\\frac {b}{y}$ 时，等号成立．那么：若正整数数 $x$ ， $y$ ， $z$ 满足 $x+3y+2z=1$ ，求 $\\frac {x+2y}{2y+4z}+\\frac {4}{x+2y}$ 的最小值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "7",
+    "values": [
+     "7"
+    ],
+    "expected": "7",
+    "reference": "7"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\frac {x+2y}{2y+4z}+\\frac {4}{x+2y}=\\frac {\\left ({x+2y}\\right ){^{2}}}{\\left ({2y+4z}\\right )\\left ({x+2y}\\right )}+\\frac {2{^{2}}}{x+2y}$"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\frac {x+2y}{2y+4z}+\\frac {4}{x+2y}\\geqslant \\frac {\\left ({x+2y+2}\\right ){^{2}}}{\\left ({2y+4z}\\right )\\left ({x+2y}\\right )+x+2y}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "当且仅当 $\\frac {x+2y}{\\left ({2y+4z}\\right )\\left ({x+2y}\\right )}=\\frac {2}{x+2y}$ 时，等号成立， $\\frac {x+2y}{2y+4z}+\\frac {4}{x+2y}$ 取最小值；"
+    },
+    {
+     "step": 4,
+     "text": "即 $\\frac {1}{2y+4z}=\\frac {2}{x+2y}$ 时，等号成立；"
+    },
+    {
+     "step": 5,
+     "text": "∴ $4y+8z=x+2y①$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $x+3y+2z=1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $2z=1-x-3y②$ ，"
+    },
+    {
+     "step": 8,
+     "text": "把②代入①得： $4y+4\\left ({1-x-3y}\\right )=x+2y$ ，"
+    },
+    {
+     "step": 9,
+     "text": "整理得： $5x+10y=4$ ，则 $x+2y=\\frac {4}{5}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "把②代入 $2y+4z$ 得： $2y+4z=2y+2\\left ({1-x-3y}\\right )=-2\\left ({x+2y}\\right )+2=-2\\times \\frac {4}{5}+2=\\frac {2}{5}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {\\left ({x+2y+2}\\right ){^{2}}}{\\left ({2y+4z}\\right )\\left ({x+2y}\\right )+x+2y}=\\frac {\\left ({\\frac {4}{5}+2}\\right ){^{2}}}{\\frac {2}{5}\\times \\frac {4}{5}+\\frac {4}{5}}=7$ ．"
+    },
+    {
+     "step": 12,
+     "text": "即 $\\frac {x+2y}{2y+4z}+\\frac {4}{x+2y}$ 的最小值为7．"
+    },
+    {
+     "step": 13,
+     "text": "【点睛】本题主要考查了整式混合运算，以及分式的混合运算，解题的关键是正确理解题意，理解题中权方和不等式成立的条件．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式的混合运算",
+    "knowledge_points": [
+     "分式的混合运算",
+     "整式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:23736793c1df4ec18091bff33eda13eb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）计算： $2\\sin 60{}\\degree +{\\left({3.​​​​​​​‌14-{\\rm{π}}}\\right)^{0}}-\\sqrt[3]{27}+{\\left({\\frac {1}{2}}\\right)^{-1}}$ ；（2）先化简，再求值： $\\frac {a{^{2}}-6a+9}{a-2}\\div \\left ({a+2+\\frac {5}{2-a}}\\right )$ ，其中a是使不等式 $\\frac {a-1}{2}\\leqslant 1$ 成立的正整数．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\sqrt {3}$ ；（2） $\\frac {a-3}{a+3}$ ， $-\\frac {1}{2}$",
+    "values": [
+     "（1） $\\sqrt {3}$ ；（2） $\\frac {a-3}{a+3}$ ， $-\\frac {1}{2}$"
+    ],
+    "expected": "（1） $\\sqrt {3}$ ；（2） $\\frac {a-3}{a+3}$ ， $-\\frac {1}{2}$",
+    "reference": "（1） $\\sqrt {3}$ ；（2） $\\frac {a-3}{a+3}$ ， $-\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）原式 $={{2}}\\times \\frac {\\sqrt {3}}{2}+1-3+2$  $=\\sqrt {3}+1-3+2$  $=\\sqrt {3}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "（2） $\\frac {a{^{2}}-6a+9}{a-2}\\div \\left ({a+2+\\frac {5}{2-a}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {(a-3){^{2}}}{a-2}\\div \\frac {(a+2)(a-2)-5}{a-2}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\frac {(a-3){^{2}}}{a-2}\\cdot \\frac {a-2}{a{^{2}}-9}$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\frac {(a-3){^{2}}}{a-2}\\cdot \\frac {a-2}{(a+3)(a-3)}$"
+    },
+    {
+     "step": 6,
+     "text": "$=\\frac {a-3}{a+3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because a$ 是使不等式 $\\frac {a-1}{2}\\leqslant 1$ 成立的正整数，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore a\\leqslant 3$ 且 $a$ 为正整数，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore a=1{\\rm ，2，3}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "又 $\\because a-2\\ne 0$ ， $(a+3)(a-3)\\ne 0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore a\\ne 2{\\rm ，3}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore a=1$ ，"
+    },
+    {
+     "step": 13,
+     "text": "当 $a=1$ 时，原式 $=\\frac {1-3}{1+3}=-\\frac {1}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式的混合运算",
+    "knowledge_points": [
+     "分式的混合运算",
+     "实数的运算",
+     "解一元一次不等式",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ba63f3bbfeb9456ba29b7fba525beb3a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "a是不为1的有理数，我们把 $\\frac {1}{1-a}$ 称为a的差倒数，如2的差倒数为 $\\frac {1}{1-2}$ ，-1的差倒数为 $\\frac {1}{1-(-1)}=\\frac {1}{2}$ ，已知 $a{{}_{1}}$ ＝5， $a{{}_{2}}$ 是 $a{{}_{1}}$ 差倒数， $a{{}_{3}}$ 是 $a{{}_{2}}$ 差倒数， $a{{}_{4}}$ 是 $a{{}_{3}}$ 差倒数，以此类推…， $a{{}_{2020}}$ 的值是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "5．",
+    "expected": "5．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵a_{1}＝5，a_{2}是a_{1}的差倒数，a_{3}是a_{2}的差倒数，a_{4}是a_{3}的差倒数，…，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a{{}_{2}}=\\frac {1}{1-5}=-\\frac {1}{4}$"
+    },
+    {
+     "step": 3,
+     "text": "∴ $a{{}_{3}}=\\frac {1}{1-\\left ({-\\frac {1}{4}}\\right )}=\\frac {4}{5}$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $a{{}_{4}}=\\frac {1}{1-\\frac {4}{5}}=5$"
+    },
+    {
+     "step": 5,
+     "text": "…"
+    },
+    {
+     "step": 6,
+     "text": "∵2020÷3＝673…1"
+    },
+    {
+     "step": 7,
+     "text": "∴第2020个数与第1个数相等"
+    },
+    {
+     "step": 8,
+     "text": "∴a_{2020}＝5．"
+    },
+    {
+     "step": 9,
+     "text": "故答案为：5．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式的混合运算",
+    "knowledge_points": [
+     "分式的混合运算",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:beae620bd6134a31a81f91d47632d6c4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "计算： $\\left ({1-\\frac {1}{x}}\\right )\\div \\left ({x-1}\\right )=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {1}{x}$",
+    "expected": "$\\frac {1}{x}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\left ({1-\\frac {1}{x}}\\right )\\div \\left ({x-1}\\right )=\\frac {x-1}{x}\\cdot \\frac {1}{x-1}=\\frac {1}{x}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式的混合运算",
+    "knowledge_points": [
+     "分式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:540",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在数轴上点A在原点，点B表示的坐标为p，点C的坐标为q，且已知p、q满足$\\left | p+2 \\right |$+$\\sqrt{q-5}$=0，（1）直接写出p、q的值：p=__，q=__；（2）若BC的中点为E，则点E的坐标为__；（3）若B、C两点以每秒1个单位的速度同时向右移动，多久后AB与AC长度相等？",
+   "options": [],
+   "answer": {
+    "value": "-2；5；1.5；3",
+    "values": [
+     "-2",
+     "5",
+     "1.5",
+     "3"
+    ],
+    "expected": "-2；5；1.5；3",
+    "reference": "-2；5；1.5；3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】（1）当非负数之和为零时，每个加数都必须为零。利用这一点可以解决绝对值和平方根中的表达式。（2）根据数轴上两点的中点公式，可以直接计算E点的坐标。（3）通过设置等式表示AB和AC相等的条件，并解这个等式以找到满足条件的时刻。\\n【详解】答：（1）因为$\\left | p+2 \\right |$+$\\sqrt{q-5}$=0，所以p+2=0且q-5=0。由此可得p=−2，q=5。 \\n（2）根据中点公式，E点坐标为$\\frac{-2+5}{2}=1.5$。\\n (3) 假设经过t秒后AB=AC，由于B和C都向右移动了t，有t-(-2)=5-t，解此方程得到t=3。即第3秒时，AB与AC长度相等。\\n该题考查实数与数轴的知识，考点包括绝对值和平方根的性质，以及两点间中点坐标的计算方法，难度适中。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十九章 二次根式 19.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "二次根式有意义的条件"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

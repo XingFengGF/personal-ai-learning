@@ -1,0 +1,80 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f370d4c6ff9845cc918135b8ead3f1f7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某企业用规格是170cm×40cm的标准板材作为原材料，按照图①所示的裁法一或裁法二,裁剪出甲型与乙型两种板材(单位：cm)．（1）求图中a、b的值；​​​​​​​‌（2）若将40张标准板材按裁法一裁剪，5张标准板材按裁法二裁剪,裁剪后将得到的甲型与乙型板材做侧面或底面,做成如图②所示的竖式与横式两种无盖的装饰盒若干个(接缝处的长度忽略不计)．①一共可裁剪出甲型板材张，乙型板材张；②恰好一共可以做出竖式和横式两种无盖装饰盒子多少个？",
+   "options": [],
+   "answer": {
+    "value": "（1）60，40；（2）①甲：85；乙50；②27",
+    "values": [
+     "（1）60，40；（2）①甲：85；乙50；②27"
+    ],
+    "expected": "（1）60，40；（2）①甲：85；乙50；②27",
+    "reference": "（1）60，40；（2）①甲：85；乙50；②27"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解:（1）依题意,得： $\\begin{cases}2a+b+10=170\\\\a+2b+30=170\\end{cases}$"
+    },
+    {
+     "step": 2,
+     "text": "解得：a=60b=40"
+    },
+    {
+     "step": 3,
+     "text": "答:a、b的值分别为60,40 ．"
+    },
+    {
+     "step": 4,
+     "text": "（2）①一共可裁剪出甲型板材40×2+5=85(张)"
+    },
+    {
+     "step": 5,
+     "text": "乙型板材40+5×2=50(张)．"
+    },
+    {
+     "step": 6,
+     "text": "故答案是：85，50；"
+    },
+    {
+     "step": 7,
+     "text": "②设可做成m个竖式无盖装饰盒,n个横式无盖装饰盒．"
+    },
+    {
+     "step": 8,
+     "text": "依题意得： $\\begin{cases}4m+3n=85\\\\m+2n=50\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得：m=4，n=23"
+    },
+    {
+     "step": 10,
+     "text": "所以m+n=27，故答案为27个"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "几何问题",
+    "knowledge_points": [
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

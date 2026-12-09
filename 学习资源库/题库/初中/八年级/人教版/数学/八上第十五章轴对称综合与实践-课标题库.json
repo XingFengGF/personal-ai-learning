@@ -1,0 +1,221 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cnmath:cnm_141_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "A、B 在直线 l 同侧，怎样在 l 上找点 P 使 PA+PB 最小？",
+   "options": [
+    {
+     "key": "A",
+     "text": "作 AB 的中点，过中点向 l 作垂线，垂足即 P"
+    },
+    {
+     "key": "B",
+     "text": "过 A 作 l 的垂线，垂足即 P"
+    },
+    {
+     "key": "C",
+     "text": "作 AB 的垂直平分线，与 l 的交点即 P"
+    },
+    {
+     "key": "D",
+     "text": "作 A 关于 l 的对称点 A′，连 A′B 与 l 的交点即 P"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "PA=PA′，所以 PA+PB=PA′+PB，当 A′、P、B 三点共线时最小。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十五章 轴对称 综合与实践",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：最短路径问题"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_141_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "利用轴对称解决最短路径问题时，最终依据的基本事实是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "垂线段最短"
+    },
+    {
+     "key": "B",
+     "text": "三角形内角和等于 180°"
+    },
+    {
+     "key": "C",
+     "text": "等角对等边"
+    },
+    {
+     "key": "D",
+     "text": "两点之间，线段最短"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "把折线 A-P-B 转化为 A′-P-B 后，用“两点之间线段最短”得到最小值。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十五章 轴对称 综合与实践",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：最短路径问题"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_141_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "A、B 在直线 l 同侧，A′ 是 A 关于 l 的对称点，A′B=9。点 P 在 l 上运动，则 PA+PB 的最小值是多少？",
+   "options": [],
+   "answer": {
+    "value": "9",
+    "expected": "9"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "PA=PA′，PA+PB=PA′+PB≥A′B，当 P 在线段 A′B 与 l 的交点时取等号，最小值为 9。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十五章 轴对称 综合与实践",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：最短路径问题"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_141_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "A、B 在直线 l 同侧，A 到 l 的距离为 3，B 到 l 的距离为 6，A、B 在 l 上的垂足之间的距离为 12。点 P 在 l 上运动，求 PA+PB 的最小值。",
+   "options": [],
+   "answer": {
+    "value": "15",
+    "expected": "15"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "作 A 的对称点 A′，则 A′ 与 B 的竖直距离为 3+6=9，水平距离为 12，A′B=√(12²+9²)=15。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十五章 轴对称 综合与实践",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：最短路径问题"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_141_q5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "正方形 ABCD 的边长为 8，E 在 BC 上且 CE=6，P 是对角线 AC 上的动点，求 PB+PE 的最小值。",
+   "options": [],
+   "answer": {
+    "value": "10",
+    "expected": "10"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "B、D 关于 AC 对称，PB=PD，PB+PE=PD+PE≥DE，DE=√(8²+6²)=10。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "八上 第十五章 轴对称 综合与实践",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：最短路径问题"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  }
+ ]
+}

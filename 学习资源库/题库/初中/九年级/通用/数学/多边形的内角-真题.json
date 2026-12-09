@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:05fe236ad2094469a89a3fe061a5d65a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在正五边形 $ABCDE$ 中，连接 $AC{\\rm{，}}BE$ 交于点F，则 $\\angle AFB$ 的度数为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$108{}\\degree $",
+    "expected": "$108{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵五边形 $ABCDE$ 为正五边形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=BC=AE,\\angle ABC=\\angle BAE=\\frac {\\left ({5-2}\\right )\\times 180{}\\degree }{5}=108{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle BAC=\\angle BCA=\\angle ABE=\\angle AEB=\\left ({180{}\\degree -108{}\\degree }\\right )\\div 2=36{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle AFB=180{}\\degree -\\left ({\\angle ABF+\\angle BAF}\\right )=180{}\\degree -36{}\\degree -36{}\\degree =108{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "多边形的内角",
+    "knowledge_points": [
+     "多边形的内角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

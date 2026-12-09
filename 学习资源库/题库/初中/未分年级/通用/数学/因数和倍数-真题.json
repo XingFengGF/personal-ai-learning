@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:e5f901de3e994e77bd61f09db8f46f7e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a$$，$$b$$，$$c$$都是正整数，并且$$abc=2008$$，则$$a+b+c$$的最小值是~\\uline{~~~~~~~~~~}~．  Given that $$a$$, $$b$$, $$c$$ are all positive intergers and $$abc=2008$$, then the minimum value of $$a+b+c$$ is~\\uline{~~~~~~~~~~}~.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$243$$"
+    },
+    {
+     "key": "B",
+     "text": "$$252$$"
+    },
+    {
+     "key": "C",
+     "text": "$$257$$"
+    },
+    {
+     "key": "D",
+     "text": "$$506$$"
+    },
+    {
+     "key": "E",
+     "text": "$$2010$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$2008$$分解成$$2\\times 4\\times 251$$时，  $$a+b+c=2+4+251=257$$．  这时$$a+b+c$$的值最小．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "因数和倍数",
+    "knowledge_points": [
+     "因数和倍数"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

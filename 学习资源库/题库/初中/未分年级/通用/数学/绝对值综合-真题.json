@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:3a90801895934115ab29dea816c2ffc3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a$$，$$b$$，$$c$$是非零有理数，且$$a+b+c=0$$，则$$\\frac{a}{\\textbar a\\textbar}+\\frac{b}{\\textbar b\\textbar}+\\frac{c}{\\textbar c\\textbar}+\\frac{abc}{\\textbar abc\\textbar}$$可能的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$或$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$或$$-2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$0$$或$$-2$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$a+b+c=0$$且$$a$$、$$b$$、$$c$$均$$\\ne 0$$，  ∴$$a$$、$$b$$、$$c$$三数符号为两正一负或两负一正，  不妨设，  ①$$a$$，$$b$$为正，$$c$$为负，此时$$abc$$为负：  $$\\frac{a}{\\left\\textbar{} a \\right\\textbar}+\\frac{b}{\\left\\textbar{} b \\right\\textbar}+\\frac{c}{\\left\\textbar{} c \\right\\textbar}+\\frac{abc}{\\left\\textbar{} abc \\right\\textbar}$$  $$=1+1+(-1)+(-1)$$  $$=0$$．  ②$$a$$，$$b$$为负，$$c$$为正，此时$$abc$$为正，  $$\\frac{a}{\\left\\textbar{} a \\right\\textbar}+\\frac{b}{\\left\\textbar{} b \\right\\textbar}+\\frac{c}{\\left\\textbar{} c \\right\\textbar}+\\frac{abc}{\\left\\textbar{} abc \\right\\textbar}$$  $$=-1+(-1)+1+1$$  $$=0$$．  综上原式$$=0$$，故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "绝对值综合",
+    "knowledge_points": [
+     "绝对值综合"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:dc4507f3c6e4423bbf1d61c25028ca9c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对有理数$$a$$，$$b$$，有以下四个判断：  ①若$$\\left\\textbar{} a \\right\\textbar=b$$，则$$a=b$$；  ②若$$\\left\\textbar{} a \\right\\textbar\\textgreater b$$，则$$\\left\\textbar{} a \\right\\textbar\\textgreater\\left\\textbar{} b \\right\\textbar$$；  ③若$$a=-b$$，则$${{\\left( -a \\right)}^{2}}={{b}^{2}}$$；  ④若$$\\left\\textbar{} a \\right\\textbar\\textless{}\\left\\textbar{} b \\right\\textbar$$，则$$a\\textless{}b$$．  其中正确的判断的个数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①令$$a=-2$$，$$b=2$$，则①错误；  ②令$$a=2$$，$$b=-3$$，则②错误；  ③若$$a=-b$$，则$${{\\left( -a \\right)}^{2}}={{\\left[ -(-b) \\right]}^{2}}={{b}^{2}}$$，则③正确；  ④令$$a=-1$$，$$b=-2$$，则④错误．  故正确的判断的个数是$$1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "绝对值综合",
+    "knowledge_points": [
+     "绝对值综合"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

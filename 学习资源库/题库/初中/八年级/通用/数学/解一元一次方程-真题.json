@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a66e9b4be3ff420ca68e5afadf7c40a1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读与理解：对一个关于 $x$ 的多项式求导数，多项式中 $x{^{n}}$ 的导数等于 $nx{^{n-1}}$ ，常数项的导数为0．已知 $ax{^{2}}+bx+c$ 是关于 $x$ 的多项式，记为 $P\\left ({x}\\right )$ ．我们规定： $P\\left ({x}\\right )$ 的导出多项式为 $2ax+b$ ，记为 $Q\\left ({x}\\right )$ ．例如：若 $P\\left ({x}\\right )=3x{^{2}}-2x+1$ ，则 $P\\left ({x}\\right )$ 的导出多项式 $Q\\left ({x}\\right )=2\\times 3x-2=6x-2$ ；​​​​​​​‌若 $P\\left ({x}\\right )=4x{^{3}}-3x{^{2}}+2\\left ({2x-1}\\right )$ ，要求 $P\\left ({x}\\right )$ 的导出多项式，先化简 $P\\left ({x}\\right )=4x{^{3}}-3x{^{2}}+4x-2$ ，则 $P\\left ({x}\\right )$ 的导出多项式 $Q\\left ({x}\\right )=3\\times 4x{^{2}}-2\\times 3x+4=12x{^{2}}-6x+4$ ．根据以上材料，回答问题：（1）若 $P\\left ({x}\\right )=x{^{2}}-4x+3$ ，则它的导出多项式 $Q\\left ({x}\\right )=$（2）设 $Q\\left ({x}\\right )$ 是 $P\\left ({x}\\right )$ 的导出多项式．①若 $P\\left ({x}\\right )=4x{^{2}}+3\\left ({x-5}\\right )$ ，求关于 $x$ 的方程 $Q\\left ({x}\\right )=3$ 的解；②已知 $P\\left ({x}\\right )=\\left ({a-1}\\right )x{^{2}}-8x+7$ 是关于 $x$ 的二次多项式，且关于 $x$ 的方程 $Q\\left ({x}\\right )=-2x$ 的解为整数，求正整数 $a$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $2x-4$ ；（2）①  $x=0$ ；②  $2$  或  $4$ ．",
+    "values": [
+     "（1） $2x-4$ ；（2）①  $x=0$ ；②  $2$  或  $4$ ．"
+    ],
+    "expected": "（1） $2x-4$ ；（2）①  $x=0$ ；②  $2$  或  $4$ ．",
+    "reference": "（1） $2x-4$ ；（2）①  $x=0$ ；②  $2$  或  $4$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $P\\left ({x}\\right )=x{^{2}}-4x+3$ 的导出多项式为 $Q\\left ({x}\\right )=2x-4$ ."
+    },
+    {
+     "step": 2,
+     "text": "（2） $①$ 解： $P\\left ({x}\\right )=4x{^{2}}+3\\left ({x-5}\\right )=4x{^{2}}+3x-15$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore P\\left ({x}\\right )$ 的导出多项式为 $Q\\left ({x}\\right )=8x+3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $  $Q\\left ({x}\\right )=3$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore 8x+3=3$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $x=0$ ；"
+    },
+    {
+     "step": 7,
+     "text": "$②$ 解： $\\because $  $P\\left ({x}\\right )=\\left ({a-1}\\right )x{^{2}}-8x+7$ 是关于 $x$ 的二次多项式，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore a-1\\ne 0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore a\\ne 1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore P\\left ({x}\\right )=\\left ({a-1}\\right )x{^{2}}-8x+7$ 的导出多项式是 $Q\\left ({x}\\right )=2\\left ({a-1}\\right )x-8$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because $  $Q\\left ({x}\\right )=-2x$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore 2\\left ({a-1}\\right )x-8=-2x$ ，"
+    },
+    {
+     "step": 13,
+     "text": "整理可得： $2ax=8$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore x=\\frac {4}{a}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because $ 方程 $Q\\left ({x}\\right )=-2x$ 的解为正整数，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore a=2$ 或 $4$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "解一元一次方程",
+    "knowledge_points": [
+     "解一元一次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

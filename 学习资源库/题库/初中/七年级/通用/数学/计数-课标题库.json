@@ -1,0 +1,3574 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:1359",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "近几年宁波市常住人口总量持续增长, 根据第七次全国人口普查数据显示宁波市常住人口约为 940.43 万人, 940.43 万精确到（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "十分位"
+    },
+    {
+     "key": "B",
+     "text": "百分位"
+    },
+    {
+     "key": "C",
+     "text": "百位"
+    },
+    {
+     "key": "D",
+     "text": "万位"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "940.43 万精确到百位.\n\n故答案为: C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2420",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(3 分) 在李咏主持的“幸运 52 ”栏目中, 曾有一种竟猜游戏, 游戏规则是: 在 20 个商标牌中, 有 5 个商标牌的背面注明了一定的奖金, 其余商标牌的背面是一张“哭脸”, 若翻到“哭\n脸”就不获奖, 参与这个游戏的观众有三次翻牌的机会, 且翻过的牌不能再翻. 有一位观众已翻牌两次，一次获奖，一次不获奖，那么这位观众第三次翻牌获奖的概率是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{2}{9}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{5}{18}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据题意, 得\n\n全部还有 18 个商标牌, 其中还有 4 个中奖, 所以第三次翻牌获奖的概率是 $\\frac{4}{18}=\\frac{2}{9}$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2422",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(3 分) 一只小鸟自由自在地在空中飞行, 然后随意落在图中所示的某个方格中 (每个方格除颜色外完全一样), 那么小鸟停在黑色方格中的概率是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{5}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 图上共有 15 个方格, 黑色方格为 5 个,\n\n小鸟最终停在黑色方格上的概率是 $\\frac{5}{15}$, 即 $\\frac{1}{3}$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2425",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(3 分) 为了估计湖中有多少条鱼, 先从湖中捕捉 50 条鱼做记号, 然后放回湖里, 经过一段时间, 等带记号的鱼完全混于鱼群中之后, 再捕捞第二次, 鱼共 200 条, 有 10 条做了记号, 则估计湖里有多少条鱼 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "400 条"
+    },
+    {
+     "key": "B",
+     "text": "500 条"
+    },
+    {
+     "key": "C",
+     "text": "800 条"
+    },
+    {
+     "key": "D",
+     "text": "1000 条"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设湖中有 $\\mathrm{x}$ 条鱼, 则 200: $10=x: 50$, 解得 $\\mathrm{x}=1000$ (条)."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1647",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某次数学竟赛共有 20 道题, 已知做对一道得 4 分, 做错一道或者不做扣 1 分, 某同学最后的得分是 50 分, 则他做对 $(\\quad)$ 道题.",
+   "options": [
+    {
+     "key": "A",
+     "text": "14"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "C",
+     "text": "16"
+    },
+    {
+     "key": "D",
+     "text": "17"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设他做对 $\\mathrm{x}$ 道题,\n\n根据题意得: $4 x-(20-x)=50$,\n\n$\\therefore \\mathrm{x}=14$,\n\n$\\therefore$ 他做对 14 道题,\n\n故答案为: A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2518",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2021$\\cdot$江苏八年级期中) 为了解 2019 年泰兴市八年级学生的视力情况, 从中随机调查了 500 名学生的视力情况. 下列说法正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2016 年泰兴市八年级学生是总体"
+    },
+    {
+     "key": "B",
+     "text": "每一名八年级学生是个体"
+    },
+    {
+     "key": "C",
+     "text": "500 名八年级学生是总体的一个样本"
+    },
+    {
+     "key": "D",
+     "text": "样本容量是 500"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "总体是指考查的对象的全体, 个体是总体中的每一个考查的对象, 样本是总体中所抽取的一部分个体, 而样本容量则是指样本中个体的数目. 我们在区分总体、个体、样本、样本容量, 这四个概念时, 首先找出考查的对象. 从而找出总体、个体. 再根据被收集数据的这一部分对象找出样本,最后再根据样本确定出样本容量.\n\n【详解】A. 2019 年泰兴市八年级学生的视力情况是总体, 故 A 错误; B. 每一名八年级学生的视力情况是个体, 故 B 错误; C. 从中随机调查了 500 名学生的视力情况是一个样本, 故 C 错误;\n\nD. 样本容量是 500, 故 D 正确; 故选: D.\n\n【点睛】此题考查总体、个体、样本、样本容量, 解题关键在于掌握它们的定义及区别."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2545",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021$\\cdot$河南南阳市$\\cdot$九年级一模）某地区经过三年的乡村振兴建设, 农村的经济收入是振兴前的 2 倍. 为更好地了解该地区农村的经济收入变化情况, 统计了该地区乡村振兴建设前后农村的经济收入构成比例, 绘制了下面的扇形统计图, 则下列说法错误的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "乡村振兴建设后, 养殖收入是振兴前的 2 倍"
+    },
+    {
+     "key": "B",
+     "text": "乡村振兴建设后, 种植收入减少"
+    },
+    {
+     "key": "C",
+     "text": "乡村振兴建设后, 其他收入是振兴前的 2 倍以上"
+    },
+    {
+     "key": "D",
+     "text": "乡村振兴建设后, 养殖收入与第三产业收入的总和超过了经济收入的一半\n\n\n\n乡村振兴前\n\n\n\n乡村振兴后\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据某地区经过三年的乡村振兴建设, 农村的经济收入是振兴前的 2 倍和扇形统计图, 可以判断各个选项中的说法是否正确, 从而得到正确答案.\n\n【详解】解: 由题意得乡村振兴建设后, 养殖收入是振兴前的 2 倍, 故 A 选项正确;\n\n乡村振兴建设后, 种植收入相当于振兴前的 $37 \\% \\times 2=74 \\%$, 相对于振兴前收入增加了, 故 B 选项错误;乡村振兴建设后, 其他收入是振兴前的 2 倍以上, 故 C 选项正确;\n\n乡村振兴建设后, 养殖收入与第三产业收入的总和占总收入的 $30 \\%+28 \\%=58 \\%$, 故 D 选项正确; 选 B.\n\n【点睛】本题考查了扇形统计图, 解答本题的关键是明确题意, 利用数形结合的思想解答."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23499",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小慧去花店购买鲜花, 若买 5 支玫瑰和 3 支百合, 则她所带的钱还剩下 10 元; 若买 3 支玫瑰和 5 支百合, 则她所带的钱还缺 4 元. 若只买 8 支玫瑰, 则她所带的钱还剩下 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "31元"
+    },
+    {
+     "key": "B",
+     "text": "30 元"
+    },
+    {
+     "key": "C",
+     "text": "25 元"
+    },
+    {
+     "key": "D",
+     "text": "19 元"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $A$\n\n【解析】\n\n【分析】\n\n本题考查了二元一次方程的应用, 找准等量关系, 正确列出二元一次方程是解题的关键.设每支玫瑰 $x$ 元，每支百合 $y$ 元，根据总价=单价 $\\times$ 数量结合小慧带的钱数不变, 可得出关于 $x, y$ 的二元一次方程, 整理后可得出 $y=x+7$, 再将其代入 $5 x+3 y+10-8 x$ 中即可求出结论.\n\n【解答】\n\n解: 设每支玫瑰 $x$ 元，每支百合 $y$ 元，\n\n依题意, 得: $5 x+3 y+10=3 x+5 y-4$,\n\n$\\therefore y=x+7$,\n\n$\\therefore 5 x+3 y+10-8 x=5 x+3(x+7)+10-8 x=31$.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23757",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "为确定本市七、八、九年级学生校服生产计划, 有关部门准备对180名初中学生的身高作调查, 现有四种调查方案, 样本选取正确的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "测量体校篮球队和排球队中 180 名队员的身高"
+    },
+    {
+     "key": "B",
+     "text": "随机抽取本市一所学校的180名学生的身高"
+    },
+    {
+     "key": "C",
+     "text": "查阅有关外地180名学生身高的统计资料"
+    },
+    {
+     "key": "D",
+     "text": "在本地的市区和郊县各任选一所完全中学、两所初级中学, 在这六所学校的七、八、九年级的一个班中, 用抽签的方法分别选出 10 名学生, 然后测量他们的身高"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $D$\n\n【解析】解： $A$ 方案所选取的样本太特殊, 不具备代表性;\n\n$B$ 方案只抽取一所学校的学生, 代表性不强;\n\n$C$ 方案所选取的样本与调查对象无关;\n\n$D$ 方案在各层次, 各方面抽取样本, 更具有代表性和科学性;\n\n故选: D。\n\n样本具有代表性是指抽取的样本必须是随机的, 即各个方面, 各个层次的对象都要有所体现。根据抽取的样本是否具有代表性进行分析。\n\n本题考查了样本的选择, 注意抽取的样本一定要具有代表性。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23758",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某地区经过三年的新农村建设, 年经济收入实现了翻两番(即是原来的 $2^{2}$ 倍). 为了更好地了解该地区的经济收入变化情况, 统计了该地区新农村建设前后的年经济收入构成结构如图, 则下列结论中不正确的是（）\n设前年经济收入结构统计图\n\n\n\n设后年经济收入结构统计图",
+   "options": [
+    {
+     "key": "A",
+     "text": "新农村建设后, 种植收入减少了"
+    },
+    {
+     "key": "B",
+     "text": "新农村建设后, 养殖收入实现了翻两番"
+    },
+    {
+     "key": "C",
+     "text": "新农村建设后, 第三产业收入比新农村建设前的年经济收入还多"
+    },
+    {
+     "key": "D",
+     "text": "新农村建设后, 第三产业收入与养殖收入之和超过了年经济收入的一半"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】A\n\n【解析】解：设建设前经济收入为 $a$, 建设后经济收入为 $4 a$.\n\nA、建设后，种植收入为 $30 \\% \\times 4 a=120 \\% a$ ，\n\n建设前, 种植收入为 $55 \\% a$,\n\n故新农村建设后, 种植收入增加了, 故 $A$ 项符合题意;\n\nB、建设后，养殖收入为 $30 \\% \\times 4 a=120 \\% a$ ，\n\n建设前, 养殖收入为 $30 \\% a$,\n\n故 $120 \\% a \\div 30 \\% a=4$, 故 B 项不符合题意;\n\nC、建设后，第三产业收入为 $32 \\% \\times 4 a=128 \\% a$, 故第三产业收入比新农村建设前的年经济收入还多, 故 $C$ 项不符合题意;\n\n、、建设后, 养殖收入与第三产业收入总和为 $(30 \\%+32 \\%) \\times 4 a=248 \\% a$,\n\n经济收入的一半为 $2 a$,\n\n故 $248 \\% a>2 a$, 故 $D$ 项不符合题意.\n\n故选: A.\n\n设建设前经济收入为 $a$, 建设后经济收入为 $4 a$. 通过选项逐一分析新农村建设前后, 经济\n收入情况, 利用数据推出结果.\n\n本题主要考查扇形统计图的应用, 命题的真假的判断, 考查发现问题解决问题的能力."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23759",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "根据我国国民倾向的阅读形式的调查研究发现, 36.7\\%的成年国民倾向于 “拿一本纸质图书阅读” , 有 $43.5 \\%$ 的国民倾向于 “手机阅读” , 有 10.6\\%的国民更倾向于 “网络在线阅读”, 有 $7.8 \\%$ 的人倾向于 “在电子阅读器上阅读” , 有 $1.4 \\%$ 的国民 “习惯从网上下载并打印下来阅读”. 以上数据最适合用下列哪种统计图描述（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "条形统计图"
+    },
+    {
+     "key": "B",
+     "text": "折线图"
+    },
+    {
+     "key": "C",
+     "text": "频数分布直方图"
+    },
+    {
+     "key": "D",
+     "text": "扇形统计图"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】解：由题意，用扇形统计图，可以描述国民阅读形式的百分比.\n\n故选: D.\n\n通过扇形统计图可以很清楚地表示出各部分数量与总数之间的关系.\n\n本题考查扇形统计图, 解题的关键是理解题意, 掌握各种统计图的特征, 灵活运用所学知识解决问题."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23760",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "根据《居民家庭亲子阅读消费调查报告》中的相关数据制成扇形统计图, 由图可知,下列说法错误的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "扇形统计图能反映各部分在总体中所占的百分比"
+    },
+    {
+     "key": "B",
+     "text": "每天阅读 30 分钟以上的居民家庭孩子超过 $50 \\%$"
+    },
+    {
+     "key": "C",
+     "text": "每天阅读 1 小时以上的居民家庭孩子占 $20 \\%$"
+    },
+    {
+     "key": "D",
+     "text": "每天阅读 30 分钟至 1 小时的居民家庭孩子对应扇形的圆心角是 $108^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n【解析】\n\n【分析】\n\n本题主要考查扇形统计图, 扇形统计图是用整个圆表示总数, 用圆内各个扇形的大小表示各部分数量占总数的百分数. 根据扇形统计图中的百分比的意义逐一判断即可得.\n\n【解答】\n\n解:\n\nA.扇形统计图能反映各部分在总体中所占的百分比, 此选项正确;\n\nB.每天阅读 30 分钟以上的居民家庭孩子的百分比为 $1-40 \\%=60 \\%$, 超过 $50 \\%$, 此选项正确;\n\nC.每天阅读 1 小时以上的居民家庭孩子占 $20 \\%+10 \\%=30 \\%$, 此选项错误; D. 每天阅读 30 分钟至 1 小时的居民家庭孩子对应扇形的圆心角是 $360^{\\circ} \\times(1-40 \\%-$ $10 \\%-20 \\%)=108^{\\circ}$, 此选项正确;\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23768",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "今年某市有 4 万名学生参加中考, 为了了解这些考生的数学成绩, 从中抽取 2000 名考生的数学成绩进行统计分析. 在这个问题中, 有下列说法:\n\n(1) 这4万名考生的数学中考成绩的全体是总体;\n\n(2)每名考生是个体;\n\n(3)2000名考生是总体的一个样本;\n\n(4)样本容量是 2000 .\n\n其中正确的有",
+   "options": [
+    {
+     "key": "A",
+     "text": "4 个"
+    },
+    {
+     "key": "B",
+     "text": "3 个"
+    },
+    {
+     "key": "C",
+     "text": "2 个"
+    },
+    {
+     "key": "D",
+     "text": "1 个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n【解析】\n\n【分析】\n\n本题考查了总体、个体、样本、样本容量的概念, 解题要分清具体问题中的总体、个体与样本, 关键是明确考查的对象. 总体、个体与样本的考查对象是相同的, 所不同的是范围的大小. 样本容量是样本中包含的个体的数目, 不能带单位.\n\n总体是指考查的对象的全体, 个体是总体中的每一个考查的对象, 样本是总体中所抽取的一部分个体, 而样本容量则是指样本中个体的数目. 我们在区分总体、个体、样本、样本容量, 这四个概念时, 首先找出考查的对象, 从而找出总体、个体. 再根据被收集数据的这一部分对象找出样本, 最后再根据样本确定出样本容量.\n\n【解答】\n\n解: 这4万名考生的数学中考成绩的全体是总体;\n\n每个考生的数学中考成绩是个体;\n\n2000名考生的中考数学成绩是总体的一个样本, 样本容量是 2000 .\n\n故正确的是(1)(4).\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23775",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "2018年1 4月我国新能源乘用车的月销量情况如图\n\n2018年1 4月新能源乘用车\n\n月销量统计图\n\n所示，则下列说法错误的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 月份销量为 2.2 万辆"
+    },
+    {
+     "key": "B",
+     "text": "从2月到 3 月的月销量增长最快"
+    },
+    {
+     "key": "C",
+     "text": "4 月份销量比 3 月份增加了 1 万辆"
+    },
+    {
+     "key": "D",
+     "text": "$1 \\sim 4$ 月新能源乘用车销量逐月增加"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】\n\n【分析】\n\n此题考查数据收集中的折线统计图.\n\n解答此题的关键是仔细阅读分析折线统计图有关数据和折线的形状及倾斜度, 然后根据题意一一辨析选择即可.\n\n【解答】\n\nA.根据折线统计图一月份对应的数值 2.2 , 可知 1 月份销量为 2.2 万辆的说法正确, 故 $A$不符合题意;\n\nB. 2 月份到 3 月份的线段最陡, 所以 2 月到 3 月的月销量增长最快, 说法正确, 故 $B$ 不符合题意;\n\nC. 4 月份销量为 4.3 万辆, 3 月份销量为 3.3 万量, $4.3-3.3=1$ (万辆), 说法正确, 故不符合题意;\n\nD.统计图中1月到2月线是下降的表示这期间销量是减少的, 所以新能源乘用车销量逐月增加的说法错误, 故 $D$ 符合题意.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23776",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下图是某手机店 $1 \\sim 4$ 月份的两幅统计图, 分析统计图, 对 $3 、 4$ 月份某品牌手机的销售情况四个同学得出以下四个结论, 其中正确的为（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "4 月份某品牌手机销售额为 65 万元"
+    },
+    {
+     "key": "B",
+     "text": "4月份某品牌手机销售额比3月份有所上升"
+    },
+    {
+     "key": "C",
+     "text": "4 月份某品牌手机销售额比3月份有所下降"
+    },
+    {
+     "key": "D",
+     "text": "3 月份与 4 月份的某品牌手机销售额无法比较, 只能比较该店销售总额"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n【解析】\n\n【分析】本题考查了条形统计图, 折线统计图, 比较有理数的大小的有关知识, 根据销售总额乘以品牌手机所占的百分比, 可得品牌手机的销售额, 根据有理数的大小比较,可得答案.\n\n【解答】解：3月份某品牌手机销售额为 $60 \\times 18 \\%=10.8$ (万元),\n\n4 月份某品牌手机销售额为 $65 \\times 17 \\%=11.05$ (万元),\n\n故选项 $A, C, D$ 均错误.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23777",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校九年级学生中考体育选考项目组合情况的统计图如图所示, 若九年级学生共有 400 人, 则选择跳远、游泳、篮球项目组合的有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "60 人"
+    },
+    {
+     "key": "B",
+     "text": "80 人"
+    },
+    {
+     "key": "C",
+     "text": "120 人"
+    },
+    {
+     "key": "D",
+     "text": "140 人"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n【解析】解: 根据题意知选择跳远、游泳、篮球项目组合的人数为 $400 \\times 20 \\%=80$ (人),故选: B.\n用总人数乘以样本中选择跳远、游泳、篮球项目组合的人数所占比例即可.\n\n本题主要考查扇形统计图, 扇形统计图是用整个圆表示总数用圆内各个扇形的大小表示各部分数量占总数的百分数. 通过扇形统计图可以很清楚地表示出各部分数量同总数之间的关系. 用整个圆的面积表示总数(单位1), 用圆的扇形面积表示各部分占总数的百分数."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23778",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在一次数学测试中, 某班50名学生的成绩分为六组, 第一组到第四组的频数分别为 $6,8,9,12$, 第五组的频率是 0.2 , 则第六组的频数是 $($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.1 ;"
+    },
+    {
+     "key": "B",
+     "text": "5 ;"
+    },
+    {
+     "key": "C",
+     "text": "6;"
+    },
+    {
+     "key": "D",
+     "text": "02 ;"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n【解析】\n\n【分析】\n\n此题考查频数与频率问题, 关键是利用频数、频率和样本容量三者之间的关系进行分析. 一个容量为 50 的样本, 把它分成6组, 第一组到第四组的频数分别为 $6,8,9,12$,根据第五组的频率是 0.2 , 求出第五组的频数, 用样本容量减去前五组的频数, 得到第六组的频数.\n\n【解答】\n\n解: $\\because$ 一个容量为 50 的样本,\n\n把它分成6组,\n\n第一组到第四组的频数分别为 $6,8,9,12$,\n\n第五组的频率是 0.2 , 则第五组的频数是 $0.2 \\times 50=10$,\n\n$\\therefore$ 第六组的频数是 $50-6-8-9-10-12=5$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23779",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校为了了解八年级全体男生的身体发育情况, 随机对其中若干名男生的身高进行了测量(测量结果均为整数, 单位: $\\mathrm{cm}$ ), 将所得数据整理后, 绘制成如下频数分布表:\n\n| 身高分组 $/ \\mathrm{cm}$ | $151.5 \\sim 156.5$ | 156.5  $\\sim 161.5$ | 161.5  $\\sim 166.5$ | $166.5 \\sim 171.5$ | $171.5 \\sim 176.5$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| 频数 | 3 | 2 | $a$ | 5 | 4 |\n| 频率 | 0.15 | 0.1 | $b$ | 0.25 | 0.2 |\n\n下列三个结论：(1)这次抽样调查的样本容量是14； (2)频数分布表中的数据 $b=$ 0.3; 3)估计该校八年级身高在 $167 \\mathrm{~cm}$ 以上 (包括 $167 \\mathrm{~cm}$ ) 的男生人数占八年级男生总人数的 $45 \\%$ 其中正确的结论有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0 个"
+    },
+    {
+     "key": "B",
+     "text": "1 个"
+    },
+    {
+     "key": "C",
+     "text": "2 个"
+    },
+    {
+     "key": "D",
+     "text": "3 个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n【解析】\n\n【分析】\n\n本题主要考查用样本估计总体, 频率(数)分布表.由频率的意义可知, 各个小组的频率之和是 1 , 同时每小组的频率 $=$ 小组的频数 $\\div$ 总人数.根据频数之和等于总人数可知.\n\n【解答】\n\n解: 由频率分布表知, $\\frac{3}{0.15}=20$, 故这次抽样调查的样本容量是 20 , 故(1)错误;频率分布表中的数据 $b=1-0.15-0.10-0.25-0.20=0.30$, 故(2)正确;\n身高 $167 \\mathrm{~cm}$ 以上(包括 $167 \\mathrm{~cm}$ )的男生数应落在 $166.5-171.5$ 和 $171.5-176.5$ 两组,\n\n$0.25+0.2=0.45$,\n\n所以估计该校八年级身高在 $167 \\mathrm{~cm}$ 以上(包括 $167 \\mathrm{~cm})$ 的男生人数占八年级男生总人数的 $45 \\%$.\n\n故(3)正确,\n\n所以正确的结论有 2 个.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23780",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校在 “创新素质实践行” 活动中, 组织学生进行社会调查, 并对学生的调查报告进行了评比. 将某年级60篇学生的调查报告进行整理, 绘制出如图所示的频数分布直方图.已知从左到右 5 个小长方形的高的比为 $1: 2: 7: 6: 4$, 那么在这次评比中被评为优秀的调查报告有(成绩大于或等于 80 分为优秀, 且分数为整数)( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "30 篇"
+    },
+    {
+     "key": "B",
+     "text": "24 篇"
+    },
+    {
+     "key": "C",
+     "text": "18篇"
+    },
+    {
+     "key": "D",
+     "text": "27篇"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $A$\n\n【解析】略"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23781",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在样本容量为 160 的频数分布直方图中, 共有 3 个小长方形, 若中间一个小长方形的高与其余两个小长方形高的和之比是 $1: 4$, 则中间一组的频率为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "40"
+    },
+    {
+     "key": "B",
+     "text": "32"
+    },
+    {
+     "key": "C",
+     "text": "0.25"
+    },
+    {
+     "key": "D",
+     "text": "0.2"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】略"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23782",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校为了了解家长对 “禁止学生带手机进入校园” 这一规定的意见, 随机对全校 100名学生家长进行调查, 这一问题中样本是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "100"
+    },
+    {
+     "key": "B",
+     "text": "被抽取的 100 名学生家长"
+    },
+    {
+     "key": "C",
+     "text": "被抽取的 100 名学生家长的意见"
+    },
+    {
+     "key": "D",
+     "text": "全校学生家长的意见"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】C\n\n【解析】解：某校为了了解家长对 “禁止学生带手机进入校园” 这一规定的意见, 随机对全校100名学生家长进行调查,\n\n这一问题中样本是: 被抽取的100名学生家长的意见.\n\n故选: $C$.\n\n总体是指考查的对象的全体, 个体是总体中的每一个考查的对象, 样本是总体中所抽取的一部分个体, 而样本容量则是指样本中个体的数目. 我们在区分总体、个体、样本、样本容量, 这四个概念时, 首先找出考查的对象. 从而找出总体、个体. 再根据被收集数据的这一部分对象找出样本, 最后再根据样本确定出样本容量.\n\n此题考查了总体、个体、样本、样本容量, 解题要分清具体问题中的总体、个体与样本,关键是明确考查的对象. 总体、个体与样本的考查对象是相同的, 所不同的是范围的大小. 样本容量是样本中包含的个体的数目, 不能带单位."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23783",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "学校为了了解七年级700名学生上学期参加社会实践活动的时间, 随机对该年级50名学生进行了调查 .根据收集的数据绘制了下面的频数分布直方图, 则以下说法正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "绘制该频数分布直方图时, 选取的组距为 10 ,\n\n\n分成的组数为 5"
+    },
+    {
+     "key": "B",
+     "text": "这 50 人中大多数学生参加社会实践活动的时间是 $12 \\sim 14 h$"
+    },
+    {
+     "key": "C",
+     "text": "这 50 人中有 $64 \\%$ 的学生参加社会实践活动时间不少于 $10 h$"
+    },
+    {
+     "key": "D",
+     "text": "可以估计全年级 700 人中参加社会实践活动时间为 $6 \\sim 8 h$ 的学生大约为 28 人"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】\n\n【分析】\n\n本题主要考查的是用样本估计总体, 频数分布直方图的有关知识, 阅读频数分布直方图,根据直方图中获取的信息进行判断即可.\n\n【解答】\n\n解: 绘制该频数分布直方图时, 选取的组距为 2 , 分成的组数为 5 , 故 $A$ 错误;参加社会实践活动的时间是 $12 \\sim 14 h$ 有 18 人, 总共有 50 人, 所以不是大多数学生参加社会实践活动的时间是 $12 \\sim 14 h$, 故 $B$ 错误;\n\n$(14+18+10) \\div 50=84 \\%$, 故 $C$ 错误;\n\n$700 \\times \\frac{2}{50}=28$ (人), 故 $D$ 正确.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23784",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下面两个统计图反映的是甲、乙两所学校三个年级的学生在各校学生总人数中的占比情况, 下列说法错误的是( )\n\n\n\n甲校\n\n\n\n乙校",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲校中七年级学生和八年级学生人数一样多"
+    },
+    {
+     "key": "B",
+     "text": "乙校中七年级学生人数最多"
+    },
+    {
+     "key": "C",
+     "text": "乙校中八年级学生比九年级学生人数少"
+    },
+    {
+     "key": "D",
+     "text": "甲、乙两校的九年级学生人数一样多"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】解：甲校中七年级学生占全校的35\\%, 和八年级学生人数也占全校的 $35 \\%$, 由于甲校的人数是一定的, 因此甲校中七年级学生和八年级学生人数一样多是正确的;乙校中七年级占 $45 \\%$, 而其他两个年级分别占 $25 \\%, 30 \\%$, 因此 $B$ 是正确的;乙校中八年级学生占 $25 \\%$, 比九年级学生人数占 $30 \\%$ 由于整体乙校的总人数是一定的,所以 $C$ 是正确的;\n\n两个学校九年级所占的比都是 $30 \\%$, 若两个学校的总人数不同. 他们也不相等, 故 $D$是错误的，\n\n故选: $D$.\n\n扇形统计图反映的部分与整体的关系, 即各个部分占的比例大小关系，在一个扇形统计\n图中, 可以直观的得出各个部分所占的比例, 得出各部分的大小关系, 但在不同的几个扇形统计图中就不能直观看出各部分的大小关系, 虽然比例较大, 代表的数量不一定就多, 还与总体有关.\n\n考查对扇形统计图所反映的各个部分所占整体的百分比的理解, 扇形统计图只反映部分占总体的百分比, 百分比相同, 代表的数量不一定相等."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23785",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下调查中, 用普查方式收集数据的是( )\n\n(1)为了了解全校学生对任课教师的教学意见, 学校向全校学生进行问卷调查;\n\n(2)为了了解初中生上网情况, 某市团委对 10所初中学校的部分学生进行调查;\n\n(3)某班学生拟组织一次春游活动, 为了确定春游的地点, 向全班同学进行调查;\n\n(4)为了了解全班同学的作业完成情况, 对学号为奇数的学生进行调查.",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(3)"
+    },
+    {
+     "key": "B",
+     "text": "(1)(2)"
+    },
+    {
+     "key": "C",
+     "text": "(2)(4)"
+    },
+    {
+     "key": "D",
+     "text": "(2)(3)"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $A$\n\n【解析】\n\n【分析】\n\n对于精确度要求高的调查, 事关重大的调查往往选用普查. 适合普查的方式一般有以下几种: (1)范围较小; (2)容易掌控; (3)不具有破坏性; (4)可操作性较强.\n\n本题考查的是普查和抽样调查的选择. 调查方式的选择需要将普查的局限性和抽样调查的必要性结合起来, 具体问题具体分析, 普查结果准确, 所以在要求精确、难度相对不大, 实验无破坏性的情况下应选择普查方式, 当考查的对象很多或考查会给被调查对象带来损伤破坏, 以及考查经费和时间都非常有限时, 普查就受到限制, 这时就应选择抽样调查.\n\n【解答】\n\n解: (1)为了了解全校学生对任课教师的教学意见, 学校向全校学生进行问卷调查, 是普查;\n\n(2)为了了解初中生上网情况, 某市团委对10所初中学校的部分学生进行调查, 是抽样调查;\n\n(3)某班学生拟组织一次春游活动, 为了确定春游的地点, 向全班同学进行调查, 是普查;\n\n(4)为了了解全班同学的作业完成情况, 对学号为奇数的学生进行调查, 是抽样调查;故选: A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23793",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "为了解某市参加中考的 32000 名学生的体重情况, 抽查了其中 1500 名学生的体重进行统计分析, 下列叙述正确的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "32000 名学生是总体"
+    },
+    {
+     "key": "B",
+     "text": "每名学生是总体的一个个体"
+    },
+    {
+     "key": "C",
+     "text": "1500名学生的体重是总体的一个样本"
+    },
+    {
+     "key": "D",
+     "text": "以上调查是普查"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】C\n\n【解析】\n\n【分析】\n\n本题主要考查总体、个体与样本定义, 解题的关键是明确考查的对象, 总体、个体与样本的考查对象是相同的, 不同的是范围的大小.\n\n分别根据总体、个体、样本及调查的定义逐项判断即可.\n\n【解答】\n\n解: 某市参加中考的32000名学生的体重情况是总体, 故 $A$ 错误;\n\n每名学生的体重情况是总体的一个个体, 故 $B$ 错误;\n\n1500 名学生的体重情况是一个样本, 故 $C$ 正确;\n\n该调查属于抽样调查, 故 $D$ 错误;\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23800",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$5 G$ 移动通信网络将推动我国数字经济发展迈上新台阶, 据预测, 2020年到2025年中国 $5 G$ 直接经济产出和间接经济产出的情况如图所示, 根据图中提供的信息, 下列推断不正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2020 年到2025年, $5 G$ 间接经济产出和直接经济产出都呈增长趋势"
+    },
+    {
+     "key": "B",
+     "text": "2020 年到 2022 年, $5 G$ 间接经济产出和直接经济产出共 10.7 万亿元"
+    },
+    {
+     "key": "C",
+     "text": "2023年到2024年, $5 G$ 间接经济产出和直接经济产出共的增长率相同"
+    },
+    {
+     "key": "D",
+     "text": "2020 年到2025年, $5 G$ 间接经济产出总量比直接经济产出总量多 3 万亿元"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n【解析】解:由题图可以看出, 2020年到2025年, $5 G$ 间接经济产出和直接经济产出都呈增长趋势, 故选项 $A$ 正确;\n\n2020 年到 2022 年, $5 G$ 间接经济产出 7.2 万亿元, 直接经济产出 3.5 万亿元, 共 10.7 万亿元,故选项 B 正确;\n\n2023年到2024年, $5 G$ 间接经济产出的增长率为1.2, 直接经济产出的增长率为1.2, 故选项 C 正确;\n\n2020 年 $5 G$ 间接经济产出总量为 12.3 万亿，2025年 $5 G$ 间接经济产出总量为 24.5 万亿元,故选项 $D$ 不正确.\n\n故选: D.\n\n观察折线统计图并得到有用信息, 并通过计算经济产出和增长率得结论.\n\n本题考查的是折线统计图. 读懂统计图并从统计图中得到必要的信息是解决问题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23801",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是某商厦3月份甲、乙、丙三种品牌彩电销售量的统计图, 则该月甲、丙两种品牌彩电的销售量之和为( )\n\n某商㢄3月份甲、乙、丙三种品牌\n\n彩电销售量的统计图",
+   "options": [
+    {
+     "key": "A",
+     "text": "50 台."
+    },
+    {
+     "key": "B",
+     "text": "65 台."
+    },
+    {
+     "key": "C",
+     "text": "75 台."
+    },
+    {
+     "key": "D",
+     "text": "95台."
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23802",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某学校七年级(4)班40位同学都订阅了一本杂志, $10 \\%$ 的同学订阅 《科学画报》, $40 \\%$ 的同学订阅《作文通讯》, $30 \\%$ 的同学订阅 《英语画刊》, $20 \\%$ 的同学订阅其他杂志.能表示上述数据的统计图是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "条形统计图"
+    },
+    {
+     "key": "B",
+     "text": "折线统计图"
+    },
+    {
+     "key": "C",
+     "text": "扇形统计图"
+    },
+    {
+     "key": "D",
+     "text": "以上答案均不对"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】C\n\n【解析】\n\n【分析】\n\n此题考查统计图的选择，熟练掌握条形统计图、扇形统计图和折线统计图的特点是正确选择的前提. 根据题意, 要反映七(4)班40名同学订阅各种杂志所占的百分比, 因此利用扇形统计图较好.\n\n【解答】\n\n解: 反映七(4)班同学订阅各种杂志所占的百分比, 符合扇形统计图的特点,故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23803",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是某校参加各兴趣小组的学生人数分布扇形统计图, 则参加人数最多的兴趣小组是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "棋类"
+    },
+    {
+     "key": "B",
+     "text": "书画"
+    },
+    {
+     "key": "C",
+     "text": "演艺"
+    },
+    {
+     "key": "D",
+     "text": "球类"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $D$\n\n【解析】\n\n【分析】\n\n本题考查了扇形统计图及有理数大小的比较, 读懂统计图, 从统计图中得到必要的信息是解决问题的关键. 扇形统计图直接反映部分占总体的百分比大小. 根据扇形统计图中扇形的面积越大, 参加的人数越多, 可得答案.\n\n【解答】\n\n解: $35 \\%>30 \\%>20 \\%>10 \\%>5 \\%$,\n\n参加球类的人数最多，\n\n故选: D"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23804",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知数据 $10,9,8,7,6,6,9,10,7,9,6,7,10,9,6,8,9,10,6$, 9 , 则频率为 0.5 的范围是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$5.5 \\sim 7.5$"
+    },
+    {
+     "key": "B",
+     "text": "$6.5 \\sim 8.5$"
+    },
+    {
+     "key": "C",
+     "text": "$7.5 \\sim 9.5$"
+    },
+    {
+     "key": "D",
+     "text": "$8.5 \\sim 10.5$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】\n\n【分析】\n\n本题考查了频率的计算方法, 掌握频率=频数 $\\div$ 总数是解题的关键. 根据频率的计算公式, 分别求出5.5 7.5, 6.5 8.5, 7.5 9.5, 8.5 10.5这四个组的频率, 即可作出判断.\n\n【解答】\n\n解：共有 20 个数据，\n\n其中 $5.5 \\sim 7.5$ 的频率是 $8 \\div 20=0.4$;\n\n$6.5 \\sim 8.5$ 的频率是 $5 \\div 20=0.25$;\n\n$7.5 \\sim 9.5$ 的频率是 $8 \\div 20=0.4$;\n\n$8.5 \\sim 10.5$ 的频率是 $10 \\div 20=0.5$.\n\n故选: $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23805",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知一组数据有 40 个, 把它分成 6 组, 第 1 组到第 4 组的频数分别为 $10,5,7,6$,第 5 组的频率为 0.2 , 所以第 6 组的频率为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.1"
+    },
+    {
+     "key": "B",
+     "text": "0.2"
+    },
+    {
+     "key": "C",
+     "text": "0.3"
+    },
+    {
+     "key": "D",
+     "text": "0.4"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】A\n\n【解析】解：根据第 5 组的频率是 0.2 , 其频数是 $40 \\times 0.2=8$;\n\n则第6组的频数是 $40-(10+5+7+6+8)=4$.\n\n故第6组的频率是 $\\frac{4}{40}=0.1$.\n\n故选 $A$.\n\n本题考查了频数和频率的知识, 解答本题的关键是掌握频率=频数 $\\div$ 数据总数以及各小组频数之和等于数据总数. 先根据频率 $=$ 频数 $\\div$ 总数, 以及第五组的频率是 0.2 , 可以求得第 5 组的频数; 再根据各组的频数和等于数据总数, 求得第 6 组的频数, 从而求得其频率."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23806",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知一个样本的最大值是 178 , 最小值是 155 , 对这组数据进行整理时, 若取组距为 2.3 , 则组数为 $($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "10"
+    },
+    {
+     "key": "B",
+     "text": "11"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "13"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $A$\n\n【解析】\n\n【分析】\n\n本题考查了画频数分布直方图时分组的方法, 要先求出极差, 再确定组距, 然后计算组数. 先求出该组数据最大值与最小值的差--极差, 再用极差除以组距即可得到组数.\n\n【解答】\n\n解: $\\because 178-155=23, \\frac{23}{2.3}=10, \\therefore$ 取 10 组.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23807",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "同学们, 你们都知道吸烟有害健康, 却不知被动吸烟也有害健康, 为了你我他的健康, 请不要吸烟. 如果小明同学要了解人们被动吸烟的情况, 则他选择最合适的调查方式是( ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在学校里随机调查"
+    },
+    {
+     "key": "B",
+     "text": "在社会上随机调查"
+    },
+    {
+     "key": "C",
+     "text": "普查"
+    },
+    {
+     "key": "D",
+     "text": "抽样调查"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $D$\n\n【解析】解：要了解人们被动吸烟的情况, 由于人数众多, 意义不大, 选普查不合适,在社会上和在学校里随机调查, 选择的对象不全面, 故选抽样调查.\n\n故选: D.\n\n调查方式的选择需要将普查的局限性和抽样调查的必要性结合起来, 具体问题具体分析,普查结果准确, 所以在要求精确、难度相对不大, 实验无破坏性的情况下应选择普查方式, 当考查的对象很多或考查会给被调查对象带来损伤破坏，以及考查经费和时间都非常有限时, 普查就受到限制, 这时就应选择抽样调查.\n\n本题主要考查了抽样调查和全面调查的区别, 选择普查还是抽样调查要根据所要考查的对象的特征灵活选用,一般来说, 对于具有破坏性的调查、无法进行普查、普查的意义或价值不大时, 应选择抽样调查, 对于精确度要求高的调查, 事关重大的调查往往选用普查."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23808",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "阅读对人成长的影响是巨大的, 一本好书往往能改变人的一生. 如图是某校三个年级学生人数分布的扇形统计图, 其中八年级人数为 408 人, 下表是该校学生阅读课\n外书籍情况统计表. 在图表中找出合适的信息, 计算该校学生平均每人读课外书的本数是 $(\\quad)$\n\n\n\n| 图书种类 | 频数 | 频率 |\n| :--- | :---: | :---: |\n| 科普知识 | 840 | $b$ |\n| 名人传记 | 816 | 0.34 |\n| 漫画丛书 | $a$ | 0.25 |\n| 其他 | 144 | 0.06 |",
+   "options": [
+    {
+     "key": "A",
+     "text": "2本"
+    },
+    {
+     "key": "B",
+     "text": "3本"
+    },
+    {
+     "key": "C",
+     "text": "4 本"
+    },
+    {
+     "key": "D",
+     "text": "5本"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $A$\n\n【解析】\n\n【解答】\n\n因为八年级的人数是 408 人，占比 $100 \\%-38 \\%-28 \\%=34 \\%$,\n\n所以求得全校人数有: $408 \\div 34 \\%=1200$ (人),\n\n$816 \\div 0.34=2400$ (本)\n\n所以全校学生平均每人阅读: $2400 \\div 1200=2$ (本).\n\n故选 $A$.\n\n【分析】\n\n首先求得图书的总册数, 然后求得总人数, 从而求得平均每人多少本.\n\n本题考查的是频数分布表和扇形统计图的综合运用，考查分析频数分布表和频率的求法. 扇形统计图直接反映部分占总体的百分比大小. 在众多信息中选择合适的数据是本题的解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23809",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "秀山佰胜数码城手机店 $2 \\sim 5$ 月份手机销售情况如图, 根据统计图分析, 下列说法正确的是( )\n\n手机店今年 2 - 月各月手  机销售总额交计图\n\n\n\n手机店今年 2 5 月各月音乐手机销售额占该手机店当月手机销售总额的百分比统计图",
+   "options": [
+    {
+     "key": "A",
+     "text": "手机店5月份的音乐手机销售额比 4 月份有所下降;"
+    },
+    {
+     "key": "B",
+     "text": "手机店5月份的音乐手机销售额比4月份有所上升;"
+    },
+    {
+     "key": "C",
+     "text": "手机店 5 月份的手机销售总额比 4 月份有所下降;"
+    },
+    {
+     "key": "D",
+     "text": "手机店4月份的手机销售总额比5月份有所上升."
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n【解析】\n\n【分析】\n\n此题考查条形统计图, 及折线统计图的应用, 关键是由条形统计图, 及折线统计图得出两月的音乐手机销售额与手机销售总额.\n\n【解答】\n\n解: 由条形统计图可知: 4 月、5月手机销售总额分别为 60 万元、 65 万元,由折线统计图可知: 4月、5月音乐手机销售百分比分别为 $18 \\% 、 17 \\%$,所以 4 月、 5 月音乐手机销售总额分别为 $60 \\times 0.18=10.8$ 万元、 $65 \\times 0.17=11.05$.则手机店5月份的音乐手机销售额比4月份有所上升.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23818",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "要调查下列问题, 你认为哪些适合抽样调查.\n\n(1)市场上某种食品的某种添加剂的含量是否符合国家标准;\n\n(2)调查浙江卫视节目 “奔跑吧兄弟” 的收视率;\n\n(3)调查全市中学生一天的学习时间.",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)"
+    },
+    {
+     "key": "B",
+     "text": "(1)(3)"
+    },
+    {
+     "key": "C",
+     "text": "(2)(3)"
+    },
+    {
+     "key": "D",
+     "text": "(1)(2)(3)"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】\n\n【分析】\n\n本题考查了抽样调查和全面调查的区别, 选择普查还是抽样调查要根据所要考查的对象的特征灵活选用,一般来说, 对于具有破坏性的调查、无法进行普查、普查的意义或价值不大时, 应选择抽样调查, 对于精确度要求高的调查, 事关重大的调查往往选用普查. 由普查得到的调查结果比较准确, 但所费人力、物力和时间较多, 而抽样调查得到的调查结果比较近似.\n\n【解答】\n\n解: ①食品数量较大, 不易普查, 故适合抽查;\n\n(2)人数较多, 不易普查, 故适合抽查;\n\n(3)人数较多, 不易普查, 故适合抽查.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23825",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 是根据某市2014年至2018年工业生产总值绘制的折线统计图, 观察统计图获得以下信息，其中判断错误的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2014年至2018年工业生产总值逐年增加"
+    },
+    {
+     "key": "B",
+     "text": "2018年的工业生产总值比前一年增加了40亿元"
+    },
+    {
+     "key": "C",
+     "text": "2016年与2017年每一年与前一年比, 其增长额相同"
+    },
+    {
+     "key": "D",
+     "text": "2015年至2018年, 每一年与前一年比, 2018年的增长率最大"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $D$\n\n【解析】\n\n【分析】\n\n本题考查了折线统计图, 计算增长率是解题关键, 属于基础题.\n\n根据题意结合折线统计图确定正确的选项即可.\n\n【解答】\n\n解: A.2014年至2018年间工业生产总值逐年增加, 正确, 但不符合题意;\n\nB.2018年的工业生产总值比前一年增加了40亿元, 正确, 但不符合题意;\n\nC.2016年与2017年每一年与前一年比, 其增长额相同, 正确, 但不符合题意;\n\nD.从2015年至2018年, 每一年与前一年比, 2016年的增长率最大, 错误, 故 $D$ 符合题意;\n\n故选: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23826",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图所示为我国2009～2012年财政收入增长率的折线统计图, 其中2010年我国财政收入约为83100亿元. 给出下列说法: (1)2009年我国财政收入约为83100(121.3 \\%)亿元; (2)这4年中，我国年财政收入先增后减; (3)这4年中，2009年我国财政收入最少; 4)这4年中, 2011年我国财政收入最多; (5)2012年我国财政收入约为 $83100(1+24.8 \\%)(1+12.8 \\%)$ 亿元. 其中正确的个数是 $($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0 个"
+    },
+    {
+     "key": "B",
+     "text": "1 个"
+    },
+    {
+     "key": "C",
+     "text": "2 个"
+    },
+    {
+     "key": "D",
+     "text": "3 个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】C\n\n【解析】\n\n【分析】\n\n此题主要考查了折线统计图, 根据已知图象得出财政收入增长率先增后减, 财政收入始终在增长是解题关键, 根据折线图的意义得出我国年财政收入增长率先增后减, 但是财政收入始终在增长, 分别分析各个说法即可得出答案.\n\n【解答】\n\n解: (1)2009年我国财政收入约为: $\\frac{83100}{1+21.3 \\%}$ 亿元, 故此选项错误;\n\n(2)这4年中, 我国年财政收入增长率先增后减, 但是财政收入始终增长, 故此选项错误;\n\n(3)这4年中, 2009年我国财政收入最少, 根据我国年财政收入增长率先增后减, 但是财政收入, 始终在增长, 故2009年财政最少; 故此选项正确;\n\n(4)这4年中, 根据我国年财政收入增长率先增后减, 但是始终在增长, 故2012年财政最多; 故此选项错误\n\n(5)2012年我国财政收入约为 $83100(1+24.8 \\%)(1+12.8 \\%)$ 亿元, 此选项正确;\n故正确的有 2 个.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23827",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某地区经过一年的新农村建设, 农村的经济收入增加了一倍, 实现翻番, 为更好地了解该地区农村的经济收入变化情况, 统计了该地区新农村建设前后农村的经济收入构成比例, 得到扇形统计图如图所示:\n\n\n\n建设前经济收人构成情况\n\n\n\n建设后经济收人构成情况\n\n则下面结论中不正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "新农村建设后, 养殖收入与第三产业收入的总和超过了经济收入的一半"
+    },
+    {
+     "key": "B",
+     "text": "新农村建设后, 其他收入增加了一倍以上"
+    },
+    {
+     "key": "C",
+     "text": "新农村建设后, 养殖收入增加了一倍"
+    },
+    {
+     "key": "D",
+     "text": "新农村建设后, 种植收入减少"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】[分析]\n\n设建设前经济收入为 $a$, 建设后经济收入为 $2 a$. 通过选项逐一分析新农村建设前后, 经济收入情况, 利用数据推出结果.\n\n本题主要考查扇形统计图的应用, 设元根据已知数据依次求出所需结果进行比对是本题解题关键.\n\n[详解]\n\n解: 设建设前经济收入为 $a$, 建设后经济收入为 $2 a$.\n\nA.建设后, 养殖收入与第三产业收入总和为 $30 \\%+28 \\%=58 \\%>50 \\%$, 故 A 项正确;\n\nB.建设后, 其他收入为 $5 \\% \\times 2 a=10 \\% a$,\n\n建设前, 其他收入为 $4 \\% a$,\n\n故 $10 \\% a \\div 4 \\% a=2.5>2$, 故 $B$ 项正确;\n\nC.建设后, 养殖收入为 $30 \\% \\times 2 a=60 \\% a$,\n\n建设前, 养殖收入为 $30 \\% a$,\n\n故 $60 \\% a \\div 30 \\% a=2$, 故 C 项正确;\n\nD. 种植收入 $37 \\% \\times 2 a-60 \\% a=14 \\% a>0$,\n\n故建设后, 种植收入增加, 故 $D$ 项错误.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23828",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "为积极响应我市创建 “全国卫生城市” 的号召, 某校1500名学生参加了卫生知识竞赛, 成绩记为 $A 、 B 、 C 、 D$ 四等, 从中随机抽取了部分学生成绩进行统计, 绘制成如图两幅不完整的统计图表, 根据图表信息, 以下说法不正确的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$D$ 等所在扇形的圆心角为 $15^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "样本容量是 200"
+    },
+    {
+     "key": "C",
+     "text": "样本中 $C$ 等所占百分比是 $10 \\%$"
+    },
+    {
+     "key": "D",
+     "text": "估计全校学生成绩为 $A$ 等大约有 900 人"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】A\n\n【解析】\n\n【分析】\n\n本题考查的是条形统计图和扇形统计图的综合运用, 读懂统计图, 从不同的统计图中得到必要的信息是解决问题的关键. 条形统计图能清楚地表示出每个项目的数据; 扇形统计图直接反映部分占总体的百分比大小.\n\n结合统计图的数据, 正确的分析求解即可得出答案.\n\n【解答】\n\n解: 样本容量是 $50 \\div 25 \\%=200$, 故 $B$ 正确;\n\n样本中 $C$ 等所占百分比是 $\\frac{20}{200} \\times 100 \\%=10 \\%$, 故 $C$ 正确;\n\n估计全校学生成绩为 $A$ 等大约有 $1500 \\times 60 \\%=900$ 人, 故 $D$ 正确;\n\n$D$ 等所在扇形的圆心角为 $360^{\\circ} \\times(1-60 \\%-25 \\%-10 \\%)=18^{\\circ}$, 故 $A$ 不正确.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23829",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将 20 个数据分成 8 个组, 如下表, 则第 6 组的频数为 ( )\n\n| 组号 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 频数 | 3 | 1 | 1 | 3 | 2 |  | 3 | 2 |",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】\n\n【分析】\n\n本题考查了频数与频率, 主要利用了总频数等于各组频数的和, 是基础题.\n\n根据总频数之和等于 20 列式计算即可得解.\n\n【解答】\n\n解: $\\because 20-3-1-1-3-2-3-2$,\n\n$=20-15$,\n\n$=5$,\n\n$\\therefore$ 第6组的频数为 5 .\n\n故选: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23831",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校120名学生某一周用于阅读课外书籍的时间的频数分布直方图如图所示. 其中阅读时间是 $8-10$ 小时的组频数和组频率分别是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "15 和 0.125"
+    },
+    {
+     "key": "B",
+     "text": "15 和 0.25"
+    },
+    {
+     "key": "C",
+     "text": "30 和 0.125"
+    },
+    {
+     "key": "D",
+     "text": "30 和 0.25"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】解: 由频数分布直方图可知, 阅读时间是 $8-10$ 小时的频率 $=0.125 \\times 2=0.25$,频数为 $120 \\times 0.25=30$,\n\n故选 $D$.\n\n根据频数分布直方图将第4组的频率与组距的商乘以2可得其频率, 再把总人数乘以该组的频率即可得.\n\n本题主要考查频数(率)分布直方图, 解题的关键是掌握频率 $=$ 频数 $\\div$ 总数."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23834",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将数据 $83,85,87,89,84,85,86,88,87$ 分组, 86.5～88.5这一组的频数是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 ."
+    },
+    {
+     "key": "B",
+     "text": "3 ."
+    },
+    {
+     "key": "C",
+     "text": "4 ."
+    },
+    {
+     "key": "D",
+     "text": "0.3."
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】B\n\n【解析】解: 将数据 $83,85,87,89,84,85,86,88,87$ 分组,则落在 $86.5 ７ 88.5$ 这一组中的数据有 $87,88,87$, 一共3个.\n\n数出数据落在 $86.5 \\sim 88.5$ 这一组中的个数即可.\n\n本题考查了频数：频数是指每个对象出现的次数. 一般称落在不同小组中的数据个数为该组的频数, 频数与数据总数的比值为频率."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23835",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校对学生睡眠时间进行调查后, 将所得的数据分成 5 组, 第一组的频率是 0.18 ,第二、三、四组的频率和为 0.62 , 则第五组的频率是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0.09 ."
+    },
+    {
+     "key": "B",
+     "text": "0.20 ."
+    },
+    {
+     "key": "C",
+     "text": "0.31 ."
+    },
+    {
+     "key": "D",
+     "text": "0.38 ."
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n【解析】\n\n【分析】\n\n本题考查频率和频数的知识, 属于基础题, 比较简单.\n\n【解答】\n\n解: $\\because$ 第一组的频率是 0.18 , 第二、三、四小组的频率和为 0.62 ,\n\n$\\therefore$ 第五组的频率是 $1-0.18-0.62=0.20$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23859",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "为了了解本校七年级700名学生上学期参加社会实践活动的时间, 随机对该年级 50 名学生进行了调查. 根据收集的数据绘制了频数分布直方图, 则以下说法正确的是\n\n( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "学生参加社会实践活动时间最多的是 $16 h$"
+    },
+    {
+     "key": "B",
+     "text": "学生参加社会实践活动的时间大多数是 $12 \\sim 14 h$"
+    },
+    {
+     "key": "C",
+     "text": "学生参加社会实践活动时间不少于 $10 h$ 的为 $84 \\%$"
+    },
+    {
+     "key": "D",
+     "text": "由样本可以估计全年级 700 人中参加社会实践活动时间为 $6 \\sim 8 h$ 的大约有 26 人"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n【解析】解: $A$ 、最后一个小组的时间范围为 $14 \\sim 16 h$, 但不代表一定有活动时间为 $16 h$的同学, 故 $A$ 错误;\n\nB、 $18 \\div 50=36 \\%<50 \\%$, 故 B 错误;\n\nC、 $(14+18+10) \\div 50=84 \\%$, 故 C 正确.\n\nD、 $700 \\times \\frac{2}{50}=28$, 故 $D$ 错误.\n\n故选: $C$.\n\n阅读频数分布直方图, 根据直方图中获取的信息进行判断即可.\n\n本题主要考查的是频数分布直方图的认识, 能够从直方图中获取有效信息是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23860",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某班 50 名同学参加一次科技知识竞赛, 将竞赛成绩整理后分为五个组, 如图所示, 画出频数分布直方图, 已知图中从左到右前四个小组的频率依次是 $0.04,0.16,0.32$ 和 0.28 , 则第五组的频\n\n\n数是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "20"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "16"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n【解析】解: 第五组的频率是 $1-(0.04+0.16+0.32+0.28)=0.2$,\n\n则第五组的频数是 $50 \\times 0.2=10$.\n\n故选: $C$.\n\n根据各小组频率之和等于 1 可知则第五组的频率是 $1-(0.04+0.16+0.32+0.28)=$ 0.2 , 则即可求得第五组的频数.\n\n本题考查读频数分布直方图的能力和利用统计图获取信息的能力. 利用统计图获取信息时, 必须认真观察、分析、研究统计图, 才能作出正确的判断和解决问题, 同时考查对频率、频数灵活运用的综合考查, 各小组频数之和等于数据总和, 各小组频率之和等于1"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23884",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对甲、乙两户家庭全年各项支出的统计如图所示, 已知甲户居民的衣着支出与乙户相同, 下面根据统计, 对两户家庭教育支出的费用做出判断, 正确的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲比乙大"
+    },
+    {
+     "key": "B",
+     "text": "乙比甲大"
+    },
+    {
+     "key": "C",
+     "text": "甲、乙一样大"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n【解析】解; 由条形统计图, 得\n\n衣着支出为 1200 元, 教育支出为 1200 元.\n\n由甲户居民的衣着支出与乙户相同, 得\n\n乙户的衣着支出为 1200 元,\n\n乙户的总支出为 $1200 \\div 20 \\%=6000$ 元,\n\n乙户的教育支出为 $6000 \\times 25 \\%=1500$ 元,\n\n$\\because 1500>1200$,\n\n$\\therefore$ 乙户的教育支出大.\n\n故选: $B$.\n\n观察条形统计图, 可得衣着支出, 教育支出, 根据衣着支出相同, 用衣着支出除以衣着所占的百分比, 可得乙户的支出, 根据乙户的支出乘以教育所占的百分比, 可得乙户的教育支出, 根据有理数的大小比较, 可得答案.\n\n本题考查的是条形统计图和扇形统计图的综合运用, 读懂统计图, 从不同的统计图中得到必要的信息是解决问题的关键. 条形统计图能清楚地表示出每个项目的数据; 扇形统计图直接反映部分占总体的百分比大小."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23885",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "为了解我校 800 名学生的身高, 从中抽取了 100 名学生对其身高进行统计分析, 则下列说法正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "800 名学生是总体"
+    },
+    {
+     "key": "B",
+     "text": "每个学生是个体"
+    },
+    {
+     "key": "C",
+     "text": "100 名学生是抽取的一个样本"
+    },
+    {
+     "key": "D",
+     "text": "每个学生的身高是个体"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】\n\n【分析】\n\n本题考查了总体、个体、样本、样本容量, 解题要分清具体问题中的总体、个体与样本,关键是明确考查的对象. 总体、个体与样本的考查对象是相同的, 所不同的是范围的大小. 样本容量是样本中包含的个体的数目, 不能带单位.\n\n总体是指考查的对象的全体, 个体是总体中的每一个考查的对象, 样本是总体中所抽取的一部分个体, 而样本容量则是指样本中个体的数目. 我们在区分总体、个体、样本、样本容量, 这四个概念时, 首先找出考查的对象. 从而找出总体、个体. 再根据被收集数据的这一部分对象找出样本, 最后再根据样本确定出样本容量.\n\n【解析】\n\n解: $A .800$ 名学生的身高是总体, 故 $A$ 错误;\n\nB.每个学生的身高是个体, 故 $B$ 错误;\n\nC.100名学生的身高是抽取的一个样本, 故 $C$ 错误;\n$D$.每个学生的身高是个体, 故 $D$ 正确.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1882",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "点 $A_{1} 、 A_{2} 、 A_{3} 、 A_{4} 、 \\ldots 、 A_{n}(n$ 为正整数 $)$ 都在数轴上. 点 $A_{1}$ 在原点 $O$ 的左边, 且 $A_{1} O=1$;点 $A_{2}$ 在点 $A_{1}$ 的右边, 且 $A_{2} A_{1}=2$; 点 $A_{3}$ 在点 $A_{2}$ 的左边, 且 $A_{3} A_{2}=3$; 点 $A_{4}$ 在点 $A_{3}$ 的右边, 且 $A_{4} A_{3}=4 ； \\ldots ，$ 依照上述规律，点 $A_{2016} 、 A_{2017}$ 所表示的数分别为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2016 、-2017$"
+    },
+    {
+     "key": "B",
+     "text": "$-2016 、 2017$"
+    },
+    {
+     "key": "C",
+     "text": "$1008 、-1009$"
+    },
+    {
+     "key": "D",
+     "text": "$1008 、-1008$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】解: 由题可得, $A_{1}$ 表示的数为 $-1, A_{2}$ 表示的数为 $1, A_{3}$ 表示的数为 $-2, A_{4}$ 表示的数为 2 , $\\cdots \\cdots$\n\n当 $n$ 为奇数时, $A_{n}$ 表示的数为 $-\\frac{1}{2}(n+1)$;\n\n当 $n$ 为偶数时, $A_{n}$ 表示的数为 $\\frac{1}{2} n$;\n\n$\\therefore$ 点 $A_{2016}$ 所表示的数为 1008 , 点 $A_{2017}$ 所表示的数为 -1009 ,\n\n故选: $C$.\n\n依据 $A_{1}$ 表示的数为 $-1, A_{2}$ 表示的数为 $1, A_{3}$ 表示的数为 $-2, A_{4}$ 表示的数为 $2, \\ldots \\ldots$ 即可得出规律:当 $n$ 为奇数时, $A_{n}$ 表示的数为 $-\\frac{1}{2}(n+1)$; 当 $n$ 为偶数时, $A_{n}$ 表示的数为 $\\frac{1}{2} n$, 进而得到答案.本题主要考查了数轴, 规律型: 数字的变化类, 认真观察、仔细思考, 善用联想是解决这类问题的方法, 通常将数字与序号建立数量关系或者与前后数字进行简单运算, 从而得出公式."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1979",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是我市今年 2 月份连续 7 天的最高气温与最低气温的变化图, 根据图中信息可知, 这 7 天中温差最大的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "星期一"
+    },
+    {
+     "key": "B",
+     "text": "星期三"
+    },
+    {
+     "key": "C",
+     "text": "星期五"
+    },
+    {
+     "key": "D",
+     "text": "星期日"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题考查的是有理数的大小比较, 有理数的减法, 有理数的加法的有关知识, 求出每天的最高气温与最低气温的差, 再比较大小即可.\n\n## 【解答】\n\n解: :由折线统计图可知, 周一的日温差 $=8^{\\circ} \\mathrm{C}+1^{\\circ} \\mathrm{C}=9^{\\circ} \\mathrm{C}$;\n\n周二的日温差 $=7^{\\circ} \\mathrm{C}+2^{\\circ} \\mathrm{C}=9^{\\circ} \\mathrm{C}$;\n\n周三的日温差 $=9^{\\circ} \\mathrm{C}+1^{\\circ} \\mathrm{C}=10^{\\circ} \\mathrm{C}$;\n\n周四的日温差 $=9^{\\circ} \\mathrm{C}$;\n\n周五的日温差 $=11^{\\circ} \\mathrm{C}-2^{\\circ} \\mathrm{C}=9^{\\circ} \\mathrm{C}$;\n\n周六的日温差 $=13^{\\circ} \\mathrm{C}-3^{\\circ} \\mathrm{C}=10^{\\circ} \\mathrm{C}$;\n\n周日的日温差 $=10^{\\circ} \\mathrm{C}+1^{\\circ} \\mathrm{C}=11^{\\circ} \\mathrm{C}$,\n\n$\\therefore$ 这 7 天中最大的日温差是 $11^{\\circ} \\mathrm{C}$, 即是星期日.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2157",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果从一卷粗细均匀的电线上截取 $1 m$ 长的电线, 称得它的质量为 $a g$, 再称得剩余电线的质量为 $b g ，$ 那么原来这卷电线的总长度是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{b+1}{a} m$"
+    },
+    {
+     "key": "B",
+     "text": "$\\left(\\frac{b}{a}+1\\right) m$"
+    },
+    {
+     "key": "C",
+     "text": "$\\left(\\frac{a+b}{a}+1\\right) m$"
+    },
+    {
+     "key": "D",
+     "text": "$\\left(\\frac{a}{b}+1\\right) m$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题主要考查了列代数式的知识点, 解决问题的关键是读懂题意, 找到所求量的等量关系列出代数式; 先根据长度 $=\\frac{\\text { 质量 }}{\\text { 每米质量 }}$ 求得剩余的长度, 然后再加 1 . 首先根据 $1 \\mathrm{~m}$ 长的电线, 称得它的质量为 $a g$, 则剩余电线的质量为 $b g$, 其长度是 $\\frac{b}{a} m$, 根据题意可求得总长度.\n\n## 【解答】\n\n解: 根据题意得: $1 m$ 长的电线, 称得它的质量为 $a g$,\n\n那么剩余电线的质量为 $b g$, 其长度是 $\\frac{b}{a} m$,\n\n所以这卷电线的总长度是 $\\left(\\frac{b}{a}+1\\right) m$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2329",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一种面粉的质量标识为 “ $25 \\pm 0.25 \\mathrm{~kg}$ ” , 则下列面粉中合格的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$24.70 \\mathrm{~kg}$"
+    },
+    {
+     "key": "B",
+     "text": "$25.30 \\mathrm{~kg}$"
+    },
+    {
+     "key": "C",
+     "text": "$24.80 \\mathrm{~kg}$"
+    },
+    {
+     "key": "D",
+     "text": "$25.51 \\mathrm{~kg}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n此题考查正负数在实际生活中的应用, 解题关键是理解 “正” 和 “负” 的相对性, 确定一对具有相反意义的量. 在一对具有相反意义的量中, 先规定其中一个为正, 则另一个就用负表示.\n\n## 【解答】\n\n解: “ $25 \\pm"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2876",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某工程队共有 27 人, 每天每人可挖土 4 方, 或运土 5 方, 为使每天挖出的土正好运完, 应分配挖土和运土的人分别是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "12 人， 15 人"
+    },
+    {
+     "key": "B",
+     "text": "14 人， 13 人"
+    },
+    {
+     "key": "C",
+     "text": "15 人， 12 人"
+    },
+    {
+     "key": "D",
+     "text": "13 人， 14 人"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设分配挖土 $x$ 人，运土 $y$ 人，\n\n则 $\\left\\{\\begin{array}{l}x+y=27 \\\\ 4 x=5 y\\end{array}\\right.$,\n\n解得 $\\left\\{\\begin{array}{l}x=15 \\\\ y=12\\end{array}\\right.$,\n\n$\\therefore$ 应分配挖土 15 人，运土 12 人.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2666",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021・峄城区期末）李阳同学某周中每天背得的单词分别是： 16 个、 19 个、 15 个、 18 个、 22 个、 30 个、 26 个,为了反映他这一周所背得的单词变化情况，制作最简捷最合适的统计图应该是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "折线图"
+    },
+    {
+     "key": "B",
+     "text": "条形图"
+    },
+    {
+     "key": "C",
+     "text": "扇形图"
+    },
+    {
+     "key": "D",
+     "text": "直方图"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "据折线统计图的特点: (1)能清楚地反映事物的变化情况. (2)显示数据变化趋势可得答案.\n\n【答案】解：根据折线图的特点可得制作最简捷最合适的统计图, 故选: A.\n\n【点睛】此题主要考查了统计图的选择, 关键是掌握扇形统计图的特点:\n\n(1)用扇形的面积表示部分在总体中所占的百分比. (2)易于显示每组数据相对于总数的大小.\n\n条形统计图的特点: (1)条形统计图能清楚地表示出每个项目中的具体数目. (2)易于比较数据之间的差别. 折线统计图的特点: (1)能清楚地反映事物的变化情况. (2)显示数据变化趋势."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2667",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021 秋・石狮市期末） “开开心心”商场 2021 年 1 4 月的销售总额如图 1, 其中 $A$ 商品的销售额占当月销售总额的百分比如图 2.\n\n\n\n图1\n\n\n\n图2\n\n根据图中信息, 有以下四个结论, 推断不合理的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$1 \\sim 4$ 月该商场的销售总额为 290 万元"
+    },
+    {
+     "key": "B",
+     "text": "2 月份 $A$ 商品的销售额为 12 万元"
+    },
+    {
+     "key": "C",
+     "text": "$1 \\sim 4$ 月 $A$ 商品的销售额占当月销售总额的百分比最低的是 4 月份"
+    },
+    {
+     "key": "D",
+     "text": "$2 \\sim 4$ 月 $A$ 商品的销售额占当月销售总额的百分比与 1 月份相比都下降了"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "结合图 1 是 $1 \\sim 4$ 月的销售总额, 图 2 是 $A$ 商品的销售额占当月销售总额的百分比, 逐一判断即可.\n\n【答案】解: A.1 4 月该商场的销售总额为 290 万元，故 $A$ 不符合题意;\n\nB. 2 月份 $A$ 商品的销售额为 12 万元，故 $B$ 不符合题意;\n\nC. $1 \\sim 4$ 月 $A$ 商品的销售额占当月销售总额的百分比最低的是 2 月份, 故 $C$ 符合题意;\n\n$D .2 \\sim 4$ 月 $A$ 商品的销售额占当月销售总额的百分比与 1 月份相比都下降了, 故 $D$ 不符题意; 故选: $C$.\n\n【点睛】本题考查了频数与频率, 读懂图 1 和图 2 的信息是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2674",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2021 秋・宜宾期末) 某学校对八年级 1 班 50 名学生进行体能评定, 进行了“长跑”、“立定跳远”、 “跳高” 的测试，根据测试总成绩划分体能等级，等级分为“优秀”、“良好”、“合格”、“较差”四个等级，该班级 “优秀” 的有 28 人，“良好”的有 15 人，“合格” 的有 5 人，则该班级学生这次体能评定为 “较差” 的频率是 ( $\\quad ）$",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "0.02"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "0.04"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "求出: “较差” 的人数, 再根据频率 定义求解即可.\n\n【答案】解: “较差” 的人数 $=50-28-15-5=2$,\n\n$\\therefore$ 能评定为 “较差” 的频率 $=\\frac{2}{50}=0.04$, 故选: $D$.\n\n【点睛】本题考查频数与频率，解题的关键是理解频率的定义，属于中考常考题型."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2682",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021 秋・成都期末）为了解本地区老年人的健康状况，下列选取的调查对象最合适的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在公园里调查 100 名老人"
+    },
+    {
+     "key": "B",
+     "text": "在广场舞队伍里调查 100 名老人"
+    },
+    {
+     "key": "C",
+     "text": "在医院调查 100 名老人"
+    },
+    {
+     "key": "D",
+     "text": "在派出所的户籍网随机调查 100 名老人"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据抽样调查样本抽取原则, 结合具体问题情境进行判断即可.\n\n【答案】解：根据样本抽取的代表性、广泛性可得,\n\n为了解本地区老年人的健康状况,\n\n“在公园里调查 100 名老人” 不具有代表性, 因此选项 $A$ 不符合题意;\n\n“在广场舞队伍里调查 100 名老人” 也不具有代表性, 因此选项 $B$ 不符合题意;\n\n“在医院调查 100 名老人” 不具有代表性, 因此选项 C 不符合题意;\n\n“在派出所的户籍网随机调查 100 名老人” 具有代表性和普遍性, 因此选项 $D$ 符合题意; 故选: $D$.\n\n【点睛】本题考查调查收集数据的过程与方法, 理解抽样的普遍性、代表性和广泛性是正确解答的前提."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2683",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2022・鹿城区校级一模) 如图是某种学生快餐的营养成分统计图, 若脂肪有 $30 g$, 则蛋白质有 ( )\n\n## 某种学生快餐营养成分统计图图",
+   "options": [
+    {
+     "key": "A",
+     "text": "$135 g$"
+    },
+    {
+     "key": "B",
+     "text": "$130 \\mathrm{~g}$"
+    },
+    {
+     "key": "C",
+     "text": "$125 g$"
+    },
+    {
+     "key": "D",
+     "text": "$120 g$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意和扇形统计图中的数据, 用 $30 \\div 10 \\%$ 计算可以得到快餐的营养成分的总质量,再乘以蛋白质所占的百分比, 即可得到快餐中蛋白质的质量.\n\n【答案】解：由题意可得， $30 \\div 10 \\% \\times 45 \\%=300 \\times 0.45=135(g)$,即快餐中蛋白质有 135 克, 故选: $A$.\n\n【点睛】本题考查扇形统计图, 读懂统计图, 从统计图中得到必要的数据是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2684",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校为了了解七年级学生课业负担的情况, 随机抽取了 50 名七年级学生, 调查学生每天完成课外作业所需的平均时间，并绘制了如图所示的频数分布直方图. 根据图中信息，完成课外作业所需时间在 $1.5 \\sim 2$ 小时的频数是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "15"
+    },
+    {
+     "key": "B",
+     "text": "10"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据频数分布直方图可以知道完成课外作业所需时间在 $1.5-2$ 小时的频数.\n\n【答案】解: 根据频数分布直方图可以知道课外作业所需时间在 $1.5-2$ 小时的频数是 $50-15-20-5$ $=10$. 故选: $B$.\n\n【点睛】本题考查频数分布直方图, 解答本题的关键是明确题意, 利用数形结合的思想解答."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2685",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021 秋・全州县期末）自新冠肺炎疫情暴发以来，我国人民上下一心，团结一致，基本控制住了疫情. 然而，全球新冠肺炎疫情依然严重，境外许多国家的疫情尚在继续蔓延，疫情防控不可松解．如图是某国截止 5 月 31 日新冠病毒感染人数的折线统计图. 下列不正确的结论是 ( )\n\n新冠病毒感染人数统计图",
+   "options": [
+    {
+     "key": "A",
+     "text": "20 岁以下感染人数最少"
+    },
+    {
+     "key": "B",
+     "text": "60 岁 -79 岁以上感染人数最多"
+    },
+    {
+     "key": "C",
+     "text": "60 岁 -79 岁感染人数为 4.5 万人"
+    },
+    {
+     "key": "D",
+     "text": "60 岁 -79 岁感染人数为 9 万人"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据折线统计图数据逐一判断即可.\n\n【答案】解：由折线统计图可知, 20 岁以下感染人数最少, 故选项 $A$ 不合题意;\n\n60 岁 - 79 岁以上感染人数最多, 故选项 $B$ 不合题意;\n\n60 岁 - 79 岁感染人数为 9 万人, 故选项 $C$ 符合题意, 选项 $D$ 不合题意; 故选: C.\n\n【点睛】此题主要考查了折线统计图, 关键是掌握折线图不但可以表示出数量的多少, 而且能够清楚\n地表示出数量的增减变化情况."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2686",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2021 秋-惠安县期末) 某班共有 60 位同学, 班长把全班同学秋游地点的普查情况绘制成扇形统计图, 得知想去 “湖心岛 “秋游的人数所占扇形的圆心角为 $60^{\\circ}$ ，则下列说法正确的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "想去 “湖心岛” 的人数占全班同学的 $60 \\%$"
+    },
+    {
+     "key": "B",
+     "text": "想去 “湖心岛” 的同学有 36 人"
+    },
+    {
+     "key": "C",
+     "text": "想去 “湖心岛” 的人数肯定最多"
+    },
+    {
+     "key": "D",
+     "text": "想去 “湖心岛” 的人数占全班同学的 $\\frac{1}{6}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用 $60^{\\circ}$ 除以 $360^{\\circ}$ 可得想去 “湖心岛” 的人数占全班同学的百分比, 从而判断 $A$; 用总人数乘以 $60^{\\circ}$ 占周角的比例可判断 $B$; 仅根据想去 “湖心岛” 的人数占全班同学的度数无法判断其是否最多; 用 $60^{\\circ}$ 除以周角度数可判断 $D$.\n\n【答案】解：由想去 “湖心岛 “秋游的人数所占扇形的圆心角为 $60^{\\circ}$ 知, 想去 “湖心岛” 的人数占全班同学的 $\\frac{60^{\\circ}}{360^{\\circ}} \\times 100 \\%=16.67 \\%$, 故 $A$ 选项不符合题意;\n\n想去 “湖心岛” 的同学有 $60 \\times \\frac{60^{\\circ}}{360^{\\circ}}=10$ (人), 故 $B$ 选项不符合题意;\n\n想去 “湖心岛” 的人数不一定是最多的, 故 $C$ 选项不符合题意;\n\n想去 “湖心岛” 的人数占全班同学的 $\\frac{60^{\\circ}}{360^{\\circ}}=\\frac{1}{6}$, 故 $D$ 选项符合题意; 故选: $D$.\n\n【点睛】本题主要考查扇形统计图, 扇形统计图是用整个圆表示总数用圆内各个扇形的大小表示各部分数量占总数的百分数. 通过扇形统计图可以很清楚地表示出各部分数量同总数之间的关系. 用整个圆的面积表示总数（单位 1），用圆的扇形面积表示各部分占总数的百分数."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2951",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列统计活动中不适宜用问卷调查的方式收集数据的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "某停车场中每天停放的蓝色汽车的数量"
+    },
+    {
+     "key": "B",
+     "text": "七年级同学家中电视机的数量"
+    },
+    {
+     "key": "C",
+     "text": "每天早晨同学们起床的时间"
+    },
+    {
+     "key": "D",
+     "text": "各种手机在使用时所产生的辐射"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$A$ 、停车场中停放的蓝色汽车的数量可以进行统计具体数目, 故本选项不符合题意;\n\n$B 、$ 七年级同学家中电视机得数量可以进行统计, 故本选项不符合题意;\n\n$C 、$ 同学每天起床的时间可以进行统计，故本选项不符合题意;\n\n$D$ 、各种手机在使用时所产生的辐射只能进行估计辐射结果，故本选项符合题意;\n\n故选: $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2952",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 是根据某市 2010 年至 2014年工业生产总值绘制的折线统计图, 观察统计图获得以下信息,其中信息判断错误的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "2010 年至 2014 年间工业生产总值逐年增加"
+    },
+    {
+     "key": "B",
+     "text": "2014 年的工业生产总值比前一年增加了 40 亿元"
+    },
+    {
+     "key": "C",
+     "text": "2012 年与 2013 年每一年与前一年比，其增长额相同"
+    },
+    {
+     "key": "D",
+     "text": "从 2011 年至 2014 年，每一年与前一年比，2014年的增长率最大\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$A .2010$ 年至 2014 年间工业生产总值逐年增加, 正确, 不符合题意;\n\nB. 2014 年的工业生产总值比前一年增加了 40 亿元, 正确, 不符合题意;\n\nC. 2012 年与 2013 年每一年与前一年比, 其增长额相同, 正确, 不符合题意;\n\nD.从 2011 年至 2014 年, 每一年与前一年比, 2012 年的增长率最大, 错误, 故 $D$ 符合题意;\n\n故选: $D$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2962",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列调查中, 适宜全面调查的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "了解某班学生的视力情况"
+    },
+    {
+     "key": "B",
+     "text": "了解某批次汽车的抗撞击能力"
+    },
+    {
+     "key": "C",
+     "text": "了解春节联欢晚会的收视率"
+    },
+    {
+     "key": "D",
+     "text": "了解池塘中现有鱼的数量"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A. 了解某班学生的视力情况, 适合全面调查, 本选项符合题意;\n\nB. 了解某批次汽车的抗撞击能力, 适合抽样调查, 本选不项符合题意;\n\nC. 了解春节联欢晚会的收视率, 适合抽样调查, 本选不项符合题意;\n\nD. 了解池塘中现有鱼的数量, 适合抽样调查, 本选不项符合题意;\n\n故选 $A$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2968",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是某晚报 “百姓热线”一周内接到热线电话的统计图, 其中有关环境保护话题的电话最多,\n\n\n\n共 70 个.则本周 “百姓热线”共接到热线电话有 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "350 个"
+    },
+    {
+     "key": "B",
+     "text": "200 个"
+    },
+    {
+     "key": "C",
+     "text": "180 个"
+    },
+    {
+     "key": "D",
+     "text": "150 个"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$70 \\div 35 \\%=200$,\n\n故选 $B$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2969",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某市股票在七个月之内增长率的变化状况如图所示, 则下列结论正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 月股票票值比 1 月股票值降低 $10.5 \\%$"
+    },
+    {
+     "key": "B",
+     "text": "这七个月中 1 月份的股票涨到最高"
+    },
+    {
+     "key": "C",
+     "text": "这七个月中，每月的股票不断上涨"
+    },
+    {
+     "key": "D",
+     "text": "这七个月中, 股票有涨有跌"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "2 月股票票值比 1 月股票值增长了 $10.5 \\%$, 在这七个月中, 股票的增长率始终是正数, 则每月的股票不断上涨，所以 $A 、 B 、 D$ 都错误，只有 $C$ 正确.\n\n故选: $C$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2970",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "学习了统计知识后, 数学兴趣小组的同学调查了若干名家长对 “初中学生带手机上学” 现象的看法, 统计整理并制作了如图所示的条形统计图和扇形统计图. 依据图中信息, 得出下列结论, 其中正确的是 $(\\quad)$\n\n\n\n图 $10-1-7$",
+   "options": [
+    {
+     "key": "A",
+     "text": "接受这次调查的家长人数为 180 人"
+    },
+    {
+     "key": "B",
+     "text": "在扇形统计图中, “不赞同” 的家长部分所对应的扇形圆心角大小为 $135^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "表示 “无所谓” 的家长人数为 60 人"
+    },
+    {
+     "key": "D",
+     "text": "表示 “很赞同” 的家长人数为 20 人"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意得: 调查总家长有 $50 \\div 25 \\%=200$ (人);\n\n在扇形统计图中, “不赞同” 的家长部分所对应的扇形圆心角为 $\\frac{90}{200} \\times 360^{\\circ}=162^{\\circ}$;\n\n表示 “无所谓” 的家长人数为 $200 \\times 20 \\%=40$ (人);\n\n表示 “很赞同” 的家长人数为 $200-(40+50+90)=200-180=20$ (人).\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2972",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列说法正确的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "某个对象出现的次数称为频率"
+    },
+    {
+     "key": "B",
+     "text": "要了解某品牌运动鞋使用寿命可用普查"
+    },
+    {
+     "key": "C",
+     "text": "没有水分种子发芽是随机事件"
+    },
+    {
+     "key": "D",
+     "text": "折线统计图用于表示数据变化的特征和趋势"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "某个对象出现的次数称为频数, $A$ 错误;\n\n要了解某品牌运动鞋使用寿命可用抽样调查, $B$ 错误;\n\n没有水分种子发芽是不可能事件， $C$ 错误;\n\n折线统计图用于表示数据变化的特征和趋势, $D$ 正确.\n\n故选 $D$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2973",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对频数分布直方图的下列认识, 不正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "每小组条形图的横宽等于这组的组距"
+    },
+    {
+     "key": "B",
+     "text": "每小组条形图的纵高等于这组的频数"
+    },
+    {
+     "key": "C",
+     "text": "每小组条形图的面积等于这组的频率"
+    },
+    {
+     "key": "D",
+     "text": "所有小组条形图的个数等于数据分组整理的组数"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在频数分布直方图中, 每小组条形图的横宽等于这组的组距, 故选项 $A$ 正确;\n\n在频数分布直方图中, 每小组条形图的纵高等于这组的频数, 故选项 $B$ 正确;\n\n\n错误;\n\n在频数分布直方图中, 所有小组条形图的个数等于数据分组整理的组数, 故选项 $D$ 正确;\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2974",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "近来年我市政府不断加大对城市绿化的经济投入,使全市绿地面积不断增加, 从 2006 年底到 2008 年底城市绿地面积变化如图所示，根据图中提供的信息，下列说法: (1)2007年绿地面积比 2006 年增长 $9 \\% ;$ (2)2008年的年增长率比 2007 年的年增长率大; (3这两年绿地面积的年平均增长率\n\n\n\n是 $10 \\%$, 其中正确的个数有 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "0 个"
+    },
+    {
+     "key": "B",
+     "text": "1 个"
+    },
+    {
+     "key": "C",
+     "text": "2 个"
+    },
+    {
+     "key": "D",
+     "text": "3 个"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)2007年绿地面积比 2006 年增长 $\\frac{327-300}{300}=9 \\%$, 正确;\n\n(2)2008年的年增长率是 $\\frac{363-327}{327} \\approx 11 \\%>9 \\%$, 所以比 2007 年的年增长率大, 正确;\n\n(3)这两年绿地面积的年平均增长率是 $\\frac{9 \\%+11 \\%}{2}=10 \\%$, 正确.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "计数",
+    "knowledge_points": [
+     "计数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

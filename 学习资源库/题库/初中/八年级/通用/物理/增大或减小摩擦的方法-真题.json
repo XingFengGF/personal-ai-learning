@@ -1,0 +1,126 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b6e1c643ca9f4f2fbcf87b53b471eef9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "请你解释装修时几个常见的现象（1）现象一：屋内开着的门，从窗口进来的一阵风吹过后，如图甲所示，门会自动关上、你用什么物理知识解释：；（2）现象二：当门关上时，有时门会被风吹开，而在门与门概之间垫上几层纸后，如图乙所示，门不会被吹开，主要原因是：；（3）现象三：如图丙所示，用固定在墙上的三角支架ABC放置空调整外机。​​​​​​​‌如果A处螺钉松脱，则支架会绕点倾翻。已知AB长40cm，AC长30cm，室外机的重力为300N，正好处在AB中点处，则A处螺钉的水平拉力为N（支架重力不计）。为了安全，室外机的位置应尽（选填“靠近”或“远离”）墙壁。",
+   "options": [],
+   "answer": {
+    "value": "见解析；见解析；C；200；靠近；",
+    "values": [
+     "见解析；见解析；C；200；靠近；"
+    ],
+    "expected": "见解析；见解析；C；200；靠近；",
+    "reference": "见解析；见解析；C；200；靠近；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）风从门前吹过，门前空气流速大于门后空气流速，门前受到空气压强小于门后受到的空气压强，门后受到空气压力大于门前受到空气压力，所以门关上。"
+    },
+    {
+     "step": 2,
+     "text": "（2）在门和门框之间垫几层纸后，通过增大压力的方法增大摩擦力，所以风不能将门吹开。"
+    },
+    {
+     "step": 3,
+     "text": "（3）由图知道，用固定在墙上的三角支架ABC放置空调室外机。如果A处螺钉松脱，则支架会绕C点倾翻。"
+    },
+    {
+     "step": 4,
+     "text": "C点是支点，空调受到重力而作用在支架上的力是阻力，由杠杆平衡条件知道"
+    },
+    {
+     "step": 5,
+     "text": "$F\\times AC=G\\times \\frac {1}{2}AB$"
+    },
+    {
+     "step": 6,
+     "text": "A处螺钉的水平拉力为"
+    },
+    {
+     "step": 7,
+     "text": "$F=\\frac {AB}{2AC}\\times G=\\frac {40{\\rm{c}}{\\rm{m}}}{2\\times 30{\\rm{c}}{\\rm{m}}}\\times 300{\\rm{N}}{\\rm{=}}{\\rm{2}}{\\rm{0}}{\\rm{0}}{\\rm{N}}$"
+    },
+    {
+     "step": 8,
+     "text": "为了安全，即减小水平拉力F；即在AC、G不变的前提下，要减小AB，故A处螺钉的水平拉力室外机的位置应尽量靠近墙壁。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "增大或减小摩擦的方法",
+    "knowledge_points": [
+     "增大或减小摩擦的方法",
+     "流体压强与流速的关系",
+     "杠杆平衡条件的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:420c35d43efc469c841161effd73cc77",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "下列事例属于减小摩擦的是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "C",
+    "values": [
+     "C"
+    ],
+    "expected": "C",
+    "reference": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．自行车刹车时用力捏手闸，是在接触面粗糙程度一定时，通过增大压力来增大摩擦力，故A不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．手上涂防滑粉，是在压力一定时，通过增大接触面的粗糙程度来增大摩擦力，故B不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．冰壶运动员快速刷冰面，冰化成水，是在压力一定时，通过减小接触面的粗糙程度来减小摩擦力，故C符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．雪地轮胎表面的铁链，是通过增大接触面的粗糙程度来增大摩擦，故D不符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "增大或减小摩擦的方法",
+    "knowledge_points": [
+     "增大或减小摩擦的方法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

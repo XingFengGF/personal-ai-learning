@@ -1,0 +1,1636 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:3040",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(本题 3 分)（2022$\\cdot$浙江温州$\\cdot$九年级期末）某班从 4 名男生和 2 名女生中任选 1 人参加“我的数学故事”演讲比赛, 则选中女生的概率是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{2}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "B【解析】【分析】让女生的人数除以学生总数即为所求的概率.【详解】某班从4名男生和2名女生中任选1人参加“我的数学故事”演讲比赛,则选中女生的概率是frac24+2=frac13,故B正确.故选:B.【点睛】本题主要考查了概率公式的应用,明确概率的意义是解答的关键,用到的知识点为:概率等于所求情况数与总情况数之比."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:3041",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(本题 3 分)（2022$\\cdot$浙江睤州 $\\cdot$ 九年级期末）某班甲、乙、丙三个综合实践活动小组准备向全班同学展示成果, 现通过抽签确定三个小组展示的先后顺序. 三个小组排列的顺序有（ $\\quad ）$ 种不同可能.",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "12"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "B【解析】【分析】根据题意列举事件所有的情况即可.【详解】解：由题意知：有甲乙丙，甲丙乙，乙丙甲，乙甲丙，丙甲乙，丙乙甲，共6种可能;故选B.【点睛】本题考查了列举法.解题的关键在于列举所有的情况."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:3569",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 已知一个正方体的六个面上分别写着 6 个连续整数, 且相对面上两个数的和相等,图中所能看到的数是 1,3 和 4 , 则这 6 个整数的和是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "9 或 15"
+    },
+    {
+     "key": "C",
+     "text": "15 或 21"
+    },
+    {
+     "key": "D",
+     "text": "9,15 或 21"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n此题考查了空间图形, 主要培养学生的观察能力和空间想象能力, 由平面图形的折叠及立体图形的表面展开图的特点解题\n\n【解答】\n\n根据题意分析可得: 六个面上分别写着六个连续的整数,\n\n故六个整数可能为 $1 、 2 、 3 、 4 、 5 、 6$ 或 $0 、 1 、 2 、 3 、 4 、 5$ 或 $-1 、 0 、 1 、 2 、 3 、 4$;\n\n当这几个数为 $1 、 2 、 3 、 4 、 5 、 6$ 时, $3+4=7$ 在相邻的两个面上, 所以此时相对的面两个数的和不相等;\n\n当这几个数为 $0 、 1 、 2 、 3 、 4 、 5$ 时, $1+4=5$ 在相邻的两个面上, 所以此时相对的面两个数的和不相等;\n\n故只可能为 $-1 、 0 、 1 、 2 、 3 、 4$ 其和为 9.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1239",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是小鹏自己制作的正方形飞镖盘, 并在盘内画了两个小正方形, 则小鹏在投掷飞镖时, 飞镖扎在阴影部分的概率为( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{5}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{3}{8}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据概率公式计算可得: 飞镖扎在阴影部分的概率是 $\\frac{1}{4}$, 故选 A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1240",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "5 月 9 号重庆实验外国语学校就行了“五四表彰大会”, 初三某班老师准备从包括小明在内的四名优秀团员中, 随机抽取了 2 名学生参加表彰大会, 则抽到小明的概率是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{6}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析: $\\because$ 初三某班老师准备从包括小明在内的四名优秀团员中, 随机抽取了 2 名学生参加表彰大会,\n\n$\\therefore$ 抽到小明的概率是: $\\frac{2}{4}=\\frac{1}{2}$. 故选 A.\n\n【考点】概率公式."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1250",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "布袋中有除颜色外完全相同的 5 个红球, 2 个黄球，3 个白球，从布袋中同时随机摸出两个球都是红球的概率为 ( $)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{2}{9}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{17}{18}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分两步进行,第一步来摸球一共 10 球摸出一个共 10 种,再从剩下 9 个球再摸一个,所有情况有 $10 \\times 9$ 种情况, 按同样的方法摸红球, 用概率公式计算, 两次摸出红球情况除以所有情况即可.\n\n【详解】由题可得：第一次描出 10 球之一共有十种，再从剩下的 9 个球中摸出一个球有 9 种情况, 一共有 $10 \\times 9=90$ 种情况, 其中第一次描出 5 个红球之一共有 5 种, 再从剩下的 4 个红球中摸出一个球，两个球都是红球的有 $5 \\times 4=20$ 种情况，\n\n因此摸出的两球都是红球的概率是 $=\\frac{20}{90}=\\frac{2}{9}$.\n\n故选择: A.\n\n【点睛】本题考查概率问题, 掌握概率的概念与公式, 会用树状图的思想分步解决所有情况,第一层有 10 个球即 10 种情况, 画 10 个分支, 第二层还有 9 个球即 9 种情况, 在每个分支的基础上再画 9 个小分支故可知所有情况是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1251",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知事件：(1)郑一次股子，向上一面的点数是偶数; (2)在 13 位同学中至少有 2 人生肖相同；(3)若彩票中奖率 10\\%，那么买 10 张彩票一定中奖；(4)任意画一个三角形，其内角和为 $360^{\\circ}$ ，其中随机事件是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)"
+    },
+    {
+     "key": "B",
+     "text": "(1)(3)"
+    },
+    {
+     "key": "C",
+     "text": "(2) (4)"
+    },
+    {
+     "key": "D",
+     "text": "(3)4)"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据随机事件、必然事件以及不可能事件的定义即可作出判断.\n\n【详解】解：随机事件：(1)(3);\n\n必然事件: (2);\n不可能事件: (4).\n\n故选: B.\n\n【点睛】此题主要考查事件的分类, 解题的关键是熟知随机事件、必然事件以及不可能事件的定义."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1253",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "第 24 届冬奥会期间, 小牛收集到 4 张卡片, 正面图案如图所示, 它们除此之外完全相同, 把这 4 张卡片背面朝上洗匀后摸出 1 张, 放回洗匀再摸出一张, 则这两张卡片正面图案恰好是两张滑雪的概率是（）\n\n\n\n单板滑雪\n\n\n\n花样滑冰\n\n\n\n双板滑雪\n\n\n\n冰球",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{8}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{12}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{4}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意, 可以画出相应的树状图, 从而可以求得这两张卡片正面图案恰好是“两张滑雪的概率.\n\n【详解】解：设单板滑雪用 $A$ 表示, 花样滑冰用 $B$ 表示, 双板滑雪用 $C$ 表示, 冰球用 $D$ 表示,\n\n树状图如下:\n\n\n\n由上可得, 一共有 16 种可能性, 其中这两张卡片正面图案恰好是两张滑雪的可能有 4 种,故这两张卡片正面图案恰好是两张滑雪的概率是 $\\frac{4}{16}=\\frac{1}{4}$.\n\n故选: D.\n\n【点晴】本题考查列表法与树状图法, 解答本题的关键是明确题意, 画出相应的树状图."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1254",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "掷一枚质地均匀的标有 $1 ， 2 ， 3 ， 4 ， 5 ， 6$ 六个数字的立方体骰子，骰子停止后，出现的情况属于不可能事件的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点数为 3"
+    },
+    {
+     "key": "B",
+     "text": "点数大于 2 小于 6"
+    },
+    {
+     "key": "C",
+     "text": "点数为偶数"
+    },
+    {
+     "key": "D",
+     "text": "点数为 7"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据事件的分类可进行求解.\n\n【详解】解：A、出现点数为 3 属于随机事件; 故不符合题意;\n\nB、出现点数大于 2 小于 6 是属于随机事件, 故不符合题意;\n\nC、出现点数为偶数是属于随机事件, 故不符合题意;\n\nD、出现点数为 7 是属于不可能事件, 故符合题意;\n\n故选 D.\n\n【点睛】本题主要考查随机事件, 熟练掌握随机事件的相关概念是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1255",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "嘉嘉用大小和形状都完全一样的正方形按照一定规律排放了一组图案 (如图所示),每个图案中他只在最下面的正方形上写“城”字, 寓意“众志成城, 抗击疫情”. 其中第 (1)个图案中有 1 个正方形, 第（2）个图案中有 3 个正方形, 第（3）个图案中有 6 个正方形，...按照此规律，从第（10）个图案中随机抽取一个正方形，抽到带“城”字正方形的概率是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{2}{11}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{11}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{5}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{2}{9}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先根据已知图形得出第 10 个图形中, 正方体一共有 $1+2+3+\\ldots . .+9+10=55$个, 再用带“城”字的正方体个数除以总个数即可得.\n\n【详解】解: $\\because$ 第 1 个图形中正方体的个数为 1 ,\n\n第 2 个图形中正方体的个数 $3=1+2$,\n第 3 个图形中正方体的个数 $6=1+2+3$,\n\n$\\therefore$ 第 10 个图形中, 正方体一共有 $1+2+3+\\ldots . .+10=55$ (个), 其中写有“城”字的正方体有 10 个,\n\n$\\therefore$ 抽到带“城”字正方体的概率是 $\\frac{10}{55}=\\frac{2}{11}$.\n\n故选: A.\n\n【点睛】本题主要考查概率公式及图形的变化规律, 解题的关键是得出第 10 个图形中正方体个数和概率公式."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1259",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在某中学的迎国庆联欢会上有一个小嘉宾抽奖的环节，主持人把分别写有“我”、“爱”、 “祖”、“国”四个字的四张卡片分别装入四个外形相同的小盒子并密封起来, 由主持人随机地弄乱这四个盒子的顺序，然后请出抽奖的小嘉宾，让他在四个小盒子的外边也分别写上“我”、“爱”、“祖”、“国”四个字，最后由主持人打开小盒子取出卡片，如果每一个盒子上面写的字和里面小卡片上面写的字都不相同就算失败, 其余的情况就算中奖, 那么小嘉宾中奖的概率为（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{2}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{5}{8}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{3}{4}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{9}{16}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "得出总的情况数和失败的情况数, 根据概率公式计算出失败率, 从而得出中奖率.\n\n【详解】解：设“我”、“爱”、“祖”、“国“四个字对应的字母为 a、b、c、d, 则所有的可能性为: $(\\mathrm{abcd}) 、(\\mathrm{abdc}) 、(\\mathrm{acbd}) 、(\\mathrm{acdb}) 、(\\mathrm{adbc}) 、(\\mathrm{adcb}) 、(\\mathrm{badc}) 、($ bacd )、(bcad)、(bcda)、 (bdac)、(bdca)、(cabd)、(cadb)、(cbad)、(cbda)、(cdab)、(cdba)、(dabc)、(dacb)、 (dbac)、(dbca)、(dcab)、(dcba), 则都不相同的可能有: (badc)、(bcda)、(bdac)、(cadb)、 (cdab)、(cdba)、(dabc)、(dcab)、(dcba), 故小嘉宾中奖的概率为: $\\frac{15}{24}=\\frac{5}{8}$.\n\n故选: B.\n\n【点睛】本题考查了利用概率公式求概率. 正确得出失败情况的总数是解答本题的关键. 用到的知识点为: 概率=所求情况数与总情况数之比."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1271",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个口袋中有四个完全相同的小球, 把它们分别标号为 $1 、 2 、 3 、 4$, 随机地摸出一个小球, 然后放回，再随机地摸出一个小球，则两次摸出的小球标号的和等于 4 的概率是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{3}{8}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{3}{16}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图,\n\n\n$\\begin{array}{llll}2 & 3 & 4 & 5\\end{array}$\n\n$\\begin{array}{llll}3 & 4 & 5 & 6\\end{array}$\n\n$\\begin{array}{llll}4 & 5 & 6 & 7\\end{array}$\n\n\n\n随机地摸出一个小球, 然后放回, 再随机地摸出一个小球, 共有 16 种等可能的结果数, 其中两次摸出的小球标号的和等于 4 的占 3 种, 所有两次摸出的小球标号的和等于 4 的概率= $\\frac{3}{16}$. 故选 D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1274",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "校运动会上甲、乙、丙、丁四名选手参加 100 米决赛, 赛场有 1 号、 2 号、 3 号、 4\n号 4 条跑道. 如果选手以随机抽签的方式决定各自的跑道, 则甲抽到 1 号跑道, 乙抽到 2 号跑道的概率是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{12}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{24}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：如图所示:\n\n\n\n一共有 24 种可能, 甲抽到 1 号跑道, 乙抽到 2 号跑道的可能有 2 种, 则甲抽到 1 号跑道,乙抽到 2 号跑道的概率是 $\\frac{2}{24}=\\frac{1}{12}$. 故选 C.\n\n考点: 列表法与树状图法求概率."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1277",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下说法合理的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小明做了 3 次掷图钉的实验, 发现 2 次钉尖朝上, 由此他说钉尖朝上的概率是 $\\frac{2}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "某彩票的中奖概率是 $5 \\%$, 那么买 100 张彩票一定有 5 张中奖"
+    },
+    {
+     "key": "C",
+     "text": "某射击运动员射击一次只有两种可能的结果：中靶与不中靶, 所以他击中靶的概率是 $\\frac{1}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "小明做了 3 次掷均匀硬币的实验, 其中有一次正面朝上， 2 次正面朝下，他认为再掷一次, 正面朝上的概率还是 $\\frac{1}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据各个选项中的说法可以判断是否正确, 从而可以解答本题.\n\n【详解】解：小明做了 3 次掷图钉的实验, 发现 2 次钉尖朝上, 由此他说钉尖朝上的概率是 $\\frac{2}{3}$ 是错误的, 3 次试验不能总结出概率, 故选项 $A$ 错误,\n\n某彩票的中奖概率是 $5 \\%$, 那么买 100 张彩票可能有 5 张中奖, 但不一定有 5 张中奖, 故选项 $B$ 错误,\n\n某射击运动员射击一次只有两种可能的结果: 中靶与不中靶, 所以他击中靶的概率是 $\\frac{1}{2}$ 不正确, 中靶与不中靶不是等可能事件, 一般情况下, 脱靶的概率大于中靶的概率, 故选项 $C$错误，\n\n小明做了 3 次掷均匀硬币的实验, 其中有一次正面朝上, 2 次正面朝下, 他认为再掷一次,正面朝上的可能性是 $\\frac{1}{2}$, 故选项 $D$ 正确,\n\n故选 $D$.\n\n【点睛】本题考查利用频率估计概率, 解答本题的关键是明确题意, 可以判断各个选项中的说法是否正确."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1286",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某同学连续抛掷硬币 2 次, 都是正面朝上,则抛掷第 3 次出现正面朝上的概率为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{8}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{6}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据概率的意义分析即可.\n\n【详解】解： $\\because$ 每一次拋掷一枚质地均匀的硬币是一件随机事件, 且正面朝上的概率是 $\\frac{1}{2}$, $\\therefore$ 拋掷第 3 次正面朝上的概率也是 $\\frac{1}{2}$, 与前两次的结果无关,\n\n故选: B.\n\n【点睛】本题主要考查概率的意义, 熟练掌握随机事件、必然事件、不可能事件等的概率的意义是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1289",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列事件为确定事件的有（）\n\n（1）打开电视正在播动画片\n\n（2）长、宽为 $m, n$ 的矩形面积是 $m n$\n\n（3）掷一枚质地均匀的硬币，正面朝上\n\n(4) $\\pi$ 是无理数",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 个"
+    },
+    {
+     "key": "B",
+     "text": "2 个"
+    },
+    {
+     "key": "C",
+     "text": "3 个"
+    },
+    {
+     "key": "D",
+     "text": "4 个"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "直接利用随机事件以及确定事件的定义分析得出答案.\n\n【详解】(1)打开电视正在播动画片, 是随机事件, 不合题意;\n\n(2)长、宽为 $m, n$ 的矩形面积是 $m n$, 是确定事件, 符合题意;\n\n（3）掷一枚质地均匀的硬币，正面朝上，是随机事件，不合题意;\n\n(4) $\\pi$ 是无理数, 是确定事件, 符合题意;\n\n故选: B.\n\n【点睛】此题主要考查了随机事件以及确定事件, 正确掌握相关定义是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:245",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个密码锁有五位数字组成, 每一位数字都是 $0,1,2,3,4,5,6,7,8,9$ 之中的一个, 小明只记得其中的三个数字, 则他一次就能打开锁的概率为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{20}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{100}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【详解】分析：分析所有可能的结果, 用他一次就打开锁的情况除以所有可能的结果即可.详解: 密码锁有五位数字组成, 每一位数字都是 $0,1,2,3,4,5,6,7,8,9$ 之中的一个, 密码共有 100000 种情况, 小明只记得其中的三个数字, 则有 2 个数字不确定, 共有 1000 种情况, 则他一次就能打开锁的概率为 $P=\\frac{1000}{100000}=\\frac{1}{100}$.\n\n故选 D.\n\n点睛: 考查概率的计算, 根据概率公式进行计算即可."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:256",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "笼子里关着一只小松鼠 (如图), 笼子的主人决定把小松鼠放归大自然, 将笼子所有的门都打开, 松鼠要先经过第一道门 $(A, B$, 或 $C)$, 再经过第二道门 ( $D$ 或 $E)$ 才能出去. 问松鼠走出笼子的路线（经过的两道门）有（）种不同的可能?\n\n       \n       \n       \n       \n       (第 8 题)",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解决本题的关键是分析两道门各自的可能性情况, 然后再进行组合得到打开两道门的方法, 这类题要读懂题意, 从中找出组合的规律进行求解, 本题不同的是首先分析每道门的情况数, 然后整体进行组合即可得解.\n\n【详解】解: 因为第一道门有 $A 、 B 、 C$ 三个出口, 所以出第一道门有三种选择; 又因第二道门有两个出口, 故出第二道门有 $D 、 E$ 两种选择, 因此小松鼠走出笼子的路线有 6 种选择,\n分别为 $A D 、 A E 、 B D 、 B E 、 C D 、 C E$.\n\n故选: B.\n\n【点睛】本题考查了概率、所有可能性统计，通过列举法可以举出所有可能性的路径."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:489",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 动点 $P$ 从点 $\\mathrm{A}$ 出发, 沿正五边形 $A B C D E$ 的边, 每次随机顺时针或逆时针跳动 1 步或 2 步 (每步长度与 $A B$ 长相等), 则点 $P$ 跳跃两次后, 恰好落在点 $C$ 处的概率为 $($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{3}{16}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{4}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{5}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{4}{15}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "画出树状图, 找出符合结果的个数, 用公式 $P=\\frac{m}{n}$ 即可求解.\n\n【详解】解：画树状图得\n\n\n\n共有 16 种等可能结果, 点 $P$ 跳跃两次后，恰好落在点 $C$ 处有 3 种结果，\n\n$\\therefore P=\\frac{3}{16}$;\n\n故选: A.\n\n【点睛】本题考查了用画树状图求概率，掌握解法是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:620",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "甲、乙两人各自掷一个普通的正方体骰子，如果两者之积为偶数，甲得 1 分; 如果两者之积为奇数，乙得1分, 此游戏( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "对甲有利"
+    },
+    {
+     "key": "B",
+     "text": "对乙有利"
+    },
+    {
+     "key": "C",
+     "text": "是公平的"
+    },
+    {
+     "key": "D",
+     "text": "以上都有不对"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题考查的是游戏公平性的判断. 判断游戏公平性就要计算每个事件的概率, 概率相等就公平, 否则就不公平. 用到的知识点为: 概率=所求情况数与总情况数之比.\n\n把所有可能出现的情况列出来，分别求出它们的概率即可解答.\n\n## 【解答】\n\n解: 甲、乙两人各自郑一个普通的正方体股子, 可出现两者之积为偶数和奇数的情况如下表:\n\n| BA | 1 | 2 | 3 | 4 | 5 | 6 |\n| :---: | :---: | :---: | :---: | :---: | :---: | :---: |\n| 1 | 1 | 2 | 3 | 4 | 5 | 6 |\n| 2 | 2 | 4 | 6 | 8 | 10 | 12 |\n| 3 | 3 | 6 | 9 | 12 | 15 | 18 |\n| 4 | 4 | 8 | 12 | 16 | 20 | 24 |\n| 5 | 5 | 10 | 15 | 20 | 25 | 30 |\n| 6 | 6 | 12 | 18 | 24 | 30 | 36 |\n\n出现奇数为 9 次, 概率为 $=\\frac{9}{36}=\\frac{1}{4}$;\n\n出现偶数为 27 次, 概率为 $=\\frac{27}{36}=\\frac{3}{4}$;\n\n故此游戏对甲有利.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:621",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某口袋中有 10 个球，其中白球 $x$ 个，绿球 $2 x$ 个，其余为黑球。甲从袋中任意摸出一个球，若为绿球则甲获胜, 甲摸出的球放回袋中，乙从袋中摸出一个球，若为黑球则乙获胜，要使游戏对甲、乙双方公平，则 $x$ 应该是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意甲从袋中任意摸出一个球，若为绿球则获胜; 甲摸出的球放回袋中，乙从袋中摸出一个球, 若为黑球则获胜可知,\n\n绿球与黑球的个数应相等, 也为 $2 x$ 个,\n\n列方程可得 $x+2 x+2 x=10$,\n\n解得 $x=2$,\n\n故选: $D$.\n\n游戏是否公平, 关键要看游戏双方获胜的机会是否相等, 即判断双方取胜的概率是否相等, 或转化为在总情况明确的情况下，判断双方取胜所包含的情况数目是否相等，据此列方程解答即可.\n\n本题考查的是游戏公平性的判断. 判断游戏公平性就要计算每个事件的概率，概率相等就公平，否则就不公平. 用到的知识点为: 概率=所求情况数与总情况数之比."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:624",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小明和小刚各自掷一枚质地均匀的正方体骰子, 若两人的点数之和是奇数, 则小明积 1 分, 若两人的点数之和是偶数, 则小刚积1分, 此游戏 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "对小明有利"
+    },
+    {
+     "key": "B",
+     "text": "对小刚有利"
+    },
+    {
+     "key": "C",
+     "text": "是公平的"
+    },
+    {
+     "key": "D",
+     "text": "无法判断"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 根据题意列表如下:\n\n|  | 1 | 2 | 3 | 4 | 5 | 6 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n| 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| 3 | 4 | 5 | 6 | 7 | 8 | 9 |\n| 4 | 5 | 6 | 7 | 8 | 10 |  |\n| 5 | 6 | 7 | 8 | 10 | 11 | 12 |\n| 6 | 7 | 8 | 9 | 9 | 10 |  |\n\n由表知，甲、乙两人各自掷一个普通的正方体骰子，共有36种结果，其中两者之和为偶数有18种，两者之和为奇数有 18 种,\n\n$\\therefore$ 两者之和为偶数的概率为 $\\frac{18}{36}=\\frac{1}{2}$,\n\n则两者之和为奇数的概率为 $\\frac{1}{2}$,\n\n$\\therefore$ 此游戏是公平的,\n\n故选: $C$.\n\n把所有可能出现的情况列出来, 分别求出它们的概率即可解答.\n\n本题考查的是游戏公平性的判断. 判断游戏公平性就要计算每个事件的概率，概率相等就公平，否则就不公平. 用到的知识点为: 概率=所求情况数与总情况数之比."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:626",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小明与小刚一起玩抛掷两枚硬币的游戏, 游戏规则:\n\n抛出两个正面一一小明贏1分; 抛出其他结果一一小刚赢1分; 谁先得到10分, 谁就获胜.\n\n这是个不公平的游戏, 要使该游戏公平, 下列做法中错误的是\n\n( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "把 “抛出两个正面” 改为 “拖出两个同面”"
+    },
+    {
+     "key": "B",
+     "text": "把 “抛出其他结果” 改为 “抛出两个反面”"
+    },
+    {
+     "key": "C",
+     "text": "把 “小明赢 1 分” 改为 “小明赢 3 分”"
+    },
+    {
+     "key": "D",
+     "text": "把 “小刚赢 1 分” 改为 “小刚赢 3 分”"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题考查的是游戏公平性的判断. 判断游戏公平性就要计算每个事件的概率, 概率相等就公平, 否则就不公平.\n\n画树状图, 表示出所有的结果. 求两个正面发生的概率, 判断公平性; 修改规则的依据是使两个事件发生的概率相等即可.\n\n## 【解答】\n\n解: 画树状图如下:\n\n\n\n因为 $P($ 正, 正 $)=\\frac{1}{4}$, 所以出现其他结果的概率为 $\\frac{3}{4}$.\n\n$A$ 项, $\\because$ 拋出两个同面的概率为 $\\frac{1}{2}$,\n\n$\\therefore$ :把 “拋出两个正面”改为 “抛出两个同面” 可使游戏公平,\n\n故此选项做法正确, 不符合题意;\n\nB项, 把 “抛出其他结果” 改为 “抛出两个反面” 时, 两人获胜概率都为 $\\frac{1}{4}$,\n\n故此时游戏公平, 故此选项做法正确, 不符合题意;\n\n$C$ 项, $\\because$ 小明获胜概率为 $\\frac{1}{4}$, 小刚获胜概率为 $\\frac{3}{4}$,\n\n$\\therefore$ 把 “小明赢 1 分”改为 “小明赢 3 分” 可使游戏公平,\n\n故此选项做法正确, 不符合题意;\n\n$D$ 项，把 “小刚赢 1 分”改为 “小刚赢 3 分”, 此时游戏不公平,\n\n故此选项做法错误, 符合题意.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:987",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "甲、乙、丙3位同学选修课程, 从4门课程中, 甲选修2门, 乙、丙各选修3门, 则不同的选修方案共有( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "36 种"
+    },
+    {
+     "key": "B",
+     "text": "48 种"
+    },
+    {
+     "key": "C",
+     "text": "96 种"
+    },
+    {
+     "key": "D",
+     "text": "192 种\n\n第 II 卷（非选择题）\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设4门课程分别为 $1,2,3,4$, 甲选修2门, 可有 1,$2 ; 1 ， 3 ; 1,4 ; 2,3 ; 2 ， 4 ; 3$, 4共6种情况，同理乙，丙均可有 $1 ， 2 ， 3 ； 1 ， 2 ， 4 ； 2 ， 3 ， 4 ； 1 ， 3 ， 4$ 共 4 种情况, $\\therefore$ 不同的选修方案共有 $6 \\times 4 \\times 4=96$ 种, 故选 $C$.\n\n分别得到三个人有几种选择, 相乘即可.\n\n本题需注意方案不分次序, 即 $a, b$ 和 $b, a$ 是同一种方案，用列举法找到相应的组合即可."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1004",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是一个沿 $3 \\times 3$ 正方形方格纸的对角线 $A B$ 剪下的图形, 一质点 $P$ 由点 $A$ 出发, 沿格点线每次向右\n或向上运动1个单位长度, 则点 $P$ 由点 $A$ 运动到点 $B$ 的不同路径共有 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "4 条"
+    },
+    {
+     "key": "B",
+     "text": "5 条"
+    },
+    {
+     "key": "C",
+     "text": "6 条"
+    },
+    {
+     "key": "D",
+     "text": "7条"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题主要考查列表法与树状图有关知识, 将各格点分别记为 $1 、 2 、 3 、 4 、 5 、 6 、 7$, 利用树状图可得所有路径.\n\n## 【解答】\n\n解: 如图, 将各格点分别记为 $1 、 2 、 3 、 4 、 5 、 6 、 7$,\n\n\n\n画树状图如下:\n\n\n\n\n\n\n\n由树状图可知点 $P$ 由 $A$ 点运动到 $B$ 点的不同路径共有5种,\n\n故选 $B$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1007",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "2022年卡塔尔世界杯于北京时间11月21日零时正式打响, 本届世界杯吉祥物是 “拉伊卜” .如图,现共有3张世界杯会徽和吉祥物的不透明卡片, 卡片除正面图案不同外, 其余均相同, 其中两张正面印有会徽图案, 一张正面印有 “拉伊卜” 的图案, 将三张卡片正面向下洗匀, 小明同学从中随机抽取一张卡片, 记下图案后正面向下放回, 洗匀后再从中随机抽取一张卡片, 则抽出的两张卡片图案一张是会徽、一张是 “拉伊卜” 的概率是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{4}{9}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{2}{3}$\n\n第 II 卷（非选择题）"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】画出树状图, 共有9个等可能的结果, 抽出的两张卡片图案一张是会徽、一张是拉伊卜的结果有 4 个, 再由概率公式求解即可.\n\n【详解】解：把2张 “会徽 “卡片分别记为 $A 、 B, 1$ 张 “拉伊卜 “卡片记为 $C$,画树状图如下:\n\n\n\n共有9种等可能的结果, 其中抽出的两张卡片图案一张是会徽、一张是 “拉伊卜” 的结果有 4 个,则抽出的两张卡片图案一张是会徽、一张是 “拉伊卜” 的概率是 $\\frac{4}{9}$;\n\n故选: $B$.\n\n【点睛】此题考查的是用列表法或树状图法求概率. 列表法可以不重复不遗漏的列出所有可能的结果,适合于两步完成的事件; 树状图法适合两步或两步以上完成的事件. 用到的知识点为: 概率 $=$ 所求情况数与总情况数之比.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1017",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果一个三位数中任意两个相邻数字之差的绝对值不超过1，则称该三位数为 “平稳数” .用1，2， 3这三个数字随机组成一个无重复数字的三位数, 恰好是 “平稳数” 的概率为\n\n( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{5}{9}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{2}{9}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n用 $1,2,3$ 这三个数字随机组成一个无重复数字的三位数, 可以组成 6 个三位数, 根据平稳数的定义,只有123, 321两个数符合, 再利用概率公式计算即可.\n\n本题考查的是用列举法求概率的知识.注意概率=所求情况数与总情况数之比.\n\n## 【解答】\n\n解: 用1, 2, 3这三个数字随机组成一个无重复数字的三位数有: $123,132,213,231,312,321$,共6个，\n\n根据平稳数的定义, 只有 123,321 两个数符合.\n\n所以用 $1,2,3$ 这三个数字随机组成一个无重复数字的三位数, 恰好是 “平稳数” 的概率为 $\\frac{2}{6}=\\frac{1}{3}$.故选 $C$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1022",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某居委会组织两个检查组，分别对 “居民居家安全” 和 “居民出行安全” 的情况进行抽查，若这两个检查组在辖区内的某三个小区中各自随机抽取一个小区进行检查, 则他们恰好抽到同一个小区的概率是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{4}{9}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{9}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{2}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n此题主要考查了列表法求概率, 概率公式, 列表法可以不重复不遗漏的列出所有可能的结果, 适合于\n两步完成的事件; 树状图法适用于两步或两步以上完成的事件; 解题时还要注意是放回试验还是不放回试验. 用到的知识点为: 概率=所求情况数与总情况数之比. 将三个小区分别记为 $A 、 B 、 C$, 列举出所有等情况数和他们恰好抽到同一个小区的情况数, 然后根据概率公式即可得出答案.\n\n## 【解答】\n\n解: 将三个小区分别记为 $A 、 B 、 C$, 根据题意列表如下:\n\n|  | $A$ | $B$ | $C$ |\n| :---: | :---: | :---: | :---: |\n| $A$ | $(A, A)$ | $(B, A)$ | $(C, A)$ |\n| $B$ | $(A, B)$ | $(B, B)$ | $(C, B)$ |\n| $C$ | $(A, C)$ | $(B, C)$ | $(C, C)$ |\n\n由表可知, 共有 9 种等可能结果, 其中他们恰好抽到同一个小区的有 3 种情况,\n\n所以他们恰好抽到同一个小区的概率为 $\\frac{3}{9}=\\frac{1}{3}$.\n\n故选 $A$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1025",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 自由转动转盘, 转盘上的指针(转盘被分成六等份)停在红色区域中的概率是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】确定红色区域在转盘中所占的比例, 这个比例即为停在红色区域中的概率.\n\n【详解】解: 红色区域在转盘中占 2 份, 即 $\\frac{2}{6}=\\frac{1}{3}$,\n\n$\\therefore$ 停在红色区域的概率为 $\\frac{1}{3}$.\n\n故选: $B$.\n\n【点睛】本题考查用图形面积表示概率, 掌握相应的面积与总面积之比是所求事件的概率是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:555",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "三张外观相同的卡片分别标有数字 1, 2, 3, 从中随机一次性抽出两张, 则这两张卡片上的数字恰好都小于 3 的概率是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{2}{9}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{2}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先根据题意画出树状图, 然后由树状图求得所有等可能的结果与两张卡片上的数字恰好都小于 3 的情况, 再利用概率公式即可求得答案.\n\n## 【详解】解：画树状图得：\n\n\n\n$\\because$ 共有 6 种等可能的结果，而两张卡片上的数字恰好都小于 3 有 2 种情况，\n\n$\\therefore$ 两张卡片上的数字恰好都小于 3 概率是 $\\frac{1}{3}$;\n\n故选: $B$.\n\n【点睛】此题考查的是用列表法或树状图法求概率. 解题的关键是要注意是放回实验还是不放回实验. 用到的知识点为: 概率 $=$ 所求情况数与总情况数之比."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:3997",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如表是一个 $4 \\times 4$ (4 行 4 列共 16 个 “数” 组成) 的奇妙方阵, 从这个方阵中选四个 “数” ，而且这四个 “数” 中的任何两个不在同一行, 也不在同一列, 有很多选法, 把每次选出的四个 “数” 相加, 其和是定值, 则方阵中第三行三列的 “数” 是 ( $\\quad$ )\n\n| $3^{0}$ | $\\sqrt{4}$ | $2 \\sqrt{3} \\sin 60^{\\circ}$ | $2^{2}$ |\n| :---: | :---: | :---: | :---: |\n| -3 | -2 | $-\\sqrt{2} \\sin 45^{\\circ}$ | 0 |\n| $\\|-5\\|$ | 6 |  | $2^{3}$ |\n| $\\left(\\frac{1}{3}\\right)^{-1}$ | 4 | $\\sqrt{25}$ | $\\left(\\frac{1}{6}\\right)^{-1}$ |",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "7"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】分析可知第一行为 $1,2,3,4$; 第二行为 $-3,-2,-1,0$; 第三行为 $5,6,7,8$, 由此可得结果.\n\n解: $\\because$ 第一行为 $1,2,3,4$; 第二行为 $-3,-2,-1,0$; 第四行为 $3,4,5,6$\n\n$\\therefore$ 第三行为 $5,6,7,8$,\n\n$\\therefore$ 方阵中第三行三列的 “数” 是 7,\n\n故选 C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:3297",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某国际乡村音乐周活动中，来自中、日、美的三名音乐家准备在同一节目中依次演奏本国的民族音乐，若他们出场先后的机会是均等的，则按 “美一日一中”顺序演奏的概率是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{12}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{2}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A10．如图，有四张不透明的卡片除正面的算式不同外，其余完全相同，将它们背面朝上洗匀后，从中随机抽取一张，则抽到的卡片上算式正确的概率是（）a^2+a^3=2a^5A.frac14B.frac12C.frac34D.1【答案】B"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "组合数学",
+    "knowledge_points": [
+     "组合数学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

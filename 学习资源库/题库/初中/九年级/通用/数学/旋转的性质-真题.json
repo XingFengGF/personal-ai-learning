@@ -1,0 +1,998 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4ffefe7453684eea9781cf0307c8ce79",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $\\angle C=90{}\\degree $ ，将 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 绕点B逆时针旋转 $90{}\\degree $ 得到 $\\vartriangle DBE$ ，点A，C的对应点分别为D，E，延长 $DE$ 交 $AC$ 于F，连接 $AD$ ．下列结论一定正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle BDF=\\angle BAD$"
+    },
+    {
+     "key": "B",
+     "text": "$BE=EF$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle EBA=\\angle CBA$"
+    },
+    {
+     "key": "D",
+     "text": "$DE=CF$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵将 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 绕点B逆时针旋转 $90{}\\degree $ 得到 $\\vartriangle DBE$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $BE=BC，AC=DE，\\angle CBE=90{}\\degree ，\\angle C=\\angle BED=90{}\\degree =\\angle BEF$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴四边形 $BEFC$ 是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $BE=BC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴四边形 $BEFC$ 是正方形，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $BE=FE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故B选项正确，A、C、D不正确，"
+    },
+    {
+     "step": 8,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "矩形的判定",
+     "正方形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3ead9a3bec874be4aee418951764195c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "$\\vartriangle ABC$ 中， $AB=AC$ ， $\\angle A=α$ ，点 $D$ 在 $AB$ 边上 $($ 不与A， $B$ 重合 $)$ ，过点 $D$ 作 $DE{\\rm{/\\mskip-4mu/}}BC$ 交 $AC$ 于 $E$ ，将 $\\vartriangle ADE$ 绕点 $A$ 旋转得到 $\\vartriangle AD^{′}E^{′}．$ 下列结论:    $①\\vartriangle AD^{′}E^{′}$ ∽ $\\vartriangle ABC$  ；​​​​​​​‌ $②$ 只有当 $β>α$ 时， $BD^{′}=CE^{′}$ 成立； $③$ 当 $D$ 与 $E^{′}$ 重合时 $D^{′}E\\bot AB$  ； $④$ 旋转过程中 $\\angle EE^{′}D$ 的度数与旋转角 $β$ 有一定数量关系； $⑤$ 旋转过程中 $\\angle EE^{′}D$ 的度数与 $α$ 有一定数量关系； $⑥$ 当 $α=37{}^\\circ $ 时，存在 $β$ 使得 $B$ ， $D$ ， $E$ 共线．一定正确的是．",
+   "options": [],
+   "answer": {
+    "value": "$①③⑤⑥$",
+    "expected": "$①③⑤⑥$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意作图如下："
+    },
+    {
+     "step": 3,
+     "text": "$①\\because $  $DE{\\rm{/\\mskip-4mu/}}BC$ ．"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle ADE=\\angle ABC．\\angle ACB=\\angle ABD$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\vartriangle ADE∽$  $\\vartriangle ABC$ ．"
+    },
+    {
+     "step": 6,
+     "text": "$\\because AB=AC$ ．"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\frac {AD}{AE}=\\frac {AB}{AC}=1$ ， $AD=AE$ ．"
+    },
+    {
+     "step": 8,
+     "text": "由旋转知： $\\mathrm{△}ADE≌$  $\\mathrm{△}AD^{′}E^{′}$"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\vartriangle AD^{′}E^{′}∽$  $\\vartriangle ABC．$ 故 $①$ 符合题意．"
+    },
+    {
+     "step": 10,
+     "text": "$②\\because \\angle DAE=\\angle D^{′}AE^{′}=\\angle BAC$ ．"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle BAD^{′}=\\angle CAE^{′}$"
+    },
+    {
+     "step": 12,
+     "text": "又 $AB=AC$ ， $AD^{′}=AE^{′}=AD=AE$ ．"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\vartriangle BAD^{′}≌$  $\\vartriangle CAE^{′}{\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore BD^{′}=CE^{′}$ 与 $β$ 无关．故 $②$ 不符合题意．"
+    },
+    {
+     "step": 15,
+     "text": "$③$ 当 $D$ 与 $E^{′}$ 重合时，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore AD{^{\\prime }}=AE$ ， $DD^{′}=DE$ ， $AD=AD$ ．"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\begin{cases}AD^{′}=AE\\\\DD^{′}=DE\\\\AD=AD\\end{cases}$ ．"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\vartriangle ADD^{′}≌$  $\\vartriangle AED\\left ({{\\rm{S}}{\\rm{S}}{\\rm{S}}}\\right )$ ．"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle DAD^{′}=\\angle EAD$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because AD^{′}=AE$ ．"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore D^{′}E\\bot AB．$ 故 $③$ 符合题意．"
+    },
+    {
+     "step": 23,
+     "text": "$④$ 由旋转知： $AE^{′}=AD=AE$ ．"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore \\angle AE^{′}D=\\left ({180{}^\\circ -\\angle DAE^{′}}\\right )\\div 2$"
+    },
+    {
+     "step": 25,
+     "text": "$\\angle AEE^{′}=\\left ({180{}^\\circ -\\angle EAE^{′}}\\right )\\div 2$ ．"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\angle EE^{′}D=\\left ({\\angle DAE^{′}-\\angle EAE^{′}}\\right )\\div 2=\\angle DAE\\div 2=\\frac {α}{2}$ ．"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $ 与 $β$ 没有一定数量关系．故 $④$ 不符合题意．"
+    },
+    {
+     "step": 28,
+     "text": "$⑤$ 由 $④$ 知 $\\angle EE^{′}D=\\frac {α}{2}．$ 与 $β$ 没有一定数量关系．故 $⑤$ 符合题意．"
+    },
+    {
+     "step": 29,
+     "text": "$⑥$ 延长 $BZ$ ，以A为圆心， $AZ$ 长为半径画弧，交直线 $BZ$ 于 $D^{′}$ ．"
+    },
+    {
+     "step": 31,
+     "text": "当 $\\angle BZA\\ne 90{}^\\circ $ 时，弧始终与直线 $BZ$ 有 $2$ 个交点，"
+    },
+    {
+     "step": 32,
+     "text": "即 $α\\ne 90{}^\\circ $ 时，存在 $β$ 使 $BD^{′}Z$ 共线，"
+    },
+    {
+     "step": 33,
+     "text": "故 $⑥$ 符合题意．"
+    },
+    {
+     "step": 34,
+     "text": "故此题答案为： $①③⑤⑥$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "等腰三角形的判定与性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bca359591c6a4bf887bf7c1ff2f95966",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在等腰直角 $\\vartriangle ABC$ 中， $\\angle C=90\\degree ,AC=8$ ，点 $D$ 是边 $AC$ 的中点，点 $P$ 是边 $BC$ 上一动点，连接 $PD$ ，将线段 $PD$ 绕点 $P$ 顺时针旋转，使点 $D$ 的对应点 $E$ 落在边 $AB$ 上，连接 $DE$ ，若 $\\vartriangle ADE$ 为直角三角形，则 $CP$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2或6",
+    "expected": "2或6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $ 等腰直角 $\\vartriangle ABC$ 中， $\\angle C=90{}\\degree $ ， $AC=BC=8$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore ∠A=\\angle B=45{}\\degree $ ，则 $∠A$ 不为直角，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\vartriangle ADE$ 为直角三角形，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 可能的情况为 $\\angle ADE=90{}\\degree $ 或 $\\angle AED=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "当 $\\angle ADE=90{}\\degree $ 时，"
+    },
+    {
+     "step": 6,
+     "text": "过点 $E$ 作 $EF⊥BC$ 交 $BC$ 于点 $F$ ，如图，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because \\angle ADE=\\angle C=90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore DE\\mathrm{/\\mskip-4mu/}BC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because $ 点 $D$ 是边 $AC$ 中点，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore DE$ 为 $\\vartriangle ABC$ 中位线，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore DE=\\frac {1}{2}BC=4$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because \\angle EFB=\\angle C=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore DC/\\mskip-4mu/EF$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 四边形 $DCFE$ 为平行四边形，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore CF=DE=4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "又 $\\because \\angle C=90{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $ 四边形 $DCFE$ 为矩形，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\angle CDE=\\angle DEF=90{}\\degree ,DC=EF$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because $ 线段 $PD$ 旋转后得到 $PE$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore PD=PE$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle PDE=\\angle PED$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle CDE-\\angle PDE=\\angle DEF-\\angle PED$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore \\angle CDP=\\angle FEP$ ，"
+    },
+    {
+     "step": 25,
+     "text": "在 $\\vartriangle DCP$ 和 $△EFP$ 中，"
+    },
+    {
+     "step": 26,
+     "text": "$\\begin{cases}DP=EP\\\\\\angle CDP=\\angle FEP\\\\DC=EF\\end{cases}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore \\vartriangle DCP≌\\vartriangle EFP\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore CP=FP$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore CP=\\frac {1}{2}CF=2$ ；"
+    },
+    {
+     "step": 30,
+     "text": "若 $\\angle AED=90{}\\degree $ ，已求得 $\\angle A=45{}\\degree $ ， $\\vartriangle ADE$ 是以点 $E$ 为直角顶点的等腰直角三角形，"
+    },
+    {
+     "step": 31,
+     "text": "$D$ 为边 $AC$ 的中点，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore AD=DC=\\frac {1}{2}AC=4$ ，"
+    },
+    {
+     "step": 33,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ADE$ 中，"
+    },
+    {
+     "step": 34,
+     "text": "$\\because \\angle A=\\angle ADE=45{}\\degree $ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore AE=DE$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore AE{^{2}}+DE{^{2}}=AD{^{2}}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore 2DE{^{2}}=AD{^{2}}$ ，即 $2DE{^{2}}=16$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore DE=2\\sqrt {2}$ ，或 $DE=-2\\sqrt {2}$ （舍去），"
+    },
+    {
+     "step": 39,
+     "text": "如图，"
+    },
+    {
+     "step": 41,
+     "text": "过点 $P$ 作 $PH\\bot DE$ ，交 $DE$ 于点 $H$ ，过点 $P$ 作 $PG\\bot AB$ ，交 $AB$ 于点 $G$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\because DP=PE$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore PH$ 是 $\\vartriangle DEP$ 的中线，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore EH=\\frac {1}{2}DE=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\because \\angle AED=\\angle DEB=90{}\\degree $ ， $\\angle PGE=90{}\\degree ,\\angle PHE=90{}\\degree $ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore $ 四边形 $PHEG$ 为矩形，"
+    },
+    {
+     "step": 47,
+     "text": "$\\therefore PG=BG=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore PB=\\sqrt {PG{^{2}}+BG{^{2}}}=\\sqrt {2+2}=2$ ，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore CP=BC-BP=8-2=6$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "矩形的判定与性质综合",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:183faa39e9e343b7b8658cebee0dd43b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在如图所示的方格纸(1格长为1个单位长度)中，△ABC的顶点都在格点上，将△ABC绕点O按顺时针方向旋转得到△A'B'C'，使各顶点仍在格点上，则其旋转角的度数是．．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "90°",
+    "expected": "90°"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据旋转角的概念：对应点与旋转中心连线的夹角，可知∠BOB′是旋转角，且∠BOB′＝90°，"
+    },
+    {
+     "step": 2,
+     "text": "故答案为90°．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3e91875e97a748918a66d5079345649a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $P$ 是正方形 $ABCD$ 内的一点，将 $\\mathrm{△}PCD$ 绕点 $C$ 逆时针方向旋转后与 $\\mathrm{△}P^{′}CB$ 重合，若 $PC=2$ ，则 $PP^{′}=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2\\sqrt {2}$",
+    "expected": "$2\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $  正方形 $ABCD$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle BCD=90{}\\degree ，DC=BC，$"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $  旋转角： $\\angle BCD=\\angle PCP^{′}=90{}\\degree ，$   $PC=P^{′}C,$"
+    },
+    {
+     "step": 4,
+     "text": "$\\because PC=2，$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore PP^{′}=\\sqrt {2{^{2}}+2{^{2}}}=2\\sqrt {2}.$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "正方形的性质",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ca68a1487608483daaac952e134e10d5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在四边形ABCD中，AD∥BC，∠ABC＝90°，AB＝2 $\\sqrt {7}$ ，AD＝2，将△ABC绕点C顺时针方向旋转后得△ $A^{′}B^{′}C$ ，当 $A^{′}B^{′}$ 恰好经过点D时，△ $B^{′}$ CD为等腰三角形，若B $B^{′}$ ＝2，则A $A^{′}$ ＝（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt {11}$"
+    },
+    {
+     "key": "B",
+     "text": "2 $\\sqrt {3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt {13}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt {14}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过 $D$ 作 $DE\\bot BC$ 于 $E$ ，"
+    },
+    {
+     "step": 3,
+     "text": "则 $\\angle DEC=\\angle DEB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because AD//BC$ ， $\\angle ABC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle DAB=\\angle ABC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $ 四边形 $ABED$ 是矩形，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore BE=AD=2$ ， $DE=AB=2\\sqrt {7}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because $ 将 $ΔABC$ 绕点 $C$ 顺时针方向旋转后得△ $A\\prime B\\prime C$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle DB\\prime C=\\angle ABC=90{}^\\circ $ ， $B\\prime C=BC$ ， $A\\prime C=AC$ ， $\\angle A\\prime CA=\\angle B\\prime CB$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ △ $A\\prime CA∽$ △ $B\\prime CB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $  $\\frac {A\\prime A}{B\\prime B}=\\frac {AC}{BC}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because $ △ $B\\prime CD$ 为等腰三角形，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $ △ $B\\prime CD$ 为等腰直角三角形，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore CD=\\sqrt {2}B\\prime C$ ，"
+    },
+    {
+     "step": 15,
+     "text": "设 $B\\prime C=BC=x$ ，则 $CD=\\sqrt {2}x$ ， $CE=x-2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because CD{^{2}}=CE{^{2}}+DE{^{2}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore (\\sqrt {2}x){^{2}}=(x-2){^{2}}+(2\\sqrt {7}){^{2}}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore x=4$ （负值舍去），"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore BC=4$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore AC=\\sqrt {AB{^{2}}+BC{^{2}}}=2\\sqrt {11}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $  $\\frac {A\\prime A}{2}=\\frac {2\\sqrt {11}}{4}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore A\\prime A=\\sqrt {11}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "故选： A  ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "相似三角形的判定与性质综合",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8ee79221656440359660137bfec876ac",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系 $xOy$ 中， $\\odot O$ 的半径为1．对于点A和线段 $BC$ ，给出如下定义：若将线段 $BC$ 绕点A旋转可以得到 $\\odot O$ 的弦 $B^{′}C^{′}$ （ $B^{′}$ ， $C^{′}$ 分别是B，C的对应点），则称线段 $BC$ 是 $\\odot O$ 的以点A为中心的“关联线段”．(1)如图，点 $\\mathrm{A}$ ， $B{{}_{1}}$ ， $C{{}_{1}}$ ， $B{{}_{2}}$ ， $C{{}_{2}}$ ， $B{{}_{3}}$ ， $C{{}_{3}}$ 的横、纵坐标都是整数．在线段 $B{{}_{1}}C{{}_{1}}$ ， $B{{}_{2}}C{{}_{2}}$ ， $B{{}_{3}}C{{}_{3}}$ 中， $\\odot O$ 的以点A为中心的“关联线段”是；​​​​​​​‌(2)等腰直角三角形 $ABC$ 的斜边长 $BC$ 为 $\\sqrt {2}$ ，点A不为原点．若 $BC$ 是 $\\odot O$ 的以点A为中心的“关联线段”，在坐标系中画出点A组成的图形．(3)在 $\\vartriangle ABC$ 中， $AB=3$ ， $AC=2$ ．若 $BC$ 是 $\\odot O$ 的以点 $\\mathrm{A}$ 为中心的“关联线段”，直接写出 $OA$ 的最小值和最大值，以及相应的 $BC$ 长．",
+   "options": [],
+   "answer": {
+    "value": "(1) $B{{}_{2}}C{{}_{2}}$(2)见解析(3) $OA$ 最小值为2，此时 $BC=\\frac {\\sqrt {10}}{2}$ ； $OA$ 最大值为3，此时 $BC=\\frac {\\sqrt {15}}{3}$",
+    "values": [
+     "(1) $B{{}_{2}}C{{}_{2}}$(2)见解析(3) $OA$ 最小值为2，此时 $BC=\\frac {\\sqrt {10}}{2}$ ； $OA$ 最大值为3，此时 $BC=\\frac {\\sqrt {15}}{3}$"
+    ],
+    "expected": "(1) $B{{}_{2}}C{{}_{2}}$(2)见解析(3) $OA$ 最小值为2，此时 $BC=\\frac {\\sqrt {10}}{2}$ ； $OA$ 最大值为3，此时 $BC=\\frac {\\sqrt {15}}{3}$",
+    "reference": "(1) $B{{}_{2}}C{{}_{2}}$(2)见解析(3) $OA$ 最小值为2，此时 $BC=\\frac {\\sqrt {10}}{2}$ ； $OA$ 最大值为3，此时 $BC=\\frac {\\sqrt {15}}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：以点 $\\mathrm{A}$ 为圆心，分别以 $AB{{}_{1}}$ ， $AC{{}_{1}}$ ， $AB{{}_{2}}$ ， $AC{{}_{2}}$ ， $AB{{}_{3}}$ ， $AC{{}_{3}}$ 为半径画圆，如图，"
+    },
+    {
+     "step": 3,
+     "text": "观察图象可得，线段 $B{{}_{2}}C{{}_{2}}$ 能绕点 $\\mathrm{A}$ 旋转 $90{}\\degree $ 得到 $\\odot O$ 的“关联线段”， $B{{}_{1}}C{{}_{1}}$ ， $B{{}_{3}}C{{}_{3}}$ 都不能绕点 $\\mathrm{A}$ 进行旋转得到．"
+    },
+    {
+     "step": 4,
+     "text": "故答案为： $B{{}_{2}}C{{}_{2}}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：由题意可得，当 $BC$ 是 $\\odot O$ 的以点 $\\mathrm{A}$ 为中心的“关联线段”时，"
+    },
+    {
+     "step": 6,
+     "text": "则有 $\\mathrm{△}AB^{′}C^{′}$ 是等腰直角三角形，如图，连接 $OA$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because BC=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore BC{^{2}}=AB{^{2}}+AC{^{2}}$ ，即 ${\\left({\\sqrt {2}}\\right)^{2}}=2AB{^{2}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AB=AC=1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore AC^{′}=AB^{′}=1$ ， $B^{′}C^{′}=BC=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "又 $\\because OC^{′}=OB^{′}=1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore AC^{′}=AB^{′}=OC^{′}=OB^{′}$"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $ 四边形 $OB^{′}AC^{′}$ 为菱形，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because \\angle C^{′}AB^{′}=90{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 菱形 $OB^{′}AC^{′}$ 为正方形，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore OA=B^{′}C^{′}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $ 点 $\\mathrm{A}$ 组成的图形为以点 $\\mathrm{A}$ 为圆心， $\\sqrt {2}$ 为半径的圆，"
+    },
+    {
+     "step": 18,
+     "text": "故点 $\\mathrm{A}$ 组成的图形如下图即为所求，"
+    },
+    {
+     "step": 20,
+     "text": "（3）解： $\\because $  $BC$ 是 $\\odot O$ 的以点 $\\mathrm{A}$ 为中心的“关联线段”，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $  $B^{′}$ ， $C^{′}$ 都在 $\\odot O$ 上，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because AB=3$ ， $AC=2$ ,"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore AB^{′}=AB=3$ ， $AC^{′}=AC=2$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $ 当以 $B^{′}$ 为圆心，3为半径作圆，然后以点 $\\mathrm{A}$ 为圆心，2为半径作圆，"
+    },
+    {
+     "step": 25,
+     "text": "即可得到点 $\\mathrm{A}$ 的运动轨迹，如图，连接 $AO$ ， $BO$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\because AO+B^{′}O\\geqslant AB^{′}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $ 当 $\\mathrm{A}$ 、 $O$ 、 $B^{′}$ 共线时 $AO$ 取得最小值，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because OB^{′}=1$"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore $ 最小值为 $AO=AB^{′}-OB^{′}=3-1=2$ ，"
+    },
+    {
+     "step": 30,
+     "text": "如下图，连接 $OC^{′}$ ，作 $C^{′}D\\bot AB$ 于点 $D$ ，"
+    },
+    {
+     "step": 32,
+     "text": "则 $OC^{′}=OB^{′}=1$ ，"
+    },
+    {
+     "step": 33,
+     "text": "设 $OD=x$ ，则 $AD=AO-OD=2-x$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore C^{′}D{^{2}}=OC^{′}{{^{2}}}-OD{^{2}}=1-x{^{2}}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore AC^{′}{{^{2}}}=AD{^{2}}+C^{′}D{^{2}}$ ，即 $2{^{2}}={\\left({2-x}\\right)^{2}}+1-x{^{2}}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "解得 $x=\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore C^{′}D{^{2}}=1-{\\left({\\frac {1}{4}}\\right)^{2}}=\\frac {15}{16}$ ， $B^{′}D=B^{′}O+OD=1+\\frac {1}{4}=\\frac {5}{4}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore B^{′}C^{′}=\\sqrt {B^{′}D{^{2}}+C^{′}D{^{2}}}=\\sqrt {{\\left({\\frac {5}{4}}\\right)^{2}}+\\frac {15}{16}}=\\frac {\\sqrt {10}}{2}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore $ 当 $OA$ 取的最小值为2时， $BC=B^{′}C^{′}=\\frac {\\sqrt {10}}{2}$ ；"
+    },
+    {
+     "step": 40,
+     "text": "同理，当 $\\mathrm{A}$ 、 $O$ 、 $C^{′}$ 共线时 $AO$ 取得最大值，如图，"
+    },
+    {
+     "step": 41,
+     "text": "$\\because OC^{′}=1$"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore $ 最大值为 $AO=AC^{′}+OC^{′}=2+1=3$ ，"
+    },
+    {
+     "step": 43,
+     "text": "连接 $OB^{′}$ ，作 $B^{′}E\\bot AO$ 于点 $D$ ，"
+    },
+    {
+     "step": 44,
+     "text": "设 $OE=x$ ，则 $AE=AO-OE=3-x$ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\therefore B^{′}E{^{2}}=OB^{′}{{^{2}}}-OE{^{2}}=1-x{^{2}}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore AB^{′}{{^{2}}}=AE{^{2}}+B^{′}E{^{2}}$ ，即 $3{^{2}}={\\left({3-x}\\right)^{2}}+1-x{^{2}}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "解得 $x=\\frac {1}{6}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore B^{′}E{^{2}}=1-{\\left({\\frac {1}{6}}\\right)^{2}}=\\frac {35}{36}$ ， $C^{′}E=C^{′}O-OE=1-\\frac {1}{6}=\\frac {5}{6}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore B^{′}C^{′}=\\sqrt {C^{′}E{^{2}}+B^{′}E{^{2}}}=\\sqrt {{\\left({\\frac {5}{6}}\\right)^{2}}+\\frac {35}{36}}=\\frac {\\sqrt {15}}{3}$ ；"
+    },
+    {
+     "step": 50,
+     "text": "$\\therefore $ 当 $OA$ 取的最大值为3时， $BC=B^{′}C^{′}=\\frac {\\sqrt {15}}{3}$"
+    },
+    {
+     "step": 51,
+     "text": "综上所述， $OA$ 最小值为2，此时 $BC=\\frac {\\sqrt {10}}{2}$ ， $OA$ 最大值为3，此时 $BC=\\frac {\\sqrt {15}}{3}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "正方形的判定与性质综合",
+     "点和圆的位置关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b12f7d8f4feb4f3ca4da006581b8da2f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB\\mathrm{=}90{}\\degree $ ， $\\angle A=60{}\\degree ，AC=3$ ，将 $\\vartriangle ABC$ 绕点C按逆时针方向旋转得到 $\\mathrm{△}A^{′}B^{′}C$ ，此时点 $A^{′}$ 恰好在 $AB$ 边上，则点 $B^{′}$ 与点B之间的距离为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$3\\sqrt {3}$",
+    "expected": "$3\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，连接 $BB^{′}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "由旋转的性质得 $BC=BB^{′}，\\angle BCB^{′}=60{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\mathrm{△}CBB^{′}$ 是等边三角形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BC=BB^{′}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ ， $\\angle A=60{}\\degree ，AC=3$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle ABC=90{}\\degree -\\angle A=30{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AB=2AC=6$ ，"
+    },
+    {
+     "step": 8,
+     "text": "由勾股定理得 $BC=\\sqrt {AB{^{2}}-AC{^{2}}}=3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BB^{′}=3\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "等边三角形的判定与性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

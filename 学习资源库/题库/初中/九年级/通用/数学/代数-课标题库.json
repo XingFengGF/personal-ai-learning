@@ -1,0 +1,2503 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:3612",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在Rt $\\triangle A B C$ 中, $\\angle C=90^{\\circ}, \\angle A 、 \\angle B$ 的对边分别是 $a 、 b$, 且满足 $a^{2}-a b-b^{2}=0$, 则 $\\tan A$ 等于 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1+\\sqrt{5}}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1-\\sqrt{5}}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1 \\pm \\sqrt{5}}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because a 、 b$ 满足 $a^{2}-a b-b^{2}=0$,\n\n等式两边同时除以 $b^{2}$ 得: $\\left(\\frac{a}{b}\\right)^{2}-\\frac{a}{b}-1=0$,\n\n解得 $\\frac{a}{b}=\\frac{1 \\pm \\sqrt{5}}{2} ，$\n\n$\\because \\tan A=\\frac{a}{b}>0$,\n\n故 $\\tan A=\\frac{1+\\sqrt{5}}{2}$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2995",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(本题 3 分) (2019$\\cdot$浙江$\\cdot$宁波市第七中学九年级阶段练习）函数 $y=x^{2}+b x+c$ 与 $y=x$ 的图象如图所示, 有以下结论: (1) $b^{2}-4 c>0$; (2) $b+c+1=0$; (3) $3 b+c+6=0$; (4)当 $1",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "B【解析】【详解】解:because函数y=x^2+bx+c与x轴无交点,thereforeb^2-4c<0;故①错误.当x=1时,y=1+b+c=1,故(2)错误.because当x=3时,y=9+3b+c=3,therefore3b+c+6=0.故(3)正确.because当1<x<3时,二次函数值小于一次函数值,thereforex^2+bx+c<x,thereforex^2+(b-1)x+c<0.故(4)正确.综上所述,正确的结论有(3)(4)两个,故选B."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2996",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(本题 3 分)（2022$\\cdot$浙江$\\cdot$九年级专题练习）已知 $y_{1}$ 和 $y_{2}$ 均是以 $x$ 为自变量的函数,当 $x=m$ 时, 函数值分别为 $M_{1}$ 和 $M_{2}$, 若存在实数 $m$, 使得 $M_{1}+M_{2}=0$, 则称函数 $y_{1}$和 $y_{2}$ 具有性质 $P$. 以下函数 $y_{1}$ 和 $y_{2}$ 具有性质 $P$ 的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y_{1}=x^{2}+2 x$ 和 $y_{2}=-x-1$"
+    },
+    {
+     "key": "B",
+     "text": "$y_{1}=x^{2}+2 x$ 和 $y_{2}=-x+1$"
+    },
+    {
+     "key": "C",
+     "text": "$y_{1}=-\\frac{1}{x}$ 和 $y_{2}=-x-1$"
+    },
+    {
+     "key": "D",
+     "text": "$y_{1}=-\\frac{1}{x}$ 和 $y_{2}=-x+1$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A【解析】【分析】根据题中所给定义及一元二次方程根的判别式可直接进行排除选项.【详解】解：当x=m时,函数值分别为M_1和M_2,若存在实数m,使得M_1+M_2=0,对于A选项则有m^2+m-1=0,由一元二次方程根的判别式可得:b^2-4ac=1+4=5>0,所以存在实数m,故符合题意;对于B选项则有m^2+m+1=0,由一元二次方程根的判别式可得:b^2-4ac=1-4=-3<0,所以不存在实数m,故不符合题意;对于C选项则有-frac1m-m-1=0,化简得:m^2+m+1=0,由一元二次方程根的判别式可得:b^2-4ac=1-4=-3<0,所以不存在实数m,故不符合题意;对于D选项则有-frac1m-m+1=0,化简得:m^2-m+1=0,由一元二次方程根的判别式可得:b^2-4ac=1-4=-3<0,所以不存在实数m,故不符合题意;故选A.【点睛】本题主要考查一元二次方程根的判别式、二次函数与反比例函数的性质,熟练掌握一元二次方程根的判别式、二次函数与反比例函数的性质是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2998",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(本题 3 分) (2019$\\cdot$浙江金华・九年级期中) 下列函数是二次函数的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=2 x+1$"
+    },
+    {
+     "key": "B",
+     "text": "$y=-2 x+1$"
+    },
+    {
+     "key": "C",
+     "text": "$y=x^{2}+2$"
+    },
+    {
+     "key": "D",
+     "text": "$y=\\frac{1}{2} x-2$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "C【解析】【详解】根据二次函数的定义，形如y=axx^2+bx+c（其中a,b,c是常数，aneq0）的函数叫做二次函数，所给函数中是二次函数的是y=x^2+2.故选C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:3177",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(本题 3 分) (2021$\\cdot$浙江$\\cdot$杭州市建兰中学九年级期中)一本书的宽与长之比为黄金比,书的宽为 $14 \\mathrm{~cm}$, 则它的长为 $(\\quad) \\mathrm{cm}$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$7 \\sqrt{5}+7$"
+    },
+    {
+     "key": "B",
+     "text": "$21-7 \\sqrt{5}$"
+    },
+    {
+     "key": "C",
+     "text": "$7 \\sqrt{5}-7$"
+    },
+    {
+     "key": "D",
+     "text": "$7 \\sqrt{5}-21$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A【分析】根据黄金比值是 $\\frac{\\sqrt{5}-1}{2}$ 进行计算即可.【详解】解: $\\because$ 一本书的宽与长之比为黄金比,$\\therefore$ 这本书的长 $=\\frac{14}{\\frac{\\sqrt{5}-1}{2}} \\mathrm{~cm}=(7 \\sqrt{5}+7) \\mathrm{cm}$,故选： A 。【点睛】本题考查的是黄金分割, 掌握黄金比值是 $\\frac{\\sqrt{5}-1}{2}$ 是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:3182",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(本题 3 分)（2022$\\cdot$浙江舟山$\\cdot$九年级期末）已知 $\\frac{b}{a}=\\frac{3}{2}$, 下列变形正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a b=6$"
+    },
+    {
+     "key": "B",
+     "text": "$2 a=3 b$"
+    },
+    {
+     "key": "C",
+     "text": "$a=\\frac{3}{2} b$"
+    },
+    {
+     "key": "D",
+     "text": "$3 a=2 b$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "D【分析】根据比例的性质得出3a=2b,再判断即可.【详解】解:becausefracba=frac32,therefore等式两边都乘以2a,得2b=3a,故选:D.【点睛】本题考查了比例的性质,能正确运用比例的性质进行变形是解此题的关键,注意：如果ab=cd，那么fracac=fracdb，反之反亦然."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:19",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在下列四个函数中，当 $x>0$ 时， $y$ 随 $x$ 的增大而减小的函数是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=2 x$"
+    },
+    {
+     "key": "B",
+     "text": "$y=\\frac{3}{x}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=3 x-2$"
+    },
+    {
+     "key": "D",
+     "text": "$y=x^{2}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分别根据正比例函数、反比例函数、一次函数和二次函数的性质逐项判断即得答案.\n\n【详解】解: A、 $\\because 2>0, \\therefore$ 当 $x>0$ 时, 函数 $y=2 x$ 是 $y$ 随着 $x$ 增大而增大, 故本选项错误;\n\nB、 $\\because 3>0, \\therefore$ 当 $x>0$ 时, 函数 $y=\\frac{3}{x}$ 是 $y$ 随着 $x$ 增大而减小, 故本选项正确;\n\nC、 $\\because 3>0, \\therefore$ 当 $x>0$ 时，函数 $y=3 x-2$ 是 $y$ 随着 $x$ 增大而增大，故本选项错误;\n\nD、函数 $y=x^{2}$, 当 $x0$ 时， $y$ 随着 $x$ 增大而增大，故本选项错误.\n\n故选: B.\n\n【点睛】本题考查了初中阶段三类常见函数的性质，属于基础题型，熟练掌握一次函数、反比例函数和二次函数的性质是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:20",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若二次函数 $y=x^{2}-4 x+c$ 的图像经过点 $(0,3)$, 则函数的最小值是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "-1"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "把点 $(0,3)$ 代入二次函数 $y=x^{2}-4 x+c$ 求出 $c$ 的值, 根据二次函数解析式变为顶点式, 由此即可求出最小值.\n\n【详解】解：二次函数 $y=x^{2}-4 x+c$ 的图像经过点 $(0,3)$,\n\n$\\therefore c=3$, 则二次函数解析式为 $y=x^{2}-4 x+3$,\n\n$\\therefore$ 二次函数的顶点式为 $y=(x-2)^{2}-1$,\n\n$\\therefore$ 顶点为 $(2,-1)$, 最小值为 -1 ,\n\n故选: A.\n\n【点睛】本题主要考查二次函数的最值问题，掌握二次函数顶点式是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:24",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数中是二次函数的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=x+\\frac{1}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$y=3(x-1)^{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=(x+1)^{2}-x^{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$y=\\frac{1}{x^{2}}-x$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "整理成一般形式后，根据二次函数的定义判定即可.\n\n【详解】解: A 选项: $y=x+\\frac{1}{2}$ 是一次函数, 故此选项错误;\n\nB 选项: $y=3(x-1)^{2}=3 x^{2}-6 x+3$, 是二次函数, 故此选项正确;\n\nC 选项: $y=(x+1)^{2}-x^{2}=2 x+1$, 为一次函数, 故此选项错误;\n\n$\\mathrm{D}$ 选项: $y=\\frac{1}{x^{2}}-x$ 是组合函数, 不是二次函数, 故此选项错误.\n\n故选: B.\n\n【点睛】本题考查了二次函数的定义: 函数 $y=a x^{2}+b x+c \\quad(a \\neq 0, a 、 b 、 c$ 为常数 $)$ 叫二次函数."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:25",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知二次函数 $y=a(x-2)^{2}-a(a \\neq 0)$, 当 $-1 \\leq x \\leq 4$ 时, $y$ 的最小值为 -4 , 则 $a$ 的值为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{2}$ 或 4"
+    },
+    {
+     "key": "B",
+     "text": "4 或 $-\\frac{1}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$-\\frac{4}{3}$ 或 4"
+    },
+    {
+     "key": "D",
+     "text": "$-\\frac{1}{2}$ 或 $\\frac{4}{3}$\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据表达式求出对称轴, 对 $a$ 的正负进行分类讨论, 求出每种情况的最小值即可.\n\n【详解】解: $y=a(x-2)^{2}-a$ 的对称轴为直线 $x=2$,\n\n顶点坐标为 $(2,-a)$,\n\n当 $a>0$ 时, 在 $-1 \\leq x \\leq 4$,\n\n$\\because y$ 的最小值为 -4 ,\n\n$\\therefore-a=-4$,\n\n$\\therefore a=4$;\n\n$a<0$ 时, 在 $-1 \\leq x \\leq 4$,\n\n当 $x=-1$ 时函数有最小值,\n\n$\\therefore a(-1-2)^{2}-a=-4$,\n\n解得 $a=-\\frac{1}{2}$;\n\n综上所述: $a$ 的值为 4 或 $-\\frac{1}{2}$,\n\n故选: B.\n\n【点睛】本题考查了二次函数的性质, 对 $a$ 的分类讨论是本题的解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:44",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "二次函数 $y=a x^{2}+b x+c$ 自变量 $x$ 与函数值 $y$ 的对应关系如下表, 设一元二次方程 $a x^{2}+b x+c=0$ 的根为 $x_{1}, x_{2}$, 且 $x_{1}<x_{2}$, 则下列说法正确的是 ( )\n\n| $x$ | -1.5 | -1 | -0.5 | 0 | 0.5 | 1 | 1.5 | 2 | 2.5 |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| $y$ | -0.22 | 0.13 | 0.38 | 0.53 | 0.58 | 0.53 | 0.38 | 0.13 | -0.22 |",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-1.5<x_{1}<-1$"
+    },
+    {
+     "key": "B",
+     "text": "$-1<x_{1}<-0.5$"
+    },
+    {
+     "key": "C",
+     "text": "$0.5<x_{2}<1$"
+    },
+    {
+     "key": "D",
+     "text": "$1<x_{2}<1.5$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据表格找出 $y$ 的值接近 0 时对应的 $x$ 的值的取值范围, 从而分析求解.\n\n【详解】解：由表格可得：\n\n当 $-1.5<x<-1$ 时, $-0.22<y<0.13$;\n\n当 $2<x<2.5$ 时,$-0.22<y<0.13$,\n\n又 $\\because$ 一元二次方程 $a x^{2}+b x+c=0$ 的根为 $x_{1}, x_{2}$, 且 $x_{1}<x_{2}$,\n\n$\\therefore-1.5<x_{1}<-1, \\quad 2<x_{2}<2.5$,\n\n故选: A.\n\n【点睛】本题考查了图象法求一元二次方程的近似根, 结合表格中的数据找出方程 $a x^{2}+b x+c=0 \\quad(a \\neq 0, a, b, c$ 为常数 $)$ 的一个解的近似值是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:48",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在下列函数中, $y$ 随着 $x$ 增大而减小的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=2 x$"
+    },
+    {
+     "key": "B",
+     "text": "$y=-\\frac{2}{x}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=-2 x^{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$y=-2 x+2$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "直接根据二次函数、反比例函数，一次函数的增减性判断即可.\n\n【详解】A、 $y=2 x$ 中, $k=2>0$, 故 $y$ 随 $x$ 增大而增大;\n\nB、 $y=-\\frac{2}{x}$ 中, $k=-20$ 时, $y$ 随 $x$ 增大而减小;\n\nD、 $y=-2 x+2$ 中, $k=-2<0, y$ 随 $x$ 增大而减小.\n\n故选: D.\n\n【点睛】本题考查了二次函数、反比例函数, 一次函数的增减性. 关键是明确各函数的增减性的限制条件."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1150",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "定义一个运算 $H\\left(x_{1}, x_{2}, \\cdots x_{n} \\mid y_{1}, y_{2}, \\cdots y_{n}\\right)=\\frac{x_{1}+x_{2}+\\cdots+x_{n}}{y_{1}+y_{2}+\\cdots+y_{n}}\\left(y_{1}+y_{2}+\\cdots+y_{n} \\neq 0\\right)$, 下列说法正确的有（）个\n\n(1) $H(1,2 \\mid 3)=1$;\n\n(2) 若 $H\\left(4 \\mid x^{2},-4\\right)-H(1 \\mid x,-2)=-1$, 则 $x=-1$ 或 2 ;\n\n(3) $H(1 \\mid 1,2)+H\\left(1 \\mid 2^{2}, 4\\right)+H\\left(1 \\mid 3^{2}, 6\\right)+\\cdots+H\\left(1 \\mid 10^{2}, 20\\right)=\\frac{175}{264}$;\n\n(4) 若 $H(a \\mid b, c, d)=H(b \\mid a, c, d)=H(c \\mid a, b, d)=H(d \\mid a, b, c)$, 则 $\\frac{c+d}{a+b}=1$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据所给新定义逐项列式计算即可，判断(2)时注意分式的分母不能为 0 , 判断(3)时注意裂项相消, 判断(4)时注意分 $a+b+c+d \\neq 0$ 和 $a+b+c+d=0$ 两种情况, 利用等式的性质求解.\n\n【详解】解: (1) $H(1,2 \\mid 3)=\\frac{1+2}{3}=1$, 故(1)正确;\n\n(2) $H\\left(4 \\mid x^{2},-4\\right)-H(1 \\mid x,-2)=-1$, 则 $\\frac{4}{x^{2}-4}-\\frac{1}{x-2}=-1$, 化简得 $x^{2}-x-2=0$,\n\n解得 $x=-1$ 或 $x=2$, 根据 $x^{2}-4 \\neq 0$ 得 $x \\neq \\pm 2$,\n\n$\\therefore x=-1$, 故(2)错误;\n\n(3) $H(1 \\mid 1,2)+H\\left(1 \\mid 2^{2}, 4\\right)+H\\left(1 \\mid 3^{2}, 6\\right)+\\cdots+H\\left(1 \\mid 10^{2}, 20\\right)$\n\n$=\\frac{1}{1+2}+\\frac{1}{2^{2}+4}+\\frac{1}{3^{2}+6}+\\cdots+\\frac{1}{10^{2}+20}$\n\n$=\\frac{1}{3}+\\frac{1}{8}+\\frac{1}{15}+\\cdots+\\frac{1}{120}$\n\n$=\\frac{1}{2} \\times\\left[\\left(1-\\frac{1}{3}\\right)+\\left(\\frac{1}{2}-\\frac{1}{4}\\right)+\\left(\\frac{1}{3}-\\frac{1}{5}\\right)+\\cdots+\\left(\\frac{1}{10}-\\frac{1}{12}\\right)\\right]$\n\n$=\\frac{1}{2} \\times\\left(1+\\frac{1}{2}-\\frac{1}{11}-\\frac{1}{12}\\right)$\n\n$=\\frac{175}{264}$,\n\n故(3)正确;\n\n(4) 若 $H(a \\mid b, c, d)=H(b \\mid a, c, d)=H(c \\mid a, b, d)=H(d \\mid a, b, c)$,\n\n则 $\\frac{a}{b+c+d}=\\frac{b}{a+c+d}=\\frac{c}{a+b+d}=\\frac{d}{a+b+c}$,\n\n当 $a+b+c+d=0$ 时, $\\frac{a}{b+c+d}=-1$,\n\n$\\therefore a+b=-(c+d)$,\n\n$\\therefore \\frac{c+d}{a+b}=-1$\n\n当 $a+b+c+d \\neq 0$ 时, $\\frac{a+b+c+d}{b+c+d+a+c+d+a+b+d+a+b+c}=\\frac{1}{3}$,\n\n$\\therefore \\frac{a}{b+c+d}=\\frac{b}{a+c+d}=\\frac{c}{a+b+d}=\\frac{d}{a+b+c}=\\frac{1}{3}$,\n$\\therefore a=b=c=d$,\n\n$\\therefore \\frac{c+d}{a+b}=1$,\n\n故(4)错误;\n\n综上可知, 正确的是(1)(3),\n\n故选 B.\n\n【点睛】本题考查新定义运算, 涉及解分式方程, 等式的性质, 有理数的混合运算等, 解题的关键是理解新定义的运算法则."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1173",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "定义符合 $\\min \\{a, b\\}$ 的含义为: 当 $a>b$ 时, $\\min \\{a, b\\}=b$; 当 $a<b, \\min \\{a, b\\}=a$,如: $\\min \\{1,-3\\}=-3, \\min \\{-4,-2\\}=-4$. 则 $\\min \\left\\{-x^{2}+1,-x\\right\\}$ 的最大值是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{\\sqrt{5}+1}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{\\sqrt{5}-1}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先求出两个函数的交点坐标, 再根据 $\\min$ 的定义解答即可.\n\n【分析】解: 联立 $\\left\\{\\begin{array}{c}y=-x^{2}+1 \\\\ y=-x\\end{array}\\right.$,\n\n解得 $\\left\\{\\begin{array}{c}x_{1}=\\frac{1+\\sqrt{5}}{2} \\\\ y_{1}=\\frac{-1-\\sqrt{5}}{2}\\end{array},\\left\\{\\begin{array}{l}x_{2}=\\frac{1-\\sqrt{5}}{2} \\\\ y_{2}=\\frac{\\sqrt{5}-1}{2}\\end{array}\\right.\\right.$,\n\n所以, $\\min \\left\\{-x^{2}+1,-x\\right\\}$ 的最大值是 $\\frac{\\sqrt{5}-1}{2}$.\n\n故选: D.\n\n【点睛】本题考查了二次函数的最值问题, 读懂题目信息, 理解定义符号的意义并考虑求两个函数的交点是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1183",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某公司在甲、乙两地同时销售某种品牌的汽车.已知在甲、乙两地的销售利润 $y$ （万元）与销售量 $x$ (辆) 之间分别满足: $y_{1}=-x^{2}+10 x, y_{2}=2 x$, 若该公司在甲、乙两地共销售 15 辆该品牌的汽车, 则能获得的最大利润是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "30 万元"
+    },
+    {
+     "key": "B",
+     "text": "40 万元"
+    },
+    {
+     "key": "C",
+     "text": "45 万元"
+    },
+    {
+     "key": "D",
+     "text": "46 万元"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先根据题意得出总利润与 $\\mathrm{x}$ 之间的函数关系式, 进而求出最值即可.\n\n【详解】解：设在甲地销售 $x$ 辆, 则在乙地销售 $(15-x)$ 辆, 根据题意得出: $W=y_{l}+y_{2}=-x^{2}+10 x+2(15-x)=-x^{2}+8 x+30$,\n\n$\\therefore$ 最大利润为: $\\frac{4 a c-b^{2}}{4 a}=\\frac{4 \\times(-1) \\times 30-8^{2}}{4 \\times(-1)}=46$ (万元),\n\n故选 D.\n\n【点睛】此题主要考查了二次函数的应用, 得出函数关系式进而利用最值公式求出是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1202",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "加工爆米花时, 爆开且不煳的粒数占加工总粒数的百分比称为“可食用率”, 在特定条件下, 可食用率 $p$ 与加工时间 $t$ (单位: 分钟)满足函数关系 $p=a t^{2}+b t-2$ ( $a, b$ 是常数),如图记录了三次实验的数据, 根据上述函数模型和实验数据, 可得到最佳加工时间为",
+   "options": [
+    {
+     "key": "A",
+     "text": "3.75 分钟"
+    },
+    {
+     "key": "B",
+     "text": "4.00 分钟"
+    },
+    {
+     "key": "C",
+     "text": "4.15 分钟"
+    },
+    {
+     "key": "D",
+     "text": "4.25 分钟"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题解析：据题意,将 $(3,0.7) 、(4,0.8) 、(5,0.5)$ 代入 $p=a t^{2}+b t+c$,\n\n得：\n\n$\\left\\{\\begin{array}{l}9 a+3 b+c=0.7 \\\\ a+4 b+c=0.8 \\\\ a+5 b+c=0.5\\end{array}\\right.$\n\n解得:\n\n$\\left\\{\\begin{array}{l}a=-0.2 \\\\ b=1.5 \\\\ c=-2,\\end{array}\\right.$\n\n即 $p=-0.2 t^{2}+1.5 t-2$.\n\n当 $t=-\\frac{1.5}{-0.2 \\times 2}=3.75$ 时, $p$ 取得最大值,\n\n故选 A.\n\n【点睛】待定系数法求出二次函数的解析式, 在 $x=-\\frac{b}{2 a}$ 时, 二次函数有最大值."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1206",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "给出下列函数，其中 $y$ 随 $x$ 的增大而减小的函数是（）.\n(1) $y=2 x$;\n(2) $y=-2 x+1$;\n(3) $y=\\frac{2}{x}(x<0)$;\n(4) $y=-x^{2}(x<1)$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(3)(4)"
+    },
+    {
+     "key": "B",
+     "text": "(2)(3)(4)"
+    },
+    {
+     "key": "C",
+     "text": "(2)(4)"
+    },
+    {
+     "key": "D",
+     "text": "(2)(3)"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分别根据一次函数、二次函数及反比例函数的增减性进行解答即可.\n\n【详解】解: (1) $\\because y=2 x$ 中 $k=2>0, \\therefore y$ 随 $x$ 的增大而增大, 故本小题错误;\n\n(2) $\\because y=-2 x+1$ 中 $k=-20, \\therefore x<0$ 时, $y$ 随 $x$ 的增大而减小, 故本小题正确;\n\n(4) $\\because y=-x^{2}(x<1)$ 中 $x<1, \\therefore$ 当 $0<x<1$ 时, $y$ 随 $x$ 的增大而减小, 故本小题错误.\n\n故选 D.\n\n【点睛】本题考查的是反比例函数的性质, 熟知一次函数、二次函数及反比例函数的增减性是解答此题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1211",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若二次函数 $y=(k-1) x^{2}+4 x+1$ 的图象与 $x$ 轴有一个交点, 则 $k$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$k=5$"
+    },
+    {
+     "key": "B",
+     "text": "$k=0$"
+    },
+    {
+     "key": "C",
+     "text": "$k \\neq 5$ 且 $k \\neq 0$"
+    },
+    {
+     "key": "D",
+     "text": "$k=5$ 或 $k=0$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据二次函数的定义和判别式的意义得到 $k-1 \\neq 0$ 且 $\\Delta=b^{2}-4 a c=0$, 即可求解.\n\n【详解】根据题意得 $k-1 \\neq 0$, 且 $\\triangle=b^{2}-4 a c=4^{2}-4(k-1)=0$,\n\n解得 $\\mathrm{k}=5$.\n\n故选: A.\n\n【点睛】本题考查了抛物线与 $\\mathrm{x}$ 轴的交点, 解题的关键是将抛物线与 $\\mathrm{x}$ 轴的交点问题转化为解关于 $\\mathrm{x}$ 的一元二次方程."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1212",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $y$ 关于 $x$ 的二次函数表达式是 $y=a x^{2}+4 x-a$, 下列结论: (1)若 $a=-1$, 函数的最大值是 5; (2)若 $a=-1$, 当 $x \\geq 2$ 时, $y$ 随 $x$ 的增大而减少; (3)无论 $a$ 为何值时, 函数图象一定经过点 (1,-4); (4)无论 $a$ 为何值时, 函数图象与 $x$ 轴有两个交点, 其中正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)"
+    },
+    {
+     "key": "B",
+     "text": "(1)(2)(4)"
+    },
+    {
+     "key": "C",
+     "text": "(1)(2)(3)"
+    },
+    {
+     "key": "D",
+     "text": "(2)(3)(4)"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据 $a$ 的取值及二次函数的性质, 即可一一判定.\n\n【详解】解: (1)当 $a=-1$ 时, $y=-x^{2}+4 x+1=-(x-2)^{2}+5$, 则当 $x=2$ 时, 函数取得最大值, 此时 $y=5$, 故(1)正确符合题意;\n\n(2)当 $a=-1$ 时, $y=-x^{2}+4 x+1$, 该函数图象开口向下, 对称轴是直线 $x=-\\frac{4}{2 a}=2$, 则当 $x \\geqslant 2$时, $y$ 随 $x$ 的增大而减小, 故(2)正确符合题意;\n\n(3) $y=a x^{2}+4 x-a=a\\left(x^{2}-1\\right)+4 x$, 令 $x^{2}-1=0$, 得 $x= \\pm 1$, 当 $x=1$ 时, $y=4$, 当 $x=-1$ 时, $y=-4$, 即无\n\n论 $a$ 为何值, 函数图象一定经过点 $(1,4)$ 和(-1,-4), 故(3)错误不符合题意;\n\n(4)由于 $\\Delta=16+4 a^{2}>0$, 所以无论 $a$ 为何值时, 函数图象与 $x$ 轴总有两个交点, 故(4)正确符合题意;\n\n故正确的有(1)(2)(4).\n\n故选: B.\n\n【点睛】本题考查了抛物线与 $x$ 轴的交点问题, 二次函数图象的性质、二次函数的最值, 解答本题的关键是明确题意，利用二次函数的性质解答."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1226",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数: (1) $y=3 x^{2}-\\frac{2}{x}+1$; （2） $y=\\frac{1}{6} x^{2}$; （3） $y=1-\\sqrt{2} x^{2}$; (4) $y=a x^{2}+b x+c$;\n\n（5） $y=\\frac{1}{x}+x$ ；（6） $y=x^{2}-(x-1) x$. 属于二次函数的有（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 个"
+    },
+    {
+     "key": "B",
+     "text": "2 个"
+    },
+    {
+     "key": "C",
+     "text": "3 个"
+    },
+    {
+     "key": "D",
+     "text": "4 个"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由二次函数的定义, 分别对每个选项进行判断, 即可得到答案.\n\n【详解】解: 由题可得, 属于二次函数的为: (2) $\\mathrm{y}=\\frac{1}{6} \\mathrm{x}^{2}$; (3) $\\mathrm{y}=1-\\sqrt{2} \\mathrm{x}^{2}$; 共 2 个,故选: B.\n\n【点睛】本题考查了二次函数的定义, 解题的关键是熟记定义, 分别进行判断."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1265",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于 “ $a, b$ 都是实数, 则 $(a-b)^{2} \\geq 0$ ”这一事件是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "必然事件"
+    },
+    {
+     "key": "B",
+     "text": "不确定事件"
+    },
+    {
+     "key": "C",
+     "text": "不可能事件"
+    },
+    {
+     "key": "D",
+     "text": "随机事件"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意直接根据必然事件、不可能事件、随机事件的概念可区别各类事件.\n\n【详解】解: “a, b 都是实数, 则 $(\\mathrm{a}-\\mathrm{b})^{2} \\geq 0$ ”这一事件是必然事件.\n\n故选: A.\n\n【点睛】本题考查随机事件, 解决本题需要正确理解必然事件、不可能事件、随机事件的概念. 必然事件指在一定条件下一定发生的事件. 不可能事件是指在一定条件下,一定不发生的事件. 不确定事件即随机事件是指在一定条件下, 可能发生也可能不发生的事件."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:94",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数表达式中，一定是二次函数的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=3 x-1$"
+    },
+    {
+     "key": "B",
+     "text": "$y=a x^{2}+b x+c$"
+    },
+    {
+     "key": "C",
+     "text": "$y=3 x^{2}-2 x+1$"
+    },
+    {
+     "key": "D",
+     "text": "$y=x^{2}+\\frac{1}{x}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据二次函数的定义: 一般地, 形如 $y=a x^{2}+b x+c(a 、 b 、 c$ 是常数, $a \\neq 0)$ 的函数, 叫做二次函数进行分析即可.\n\n【详解】解: A、是一次函数, 故此选项不符合题意;\n\nB、当 $a \\neq 0$ 时, 是二次函数, 故此选项不符合题意;\n\nC、是二次函数, 故此选项符合题意;\n\nD、分母中含有自变量, 不是二次函数, 故此选项不符合题意;\n\n故选: C.\n\n【点睛】此题主要考查了二次函数定义，解题的关键是掌握判断函数是否是二次函数，首先是要看它的右边是否为整式, 若是整式且仍能化简的要先将其化简, 然后再根据二次函数的定义作出判断, 要抓住二次项系数不为 0 这个关键条件."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:128",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $a \\geq 0, b \\geq 0$, 且 $2 a+b=2,2 a^{2}-4 b$ 的最小值为 $m$, 最大值为 $n$, 则 $m+n=(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "-14"
+    },
+    {
+     "key": "B",
+     "text": "-6"
+    },
+    {
+     "key": "C",
+     "text": "-8"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先用 $a$ 表示 $b$, 然后代入 $2 a^{2}-4 b$ 中，利用配方法进行配方，再根据 $a \\geq 0 ， b \\geq 0$ 确定 $a$ 的取值范围, 根据二次函数的增减性确定 $m, n$ 的值, 即可得出答案.\n\n【详解】解: $\\because 2 a+b=2$,\n\n$\\therefore b=2-2 a$,\n\n设 $y=2 a^{2}-4 b$\n\n$=2 a^{2}-4(2-2 a)$\n\n$=2 a^{2}+8 a-8$\n\n$=2\\left(a^{2}+4 a-4\\right)$\n\n$=2\\left(a^{2}+4 a+4-8\\right)$\n\n$=2\\left[(a+2)^{2}-8\\right]$\n\n$=2(a+2)^{2}-16$,\n\n$\\because a \\geq 0, \\quad b \\geq 0$,\n\n$\\therefore\\left\\{\\begin{array}{c}a \\geq 0 \\\\ 2-2 a \\geq 0\\end{array}\\right.$,\n\n解得: $0 \\leq a \\leq 1$,\n\n$\\because 2>0$\n\n$\\therefore$ 拋物线开口向上，对称轴为 $a=-2$,\n\n当 $a>-2$ 时, $y$ 随 $a$ 的增大而增大,\n\n当 $a=0$ 时, $y$ 最小，即 $m=2 \\times 2^{2}-16=-8$,\n\n当 $a=1$ 时, $y$ 最大, 即 $n=2 \\times 3^{2}-16=2$,\n\n$\\therefore m+n=-8+2=-6$.\n\n故选：B.\n\n【点睛】本题主要考查了二次函数的最值问题, 用 $a$ 表示 $b$, 转化为关于 $a$ 的二次函数, 根据 $a$ 的取值范围确定最大值和最小值是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:141",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "现有一根长为 $50 \\mathrm{~cm}$ 的铁丝, 把它弯成一个矩形, 设矩形的面积为 $y \\mathrm{~cm}^{2}$, 一边长为 $x \\mathrm{~cm}$,则 $y$ 与 $x$ 之间的函数表达式为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=x(50-x)$"
+    },
+    {
+     "key": "B",
+     "text": "$y=x(50-2 x)$"
+    },
+    {
+     "key": "C",
+     "text": "$y=x(25-2 x)$"
+    },
+    {
+     "key": "D",
+     "text": "$y=x(25-x)$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意求出矩形的另一边长 $=50 \\div 2-x=25-x$, 即可求解.\n\n【详解】解：由题意得：矩形的另一边长 $=50 \\div 2-x=25-x$,\n\n$\\therefore y=x(25-x)$,\n\n故选: D.\n\n【点睛】本题考查二次函数的实际应用，正确理解题意是关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:163",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数中是二次函数的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=x+\\frac{1}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$y=(x+1)^{2}-x^{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=3(x-1)^{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$y=\\frac{1}{x^{2}}-x$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "整理成一般形式后，根据二次函数的定义判定即可.\n\n【详解】解: $\\mathrm{A}$ 选项: $y=x+\\frac{1}{2}$ 是一次函数, 故此选项错误;\n\nB 选项: $y=3(x-1)^{2}=3 x^{2}-6 x+3$, 是二次函数, 故此选项正确;\n\nC 选项: $y=(x+1)^{2}-x^{2}=2 x+1$, 为一次函数, 故此选项错误;\n\n$\\mathrm{D}$ 选项: $y=\\frac{1}{x^{2}}-x$ 是组合函数，不是二次函数，故此选项错误.\n\n故选: C\n\n【点睛】本题考查了二次函数的定义: 函数 $y=a x^{2}+b x+c \\quad(a \\neq 0, a 、 b 、 c$ 为常数 $)$ 叫二次函数."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:182",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若二次函数 $\\mathrm{y}=a x^{2}$ 的图象经过点 $P(-1,2)$, 则该图象必经过点 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(1,-2)$"
+    },
+    {
+     "key": "B",
+     "text": "$(-1,-2)$"
+    },
+    {
+     "key": "C",
+     "text": "$(1,2)$"
+    },
+    {
+     "key": "D",
+     "text": "$(2,-1)$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先确定出二次函数图象的对称轴为 $\\mathrm{y}$ 轴, 再根据二次函数的对称性解答.\n【详解】解: $\\because$ 二次函数 $\\mathrm{y}=\\mathrm{ax}^{2}$ 的对称轴为 $\\mathrm{y}$ 轴,\n\n$\\therefore$ 若图象经过点 P $(-1,2)$,则该图象必经过点 (1, 2).\n\n故选: C.\n\n【点睛】本题考查了二次函数图象上点的坐标特征, 主要利用了二次函数图象的对称性, 确定出函数图象的对称轴为 $\\mathrm{y}$ 轴是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:209",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下表是满足二次函数 $y=a x^{2}+b x+c$ 的 5 组数据, $x_{1}$ 是方程 $a x^{2}+b x+c=0$ 的一个解,则下列选项中正确的是 ( )\n\n| $x$ | 1.6 | 1.8 | 2.0 | 2.2 | 2.4 |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $y$ | -0.80 | -0.54 | -0.20 | 0.22 | 0.72 |",
+   "options": [
+    {
+     "key": "A",
+     "text": "$1.6<x_{1}<1.8$"
+    },
+    {
+     "key": "B",
+     "text": "$2.0<x_{1}<2.2$"
+    },
+    {
+     "key": "C",
+     "text": "$1.8<x_{1}<2.0$"
+    },
+    {
+     "key": "D",
+     "text": "$2.2<x_{1}<2.4$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据表格即可直接得出答案.\n\n【详解】解：由表格可知当 $x=2.0$ 时, $y=-0.200$,所以方程 $a x^{2}+b x+c=0$ 的一个根 $x_{1}$ 的取值范围是 $2.0<x_{1}<2.2$,故选 B.\n\n【点睛】本题考查了图象法求一元二次方程的近似解, 找到 $y$ 由正变为负时, 自变量的取值是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:211",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设二次函数 $y=a(x-m)(x-m-k)(a>0, m, k$ 是实数)，则（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "当 $k=2$ 时，函数 $y$ 的最小值为 $-2 a$"
+    },
+    {
+     "key": "B",
+     "text": "当 $k=2$ 时，函数 $y$ 的最小值为 $-a$"
+    },
+    {
+     "key": "C",
+     "text": "当 $k=4$ 时，函数 $y$ 的最小值为 $-a$"
+    },
+    {
+     "key": "D",
+     "text": "当 $k=4$ 时，函数 $y$ 的最小值为 $-2 a$\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "令 $y=0$, 则 $0=a(x-m)(x-m-k)$, 解得: $x_{1}=m, x_{2}=m+k$, 从而求得拋物线对称轴为直线 $x=\\frac{m+m+k}{2}=\\frac{2 m+k}{2}$, 再分别求出当 $k=2$ 或 $k=4$ 时函数 $\\mathrm{y}$ 的最小值即可求解.\n\n【详解】解: 令 $y=0$, 则 $0=a(x-m)(x-m-k)$,\n\n解得: $x_{1}=m, x_{2}=m+k$,\n\n$\\therefore$ 抛物线对称轴为直线 $x=\\frac{m+m+k}{2}=\\frac{2 m+k}{2}$\n\n当 $k=2$ 时，抛物线对称轴为直线 $x=m+1$,\n\n把 $x=m+1$ 代入 $y=a(x-m)(x-m-2)$, 得 $y=-a$,\n\n$\\because a>0$\n\n$\\therefore$ 当 $x=m+1, k=2$ 时, $\\mathrm{y}$ 有最小值, 最小值为 $-a$.\n\n故 B 正确, A 错误;\n\n当 $k=4$ 时，抛物线对称轴为直线 $x=m+2$,\n\n把 $x=m+2$ 代入 $y=a(x-m)(x-m-4)$, 得 $y=-4 a$,\n\n$\\because a>0$\n\n$\\therefore$ 当 $x=m+2, k=4$ 时, $\\mathrm{y}$ 有最小值，最小值为 $-4 a$,\n\n故 C、D 错误,\n\n故选: B.\n\n【点睛】本题考查抛物线的最值, 抛物线对称轴. 利用抛物线的对称性求出抛物线对称轴是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:221",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若二次函数 $y=a x^{2}$ 的图象经过点 $(-2,-4)$, 则 $a$ 的值为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "-2"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "-1"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "把 $(-2,-4)$ 代入函数 $y=a x^{2}$ 中, 即可求 $a$.\n\n【详解】解：把 $(-2,-4)$ 代入函数 $y=a x^{2}$, 得\n\n$4 a=-4$,\n\n解得 $a=-1$.\n\n故选: $C$.\n\n【点睛】本题考查了点与函数的关系，解题的关键是代入求值."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:227",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在函数 $y=(x-1)^{2}+3, y$ 随 $x$ 增大而减小,则 $x$ 的取值范围为 $($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x>1$"
+    },
+    {
+     "key": "B",
+     "text": "$x>0$"
+    },
+    {
+     "key": "C",
+     "text": "$x<3$"
+    },
+    {
+     "key": "D",
+     "text": "$x<1$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据抛物线的开口方向和顶点式判断即可.\n\n【详解】解: 在 $y=(x-1)^{2}+3$ 中,\n\n$\\because a=1>0$,\n\n$\\therefore$ 函数图像开口向上,\n\n当 $x0$ 时，在对称轴左侧 $y$ 随 $x$ 的增大而减小，在对称轴右侧 $y$ 随 $x$ 的增大而增大; 当 $a<0$时, 在对称轴左侧 $y$ 随 $x$ 的增大而增大，在对称轴右侧 $y$ 随 $x$ 的增大而减小."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:436",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $\\frac{a}{2}=\\frac{b}{3}$, 则 $\\frac{a+b}{b}$ 的值为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{2}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{5}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{5}{3}$"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "求出 $\\frac{a}{b}=\\frac{2}{3}$, 设 $a=2 k, b=3 k$, 再求出答案即可.\n\n【详解】解: $\\because \\frac{a}{2}=\\frac{b}{3}$,\n\n$\\therefore \\frac{a}{b}=\\frac{2}{3}$,\n\n设 $a=2 k, b=3 k$,\n\n$\\therefore \\frac{a+b}{b}=\\frac{2 k+3 k}{3 k}=\\frac{5 k}{3 k}=\\frac{5}{3}$,\n\n故选: C.\n\n【点睛】本题考查了比例的性质, 能选择适当的方法求解是解此题的关键, 注意: 如果 $a d=b c$, 那么 $\\frac{a}{b}=\\frac{c}{d}$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:490",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "二次函数 $y=x^{2}+2 x+3$ 与 $x$ 轴的公共点个数是 ( ).",
+   "options": [
+    {
+     "key": "A",
+     "text": "0 个"
+    },
+    {
+     "key": "B",
+     "text": "1 个"
+    },
+    {
+     "key": "C",
+     "text": "2 个"
+    },
+    {
+     "key": "D",
+     "text": "3 个"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "二次函数 $y=a x^{2}+b x+c(a \\neq 0)$ 与 $x$ 轴的公共点个数即为对应的一元二次方程 $a x^{2}+b x+c=0(a \\neq 0)$ 根的个数, 据此即可求解.\n\n【详解】解：令 $y=0$, 则 $x^{2}+2 x+3=0$\n\n$\\Delta=b^{2}-4 a c=2^{2}-4 \\times 1 \\times 3=-8<0$\n\n该方程无实数根\n\n故二次函数 $y=x^{2}+2 x+3$ 与 $x$ 轴无公共点\n故选: A\n\n【点睛】本题考查二次函数与 $x$ 轴的交点问题. 熟记相关结论即可."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:496",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数中，是二次函数的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=3 x+2$"
+    },
+    {
+     "key": "B",
+     "text": "$y=\\frac{1}{x^{2}+2}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=a x^{2}-2 x+2$"
+    },
+    {
+     "key": "D",
+     "text": "$y=2 x^{2}-1$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据二次函数的定义逐项判断即可.\n\n【详解】 $y=3 x+2$, 是一次函数, 故 A 不符合题意;\n\n$y=\\frac{1}{x^{2}+2}$, 右边是分式, 不是二次函数, 故 B 不符合题意;\n\n当 $a=0$ 时, 原函数变为 $y=-2 x+2$, 为一次函数, 故 $\\mathrm{C}$ 不符合题意;\n\n$y=2 x^{2}-1$, 符合二次函数的定义, 是二次函数, 故 $\\mathrm{D}$ 符合题意.\n\n故选 D.\n\n【点睛】本题考查二次函数的定义. 掌握一般地, 我们把形如 $y=a x^{2}+b x+c$ (其中 $a, b, c$是常数, 且 $a \\neq 0$ )的函数叫做二次函数."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:768",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知: $a 、 b 、 c$ 满足 $\\frac{b+c}{a}=\\frac{a+c}{b}=\\frac{a+b}{c}=k(a b c \\neq 0)$, 则 $k$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "0 或2"
+    },
+    {
+     "key": "C",
+     "text": "-1"
+    },
+    {
+     "key": "D",
+     "text": "2 或 -1\n\n## 第 II 卷（非选择题）\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：分两种情况：(1)当 $a+b+c=0$ 时, $b+c=-a$,\n\n所以 $k=\\frac{b+c}{a}=\\frac{-a}{a}=-1$;\n\n(2) 当 $a+b+c \\neq 0$ 时,\n\n$\\because \\frac{b+c}{a}=\\frac{a+c}{b}=\\frac{a+b}{c}=k$,\n\n$$\n\\begin{aligned}\n& \\therefore k=\\frac{b+c+a+c+a+b}{a+b+c} \\\\\n& =\\frac{2 a+2 b+2 c}{a+b+c}\n\\end{aligned}\n$$\n\n$=2$,\n\n所以 $k$ 的值为 2 或 -1 ,\n故选: D.\n\n分两种情况: (1) 当 $a+b+c=0$ 时, $b+c=-a$, 求出 $k=-1$;\n\n(2)当 $a+b+c \\neq 0$ 时, 根据比例的性质, 可求出 $k=2$, 再得出答案即可.\n\n本题考查了比例的性质, 采用分类讨论的思想是解此题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:778",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $|x+1|+|y+3|=0$ ，那么 $x-y$ 等于 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "0"
+    },
+    {
+     "key": "C",
+     "text": "-4"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题考查了绝对值的非负性质, 解答时利用绝对值的非负性质, 求出 $x, y$ 的值, 进而可解。\n\n## 【解答】\n\n解: $|x+1|+|y+3|=0$,\n\n则 $x+1=0, y+3=0$\n\n$x=-1, y=-3$\n\n$$\nx-y=-1+3=2\n$$\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:786",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $\\frac{a}{b}=\\frac{c}{d}$, 则下列式子中正确的是 $($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a: b=c^{2}: d^{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$a: d=c: b$"
+    },
+    {
+     "key": "C",
+     "text": "$a: b=(a+c):(b+d)$"
+    },
+    {
+     "key": "D",
+     "text": "$a: b=(a-d):(b-d)$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题分别利用等比性质, 合比性质, 以及分式的基本性质, 对各式进行变形, 即可得出结论.\n\n## 【解答】\n\n解: $A$.只对等式的右边同时平方, 不符合等式的性质, 故 $A$ 选项错误;\n\nB. 转化为等积式是 $a b=c d$, 而原比例是转化为等积式是 $a d=b c$, 两者不一致, 故 $B$ 选项错误;\n\nC.运用了比例的等比性质, 故 $C$ 选项正确;\n\n$D$.等号右边是把左边的分子和分母是减去 $d$, 不符合分式的基本性质, 故 $D$ 选项错误.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:906",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $y=(m+1) x^{m^{2}+1}+2 x-3$ 是二次函数, 则 $m$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "-1"
+    },
+    {
+     "key": "D",
+     "text": "1 或 -1"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题主要考查的是二次函数的概念的有关知识, 直接利用二次函数的概念进行求解即可.\n\n## 【解答】\n\n解: $\\because y=(m+1) x^{m^{2}+1}+2 x-3$ 是二次函数,\n\n$\\therefore m+1 \\neq 0$ 且 $m^{2}+1=2$,\n\n解得 $m=1$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:907",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于关于 $x$ 的函数 $y=(m+1) x^{m^{2}-m}+3 x$, 下列说法错误的是\n\n( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "当 $m=-1$ 时, 该函数为正比例函数"
+    },
+    {
+     "key": "B",
+     "text": "当 $m^{2}-m=1$ 时, 该函数为一次函数"
+    },
+    {
+     "key": "C",
+     "text": "当该函数为二次函数时, $m=2$ 或 $m=-1$"
+    },
+    {
+     "key": "D",
+     "text": "当该函数为二次函数时, $m=2$\n\n## 第 II 卷（非选择题）\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题考查了正比例函数的概念、一次函数以及二次函数的概念. 根据正比例函数的概念、一次函数的概念以及二次函数的概念, 结合各选项分析即可.\n\n## 【解答】\n\n解: $A$. 当 $m=-1$ 时, 该函数为 $y=3 x$, 是正比例函数, $A$ 选项说法正确, 故此选项不符合题意;\n\nB. 当 $m^{2}-m=1$ 时, $m+1=m^{2}$, 该函数为 $y=\\left(m^{2}+3\\right) x$, 是一次函数, $B$ 选项说法正确, 故此选项不符合题意;\n\nC. 当该函数为二次函数时, $m+1 \\neq 0$ 且 $m^{2}-m=2$, 解得 $m=2, C$ 选项说法错误, 故此选项符合题意;\n\nD. 当该函数为二次函数时, $m^{2}-m=2$ 且 $m+1 \\neq 0$, 即 $m=2, D$ 选项说法正确, 故此选项不符合题意.\n\n故选 $C$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:917",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数是二次函数的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=a x^{2}+b x+c$"
+    },
+    {
+     "key": "B",
+     "text": "$y=\\frac{1}{x^{2}}+x$"
+    },
+    {
+     "key": "C",
+     "text": "$y=x(2 x-1)$"
+    },
+    {
+     "key": "D",
+     "text": "$y=(x+4)^{2}-x^{2}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $A$ 、当 $a=0$ 时, 该函数不是二次函数, 故本选项不符合题意;\n\n$B$ 、该函数分母含有字母，不是二次函数，故本选项不符合题意;\n\nC、该函数是二次函数, 故本选项符合题意;\n\n$D$ 、该函数化简后没有二次项, 是一次函数, 故本选项不符合题意.\n\n故选: $C$.\n\n根据二次函数的定义判断即可.\n\n此题主要考查了二次函数定义, 解题的关键是掌握形如 $y=a x^{2}+b x+c(a 、 b 、 c$ 是常数, $a \\neq 0)$ 的函数, 叫做二次函数.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:919",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若函数 $y=\\left\\{\\begin{array}{l}x^{2}+2(x \\leqslant 2), \\\\ 2 x(x>2),\\end{array}\\right.$ 则当函数值 $y=8$ 时, 自变量 $x$ 的值是\n\n. ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\pm \\sqrt{6}$"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "$\\pm \\sqrt{6}$ 或 4"
+    },
+    {
+     "key": "D",
+     "text": "4 或 $-\\sqrt{6}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 把 $y=8$ 代入函数 $y=\\left\\{\\begin{array}{l}x^{2}+2(x \\leqslant 2), \\\\ 2 x(x>2),\\end{array}\\right.$,\n\n先代入上边的方程得 $x= \\pm$\n\n$\\sqrt{6}$\n\n,\n\n$\\because x \\leq 2, x=$\n\n$\\sqrt{6}$\n\n, 不合题意舍去, 故 $x=-$\n\n$\\sqrt{ } 6$\n\n;\n\n再代入下边的方程 $x=4$,\n\n$\\because x>2$, 故 $x=4$,\n综上, $x$ 的值为 4 或 -\n\n$\\sqrt{ } 6$\n\n故选: D.\n\n本题考查求函数值:\n\n(1)当已知函数解析式时，求函数值就是求代数式的值;\n\n(2)函数值是唯一的，而对应的自变量可以是多个."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:921",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数中, 是二次函数的有 $\\left(\\right.$ ) (1) $y=3(x-1)^{2}+1$; (2) $y=x+\\frac{1}{x}$; (3) $y=8 x^{2}+1$; (4) $y=3 x^{3}+$ $2 x^{2}$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 个"
+    },
+    {
+     "key": "B",
+     "text": "2 个"
+    },
+    {
+     "key": "C",
+     "text": "3个"
+    },
+    {
+     "key": "D",
+     "text": "4 个"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题考查了二次函数的定义, 解答本题关键是判断函数是否是二次函数, 首先是要看它的右边是否为整式, 其次判断二次项系数不能为 0 .\n\n判断函数是否是二次函数, 首先是要看它的右边是否为整式, 若是整式且仍能化简的要先将其化简,然后再根据二次函数的定义作出判断, 要抓住二次项系数不为 0 这个关键条件. 【解答】\n\n解: (1) $y=3(x-1)^{2}+1$, (3) $y=8 x^{2}+1$; 是二次函数的顶点式解析式, 属于二次函数;\n\n(2) $y=x+\\frac{1}{x}$ 的右边不是整式, 它不属于二次函数;\n\n(4) $y=3 x^{3}+2 x^{2}$ 的右边最高次是 3 次, 它不属于二次函数;\n\n综上所述，二次函数的个数是： 2 .\n\n故选 $B$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:922",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于关于 $x$ 的函数 $y=(m+1) x^{m^{2}-m}+3 x$, 下列说法错误的是\n\n( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "当 $m=-1$ 时, 该函数为正比例函数"
+    },
+    {
+     "key": "B",
+     "text": "当 $m^{2}-m=1$ 时, 该函数为一次函数"
+    },
+    {
+     "key": "C",
+     "text": "当该函数为二次函数时, $m=2$ 或 $m=-1$"
+    },
+    {
+     "key": "D",
+     "text": "当该函数为二次函数时, $m=2$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题考查了正比例函数的概念、一次函数以及二次函数的概念. 根据正比例函数的概念、一次函数的概念以及二次函数的概念，结合各选项分析即可.\n\n## 【解答】\n\n解: $A$. 当 $m=-1$ 时, 该函数为 $y=3 x$, 是正比例函数, $A$ 选项说法正确, 故此选项不符合题意;\n\nB. 当 $m^{2}-m=1$ 时, $m+1=m^{2}$, 该函数为 $y=\\left(m^{2}+3\\right) x$, 是一次函数, $B$ 选项说法正确, 故此选项不符合题意;\n\nC. 当该函数为二次函数时, $m+1 \\neq 0$ 且 $m^{2}-m=2$, 解得 $m=2, C$ 选项说法错误, 故此选项符合题意;\n\nD. 当该函数为二次函数时, $m^{2}-m=2$ 且 $m+1 \\neq 0$, 即 $m=2, D$ 选项说法正确, 故此选项不符合题意.\n\n故选 $C$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:923",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "用绳子围成周长为 $10 m$ 的矩形.记矩形的一边长为 $x m$, 它的邻边长为 $y m$, 矩形的面积为 $S m^{2}$. 当 $x$ 在一定范围内变化时, $y$ 和 $S$ 都随 $x$ 的变化而变化, 则 $y$ 与 $x, S$ 与 $x$ 满足的函数关系分别是 $($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "一次函数关系, 二次函数关系"
+    },
+    {
+     "key": "B",
+     "text": "反比例函数关系, 二次函数关系"
+    },
+    {
+     "key": "C",
+     "text": "一次函数关系, 反比例函数关系"
+    },
+    {
+     "key": "D",
+     "text": "反比例函数关系, 一次函数关系"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得 $2(x+y)=10, \\therefore x+y=5$, 即 $y=5-x . \\therefore S=x y=x(5-x)=-x^{2}+5 x . \\therefore y$与 $x, S$ 与 $x$ 满足的函数关系分别是一次函数关系, 二次函数关系, 故选 $A$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:924",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若方程 $y=m x^{2}-4 x-5$ 是关于 $x$ 的二次函数, 则 $m$ 的取值范围是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$m>0$"
+    },
+    {
+     "key": "B",
+     "text": "$m \\neq 0$"
+    },
+    {
+     "key": "C",
+     "text": "$m \\neq 2$"
+    },
+    {
+     "key": "D",
+     "text": "$m \\neq-2$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $\\because y=m x^{2}-4 x-5$ 是关于 $x$ 的二次函数,\n\n$\\therefore m \\neq 0$,\n\n故选: B.\n\n根据二次函数的定义进行求解即可.\n\n本题主要考查了二次函数的定义, 熟知二次函数的定义是解题的关键: 一般地, 形如 $y=a x^{2}+b x+$ $c(a \\neq 0)$ 且 $a 、 b 、 c$ 是常数的函数叫做二次函数.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:946",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "二次函数 $y=a x^{2}-4 a x+c(a>0)$ 的图象过 $A\\left(-2, y_{1}\\right), B\\left(0, y_{2}\\right), C\\left(3, y_{3}\\right), D\\left(5, y_{4}\\right)$ 四个点, 下列说法中一定正确的是( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "若 $y_{1} y_{2}>0$, 则 $y_{3} y_{4}>0$"
+    },
+    {
+     "key": "B",
+     "text": "若 $y_{1} y_{4}>0$, 则 $y_{2} y_{3}>0$"
+    },
+    {
+     "key": "C",
+     "text": "若 $y_{2} y_{4}<0$, 则 $y_{1} y_{3}<0$"
+    },
+    {
+     "key": "D",
+     "text": "若 $y_{3} y_{4}<0$, 则 $y_{1} y_{2}<0$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because y=a x^{2}-4 a x+c, \\therefore$ 拋物线的对称轴为直线 $x=-\\frac{-4 a}{2 a}=2, \\because a>0,: \\therefore$ 拋物线开口向上, $\\because 2-(-2)>5-2>2-0>3-2, \\quad \\therefore y_{1}>y_{4}>y_{2}>y_{3}$,若 $y_{1}>y_{4}>y_{2}>0>y_{3}$, 则 $y_{1} y_{2}>0, y_{3} y_{4}y_{4}>y_{2}>0>y_{3}$, 则 $y_{1} y_{4}>0, y_{2} y_{3}y_{4}>0>y_{2}>y_{3}, \\therefore y_{1} y_{3}y_{4}>y_{2}>0>y_{3}$, 则 $y_{3} y_{4}0$, 选项 $D$ 错误."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:959",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $y_{1}$ 和 $y_{2}$ 均是以 $x$ 为自变量的函数, 当 $x=m$ 时, 函数值分别是 $M_{1}$ 和 $M_{2}$, 若存在实数 $m$, 使得 $M_{1}+$ $M_{2}=0$, 则称函数 $y_{1}$ 和 $y_{2}$ 具有性质 $P$. 以下函数 $y_{1}$ 和 $y_{2}$ 具有性质 $P$ 的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y_{1}=x^{2}+2 x$ 和 $y_{2}=-x-1$"
+    },
+    {
+     "key": "B",
+     "text": "$y_{1}=x^{2}+2 x$ 和 $y_{2}=-x+1$"
+    },
+    {
+     "key": "C",
+     "text": "$y_{1}=-\\frac{1}{x}$ 和 $y_{2}=-x-1$"
+    },
+    {
+     "key": "D",
+     "text": "$y_{1}=-\\frac{1}{x}$ 和 $y_{2}=-x+1$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题属于新定义类问题, 考查一元二次方程的解法, 根据给出的定义构造方程, 利用方程思想解决问题是常见思路.\n\n根据题干信息可知, 直接令 $y_{1}+y_{2}=0$, 若方程有解, 则具有性质 $P$, 若无解, 则不具有性质 $P$.\n\n## 【解答】\n\n解: $A$. 令 $y_{1}+y_{2}=0$, 则 $x^{2}+2 x-x-1=0$, 解得 $x=\\frac{-1+\\sqrt{5}}{2}$ 或 $x=\\frac{-1-\\sqrt{5}}{2}$,即函数 $y_{1}$ 和 $y_{2}$ 具有性质 $P$, 符合题意;\n\nB. 令 $y_{1}+y_{2}=0$, 则 $x^{2}+2 x-x+1=0$, 整理得, $x^{2}+x+1=0$, 方程无解,即函数 $y_{1}$ 和 $y_{2}$ 不具有性质 $P$, 不符合题意;\n\nC. 令 $y_{1}+y_{2}=0$, 则 $-\\frac{1}{x}-x-1=0$, 整理得, $x^{2}+x+1=0$, 方程无解,即函数 $y_{1}$ 和 $y_{2}$ 不具有性质 $P$ ，不符合题意;\n\nD. 令 $y_{1}+y_{2}=0$, 则 $-\\frac{1}{x}-x+1=0$, 整理得, $x^{2}-x+1=0$, 方程无解,\n\n即函数 $y_{1}$ 和 $y_{2}$ 不具有性质 $P$, 不符合题意;\n\n故选: A.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:979",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若被击打的小球飞行高度 $h$ (单位: $m$ )与飞行时间 $t$ (单位: $s$ )具有函数关系为 $h=20 t-5 t^{2}$, 则小球从飞出到落地的所用时间为( ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3 s$"
+    },
+    {
+     "key": "B",
+     "text": "$4 s$"
+    },
+    {
+     "key": "C",
+     "text": "$5 s$"
+    },
+    {
+     "key": "D",
+     "text": "$6 s$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【试题解析】\n\n## 【分析】\n\n本题考查二次函数的应用, 关键是理解掌握当 $h=0$ 时, 小球落地, 根据关系式, 令 $h=0$ 即可求得 $t$ 的值为飞行的时间.\n\n## 【解答】\n\n解: 依题意, 令 $h=0$ 得\n\n$0=20 t-5 t^{2}$,\n\n$t(20-5 t)=0$,\n解得 $t_{1}=0$ (舍去), $t_{2}=4$,\n\n即小球从飞出到落地所用的时间为 $4 s$.\n\n故选 $B$.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1021",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若实数 $a$ 为不大于 6 的非负整数, 则使关于 $x$ 的分式方程 $\\frac{1}{x-3}+\\frac{x-a}{3-x}=1$ 的解为整数的概率为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{2}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{5}{6}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{4}{5}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{3}{7}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解析: 解分式方程 $\\frac{1}{x-3}+\\frac{x-a}{3-x}=1$ 得 $x=\\frac{a+4}{2}$,\n\n$\\because$ 实数 $a$ 为不大于 6 的非负整数,\n\n$\\therefore a=0,1,2,3,4,5,6$,\n\n$\\because$ 当 $a=0$ 时, $x=2$;\n\n当 $a=2$ 时, $x=3$, 方程无解, 故舍去;\n\n当 $a=4$ 时, $x=4$;\n\n当 $a=6$ 时, $x=5$,\n\n$\\therefore$ 使关于 $x$ 的分式方程 $\\frac{1}{x-3}+\\frac{x-a}{3-x}-1$ 的解为整数的概率为 $\\frac{3}{7}$,\n\n故选: D.\n\n解分式方程 $\\frac{1}{x-3}+\\frac{x-a}{3-x}=1$ 得 $x=\\frac{a+4}{2}$, 因为实数 $a$ 为不大于 6 的非负整数, 则 $a=0,1,2,3,4,5$, 6 , 分别讨论 $a==0,1,2,3,4,5,6$ 几种情况, 得出使关于 $x$ 的分式方程 $\\frac{1}{x-3}+\\frac{x-a}{3-x}-1$ 的解为整数的概率为 $\\frac{3}{7}$,\n\n本题考查概率公式, 分式方程的解, 解题的关键是掌握相关知识的灵活运用."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:3272",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将二次函数 $y=x^{2}-2 x+3$ 化为 $y=(x-h)^{2}+k$ 的形式, 结果为",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=(x+1)^{2}+4$"
+    },
+    {
+     "key": "B",
+     "text": "$y=(x-1)^{2}+4$"
+    },
+    {
+     "key": "C",
+     "text": "$y=(x+1)^{2}+2$"
+    },
+    {
+     "key": "D",
+     "text": "$y=(x-1)^{2}+2$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "D【解析】y=x^2-2x+3=x^2-2x+1+2=(x-1)^2+2."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

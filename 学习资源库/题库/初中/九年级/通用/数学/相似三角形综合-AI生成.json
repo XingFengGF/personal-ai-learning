@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo081",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在三角形ABC中，D、E分别在AB、AC上，且DE∥BC。过点A的直线交DE于点G、交BC于点H。已知AD:DB=2:3，AE:EC=2:3。若AG=4，则GH的长为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【第一步】∵DE∥BC且AD:DB=2:3，∴AD:AB=AE:AC=2:5。由△ADE∽△ABC得DG:BH=AD:AB=2:5？不对，G和H在过A的直线上。\n正确关系：由△ADG∽△ABH（AA相似，∠DAG=∠BAH公共，∠ADG=∠ABH因DE∥BC）：\nAG/AH=AD/AB=2/5。\n已知AG=4，则AH=4÷(2/5)=10。GH=AH−AG=10−4=6。\n干扰项：A=4对应误认为GH=AG；C=8对应比例用反；D=10是AH值。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "相似三角形综合",
+    "knowledge_points": [
+     "相似三角形综合",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

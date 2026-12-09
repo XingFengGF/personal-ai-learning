@@ -1,0 +1,96 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ec3a9b58bb9347c4a8c665041d7397ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系中，点 $A(1，2)$ 在（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "第一象限"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "点（1，2）所在的象限是第一象限．"
+    },
+    {
+     "step": 2,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "坐标确定位置",
+    "knowledge_points": [
+     "坐标确定位置"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d7da65384fc94ea1a53c14b4e1f33665",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图所示，在边长为1的 $10\\times 6$ 方格中,（1）如果用 $(0,0)$ 表示点A的位置，用 $(2,1)$ 表示点B的位置，那么点E的位置可用来表示，点D的位置可用来表示，可用 $(1,2)$ 表示点的位置；（2）如果用 $(0,0)$ 表示点G的位置，用 $(4,4)$ 表示点D的位置，那么点E的位置可用来表示点B的位置可用来表示，可用 $(6,0)$ 来表示点的位置.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $(6,3)$  ，  $(5,6)$  ， G；（2） $(5,1)$ ，   $(1,-1)$  ，F.",
+    "values": [
+     "（1） $(6,3)$  ，  $(5,6)$  ， G；（2） $(5,1)$ ，   $(1,-1)$  ，F."
+    ],
+    "expected": "（1） $(6,3)$  ，  $(5,6)$  ， G；（2） $(5,1)$ ，   $(1,-1)$  ，F.",
+    "reference": "（1） $(6,3)$  ，  $(5,6)$  ， G；（2） $(5,1)$ ，   $(1,-1)$  ，F."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据A点为原点，可知点E的位置可表示为 $(6,3)$  ，点D的位置可表示为 $(5,6)$ ， $(1,2)$ 表示点G的位置.（2）以点G的位置为原点，可知点E的位置可表示为 $(5,1)$  ，点B的位置可表示为 $(1,-1)$ ， $(6,0)$ 表示点F的位置."
+    },
+    {
+     "step": 2,
+     "text": "故答案为（1） $(6,3)$  ，  $(5,6)$  ， G；（2） $(5,1)$ ，   $(1,-1)$  ，F."
+    },
+    {
+     "step": 3,
+     "text": "【刷有所得】本题考查了坐标确定位置及位置确定坐标，熟记平面直角坐标系的概念是解题的关键."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "坐标确定位置",
+    "knowledge_points": [
+     "坐标确定位置"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

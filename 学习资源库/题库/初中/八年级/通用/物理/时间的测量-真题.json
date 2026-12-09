@@ -1,0 +1,107 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d46a2edc7dd74dbf904109f621df1d1c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "亲爱的同学，你会使用以下基本仪器吗？（1）如图甲所示，刻度尺的分度值为mm，物体A的长度为cm。​​​​​​​‌（2）如图乙所示，该秒表的分度值是，秒表的读数是s。（3）如图丙所示，用电子天平测小石块质量时，应先将电子天平放在桌面上，通电后，若显示示数不为“0”，则需按一下面板上的按键进行调零。此石块的质量是g。",
+   "options": [],
+   "answer": {
+    "value": "（1）1；2.00；（2）0.2s；274.2；（3）水平；清零；86.2",
+    "values": [
+     "（1）1；2.00；（2）0.2s；274.2；（3）水平；清零；86.2"
+    ],
+    "expected": "（1）1；2.00；（2）0.2s；274.2；（3）水平；清零；86.2",
+    "reference": "（1）1；2.00；（2）0.2s；274.2；（3）水平；清零；86.2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据图中显示，刻度尺的最小分度值为1mm，被测物体的起始刻度是 $4.00{\\rm{c}}{\\rm{m}}$ ，终了刻度是 $6.00{\\rm{c}}{\\rm{m}}$ ，物体的长度为 $6.00{\\rm{c}}{\\rm{m}}-4.00{\\rm{c}}{\\rm{m}}=2.00{\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "step": 2,
+     "text": "（2）图示测量时间的工具为秒表，小盘的分度值是 $0.5{\\rm{m}}{\\rm{i}}{\\rm{n}}$ ，指针在 ${\\rm{4}}{\\rm{m}}{\\rm{i}}{\\rm{n}}$ 和 $5{\\rm{m}}{\\rm{i}}{\\rm{n}}$ 之间，偏向5一侧；大盘的分度值是 $0.2{\\rm{s}}$ ，而大盘指针在 $34.2{\\rm{s}}$ ，因此秒表读数为 $4{\\rm{m}}{\\rm{i}}{\\rm{n}}34.2{\\rm{s}}=4\\times 60{\\rm{s}}{\\rm{+}}34.2{\\rm{s}}=274.2{\\rm{s}}$"
+    },
+    {
+     "step": 3,
+     "text": "（3）使用电子天平测量小石块的质量时："
+    },
+    {
+     "step": 4,
+     "text": "把电子天平放在水平桌面上，调节底脚螺钉使秤盘水平；"
+    },
+    {
+     "step": 5,
+     "text": "接通电源后，如果显示屏示数不为0，则需按一下面板上的清零按键进行调零；"
+    },
+    {
+     "step": 6,
+     "text": "将被测石块放在秤盘中央，示数如图，石块质量 $86.2{\\rm{g}}$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "时间的测量",
+    "knowledge_points": [
+     "时间的测量",
+     "质量的测量与天平的使用",
+     "长度的测量"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bdb2f8a8ebdc45a89e672938e6fdbeac",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，刻度尺的分度值是mm，木块的长度为cm。​​​​​​​‌在使用秒表测量时间时，指针指示位置如右图所示，该读数是s。",
+   "options": [],
+   "answer": {
+    "value": "1；2.85；217.5",
+    "expected": "1；2.85；217.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "刻度尺上1cm之间有10个小格，所以一个小格代表的长度是0.1cm=1mm，即此刻度尺的分度值为1mm。木块左侧与1.00cm对齐，右侧与3.85cm刻度对齐，所以木块的长度为 $L={{3}}{{.}}{{8}}{{5}}{\\rm{c}}{\\rm{m}}{{-}}{{1}}{{.}}{{0}}{{0}}{\\rm{c}}{\\rm{m}}{\\rm{=}}{{2}}{{.}}{{8}}{{5}}{\\rm{c}}{\\rm{m}}$ ，在秒表的中间表盘上，1min中间有两个小格，所以一个小格代表0.5min，分针指在“3”和“4”之间，靠近“3”，所以分针指示的时间为3min；在停表的大表盘上，1s之间有10个小格，所以一个小格代表0.1s，由于小盘没有过中线，秒针读小于30的数，指针在7.5s处，即秒表的读数为"
+    },
+    {
+     "step": 2,
+     "text": "$3{\\rm{m}}{\\rm{i}}{\\rm{n}}{{7}}{{.}}{{5}}{\\rm{s}}{\\rm{=}}{{2}}{{1}}{{7}}{{.}}{{5}}{\\rm{s}}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "时间的测量",
+    "knowledge_points": [
+     "时间的测量",
+     "长度的测量"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

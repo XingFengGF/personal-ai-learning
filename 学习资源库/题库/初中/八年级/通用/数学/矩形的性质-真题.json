@@ -1,0 +1,346 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:bd4535a4e2b54178949d44c11cc9cb38",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一张矩形纸片，剪下一个正方形，剩下一个矩形，称为第一次操作；​​​​​​​‌在剩下的矩形纸片中再剪下一个正方形，剩下一个矩形，称为第二次操作；……；若在第 $n$ 次操作后，剩下的矩形为正方形，则称原矩形为 $n$ 阶奇异矩形．如图1，矩形 $ABCD$ 中，若 $AB=2$ ， $BC=6$ ，则称矩形 $ABCD$ 为2阶奇异矩形．（1）判断与操作：如图2，矩形 $ABCD$ 的长为5，宽为2，它是奇异矩形吗？如果是，请写出它是几阶奇异矩形，并在图中画出裁剪线；如果不是，请说明理由．（2）探究与计算：已知矩形 $ABCD$ 的一边长为20，另一边长为 $a(a<20)$ ，且它是3阶奇异矩形，请画出矩形 $ABCD$ 及裁剪线的示意图，并在图的下方写出 $a$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）矩形 $ABCD$ 是奇异矩形，是3阶奇异矩形，见解析；（2）见解析.",
+    "values": [
+     "（1）矩形 $ABCD$ 是奇异矩形，是3阶奇异矩形，见解析；（2）见解析."
+    ],
+    "expected": "（1）矩形 $ABCD$ 是奇异矩形，是3阶奇异矩形，见解析；（2）见解析.",
+    "reference": "（1）矩形 $ABCD$ 是奇异矩形，是3阶奇异矩形，见解析；（2）见解析."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "：（1）矩形 $ABCD$ 是3阶奇异矩形，裁剪线的示意图如下："
+    },
+    {
+     "step": 3,
+     "text": "（2）裁剪线的示意图如下："
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "矩形的性质",
+    "knowledge_points": [
+     "矩形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:beec021eef014a73a0e8edbc96cf3432",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，矩形 $ABCD$ 的对角线 $AC$ ， $BD$ 相交于点 $O$ ， $AB=2$ ， $\\angle BOC=120{^{\\circ }}$ ，则 $AC$ 的长是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "4",
+    "expected": "4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵∠BOC＝120°，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠AOB＝180°﹣120°＝60°，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠ABC＝90°，AC＝BD，OA＝OC＝ $\\frac {1}{2}$AC，OB＝OD＝ $\\frac {1}{2}$BD，"
+    },
+    {
+     "step": 5,
+     "text": "∴OA＝OB，"
+    },
+    {
+     "step": 6,
+     "text": "∵∠AOB＝60°，"
+    },
+    {
+     "step": 7,
+     "text": "∴△AOB是等边三角形，"
+    },
+    {
+     "step": 8,
+     "text": "∵AB＝2，"
+    },
+    {
+     "step": 9,
+     "text": "∴OA＝OB＝AB＝2，"
+    },
+    {
+     "step": 10,
+     "text": "∴AC＝2AO＝4"
+    },
+    {
+     "step": 11,
+     "text": "故答案为：4．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "矩形的性质",
+    "knowledge_points": [
+     "矩形的性质",
+     "等边三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c14496450f5c4204b89caab00d2555ce",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在长方形 $ABCD$ 中， $AB=10$ ， $BC=14$ ．动点 $P$ 从点 $B$ 出发，以每秒 $2$ 个单位长度的速度沿 $BC$ 向终点 $C$ 运动；​​​​​​​‌同时动点 $Q$ 从点 $C$ 出发，以每秒 $4$ 个单位长度的速度沿 $CD-DA$ 向终点 $A$ 运动，连结 $PQ$ ．设点 $P$ 的运动时间为 $t$ 秒( $t>0$ )．（1）当点 $Q$ 在 $CD$ 边上时，线段 $DQ$ 的长为 $\\_\\_\\_\\_\\_\\_$ ；(用含 $t$ 的代数式表示)当点 $Q$ 在 $AD$ 边上时，线段 $DQ$ 的长为 $\\_\\_\\_\\_\\_\\_$ ；(用含 $t$ 的代数式表示)（2）当线段 $PQ$ 将长方形 $ABCD$ 分割后，所得图形中存在轴对称图形时，求 $t$ 的值；（3）若点 $Q$ 到达点 $A$ 后，立即以原速度的 $5$ 倍返回到点 $D$ ，同时点 $P$ 以原速度继续向终点 $C$ 运动．在点 $Q$ 的整个运动过程中，作点 $Q$ 关于点 $D$ 的中心对称点 $Q^{′}$ ，当 $△PQQ^{′}$ 的面积是 $\\vartriangle PCD$ 面积的 $5$ 倍时，直接写出 $t$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $10-4t$ ； $4t-10$（2） $t$ 的值为 $4$ 或 $\\frac {7}{3}$（3） $t$ 的值为 $5$ 或 $6.6$",
+    "values": [
+     "（1） $10-4t$ ； $4t-10$（2） $t$ 的值为 $4$ 或 $\\frac {7}{3}$（3） $t$ 的值为 $5$ 或 $6.6$"
+    ],
+    "expected": "（1） $10-4t$ ； $4t-10$（2） $t$ 的值为 $4$ 或 $\\frac {7}{3}$（3） $t$ 的值为 $5$ 或 $6.6$",
+    "reference": "（1） $10-4t$ ； $4t-10$（2） $t$ 的值为 $4$ 或 $\\frac {7}{3}$（3） $t$ 的值为 $5$ 或 $6.6$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：（1）当点 $Q$ 在 $CD$ 边上时， $0<t<2.5$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because CQ=4t,CD=AB=10$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore DQ=CD-CQ=10-4t$ ；"
+    },
+    {
+     "step": 4,
+     "text": "当点 $Q$ 在 $AD$ 边上时， $2.5<t<6$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$DQ=4t-CD=4t-10$ ．"
+    },
+    {
+     "step": 6,
+     "text": "故答案为： $10-4t$ ； $4t-10$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）①当点 $Q$ 在 $CD$ 边上时， $0<t<2.5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "由题意得： $BP=2t,$"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore PC=BC-BP=14-2t$ ．"
+    },
+    {
+     "step": 10,
+     "text": "当 $PC=CQ$ 时， $\\vartriangle PCQ$ 为等腰直角三角形，是轴对称图形，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore 14-2t=4t$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore t=\\frac {7}{3}$ ．"
+    },
+    {
+     "step": 13,
+     "text": "②当点 $Q$ 在 $AD$ 边上时， $2.5<t<6$ ，"
+    },
+    {
+     "step": 14,
+     "text": "当 $PC=DQ$ 时，四边形 $PCDQ$ 为长方形，是轴对称图形，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore 14-2t=4t-10$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore t=4$ ．"
+    },
+    {
+     "step": 17,
+     "text": "综上，当线段 $PQ$ 将长方形 $ABCD$ 分割后，所得图形中存在轴对称图形时， $t$ 的值为 $4$ 或 $\\frac {7}{3}$ ．"
+    },
+    {
+     "step": 18,
+     "text": "（3）当 $△PQQ^{′}$ 的面积是 $\\vartriangle PCD$ 面积的 $5$ 倍时， $t$ 的值为 $5$ 或 $6.6$ ．理由："
+    },
+    {
+     "step": 19,
+     "text": "①当点 $Q$ 在 $CD$ 边上时， $0<t<2.5$ ， $DQ=CD-CQ=10-4t,$"
+    },
+    {
+     "step": 20,
+     "text": "由题意得： $BP=2t,$"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore PC=BC-BP=14-2t.$"
+    },
+    {
+     "step": 22,
+     "text": "作点 $Q$ 关于点 $D$ 的中心对称点 $Q^{′}$ ，如图，"
+    },
+    {
+     "step": 24,
+     "text": "则 $QQ^{′}=2DQ=20-8t$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because $  $△PQQ^{′}$ 的面积是 $\\vartriangle PCD$ 面积的 $5$ 倍，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $  $QQ^{′}=5CD$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore 20-8t=50$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore t=-\\frac {15}{4}($ 不合题意，舍去 $)$ ．"
+    },
+    {
+     "step": 29,
+     "text": "②当点 $Q$ 在 $AD$ 边上，且未到达点 $A$ 时， $2.5<t<6$ ，"
+    },
+    {
+     "step": 30,
+     "text": "由题意得： $BP=2t$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore PC=BC-BP=14-2t$ ．"
+    },
+    {
+     "step": 32,
+     "text": "作点 $Q$ 关于点 $D$ 的中心对称点 $Q^{′}$ ，如图，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because DQ=4t-10$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore $  $QQ^{′}=2DQ=8t-20$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\because $  $△PQQ^{′}$ 的面积是 $\\vartriangle PCD$ 面积的 $5$ 倍，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore \\frac {1}{2}\\left ({8t-20}\\right )\\times 10=5\\times \\frac {1}{2}\\left ({14-2t}\\right )\\times 10$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore t=5$ ．"
+    },
+    {
+     "step": 38,
+     "text": "③当点 $Q$ 在 $AD$ 边上，到达点 $A$ 以原速度的 $5$ 倍返回时， $6<t<6.7$ ，"
+    },
+    {
+     "step": 39,
+     "text": "由题意得： $BP=2t$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore PC=BC-BP=14-2t$ ．"
+    },
+    {
+     "step": 41,
+     "text": "作点 $Q$ 关于点 $D$ 的中心对称点 $Q^{′}$ ，如图，"
+    },
+    {
+     "step": 42,
+     "text": "$\\because AQ=20\\left ({t-6}\\right )$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore DQ=AD-AQ=14-20\\left ({t-6}\\right )$  ．"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore $  $QQ^{′}=2DQ=268-40t$ ．"
+    },
+    {
+     "step": 45,
+     "text": "$\\because \\frac {1}{2}\\left ({268-40t}\\right )\\times 10=5\\times \\frac {1}{2}\\left ({14-2t}\\right )\\times 10$ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore t=6.6$ ．"
+    },
+    {
+     "step": 47,
+     "text": "综上，当 $△PQQ^{′}$ 的面积是 $\\vartriangle PCD$ 面积的 $5$ 倍时， $t$ 的值为 $5$ 或 $6.6$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "矩形的性质",
+    "knowledge_points": [
+     "矩形的性质",
+     "轴对称的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

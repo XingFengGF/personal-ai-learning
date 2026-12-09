@@ -1,0 +1,2095 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:5799",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $=A B C D$ 的对角线 $A C, B D$ 交于点 $O, A C \\perp A B, A B=\\sqrt{5}, B O=3$, 那么 $A C$ 的长为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2 \\sqrt{5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{5}$"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 四边形 $\\mathrm{ABCD}$ 是平行四边形,\n\n$\\therefore \\mathrm{OA}=\\mathrm{OC}, \\mathrm{OB}=\\mathrm{OD}$\n\n$\\because \\mathrm{AC} \\perp \\mathrm{AB}, \\quad A B=\\sqrt{5}, \\quad \\mathrm{BO}=3$,\n\n$\\therefore \\mathrm{OB}^{2}=\\mathrm{AB}^{2}+\\mathrm{OA}^{2} \\quad ，$ 即 $3^{2}=(\\sqrt{5})^{2}+\\mathrm{OA}^{2}$,\n\n$\\therefore \\mathrm{OA}^{2}=4$,\n\n$\\because \\mathrm{OA}>0$\n\n$\\therefore \\mathrm{OA}=2$,\n\n$\\therefore \\mathrm{AC}=2 \\mathrm{OA}=4$.\n\n故答案为: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5125",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 平行四边形 $A B C D$ 的对角线 $A C, B D$ 相交于点 $O$. 点 $E$ 为 $B C$ 的中点, 连接 $E O$ 并延长交 $A D$ 于点 $F, \\angle A B C=60^{\\circ}, B C=2 A B$. 下列结论:(1) $S \\square_{A B C D}=A B \\cdot A C$; (2) $A D=4 O E ;$ (3) $E F \\perp A C$; (4) $S_{\\triangle B O E}=\\frac{1}{4} S_{\\triangle A B C}$. 其中正确结论的个数是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】通过判定triangleABE为等边三角形求得angleBAE=60^circ,利用等腰三角形的性质求得angleEAC=30^circ,从而判断(1);利用有一组邻边相等的平行四边形是菱形判断(3),然后结合菱形的性质和含30^circ直角三角形的性质判断(2);根据三角形中线的性质判断(4).【解析】解:because点E为BC的中点,thereforeBC=2BE=2CE,又becauseBC=2AB,thereforeAB=BE,becauseangleABC=60^circ,thereforetriangleABE是等边三角形,thereforeangleBAE=angleBEA=60^circ,thereforeangleEAC=angleECA=30^circ,thereforeangleBAC=angleBAE+angleEAC=90^circ,即ABperpAC,故(1)正确;在平行四边形ABCD中,AD//BC,AD=BC,AO=CO,thereforeangleCAD=angleACB,在triangleAOF和triangleCOE中,leftbeginarraylangleCAD=angleACBOA=OCangleAOF=angleCOEendarrayright.,thereforetriangleAOFcongtriangleCOE(ASA),thereforeAF=CE,therefore四边形AECF是平行四边形,又becauseABperpAC,点E为BC的中点,thereforeAE=CE,therefore平行四边形AECF是菱形;thereforeACperpEF,故(3)正确,在RttriangleCOE中,angleACE=30^circ,thereforeOO=frac12CE=frac14BC=frac14AD,故(2)正确;在平行四边形ABCD中,OA=OC,又because点E为BC的中点,thereforeS_triangleBOE=frac12S_triangleBOC=frac14S_triangleABC,故(4)正确;综上所述:正确的结论有4个,故选A.【点睛】本题考查平行四边形的性质,等边三角形的判定和性质,菱形的判定和性质,含30^circ的直角三角形的性质,掌握菱形的判定是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5144",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 四边形 $A B C D$ 的对角线 $A C, B D$ 交于点 $O$, 则不能判断四边形 $A B C D$ 是平行四边形的是 (",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle A B D=\\angle B D C, O A=O C$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle A B C=\\angle A D C, A D / / B C$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle A B C=\\angle A D C, A B=C D$"
+    },
+    {
+     "key": "D",
+     "text": "$\\angle A B D=\\angle B D C, \\angle B A D=\\angle D C B$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】利用所给条件结合平行四边形的判定方法进行分析即可.【解析】解:A、becauseangleABD=angleBDC,OA=OC,又angleAOB=angleCOD,thereforetriangleAOBcongtriangleCOD(AAS),thereforeDO=BO,therefore四边形ABCD是平行四边形,故此选项不合题意;B、becauseAD//BC,thereforeangleABC+angleBAD=180^circ,becauseangleABC=angleADCthereforeangleADC+angleBAD=180^circ,thereforeAB//CD,therefore四边形ABCD是平行四边形,故此选项不合题意;C、angleABC=angleADC,AB=CD不能判断四边形ABCD是平行四边形,故此选项符合题意;D、becauseangleABD=angleBDC,angleBAD=angleDCB,thereforeangleADB=angleCBDthereforeAD//CB,becauseangleABD=angleBDCthereforeAB//CD,therefore四边形ABCD是平行四边形,故此选项不合题意;故选C.【点睛】此题主要考查了平行四边形的判定,关键是掌握(1)两组对边分别平行的四边形是平行四边形.（2）两组对边分别相等的四边形是平行四边形.（3）一组对边平行且相等的四边形是平行四边形.（4）两组对角分别相等的四边形是平行四边形.（5）对角线互相平分的四边形是平行四边形."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5168",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个多边形截去一个角后, 形成另一个多边形的内角和为 $720^{\\circ}$, 那么原多边形的边数为",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "5 或 6"
+    },
+    {
+     "key": "C",
+     "text": "6 或 7"
+    },
+    {
+     "key": "D",
+     "text": "5 或 6 或 7"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】首先求得内角和为720^circ的多边形的边数,即可确定原多边形的边数.【解析】解：如图,剪切的三种情况:(1)不经过顶点剪,则比原来边数多1,(2)只过一个顶点剪,则和原来边数相等,(3)按照顶点连线剪,则比原来的边数少1,设内角和为720^circ的多边形的边数是n,therefore(n-2)cdot180=720,解得:n=6.则原多边形的边数为5或6或7.故选D.【点睛】本题考查了多边形的内角和定理,理解分三种情况是关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5171",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在 $\\triangle A B C$ 中, 点 $D, E, F$ 分别在边 $B C, A B, C A$ 上, 且 $D E / / C A, D F / / B A$. 下列四种说法:(1)四边形 $A E D F$ 是平行四边形;(2)如果 $\\angle B A C=90^{\\circ}$, 那么四边形 $A E D F$ 是矩形;(3)如果 $A D$ 平分 $\\angle B A C$, 那么四边形 $A E D F$ 是菱形;(4) 如果 $A D \\perp B C$, 且 $A B=A C$, , 那么四边形 $A E D F$ 是正方形.其中, 正确的有",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 个"
+    },
+    {
+     "key": "B",
+     "text": "2 个"
+    },
+    {
+     "key": "C",
+     "text": "3 个"
+    },
+    {
+     "key": "D",
+     "text": "4 个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】先由两组对边分别平行的四边形为平行四边形,根据DE//CA,DF//BA,得出AEDF为平行四边形,得出(1)正确;当angleBAC=90^circ,根据推出的平行四边形AEDF,利用有一个角为直角的平行四边形为矩形可得出(2)正确;若AD平分angleBAC,得到一对角相等,再根据两直线平行内错角相等又得到一对角相等,等量代换可得angleEAD=angleEDA,利用等角对等边可得一组邻边相等,根据邻边相等的平行四边形为菱形可得出(3)正确;由AB=AC,ADperpBC,根据等腰三角形的三线合一可得AD平分angleBAC,同理可得四边形AEDF是菱形,(4)错误,进而得到正确说法的个数.【解析】解:becauseDE//CA,DF//BA,therefore四边形AEDF是平行四边形,选项(1)正确;若angleBAC=90^circ,therefore平行四边形AEDF为矩形,选项(2)正确:若AD平分angleBAC,thereforeangleEAD=angleFAD,又DE//CA,thereforeangleEDA=angleFAD,thereforeangleEAD=angleEDA,thereforeAE=DE,therefore平行四边形AEDF为菱形,选项(2)正确;若AB=AC,ADperpBC,thereforeAD平分angleBAC,同理可得平行四边形AEDF为菱形,选项(4)错误,则其中正确的个数有3个.故选C.【点睛】此题考查了平行四边形的定义,菱形、矩形的判定,涉及的知识有:平行线的性质,角平分线的定义,以及等腰三角形的判定与性质."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5185",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 菱形 $A B C D$ 的对角线 $A C, B D$ 相交于点 $O$, 若 $A C=6, B D=8, A E \\perp B C$, 垂足为 $E$, 则 $A E$ 的长为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "14"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{24}{5}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{48}{5}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】利用菱形的面积公式:frac12ACcdotBD=BCcdotAE,即可解决问题.【解析】解:because四边形ABCD是菱形,thereforeACperpBD,OA=OC=frac12AC=3,OB=OD=frac12BD=4,thereforeAB=BC=sqrt3^2+4^2=5,becausefrac12ACcdotBD=BCcdotAE,thereforefrac12times6times8=5AE,thereforeAE=frac245故选C.【点睛】本题考查菱形的性质、勾股定理等知识,解题的关键是学会利用面积法求线段的长,属于中考常考题型."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5192",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在菱形 $A B C D$ 中, $A B=B D$, 点 $E 、 F$ 分别是 $A B 、 A D$ 上任意的点 (不与端点重合), 且 $A E=D F$, 连接 $B F$ 与 $D E$ 相交于点 $G$, 连接 $C G$ 与 $B D$ 相交于点 $H$. 给出如下几个结论:(1) $\\angle A D E=\\angle D B F$;(2) $\\triangle D A E \\cong \\triangle B D G ;$(3)若 $A F=2 D F$, 则 $B G=6 G F ;$ (4) $C G$ 与 $B D$ 一定不垂直;(5) $\\angle B G E=60^{\\circ}$. 其中正确的结论个数为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】(1)先证明triangleABD为等边三角形,根据“SAS”证明triangleAEDcongtriangleDFB,利用全等三角形的性质解答即可;(2)先证明triangleABD为等边三角形,根据“SAS”证明triangleAEDcongtriangleDFB;(3)过点F作FP//AE于P点,根据题意有FP:AE=DF:DA=1:3,则FP:BE=1:6=FG:BG,即BG=6GF;(4)因为点E、F分别是AB、AD上任意的点(不与端点重合),且AE=DF,当点E,F分别是AB,AD中点时,CGperpBD;(5)angleBGE=angleBDG+angleDBF=angleBDG+angleGDF=60^circ【解析】解:(1)becauseABCD为菱形,thereforeAB=AD,becauseAB=BD,thereforetriangleABD为等边三角形,thereforeangleA=angleBDF=60^circ又becauseAE=DF,AD=BD,thereforetriangleAEDcongtriangleDFB,thereforeangleADE=angleDBF,故本选项正确;(2)becauseABCD为菱形,thereforeAB=AD,becauseAB=BD,thereforetriangleABD为等边三角形,thereforeangleA=angleBDF=60^circ,又becauseAE=DF,AD=BD,thereforetriangleAEDcongtriangleDFB,故本选项错误;(3)过点F作FP//AE交DE于P点(如图2),becauseAF=2FD,thereforeFP:AE=DF:DA=1:3,becauseAE=DF,AB=AD,thereforeBE=2AE,thereforeFP:BE=FP:2AE=1:6,becauseFP//AE,thereforePF//BE,thereforeFG:quadBG=FP:quadBE=1:quad6,即BG=6GF,故本选项正确;(4)当点E,F分别是AB,AD中点时(如图3),由(1)知,triangleABD,triangleBDC为等边三角形,because点E,F分别是AB,AD中点,thereforeangleBDE=angleDBG=30^circ,thereforeDG=BG,在triangleGDC与triangleBGC中,leftbeginarraylDG=BGCG=CGCD=CBendarrayright.thereforetriangleGDCcongtriangleBGC,thereforeangleDCG=angleBCG,thereforeCHperpBD,即CGperpBD,故本选项错误;(5)becauseangleBGE=angleBDG+angleDBF=angleBDG+angleGDF=60^circ,为定值,故本选项正确;综上所述,正确的结论有(1)(3),共3个,故选C.图3图2【点睛】此题综合考查了菱形的性质,等边三角形的判定与性质,全等三角形的判定和性质,作出辅助线构造出全等三角形,把不规则图形的面转化为两个全等三角形的面积是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4095",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是一个平分角的仪器, 其中 $A B=A D, B C=D C$.\n\n将点 $A$ 放在角的顶点, $A B$ 和 $A D$ 沿着角的两边固定,\n\n沿 $A C$ 画一条射线 $A E, A E$ 就是这个角的平分线. 此仪器的原理是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "SSS"
+    },
+    {
+     "key": "B",
+     "text": "SAS"
+    },
+    {
+     "key": "C",
+     "text": "ASA"
+    },
+    {
+     "key": "D",
+     "text": "AAS"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4125",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在 $\\triangle A B C$ 中, 已知点 $D, E, F$ 分别为边 $A C, B D, C E$ 的中点,且阴影部分图形面积等于 4 平方厘米，则 $\\triangle A B C$ 的面积为（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "8 平方厘米"
+    },
+    {
+     "key": "B",
+     "text": "12 平方厘米"
+    },
+    {
+     "key": "C",
+     "text": "16 平方厘米"
+    },
+    {
+     "key": "D",
+     "text": "18 平方厘米"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4127",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 点 $E$ 在 $\\triangle D B C$ 的边 $D B$ 上, 点 $A$ 在 $\\triangle D B C$ 内部, $\\angle D A E=\\angle B A C=90^{\\circ}, A D=A E, A B=A C$.\n\n给出下列结论:\n(1) $B D=C E$;\n(2) $\\angle A B D+\\angle E C B=45^{\\circ}$\n(3) $B D \\perp C E ;$\n(4) $B E^{3}=2\\left(A D^{2}+A B^{2}\\right)-C D^{2}$. 其中正确的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)(3)(4)"
+    },
+    {
+     "key": "B",
+     "text": "(2)(4)"
+    },
+    {
+     "key": "C",
+     "text": "(1)(2)(3)"
+    },
+    {
+     "key": "D",
+     "text": "(1)(3)(4)"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4148",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $\\angle A=15^{\\circ}, A B=B C=C D=D E=E F$, 则 $\\angle D E F$ 等于（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$90^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$75^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$70^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$60^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4167",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $\\angle 1=\\angle 2$, 下列条件中不能使 $\\triangle A B D \\cong \\triangle A C D$ 的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$A B=A C$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle B=\\angle C$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle A D B=\\angle A D C$"
+    },
+    {
+     "key": "D",
+     "text": "$D B=D C$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4168",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $\\triangle A B C$ 中, $A D \\perp B C, A E$ 平分 $\\angle B A C$, 若 $\\angle B=72^{\\circ}, \\angle C=38^{\\circ}$, 则 $\\angle D A E=(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$7^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$12^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$17^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$22^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5260",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 正方形 $A B C D$ 的边长为 1 , 其面积记为 $S_{1}$, 以 $C D$ 为斜边作等腰直角三角形, 以该等腰直角三角形的一条直角边为边向外作正方形, 其面积记为 $S_{2}, \\ldots$ 按此规律继续下去, 则 $S_{9}$ 的值为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\left(\\frac{1}{2}\\right)^{9}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\left(\\frac{1}{2}\\right)^{8}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\left(\\frac{\\sqrt{2}}{2}\\right)^{9}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\left(\\frac{\\sqrt{2}}{2}\\right)^{8}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在图中标上字母 $E$, 如图所示.\n\n\n\n$\\because$ 正方形 $A B C D$ 的边长为 $1, \\triangle C D E$ 为等腰直角三角形,\n$\\therefore D E^{2}+C E^{2}=C D^{2}, D E=C E$,\n\n$\\therefore S_{2}+S_{2}=S_{1}$.\n\n观察, 发现规律: $S_{1}=1^{2}=1, S_{2}=\\frac{1}{2} S_{1}=\\frac{1}{2}, S_{3}=\\frac{1}{2} S_{2}=\\frac{1}{4}, S_{4}=\\frac{1}{2} S_{3}=\\frac{1}{8}, \\ldots$,\n\n$\\therefore S_{n}=\\left(\\frac{1}{2}\\right)^{n-1}$.\n\n当 $n=9$ 时,$S_{9}=\\left(\\frac{1}{2}\\right)^{9-1}=\\left(\\frac{1}{2}\\right)^{8}$,\n\n故选: $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5277",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 点 $E 、 F 、 G 、 H$ 分别是四边形 $A B C D$ 的边 $A B 、 B C 、 C D 、 D A$ 的中点. 则下列说法: (1) 若\n\n\n\n$A C=B D$, 则四边形 $E F G H$ 是菱形; (2)若 $A C \\perp B D$, 则四边形 $E F G H$ 是矩形; (3)若四边形 $E F G H$是平行四边形, 则 $A C$ 与 $B D$ 互相平分: (4)若四边形 $E F G H$ 是正方形, 则 $A C$ 与 $B D$ 互相垂直且相等. 其中正确的个数是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 点 $E, F, G, H$ 分别是四边形 $A B C D$ 边 $A B, B C, C D, D A$ 的中点,\n\n$\\therefore H G / / A C / / E F, H G=E F=\\frac{1}{2} \\mathrm{AC}$,\n\n$\\therefore$ 四边形 $A B C D$ 的中点四边形 $E F G H$ 是平行四边形, 故(3)错误;\n\n$\\because$ 点 $E, F, G, H$ 分别是四边形 $A B C D$ 边 $A B, B C, C D, D A$ 的中点,\n\n$\\therefore E H / / B D / / G F, E H=G F=\\frac{1}{2} \\mathrm{BD}$,\n\n$\\therefore$ 当对角线 $B D=A C$ 时, $E F=F G$, 此时中点四边形 $E F G H$ 是菱形, 故(1)正确;\n\n当对角线 $A C \\perp B D$ 时, $E F \\perp F G$, 此时中点四边形 $E F G H$ 是矩形, 故(2)正确;\n\n当对角线 $A C=B D$ 且 $A C \\perp B D$ 时, $E F=F G$ 且 $E F \\perp F G$, 此时中点四边形 $E F G H$ 是正方形, 故(4)正确.\n\n$\\therefore$ 正确的说法有 3 个.\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5279",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在菱形 $A B C D$ 中, $\\angle A B C=60^{\\circ}, A B=1, E$ 为边 $B C$ 的中点. 则对角线 $B D$ 上的动点 $P$ 到 $E 、 C$两点的距离之和的最小值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{\\sqrt{3}}{4}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{\\sqrt{3}}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{\\sqrt{3}}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt{3}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连接 $A C 、 A E, A E$ 交 $B D$ 于 $P$, 则此时 $P E+P C$ 最小, 连接 $C P$,\n\n\n\n$\\because$ 菱形 $A B C D$,\n\n$\\therefore O A=0 C, A C \\perp B D, A B=B C$\n$A$ 和 $C$ 关于 $B D$ 对称，\n\n$\\therefore A P=C P$,\n\n$\\because \\angle A B C=60^{\\circ}$,\n\n$\\therefore \\triangle A B C$ 是等边三角形,\n\n$\\therefore A C=A B=1$,\n\n$\\because E$ 为边 $B C$ 的中点,\n\n$\\therefore A E \\perp B C$,\n\n$\\therefore \\angle B A E=30^{\\circ}$,\n\n$\\therefore B E=\\frac{1}{2}$,\n\n根据勾股定理得: $A E=\\frac{\\sqrt{3}}{2}$,\n\n$\\therefore P E+P C=A E=\\frac{\\sqrt{3}}{2}$.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5281",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 正方形纸片 $A B C D$ 的边长为 $15, E 、 F$ 分别是 $C D 、 A D$ 边上的点, 连接 $A E$, 把正方形纸片沿 $B F$ 折叠, 使点 $A$ 落在 $A E$ 上的一点 $G$, 若 $C E=7$. 则折痕 $B F$ 的长为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "C",
+     "text": "17"
+    },
+    {
+     "key": "D",
+     "text": "23"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 四边形 $A B C D$ 为正方形,\n\n$\\therefore A B=A D=15, \\angle B A D=\\angle D=90^{\\circ}$,\n\n$\\because C E=7$\n\n$\\therefore D E=15-7=8$,\n\n由折叠及轴对称的性质可知, $\\triangle A B F \\cong \\triangle G B F, B F$ 垂直平分 $A G$,\n\n$\\therefore B F \\perp A E, A H=G H$,\n\n$\\therefore \\angle B A H+\\angle A B H=90^{\\circ}$,\n\n又 $\\because \\angle F A H+\\angle B A H=90^{\\circ} ，$\n\n$\\therefore \\angle A B H=\\angle F A H$,\n\n在 $\\triangle A B F$ 与 $\\triangle D A E$ 中\n\n$$\n\\left\\{\\begin{aligned}\n\\angle B A F & =\\angle \\mathrm{ADE} \\\\\nA B & =A D \\\\\n\\angle A B F & =\\angle D A E\n\\end{aligned}\\right.\n$$\n\n$\\therefore \\triangle A B F \\cong \\triangle D A E(A S A)$,\n$\\therefore A F=D E=8, B F=A E$\n\n在Rt $\\triangle A B F$ 中,\n\n$B F=\\sqrt{\\mathrm{AB}^{2}+\\mathrm{AF}^{2}}=\\sqrt{225+64}=17$,\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4334",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在 $\\triangle A B F$ 和 $\\triangle D C E$ 中, 点 $E 、 F$ 在 $B C$ 上, $A F=D E, \\angle A F B=\\angle D E C$,添加下列一个条件后能用 “ $\\mathrm{SAS}$ ” 判定 $\\triangle A B F \\cong \\triangle D C E$ 的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$B E=C F$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle B=\\angle C$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle A=\\angle D$"
+    },
+    {
+     "key": "D",
+     "text": "$A B=D C$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5421",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 将 $\\square A B C D$ 沿对角线 $A C$ 折叠, 使点 $B$ 落在 $B^{\\prime}$ 处. 若 $\\angle 1=\\angle 2=44^{\\circ}$, 则 $\\angle B$ 为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$66^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$104^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$114^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$124^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：反证法证明 “四边形中至少有一个内角大于或等于 $90^{\\circ}$ ” 时,假设每一个内角都小于 $90^{\\circ}$, 故选: $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5422",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 点 $E, F$ 是平行四边形 $A B C D$ 对角线上两点, 在条件 (1) $\\mathrm{DE}=\\mathrm{BF}$; (2) $\\angle A D E=\\angle C B F$;\n\n(3) $A F=C E$; (4) $\\angle A E B=\\angle C F D$ 中, 添加一个条件, 使四边形 $D E B F$ 是平行四边形, 可添加的条件是( $\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)(3)"
+    },
+    {
+     "key": "B",
+     "text": "$(1)(2)(4)$"
+    },
+    {
+     "key": "C",
+     "text": "$(1)(3)(4)$"
+    },
+    {
+     "key": "D",
+     "text": "(2) $(3)(4)$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由平行四边形的判定方法可知: 若是四边形的对角线互相平分, 可证明这个四边形是平行四边形, (1)不能证明对角线互相平分, 只有(2)(3)(4)可以."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5424",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $\\square A B C D$ 中, 点 $E 、 F$ 分别在 $A D 、 A B$ 上, 依次连接 $E B 、 E C 、 F C 、 F D$, 图中阴影部分的面积分别为 $S_{1} 、 S_{2} 、 S_{3} 、 S_{4}$, 已知 $S_{1}=2 、 S_{2}=12 、 S_{3}=3$, 则 $S_{4}$ 的值是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$4 \\sqrt{5}-2$"
+    },
+    {
+     "key": "C",
+     "text": "$4-\\sqrt{5}$"
+    },
+    {
+     "key": "D",
+     "text": "$4 \\sqrt{3}-4$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 设平行四边形的面积为 $S$, 则 $S_{\\triangle C B E}=S_{\\triangle C D F}=\\frac{1}{2} S$,\n\n由图形可知, $\\triangle C D F$ 面积 $+\\triangle C B E$ 面积 $+\\left(S_{1}+S_{4}+S_{3}\\right)-S_{2}=$ 平行四边形 $A B C D$ 的面积\n\n$\\therefore S=S_{\\triangle C B E}+S_{\\triangle C D F}+2+S_{4}+3-12$,\n\n即 $S=\\frac{1}{2} S+\\frac{1}{2} S+2+S_{4}+3-12$,\n\n解得 $S_{4}=7$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4385",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 已知 $\\triangle A B C$ 和 $\\triangle C D E$ 都是等边三角形, $A D, B E$ 交于点 $F$, 则 $\\angle A F B$ 等于 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$50^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$60^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$45^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$70^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4387",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 已知 $\\triangle A B C$ 中, $\\angle 1=\\angle 2, P R=P S, P R \\perp A B$ 于 $R, P S \\perp A C$ 于 $S$,则三个结论： (1) $A S=A R$ ； (2) $Q P / / A R$ ； (3) $\\triangle B R P \\cong \\triangle Q S P$ 中（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "全部正确"
+    },
+    {
+     "key": "B",
+     "text": "(1)和(2)正确"
+    },
+    {
+     "key": "C",
+     "text": "仅(1)正确"
+    },
+    {
+     "key": "D",
+     "text": "(1) 和(3)正确"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4414",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 点 $E$ 在 $\\triangle D B C$ 的边 $D B$ 上, 点 $A$ 在 $\\triangle D B C$ 内部, $\\angle D A E=\\angle B A C=90^{\\circ}, A D=A E, A B=A C$.\n\n给出下列结论:\n(1) $B D=C E$;\n(2) $\\angle A B D+\\angle E C B=45^{\\circ}$\n(3) $B D \\perp C E$\n(4) $B E^{2}=2\\left(A D^{2}+A B^{2}\\right)-C D^{2}$. 其中正确的是（ $\\quad ）$",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)(3)(4)"
+    },
+    {
+     "key": "B",
+     "text": "(2)(4)"
+    },
+    {
+     "key": "C",
+     "text": "(1)(2)(3)"
+    },
+    {
+     "key": "D",
+     "text": "(1)(3)(4)"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4433",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图钢架中, $\\angle A=\\alpha$, 焯上等长的钢条 $P_{1} P_{2}, P_{2} P_{3}, P_{3} P_{4}, \\cdots \\cdots$ 来加固钢架.\n\n若 $P_{1} A=P_{1} P_{2}$, 且恰好用了 3 根钢条, 则下列各数中哪个可能是 $\\alpha$ 的值（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$25^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$20^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$15^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$30^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4458",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 已知 $\\angle 1=\\angle 2, A C=A D$,\n\n从 (1) $A B=A E$, (2) $B C=E D$, (3) $\\angle B=\\angle E$, (4) $\\angle C=\\angle D$\n\n这四个条件中再选一个使 $\\triangle A B C \\cong \\triangle A E D$, 符合条件的有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 个"
+    },
+    {
+     "key": "B",
+     "text": "2 个"
+    },
+    {
+     "key": "C",
+     "text": "3 个"
+    },
+    {
+     "key": "D",
+     "text": "4 个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4630",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在 $\\triangle A B C$ 中, $D, E$ 分别是 $A C 、 B C$ 上的点, $D F \\perp A B, D G \\perp B C$,\n\n连接 $D E$, 若 $D F=D G, B E=D E$, 则下面三个结论:\n(1) $B F=B G$;\n(2) $D E / / B F$\n(3) $\\triangle A D F \\cong \\triangle C D G$. 其中正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(3)"
+    },
+    {
+     "key": "B",
+     "text": "(2)(3)"
+    },
+    {
+     "key": "C",
+     "text": "(1)(2)"
+    },
+    {
+     "key": "D",
+     "text": "(1)(2)(3)"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4646",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 用 $\\angle B=\\angle C, \\angle 1=\\angle 2$, 直接判定 $\\triangle A B D \\cong \\triangle A C D$ 的理由是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "AAS"
+    },
+    {
+     "key": "B",
+     "text": "SSS"
+    },
+    {
+     "key": "C",
+     "text": "ASA"
+    },
+    {
+     "key": "D",
+     "text": "SAS"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4702",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在 $\\triangle A B C$ 中, $\\angle B A C=90^{\\circ}, A D$ 是高, $B E$ 是中线, $C F$ 是角平分线, $C F$ 交 $A D$ 于点 $G$, 交 $B E$ 于点 $H$, 下面说法正确的是（）\n(1) $\\triangle A B E$ 的面积 $=\\triangle B C E$ 的面积;\n(2) $\\angle A F G=\\angle A G F$;\n(3) $\\angle F A G=2 \\angle A C F$;\n(4) $B H=C H$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)(3)(4)"
+    },
+    {
+     "key": "B",
+     "text": "(1)(2)(3)"
+    },
+    {
+     "key": "C",
+     "text": "(2)(4)"
+    },
+    {
+     "key": "D",
+     "text": "(1)(3)"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4724",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $B D$ 是 $\\triangle A B C$ 的中线, 点 $E, F$ 分别为 $B D, C E$ 的中点,\n\n若 $\\triangle A B C$ 的面积为 12. 则 $\\triangle A E F$ 的面积是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4760",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 一名工作人员不慎将一块三角形模具打碎成三块,\n\n他要带其中一块或两块碎片到商店去配一块与原来一样的三角形模具, 他带（ ）去最省事.",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)"
+    },
+    {
+     "key": "B",
+     "text": "(2)"
+    },
+    {
+     "key": "C",
+     "text": "(3)"
+    },
+    {
+     "key": "D",
+     "text": "(1)(3)"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4768",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $\\angle B A D=\\angle B C D=90^{\\circ}, A B=B C$, 据此可以证明 $\\triangle B A D \\cong \\triangle B C D$, 证明的依据是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "AAS"
+    },
+    {
+     "key": "B",
+     "text": "ASA"
+    },
+    {
+     "key": "C",
+     "text": "SAS"
+    },
+    {
+     "key": "D",
+     "text": "$\\mathrm{HL}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4814",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $A E / / D F, A E=D F$, 要使 $\\triangle E A C \\cong \\triangle F D B$, 需要添加下列选项中的 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$A B=C D$"
+    },
+    {
+     "key": "B",
+     "text": "$E C=B F$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle A=\\angle B$"
+    },
+    {
+     "key": "D",
+     "text": "$A B=B C$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5284",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设 $S=\\sqrt{1+\\frac{1}{1^{2}}+\\frac{1}{2^{2}}}+\\sqrt{1+\\frac{1}{2^{2}}+\\frac{1}{3^{2}}}+\\cdots+\\sqrt{1+\\frac{1}{2016^{2}}+\\frac{1}{2017^{2}}}$, 则 $S$ 最接近的整数是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2015"
+    },
+    {
+     "key": "B",
+     "text": "2016"
+    },
+    {
+     "key": "C",
+     "text": "2017"
+    },
+    {
+     "key": "D",
+     "text": "2018"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because \\sqrt{1+\\frac{1}{n^{2}}+\\frac{1}{(n+1)^{2}}}$\n\n$$\n\\begin{aligned}\n& =\\sqrt{\\frac{n^{2}(n+1)^{2}+n^{2}+(n+1)^{2}}{[n(n+1)]^{2}}} \\\\\n& =\\sqrt{\\frac{[n(n+1)]^{2}+2 n(n+1)+1}{[n(n+1)]^{2}}} \\\\\n& =\\sqrt{\\frac{\\left(n^{2}+n+1\\right)^{2}}{[n(n+1)]^{2}}} \\\\\n& =\\frac{n^{2}+n+1}{n(n+1)} \\\\\n& =1+\\frac{1}{n(n+1)}\n\\end{aligned}\n$$\n\n$=1+\\frac{1}{n}-\\frac{1}{n+1}$,\n\n$$\n\\begin{aligned}\n& S=\\sqrt{1+\\frac{1}{1^{2}}+\\frac{1}{2^{2}}}+\\sqrt{1+\\frac{1}{2^{2}}+\\frac{1}{3^{2}}}+\\cdots+\\sqrt{1+\\frac{1}{2016^{2}}+\\frac{1}{2017^{2}}} \\\\\n& =\\left(1+1-\\frac{1}{2}\\right)+\\left(1+\\frac{1}{2}-\\frac{1}{3}\\right)+\\cdots+\\left(1+\\frac{1}{2016}-\\frac{1}{2017}\\right) \\\\\n& =2016+\\left(1-\\frac{1}{2}+\\frac{1}{2}-\\frac{1}{3}+\\frac{1}{3}-\\frac{1}{4}+\\cdots+\\frac{1}{2016}-\\frac{1}{2017}\\right.\n\\end{aligned}\n$$\n\n$=2017-\\frac{1}{2017}$,\n\n所以 $S$ 最接近的整数是 2017,\n\n故选: $C$.\n\n先对通式进行化简, 然后将 $S$ 的各项代入计算即可.\n\n本题考查了二次根式, 熟练运用完全平方公式是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4868",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $\\triangle A B C$ 是等边三角形, $A D$ 是 $B C$ 边上的高, 点 $E$ 是 $A C$ 边的中点, 点 $P$ 是 $A D$ 上的一个动点,\n\n当 $P C+P E$ 最小时, $\\angle C P E$ 的度数是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$30^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$45^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$60^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$90^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5355",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列四组多边形 (1)正三角形与正方形(2)正三角形与正十二边形(3)正方形与正六边形(4)正八边形与正方形, 其中能铺满地面的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(3)(4)"
+    },
+    {
+     "key": "B",
+     "text": "(1)(2)(4)"
+    },
+    {
+     "key": "C",
+     "text": "(2)(3)"
+    },
+    {
+     "key": "D",
+     "text": "(2)(3)(4)"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)正三角形内角为 $60^{\\circ}$, 正方形内角为 $90^{\\circ}$, 可以由 3 个正三角形和 2 个正方形实现密铺;\n\n(2)正三角形内角为 $60^{\\circ}$, 正十二边形内角为 $150^{\\circ}$, 可以由 1 个正三角形与 2 个正十二边形实现密铺;\n\n(3)正六边形内角为 $120^{\\circ}$, 正方形内角为 $90^{\\circ}$, 正六边形和正方形无法密铺;\n\n(4)正八边形内角为 $135^{\\circ}$, 正方形内角为 $90^{\\circ}, 2$ 个正八边形和 1 个正方形可以密铺;\n\n因此能密铺地面的是(1)(2)(4).\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5615",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小斌家买了一套新房正在进行装修, 星期天小斌陪父母一起到瓷砖商店去购买一种多边形形状的瓷砖, 用来铺设客厅地面(需无缝), 则购买的瓷砖形状不可以是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "三角形地砖"
+    },
+    {
+     "key": "B",
+     "text": "正方形地砖"
+    },
+    {
+     "key": "C",
+     "text": "正六边形地砖"
+    },
+    {
+     "key": "D",
+     "text": "正五边形地砖"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A.正三角形的每个内角是 $60^{\\circ}$, 能整除 $360^{\\circ}$, 能用来铺设无缝地板;\n\nB.正方形的每个内角是 $90^{\\circ}$, 能整除 $360^{\\circ}$, 能用来铺设无缝地板;\n\nC.正六边形的每个内角是 $120^{\\circ}$, 能整除 $360^{\\circ}$, 能用来铺设无缝地板;\n\nD. 正五边形每个内角是 $180^{\\circ}-360^{\\circ} \\div 5=108^{\\circ}$, 不能整除 $360^{\\circ}$, 不能用来铺设无缝地板;\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5634",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 四边形 $A B C D$ 中, $\\angle A=90^{\\circ}, A B=12, A D=5$, 点 $M 、 N$ 分别为线段 $B C 、 A B$ 上的动点 (含端点, 但点 $M$ 不与点 $B$ 重合), 点 $E 、$ $F$ 分别为 $D M 、 M N$ 的中点, 则 $E F$ 长度的可能为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "7"
+    },
+    {
+     "key": "D",
+     "text": "9"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连接 $D N$,\n\n$E D=E M, M F=F N$,\n\n$E F=\\frac{1}{2} D N$,\n\n最大时， $E F$ 最大, $D N$ 最小时, $E F$ 最小，\n\n$B$ 重合时 $D N$ 最大，\n\n\n$D N=D B=\\sqrt{A D^{2}+B D^{2}}=\\sqrt{5^{2}+12^{2}}=13$,\n\n$\\therefore E F$ 的最大值为 6.5 .\n\n$\\because \\angle A=90^{\\circ}, A D=5$,\n\n$\\therefore D N \\geq 5$,\n\n$\\therefore E F \\geq 2.5$\n\n$\\therefore E F$ 长度的可能为 5 ;\n\n故选: $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5640",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 正方形 $A B C D$ 中, 点 $E 、 F$ 分别在 $B C 、 C D$ 上, $\\triangle A E F$ 是等边三角形, 连接 $A C$ 交 $E F$ 于 $G$,\n下列结论:\n\n(1) $B E=D F$, (2) $\\angle D A F=15^{\\circ}$, (3) $A C$ 垂直平分 $E F$, (4) $B E+D F=E F$, (5) $S_{\\triangle C E F}=2 S_{\\triangle A B E}$.其中正确结论有 $(\\quad)$ 个.",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 四边形 $A B C D$ 是正方形,\n\n$\\therefore A B=B C=C D=A D, \\angle B=\\angle B C D=\\angle D=\\angle B A D=90^{\\circ}$.\n\n$\\because \\triangle A E F$ 等边三角形,\n\n$\\therefore A E=E F=A F, \\angle E A F=60^{\\circ}$.\n\n$\\therefore \\angle B A E+\\angle D A F=30^{\\circ}$.\n\n在Rt $\\triangle A B E$ 和Rt $\\triangle A D F$ 中,\n\n$\\left\\{\\begin{array}{l}A E=A F \\\\ A B=A D\\end{array}\\right.$,\n\nRt $\\triangle A B E \\cong R t \\triangle A D F(H L)$\n\n$\\therefore B E=D F$ (故①)正确).\n\n$\\angle B A E=\\angle D A F$,\n\n$\\therefore \\angle D A F+\\angle D A F=30^{\\circ}$,\n\n即 $\\angle D A F=15^{\\circ}$ (故(2)正确),\n\n$\\because B C=C D$,\n\n$\\therefore B C-B E=C D-D F$, 即 $C E=C F$,\n\n$\\because A E=A F$\n\n$\\therefore A C$ 垂直平分 $E F$. (故(3)正确).\n\n设 $E C=x$, 由勾股定理, 得\n\n$E F=\\sqrt{2} x, C G=\\frac{\\sqrt{2}}{2} x$,\n\n$A G=A E \\sin 60^{\\circ}=E F \\sin 60^{\\circ}=2 \\times C G \\sin 60^{\\circ}=\\frac{\\sqrt{6}}{2} x$,\n\n$\\therefore A C=\\frac{\\sqrt{6} x+\\sqrt{2} x}{2}$,\n\n$\\therefore A B=\\frac{\\sqrt{3} x+x}{2}$,\n\n$\\therefore B E=\\frac{\\sqrt{3} x+x}{2}-x=\\frac{\\sqrt{3} x-x}{2}$,\n$\\therefore B E+D F=\\sqrt{3} x-x \\neq \\sqrt{2} x$, (故(4)错误),\n\n$\\because S_{\\triangle C E F}=\\frac{x^{2}}{2}$,\n\n$S_{\\triangle A B E}=\\frac{\\frac{\\sqrt{3} x-x}{2} \\cdot \\frac{\\sqrt{3} x+x}{2}}{2}=\\frac{x^{2}}{4}$,\n\n$\\therefore 2 S_{\\triangle A B E}=\\frac{x^{2}}{2}=S_{\\triangle C E F}$, (故(5)正确).\n\n综上所述, 正确的有 4 个,\n\n故选: $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5658",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 菱形 $A B C D$ 的边长为 $8, \\angle A B C=60^{\\circ}$, 点 $E 、 F$ 分别为 $A O 、 A B$ 的中点, 则 $E F$ 的长度为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt{3}$"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "$2 \\sqrt{3}$"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 四边形 $A B C D$ 是菱形,\n\n$\\therefore A C \\perp B D, \\angle A B O=\\frac{1}{2} \\angle A B C=30^{\\circ}$,\n\n$\\therefore O A=\\frac{1}{2} A B=4$,\n\n$\\therefore O B=\\sqrt{8^{2}-4^{2}}=4 \\sqrt{3}$,\n\n$\\because$ 点 $E 、 F$ 分别为 $A O 、 A B$ 的中点,\n\n$\\therefore E F$ 为 $\\triangle A O B$ 的中位线，\n\n$\\therefore E F=\\frac{1}{2} O B=2 \\sqrt{3}$,\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5659",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在菱形 $A B C D$ 和菱形 $B E F G$ 中, 点 $A 、 B 、 G$ 共线, 点 $C$ 在 $B E$ 上, $\\angle D A B=60^{\\circ}, A G=8$, 点 $M$,\n\n\n\n$N$ 分别是 $A C$ 和 $E G$ 的中点, 则 $M N$ 的最小值等于 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2 \\sqrt{3}$"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "$2 \\sqrt{2}$"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连接 $B D 、 B F$, 延长 $A C$ 交 $G E$ 于 $H$, 连接 $B H$, 如图所示: $\\because$ 四边形 $A B C D$ 和四边形 $B E F G$ 是菱形, $\\angle D A B=60^{\\circ}$,\n\n$\\therefore A D / / B C / / G F, A C \\perp B D, B F \\perp G E, B E=B G, A M=C M$,\n\n$E N=G N$\n\n\n\n$\\therefore \\angle G A H=30^{\\circ}, \\angle E B G=\\angle D A B=60^{\\circ}$,\n\n$\\therefore \\triangle B E G$ 是等边三角形,\n\n$\\therefore \\angle B G E=60^{\\circ}$,\n\n$\\therefore \\angle A H G=90^{\\circ}$,\n\n$\\therefore$ 四边形 $B N H M$ 是矩形, $G H=\\frac{1}{2} A G=4, A H=\\sqrt{3} G H=4 \\sqrt{3}$,\n\n$\\therefore M N=B H$, 当 $B H \\perp A G$ 时, $B H$ 最小,\n\n$\\because \\angle G A H=30^{\\circ}$,\n\n$\\therefore B H=\\frac{1}{2} A H=2 \\sqrt{3}$,\n$\\therefore M N$ 的最小值 $=2 \\sqrt{3}$;\n\n故选: $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

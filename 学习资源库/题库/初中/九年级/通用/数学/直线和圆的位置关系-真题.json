@@ -1,0 +1,743 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:10b9b1ba2b44486994ac5fae937e8539",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，半圆的圆心与坐标原点重合，半圆的半径为2，直线l的解析式为y＝x+t．若直线l与半圆只有一个交点，则t的取值范围是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$t=2\\sqrt {2}$ 或 $-2\\mathrm{\\leqslant }t<2$",
+    "expected": "$t=2\\sqrt {2}$ 或 $-2\\mathrm{\\leqslant }t<2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据题意可得：若直线l与半圆只有一个交点，则有两种情况：直线l和半圆相切于点 $C$ 或从直线l过点 $A$ 开始到直线l过点 $B$ 结束（不包括直线l过点 $A)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∵直线l的解析式为y＝x+t，"
+    },
+    {
+     "step": 3,
+     "text": "∴直线l与 $x$ 轴所形成的锐角是 $45{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "过点C作CD⊥x轴于点D，则 $\\angle CDO=90{}^\\circ $ ．"
+    },
+    {
+     "step": 5,
+     "text": "当直线l和半圆相切于点 $C$ 时，则 $OC$ 垂直于直线l， $\\angle COD=45{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\mathrm{△}COD$ 为等腰直角三角形．"
+    },
+    {
+     "step": 7,
+     "text": "又∵ $OC=2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OD{^{2}}+CD{^{2}}=OC{^{2}}=4$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $2OD{^{2}}=4$ ，"
+    },
+    {
+     "step": 10,
+     "text": "解得： $OD=\\sqrt {2}$ （舍负），"
+    },
+    {
+     "step": 11,
+     "text": "∴ $CD=OD=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "即点 $C(-\\sqrt {2}$ ， $\\sqrt {2})$ ，"
+    },
+    {
+     "step": 13,
+     "text": "把点 $C$ 的坐标代入直线解析式，得 $t=y-x=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "当直线l过点 $A$ 时，把点 $A(-2,0)$ 代入直线解析式，得 $t=y-x=2$ ；"
+    },
+    {
+     "step": 15,
+     "text": "当直线l过点 $B$ 时，把点 $B(2,0)$ 代入直线解析式，得 $t=y-x=-2$ ．"
+    },
+    {
+     "step": 16,
+     "text": "即当 $t=2\\sqrt {2}$ 或 $-2\\mathrm{\\leqslant }t<2$ 时，直线l和半圆只有一个公共点，"
+    },
+    {
+     "step": 17,
+     "text": "故答案为： $t=2\\sqrt {2}$ 或 $-2\\mathrm{\\leqslant }t<2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "直线和圆的位置关系",
+    "knowledge_points": [
+     "直线和圆的位置关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0c451483dcca4c8a8f17a22ce39bd7d7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $\\odot O$ 的半径是5，点 $A$ 在 $\\odot O$ 上． $P$ 是 $\\odot O$ 所在平面内一点，且 $AP=2$ ，过点 $P$ 作直线 $l$ ，使 $l\\bot PA$ ．（1）点 $O$ 到直线 $l$ 距离的最大值为；​​​​​​​‌（2）若 $M$ ， $N$ 是直线 $l$ 与 $\\odot O$ 的公共点，则当线段 $MN$ 的长度最大时， $OP$ 的长为．",
+   "options": [],
+   "answer": {
+    "value": "（1）7；（2） $\\sqrt {21}$ ．",
+    "values": [
+     "（1）7；（2） $\\sqrt {21}$ ．"
+    ],
+    "expected": "（1）7；（2） $\\sqrt {21}$ ．",
+    "reference": "（1）7；（2） $\\sqrt {21}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图1， $\\because l\\bot PA$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 当点 $P$ 在圆外且 $O,A,P$ 三点共线时，点 $O$ 到直线 $l$ 距离的最大，"
+    },
+    {
+     "step": 4,
+     "text": "此时最大值为 $AO+AP=5+2=7$ ，"
+    },
+    {
+     "step": 5,
+     "text": "故答案为：7；"
+    },
+    {
+     "step": 6,
+     "text": "（2）如图2， $\\because M,N$ 是直线 $l$ 与 $\\odot O$ 的公共点，当线段 $MN$ 的长度最大时，线段 $MN$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because l\\bot PA$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle APO=90{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because AP=2$ ， $OA=5$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore OP=\\sqrt {OA{^{2}}-PA{^{2}}}=\\sqrt {21}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "故答案为： $\\sqrt {21}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "直线和圆的位置关系",
+    "knowledge_points": [
+     "直线和圆的位置关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:29fb69429e6d4b1a86965531410d2091",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，四边形ABCD内接于 $\\odot O$ ，AC是直径， $AB=BC$ ，连接BD，过点D的直线与CA的延长线相交于点E，且 $\\angle EDA=\\angle ABD$ ．（1）求证：直线DE是 $\\odot O$ 的切线；​​​​​​​‌（2）若 $AD=6$ ， $CD=8$ ，①求BD的长．②若 $\\angle CAD$ 的平分线交BD于F，求OF的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）① $7\\sqrt {2}$ ；② $\\sqrt {5}$",
+    "values": [
+     "（1）见解析；（2）① $7\\sqrt {2}$ ；② $\\sqrt {5}$"
+    ],
+    "expected": "（1）见解析；（2）① $7\\sqrt {2}$ ；② $\\sqrt {5}$",
+    "reference": "（1）见解析；（2）① $7\\sqrt {2}$ ；② $\\sqrt {5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：连接OD，如下图,"
+    },
+    {
+     "step": 2,
+     "text": "∵OC=OD，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠OCD=∠ODC，"
+    },
+    {
+     "step": 5,
+     "text": "∵AC是直径，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠ADC=90°，"
+    },
+    {
+     "step": 7,
+     "text": "∵∠EDA=∠ACD，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠ADO+∠ODC=∠EDA+∠ADO，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠EDO=∠EDA+∠ADO=90°，"
+    },
+    {
+     "step": 10,
+     "text": "∴OD⊥DE，"
+    },
+    {
+     "step": 11,
+     "text": "∵OD是半径，"
+    },
+    {
+     "step": 12,
+     "text": "∴直线DE是⊙O的切线．"
+    },
+    {
+     "step": 13,
+     "text": "（2）①解：过点A作AG⊥BD于点G，如上图，则∠AGB=∠AGD=90°，"
+    },
+    {
+     "step": 14,
+     "text": "∵AC是直径，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠ABC=∠ADC=90°，"
+    },
+    {
+     "step": 16,
+     "text": "在Rt△ACD中，AD=6，CD=8，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AC{^{2}}=AD{^{2}}+DC{^{2}}=6{^{2}}+8{^{2}}=100$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴AC=10，"
+    },
+    {
+     "step": 19,
+     "text": "∵在Rt△ABC中，AB=BC，"
+    },
+    {
+     "step": 20,
+     "text": "∴∠BAC=∠ACB=45°，"
+    },
+    {
+     "step": 21,
+     "text": "∵sin∠ACB= $\\frac {AB}{AC}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴AB=sin45°⋅AC= $5\\sqrt {2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵∠ADB=∠ACB=45°，"
+    },
+    {
+     "step": 24,
+     "text": "在Rt△ADG中，AD=6，"
+    },
+    {
+     "step": 25,
+     "text": "∴cos∠ADG= $\\frac {DG}{AD}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴DG=cos45°⋅AD= $3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴AG= $3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "在Rt△ABG中，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $BG{^{2}}=AB{^{2}}-AG{^{2}}=50-18=32$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴BF= $4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴BD=BG+DG= $4\\sqrt {2}$ + $3\\sqrt {2}$ = $7\\sqrt {2}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "②如图，连接AF并延长，交圆于点H，连接HC，HD，"
+    },
+    {
+     "step": 33,
+     "text": "∵∠HAC=∠HAD，∴HD=HC，"
+    },
+    {
+     "step": 34,
+     "text": "∴H是 $\\overset ⌢{{CD}}$ 的中点，连接OH，交CD于点M，"
+    },
+    {
+     "step": 35,
+     "text": "根据垂径定理的推论，得HM⊥CD，"
+    },
+    {
+     "step": 36,
+     "text": "∴MC=4，OC=5，"
+    },
+    {
+     "step": 37,
+     "text": "∴OM= $\\sqrt {OC{^{2}}-MC{^{2}}}=\\sqrt {5{^{2}}-4{^{2}}}$ =3，"
+    },
+    {
+     "step": 38,
+     "text": "∴MH=2，根据勾股定理，"
+    },
+    {
+     "step": 39,
+     "text": "∴HC= $\\sqrt {HM{^{2}}{\\rm{+}}MC{^{2}}}=\\sqrt {2{^{2}}+4{^{2}}}$ =2 $\\sqrt {5}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵OF⊥AH，"
+    },
+    {
+     "step": 41,
+     "text": "∴AF=FH，"
+    },
+    {
+     "step": 42,
+     "text": "∴OF是中位线，"
+    },
+    {
+     "step": 43,
+     "text": "∴OF= $\\frac {1}{2}HC{\\rm{=}}\\sqrt {5}$ ．"
+    },
+    {
+     "step": 44,
+     "text": "．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "直线和圆的位置关系",
+    "knowledge_points": [
+     "直线和圆的位置关系",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4cdb4249060d48b5aafe169b6a712810",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在Rt△ABC中，∠ACB=90°，AB=10，BC=6，点O在射线 $AC$ 上（点 $O$ 不与点 $A$ 重合），过点 $O$ 作 $OD\\bot AB$ ，垂足为 $D$ ，以点 $O$ 为圆心， $OD$ 为半径画半圆 $O$ ，分别交射线 $AC$ 于 $E$ 、 $F$ 两点，设 $OD=x$ ．（1）如图，当点 $O$ 为 $AC$ 边的中点时，求 $x$ 的值；​​​​​​​‌（2）如图，当点 $O$ 与点 $C$ 重合时，连接 $DF$ ，求弦 $DF$ 的长；（3）当半圆 $O$ 与 $BC$ 无交点时，直接写出 $x$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1） $x=\\frac {12}{5}$ ；（2） $DF=\\frac {96}{25}\\sqrt {5}$ ；（3）0＜x＜3或x＞12",
+    "values": [
+     "（1） $x=\\frac {12}{5}$ ；（2） $DF=\\frac {96}{25}\\sqrt {5}$ ；（3）0＜x＜3或x＞12"
+    ],
+    "expected": "（1） $x=\\frac {12}{5}$ ；（2） $DF=\\frac {96}{25}\\sqrt {5}$ ；（3）0＜x＜3或x＞12",
+    "reference": "（1） $x=\\frac {12}{5}$ ；（2） $DF=\\frac {96}{25}\\sqrt {5}$ ；（3）0＜x＜3或x＞12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在Rt△ABC中，∵AB=10，BC=6，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC=\\sqrt {AB{^{2}}-BC{^{2}}}=\\sqrt {10{^{2}}-6{^{2}}}=8$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵点O为AC边的中点，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AO=\\frac {1}{2}AC=\\frac {1}{2}\\times 8=4$ ．"
+    },
+    {
+     "step": 5,
+     "text": "∵OD⊥AB，∠ACB=90°，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠ADO=∠ACB，"
+    },
+    {
+     "step": 7,
+     "text": "又∵∠A=∠A，"
+    },
+    {
+     "step": 8,
+     "text": "∴△AOD∽△ABC．"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {OD}{BC}=\\frac {AO}{AB}$ ，即 $\\frac {x}{6}=\\frac {4}{10}$ ，∴ $x=\\frac {12}{5}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "（2） ∵点O与点C重合，OD⊥AB,"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {1}{2}$OD·AB= $\\frac {1}{2}$AC·BC，即10x=8×6，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $x=\\frac {24}{5}$ ． 即OD= $\\frac {24}{5}$"
+    },
+    {
+     "step": 13,
+     "text": "过点D作DH⊥AC，垂足为H，则有∠DHO=∠ACB=90°．"
+    },
+    {
+     "step": 15,
+     "text": "∵∠DOH+∠BOD=90°，∠ABO+∠BOD=90°，"
+    },
+    {
+     "step": 16,
+     "text": "∴∠DOH=∠ABO，"
+    },
+    {
+     "step": 17,
+     "text": "∴△DOH∽△ABO，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\frac {DH}{AO}=\\frac {OH}{BO}=\\frac {DO}{AB}$ ，即 $\\frac {DH}{8}=\\frac {OH}{6}=\\frac {\\frac {24}{5}}{10}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $DH=\\frac {96}{25}$ ， $OH=\\frac {72}{25}$ ．"
+    },
+    {
+     "step": 20,
+     "text": "∵OF=OD= $\\frac {24}{5}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴FH=OH+OF= $\\frac {192}{25}$ ．"
+    },
+    {
+     "step": 22,
+     "text": "∴在Rt△DFH中，根据勾股定理，得："
+    },
+    {
+     "step": 23,
+     "text": "∴ $DF=\\sqrt {DH{^{2}}+FH{^{2}}}=\\sqrt {(\\frac {96}{25}){^{2}}+(\\frac {192}{25}){^{2}}}=\\frac {96}{25}\\sqrt {5}$ ．"
+    },
+    {
+     "step": 24,
+     "text": "（3）①当点O在点C左侧，且与BC相切时，如图，"
+    },
+    {
+     "step": 26,
+     "text": "设OD=x，则OC=x，"
+    },
+    {
+     "step": 27,
+     "text": "∴AO=8-x，"
+    },
+    {
+     "step": 28,
+     "text": "∵∠ADO=∠ACB，∠A=∠A，"
+    },
+    {
+     "step": 29,
+     "text": "∴△AOD∽△ABC，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\frac {AO}{AB}=\\frac {OD}{BC}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵AB=10，BC=6，AO=8-x，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\frac {8-x}{10}=\\frac {x}{6}$ ，解得，x=3,"
+    },
+    {
+     "step": 33,
+     "text": "∴当半圆O在BC的左侧，且与BC无交点时，x的取值范围为：0＜x＜3；"
+    },
+    {
+     "step": 34,
+     "text": "②当点O在点C右侧，且与BC相切时，如图，"
+    },
+    {
+     "step": 36,
+     "text": "方法同①，得x=12，"
+    },
+    {
+     "step": 37,
+     "text": "∴当半圆O在BC的右侧，且与BC无交点时，x的取值范围为：x＞12；"
+    },
+    {
+     "step": 38,
+     "text": "综上，当半圆 $O$ 与 $BC$ 无交点时，x的取值范围是0＜x＜3或x＞12．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "直线和圆的位置关系",
+    "knowledge_points": [
+     "直线和圆的位置关系",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:15cc7546ca0c4a28a2d539ef8514dd58",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，AB，CD为 $\\odot O$ 的两条平行弦，过点A作 $\\odot O$ 的切线，交DC的延长线于点H，若H，O，B在同一条直线上，OH交 $\\odot O$ 于点M，过点O作AM的平行线，与AB，CD分别相交于点E，F．（1）求证： $CF=DF$ ；​​​​​​​‌（2）若 $OE:OF=2:3$ ， $HA=\\sqrt {5}$ ，求 $HF$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2） $HF=\\frac {1}{2}\\sqrt {30}$",
+    "values": [
+     "（1）见解析；（2） $HF=\\frac {1}{2}\\sqrt {30}$"
+    ],
+    "expected": "（1）见解析；（2） $HF=\\frac {1}{2}\\sqrt {30}$",
+    "reference": "（1）见解析；（2） $HF=\\frac {1}{2}\\sqrt {30}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明： $\\therefore BM$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AM\\bot AB$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because AM//EF$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore EF\\bot AB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because AB//CD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore EF\\bot CD$ ，即 $OF\\bot CD$"
+    },
+    {
+     "step": 7,
+     "text": "$\\because OF$ 过圆心O， $CD$ 是 $\\odot O$ 的弦，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore CF=DF$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）连接AO，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because HA$ 是 $\\odot O$ 的切线，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore OA\\bot HA$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle HAM+\\angle OAM=90^\\circ $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because AM\\bot AB$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle OAM+\\angle OAB=90^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle HAM=\\angle OAB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because \\angle OAB=\\angle OBA$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle HAM=\\angle OBA$ ，"
+    },
+    {
+     "step": 19,
+     "text": "又 $\\because \\angle AHM=\\angle BHA$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\vartriangle HAM\\sim \\vartriangle HBA$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\frac {HA}{HB}=\\frac {HM}{HA}=\\frac {AM}{AB}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\frac {\\sqrt {5}}{OH+OB}=\\frac {OH-OM}{\\sqrt {5}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\because OB=OM$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore OH{^{2}}-OM{^{2}}=5①$"
+    },
+    {
+     "step": 25,
+     "text": "$\\because AB//CD$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\frac {OB}{OH}=\\frac {OE}{OF}=\\frac {BE}{HF}=\\frac {2}{3}②$ ，"
+    },
+    {
+     "step": 27,
+     "text": "由①②解得， $OB=2$ ， $OH=3$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore BM=2OB=4$ ， $HB=OH+OB=5$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore \\frac {AM}{AB}=\\frac {HA}{HB}=\\frac {\\sqrt {5}}{5}③$"
+    },
+    {
+     "step": 30,
+     "text": "在 $Rt\\vartriangle ABM$ 中，"
+    },
+    {
+     "step": 31,
+     "text": "$AB{^{2}}+AM{^{2}}=BM{^{2}}=16④$"
+    },
+    {
+     "step": 32,
+     "text": "解③④得， $AB=\\frac {2}{3}\\sqrt {30}$"
+    },
+    {
+     "step": 33,
+     "text": "$\\because EF\\bot AB$ ，且EF过圆心O， $AB$ 是 $\\odot O$ 弦，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore BE=\\frac {1}{2}AB=\\frac {1}{3}\\sqrt {30}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore \\frac {\\frac {1}{3}\\sqrt {30}}{HF}=\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore HF=\\frac {1}{2}\\sqrt {30}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "直线和圆的位置关系",
+    "knowledge_points": [
+     "直线和圆的位置关系",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

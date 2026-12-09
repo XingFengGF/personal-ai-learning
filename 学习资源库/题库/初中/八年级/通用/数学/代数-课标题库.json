@@ -1,0 +1,5512 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:5713",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列方程是一元二次方程的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3 x+1=0$"
+    },
+    {
+     "key": "B",
+     "text": "$5 x^{2}-6 y-3=0$"
+    },
+    {
+     "key": "C",
+     "text": "$a x^{2}-x+2=0$"
+    },
+    {
+     "key": "D",
+     "text": "$3 x^{2}-2 x-1=0$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A.是一元一次方程, 故本选项不符合题意;\n\nB. 是二元二次方程, 故本选项不符合题意;\n\nC.当 $a \\neq 0$ 时, 是一元二次方程, 当 $a=0$ 时, 是一元一次方程, 故本选项不符合题意;\n\nD.是一元二次方程, 故本选项符合题意.\n\n故答案为: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5714",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若方程 $(a-b) x^{2}+(b-c) x+（ c-a ）=0$ 是关于 $x$ 的一元二次方程, 则必有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a=b=c$"
+    },
+    {
+     "key": "B",
+     "text": "一根为 1"
+    },
+    {
+     "key": "C",
+     "text": "一根为 -1"
+    },
+    {
+     "key": "D",
+     "text": "以上都不对"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A. 当 $a=b=c$ 时, $a-b=0, b-c=0$, 则式子不是方程, 故错误;\n\nB. 把 $x=1$ 代入方程的左边: $a-b+b-c+c-a=0$. 方程成立，所以 $x=1$ 是方程 ( $a-b$ ) $x^{2}+(b-c) x+(c-a)$ $=0$ 的解;\n\nC. 把 $x=-1$ 代入方程的左边: $a-b+c-b+c-a=2$ ( $c-b)=0$ 不一定成立, 故选项错误所以选 B."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5724",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程 $(x-1)^{2}=16$ 的解是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x_{1}=5, x_{2}=-3$"
+    },
+    {
+     "key": "B",
+     "text": "$x_{1}=-5, x_{2}=4$"
+    },
+    {
+     "key": "C",
+     "text": "$\\mathrm{x}_{1}=17, \\mathrm{x}_{2}=-15$"
+    },
+    {
+     "key": "D",
+     "text": "$x_{1}=5, x_{2}=-5$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$(\\mathrm{x}-1)^{2}=16, \\therefore \\mathrm{x}-1= \\pm 4, \\therefore \\mathrm{x}_{1}=5, \\mathrm{x}_{2}=-3$. 故答案为: $\\mathrm{A}$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5735",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列四个备选项所列的方程中, 其中有两个不相等实数根的方程是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2 x^{2}+8=0$"
+    },
+    {
+     "key": "B",
+     "text": "$x^{2}-6 x+9=0$"
+    },
+    {
+     "key": "C",
+     "text": "$x^{2}-4 x-1=0$"
+    },
+    {
+     "key": "D",
+     "text": "$2 x^{2}=-8 x-9$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A. $2 \\mathrm{x}^{2}+8=0, \\triangle=0-4 \\times 2 \\times 8=-640$, 方程有两个不相等的实根; 故 C 不符合题意;\nD. $2 x^{2}=-8 \\mathrm{x}-9,2 \\mathrm{x}^{2}+8 \\mathrm{x}+9=0, \\triangle=8^{2}-4 \\times 2 \\times 9=-8<0$, 方程无解; 故 $\\mathrm{D}$ 不符合题意;\n\n故答案为: C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5737",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列方程中, 没有实数根的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x^{2}+x=0$"
+    },
+    {
+     "key": "B",
+     "text": "$x^{2}-2=0$"
+    },
+    {
+     "key": "C",
+     "text": "$x^{2}+x-1=0$"
+    },
+    {
+     "key": "D",
+     "text": "$x^{2}-x+1=0$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$A 、 x^{2}+x=0$ 中, $\\Delta=b^{2}-4 a c=1>0$, 有实数根;\n\nB、 $x^{2}-2=0$ 中, $\\triangle=b^{2}-4 a c=8>0$, 有实数根;\n\nC、 $x^{2}+x-1=0$ 中, $\\triangle=b^{2}-4 a c=5>0$, 有实数根;\n\nD、 $x^{2}-x+1=0$ 中, $\\triangle=b^{2}-4 a c=-3$, 没有实数根.\n\n故答案为: $D$.\nD."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5738",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $x_{1} 、 x_{2}$ 是一元二次方程 $x^{2}-2 x=0$ 的两个实数根, 下列结论错误的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x_{1} \\neq x_{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$x_{1}^{2}-2 x_{1}=0$"
+    },
+    {
+     "key": "C",
+     "text": "$x_{1}+x_{2}=2$"
+    },
+    {
+     "key": "D",
+     "text": "$x_{1} \\cdot x_{2}=2$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\mathrm{x}_{1} 、 \\mathrm{x}_{2}$ 是一元二次方程 $\\mathrm{x}^{2}-2 \\mathrm{x}=0$ 的两个实数根,\n\n这里 $a=1, b=-2, c=0$,\n\n$\\mathrm{b}^{2}-4 \\mathrm{ac}=(-2)^{2}-4 \\times 1 \\times 0=4>0$,\n\n所以方程有两个不相等的实数根, 即 $x_{1} \\neq x_{2}$, 故 $\\mathrm{A}$ 选项符合题意, 不符合题意; $x_{1}^{2}-2 x_{1}=0$, 故 B 选项符合题意, 不符合题意;\n$x_{1}+x_{2}=-\\frac{b}{a}=-\\frac{-2}{1}=2$, 故 $\\mathrm{C}$ 选项符合题意, 不符合题意;\n\n$x_{1} \\cdot x_{2}=\\frac{c}{a}=0$\n\n, 故 D 选项不符合题意, 符合题意,\n\n故答案为: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5740",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知关于 $\\mathrm{x}$ 的一元二次方程 $\\mathrm{x}^{2}-2 \\mathrm{x}-\\mathrm{k}=0$ 有两个不相等的实数根, 则实数 $\\mathrm{k}$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\mathrm{k} \\geq 1$"
+    },
+    {
+     "key": "B",
+     "text": "$\\mathrm{k}>1$"
+    },
+    {
+     "key": "C",
+     "text": "$\\mathrm{k} \\geq-1$"
+    },
+    {
+     "key": "D",
+     "text": "$\\mathrm{k}>-1$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 关于 $\\mathrm{x}$ 的一元二次方程 $\\mathrm{x}^{2}-2 \\mathrm{x}-\\mathrm{k}=0$ 有两个不相等的实数根,\n\n$\\therefore \\Delta=(-2)^{2}+4 \\mathrm{k}>0$,\n\n解得 $\\mathrm{k}>-1$.\n\n故选: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5741",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $\\left(1-m^{2}-n^{2}\\right)\\left(m^{2}+n^{2}\\right)=-6$, 则 $\\mathrm{m}^{2}+\\mathrm{n}^{2}$ 的值是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "3 或 -2"
+    },
+    {
+     "key": "C",
+     "text": "2 或 -3"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设 $m^{2}+n^{2}=x$,\n\n原方程变形为 $(1-\\mathrm{x}) \\mathrm{x}=-6$,\n\n解得 $x=-2$ 或 3 ,\n\n$\\because m^{2}+n^{2} \\geq 0$,\n\n$\\therefore \\mathrm{x}=3$,\n\n$\\therefore \\mathrm{m}^{2}+\\mathrm{n}^{2}=3$.\n\n故选 A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5742",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程 $-x^{2}+3 x=1$ 用公式法求解, 先确定 a , b , c 的值, 正确的是 ( ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a=-1, b=3, c=-1$"
+    },
+    {
+     "key": "B",
+     "text": "$a=-1, b=3, c=1$"
+    },
+    {
+     "key": "C",
+     "text": "$\\mathrm{a}=-1, \\mathrm{~b}=-3, \\mathrm{c}=-1$"
+    },
+    {
+     "key": "D",
+     "text": "$\\mathrm{a}=1, \\mathrm{~b}=-3, \\mathrm{c}=-1$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将 $-x^{2}+3 x=1$ 整理为一般形式得: $-x^{2}+3 x-1=0$,\n\n可得出 $a=-1, b=3, c=-1$.\n\n故选 A"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5744",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $\\mathrm{x}$ 为实数, 化简 $\\sqrt{-x^{3}}-x \\sqrt{-\\frac{1}{x}}$ 的结果为 (）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(x-1) \\sqrt{-x}$"
+    },
+    {
+     "key": "B",
+     "text": "$(-1-x) \\sqrt{-x}$"
+    },
+    {
+     "key": "C",
+     "text": "$(1-x) \\sqrt{-x}$"
+    },
+    {
+     "key": "D",
+     "text": "$(1+x) \\sqrt{-x}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由原式成立, 所以 $\\mathrm{x}<0$, 所以原式 $=-x \\sqrt{-x}+\\sqrt{-x}=(1-x) \\sqrt{-x}$ ，故选 C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5765",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若单项式 $-3 x^{2} y^{2 m+n}$ 与 $2 x^{m+n} y^{4}$ 是同类项, 则 $m^{2}+2 m n$ 的算术平方根为",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "-2"
+    },
+    {
+     "key": "D",
+     "text": "$\\pm 2$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 单项式 $-3 x^{2} y^{2 m+n}$ 与 $2 x^{m+n} y^{4}$ 是同类项,\n\n$\\therefore\\left\\{\\begin{array}{c}m+n=2 \\\\ 2 m+n=4\\end{array}\\right.$,\n\n$\\therefore\\left\\{\\begin{array}{l}m=2 \\\\ n=0\\end{array}\\right.$\n\n$\\therefore \\mathrm{m}^{2}+2 \\mathrm{mn}=4$,\n\n$\\therefore \\mathrm{m}^{2}+2 \\mathrm{mn}$ 的算术平方根为 2 .\n\n故答案为: B."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5767",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列运算正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a \\cdot a^{2}=a^{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$(a b)^{2}=a b$"
+    },
+    {
+     "key": "C",
+     "text": "$3^{-1}=\\frac{1}{3}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt{5}+\\sqrt{5}=\\sqrt{10}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$A 、$ 原式 $=a^{3}$, 所以 $A$ 选项不符合题意;\n\nB、原式 $=a^{2} b^{2} ， \\quad$ 所以 $B$ 选项不符合题意;\n\nC、原式 $={ }^{\\frac{1}{3}}$, 所以 $\\mathrm{C}$ 选项符合题意;\n\nD、原式 $=2 \\sqrt{5}$, 所以 $\\mathrm{D}$ 选项不符合题意.\n\n故答案为: C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5768",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数中白变量 $x$ 的取值范围是 $x>1$ 的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=\\frac{1}{\\sqrt{x-1}}$"
+    },
+    {
+     "key": "B",
+     "text": "$y=\\sqrt{x-1}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=\\frac{1}{\\sqrt{x}-1}$"
+    },
+    {
+     "key": "D",
+     "text": "$y=\\frac{1}{\\sqrt{1-x}}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、二次根式和分式有意义, $x-1>0$, 解得 $x>1$, 符合题意;\n\nB、二次根式有意义, $x-1 \\geq 0$, 解得 $x \\geq 1$, 不符合题意;\n\nC、二次根式和分式有意义, $x \\geq 0$ 且 $\\sqrt{x}-1 \\neq 0$, 解得 $x \\geq 0$ 且 $x \\neq 1$, 不符合题意;\n\nD、二次根式和分式有意义 $1-x>0$, 解得 $x<1$, 不符合题意.\n\n故选 A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5769",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $\\mathrm{y}=3 \\sqrt{x-2}+\\sqrt{2-x}+6$, 则 $\\mathrm{x}+\\mathrm{y}$ 的立方根是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "-2"
+    },
+    {
+     "key": "C",
+     "text": "$\\pm 2$"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because \\mathrm{y}=3 \\sqrt{x-2}+\\sqrt{2-x}+6, \\quad \\therefore \\mathrm{x}-2=0$, 则 $\\mathrm{x}=2$,\n\n故 $\\mathrm{y}=6$,\n\n则 $x+y=8$ 的立方根是: 2 .\n\n故选: A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5771",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列根式中, 最简二次根式是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt{\\frac{x}{5}}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{12 x}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt{7 x^{3}}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt{x^{2}+1}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "最简二次根式应满足: (1)被开方数不含分母; (2)被开方数中不含能开得尽方的因数或因式.A 选项中被开方数含有分母; $\\mathrm{B}$ 选项被开方数含有能开得尽方的因数 $4 ; \\mathrm{C}$ 选项被开方数含有能开得尽方的因式, 只有 $\\mathrm{D}$ 选项符合最简二次根式的两个条件, 故答案应选择 D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5772",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列运算正确的有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$5 \\mathrm{ab}-\\mathrm{ab}=4$"
+    },
+    {
+     "key": "B",
+     "text": "$3 \\sqrt{2}-\\sqrt{2}=3$"
+    },
+    {
+     "key": "C",
+     "text": "$a^{6} \\div a^{3}=a^{3}$"
+    },
+    {
+     "key": "D",
+     "text": "${ }^{\\frac{1}{a}}+{ }^{\\frac{1}{b}}=\\frac{2}{a+b}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、5ab-ab=4ab, 故此选项错误, 不合题意;\n\nB、 $3 \\sqrt{2}-\\sqrt{2}=2 \\sqrt{2}$, 故此选项错误, 不合题意;\n\nC、 $a^{6} \\div \\mathrm{a}^{3}=\\mathrm{a}^{3}, \\quad$ 正确, 符合题意;\n\nD、 ${ }^{\\frac{1}{a}}+{ }^{\\frac{1}{b}}={ }^{\\frac{b}{a k}}+{ }^{\\frac{a}{a k}}=\\frac{a+b}{a b}$, 故此选项错误, 不合题意;\n\n故选: C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5813",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若三角形的三边分别是 $\\mathrm{a}, \\mathrm{b}, \\mathrm{c}$, 且 $(a-2 \\sqrt{5})^{2}+\\sqrt{a-b-1}+|c-4|=0=0$, 则这个三角形的周长是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2 \\sqrt{5}+5$"
+    },
+    {
+     "key": "B",
+     "text": "$4 \\sqrt{5}-3$"
+    },
+    {
+     "key": "C",
+     "text": "$4 \\sqrt{5}+5$"
+    },
+    {
+     "key": "D",
+     "text": "$4 \\sqrt{5}+3$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由原式得 $\\mathrm{a}=2 \\sqrt{5}, \\mathrm{~b}=2 \\sqrt{5}-1, \\mathrm{c}=4$, 故此三角形的周长为 $2 \\sqrt{5}+2 \\sqrt{5}-1+4=4 \\sqrt{5}+3$, 故答案为: D"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5826",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列说法中正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "使式子 $\\sqrt{x+3}$ 有意义的 $\\mathrm{x}$ 的取值范围是 $\\mathrm{x}>-3$"
+    },
+    {
+     "key": "B",
+     "text": "若正方形的边长为 $3 \\sqrt{10} \\mathrm{~cm}$,则面积为 $30 \\mathrm{~cm}^{2}$"
+    },
+    {
+     "key": "C",
+     "text": "使 $\\sqrt{12 n}$ 是正整数的最小整数 $\\mathrm{n}$ 是 3"
+    },
+    {
+     "key": "D",
+     "text": "计算 $3 \\div \\sqrt{3} \\times \\frac{1}{\\sqrt{3}}$ 的结果是 3"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A. $\\because$ 使式子 $\\sqrt{x+3}$ 有意义的 $\\mathrm{x}$ 的取值范围是 $x \\geq-3$, 故不正确;\n\nB. $\\because$ 若正方形的边长为 $3 \\sqrt{10} \\mathrm{~cm}$,则面积为 $90 \\mathrm{c} \\mathrm{m}^{2}$, 故不正确;\n\nC. $\\because$ 使 $\\sqrt{12 n}$ 是正整数的最小整数 $\\mathrm{n}$ 是 3 ，故正确;\n\nD. $\\because$ 计算 $3 \\div \\sqrt{3} \\times \\frac{1}{\\sqrt{3}}$ 的结果是 1 , 故不正确;\n\n故选 C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5831",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $b^{2}-4 a c$ 是一元二次方程 $a x^{2}+b x+c=0(a \\neq 0)$ 的一个实数根, 则 $a b$ 的取值范围为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a b \\geq \\frac{1}{8}$"
+    },
+    {
+     "key": "B",
+     "text": "$a b \\geq \\frac{1}{4}$"
+    },
+    {
+     "key": "C",
+     "text": "$a b \\leq \\frac{1}{8}$"
+    },
+    {
+     "key": "D",
+     "text": "$a b \\leq \\frac{1}{4}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意知, 这 3 种多边形的 3 个内角之和为 360 度, 已知正多边形的边数为 $\\mathrm{x} 、 \\mathrm{y} 、 \\mathrm{z}$, 那么这三个多边形的内角和可表示为: $\\frac{(x-2) x_{180}}{x}+\\frac{(y-2) \\times 180}{y}+\\frac{(z-2) x_{180}}{z}=360$, 两边都除以 180 得: 1\n\n\n\n故答案为: C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4987",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列式子中, 一定属于二次根式的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt{-6}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{x-2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt[3]{9}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt{3}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据二次根式的定义判断即可.【解析】解:A、被开方数不是非负数,没有意义,故该选项不符合题意;B、被开方数不能保证x-2是非负数,故该选项不符合题意;C、sqrt[3]9是三次根式，故该选项不符合题意;D、sqrt3是二次根式,故该选项符合题意.故选D.【点睛】本题考查了二次根式的定义,掌握二次根式的定义是解题的关键,一般地,我们把形如sqrta(ageqslant0)的式子叫做二次根式."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4988",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $|a-2|+b^{2}+4 b+4+\\sqrt{c^{2}-c+\\frac{1}{4}}=0$, 则 $\\sqrt{\\mathrm{b}^{2}}-\\sqrt{\\mathrm{a}}-\\sqrt{\\mathrm{c}}$ 的值是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2-\\frac{3}{2} \\sqrt{2}$"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】通过因式分解把|a-2|+b^2+4b+4+sqrtc^2-c+frac14=0化为|a-2|+(b+2)^2+sqrtleft(c-frac12right)^2=0,再根据非负数的性质求得a、b、c,进而代值计算原式便可.【解析】解:because|a-2|+b^2+4b+4+sqrtc^2-c+frac14=0,therefore|a-2|+(b+2)^2+sqrtleft(c-frac12right)^2=0,thereforea-2=0,b+2=0,c-frac12=0,thereforea=2,b=-2,c=frac12,thereforesqrtb^2-sqrta-sqrtc=2-sqrt2-fracsqrt22=2-frac32sqrt2.故选A.【点睛】本题考查了二次根式的化简求值,非负数的性质,关键是根据非负数性质求得a、b、c."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5004",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "代数式 $\\sqrt{6-2 x}$ 有意义，那么 $x$ 应满足的条件是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x \\geqslant 3$"
+    },
+    {
+     "key": "B",
+     "text": "$x<3$"
+    },
+    {
+     "key": "C",
+     "text": "$x \\leqslant 3$"
+    },
+    {
+     "key": "D",
+     "text": "$x \\neq 3$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】直接利用二次根式有意义的条件,被开方数是非负数,进而得出答案.【解析】解:because代数式sqrt6-2x有意义,therefore6-2xgeqslant0,解得:xleqslant3.故选C.【点睛】此题主要考查了二次根式有意义的条件,正确掌握相关定义是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5007",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列各式计算正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt{(-25) \\times(-36)}=\\sqrt{-25} \\times \\sqrt{-36}=-5 \\times(-6)=30$"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{8 a^{2} b^{2}}=4 a^{2} b$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt{5^{2}+4^{2}}=5+4=9$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt{15^{2}-12^{2}}=\\sqrt{15+12} \\times \\sqrt{15-12}=9$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据二次根式的运算法则,进行计算逐一判断即可解答.【解析】解:A、sqrt(-25)times(-36)=sqrt25timessqrt36=5times6=30,故A不符合题意;B、sqrt8a^2~b^2=2|ab|sqrt2,故B不符合题意;C、sqrt5^2+4^2=sqrt41,故C不符合题意;D、sqrt15^2-12^2=sqrt15+12timessqrt15-12=9,故D符合题意;故选D.【点睛】本题考查了二次根式的混合运算,准确熟练地进行计算是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5008",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $\\sqrt{x(x-6)}=\\sqrt{x} \\cdot \\sqrt{x-6}$ 则（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x \\geqslant 6$"
+    },
+    {
+     "key": "B",
+     "text": "$x \\geqslant 0$"
+    },
+    {
+     "key": "C",
+     "text": "$0 \\leqslant x \\leqslant 6$"
+    },
+    {
+     "key": "D",
+     "text": "$x$ 为一切实数"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】利用二次根式的乘法法则和二次根式有意义的条件得到xgeqslant0且x-6geqslant0,然后求出两不等式的公共部分即可.【解析】解：根据题意得xgeqslant0且x-6geqslant0,所以xgeqslant6.故选A.【点睛】本题考查了二次根式的乘法:sqrtacdotsqrtb=sqrtab(ageqslant0,bgeqslant0);"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5026",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "计算 $\\sqrt{15} \\div 4 \\sqrt{3} \\times \\sqrt{\\frac{6}{5}}$ 的结果是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{3}{4}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{4} \\sqrt{6}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{3}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】直接利用二次根式的乘除法运算法则化简,进而得出答案.【解析】解：sqrt15div4sqrt3timessqrtfrac65=fracsqrt54timessqrtfrac65=frac14timessqrtfrac65times5=frac14sqrt6.故选C.【点睛】此题主要考查了二次根式的乘除运算,正确化简二次根式是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5027",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $\\sqrt{(x-3)^{2}}=x-3$, 则 $x$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x>3$"
+    },
+    {
+     "key": "B",
+     "text": "$x \\geqslant 3$"
+    },
+    {
+     "key": "C",
+     "text": "$x<3$"
+    },
+    {
+     "key": "D",
+     "text": "$x \\leqslant 3$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据题意可知x-3geqslant0,直接解答即可.【解析】解:becausesqrt(x-3)^2=x-3,即x-3geqslant0,解得xgeqslant3,故选B.【点睛】考查二次根式的性质与化简,掌握二次根式的化简方法是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5028",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$(a-1) \\sqrt{\\frac{1}{1-\\mathrm{a}}}$ 变形正确的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "-1"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{1-\\mathrm{a}}$"
+    },
+    {
+     "key": "C",
+     "text": "$-\\sqrt{1-\\mathrm{a}}$"
+    },
+    {
+     "key": "D",
+     "text": "$-\\sqrt{a-1}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】直接利用二次根式的性质化简得出答案.【解析】解:becausesqrtfrac11-a有意义，therefore1-a>0,thereforea-1<0,therefore(a-1)sqrtfrac11-a=-sqrt(1-a)^2cdotfrac11-a=-sqrt1-a.故选C.【点睛】此题主要考查了二次根式的性质与化简,正确化简二次根式是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5031",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "用※定义一种新运算: 对于任意实数 $m$ 和 $n$, 规定 $m ※ n=m^{2} n-m n-3 n$, 如: $1 ※ 2=1^{2} \\times 2-1 \\times$ $2-3 \\times 2=-6$. 则 $(-2) ※ \\sqrt{3}$ 结果为",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3 \\sqrt{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$-2 \\sqrt{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$3 \\sqrt{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$2 \\sqrt{3}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据定义新运算法则列式,然后先算乘方和乘法,再算加减.【解析】解：原式=(-2)^2timessqrt3-(-2)timessqrt3-3sqrt3=4sqrt3+2sqrt3-3sqrt3=3sqrt3,故选A.【点睛】本题属于新定义运算,理解新定义运算法则,掌握二次根式混合运算的运算顺序和计算法则是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5033",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列各式中是一元二次方程的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x^{2}+x=2 y$"
+    },
+    {
+     "key": "B",
+     "text": "$x^{2}=1$"
+    },
+    {
+     "key": "C",
+     "text": "$a x^{2}+b x+c=0$"
+    },
+    {
+     "key": "D",
+     "text": "$x^{2}-2=x^{2}+1$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据一元二次方程定义:(1)含有一个未知数;(2)未知数最高次数为2次;(3)是整式方程这三个方面逐项判断即可得到答案.【解析】解:A、x^2+x=2y含有两个未知数,不符合一元二次方程定义,该选项不符合题意;B、x^2=1是一元二次方程，符合题意;C、ax^2+bx+c=0,当a=0时,该方程未知数的次数低于2次,不是一元二次方程,不符合题意;D、将x^2-2=x^2+1化简得到-3=0,显然不成立,不含未知数,不是一元二次方程,不符合题意.故选B.【点睛】本题考查一元二次方程的定义,把握一元二次方程定义:(1)含有一个未知数;(2)未知数最高次数为2次;(3)是整式方程是解决问题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5034",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某印刷厂 1 月份印刷了书籍 50 万册, 第一季度共印 175 万册, 问 $2 、 3$ 月份平均每月的增长率是多少？若设 2、3 月份平均每月的增长率是 $x$, 应列方程为",
+   "options": [
+    {
+     "key": "A",
+     "text": "$50(1+x)^{2}=175$"
+    },
+    {
+     "key": "B",
+     "text": "$175(1-x)^{2}=50$"
+    },
+    {
+     "key": "C",
+     "text": "$50+50(1+x)+50(1+x)^{2}=175$"
+    },
+    {
+     "key": "D",
+     "text": "$175-175(1-x)-175(1-x)^{2}=50$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】由印刷厂1月份印刷书籍的数量及2、3月份平均每月的增长率,可得出印刷厂2月份印刷了书籍50(1+x)万册,3月份印刷了书籍50(1+x)^2万册,再结合第一季度共印175万册,即可得出关于x的一元二次方程,此题得解.【解析】解:because印刷厂1月份印刷了书籍50万册,且2、3月份平均每月的增长率是x,therefore印刷厂2月份印刷了书籍50(1+x)万册,3月份印刷了书籍50(1+x)^2万册.根据题意得:50+50(1+x)+50(1+x)^2=175.故选C.【点睛】本题考查了由实际问题抽象出一元二次方程,找准等量关系,正确列出一元二次方程是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5044",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一元二次方程 $x(x-1)=0$ 的解是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x=0$"
+    },
+    {
+     "key": "B",
+     "text": "$x=1$"
+    },
+    {
+     "key": "C",
+     "text": "$x_{1}=0, x_{2}=1$"
+    },
+    {
+     "key": "D",
+     "text": "$x_{1}=0, x_{2}=-1$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】利用因式分解法把方程转化为x=0或x-1=0,然后解两个一次方程即可.【解析】解:x(x-1)=0,x=0或x-1=0,所以x_1=0,x_2=1.故选C.【点睛】本题考查了解一元二次方程-因式分解法：因式分解法就是利用因式分解求出方程的解的方法，这种方法简便易用，是解一元二次方程最常用的方法."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5049",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一元二次方程 $x^{2}-x-1=0$ 的根的情况是 ( $\\quad$ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "有两个相等的实数根"
+    },
+    {
+     "key": "B",
+     "text": "两个不相等的实数根"
+    },
+    {
+     "key": "C",
+     "text": "只有一个实数根"
+    },
+    {
+     "key": "D",
+     "text": "没有实数根"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】先计算根的判别式的值得到Delta>0,然后根据根的判别式的意义对各选项进行判断.【解析】解:becauseDelta=(-1)^2-4times1times(-1)=5>0,therefore方程有两个不相等的实数根.故选B.【点睛】本题考查了根的判别式:一元二次方程ax^2+bx+c=0(aneq0)的根与Delta=b^2-4ac有如下关系:当Delta>0时,方程有两个不相等的实数根;当Delta=0时,方程有两个相等的实数根;当Delta<0时,方程无实数根."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5050",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一元二次方程 $x^{2}-6 x-2=0$ 配方后可变形为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(x-3)^{2}=11$"
+    },
+    {
+     "key": "B",
+     "text": "$(x-3)^{2}=7$"
+    },
+    {
+     "key": "C",
+     "text": "$(x-6)^{2}=36$"
+    },
+    {
+     "key": "D",
+     "text": "$(x-3)^{2}=2$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】方程两边同时加上9,凑完全平方式,即可求解.【解析】解:x^2-6x-2=0即x^2-6x+9=11therefore(x-3)^2=11故选A.【点睛】本题考查了配方法解一元二次方程,掌握完全平方公式是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5051",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若关于 $x$ 的一元二次方程 $(m-2) x^{2}+x+m^{2}-4=0$ 的一个根为 0 , 则 $m$ 的值为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "-2"
+    },
+    {
+     "key": "B",
+     "text": "0"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "-2 或 2"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据一元二次方程的解的定义即可求解.【解析】解:because一元二次方程(m-2)x^2+x+m^2-4=0的一个根为0,thereforem^2-4=0且m-2neq0,解得:m=-2.故选A.【点睛】本题主要考查了一元二次方程的解,熟练掌捯能使方程左右两边同时成立的未知数的值是方程的解是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5052",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于 $x$ 的方程 $(m-1) x^{2}+2 x-1=0$ 有实数根, 则 $m$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$m \\leqslant 0$"
+    },
+    {
+     "key": "B",
+     "text": "$m \\geqslant 0$"
+    },
+    {
+     "key": "C",
+     "text": "$m \\geqslant 0$ 且 $m \\neq 1$"
+    },
+    {
+     "key": "D",
+     "text": "$m \\leqslant 0$ 且 $m \\neq 1$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】由于方程有实数根,当方程为一元二次方程时,令Delta>0,即可求出m的取值范围,要注意,m-1neq0.再令方程为一元一次方程,进行解答.【解析】解：当方程(m-1)x^2+2x-1=0为一元二次方程时,方程有解,则m-1neq0且Delta=2^2-4times(m-1)times(-1)geqslant0,解得:mgeqslant0且mneq1,当方程(m-1)x^2+2x-1=0为一元一次方程时,方程有解，则只需m-1=0,即m=1,综上:当mgeqslant0时,方程有实数根.故选B.【点睛】本题考查了一元二次方程的定义以及根的判别式,掌握分类讨论思想是关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5053",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于 $x$ 的一元二次方程 $m x^{2}+5 x+m^{2}-2 m=0$ 的常数项为 0 , 则 $m$ 的值为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "0 或 2"
+    },
+    {
+     "key": "D",
+     "text": "0"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据二次项系数非零及方程的常数项为0,可得出关于m的一元一次不等式及一元二次方程,解之即可求出m的值.【解析】解:because关于x的一元二次方程mx^2+5x+m^2-2m=0的常数项为0,thereforeleftbeginarraylmneq0m^2-2m=0endarrayright.,解得:m=2,thereforem的值为2.故选B.【点睛】本题考查了一元二次方程的定义以及一元二次方程的一般形式,牢记“一元二次方程的二次项的系数不等于0\"是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5054",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "三角形两边长分别为 2 和 4 , 第三边是方程 $x^{2}-11 x+30=0$ 的解, 则这个三角形的周长是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "11"
+    },
+    {
+     "key": "B",
+     "text": "11 或 12"
+    },
+    {
+     "key": "C",
+     "text": "12"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据一元二次方程的解法即可求出第三边,然后根据三角形的三边关系即可求出周长.【解析】解:由x^2-11x+30=0,解得:x=6或x=5,当第三边长为6时,由三角形三边关系可知:2+4=6,故不能组成三角形,当第三边为5时,由三角形三边关系可知:4+2>5,能够组成三角形,therefore这个三角形的周长为:2+4+5=11,故选A.【点睛】本题考查一元二次方程的解法,解题的关键是求出利用三角形三边关系求出第三边长."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5056",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列方程是一元二次方程的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a x^{2}+b x+c=0$"
+    },
+    {
+     "key": "B",
+     "text": "$x^{2}=0$"
+    },
+    {
+     "key": "C",
+     "text": "$(x+1)(x-1)=x^{2}+2 x$"
+    },
+    {
+     "key": "D",
+     "text": "$x+\\frac{1}{x}=2$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据一元二次方程的定义逐个判断即可.【解析】解:A、不是一元二次方程,故本选项不符合题意;B、是一元二次方程，故本选项符合题意;C、不是一元二次方程,故本选项不符合题意;D、不是一元二次方程,故本选项不符合题意;故选B.【点睛】本题考查了一元二次方程的定义,能熟记一元二次方程的定义的内容是解此题的关键,注意:只含有一个未知数,并且所含未知数的项的最高次数是2次的整式方程,叫一元二次方程."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5057",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果 $m, n$ 是一元二次方程 $x^{2}+x=3$ 的两个根, 那么多项式 $m^{3}+4 n-m n+2022$ 的值等于",
+   "options": [
+    {
+     "key": "A",
+     "text": "2018"
+    },
+    {
+     "key": "B",
+     "text": "2012"
+    },
+    {
+     "key": "C",
+     "text": "-2012"
+    },
+    {
+     "key": "D",
+     "text": "-2018"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】先利用一元二次方程解的定义得到m^2=-m+3,再用m表示出m^3=4m-3,则原式化简为4(m+n)-mn+2019,接着利用根与系数的关系得到m+n=-1,mn=-3,然后利用整体代入的方法计算.【解析】解:becausem、n是一元二次方程x^2+x=3的两个实数根,thereforem^2+m-3=0,thereforem^2=-m+3,thereforem^3=m(-m+3)=-m^2+3m=-(-m+3)+3m=4m-3,thereforem^3+4n-mn+2022=4m-3+4n-mn+2022=4(m+n)-mn+2019,becausem、n是一元二次方程x^2+x-3=0的两个实数根,thereforem+n=-1,mn=-3,therefore原式=4times(-1)-(-3)+2019=-4+3+2019=2018.故选A.【点睛】本题考查了根与系数的关系:若x_1,x_2是一元二次方程ax^2+bx+c=0(aneq0)的两根,则x_1+x_2=-fracba,x_1cdotx_2=fracca.也考查了一元二次方程的解."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5067",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程 $(x-2)^{2}=3(x-2)$ 的解是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x=2$"
+    },
+    {
+     "key": "B",
+     "text": "$x=3$"
+    },
+    {
+     "key": "C",
+     "text": "$x_{1}=2, x_{2}=3$"
+    },
+    {
+     "key": "D",
+     "text": "$x_{1}=2, x_{2}=5$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】首先移项,再提取公因式(x-2),进而分解因式得出即可.【解析】解:(x-2)^2=3(x-2),(x-2)^2-3(x-2)=0,(x-2)(x-2-3)=0,解得:x_1=2,x_2=5.故选D.【点睛】此题主要考查了分解因式法解一元二次方程,正确分解因式是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5072",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设 $x_{1}$ 为一元二次方程 $2 x^{2}-2 x-1=0$ 较大的实数根, 则 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3<x_{1}<4$"
+    },
+    {
+     "key": "B",
+     "text": "$2<x_{1}<3$"
+    },
+    {
+     "key": "C",
+     "text": "$1<x_{1}<2$"
+    },
+    {
+     "key": "D",
+     "text": "$0<x_{1}<1$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】利用配方法解方程得到x_1=frac12+fracsqrt32,x_2=frac12-fracsqrt32,然后对各选项进行判断.【解析】解:because2x^2-2x=1,x^2-x+frac14=frac12+frac14thereforeleft(x-frac12right)^2=frac34,thereforex-frac12=pmfracsqrt32,thereforex_1=frac12+fracsqrt32,quadx_2=frac12-fracsqrt32,therefore1<x_1<2.故选C.【点睛】本题考查了一元二次方程的解法,能使一元二次方程左右两边相等的未知数的值是一元二次方程的解."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5073",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $x^{2}-2 x-2=\\left(x^{2}-4 x+3\\right)^{0}$, 则 $x$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "-1"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "3 或 -1"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】根据题意x^2-2x-2=1,x^2-4x+3neq0,然后利用因式分解法求解即可.【解析】解:becausex^2-2x-2=left(x^2-4x+3right)^0,thereforex^2-2x-2=1,x^2-4x+3neq0,由x^2-2x-2=1整理得x^2-2x-3=0,therefore(x-3)(x+1)=0,thereforex=3或x=-1,x^2-4x+3neq0可知(x-3)(x-1)neq0,thereforexneq3或xneq1,therefore若x^2-2x-2=left(x^2-4x+3right)^0,则x的值为-1,故选A.【点睛】本题考查了解一元二次方程一因式分解法,零指数幂的意义,正确分解因式是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5075",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于 $x$ 的一元二次方程 $(a-3) x^{2}+4 x-1=0$ 有实数根, 则实 $a$ 满足 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a \\geqslant-1$ 且 $a \\neq 3$"
+    },
+    {
+     "key": "B",
+     "text": "$a \\leqslant-1$"
+    },
+    {
+     "key": "C",
+     "text": "$a>-1$ 且 $a \\neq 3$"
+    },
+    {
+     "key": "D",
+     "text": "$a<-1$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】由方程有实数根,根据判别式可得到关于a的不等式,即可求得答案.【解析】解:because关于x的一元二次方程(a-3)x^2+4x-1=0有实数根,thereforeDeltageqslant0且a-3neq0,即4^2-4times(-1)(a-3)geqslant0且aneq3,解得ageqslant-1且aneq3,故选A.【点睛】本题主要考查根的判别式,掌握根的情况和根的判别式的关系是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5076",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知实数 $k$, 现有甲、乙、丙、丁四人对关于 $x$ 的方程 $k x^{2}-(k+2) x+\\frac{1}{4} k=0$ 进行了讨论:甲说: 这一定是关于 $x$ 的一元二次方程;乙说: 这有可能是关于 $x$ 的一元一次方程;丙说: 当 $k \\geqslant-1$ 时, 该方程有实数根;丁说: 只有当 $k \\geqslant-1$ 且 $k \\neq 0$ 时, 该方程有实数根.正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "乙和丙说的对"
+    },
+    {
+     "key": "B",
+     "text": "甲和丁说的对"
+    },
+    {
+     "key": "C",
+     "text": "甲和丙说的对"
+    },
+    {
+     "key": "D",
+     "text": "乙和丁说的对"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】讨论:当k=0时,方程为一元一次方程;当kneq0时,当Delta=(k+2)^2-4kcdotfrac14kgeqslant0时,方程有两个实数解,解得kgeqslant-1且kneq0,于是可判断kgeqslant-1时,方程有实数解,然后对各说法进行判断.【解析】解：当k=0时,方程化为-2x=0,解得x=0;当kneq0时,当Delta=(k+2)^2-4kcdotfrac14k=4k+4geqslant0时,方程有两个实数解,此时kgeqslant-1且kneq0,所以当kgeqslant-1时,方程有实数解,所以乙和丙的说法正确.故选A.【点睛】本题考查了根的判别式,正确记忆一元二次方程ax^2+bx+c=0(aneq0)的根与Delta=b^2-4ac有如下关系:当Delta>0时,方程有两个不相等的实数根;当Delta=0时,方程有两个相等的实数根;当Delta<0时,方程无实数根是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5077",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知实数 $m, n$ 满足 $\\left(m^{2}+n^{2}\\right)^{2}-2\\left(m^{2}+n^{2}\\right)=3$, 则 $m^{2}+n^{2}$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "-1"
+    },
+    {
+     "key": "C",
+     "text": "-1 或 3"
+    },
+    {
+     "key": "D",
+     "text": "-3 或 1"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【点拨】设m^2+n^2=y,则原方程换元为y^2-2y-3=0,可得y_1=3,y_2=-1,即可求解.【解析】解:m^2+n^2=y,则原方程换元为y^2-2y-3=0,therefore(y-3)(y+1)=0,解得:y_1=3,y_2=-1,即m^2+n^2=3或m^2+n^2=-1（不合题意，舍去），thereforem^2+n^2=3.故选A.【点睛】本题考查了高次方程,解一元二次方程及换元法解一元二次方程,正确掌握换元法是解决本题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4274",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果 $y=(a+1) x^{a^{2}}$ 是正比例函数, 那么 $\\mathrm{a}$ 的值是是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "-1"
+    },
+    {
+     "key": "B",
+     "text": "0 或 1"
+    },
+    {
+     "key": "C",
+     "text": "-1 或 1"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4552",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $(a-1) x>a-1$ 的解集是 $x<1$, 则 $a$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a>1$"
+    },
+    {
+     "key": "B",
+     "text": "$a>2$"
+    },
+    {
+     "key": "C",
+     "text": "$\\mathrm{a}<1$"
+    },
+    {
+     "key": "D",
+     "text": "$\\mathrm{a}<2$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5848",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "( 4 分 ) 若正比例函数 $\\mathrm{y}=-4 \\mathrm{x}$ 与反比例函数 $\\mathrm{y}={ }^{\\frac{k}{x}}$ 的图像相交于 $\\mathrm{A}, \\mathrm{B}$ 两点, 其中点 $\\mathrm{A}$ 的横坐标为 2 , 则 $\\mathrm{k}$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "-16"
+    },
+    {
+     "key": "B",
+     "text": "-8"
+    },
+    {
+     "key": "C",
+     "text": "16"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解答】 $\\because$ 正比例函数 $\\mathrm{y}=-4 \\mathrm{x}$ 与反比例函数 $\\mathrm{y}={ }^{\\frac{k}{x}}$ 的图象相交于 $\\mathrm{A}, \\mathrm{B}$ 两点, 其中点 $\\mathrm{A}$的横坐标为 2 ,\n\n$\\therefore$ 把 $\\mathrm{x}=2$ 代入正比例函数 $\\mathrm{y}=-4 \\mathrm{x}$ 得 $\\mathrm{y}=-8$,\n\n$\\therefore \\mathrm{A}(2,-8)$,\n\n把 A $(2,-8)$ 代入反比例函数 $\\mathrm{y}={ }^{\\frac{k}{x}}$,\n\n解得 $\\mathrm{k}=-16$,\n\n故答案为: A.\n\n【分析】先把 $\\mathrm{x}=2$ 代入正比例函数 $\\mathrm{y}=-4 \\mathrm{x}$ 得出点 $\\mathrm{A}$ 的纵坐标, 再把点 $\\mathrm{A}$ 的坐标代入反比例函数 $\\mathrm{y}$ $=\\frac{k}{x}$ 得出 $\\mathrm{k}$ 即可."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5852",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "( 4 分 ) 下列函数中, 反比例函数是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=-2 x$"
+    },
+    {
+     "key": "B",
+     "text": "$y=\\frac{1}{x+1}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=x-3$"
+    },
+    {
+     "key": "D",
+     "text": "$\\mathrm{y}=\\frac{1}{\\frac{1}{3 x}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解答】 解: 根据反比例函数定义, $\\mathrm{y}={ }^{\\frac{1}{3 x}}$ 是反比例函数.\n\n故选 D.\n\n【分析】根据反比例函数的定义, 形如 $\\mathrm{y}={ }^{\\frac{k}{x}}(\\mathrm{k} \\neq 0)$ 的函数是反比例函数, 直接选取答案."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4792",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若关于 $x$ 的一元一次不等式组 $\\left\\{\\begin{array}{l}x-a>0 \\\\ 2 x-3<1\\end{array}\\right.$ 有 2 个负整数解, 则 $a$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a<-2$"
+    },
+    {
+     "key": "B",
+     "text": "$-3 \\leq a<-2$"
+    },
+    {
+     "key": "C",
+     "text": "$-3 \\leq a$"
+    },
+    {
+     "key": "D",
+     "text": "$a<2$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5283",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "函数 $y=\\frac{\\sqrt{x-2}}{x^{2}-x-12}$ 的自变量 $x$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x \\geq 2$"
+    },
+    {
+     "key": "B",
+     "text": "$x \\geq 2$, 且 $x \\neq 4$"
+    },
+    {
+     "key": "C",
+     "text": "$x \\leq 2$, 且 $x \\neq-3$"
+    },
+    {
+     "key": "D",
+     "text": "$x \\geq 2$, 且 $x \\neq 3$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得: $x-2 \\geq 0, x^{2}-x-12 \\neq 0$,\n\n$x \\geq 2,(x-4)(x+3) \\neq 0$,\n\n解得: $x \\geq 2, x \\neq 4$ 且 $x \\neq-3$.\n\n$\\therefore x \\geq 2$, 且 $x \\neq 4$,\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5294",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $y=\\sqrt{x-7}+\\sqrt{14-2 x}+9$, 则 $y+x$ 的平方根是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "$\\pm 3$"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "$\\pm 4$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意可得: $\\left\\{\\begin{array}{l}x-7 \\geq 0 \\\\ 14-2 x \\geq 0\\end{array}\\right.$ ，\n\n解得: $x=7$,\n\n故 $y=9$,\n\n则 $y+x=9+7=16$,\n\n故 $y+x$ 的平方根是: $\\pm 4$.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5300",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知三角形的三边长为 $a, b, c$, 如果 $(a-5)^{2}+|b-12|+\\sqrt{c-13}=0$, 则 $\\triangle A B C$ 是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "以 $a$ 为斜边的直角三角形"
+    },
+    {
+     "key": "B",
+     "text": "以 $b$ 为斜边的直角三角形"
+    },
+    {
+     "key": "C",
+     "text": "以 $c$ 为斜边的直角三角形"
+    },
+    {
+     "key": "D",
+     "text": "无法判断"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because(a-5)^{2}+|b-12|+\\sqrt{c-13}=0$,\n\n$\\therefore a-5=0, b-12=0, c-13=0$,\n\n$\\therefore a=5, b=12, c=13$,\n\n$\\because 5^{2}+12^{2}=13^{2}$,\n\n$\\therefore \\triangle A B C$ 是以 $c$ 为斜边的直角三角形.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5301",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "数 $a, b, c$ 在数轴上对应的点的位置如图所示, 化简 $-|a|+\\sqrt{(b-c)^{2}}-|a-c|$ 等于 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-b+2 c$"
+    },
+    {
+     "key": "B",
+     "text": "$2 a+c$"
+    },
+    {
+     "key": "C",
+     "text": "$2 a-b$"
+    },
+    {
+     "key": "D",
+     "text": "$-2 a+c$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n此题考查了数轴, 绝对值, 最简二次根式, 整式的加减, 由数轴可得: $a<0<b<c$, 即 $b-c<0$, $a-c<0$, 进而化简各项, 即可得到答案.\n\n【解答】\n\n解: 由数轴可得: $a<0<b<c$,\n\n$\\therefore b-c<0, a-c<0$,\n\n则 $-|a|+\\sqrt{(b-c)^{2}}-|a-c|$\n\n$=a-b+c+a-c$\n\n$=2 a-b$,\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5302",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $|x-1|+(y+2)^{2}+\\sqrt{z-3}=0$, 则 $(x+y)^{z}$ 的值为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "-1"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意得, $x-1=0, y+2=0, z-3=0$\n\n解得 $x=1, y=-2, z=3$,\n\n$(x+y)^{2}=(1-2)^{3}=-1$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5303",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "把代数式: $-(1-a) \\sqrt{\\frac{1}{a-1}}$ 中根号外的因式移入根号内得 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-\\sqrt{a-1}$"
+    },
+    {
+     "key": "B",
+     "text": "$-\\sqrt{1-a}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt{a-1}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt{1-a}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": ": 要使根式 $\\sqrt{\\frac{1}{a-1}}$ 有意义，必须 $\\frac{1}{a-1} \\geq 0$,\n\n$\\therefore a-1>0$,\n\n$\\therefore-(1-a) \\sqrt{\\frac{1}{a-1}}=\\sqrt{\\frac{1}{a-1} \\times(1-a)^{2}}$\n\n$=\\sqrt{a-1}$,\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5306",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "计算: $\\frac{2}{3+\\sqrt{3}}+\\frac{2}{5 \\sqrt{3}+3 \\sqrt{5}}+\\frac{2}{7 \\sqrt{5}+5 \\sqrt{7}}+\\cdots+\\frac{2}{99 \\sqrt{97}+97 \\sqrt{99}}$ 的结果为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{\\sqrt{11}}{33}$"
+    },
+    {
+     "key": "C",
+     "text": "$1-\\frac{\\sqrt{11}}{33}$"
+    },
+    {
+     "key": "D",
+     "text": "$1+\\frac{\\sqrt{11}}{33}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式 $=\\frac{2(3-\\sqrt{3})}{(3+\\sqrt{3})(3-\\sqrt{3})}+\\frac{2(5 \\sqrt{3}-3 \\sqrt{5})}{(5 \\sqrt{3}+3 \\sqrt{5})(5 \\sqrt{3}-3 \\sqrt{5})}+\\frac{2(7 \\sqrt{5}-5 \\sqrt{7})}{(7 \\sqrt{5}+5 \\sqrt{7})(7 \\sqrt{5}-5 \\sqrt{7})}+\\cdots+\\frac{2(99 \\sqrt{97}-97 \\sqrt{99)}}{(99 \\sqrt{97}+97 \\sqrt{99)}(99 \\sqrt{97}-97 \\sqrt{99}}$\n\n$=1-\\frac{\\sqrt{3}}{3}+\\frac{\\sqrt{3}}{3}-\\frac{\\sqrt{5}}{5}+\\frac{\\sqrt{5}}{5}-\\frac{\\sqrt{7}}{7}+\\cdots+\\frac{\\sqrt{97}}{97}-\\frac{\\sqrt{99}}{99}$,\n\n$=1-\\frac{\\sqrt{99}}{99}$,\n\n$=\\frac{99-\\sqrt{99}}{99}$,\n\n$=1-\\frac{\\sqrt{11}}{33}$\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5543",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "函数 $y=\\frac{\\sqrt{1-x}}{x}$ 的自变量 $x$ 的取值范围是 $(\\quad)$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x \\leq 1$ 且 $x \\neq 0$"
+    },
+    {
+     "key": "B",
+     "text": "$x>1$ 且 $x \\neq 0$"
+    },
+    {
+     "key": "C",
+     "text": "$x \\neq 0$"
+    },
+    {
+     "key": "D",
+     "text": "$x<1$ 且 $x \\neq 0$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意得: $\\left\\{\\begin{array}{l}1-x \\geq 0 \\\\ x \\neq 0\\end{array}\\right.$\n\n解得: $x \\leq 1$ 且 $x \\neq 0$.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5544",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设等式 $\\sqrt{a(x-a)}+\\sqrt{a(y-a)}=\\sqrt{x-a}-\\sqrt{a-y}$ 在实数范围内成立, 其中 $a 、 x 、 y$ 是两两不同的实数, 则 $\\frac{3 x^{2}+x y-y^{2}}{x^{2}-x y+y^{2}}$ 的值是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{5}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由于根号下的数要是非负数,\n\n$\\therefore a(x-a) \\geq 0, a(y-a) \\geq 0, x-a \\geq 0, a-y \\geq 0$,\n\n$a(x-a) \\geq 0$ 和 $x-a \\geq 0$ 可以得到 $a \\geq 0$,\n$a(y-a) \\geq 0$ 和 $a-y \\geq 0$ 可以得到 $a \\leq 0$,\n\n所以 $a$ 只能等于 0, 代入等式得\n\n$\\sqrt{x}-\\sqrt{-y}=0$,\n\n所以有 $x=-y$,\n\n即: $y=-x$,\n\n由于 $x, y, a$ 是两两不同的实数,\n\n$\\therefore x>0, y<0$.\n\n将 $x=-y$ 代入原式得:\n\n原式 $=\\frac{3 x^{2}+x(-x)-(-x)^{2}}{x^{2}-x(-x)+(-x)^{2}}=\\frac{1}{3}$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5554",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "使式子 $\\sqrt{-(x-5)^{2}}$ 有意义的未知数 $x$ 有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0 个"
+    },
+    {
+     "key": "B",
+     "text": "1 个"
+    },
+    {
+     "key": "C",
+     "text": "2 个"
+    },
+    {
+     "key": "D",
+     "text": "无数个"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当 $x=5$ 时, $-(x-5)^{2}=0$, 式子 $\\sqrt{-(x-5)^{2}}$ 有意义;\n\n当 $x \\neq 5$ 时, $-(x-5)^{2}<0$, 式子 $\\sqrt{-(x-5)^{2}}$ 无意义.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5560",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果一个三角形的三边长分别为 $1, k, 3$, 则化简 $\\sqrt{k^{2}-4 k+4}$ 的结果是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$k-4$"
+    },
+    {
+     "key": "B",
+     "text": "$k-2$"
+    },
+    {
+     "key": "C",
+     "text": "$4-k$"
+    },
+    {
+     "key": "D",
+     "text": "$2-k$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 一个三角形的三边长分别为 $1, k, 3$,\n\n$\\therefore 2<k<4$,\n\n$\\therefore \\sqrt{k^{2}-4 k+4}=\\sqrt{(k-2)^{2}}=|k-2|=k-2$,\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5561",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果 $\\frac{1}{a-b} \\sqrt{a^{2}-2 a b+b^{2}}=-1$, 则 $a$ 与 $b$ 的大小关系为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a>b$"
+    },
+    {
+     "key": "B",
+     "text": "$b>a$"
+    },
+    {
+     "key": "C",
+     "text": "$a \\geq b$"
+    },
+    {
+     "key": "D",
+     "text": "$b \\geq a$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because \\frac{1}{a-b} \\sqrt{a^{2}-2 a b+b^{2}}=-1$,\n\n$\\therefore \\frac{1}{a-b} \\sqrt{(a-b)^{2}}=-1$,\n\n$\\therefore \\sqrt{(a-b)^{2}}=b-a$,\n\n$\\because b-a>0$,\n\n$\\therefore b>a$,\n\n则 $a$ 与 $b$ 的大小关系为: $b>a$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5562",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $1<a<2$, 化简 $|a-2|+\\sqrt{(a-1)^{2}}$ 的结果是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "-1"
+    },
+    {
+     "key": "C",
+     "text": "$2 a-1$"
+    },
+    {
+     "key": "D",
+     "text": "$1-2 a$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because 10, \\sqrt{(a-1)^{2}}=|a-1|=a-1$\n\n$\\therefore$ 原式 $=2-a+a-1=1$.\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5563",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $a b<0$, 化简二次根式 $\\sqrt{a b^{2}}$ 的结果是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-b \\sqrt{a}$"
+    },
+    {
+     "key": "B",
+     "text": "$b \\sqrt{a}$"
+    },
+    {
+     "key": "C",
+     "text": "$-b \\sqrt{-a}$"
+    },
+    {
+     "key": "D",
+     "text": "$b \\sqrt{-a}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because a b0, b<0$,\n\n$\\therefore \\sqrt{a b^{2}}=-b \\sqrt{a}$,\n\n故选: A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5565",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $m=\\frac{26}{3 \\sqrt{3}-1}$, 则 $m^{5}-2 m^{4}-26 m^{3}$ 的值是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "-2"
+    },
+    {
+     "key": "B",
+     "text": "-1"
+    },
+    {
+     "key": "C",
+     "text": "0"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because m=\\frac{26}{3 \\sqrt{3}-1}$,\n\n$\\therefore m=3 \\sqrt{3}+1$,\n\n$\\therefore(m-1)^{2}=27$,\n\n$\\therefore$ 原式 $=m^{3}\\left(m^{2}-2 m-26\\right)=m^{3}\\left[(m-1)^{2}-27\\right]$,\n\n$=m^{3} \\times(27-27)$,\n\n$=0$.\n\n故选：C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5425",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列判断正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "带根号的式子一定是二次根式"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{m^{2}+1}$ 一 定是二次根式"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt{a-1}$ 一定是二次根式"
+    },
+    {
+     "key": "D",
+     "text": "二次根式的值必定是无理数"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $A$ 、带根号的式子不一定是二次根式, 故此选项错误;\n\n$B 、 \\sqrt{m^{2}+1}$ 一 定是二次根式, 故此选项正确;\n\nC、 $\\sqrt{a-1}, a \\geq 1$ 时, 一定是二次根式, 故此选项错误;\n\n$D 、$ 二次根式的值不一定是无理数, 故此选项错误;"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5426",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设 $x 、 y 、 z$ 是两两不等的实数, 且满足下列等式: $\\sqrt{x^{3}(y-x)^{3}}+\\sqrt{x^{3}(z-x)^{3}}=\\sqrt{y-x}-\\sqrt{x-z}$, 则 $x^{3}+y^{3}+z^{3}-3 x y z$ 的值是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "条件不足，无法计算"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 依题意得:\n$\\left\\{\\begin{array}{c}y-x \\geq 0 \\\\ x-z \\geq 0 \\\\ x^{3}(y-x)^{3} \\geq 0, \\\\ x^{3}(z-x)^{3} \\geq 0\\end{array}\\right.$\n\n解得 $x=0$,\n\n$\\because \\sqrt{x^{3}(y-x)^{3}}+\\sqrt{x^{3}(z-x)^{3}}=\\sqrt{y-x}-\\sqrt{x-z}$,\n\n$\\therefore \\sqrt{y}-\\sqrt{-z}=0$,\n\n$\\therefore y=-z$\n\n$\\therefore$ 把 $x=0, y=-z$ 代入 $x^{3}+y^{3}+z^{3}-3 x y z$ 得: 原式 $=(-z)^{3}+z^{3}=0$\n\n由二次根式有意义可知 $x-z \\geq 0, x^{3}(y-x)^{3} \\geq 0, x^{3}(z-x)^{3} \\geq 0$, 可得 $x=0, y=-z$. 代入代数式即可求解."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5436",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "要使式子 $\\frac{5 x}{\\sqrt{x+2}}$ 有意义, 则 $x$ 的取值范围是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x \\neq 2$"
+    },
+    {
+     "key": "B",
+     "text": "$x>-2$"
+    },
+    {
+     "key": "C",
+     "text": "$x<-2$"
+    },
+    {
+     "key": "D",
+     "text": "$x \\neq-2$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：依题意得: $x+2>0$,\n\n解得 $x>-2$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5444",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $x(a-3) y$, 则当 $a$ 为范围内的最大整数时, 代数式 $\\sqrt{a^{2}+\\frac{1}{a^{2}}-1}$ 的值为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{\\sqrt{13}}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{\\sqrt{73}}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{3}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{\\sqrt{15}}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题主要考查了不等式的性质和二次根式的化简求值, 解答此题的关键是由不等式的性质得到 $a$ 的取值范围.\n\n解: $\\because x(a-3) y$,\n\n$\\therefore a-3<0, \\quad \\therefore a<3$,\n\n又 $\\because a$ 为范围内的最大整数,\n\n$\\therefore a$ 的值为 2 ,\n\n当 $a=2$ 时, $\\sqrt{a^{2}+\\frac{1}{a^{2}}-1}=\\sqrt{4+\\frac{1}{4}-1}=\\frac{\\sqrt{13}}{2}$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5445",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "代数式 $\\sqrt{(1-a)^{2}}+\\sqrt{(3-a)^{2}}$ 的值为常数 2 , 则 $a$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a \\geq 3$"
+    },
+    {
+     "key": "B",
+     "text": "$a \\leq 1$"
+    },
+    {
+     "key": "C",
+     "text": "$1 \\leq a \\leq 3$"
+    },
+    {
+     "key": "D",
+     "text": "$a=1$ 或 $a=3$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查了二次根式的性质, 分类讨论是解题关键. 根据 $\\sqrt{(1-a)^{2}}+\\sqrt{(3-a)^{2}}=2$, 可分类讨论, 根据二次根式的性质, 可得答案.\n\n解: 由题意得 $\\sqrt{(1-a)^{2}}+\\sqrt{(3-a)^{2}}=2$,\n当 $a \\leq 1$ 时, 原式 $=1-a+3-a=4-2 a \\neq 2$\n\n当 $1 \\leq a \\leq 3$ 时, 原式 $=a-1+3-a=2$,\n\n当 $a \\geq 3$ 时, 原式 $=a-1+a-3 \\neq 2$,\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5446",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将 $a \\sqrt{-\\frac{1}{a}}$ 根号外的因式移到根号内为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt{-a}$"
+    },
+    {
+     "key": "B",
+     "text": "$-\\sqrt{-a}$"
+    },
+    {
+     "key": "C",
+     "text": "$-\\sqrt{a}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt{a}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 由题意可知 $a\n\n直接利用二次根式的性质得出 $a$ 的符号, 进而变形得出答案."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5447",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "化简 $(\\sqrt{3}-2)^{2008 \\times}(2+\\sqrt{3})^{2009}$ 的结果是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "-1"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{3}-2$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt{3}+2$"
+    },
+    {
+     "key": "D",
+     "text": "$-\\sqrt{3}-2$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 原式 $=\\left[\\begin{array}{lll}(\\sqrt{3}-2) & (\\sqrt{3}+2)\\end{array}\\right]^{2008} \\cdot(\\sqrt{3}+2)$\n\n$=(3-4)^{2008} \\cdot(\\sqrt{3}+2)$\n\n$=\\sqrt{3}+2$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5448",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $\\mathbf{a}, \\mathbf{b}$ 为实数, 且 $\\sqrt{2-3 \\mathbf{a}}+\\sqrt{3 \\mathbf{a}-2}-\\mathbf{b}=3$, 则关于直线 $\\mathbf{y}=\\mathbf{a x}+\\mathbf{b}$, 下列说法正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "直线与 $\\mathbf{y}$ 轴交点的坐标是 $(0,3)$"
+    },
+    {
+     "key": "B",
+     "text": "直线经过第一、三、四象限"
+    },
+    {
+     "key": "C",
+     "text": "$\\mathbf{y}$ 随 $\\mathbf{x}$ 的增大而减小"
+    },
+    {
+     "key": "D",
+     "text": "与坐标轴围成的三角形面积为 $\\frac{27}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题主要考查了二次根式的非负性的应用和一次函数的图象与性质, 解答此题可先根据二次根式的非负性得到 $a$ 的值, 然后求出 $b$ 的值, 从而可得一次函数的解析式, 再结合一次函数的图象和性质解答即可.\n\n解: $\\because \\sqrt{2-3 a}+\\sqrt{3 a-2}-b=3$, $\\therefore\\left\\{\\begin{array}{l}2-3 a \\geqslant 0 \\\\ 3 a-2 \\geqslant 0\\end{array}\\right.$,\n\n解得: $a=\\frac{2}{3}$ ，\n\n$\\therefore b=-3$,\n\n$\\therefore$ 一次函数的解析式为: $y={ }_{3}^{2} x-3$.\n\n$\\therefore A$. 当 $x=0$ 时, $y=-3$, 故直线与 $y$ 轴的交点坐标为 $(0,-3)$, 故该选项错误;\n\nB.直线经过一，三，四象限，故该选项正确;\n\n$C .: k=\\frac{2}{3}>0$, 故 $y$ 随 $x$ 的增大而增大, 故该选项错误;\n\nD. 令 $y=0$, 可得 $x=\\frac{9}{2}$, 令 $x=0$, 可得 $y=-3$,\n\n$\\therefore$ 直线与坐标轴围成的三角形的面积为: $\\frac{1}{2} \\times \\frac{9}{2} \\times 3=\\frac{27}{4}$, 故该选项错误."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5567",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于 $x$ 的一元二次方程 $(m+2) x^{2}-x+m^{2}-4=0$ 有一个根是 0 , 则 $m$ 的值为 （）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$m=2$ 或 $m=-2$"
+    },
+    {
+     "key": "B",
+     "text": "$m=-2$ 或 $m=0$"
+    },
+    {
+     "key": "C",
+     "text": "$m=2$"
+    },
+    {
+     "key": "D",
+     "text": "无解"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得\n$m+2 \\neq 0$ 且 $m^{2}-4=0$,\n\n解得: $m=2$.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5568",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$m$ 为正整数, 已知二元一次方程组 $\\left\\{\\begin{array}{l}m x+2 y=10 \\\\ 3 x-2 y=0\\end{array}\\right.$ 有整数解, 则 $m^{2}+1$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "5 或 50"
+    },
+    {
+     "key": "B",
+     "text": "49"
+    },
+    {
+     "key": "C",
+     "text": "4 或 49"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解方程组 $\\left\\{\\begin{array}{l}m x+2 y=10 \\\\ 3 x-2 y=0\\end{array}\\right.$ 可得 $\\left\\{\\begin{array}{l}x=\\frac{10}{m+3} \\\\ y=\\frac{15}{m+3}\\end{array}\\right.$,\n\n$\\because$ 方程组 $\\left\\{\\begin{array}{l}m x+2 y=10 \\\\ 3 x-2 y=0\\end{array}\\right.$ 有整数解,\n\n$\\therefore m+3$ 为 10 和 15 的公约数, 且 $m$ 为正整数,\n\n$\\therefore m+3=5$, 解得 $m=2$,\n\n$\\therefore m^{2}+1=4+1=5$.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5578",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于 $x$ 的方程 $\\left(m^{2}-m-2\\right) x^{2}+m x+n=0$ 是一元二次方程的条件是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$m \\neq-1$"
+    },
+    {
+     "key": "B",
+     "text": "$m \\neq 2$"
+    },
+    {
+     "key": "C",
+     "text": "$m \\neq-1$ 或 $m \\neq 2$"
+    },
+    {
+     "key": "D",
+     "text": "$m \\neq 1$ 且 $m \\neq 2$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意可得: $m^{2}-m-2 \\neq 0$,\n\n所以 $m \\neq-1$ 且 $m \\neq 2$.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5584",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $\\left(k^{2}-1\\right) x^{2}+x+k^{2}-k=0$ 是关于 $x$ 的一元二次方程, 则的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$k=0$"
+    },
+    {
+     "key": "B",
+     "text": "$k \\neq 0$"
+    },
+    {
+     "key": "C",
+     "text": "$k= \\pm 1$"
+    },
+    {
+     "key": "D",
+     "text": "$k$ 是任意实数"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because\\left(k^{2}-1\\right) x^{2}+x+k^{2}-k=0$ 是关于 $x$ 的一元二次方程,\n\n$\\therefore k^{2}-1 \\neq 0$,\n\n则 $k \\neq \\pm 1$,\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5585",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "试判断方程 $(x-3)(x-2)-p^{2}=0$ 的根的情况( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "无论 $P$ 取何值, 原方程总有两个相等的实数根"
+    },
+    {
+     "key": "B",
+     "text": "无论 $P$ 取何值, 原方程都没有实数根"
+    },
+    {
+     "key": "C",
+     "text": "无论 $P$ 取何值, 原方程总有两个不相等的实数根"
+    },
+    {
+     "key": "D",
+     "text": "无法判断"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原方程 $(x-3)(x-2)-p^{2}=0$ 可变形为 $x^{2}-5 x+6-p^{2}=0$.\n\n$\\Delta=(-5)^{2}-4 \\times\\left(6-p^{2}\\right)=1+4 p^{2}$,\n\n$\\because p^{2} \\geq 0$,\n\n$\\therefore 1+4 p^{2}>0$, 即 $\\triangle>0$,\n\n$\\therefore$ 方程 $(x-3)(x-2)-p^{2}=0$ 有两个不相等的实数根.\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5586",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "用代入法解方程组 $\\left\\{\\begin{array}{l}2 y-3 x=1 \\\\ x=y-1\\end{array}\\right.$ 下列变形中正确的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2 y-3 y+3=1$"
+    },
+    {
+     "key": "B",
+     "text": "$2 y-3 y-3=1$"
+    },
+    {
+     "key": "C",
+     "text": "$2 y-3 y+1=1$"
+    },
+    {
+     "key": "D",
+     "text": "$2 y-3 y-1=1$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原方程 $(x-3)(x-2)-p^{2}=0$ 可变形为 $x^{2}-5 x+6-p^{2}=0$.\n\n$\\Delta=(-5)^{2}-4 \\times\\left(6-p^{2}\\right)=1+4 p^{2}$,\n\n$\\because p^{2} \\geq 0$,\n\n$\\therefore 1+4 p^{2}>0$, 即 $\\triangle>0$,\n\n$\\therefore$ 方程 $(x-3)(x-2)-p^{2}=0$ 有两个不相等的实数根.\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5587",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某商品原价为 200 元, 连续两次降价 $x \\%$ 后, 售价为 148 元. 下面所列方程正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$200(1-x \\%)^{2}=148$"
+    },
+    {
+     "key": "B",
+     "text": "$200(1+x \\%)^{2}=148$"
+    },
+    {
+     "key": "C",
+     "text": "$200(1-2 x \\%)=148$"
+    },
+    {
+     "key": "D",
+     "text": "$200\\left(1-x^{2} \\%\\right)=148$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得, 列方程为:\n\n$200 \\times(1-x \\%)^{2}=148$.\n\n故选: A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5589",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "公元 9 世纪, 阿拉伯数学家花拉子米在其著作《代数学》中提到构造图形来寻找某个一元二次方程的解的方法: 先构造边长为 $x$ 正方形 $A B C D$, 再分别以 $B C, C D$ 为边作另一边长为 5 的长方形, 最后得到四边形 $A I F H$ 是面积为 64 的正方形, 如图所示, 花拉子米寻找的是下列哪个一元二次方程 ( )的解.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x^{2}+10 x=25$"
+    },
+    {
+     "key": "B",
+     "text": "$x^{2}+10 x=64$"
+    },
+    {
+     "key": "C",
+     "text": "$x^{2}+10 x=39$"
+    },
+    {
+     "key": "D",
+     "text": "$x^{2}+10 x=99$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": ":四边形 AIFH 是面积为 64 的正方形,\n\n$\\therefore(x+5)^{2}=64$,\n\n整理得: $x^{2}+10 x=39$,\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5590",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知关于 $x$ 的一元二次方程 $x^{2}+a x+b=0$ 有一个非零根 $-b$, 则 $a-b$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "-1"
+    },
+    {
+     "key": "C",
+     "text": "0"
+    },
+    {
+     "key": "D",
+     "text": "-2"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": ": 关于 $x$ 的一元二次方程 $x^{2}+a x+b=0$ 有一个非零根 $-b$,\n\n$\\therefore b^{2}-a b+b=0$,\n\n$\\because-b \\neq 0$,\n\n$\\therefore b \\neq 0$,\n\n方程两边同时除以 $b$, 得 $b-a+1=0$,\n\n$\\therefore a-b=1$.\n\n故选: $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5449",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列方程为一元二次方程的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x^{2}-3=x(x+4)$"
+    },
+    {
+     "key": "B",
+     "text": "$x^{2}-\\frac{1}{x}=3$"
+    },
+    {
+     "key": "C",
+     "text": "$x^{2}-10 x=-5$"
+    },
+    {
+     "key": "D",
+     "text": "$4 x+6 x y=33$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $A$ 、方程化简得: $4 x+3=0$, 是一元一次方程, 不符合题意;\n\nB、 $x^{2}-\\frac{1}{x}=3$ 为分式方程, 不符合题意;\n\nC、 $x^{2}-10 x=-5$ 是一元二次方程, 符合题意;\n\nD、 $4 x+6 x y=5$ 是二元二次方程, 不符合题意."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5460",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程 $x^{2}=-x$ 的解是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "-1"
+    },
+    {
+     "key": "C",
+     "text": "1 或 0"
+    },
+    {
+     "key": "D",
+     "text": "-1 或 0"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 方程 $x^{2}=-x$,\n\n移项, $x^{2}+x=0$,\n\n提公因式, $x(x+1)=0$,\n\n得, $x=0, x+1=0$,\n\n解得, $x_{1}=0, x_{2}=-1$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5466",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一元二次方程 $k x^{2}-2 x-2=0$ 有实数根, 则 $k$ 的取值范围是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$k \\geq-\\frac{1}{2}$ 且 $k \\neq 0$"
+    },
+    {
+     "key": "B",
+     "text": "$k \\geq-1$"
+    },
+    {
+     "key": "C",
+     "text": "$k \\leq-1$ 且 $k \\neq 0$"
+    },
+    {
+     "key": "D",
+     "text": "$k \\geq-1$ 或 $k \\neq 0$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $\\because$ 一元二次方程 $k x^{2}-2 x-2=0$ 有实数根,\n\n$\\therefore \\Delta=b^{2}-4 a c=(-2)^{2}-4 k \\times(-2)=4+8 k \\geq 0, \\quad k \\neq 0$,\n\n解得: $k \\geq-\\frac{1}{2}$ 且 $k \\neq 0$\n\n本题考查了根的判别式: 一元二次方程 $a x^{2}+b x+c=0 \\quad(a \\neq 0)$ 的根与 $\\Delta=b^{2}-4 a c$ 有如下关系: 当 $\\Delta>0$ 时,方程有两个不相等的实数根; 当 $\\Delta=0$ 时, 方程有两个相等的实数根; 当 $\\Delta<0$ 时, 方程无实数根."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5467",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于 $x$ 的方程 $x^{2}+5 x+m=0$ 的一个根为 -2 , 则另一个根是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "-6"
+    },
+    {
+     "key": "B",
+     "text": "-3"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设方程的另一个根为 $n$,\n\n则有 $-2+n=-5$,\n\n解得: $n=-3$.\n\n本题考查了根与系数的关系, 牢记两根之和等于 $\\frac{b}{a} 、$ 两根之积等于 $\\frac{c}{a}$ 是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5468",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "等腰三角形的三边均满足方程 $x^{2}-7 x+10=0$, 该等腰三角形的周长是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "12 或 9"
+    },
+    {
+     "key": "C",
+     "text": "12 或 6 或 15"
+    },
+    {
+     "key": "D",
+     "text": "12 或 9 或 6 或 15"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $: x^{2}-7 x+10=0$,\n\n$\\therefore(x-2)(x-5)=0$.\n\n$\\therefore x-2=0$ 或 $x-5=0$.\n\n解得 $x=2$ 或 $x=5$.\n\n当等腰三角形的腰长为 2 , 底长为 5 时, 由于 $2+2<5$, 构不成三角形;\n\n当等腰三角形的腰长为 2 , 底长为 2 时, 该等腰三角形的周长为 $2+2+2=6$;\n\n当等腰三角形的腰长为 5 , 底长为 2 时, 该等腰三角形的周长为: $5+5+2=12$;\n\n当等腰三角形的腰长为 5 , 底长为 5 时, 该等腰三角形的周长为: $5+5+5=15$.\n\n先求解一元二次方程, 再根据等腰三角形分类讨论."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5470",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $\\left(x^{2}+y^{2}+2\\right)\\left(x^{2}+y^{2}+4\\right)=15$, 则 $x^{2}+y^{2}$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "-7 或 1"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "-7"
+    },
+    {
+     "key": "D",
+     "text": "7 或 -1"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设 $t=x^{2}+y^{2}(t \\geq 0)$, 则原方程转化为 $(t+2)(t+4)=15$,整理, 得 $(t+7) \\quad(t-1)=0$.\n\n解得 $t=-7$ (舍去) 或 $t=1$.\n\n所以 $x^{2}+y^{2}$ 的值为 1 .\n\n本题主要考查了换元法解一元二次方程, 换元的实质是转化, 关键是构造元和设元, 理论依据是等量代换, 目的是变换研究对象, 将问题移至新对象的知识背景中去研究, 从而使非标准型问题标准化、复杂问题简单化，变得容易处理."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5472",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $x_{0}$ 是方程 $a x^{2}+2 x+c=0(a \\neq 0)$ 的一个根, 设 $M=1-a c, N=\\left(a x_{0}+1\\right)^{2}$, 则\n$M$ 与 $N$ 的大小关系为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$M>N$"
+    },
+    {
+     "key": "B",
+     "text": "$M=N$"
+    },
+    {
+     "key": "C",
+     "text": "$M$"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "把 $x_{0}$ 代入方程 $a x^{2}+2 x+c=0$ 得 $a x_{0}{ }^{2}+2 x_{0}=-c$, 作差法比较可得.\n\n解: $\\because x_{0}$ 是方程 $a x^{2}+2 x+c=0(a \\neq 0)$ 的一个根,\n\n$\\therefore a x_{0}^{2}+2 x_{0}+c=0$, 即 $a x_{0}^{2}+2 x_{0}=-c$,\n\n则 $N-M=\\left(a x_{0}+1\\right)^{2}-(1-a c)$\n\n$=a^{2} x_{0}^{2}+2 a x_{0}+1-1+a c$\n\n$=a\\left(a x_{0}^{2}+2 x_{0}\\right)+a c$\n\n$=-a c+a c=0, \\quad \\therefore M=N$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5307",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于 $m$ 的一元二次方程 $\\sqrt{7} n m^{2}-n^{2} m-2=0$ 的一个根为 2 , 则 $n^{2}+n^{-2}$ 的值是 ( ).",
+   "options": [
+    {
+     "key": "A",
+     "text": "25"
+    },
+    {
+     "key": "B",
+     "text": "26"
+    },
+    {
+     "key": "C",
+     "text": "27"
+    },
+    {
+     "key": "D",
+     "text": "1"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": ":关于 $m$ 的一元二次方程 $\\sqrt{7} n m^{2}-n^{2} m-2=0$ 的一个根为 2 ,\n\n$\\therefore 4 \\sqrt{7} n-2 n^{2}-2=0$,\n\n即 $n^{2}-2 \\sqrt{7} n+1=0$\n\n则 $n+\\frac{1}{n}=2 \\sqrt{7}$\n\n$$\n\\begin{aligned}\n& \\therefore\\left(n+\\frac{1}{n}\\right)^{2}=28 \\\\\n& \\therefore n^{2}+n^{-2}=28-2=26\n\\end{aligned}\n$$\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5308",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在 $R t \\triangle A B C$ 中, 直角边为 $a 、 b$, 斜边为 $c$.若把关于 $x$ 的方程 $a x^{2}+\\sqrt{2} c x+b=0$ 称为 “勾系一元二次方程” , 则这类 “勾系一元二次方程” 的根的情况是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "有两个不相等的实数根"
+    },
+    {
+     "key": "B",
+     "text": "有两个相等的实数根"
+    },
+    {
+     "key": "C",
+     "text": "没有实数根"
+    },
+    {
+     "key": "D",
+     "text": "一定有实数根"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": ":在 $R t \\triangle A B C$ 中, 直角边为 $a 、 b$, 斜边为 $c$,\n\n$\\therefore c^{2}=a^{2}+b^{2}$.\n\n在方程 $a x^{2}+\\sqrt{2} c x+b=0$ 中, $\\Delta=(\\sqrt{2} c)^{2}-4 a b=2\\left(a^{2}+b^{2}-2 a b\\right)=2(a-b)^{2}$.\n\n$\\because(a-b)^{2} \\geq 0$,\n\n$\\therefore 2(a-b)^{2} \\geq 0$, 即 $\\Delta \\geq 0$,\n\n$\\therefore$ :. 这类 “勾系一元二次方程”一定有实数根.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5318",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $t$ 是方程 $a x^{2}+2 x+c=0(a \\neq 0)$ 的一个根, 设 $P=1-a c, Q=(a t+1)^{2}$, 则 $P$ 与 $Q$ 的大小关系正确的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$P>Q$"
+    },
+    {
+     "key": "B",
+     "text": "$P=Q$"
+    },
+    {
+     "key": "C",
+     "text": "$P<Q$"
+    },
+    {
+     "key": "D",
+     "text": "不确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because t$ 是方程 $a x^{2}+2 x+c=0(a \\neq 0)$ 的一个根，\n\n$\\therefore a t^{2}+2 t+c=0$, 即 $a t^{2}+2 t=-c$,则 $Q-P=(a t+1)^{2}-(1-a c)=a^{2} t^{2}+2 a t+1-1+a c=a\\left(a t^{2}+2 t\\right)+a c=-a c+a c=0$,\n\n$\\therefore P=Q$,\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5323",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若关于 $x$ 的一元二次方程 $a x^{2}+b x+c=0(a c \\neq 0)$ 有一根为 $x=2019$, 则关于 $y$ 的一元二次方程 $c y^{2}+b y+a=0(a c \\neq 0)$ 必有一根为 $(\\quad)$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{2019}$"
+    },
+    {
+     "key": "B",
+     "text": "$-\\frac{1}{2019}$"
+    },
+    {
+     "key": "C",
+     "text": "2019"
+    },
+    {
+     "key": "D",
+     "text": "-2019"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 一元二次方程 $a x^{2}+b x+c=0$ 有一个实数根是 2019 ,\n\n$\\therefore 2019^{2} a+2019 b+c=0$,\n\n等式两边同时除以 $2019^{2}$, 得:\n\n$a+\\frac{1}{2019} b+\\frac{1}{2019^{2}} c=0$,\n\n$\\therefore \\frac{1}{2019}$ 是关于 $y$ 的一元二次方程 $c y^{2}+b y+a=0(a c \\neq 0)$ 的一个根,\n\n$\\therefore$ 这个一元二次方程必有一个实数根为 $\\frac{1}{2019}$.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5324",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程 $x^{2}-2 x-4=0$ 的一个较小的根为 $x_{1}$, 下面对 $x_{1}$ 的估算正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-3<x_{1}<-2$"
+    },
+    {
+     "key": "B",
+     "text": "$-2<x_{1}<-\\frac{3}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$-\\frac{3}{2}<x_{1}<-1$"
+    },
+    {
+     "key": "D",
+     "text": "$-1<x_{1}<0$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 一元二次方程 $a x^{2}+b x+c=0$ 有一个实数根是 2019 ,\n\n$\\therefore 2019^{2} a+2019 b+c=0$,\n\n等式两边同时除以 $2019^{2}$, 得:\n\n$a+\\frac{1}{2019} b+\\frac{1}{2019^{2}} c=0$,\n\n$\\therefore \\frac{1}{2019}$ 是关于 $y$ 的一元二次方程 $c y^{2}+b y+a=0(a c \\neq 0)$ 的一个根,\n\n$\\therefore$ 这个一元二次方程必有一个实数根为 $\\frac{1}{2019}$.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5325",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于任意实数 $k$, 关于 $x$ 的方程 $\\frac{1}{2} x^{2}-(k+5) x+k^{2}+2 k+25=0$ 的根的情况为",
+   "options": [
+    {
+     "key": "A",
+     "text": "有两个相等的实数根"
+    },
+    {
+     "key": "B",
+     "text": "没有实数根"
+    },
+    {
+     "key": "C",
+     "text": "有两个不相等的实数根"
+    },
+    {
+     "key": "D",
+     "text": "无法判定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\frac{1}{2} x^{2}-(k+5) x+k^{2}+2 k+25=0$,\n$\\Delta=[-(k+5)]^{2}-4 \\times \\frac{1}{2} \\times\\left(k^{2}+2 k+25\\right)=-k^{2}+6 k-25=-(k-3)^{2}-16$,\n\n所以不论 $k$ 为何值, $-(k-3)^{2} \\leq 0$,\n\n即 $\\Delta=-(k-3)^{2}-16<0$,\n\n所以方程没有实数根,\n\n故选: $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5326",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $m 、 n 、 3$ 分别是等腰三角形(非等边三角形)三边的长, 且 $m 、 n$ 是关于 $x$ 的一元二次方程 $x^{2}-$ $4 x+k+2=0$ 的两个根, 则 $k$ 的值等于",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "-2"
+    },
+    {
+     "key": "C",
+     "text": "1 或 2"
+    },
+    {
+     "key": "D",
+     "text": "1 或 -2"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because 三$ 三角形是等腰三角形,\n\n$\\therefore$ 有 1 ) $m=3$ 或 $n=3$, (2) $m=n$ 两种情况,\n\n(1) 当 $m=3$ 或 $n=3$ 时，\n\n$\\because m, n$ 是关于 $x$ 的一元二次方程 $x^{2}-4 x+k+2=0$ 的两根,\n\n$\\therefore x=3$\n\n把 $x=3$ 代入 $x^{2}-4 x+k+2=0$ 得, $3^{2}-4 \\times 3+k+2=0$,\n\n解得: $k=1$,\n\n当 $k=1$, 方程的两根是 3 和 1,\n\n$3,3,1$ 能组成三角形,\n\n故 $k=1$ 成立;\n\n(2) $\\because m, n$ 是关于 $x$ 的一元二次方程 $x^{2}-4 x+k+2=0$ 的两根,\n\n$\\therefore$ 当 $m=n$ 时, 方程 $x^{2}-4 x+k+2=0$ 有两个相等的实数根,\n\n$\\therefore \\Delta=(-4)^{2}-4(k+2)=0$,\n\n解得: $k=2$,\n\n当 $k=2$, 方程的两根都是 2 , 即三边长为 $2,2,3$.\n\n$2,2,3$ 能组成三角形,\n\n故 $k=2$ 成立.\n\n综上, 可知 $k=1$ 或 2.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5329",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $b^{2}-4 a c>0$, 下列方程 (1) $a x^{2}+b x+c=0$; (2) $x^{2}+b x+a c=0$; (3) $c x^{2}+b x+a=0$. 其中一定有两个不相等的实数根的方程有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "0 个"
+    },
+    {
+     "key": "B",
+     "text": "1 个"
+    },
+    {
+     "key": "C",
+     "text": "2 个"
+    },
+    {
+     "key": "D",
+     "text": "3 个"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当 $a=0$ 时, $b x+c=0$ 为一元一次方程, 没有两个实根, 不合题意;\n\n当 $c=0$ 时, $b x+a=0$ 为一元一次方程, 也没有两个实根, 不合题意;\n\n且 $a \\neq 0$ 时, $a x^{2}+b x+c=0$ 为一元二次方程, 当 $c \\neq 0$ 时, $c x^{2}+b x+a=0$ 为一元二次方程,\n\n此时, 由 $b^{2}-4 a c>0$, 得到两方程一定有两个不相等的实数根,\n\n而 $x^{2}+b x+a c=0$ 为一元二次方程,\n\n$\\because b^{2}-4 a c>0$\n\n$\\therefore$ 一定有两个相等的实数根,\n\n$\\therefore 1$ 个方程一定有 2 个不相等的实数根,\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5610",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于三个数 $a, b, c$, 用 $M\\{a, b, c\\}$ 表示这三个数的平均数, 用 $\\max \\{a, b, c\\}$ 表示这三个数中最大的数, 例如: $M\\{-1,2,3\\}=\\frac{-1+2+3}{3}=\\frac{4}{3} ; \\max \\{-1,2,3\\}=3, \\max \\{-1,2, a\\}=\\left\\{\\begin{array}{l}a(a \\geq 2) \\\\ 2(a<2)\\end{array}\\right.$若 $M\\left\\{4, x^{2}, x+2\\right\\}=\\max \\left\\{4, x^{2}, x+2\\right\\}$; 则 $x$ 的值为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 或 $-\\frac{3}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "2 或 -3"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "-3"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "观察选项, 发现 3 个有 2 , 故先令 $x=2$,\n\n则 $M\\left\\{4, x^{2}, x+2\\right\\}=\\frac{4+4+4}{3}=4, \\max \\left\\{4, x^{2}, x+2\\right\\}=\\max \\{4,4,4\\}=4$\n\n故 $x=2$ 符合题意, 排除 $D$;\n\n令 $x=-\\frac{3}{2}$, 则 $M\\left\\{4, x^{2}, x+2\\right\\}=\\frac{4+\\frac{9}{4}+\\left(-\\frac{3}{2}+2\\right)}{3}=\\frac{9}{4}<4$\n\n故 $x=-\\frac{3}{2}$ 不符合题意, 排除 $A$;\n令 $x=-3$, 则 $M\\left\\{4, x^{2}, x+2\\right\\}=\\frac{4+9-3+2}{3}=4, \\max \\left\\{4, x^{2}, x+2\\right\\}=\\max \\{4,9,-1\\}=9$\n\n$4<9$, 故 $x=-3$ 不符合题意，排除 $B ;$\n\n综上, 故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5663",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "1888 年, 海因里希$\\cdot$鲁道夫$\\cdot$赫兹证实了电磁波的存在, 这成了后来大部分无线科技的基础. 电磁波波长 $\\lambda$ (单位: 米)、频率 $f$ (单位: 赫兹)满足函数关系 $\\lambda f=3 \\times 10^{8}$, 下列说法正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "电磁波波长是频率的正比例函数"
+    },
+    {
+     "key": "B",
+     "text": "电磁波波长 20000 米时, 对应的频率 1500 赫兹"
+    },
+    {
+     "key": "C",
+     "text": "电磁波波长小于 30000 米时, 频率小于 10000 赫兹"
+    },
+    {
+     "key": "D",
+     "text": "电磁波波长大于 50000 米时, 频率小于 6000 赫兹"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because \\lambda f=3 \\times 10^{8}$,\n\n$\\therefore \\lambda=\\frac{3 \\times 10^{8^{2}}}{f}$,\n\n$\\therefore$ 波长是频率的反比例函数, 故 $A$ 选项错误;\n\n当 $\\lambda=20000$ 米时, $f=\\frac{3 \\times 10^{8}}{20000}=15000$,\n\n故 $B$ 选项错误;\n\n: 波长小于 30000 米, 频率应该大于 10000 赫兹, 故 $C$ 选项错误;\n\n电磁波波长大于 50000 米时, 频率小于 6000 赫兹正确, 故 $D$ 选项正确,\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5674",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列函数中, $y$ 是 $x$ 的反比例函数的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=-\\frac{x}{5}$"
+    },
+    {
+     "key": "B",
+     "text": "$y=-\\frac{5}{3 x}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=\\frac{1}{x+1}$"
+    },
+    {
+     "key": "D",
+     "text": "$y=\\frac{1}{\\pi} x$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$A$ 、是正比例函数, 故选项错误;\n\n$B 、$ 是反比例函数，故选项正确;\n\nC、 $y$ 是 $x+1$ 的反比例函数, 故选项错误;\n\n$D 、$ 是正比例函数, 故选项错误.\n\n故选: $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5679",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果 $y$ 是 $b$ 的反比例函数, $b$ 是 $x$ 的反比例函数, 那么 $y$ 是 $x$ 的 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "正比例函数"
+    },
+    {
+     "key": "B",
+     "text": "反比例函数"
+    },
+    {
+     "key": "C",
+     "text": "一次函数"
+    },
+    {
+     "key": "D",
+     "text": "正比例函数或反比例函数"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据反比例关系: 设 $y=\\frac{k_{1}}{b}, b=\\frac{k_{2}}{x}$,\n\n则 $y=\\frac{k_{1}}{k_{2}} x$.\n\n故选: $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4911",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $(a-1) x>a-1$ 的解集是 $x<1$, 则 $a$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a>1$"
+    },
+    {
+     "key": "B",
+     "text": "$a>2$"
+    },
+    {
+     "key": "C",
+     "text": "$a<1$"
+    },
+    {
+     "key": "D",
+     "text": "$a<2$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4915",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若不等式组 $\\left\\{\\begin{array}{l}x>1 \\\\ x<a\\end{array}\\right.$ 无解, 则 $a$ 的取值范围是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a>1$"
+    },
+    {
+     "key": "B",
+     "text": "$a \\geqslant 1$"
+    },
+    {
+     "key": "C",
+     "text": "$a<1$"
+    },
+    {
+     "key": "D",
+     "text": "$a \\leq 1$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4961",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "为有效开展 “阳光体育” 活动, 某校计划购买篮球和足球共 50 个, 购买资金不超过 3000 元.\n若每个篮球 80 元，每个足球 50 元，则篮球最多可购买（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "16 个"
+    },
+    {
+     "key": "B",
+     "text": "17 个"
+    },
+    {
+     "key": "C",
+     "text": "33 个"
+    },
+    {
+     "key": "D",
+     "text": "34 个"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:4962",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于 $x$ 的不等式组 $\\left\\{\\begin{array}{l}x \\leq-1 \\\\ x>m\\end{array}\\right.$ 的整数解只有 2 个, 则 $m$ 的取值范围为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$m>-3$"
+    },
+    {
+     "key": "B",
+     "text": "$m<-2$"
+    },
+    {
+     "key": "C",
+     "text": "$-3 \\leq m<-2$"
+    },
+    {
+     "key": "D",
+     "text": "$-3<m \\leq-2$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "null"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5378",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列等式，表示 $y$ 是 $x$ 的反比例函数的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=\\frac{3}{x^{2}}$"
+    },
+    {
+     "key": "B",
+     "text": "$y=\\frac{x}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$y=\\frac{1}{x}+2$"
+    },
+    {
+     "key": "D",
+     "text": "$y=-\\frac{1}{x}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据反比例函数的定义, $y=-\\frac{1}{x}$ 是反比例函数.\n\n故选 $D$.\n\n根据反比例函数定义, 形如 $y=\\frac{k}{x}(k \\neq 0)$, 直接选取答案.\n\n本题主要考查反比例函数的定义, 熟记定义是解本题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5395",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若函数 $y=\\left(m^{2}-3 m+2\\right) x^{|m|-3}$ 是反比例函数，则 $m$ 的值是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "-2"
+    },
+    {
+     "key": "C",
+     "text": "2 或 -2"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得, $|m|-3=-1$, 解得 $m= \\pm 2$,\n\n当 $m=2$ 时, $m^{2}-3 m+2=2^{2}-3 \\times 2+2=0$, 不合题意, 舍去,\n\n当 $m=-2$ 时, $m^{2}-3 m+2=(-2)^{2}-3 \\times(-2)+2=4+6+2=12$,\n\n$\\therefore m$ 的值是 -2 .\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:5401",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列说法正确的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "两条对角线互相垂直且相等的四边形是正方形"
+    },
+    {
+     "key": "B",
+     "text": "任意两个等腰三角形相似"
+    },
+    {
+     "key": "C",
+     "text": "一元二次方程 $x^{2}-a x-2=0$, 无论 $a$ 取何值, 一定有两个不相等的实数根"
+    },
+    {
+     "key": "D",
+     "text": "关于反比例函数 $y=\\frac{4}{x}, y$ 的值随 $x$ 值的增大而减小"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$A$ 、两条对角线互相垂直且相等的平行四边形是正方形，故错误;\n\n$B 、$ 等腰三角形的对应角不一定相等，故错误;\n\nC、方程 $x^{2}-a x-2=0$ 中 $\\triangle=a^{2}+8>0$, 一定有两个不相等的实数根, 故正确;\n\n$D 、$ 关于反比例函数 $y=\\frac{4}{x}$, 在每一象限内 $y$ 的值随 $x$ 值的增大而减小, 故错误,\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数",
+    "knowledge_points": [
+     "代数"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

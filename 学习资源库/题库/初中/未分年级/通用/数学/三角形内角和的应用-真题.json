@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:729ed27ed13b4ef4ab797c131fb48e99",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在$$\\triangle ABC$$中，$$\\angle A=\\theta -\\alpha $$，$$\\angle B=\\theta $$，$$\\angle C=\\theta +\\alpha $$，（$$0{}^{}\\circ \\textless{}\\alpha \\textless{}\\theta \\textless{}90{}^{}\\circ $$） ．若$$\\angle BAC$$与$$\\angle BCA$$的平分线相交于$$P$$点，则$$\\angle APC$$等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$90{}^{}\\circ $$"
+    },
+    {
+     "key": "B",
+     "text": "$$105{}^{}\\circ $$"
+    },
+    {
+     "key": "C",
+     "text": "$$120{}^{}\\circ $$"
+    },
+    {
+     "key": "D",
+     "text": "$$150{}^{}\\circ $$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$\\angle A+\\angle B+\\angle C=180{}^{}\\circ $$，即$$\\left( \\theta -\\alpha \\right)+\\theta +\\left( \\theta +\\alpha \\right)=3\\theta =180{}^{}\\circ $$，  所以$$\\theta =\\angle ABC=60{}^{}\\circ $$，  因此$$\\frac{1}{2}\\left( \\angle BAC+\\angle BCA \\right)=\\frac{1}{2}\\left( 180{}^{}\\circ -60{}^{}\\circ \\right)=60{}^{}\\circ $$，  所以$$\\angle APC=180{}^{}\\circ -\\frac{1}{2}\\left( \\angle BAC+\\angle BCA \\right)=180{}^{}\\circ -60{}^{}\\circ =120{}^{}\\circ $$．  故应选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "三角形内角和的应用",
+    "knowledge_points": [
+     "三角形内角和的应用"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

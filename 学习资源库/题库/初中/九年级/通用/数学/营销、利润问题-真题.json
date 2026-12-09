@@ -1,0 +1,540 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:15b6a96218ac46bf8a0c881c85db744c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某建材销售公司在2019年第一季度销售 $A,B$ 两种品牌的建材共 $126$ 件， $A$ 种品牌的建材售价为每件 $6000$ 元， $B$ 种品牌的建材售价为每件 $9000$ 元（1）若该销售公司在第一季度售完两种建材后总销售额不低于 $96.​​​​​​​‌6$ 万元，求至多销售 $A$ 种品牌的建材多少件？（2）该销售公司决定在2019年第二季度调整价格，将 $A$ 种品牌的建材在上一个季度的基础上下调 $a\\%,{\\rm{\\;}}B$ 种品牌的建材在上一个季度的基础上上涨 $a\\%$ ；同时，与 $\\left ({1}\\right )$ 问中最低销售额的销售量相比， $A$ 种品牌的建材的销售量增加了 $\\frac {1}{2}a\\%$ ， $B$ 种品牌的建材的销售量减少了 $\\frac {2}{5}a\\%$ 结果2019年第二季度的销售额比 $\\left ({1}\\right )$ 问中最低销售额增加 $\\frac {2}{23}a\\%$ ，求 $a$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）至多销售A品牌的建材56件；（2）a的值为30．",
+    "values": [
+     "（1）至多销售A品牌的建材56件；（2）a的值为30．"
+    ],
+    "expected": "（1）至多销售A品牌的建材56件；（2）a的值为30．",
+    "reference": "（1）至多销售A品牌的建材56件；（2）a的值为30．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设销售A品牌的建材x件，则销售B品牌的建材（126−x）件，"
+    },
+    {
+     "step": 2,
+     "text": "依题意，得：6000x＋9000（126−x）⩾966000，"
+    },
+    {
+     "step": 3,
+     "text": "解得：x⩽56，"
+    },
+    {
+     "step": 4,
+     "text": "答：至多销售A品牌的建材56件；"
+    },
+    {
+     "step": 5,
+     "text": "（2）在（1）中销售额最低时，销售B品牌的建材70件，"
+    },
+    {
+     "step": 6,
+     "text": "依题意，得：6000（1−a%）×56（1＋ $\\frac {1}{2}a\\%$ ）＋9000（1＋a%）×70（1− $\\frac {2}{5}a\\%$ ）＝966000×（1＋ $\\frac {2}{23}a\\%$ ），"
+    },
+    {
+     "step": 7,
+     "text": "令a%＝y，整理得：10y^{2}－3y＝0，"
+    },
+    {
+     "step": 8,
+     "text": "解得：y_{1}＝0，y_{2}＝ $\\frac {3}{10}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴a_{1}＝0（舍去），a_{2}＝30，"
+    },
+    {
+     "step": 10,
+     "text": "答：a的值为30．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "营销、利润问题",
+    "knowledge_points": [
+     "营销、利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:baede0fec06a45089cab0a2678d5d6ff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某水果商店销售一种进价为40元/千克的优质水果，若售价为50元/千克，则一个月可售出500千克；​​​​​​​‌若售价在50元/千克的基础上每涨价1元，则月销售量就减少10千克．（1）当售价为55元/千克时，每月销售水果多少千克？（2）当月利润为8750元时，每千克水果售价为多少元?（3）当每千克水果售价为多少元时，获得的月利润最大？",
+   "options": [],
+   "answer": {
+    "value": "（1）450千克；（2）当月销售利润为元 $8750$ 时，每千克水果售价为 $65$ 元或 $75$ 元；（3）当该优质水果每千克售价为 $70$ 元时，获得的月利润最大",
+    "values": [
+     "（1）450千克；（2）当月销售利润为元 $8750$ 时，每千克水果售价为 $65$ 元或 $75$ 元；（3）当该优质水果每千克售价为 $70$ 元时，获得的月利润最大"
+    ],
+    "expected": "（1）450千克；（2）当月销售利润为元 $8750$ 时，每千克水果售价为 $65$ 元或 $75$ 元；（3）当该优质水果每千克售价为 $70$ 元时，获得的月利润最大",
+    "reference": "（1）450千克；（2）当月销售利润为元 $8750$ 时，每千克水果售价为 $65$ 元或 $75$ 元；（3）当该优质水果每千克售价为 $70$ 元时，获得的月利润最大"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\left ({1}\\right )$ 当售价为 $55$ 元/千克时，每月销售量为 $500-10\\times \\left ({55-50}\\right )=500-50=450$ 千克."
+    },
+    {
+     "step": 2,
+     "text": "$\\left ({2}\\right )$ 设每千克水果售价为 $x$ 元，由题意，得"
+    },
+    {
+     "step": 3,
+     "text": "$\\left ({x-40}\\right )\\left [500-10\\left ({x-50}\\right )\\right ]=8750,$"
+    },
+    {
+     "step": 4,
+     "text": "即 $-10x{^{2}}+1400x-40000=8750,$"
+    },
+    {
+     "step": 5,
+     "text": "整理，得 $x{^{2}}-140x=-4875,$"
+    },
+    {
+     "step": 6,
+     "text": "配方，得 ${\\left({x-70}\\right)^{2}}=4900-4875,$"
+    },
+    {
+     "step": 7,
+     "text": "解得 $x{{}_{1}}=65,x{{}_{2}}=75.$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $ 当月销售利润为元 $8750$ 时，每千克水果售价为 $65$ 元或 $75$ 元"
+    },
+    {
+     "step": 9,
+     "text": "$\\left ({3}\\right )$ 设月销售利润为 $y$ 元，每千克水果售价为 $x$ 元，"
+    },
+    {
+     "step": 10,
+     "text": "由题意，得 $y=\\left ({x-40}\\right )\\left [500-10\\left ({x-50}\\right )\\right ],$"
+    },
+    {
+     "step": 11,
+     "text": "即 $y=-10x{^{2}}+1400x-40000(40\\leqslant x\\leqslant 100),$"
+    },
+    {
+     "step": 12,
+     "text": "配方，得 $y=-10{\\left({x-70}\\right)^{2}}+9000,$"
+    },
+    {
+     "step": 13,
+     "text": "$\\because -10<0$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore $ 当 $x=70$ 时， $y$ 有最大值"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 当该优质水果每千克售价为 $70$ 元时，获得的月利润最大．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "营销、利润问题",
+    "knowledge_points": [
+     "营销、利润问题",
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:615d5ed7454d4127a3f8d0075ef8c533",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某商店经销一种双肩包，已知这种双肩包的成本价为每个30元．市场调查发现，这种双肩包每天的销售量y（单位：个）与销售单价x（单位：元）有如下关系： $y=-x+60\\left ({30\\leqslant x\\leqslant 60}\\right )$ ．设这种双肩包每天的销售利润为w元．(1)求w与x之间的函数解析式；​​​​​​​‌(2)如果物价部门规定这种双肩包的销售单价不高于48元，该商店销售这种双肩包每天要获得200元的销售利润，销售单价应定为多少元？",
+   "options": [],
+   "answer": {
+    "value": "(1) $w=-x{^{2}}+90x-1800$  $\\left ({30\\leqslant x\\leqslant 60}\\right )$(2)40元",
+    "values": [
+     "(1) $w=-x{^{2}}+90x-1800$  $\\left ({30\\leqslant x\\leqslant 60}\\right )$(2)40元"
+    ],
+    "expected": "(1) $w=-x{^{2}}+90x-1800$  $\\left ({30\\leqslant x\\leqslant 60}\\right )$(2)40元",
+    "reference": "(1) $w=-x{^{2}}+90x-1800$  $\\left ({30\\leqslant x\\leqslant 60}\\right )$(2)40元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $w=(x-30)\\centerdot y=(-x+60)(x-30)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$=-x{^{2}}+90x-1800$"
+    },
+    {
+     "step": 3,
+     "text": "$w$ 与 $x$ 之间的函数解析式 $w=-x{^{2}}+90x-1800$ （ $30\\leqslant x\\leqslant 60$ ）；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：当 $w=200$ 时， $-x{^{2}}+90x-1800=200$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得 $x{{}_{1}}=40$ ， $x{{}_{2}}=50$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because 50>48$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $x{{}_{2}}=50$ 不符合题意，舍去，"
+    },
+    {
+     "step": 8,
+     "text": "即该地摊销售这种双肩包每天要获得200元的销售利润，销售单价应定为40元．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "营销、利润问题",
+    "knowledge_points": [
+     "营销、利润问题",
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7be5fdf315fc4287adcc2cb3b761937a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某大型超市一天销售甲种饮料30箱，乙种饮料50箱，其中甲种饮料每箱利润比乙种饮料每箱利润高4元，两种饮料的总利润为1080元．(1)求甲、乙两种饮料每箱利润各是多少元？(2)年底该超市为了尽快清空库存，进行了促销活动．若该超市平均每天可售出乙种饮料50箱，为了扩大销售量，超市准备降价．据测算，每箱每降价1元，平均每天可多售出10箱．要使每天销售该饮料获利700元，则每箱应降价多少元？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)甲，乙两种饮料每箱利润各是16元，12元(2)每箱应降5元",
+    "values": [
+     "(1)甲，乙两种饮料每箱利润各是16元，12元(2)每箱应降5元"
+    ],
+    "expected": "(1)甲，乙两种饮料每箱利润各是16元，12元(2)每箱应降5元",
+    "reference": "(1)甲，乙两种饮料每箱利润各是16元，12元(2)每箱应降5元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设乙两种饮料每箱利润为 $x$ 元，则"
+    },
+    {
+     "step": 2,
+     "text": "$30\\left ({x+4}\\right )+50x=1080$"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x=12$"
+    },
+    {
+     "step": 4,
+     "text": "甲： $x+4=12+4=16$"
+    },
+    {
+     "step": 5,
+     "text": "答：甲，乙两种饮料每箱利润各是16元，12元．"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：设每箱应降 $y$ 元，则"
+    },
+    {
+     "step": 7,
+     "text": "$\\left ({12-y}\\right )\\left ({50+10y}\\right )=700$"
+    },
+    {
+     "step": 8,
+     "text": "解得 $y{{}_{1}}=2$ ， $y{{}_{2}}=5$ ．"
+    },
+    {
+     "step": 9,
+     "text": "超市为了尽快清空库存，扩大销售量，所以 $y=5$ ．"
+    },
+    {
+     "step": 10,
+     "text": "答：每箱应降5元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "营销、利润问题",
+    "knowledge_points": [
+     "营销、利润问题",
+     "销售盈亏问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1b2e59b9d1b240b380b5059b1e450df7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阿里巴巴电商对贫困地区一种特色农产品进行网上销售，按原价每件300元出售，一个月可卖出100件，通过市场调查发现，售价每件降低10元，月销售件数增加20件（1）已知该农产品的成本是每件200元，在保持月利润不变的情况下，尽快销售完毕，则售价应定为多少元？（2）小红返校在附近线下超市也有该农产品销售，并且标价为每件300元，买五送一，在（1）的条件下，小红想要用最优惠的价格购买38件该农产品，应该选择在线上购买还是线下超市购买？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）250元；（2）在线上购买更优惠",
+    "values": [
+     "（1）250元；（2）在线上购买更优惠"
+    ],
+    "expected": "（1）250元；（2）在线上购买更优惠",
+    "reference": "（1）250元；（2）在线上购买更优惠"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设售价为每件x元，月利润为w，根据题意得："
+    },
+    {
+     "step": 2,
+     "text": "$w=\\left ({x-200}\\right )\\left ({\\frac {300-x}{10}\\times 20+100}\\right )=-2x{^{2}}+1100x-140000$ ，"
+    },
+    {
+     "step": 3,
+     "text": "当售价为每件300元时，"
+    },
+    {
+     "step": 4,
+     "text": "月利润为： $w=(300-200)\\times 100=10000$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $-2x{^{2}}+1100x-140000=10000$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $x{{}_{1}}=250$ ， $x{{}_{2}}=300$ （舍去）；"
+    },
+    {
+     "step": 7,
+     "text": "答：该售价应定为250元；"
+    },
+    {
+     "step": 8,
+     "text": "（2）在（1）的条件下，售价为每件250元，"
+    },
+    {
+     "step": 9,
+     "text": "∴线上购买需要花费： $250\\times 38{\\rm{=}}9500$ 元；"
+    },
+    {
+     "step": 10,
+     "text": "在买五送一活动中，有"
+    },
+    {
+     "step": 11,
+     "text": "$38\\div 6=6\\cdots 2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴超市购买只需支付的数量为： $5\\times 6+2=32$ （件），"
+    },
+    {
+     "step": 13,
+     "text": "∴ $300\\times 32=9600$ 元；"
+    },
+    {
+     "step": 14,
+     "text": "∵ $9500<9600$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴应该选择在线上购买更优惠．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "营销、利润问题",
+    "knowledge_points": [
+     "营销、利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:27065c56fab34708b449aaa1c1d10f41",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某商品的进价为每件40元，售价为每件60元时，每个月可卖出100件；​​​​​​​‌如果每件商品的售价每上涨1元，则每个月少卖2件．设每件商品的售价为x元（x为正整数），每个月的销售利润为y元．（1）当每件商品的售价是多少元时，每个月的利润刚好是2250元？（2）当每件商品的售价定为多少元时，每个月可获得最大利润？最大的月利润是多少元？",
+   "options": [],
+   "answer": {
+    "value": "（1）65或85；（2）当售价定为75时，每个月可获得最大利润，最大的月利润是2450元．",
+    "values": [
+     "（1）65或85；（2）当售价定为75时，每个月可获得最大利润，最大的月利润是2450元．"
+    ],
+    "expected": "（1）65或85；（2）当售价定为75时，每个月可获得最大利润，最大的月利润是2450元．",
+    "reference": "（1）65或85；（2）当售价定为75时，每个月可获得最大利润，最大的月利润是2450元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：（1）如果每件商品的售价每上涨1元，则每个月少卖2件，可得销售量为100﹣2（x﹣60），销售量乘以利润即可得到等式[100﹣2（x﹣60）]（x﹣40）=2250，解答即可；"
+    },
+    {
+     "step": 2,
+     "text": "（2）将（1）中的2250换成y即可解答．"
+    },
+    {
+     "step": 3,
+     "text": "试题解析：解：（1）[100﹣2（x﹣60）]（x﹣40）=2250，解得：x_{1}=65，x_{2}=85．"
+    },
+    {
+     "step": 4,
+     "text": "（2）由题意：y=[100﹣2（x﹣60）]（x﹣40）=﹣2x^{2}+300x﹣8800；"
+    },
+    {
+     "step": 5,
+     "text": "y=﹣2（x﹣75）^{2}+2450，当x=75时，y有最大值为2450元．"
+    },
+    {
+     "step": 6,
+     "text": "答：当售价定为75时，每个月可获得最大利润，最大的月利润是2450元．"
+    },
+    {
+     "step": 7,
+     "text": "点睛：本题考查了一元二次方程的应用和二次函数的应用，最大销售利润的问题常利函数的增减性来解答，我们首先要吃透题意，确定变量，建立函数模型，然后结合实际选择最优方案．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "营销、利润问题",
+    "knowledge_points": [
+     "营销、利润问题",
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b729abb663e24517ae0065806beef68b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一个农业合作社收获了某种农产品 ${{8}}{{0}}{\\rm{t}}{\\rm ，}$ 目前可以以1200元/t的价格卖出．如果储藏起来，每星期会损失 ${{2}}{\\rm{t}}{\\rm ，}$ 且每星期需支付各种费用1600元，但同时每星期每吨的价格将上涨200元．储藏多少个星期出售这批农产品可获利176000元？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "10周或20周",
+    "values": [
+     "10周或20周"
+    ],
+    "expected": "10周或20周",
+    "reference": "10周或20周"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "提示：设储藏 ${\\rm \\mathit{x}}$ 个星期出售这批衣产品可获利122000元，根据题意，得"
+    },
+    {
+     "step": 2,
+     "text": "$\\left ({80-2x}\\right )\\left ({1200+200x}\\right )-1600x=176000$ ．"
+    },
+    {
+     "step": 3,
+     "text": "整理，得 $x{^{2}}-30x+200=0{\\rm ，}$"
+    },
+    {
+     "step": 4,
+     "text": "解得 $x{{}_{1}}=10，x{{}_{2}}=20$ ．"
+    },
+    {
+     "step": 5,
+     "text": "答：储藏10周或20周出售这批农产品可获利176000元．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "营销、利润问题",
+    "knowledge_points": [
+     "营销、利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:dedec3331c4b49029aae50b6c3a85fb6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a$$，$$b$$均为正整数，且$$m=ab(a+b)$$，则（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$m$$一定是奇数"
+    },
+    {
+     "key": "B",
+     "text": "$$m$$一定是偶数"
+    },
+    {
+     "key": "C",
+     "text": "只有$$a$$,$$b$$当均为偶数时，$$m$$是偶数"
+    },
+    {
+     "key": "D",
+     "text": "只有$$a$$,$$b$$当一个为偶数、另一个为奇数时，$$m$$是偶数 ~"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$m=ab(a+b)$$ 若$$a$$，$$b$$中有一个为偶数，$$m$$必为偶数． 若$$a$$，$$b$$均为奇数，$$a+b$$为偶数，$$m$$必为偶数．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "奇数与偶数",
+    "knowledge_points": [
+     "奇数与偶数"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

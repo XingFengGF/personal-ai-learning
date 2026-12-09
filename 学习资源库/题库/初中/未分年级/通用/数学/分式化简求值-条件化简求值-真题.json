@@ -1,0 +1,208 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:a0c3451673124664ba01ad46618003f6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$4x-3y-6z=0$$，$$x+2y-7z=0(xyz\\ne 0)$$，则代数式$$\\frac{5{{x}^{2}}+2{{y}^{2}}-{{z}^{2}}}{2{{x}^{2}}-3{{y}^{2}}-10{{z}^{2}}}$$的值是~\\uline{~~~~~~~~~~}~．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-\\frac{1}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-\\frac{19}{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-15$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-13$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "视$$z$$为常数，将两个方程转化为关于$$x$$，$$y$$的二元一次方程组$$\\begin{cases}4x-3y=6z    x+2y=7z \\end{cases}$$②$$\\times 4-$$①得的$$11y=22z$$，  $$y=2z$$，把$$y=2z$$代入①得$$4x-6z=6z$$，解得$$x=3z$$，  所以原式$$=\\frac{5{{x}^{2}}+2{{y}^{2}}-{{z}^{2}}}{2{{x}^{2}}-3{{y}^{2}}-10{{z}^{2}}}=\\frac{5{{(3z)}^{2}}+2{{(2z)}^{2}}-{{z}^{2}}}{2{{(3z)}^{2}}-3{{(2z)}^{2}}-10{{z}^{2}}}=-\\frac{52}{4}=-13$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式化简求值-条件化简求值",
+    "knowledge_points": [
+     "分式化简求值-条件化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:6c3e0b09b35d43fbbf507435d9cee0ab",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a\\textless{}b\\textless{}0$$，$${{a}^{2}}+{{b}^{2}}=4ab$$，则$$\\frac{a+b}{a-b}$$的值为 ．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\sqrt{3}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\sqrt{6}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$3$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$a+b=-\\sqrt{6ab}$$，$$a-b=-\\sqrt{2ab}$$．  ∵$${{a}^{2}}+{{b}^{2}}=4ab$$，  ∴$${{a}^{2}}+{{b}^{2}}+2ab={{\\left( a+b \\right)}^{2}}=6ab$$①  ∴$${{a}^{2}}+{{b}^{2}}-2ab={{\\left( a-b \\right)}^{2}}=2ab$$②  $$\\frac{①}{②}$$，得~~$$\\frac{{{\\left( a+b \\right)}^{2}}}{{{\\left( a-b \\right)}^{2}}}=\\frac{6ab}{2ab}$$  ∵$$a\\textless{}b\\textless{}0$$，  ∴$$ab\\textgreater0$$，$$a+b\\textless{}0$$，$$a-b\\textless{}0$$，  ∴$$\\frac{{{\\left( a+b \\right)}^{2}}}{{{\\left( a-b \\right)}^{2}}}={{\\left( \\frac{a+b}{a-b} \\right)}^{2}}=3$$，  ∴$$\\frac{a+b}{a-b}=\\sqrt{3}$$．  所以选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式化简求值-条件化简求值",
+    "knowledge_points": [
+     "分式化简求值-条件化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:4c64b07e8c934609a6ec061eb34ca8cb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果$$a$$，$$b$$是质数，且$${{a}^{2}}-13a+m=0$$，$${{b}^{2}}-13b+m=0$$那么$$\\frac{b}{a}+\\frac{a}{b}$$的值为（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{123}{22}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{125}{22}$$或$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{125}{22}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{123}{22}$$或$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "有两种情况：  ①若$$a=b$$，则$$\\frac{b}{a}+\\frac{a}{b}=2$$；  ②若$$a\\ne b$$，根据题意，$$a$$、$$b$$是方程$${{x}^{2}}-13x+m=0$$的根，  则$$a+b=13$$，因为$$a$$，$$b$$是质数且和为奇数，所以两数分别为$$2$$和$$11$$．此时$$\\frac{b}{a}+\\frac{a}{b}=\\frac{2}{11}+\\frac{11}{2}=\\frac{125}{22}$$．  方法二：两式相减，消$$m$$，$${{a}^{2}}-{{b}^{2}}-13a+13b=0$$，$$\\left( a-b \\right)\\left( a+b-13 \\right)=0$$，所以有$$a=b$$或$$a+b=13$$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式化简求值-条件化简求值",
+    "knowledge_points": [
+     "分式化简求值-条件化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:aa24b36269f44abc847573cf60190c0c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设等式$$\\sqrt{a\\left( x-a \\right)}+\\sqrt{a\\left( y-a \\right)}=\\sqrt{x-a}-\\sqrt{a-y}$$在实数范围内成立，其中$$a$$，$$x$$，$$y$$是两两不同的实数，则$$\\frac{3{{x}^{2}}+xy-{{y}^{2}}}{{{x}^{2}}-xy+{{y}^{2}}}$$的值是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3$$"
+    },
+    {
+     "key": "B",
+     "text": "~$$\\frac{1}{3}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{5}{3}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "据算术根性质，由右端知$$y\\leqslant a\\leqslant x$$，  又由左端知$$a\\geqslant 0$$且$$a\\leqslant 0$$，故$$a=0$$．  由此得$$x=-y$$，代入所求式算值为$$\\frac{1}{3}$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式化简求值-条件化简求值",
+    "knowledge_points": [
+     "分式化简求值-条件化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

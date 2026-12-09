@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:a541399264974e6db749b09d01c37245",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知关于$$x$$的不等式组$$\\left { \\begin{matrix}x-3m\\textless{}0    n-2x\\textless{}0   \\end{matrix} \\right.$$的解集是$$-1\\textless{}x\\textless{}3$$，则$${{(m+n)}^{2016}}=$$（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解不等式组$$\\left { \\begin{matrix}x-3m\\textless{}0    n-2x\\textless{}0   \\end{matrix} \\right.$$，得$$\\frac{n}{2}\\textless{}x\\textless{}3m$$，  由题意，得$$3m=3$$，$$\\frac{n}{2}=-1$$，  解得$$m=1$$，$$n=-2$$，  ∴$${{(m+n)}^{2016}}={{(-1)}^{2016}}=1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "由不等式（组）的解集求参数的范围",
+    "knowledge_points": [
+     "由不等式（组）的解集求参数的范围"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2fd7002459364dbc9711ff5194ec383d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a$$是正整数，方程组$$\\begin{cases}ax+4y=8    3x+2y=6 \\end{cases}$$的解满足$$x\\textgreater0$$，$$y\\textless{}0$$，则$$a$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$5$$"
+    },
+    {
+     "key": "C",
+     "text": "$$6$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$，$$5$$，$$6$$以外的其他正整数"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\begin{cases}ax+4y=8 ①   3x+2y=6 ②\\end{cases}\\begin{matrix}     \\end{matrix}$$，  ①$$-$$②$$\\times 2$$：$$ax-bx=8-12$$  ∴$$(a-b)x=-4$$  ∵$$x\\textgreater0$$，  ∴$$a-b\\textless{}0$$，$$a\\textless{}b$$．  ①$$\\times 3-$$②$$\\times a$$：$$12y-2ay=24-6a$$，  ∴$$(6-a)y=12-3a$$．  ∵$$y\\textless{}0$$且$$a\\textless{}6$$，  ∴$$12-3a\\textless{}0$$，  ∴$$a\\textgreater4$$，  ∴$$4\\textless{}a\\textless{}6$$，  又∵$$a$$为正整数，  ∴$$a=5$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "由不等式（组）的解集求参数的范围",
+    "knowledge_points": [
+     "由不等式（组）的解集求参数的范围"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

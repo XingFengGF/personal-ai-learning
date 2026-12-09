@@ -1,0 +1,790 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7ad48a654c8543689bf0292bddcce6df",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若抛物线y＝x^{2}－2x＋k与直线y＝x－1在0⩽x⩽2范围内只有一个交点，则k的取值范围是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "－1⩽k＜1或k＝ $\\frac {5}{4}$",
+    "expected": "－1⩽k＜1或k＝ $\\frac {5}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：分两种情况："
+    },
+    {
+     "step": 2,
+     "text": "当抛物线y＝x^{2}－2x＋k与直线y＝x－1只有一个交点时，"
+    },
+    {
+     "step": 3,
+     "text": "x^{2}－2x＋k＝x－1，"
+    },
+    {
+     "step": 4,
+     "text": "∴x^{2}－3x＋k+1＝0，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $9-4(k+1)=0$"
+    },
+    {
+     "step": 6,
+     "text": "∴k＝ $\\frac {5}{4}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "此时的交点横坐标为 $x=\\frac {3}{2}$ ，在0⩽x⩽2范围内，符合题意；"
+    },
+    {
+     "step": 8,
+     "text": "当抛物线y＝x^{2}－2x＋k与直线y＝x－1有两个交点但在0⩽x⩽2范围内只有一个交点时，"
+    },
+    {
+     "step": 9,
+     "text": "∴顶点（1，k-1）在（1,0）下方；当x=0时，抛物线的图象不在直线下方；当x=2时，抛物线的图象在直线下方，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\begin{cases}k-1<0\\\\k\\geqslant -1\\\\k<1\\end{cases}$"
+    },
+    {
+     "step": 11,
+     "text": "∴－1⩽k＜1，"
+    },
+    {
+     "step": 12,
+     "text": "故答案是：－1⩽k＜1或k＝ $\\frac {5}{4}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的图象和性质",
+    "knowledge_points": [
+     "二次函数的图象和性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:df1b812d03c34e6dbc12792b1db44549",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "定义：若抛物线的顶点与 $x$ 轴的两个交点构成的三角形是直角三角形，则这种抛物线就称为“美丽抛物线”．如图，直线 $l$ ： $y=\\frac {1}{3}x+b$ 经过点 $M\\left ({0,\\frac {1}{4}}\\right )$ 一组抛物线的顶点 $B{{}_{1}}\\left ({1，y{{}_{1}}}\\right )$ ， $B{{}_{2}}\\left ({2,y{{}_{2}}}\\right )$ ， $B{{}_{3}}\\left ({3,y{{}_{3}}}\\right )$ ，… $B{{}_{n}}\\left ({n,y{{}_{n}}}\\right )$ （ $n$ 为正整数），依次是直线 $l$ 上的点，这组抛物线与 $x$ 轴正半轴的交点依次是： $A{{}_{1}}\\left ({x{{}_{1}},0}\\right )$ ， $A{{}_{2}}\\left ({x{{}_{2}},0}\\right )$ ， $A{{}_{3}}\\left ({x{{}_{3}},0}\\right )$ ，… $A{{}_{n+1}}\\left ({x{{}_{n+1}},0}\\right )$ （ $n$ 为正整数）．若 $x{{}_{1}}=d\\left ({0<d<1}\\right )$ ，当 $d$ 为（      ）时，这组抛物线中存在美丽抛物线．​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {5}{12}$ 或 $\\frac {7}{12}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {5}{12}$ 或 $\\frac {11}{12}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {7}{12}$ 或 $\\frac {11}{12}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {7}{12}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： 直线l： $y=\\frac {1}{3}x+b$ 经过点M（0， $\\frac {1}{4}$ ）则b= $\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴直线l： $y=\\frac {1}{3}x+\\frac {1}{4}$"
+    },
+    {
+     "step": 3,
+     "text": "由抛物线的对称性知："
+    },
+    {
+     "step": 4,
+     "text": "抛物线的顶点与x轴的两个交点构成的直角三角形必为等腰直角三角形；"
+    },
+    {
+     "step": 5,
+     "text": "∴该等腰三角形的高等于斜边的一半"
+    },
+    {
+     "step": 6,
+     "text": "∵0＜d＜1"
+    },
+    {
+     "step": 7,
+     "text": "∴该等腰直角三角形的斜边长小于2，斜边上的高小于1（即抛物线的顶点纵坐标小于1）∵当x=1时， $y{{}_{1}}=\\frac {1}{3}+\\frac {1}{4}=\\frac {7}{12}$ ＜1；"
+    },
+    {
+     "step": 8,
+     "text": "当x=2时， $y{{}_{2}}=\\frac {2}{3}+\\frac {1}{4}=\\frac {11}{12}$  ＜1；"
+    },
+    {
+     "step": 9,
+     "text": "当x=3时， $y{{}_{3}}=1+\\frac {1}{4}=\\frac {5}{4}$ ＞1；"
+    },
+    {
+     "step": 10,
+     "text": "∴美丽抛物线的顶点只有 $B{{}_{1}},B{{}_{2}}$"
+    },
+    {
+     "step": 11,
+     "text": "①若 $B{{}_{1}}$ 为顶点，由 $B{{}_{1}}(1,\\frac {7}{12})$ ，则 $d=1-\\frac {7}{12}=\\frac {5}{12}$  ，"
+    },
+    {
+     "step": 12,
+     "text": "②若 $B{{}_{2}}$ 为顶点，由 $B{{}_{2}}(2,\\frac {11}{12})$ ，则 $d=1-\\left [(2-\\frac {11}{12})-1\\right ]=\\frac {11}{12}$"
+    },
+    {
+     "step": 13,
+     "text": "综上所述，d的值为 $\\frac {5}{12}$ 或 $\\frac {11}{12}$  时，存在美丽抛物线．"
+    },
+    {
+     "step": 14,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的图象和性质",
+    "knowledge_points": [
+     "二次函数的图象和性质",
+     "规律型：图形的变化类",
+     "列一次函数解析式",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c4abfcb40e884bb7a8d54339c76596fe",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，抛物线 $y=\\left ({x-1}\\right )\\left ({x+b}\\right )$ 与 $x$ 轴交于 $A$ 、 $B$ 两点，与 $y$ 轴交于点 $C$ ，抛物线的顶点为 $D$ ，连接 $AC$ 、 $BC$ ， ${\\tan}\\angle OBC=3$ ．（1）求抛物线的顶点 $D$ 的坐标．（2）求证： $ΔACD∽ΔCOB$ ．（3）点 $Р$ 在抛物线上，点 $Q$ 在直线 $y=x$ 上，是否存在点 $Р$ 、 $Q$ 使以点 $Р$ 、 $Q$ 、 $C$ 、 $O$ 为顶点的四边形是平行四边形？若存在，请直接写出点 $Р$ 的坐标；​​​​​​​‌若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）抛物线的顶点 $D$ 的坐标为 $\\left ({-1,-4}\\right )$ ；（2）见解析；（3）存在，点 $Р$ 的坐标为 $\\left ({-1,-4}\\right )$ 或 $\\left ({2,5}\\right )$ 或 $\\left ({-3,0}\\right )$",
+    "values": [
+     "（1）抛物线的顶点 $D$ 的坐标为 $\\left ({-1,-4}\\right )$ ；（2）见解析；（3）存在，点 $Р$ 的坐标为 $\\left ({-1,-4}\\right )$ 或 $\\left ({2,5}\\right )$ 或 $\\left ({-3,0}\\right )$"
+    ],
+    "expected": "（1）抛物线的顶点 $D$ 的坐标为 $\\left ({-1,-4}\\right )$ ；（2）见解析；（3）存在，点 $Р$ 的坐标为 $\\left ({-1,-4}\\right )$ 或 $\\left ({2,5}\\right )$ 或 $\\left ({-3,0}\\right )$",
+    "reference": "（1）抛物线的顶点 $D$ 的坐标为 $\\left ({-1,-4}\\right )$ ；（2）见解析；（3）存在，点 $Р$ 的坐标为 $\\left ({-1,-4}\\right )$ 或 $\\left ({2,5}\\right )$ 或 $\\left ({-3,0}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵抛物线y＝（x﹣1）（x+b）（b＞0）与x轴交于A、B两点（点A在点B的左边），"
+    },
+    {
+     "step": 2,
+     "text": "∴y＝0时，x＝1或x＝﹣b，"
+    },
+    {
+     "step": 3,
+     "text": "∴A（﹣b，0），B（1，0），"
+    },
+    {
+     "step": 4,
+     "text": "∵tan∠OBC＝3．"
+    },
+    {
+     "step": 5,
+     "text": "∴OC＝3，"
+    },
+    {
+     "step": 6,
+     "text": "∴C点的坐标为（0，﹣3），"
+    },
+    {
+     "step": 7,
+     "text": "∴（0﹣1）（0+b）＝﹣3，"
+    },
+    {
+     "step": 8,
+     "text": "解得b＝3，"
+    },
+    {
+     "step": 9,
+     "text": "∴抛物线的解析式为y＝（x﹣1）（x+3），即y＝x^{2}+2x﹣3＝（x+1）^{2}﹣4，"
+    },
+    {
+     "step": 10,
+     "text": "∴抛物线的顶点D的坐标为（﹣1，﹣4）；"
+    },
+    {
+     "step": 11,
+     "text": "（2）证明：如图1，"
+    },
+    {
+     "step": 12,
+     "text": "令y＝0，则x＝1或x＝﹣3，故点A（﹣3，0），"
+    },
+    {
+     "step": 14,
+     "text": "∵C（0，﹣3），D（﹣1，﹣4），"
+    },
+    {
+     "step": 15,
+     "text": "∴AD$=\\sqrt {2{^{2}}+4{^{2}}}=$ 2 $\\sqrt {5}$ ，CD$=\\sqrt {1{^{2}}+1{^{2}}}=\\sqrt {2}$ ，AC$=\\sqrt {3{^{2}}+3{^{2}}}=$ 3 $\\sqrt {2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴AD^{2}＝CD^{2}+AC^{2}，"
+    },
+    {
+     "step": 17,
+     "text": "∴∠ACD＝90°，"
+    },
+    {
+     "step": 18,
+     "text": "∵∠COB＝90°， ${\\rm \\frac {AC}{CD}=\\frac {OC}{OB}=}$ 3，"
+    },
+    {
+     "step": 19,
+     "text": "∴∠ACD＝∠COB， ${\\rm \\frac {AC}{OC}=\\frac {CD}{OB}}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴△ACD∽△COB；"
+    },
+    {
+     "step": 21,
+     "text": "（3）存在，理由："
+    },
+    {
+     "step": 22,
+     "text": "①当OC是平行四边形的一条边时，"
+    },
+    {
+     "step": 24,
+     "text": "设：点P（m，m^{2}+2m﹣3），点Q（m，m），"
+    },
+    {
+     "step": 25,
+     "text": "则PQ＝OC＝3，"
+    },
+    {
+     "step": 26,
+     "text": "PQ＝|m^{2}+2m﹣3﹣m|＝3，"
+    },
+    {
+     "step": 27,
+     "text": "解得：m＝﹣1或2或0或﹣3（舍去0），"
+    },
+    {
+     "step": 28,
+     "text": "故m＝﹣1或2或﹣3；"
+    },
+    {
+     "step": 29,
+     "text": "②当CO是平行四边形的对角线时，"
+    },
+    {
+     "step": 31,
+     "text": "设点P（m，m^{2}+2m﹣3），点Q（n，n），"
+    },
+    {
+     "step": 32,
+     "text": "由中点可得： $\\begin{cases}m+n=0\\\\m{^{2}}+2m-3+n=-3\\end{cases}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "解得：m＝0或﹣1（舍去0）；"
+    },
+    {
+     "step": 34,
+     "text": "故m＝﹣1或2或﹣3，"
+    },
+    {
+     "step": 35,
+     "text": "则点P（﹣1，﹣4）或（2，5）或（﹣3，0）．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的图象和性质",
+    "knowledge_points": [
+     "二次函数的图象和性质",
+     "二次函数的综合",
+     "平行四边形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:74043809c9be41608a63c276b7a4eda2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图1，在Rt△ABC中，∠A＝90°，BC＝10cm，点P，点Q同时从点B出发，点P以2cm/s的速度沿B→A→C运动，终点为C，点Q出发t秒时，△BPQ的面积为ycm^{2}，已知y与t的函数关系的图象如图2（曲线OM和MN均为抛物线的一部分），给出以下结论：①AC＝6cm；​​​​​​​‌②曲线MN的解析式为y＝﹣ $\\frac {4}{5}$t^{2}＋ $\\frac {28}{5}$t（4⩽t⩽7）；③线段PQ的长度的最大值为 $\\frac {6}{5}\\sqrt {10}$ cm；④若△PQC与△ABC相似，则t＝ $\\frac {40}{7}$ 秒，其中正确的说法是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "①②④"
+    },
+    {
+     "key": "B",
+     "text": "②③④"
+    },
+    {
+     "key": "C",
+     "text": "①③④"
+    },
+    {
+     "key": "D",
+     "text": "①②③"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：①由图2可知： $t=4$ 时， $y=\\frac {48}{5}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AB=2\\times 4=8cm$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\angle A=90{}^\\circ $ ， $BC=10cm$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AC=6cm$ ，故①正确；"
+    },
+    {
+     "step": 5,
+     "text": "②当 $P$ 在 $AC$ 上时，如图3，过 $P$ 作 $PD\\bot BC$ 于 $D$ ，"
+    },
+    {
+     "step": 7,
+     "text": "此时： $\\frac {6+8}{2}=7$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $4\\leqslant t\\leqslant 7$ ，"
+    },
+    {
+     "step": 9,
+     "text": "由题意得： $AB+AP=2t$ ， $BQ=t$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore PC=14-2t$ ，"
+    },
+    {
+     "step": 11,
+     "text": "${\\sin}\\angle C=\\frac {PD}{PC}=\\frac {AB}{BC}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $  $\\frac {PD}{14-2t}=\\frac {8}{10}=\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore PD=\\frac {4(14-2t)}{5}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore y=S{{}_{ΔBPQ}}=\\frac {1}{2}BQ\\centerdot PD=\\frac {1}{2}t\\centerdot \\frac {4(14-2t)}{5}=-\\frac {4}{5}t{^{2}}+\\frac {28}{5}t$ ，故②正确；"
+    },
+    {
+     "step": 15,
+     "text": "③当 $P$ 与 $A$ 重合时， $PQ$ 最大，如图4，此时 $t=4$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore BQ=4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "过 $Q$ 作 $GH\\bot AB$ 于 $H$ ，"
+    },
+    {
+     "step": 19,
+     "text": "${\\sin}\\angle B=\\frac {QH}{BQ}=\\frac {AC}{BC}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $  $\\frac {QH}{4}=\\frac {6}{10}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore QH=\\frac {12}{5}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "同理： $BH=\\frac {16}{5}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore AH=8-\\frac {16}{5}=\\frac {24}{5}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore PQ=\\sqrt {AH{^{2}}+QH{^{2}}}=\\sqrt {(\\frac {24}{5}){^{2}}+(\\frac {12}{5}){^{2}}}=\\frac {12}{5}\\sqrt {5}$ ；"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore $ 线段 $PQ$ 的长度的最大值为 $\\frac {12}{5}\\sqrt {5}$ ，故③不正确；"
+    },
+    {
+     "step": 26,
+     "text": "④若 $\\Delta PQC$ 与 $ΔABC$ 相似，点 $P$ 只有在线段 $AC$ 上，"
+    },
+    {
+     "step": 27,
+     "text": "分两种情况： $PC=14-2t$ ， $QC=10-t$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$i)$ 当 $ΔCPQ∽ΔCBA$ ，如图5，则 $\\frac {PC}{CB}=\\frac {CQ}{AC}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore $  $\\frac {14-2t}{10}=\\frac {10-t}{6}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得 $t=-8$ 不合题意．"
+    },
+    {
+     "step": 32,
+     "text": "$ii)$ 当 $ΔPQC∽ΔABC$ 时，如图6，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore $  $\\frac {PC}{AC}=\\frac {QC}{BC}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore $  $\\frac {14-2t}{6}=\\frac {10-t}{10}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$t=\\frac {40}{7}$ ；"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore $ 若 $\\Delta PQC$ 与 $ΔABC$ 相似，则 $t=\\frac {40}{7}$ 秒，故④正确；"
+    },
+    {
+     "step": 38,
+     "text": "其中正确的有：①②④，"
+    },
+    {
+     "step": 39,
+     "text": "故选：A．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的图象和性质",
+    "knowledge_points": [
+     "二次函数的图象和性质",
+     "从函数的图象获取信息",
+     "勾股定理",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f2a92ef04eb04c0d929566affd34cf76",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于x的方程（x﹣3）（x﹣5）=m（m＞0）有两个实数根α，β（α＜β），则下列选项正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "3＜α＜β＜5"
+    },
+    {
+     "key": "B",
+     "text": "3＜α＜5＜β"
+    },
+    {
+     "key": "C",
+     "text": "α＜2＜β＜5"
+    },
+    {
+     "key": "D",
+     "text": "α＜3且β＞5"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将抛物线y=（x-3）（x-5）往下平移m个单位可得出抛物线y=（x-3）（x-5）-m，"
+    },
+    {
+     "step": 2,
+     "text": "画出函数图象，如图所示．"
+    },
+    {
+     "step": 4,
+     "text": "∵抛物线y=（x-3）（x-5）与x轴的交点坐标为（3，0）、（5，0），抛物线y=（x-3）（x-5）-m与x轴的交点坐标为（α，0）、（β，0），"
+    },
+    {
+     "step": 5,
+     "text": "∴α＜3＜5＜β．"
+    },
+    {
+     "step": 6,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的图象和性质",
+    "knowledge_points": [
+     "二次函数的图象和性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:011ed029aa36407889c78574a3dbc1c8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，菱形ABCD的边AB在x轴上，点B坐标（﹣3，0），点C在y轴正半轴上，且sin∠CBO= $\\frac {4}{5}$ ，点P从原点O出发，以每秒一个单位长度的速度沿x轴正方向移动，移动时间为t（0⩽t⩽5）秒，过点P作平行于y轴的直线l，直线l扫过四边形OCDA的面积为S．（1）求点D坐标．（2）求S关于t的函数关系式．（3）在直线l移动过程中，l上是否存在一点Q，使以B、C、Q为顶点的三角形是等腰直角三角形？若存在，直接写出Q点的坐标；​​​​​​​‌若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）D（5，4）；（2）见解析；（3）点Q坐标为（ $\\frac {1}{2}$ ， $\\frac {1}{2}$ ）或（4，1）或（1，﹣3）．",
+    "values": [
+     "（1）D（5，4）；（2）见解析；（3）点Q坐标为（ $\\frac {1}{2}$ ， $\\frac {1}{2}$ ）或（4，1）或（1，﹣3）．"
+    ],
+    "expected": "（1）D（5，4）；（2）见解析；（3）点Q坐标为（ $\\frac {1}{2}$ ， $\\frac {1}{2}$ ）或（4，1）或（1，﹣3）．",
+    "reference": "（1）D（5，4）；（2）见解析；（3）点Q坐标为（ $\\frac {1}{2}$ ， $\\frac {1}{2}$ ）或（4，1）或（1，﹣3）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在Rt△BOC中，OB=3，sin∠CBO= $\\frac {4}{5}=\\frac {OC}{CB}$ ，设CO=4k，BC=5k，"
+    },
+    {
+     "step": 2,
+     "text": "∵BC^{2}=CO^{2}+OB^{2}，"
+    },
+    {
+     "step": 3,
+     "text": "∴25k^{2}=16k^{2}+9，"
+    },
+    {
+     "step": 4,
+     "text": "∴k=1或﹣1（舍去），"
+    },
+    {
+     "step": 5,
+     "text": "BC=5，OC=4，"
+    },
+    {
+     "step": 6,
+     "text": "∵四边形ABCD是菱形，"
+    },
+    {
+     "step": 7,
+     "text": "∴CD=BC=5，"
+    },
+    {
+     "step": 8,
+     "text": "∴D（5，4）；"
+    },
+    {
+     "step": 9,
+     "text": "（2）①如图1中，当0⩽t⩽2时，直线l扫过的图象是四边形CCQP，S=4t．"
+    },
+    {
+     "step": 11,
+     "text": "②如图2中，当2＜t⩽5时，直线l扫过的图形是五边形OCQTA．"
+    },
+    {
+     "step": 13,
+     "text": "S=S_{梯形}_{OCDA}﹣S_{△DQT}= $\\frac {1}{2}$ ×（2+5）×4﹣ $\\frac {1}{2}$ ×（5﹣t）× $\\frac {4}{3}$ （5﹣t）=﹣ $\\frac {2}{3}$ t^{2}+ $\\frac {20}{3}$ t﹣ $\\frac {8}{3}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $S=\\begin{cases}4t\\left ({0\\leqslant t\\leqslant 2}\\right )\\\\-\\frac {2}{3}t{^{2}}+\\frac {20}{3}t-\\frac {8}{3}\\left ({2＜t\\leqslant 5}\\right )\\end{cases}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "（3）如图3中，①当QB=QC，∠BQC=90°，Q（ $\\frac {1}{2}$ ， $\\frac {1}{2}$ ）；"
+    },
+    {
+     "step": 16,
+     "text": "②当BC=CQ′，∠BCQ′=90°时，Q′（4，1）；"
+    },
+    {
+     "step": 17,
+     "text": "③当BC=BQ″，∠CBQ″=90°时，Q″（1，﹣3）；"
+    },
+    {
+     "step": 19,
+     "text": "综上所述，满足条件的点Q坐标为（ $\\frac {1}{2}$ ， $\\frac {1}{2}$ ）或（4，1）或（1，﹣3）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的图象和性质",
+    "knowledge_points": [
+     "二次函数的图象和性质",
+     "菱形的判定与性质综合",
+     "正弦"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:181be628edc24619811d3a16dfe093f5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知二次函数 $y=ax{^{2}}+bx+c$ 的图像经过点 $(3,0)$ 与 $(-1,0)$ ，关于 $x$ 的方程 $ax{^{2}}+bx+c+m=0(m>0)$ 有两个根，其中一个根是5，若关于 $x$ 的方程 $ax{^{2}}+bx+c+n=0(0<n<m)$ 有两个整数根，则这两个整数根分别是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "4或-2",
+    "expected": "4或-2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵二次函数 $y=ax{^{2}}+bx+c$ 的图像经过点 $(3,0)$ 与 $(-1,0)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ax^{2}+bx+c=0的两个根为3和-1，函数y=ax^{2}+bx+c的对称轴是直线x=1，"
+    },
+    {
+     "step": 3,
+     "text": "∵关于x的方程ax^{2}+bx+c+m=0（m＞0）有两个根，"
+    },
+    {
+     "step": 4,
+     "text": "∴方程ax^{2}+bx+c+m=0（m＞0）的两个根为函数y=ax^{2}+bx+c与直线y=-m的两个交点的横坐标，"
+    },
+    {
+     "step": 5,
+     "text": "∵方程ax^{2}+bx+c+m=0（m＞0）一个根是5，函数y=ax^{2}+bx+c的对称轴是直线x=1，"
+    },
+    {
+     "step": 6,
+     "text": "∴方程ax^{2}+bx+c+m=0（m＞0）的另一个根为-3，函数y=ax^{2}+bx+c的图象开口向下，"
+    },
+    {
+     "step": 7,
+     "text": "∵方程ax^{2}+bx+c+n=0 （0＜n＜m）两个根是函数y=ax^{2}+bx+c与直线y=-n的两个交点的横坐标，"
+    },
+    {
+     "step": 8,
+     "text": "∴方程ax^{2}+bx+c+n=0 （0＜n＜m）两个根，一个在在5和3之间，另一个在-3和-1之间，"
+    },
+    {
+     "step": 9,
+     "text": "∴关于 $x$ 的方程 $ax{^{2}}+bx+c+n=0(0<n<m)$ 的两个整数根是4或-2，"
+    },
+    {
+     "step": 10,
+     "text": "故答案为： 4或-2．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的图象和性质",
+    "knowledge_points": [
+     "二次函数的图象和性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

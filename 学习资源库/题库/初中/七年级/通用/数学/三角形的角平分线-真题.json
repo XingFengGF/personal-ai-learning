@@ -1,0 +1,459 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:9f9db333febd4bc6bbc6498d4902c221",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图 $1$ ，在 $\\vartriangle ABC$ 中， $\\angle BAC=90{}\\degree $ ， $AB=AC$ ，点 $D$ 为 $BC$ 的中点， $E$ 是 $AC$ 延长线上一点，连接 $DE$ ，过点 $D$ 作 $DE$ 的垂线交射线 $BA$ 于点 $F$ ．（1）证明： $AF=CE$ ；​​​​​​​‌（2）如图 $2$ ，取 $AF$ 的中点 $G$ ，连接 $DG$ ， $BE$ ．${\\rm{i}}$ ）证明： $BE=2DG$ ；${\\rm{i}}{\\rm{i}}$ ）连接 $EG$ ，当 $AE$ 平分 $\\angle BEG$ 时， $DG=5$ ，且点 $\\mathrm{A}$ 到直线 $EG$ 的距离为 $3$ ，求 $\\vartriangle ABC$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解；（2） ${\\rm{i}}$ ）见详解； ${\\rm{i}}{\\rm{i}}$ ） $5$ ．",
+    "values": [
+     "（1）见详解；（2） ${\\rm{i}}$ ）见详解； ${\\rm{i}}{\\rm{i}}$ ） $5$ ．"
+    ],
+    "expected": "（1）见详解；（2） ${\\rm{i}}$ ）见详解； ${\\rm{i}}{\\rm{i}}$ ） $5$ ．",
+    "reference": "（1）见详解；（2） ${\\rm{i}}$ ）见详解； ${\\rm{i}}{\\rm{i}}$ ） $5$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：连接 $AD$ ，如图："
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle BAC=90{}\\degree $ ， $AB=AC$ ， $D$ 是 $BC$ 中点，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BD=AD=CD$ ， $AD\\bot CD$ ， $\\angle DAC=\\angle ACD=45{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle DAF=135{}\\degree $ ， $\\angle DCE=135{}\\degree $ ， $\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle DAF=\\angle DCE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "又∵ $DF\\bot DE$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle FDE=90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ADF+\\angle FDC=\\angle CDE+\\angle FDC=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle ADF=\\angle CDE$ ，"
+    },
+    {
+     "step": 11,
+     "text": "在 $\\mathrm{△}ADF$ 和 $\\vartriangle CDE$ 中，"
+    },
+    {
+     "step": 12,
+     "text": "$\\begin{cases}\\angle ADF=\\angle CDE\\\\AD=CE\\\\\\angle DAF=\\angle DCE\\end{cases}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\vartriangle ADF≌\\vartriangle CDE\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $AF=CE$ ；"
+    },
+    {
+     "step": 15,
+     "text": "（2） ${\\rm{i}}$ ）证明：延长 $DG$ 到 $H$ ，使得 $DG=GH$ ，连接 $FH$ ，如图："
+    },
+    {
+     "step": 17,
+     "text": "∵ $G$ 是 $AF$ 中点，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $AG=FG$ ，"
+    },
+    {
+     "step": 19,
+     "text": "在 $\\mathrm{△}ADG$ 和 $\\mathrm{△}FHG$ 中，"
+    },
+    {
+     "step": 20,
+     "text": "$\\begin{cases}AG=GF\\\\\\angle AGD=\\angle FGH\\\\DG=GH\\end{cases}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\vartriangle ADG≌\\vartriangle FGH\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $FH=AD$ ， $DG=GH=\\frac {1}{2}DH$ ， $\\angle HFG=\\angle GAD=135{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $BD=AD=CD$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $FH=BD$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $△ADF≌△CDE$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $DF=DE$ ， $\\angle AFD=\\angle CED$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle DFH=135{}\\degree +\\angle AFD$ ， $\\angle BDE=180{}\\degree -\\angle CDE$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $\\angle CDE=180{}\\degree -\\angle DCE-\\angle CED$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\angle BDE=\\angle DCE+\\angle CED=135{}\\degree +\\angle CED=\\angle DFH$ ，"
+    },
+    {
+     "step": 30,
+     "text": "在 $\\vartriangle DFH$ 和 $\\mathrm{△}EDB$ 中，"
+    },
+    {
+     "step": 31,
+     "text": "$\\begin{cases}DF=DE\\\\\\angle DFH=\\angle BDE\\\\FH=BD\\end{cases}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\vartriangle DFH≌\\vartriangle EDB\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $BE=DH$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $DG=GH=\\frac {1}{2}DH$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $DH=2DG$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $BE=DH=2DG$ ；"
+    },
+    {
+     "step": 37,
+     "text": "${\\rm{i}}{\\rm{i}}$ ）解：如图："
+    },
+    {
+     "step": 39,
+     "text": "∵ $AE$ 平分 $\\angle BEG$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle AEB=\\angle AEG$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∵ $AE\\bot BG$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\angle BAE=\\angle GAE=90{}\\degree $ ，"
+    },
+    {
+     "step": 43,
+     "text": "在 $\\vartriangle ABE$ 和 $\\vartriangle AGE$ 中，"
+    },
+    {
+     "step": 44,
+     "text": "$\\begin{cases}\\angle AEB=\\angle AEG\\\\AE=AE\\\\\\angle BAE=\\angle GAE\\end{cases}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\vartriangle ABE≌\\vartriangle AGE\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $BE=GE$ ， $AG=AB$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∵ $G$ 是 $AF$ 中点，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $AG=GF=\\frac {1}{2}AF$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $AF=2AG=2AB$ ，"
+    },
+    {
+     "step": 50,
+     "text": "由（ $1$ ）得 $AF=CE$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∵ $AB=AC$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∴ $CE=2AC$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $AE=3AC$ ，"
+    },
+    {
+     "step": 54,
+     "text": "∵ $DG=5$ ，"
+    },
+    {
+     "step": 55,
+     "text": "∴ $BE=EG=10$ ，"
+    },
+    {
+     "step": 56,
+     "text": "∵ $\\mathrm{A}$ 到 $EG$ 的距离为 $3$ ，"
+    },
+    {
+     "step": 57,
+     "text": "∴ $S{{}_{\\vartriangle AEG}}=\\frac {1}{2}\\times 3\\times 10=15$ ，"
+    },
+    {
+     "step": 58,
+     "text": "∴ $\\frac {1}{2}AG\\times AE=\\frac {3}{2}AC{^{2}}=15$ ，"
+    },
+    {
+     "step": 59,
+     "text": "∴ $AC{^{2}}=10$ ，"
+    },
+    {
+     "step": 60,
+     "text": "∴ $S{{}_{\\vartriangle ABC}}=\\frac {1}{2}AC{^{2}}=5$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三角形的角平分线",
+    "knowledge_points": [
+     "三角形的角平分线",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4b1bdef2b7604dcea727176069a1c854",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，在平面直角坐标系中，已知点 $A(m,0)$ ， $B(n,4)$ ， $C(5,0)$ ，且满足 $|2m+n|+(m-n+6){^{2}}=0$ ，线段 $AB$ 交 $y$ 轴于点 $F$ ．(1)求出点 $A$ ， $B$ 的坐标；​​​​​​​‌(2)如图2，点 $D$ 是 $y$ 轴正半轴上的一点，若 $DB\\mathrm{/\\mskip-4mu/}AC$ ， $\\angle BAC=α$ ， $AM$ 、 $DM$ 分别平分 $∠CAB$ 、 $\\angle ODB$ ，求 $∠AMD$ （用含 $α$ 的代数式表示）；(3)如图3，坐标轴上是否存在一点 $P$ （点 $C$ 除外），使得三角形 $ABP$ 的面积和三角形 $ABC$ 的面积相等？若存在，请直接写出 $P$ 点坐标；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $A(-2,0)$ ， $B(4,4)$(2) $\\angle AMD=45{}\\degree +\\frac {1}{2}α$(3)存在，点 $P$ 坐标为 $\\left ({-9,0}\\right )$ ， $\\left ({0,6}\\right )$ 或 $\\left ({0,-\\frac {10}{3}}\\right )$",
+    "values": [
+     "(1) $A(-2,0)$ ， $B(4,4)$(2) $\\angle AMD=45{}\\degree +\\frac {1}{2}α$(3)存在，点 $P$ 坐标为 $\\left ({-9,0}\\right )$ ， $\\left ({0,6}\\right )$ 或 $\\left ({0,-\\frac {10}{3}}\\right )$"
+    ],
+    "expected": "(1) $A(-2,0)$ ， $B(4,4)$(2) $\\angle AMD=45{}\\degree +\\frac {1}{2}α$(3)存在，点 $P$ 坐标为 $\\left ({-9,0}\\right )$ ， $\\left ({0,6}\\right )$ 或 $\\left ({0,-\\frac {10}{3}}\\right )$",
+    "reference": "(1) $A(-2,0)$ ， $B(4,4)$(2) $\\angle AMD=45{}\\degree +\\frac {1}{2}α$(3)存在，点 $P$ 坐标为 $\\left ({-9,0}\\right )$ ， $\\left ({0,6}\\right )$ 或 $\\left ({0,-\\frac {10}{3}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because |2m+n|+(m-n+6){^{2}}=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $  $\\begin{cases}2m+n=0\\\\m-n+6=0\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore m=-2$ ， $n=4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore A(-2,0)$ ， $B(4,4)$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）过点 $M$ 作 $MN/\\mskip-4mu/DB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because $  $DM$ 平分 $\\angle ODB$ ， $\\angle BDO=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle 2=\\angle 4=\\frac {1}{2}\\angle ODB=45{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because $  $AM$ 平分 $∠CAB$ ， $\\angle BAO=α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore ∠1=∠6=\\frac {1}{2}α$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because $  $MN/\\mskip-4mu/DB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle 5=\\angle 2=45{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because $  $DB\\mathrm{/\\mskip-4mu/}AC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore MN/\\mskip-4mu/AC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore ∠7=∠6=\\frac {1}{2}α$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle AMD=\\angle 5+\\angle 7=45{}\\degree +\\frac {1}{2}α$ ；"
+    },
+    {
+     "step": 16,
+     "text": "（3）存在，点 $P$ 坐标为 $\\left ({-9,0}\\right )$ ， $\\left ({0,6}\\right )$ 或 $\\left ({0,-\\frac {10}{3}}\\right )$ ，"
+    },
+    {
+     "step": 17,
+     "text": "①点 $P$ 在 $x$ 轴点 $A$ 左侧，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because $  $A(-2,0)$ ， $B(4,4)$ ， $C(5,0)$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $  $AC=5+2=7$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $  $S{{}_{三角形ABC}}=\\frac {1}{2}AC\\cdot y{{}_{B}}=\\frac {1}{2}\\times 7\\times 4=14$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because $ 三角形 $ABP$ 与三角形 $ABC$ 面积相等，如图："
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $  $S{{}_{三角形ABP}}=\\frac {1}{2}AP\\cdot y{{}_{B}}=14$ ，"
+    },
+    {
+     "step": 23,
+     "text": "即 $\\frac {1}{2}\\times AP\\times 4=14$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore AP=7$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore $  $OP=PA+OA=7+2=9$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $ 点 $P\\left ({-9,0}\\right )$ ，"
+    },
+    {
+     "step": 27,
+     "text": "②点 $P$ 在 $y$ 轴上，连接 $OF$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore S{{}_{三角形AOB}}=\\frac {1}{2}AO\\cdot y{{}_{B}}=\\frac {1}{2}\\times 2\\times 4=4$ ，"
+    },
+    {
+     "step": 30,
+     "text": "又 $\\because S{{}_{三角形AOB}}=S{{}_{三角形AOF}}+S{{}_{三角形BOF}}=\\frac {1}{2}AO\\cdot OF+\\frac {1}{2}OF\\cdot x{{}_{B}}=\\frac {1}{2}\\times 2OF+\\frac {1}{2}\\times 4OF$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore \\frac {1}{2}\\times 2OF+\\frac {1}{2}\\times 4OF=4$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore OF=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because S{{}_{三角形ABP}}=S{{}_{三角形AFP}}+S{{}_{三角形BFP}}=\\frac {1}{2}PF\\cdot AO+\\frac {1}{2}PF\\cdot x{{}_{B}}=\\frac {1}{2}\\times 6PF=3PF$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$S{{}_{三角形ABP}}=S{{}_{三角形ABC}}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore 14=3PF$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore PF=\\frac {14}{3}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore $  $OP=OF+PF=\\frac {4}{3}+\\frac {14}{3}=6$ 或 $OP=PF-OF=\\frac {14}{3}+\\frac {4}{3}=\\frac {10}{3}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore $ 点 $P$ 坐标为 $\\left ({0,6}\\right )$ 或 $\\left ({0,-\\frac {10}{3}}\\right )$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore $ 点 $P$ 坐标为 $\\left ({-9,0}\\right )$ ， $\\left ({0,6}\\right )$ 或 $\\left ({0,-\\frac {10}{3}}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三角形的角平分线",
+    "knowledge_points": [
+     "三角形的角平分线",
+     "绝对值非负性的应用",
+     "平行线性质的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

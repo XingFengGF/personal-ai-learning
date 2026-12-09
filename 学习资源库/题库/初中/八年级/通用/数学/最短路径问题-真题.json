@@ -1,0 +1,204 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c771400f8ac142ffa7af4a14a886d314",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在等边三角形 $ABC$ 中， $BD$ 是中线，点 $P，Q$ 分别在 $AB，AD$ 上，且 $BP=AQ=QD=1$ ，动点 $E$ 在 $BD$ 上，则 $PE+QE$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "3",
+    "expected": "3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because \\vartriangle ABC$ 是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore BA=BC=AC$ ， $\\angle ACB=60{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $BD$ 是中线，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BD\\bot AC$ ， $\\angle ABD=\\angle CBD$ ， $AD=CD$ ．"
+    },
+    {
+     "step": 5,
+     "text": "∵ $BP=AQ=QD=1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AD=DC=AQ+QD=2$ ， $AC=BC=AB=4$ ，"
+    },
+    {
+     "step": 7,
+     "text": "如图，作点P关于 $BD$ 的对称点 $P^{′}$ ，连接 $P^{′}Q$ 交 $BD$ 于 $E$ ，"
+    },
+    {
+     "step": 8,
+     "text": "此时 $PE+EQ$ 的值最小．最小值 $PE+QE=P^{′}E+EQ=P^{′}Q$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because BP=1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BP^{′}=BP=1$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $CQ=CP^{′}=3$ ，而 $\\angle ACB=60{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\vartriangle CP^{′}Q$ 是等边三角形，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore P^{′}Q=CQ=3$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore PE+QE$ 的最小值为3．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "最短路径问题",
+    "knowledge_points": [
+     "最短路径问题",
+     "等边三角形的判定与性质",
+     "轴对称的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f3064e202e544136a07f3b0b018109a0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "综合与实践材料一：将军饮马问题是一个经典的几何最值问题，源于古希腊时期，数学家海伦利用轴对称的知识成功的解决了这个问题，体现了早期数学家对路径优化的探索．材料二：如图1，已知直线 $l$ 上方 $A$ ， $B$ 两个定点，在直线 $l$ 上找一个点 $C$ ，使得 $AC+CB$ 最小．小军同学给出以下解答：如图2，作点 $B$ 关于直线 $l$ 的对称点 $B^{′}$ ，连结 $AB^{′}$ 与直线 $l$ 交于点 $C$ ，此时 $AC+CB$ 最小．证明过程如图3，在直线 $l$ 上另取任意一点 $C^{′}$ （与点C不重合），连接 $AC^{′}$ ， $BC^{′}$ ， $B^{′}C^{′}$ ．∵点 $B$ 与点 $B^{′}$ 关于直线 $l$ 对称，∴直线 $l$ 是 $BB^{′}$ 的垂直平分线，∴ $CB=$， $C^{′}B=$，∴ $AC+CB=AC+$ _=_；​​​​​​​‌∵在 $\\mathrm{△}AB^{′}C^{′}$ 中， $AB^{′}<AC^{′}+C^{′}B^{′}$ ，∴ $AC+CB<AC^{′}+C^{′}B^{′}$ ，即 $AC+CB$ 最小．任务一：完成材料二的填空．任务二：如图4，在 $\\vartriangle ABC$ 中，直线 $l$ 是 $BC$ 边的垂直平分线，点 $P$ 是直线 $l$ 上的动点．若 $AB=12\\sqrt {3}+5$ ， $AC=24$ ， $BC=13$ ，求 $\\mathrm{△}APC$ 周长的最小值．任务三：如图5，在（2）的条件下，已知点 $D$ ， $E$ ， $F$ 分别是 $BC$ ， $AB$ ， $AC$ 上的点，若 $\\angle A=30{}\\degree $ ，则 $\\vartriangle DEF$ 周长的最小值为．",
+   "options": [],
+   "answer": {
+    "value": "任务一： $CB^{′}$ ， $C^{′}B^{′}$ ， $CB^{′}$ ， $AB^{′}$ ；任务二： $12\\sqrt {3}+29$ ；任务三： $\\frac {144\\sqrt {3}+60}{13}$",
+    "values": [
+     "任务一： $CB^{′}$ ， $C^{′}B^{′}$ ， $CB^{′}$ ， $AB^{′}$ ；任务二： $12\\sqrt {3}+29$ ；任务三： $\\frac {144\\sqrt {3}+60}{13}$"
+    ],
+    "expected": "任务一： $CB^{′}$ ， $C^{′}B^{′}$ ， $CB^{′}$ ， $AB^{′}$ ；任务二： $12\\sqrt {3}+29$ ；任务三： $\\frac {144\\sqrt {3}+60}{13}$",
+    "reference": "任务一： $CB^{′}$ ， $C^{′}B^{′}$ ， $CB^{′}$ ， $AB^{′}$ ；任务二： $12\\sqrt {3}+29$ ；任务三： $\\frac {144\\sqrt {3}+60}{13}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）有对称性可知： $CB^{′}$ ， $C^{′}B^{′}$ ， $CB^{′}$ ， $AB^{′}$"
+    },
+    {
+     "step": 2,
+     "text": "（2）如图4，当点 $P$ 运动到直线 $l$ 与 $AB$ 的交点时， $\\vartriangle PAC$ 周长最小，"
+    },
+    {
+     "step": 3,
+     "text": "$\\vartriangle PAC$ 周长 $=PA+PC+AC=PA+PB+AC=AB+AC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $AB=12\\sqrt {3}+5$ ， $AC=24$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\vartriangle PAC$ 的周长为 $12\\sqrt {3}+5+24=12\\sqrt {3}+29$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（3）如图5，过点 $A$ 作 $AD⊥BC$ ，垂足为点 $D$ ，过点 $D$ 分别作 $AB$ ， $AC$ 的对称点 $M$ ， $N$ ，连接 $MN$ ，交 $AB$ 于点 $E$ ，交 $AC$ 于点 $F$ ，则 $\\vartriangle DEF$ 的周长最小，"
+    },
+    {
+     "step": 7,
+     "text": "有对称性可知： $AM=AN=AD$ , $\\angle MAB=\\angle BAD,\\angle DAC=\\angle NAC$ ,"
+    },
+    {
+     "step": 8,
+     "text": "∵ $\\angle BAC=30{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle MAN=2\\angle BAD+2\\angle DAC=2\\angle BAC=60{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\vartriangle AMN$ 是等边三角形,"
+    },
+    {
+     "step": 11,
+     "text": "∴ $MN=AM=AD$ ,"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\vartriangle DEF$ 的周长 $=DE+EF+DF=ME+EF+FN=MN=AD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "如图6，过点 $C$ 作 $CG\\bot AB$ 于点 $G$ ，过点 $A$ 作 $AD⊥BC$ 于点 $D$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle BAC=30{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $CG=\\frac {1}{2}AC=12$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $S{{}_{\\mathrm{△}ABC}}=\\frac {1}{2}\\cdot BC\\cdot AD=\\frac {1}{2}\\cdot AB\\cdot CG$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AD=\\frac {AB\\cdot CG}{BC}=\\frac {\\left ({12\\sqrt {3}+5}\\right )\\cdot 12}{13}=\\frac {144\\sqrt {3}+60}{13}$ ．"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\vartriangle DEF$ 周长的最小值为 $\\frac {144\\sqrt {3}+60}{13}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "最短路径问题",
+    "knowledge_points": [
+     "最短路径问题",
+     "等边三角形的判定与性质",
+     "轴对称的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:08e00375591542e6b65fb7da5e5f4710",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "不等式9x>-27的解是​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "x>-3",
+    "expected": "x>-3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "9x>-27"
+    },
+    {
+     "step": 2,
+     "text": "${\\rm{x}}>-3$"
+    },
+    {
+     "step": 3,
+     "text": "故答案为x>-3"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式",
+    "knowledge_points": [
+     "解一元一次不等式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:66c6fea40b4e42c3886d97a6a69846d9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在数据处理中通常要把一组范围很大的数据（通过某种算法）限制在需要的一定范围内．现定义一种“ $k-$ 映射变化”：对于数组  $\\left \\{x{{}_{1}}{\\rm{,}}x{{}_{2}}{\\rm{,}}x{{}_{3}}{\\rm{,}}．．．{\\rm{,}}x{{}_{n}}\\right \\}，$ 若其中最小值为 $x{{}_{{\\rm{m}}{\\rm{i}}{\\rm{n}}}}，$ 则用  $\\frac {x{{}_{i}}-x{{}_{{\\rm{m}}{\\rm{i}}{\\rm{n}}}}}{k}$ 替换数组中的每个数 $x{{}_{i}}\\left ({1\\leqslant i\\leqslant n}\\right )．$ 例如： 原数组为 $\\left \\{15,25,30,40,60\\right \\}$ ，其中最小值为15，那么 $\\left \\{0{\\rm{,}}1{\\rm{,}}\\frac {3}{2}{\\rm{,}}\\frac {5}{2}{\\rm{,}}\\frac {9}{2}\\right \\}$ 是它的“ $10-$ 映射变化”数组，这个数组的最大值是 $\\frac {9}{2}$（1）数组 $\\left \\{5,8,9\\right \\}$ 通过“ $4-$ 映射变化”得到的数组是_．（2）若数组 $\\left \\{2x,2x+5,6-x\\right \\}$ |的“ $6-$ 映射变化”数组的最大值为1，求x的值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\left \\{0,\\frac {3}{4},1\\right \\}$（2） $0$ 或 $\\frac {7}{3}$",
+    "values": [
+     "（1） $\\left \\{0,\\frac {3}{4},1\\right \\}$（2） $0$ 或 $\\frac {7}{3}$"
+    ],
+    "expected": "（1） $\\left \\{0,\\frac {3}{4},1\\right \\}$（2） $0$ 或 $\\frac {7}{3}$",
+    "reference": "（1） $\\left \\{0,\\frac {3}{4},1\\right \\}$（2） $0$ 或 $\\frac {7}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：数组 $\\left \\{5,8,9\\right \\}$ ，最小时为 $5$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴“ $4-$ 映射变化”后分别为 $\\frac {5-5}{4}=0$ ， $\\frac {8-5}{4}=\\frac {3}{4}$ ， $\\frac {9-5}{4}=1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴数组 $\\left \\{5,8,9\\right \\}$ 通过“ $4-$ 映射变化”得到的数组是 $\\left \\{0,\\frac {3}{4},1\\right \\}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故答案为： $\\left \\{0,\\frac {3}{4},1\\right \\}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：∵ $2x<2x+5$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴最小数为 $2x$ 或 $6-x$ ，"
+    },
+    {
+     "step": 7,
+     "text": "当 $2x$ 为最小数时，这时 $2x<6-x$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $x<2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "数组 $\\left \\{2x,2x+5,6-x\\right \\}$ |的“ $6-$ 映射变化”后分别为 $\\frac {2x-2x}{6}=0$ ， $\\frac {2x+5-2x}{6}=\\frac {5}{6}$ ， $\\frac {6-x-2x}{6}=\\frac {6-3x}{6}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵“ $6-$ 映射变化”数组的最大值为1，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {6-3x}{6}=1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "解得 $x=0$ ；"
+    },
+    {
+     "step": 13,
+     "text": "当 $6-x$ 为最小数时，这时 $2x>6-x$ ，"
+    },
+    {
+     "step": 14,
+     "text": "解得 $x>2$ ，"
+    },
+    {
+     "step": 15,
+     "text": "数组 $\\left \\{2x,2x+5,6-x\\right \\}$ |的“ $6-$ 映射变化”后数组的最大值为 $\\frac {2x+5-\\left ({6-x}\\right )}{6}=1$ ，"
+    },
+    {
+     "step": 16,
+     "text": "解得 $x=\\frac {7}{3}$ ；"
+    },
+    {
+     "step": 17,
+     "text": "综上所述，x的值为 $0$ 或 $\\frac {7}{3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式",
+    "knowledge_points": [
+     "解一元一次不等式",
+     "解一元一次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3cce50bac8af4848a19a3543d1ed844a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解不等式 $5-\\frac {x-2}{2}\\mathrm{>}1+\\frac {x}{3}$ ，并写出它的所有正整数解．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$x<6$ ，不等式的正整数解为：1，2，3，4，5",
+    "values": [
+     "$x<6$ ，不等式的正整数解为：1，2，3，4，5"
+    ],
+    "expected": "$x<6$ ，不等式的正整数解为：1，2，3，4，5",
+    "reference": "$x<6$ ，不等式的正整数解为：1，2，3，4，5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "：去分母，得 $30-3\\left ({x-2}\\right )\\mathrm{>}6+2x$ ，"
+    },
+    {
+     "step": 2,
+     "text": "去括号，得 $30-3x+6\\mathrm{>}6+2x$ ，"
+    },
+    {
+     "step": 3,
+     "text": "移项，得 $-3x-2x\\mathrm{>}6-6-30$ ，"
+    },
+    {
+     "step": 4,
+     "text": "合并同类项，得 $-5x\\mathrm{>}-30$ ，"
+    },
+    {
+     "step": 5,
+     "text": "系数化为1，得 $x<6$ ，"
+    },
+    {
+     "step": 6,
+     "text": "则不等式的正整数解为：1，2，3，4，5．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式",
+    "knowledge_points": [
+     "解一元一次不等式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:14b7e26b234e4f5fa613c1e608aef8b3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "若一元一次方程的解在一元一次不等式组解集范围内，则称该一元一次方程为该不等式组的“友好方程”，例如：方程的 $2x-4=0$ 解为 $x=2$ ．不等式组 $\\begin{cases}x-1>0\\\\x0\\\\xx-1\\\\3\\left ({x-2}\\right )-x\\leqslant 4\\end{cases}$ 为“友好方程”；​​​​​​​‌(2)若关于 $x$ 的方程 $2x-k=4$ 是不等式组 $\\begin{cases}3x+1>2x\\\\3\\left ({x-1}\\right )\\geqslant 2\\left ({2x+1}\\right )-10\\end{cases}$ 的“友好方程”，求 $k$ 的取值范围；(3)若关于 $x$ 的方程 $x+3-4m=0$ 是关于 $x$ 的不等式组 $\\begin{cases}x+3m>3m\\\\x-m\\leqslant 2m{{+}}{{1}}\\end{cases}$ 的“友好方程”，且此时不等式组有3个整数解，试求 $m$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $x-3=0$ （答案不唯一）(2) $-6<k\\leqslant 6$(3) $\\frac {3}{4}<m<1$",
+    "values": [
+     "(1) $x-3=0$ （答案不唯一）(2) $-6<k\\leqslant 6$(3) $\\frac {3}{4}<m<1$"
+    ],
+    "expected": "(1) $x-3=0$ （答案不唯一）(2) $-6<k\\leqslant 6$(3) $\\frac {3}{4}<m<1$",
+    "reference": "(1) $x-3=0$ （答案不唯一）(2) $-6<k\\leqslant 6$(3) $\\frac {3}{4}<m<1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：解不等式 $2x-2>x-1{\\rm ，}$"
+    },
+    {
+     "step": 2,
+     "text": "得 $x>1{\\rm ，}$"
+    },
+    {
+     "step": 3,
+     "text": "解不等式 $3\\left ({x-2}\\right )-x\\leqslant 4{\\rm ，}$"
+    },
+    {
+     "step": 4,
+     "text": "得 $x\\leqslant 5{\\rm ，}$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 不等式组 $\\begin{cases}2x-2>x-1\\\\3\\left ({x-2}\\right )-x\\leqslant 4\\end{cases}$ 的解集为： $1<x\\leqslant 5{\\rm ，}$"
+    },
+    {
+     "step": 6,
+     "text": "$\\because x-3=0$ 的解为 $x=3{\\rm ，}$ 且 $1<3<5{\\rm ，}$"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore x-3=0$ 是不等式组 $\\begin{cases}2x-2>x-1\\\\3\\left ({x-2}\\right )-x\\leqslant 4\\end{cases}$ 的“友好方程”"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：解不等式 $3x+1>2x{\\rm ，}$"
+    },
+    {
+     "step": 9,
+     "text": "得 $x>-1{\\rm ，}$"
+    },
+    {
+     "step": 10,
+     "text": "解不等式 $3(x-1)\\geqslant 2(2x+1)-10{\\rm ，}$"
+    },
+    {
+     "step": 11,
+     "text": "得 $x\\leqslant 5{\\rm ，}$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\begin{cases}3x+1>2x\\\\3(x-1)\\geqslant 2(2x+1)-10\\end{cases}$ 的解集为： $-1<x\\leqslant 5{\\rm ，}$"
+    },
+    {
+     "step": 13,
+     "text": "关于 $x$ 的方程 $2x-k=4$ 的解为： $x=\\frac {1}{2}k+2{\\rm ，}$"
+    },
+    {
+     "step": 14,
+     "text": "∵关于 $x$ 的方程 $2x-k=4$ 是不等式组 $\\begin{cases}3x+1>2x\\\\3(x-1)\\geqslant 2(2x+1)-10\\end{cases}$ 的“友好方程”，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $x=\\frac {1}{2}k+2$ 在 $-1<x\\leqslant 5$ 范围内，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $-1<\\frac {1}{2}k+2\\leqslant 5{\\rm ，}$"
+    },
+    {
+     "step": 17,
+     "text": "解得： $-6<k\\leqslant 6$ ；"
+    },
+    {
+     "step": 18,
+     "text": "（3）解：解不等式 $x+3m>3m{\\rm ，}$"
+    },
+    {
+     "step": 19,
+     "text": "得 $x>0{\\rm ，}$"
+    },
+    {
+     "step": 20,
+     "text": "解不等式 $x-m\\leqslant 2m+1{\\rm ，}$"
+    },
+    {
+     "step": 21,
+     "text": "得 $x\\leqslant 3m+1{\\rm ，}$"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\begin{cases}x+3m>3m\\\\x-m\\leqslant 2m+1\\end{cases}$ 的解集为： $0<x\\leqslant 3m+1{\\rm ，}$"
+    },
+    {
+     "step": 23,
+     "text": "∵此时不等式组有3个整数解，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $3\\leqslant 3m+1<4{\\rm ，}$"
+    },
+    {
+     "step": 25,
+     "text": "解得： $\\frac {2}{3}\\leqslant m<1$"
+    },
+    {
+     "step": 26,
+     "text": "关于 $x$ 的方程 $x+3-4m=0$ 的解为 $x=4m-3{\\rm ，}$"
+    },
+    {
+     "step": 27,
+     "text": "∵关于 $x$ 的方程 $x+3-4m=0$ 是不等式组 $\\begin{cases}x+3m>3m\\\\x-m\\leqslant 2m{{+}}{{1}}\\end{cases}$ 的“友好方程”，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $x=4m-3$ 在 $0<x\\leqslant 3m+1$ 范围内，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $0<4m-3\\leqslant 3m+1{\\rm ，}$"
+    },
+    {
+     "step": 30,
+     "text": "解得： $\\frac {3}{4}<m\\leqslant 4{\\rm ，}$"
+    },
+    {
+     "step": 31,
+     "text": "综上所述 ${\\rm ，}\\frac {3}{4}<m<1$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式",
+    "knowledge_points": [
+     "解一元一次不等式",
+     "解一元一次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

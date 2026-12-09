@@ -1,0 +1,1732 @@
+{
+ "items": [
+  {
+   "idempotency_key": "medical:疾病控制:252_卫生统计学（1）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "实验设计中，交叉设计的适用条件不包括",
+   "options": [
+    {
+     "key": "A",
+     "text": "受试对象病情稳定，无自愈倾向"
+    },
+    {
+     "key": "B",
+     "text": "受试对象依从性好"
+    },
+    {
+     "key": "C",
+     "text": "两种处理方法无carry-over效应"
+    },
+    {
+     "key": "D",
+     "text": "病程较短的急性疾病"
+    },
+    {
+     "key": "E",
+     "text": "可采用盲法减少偏倚"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "交叉设计是特殊的自身对照设计，受试对象需先后接受多种处理，其适用条件包括：病情稳定、无自愈倾向（避免疾病自身变化干扰结果）、依从性好、处理间无carry-over效应（前一种处理不影响后一种处理的效应），且尽量采用盲法。病程较短的急性疾病因疾病自身转归快，无法满足交叉设计的时序要求，不适合采用该设计。A、B、C、E选项均为交叉设计的适用条件或要求。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "252_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:252_卫生统计学（1）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "在成组设计多个独立样本的非参数比较中（如Kruskal-WallisH检验），若检验结果拒绝H0（即认为各总体分布位置不全相同），下一步通常需要进行的分析是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "t检验"
+    },
+    {
+     "key": "B",
+     "text": "方差分析"
+    },
+    {
+     "key": "C",
+     "text": "Nemenyi法"
+    },
+    {
+     "key": "D",
+     "text": "Pearson相关分析"
+    },
+    {
+     "key": "E",
+     "text": "χ检验"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当Kruskal-WallisH检验得出“总体分布位置不全相同”的结论后，需进行事后多重比较（posthocmultiplecomparisons），以明确具体是哪些组之间存在差异。Nemenyi法是专门用于多组独立样本非参数检验（如Kruskal-Wallis检验、Friedman检验）的两两比较方法，适用于样本量相等或不等的资料。它基于秩次分布构造检验统计量，通过调整显著性水平来控制多重比较带来的Ⅰ类错误膨胀。选项A（t检验）和选项B（方差分析）均属于参数检验方法，要求数据满足正态性、方差齐性等条件，不适用于非参数检验后的两两比较。选项D（Pearson相关分析）用于衡量两个连续变量之间的线性相关程度，不涉及多组间的比较。选项E（χ检验）主要用于分类资料的关联性检验或分布比较，不适用于基于秩次的连续/等级资料的两两比较。因此，在Kruskal-WallisH检验拒绝 H0后，应采用C（Nemenyi法） 进行两两比较。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "252_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:252_卫生统计学（1）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "粗出生率的计算分母是",
+   "options": [
+    {
+     "key": "A",
+     "text": "年末总人口数"
+    },
+    {
+     "key": "B",
+     "text": "年平均人口数"
+    },
+    {
+     "key": "C",
+     "text": "15～49岁育龄妇女数"
+    },
+    {
+     "key": "D",
+     "text": "活产总数"
+    },
+    {
+     "key": "E",
+     "text": "新生儿总数"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "粗出生率是指某地某年平均每千人口中的活产总数，其计算公式为（某地某年活产总数/该地该年平均人口数）×1000‰，分母为年平均人口数。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "252_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:252_卫生统计学（1）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "若某指标仅过大异常，其参考值范围应制定为",
+   "options": [
+    {
+     "key": "A",
+     "text": "双侧范围"
+    },
+    {
+     "key": "B",
+     "text": "仅上限"
+    },
+    {
+     "key": "C",
+     "text": "仅下限"
+    },
+    {
+     "key": "D",
+     "text": "均数±标准差"
+    },
+    {
+     "key": "E",
+     "text": "中位数±四分位数间距"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "参考值范围的制定需根据指标异常的判断标准：若指标过大、过小均属异常，制定双侧范围；若指标过大异常，仅需制定上限（即小于该上限为正常）；若指标过小异常，仅需制定下限。均数±标准差、中位数±四分位数间距是描述数据特征的方式，并非参考值范围的制定类型，故正确答案为B。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "252_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:252_卫生统计学（1）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "下列哪种资料不适合用卡方检验",
+   "options": [
+    {
+     "key": "A",
+     "text": "两样本率的比较"
+    },
+    {
+     "key": "B",
+     "text": "多个样本构成比的比较"
+    },
+    {
+     "key": "C",
+     "text": "配对设计的分类资料"
+    },
+    {
+     "key": "D",
+     "text": "有序分类资料的组间比较"
+    },
+    {
+     "key": "E",
+     "text": "频数分布的拟合优度检验"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "卡方检验适用于无序分类资料的组间比较（如率、构成比）、配对分类资料的一致性检验及频数分布拟合优度检验；有序分类资料（如等级资料）的组间比较若采用卡方检验，会丢失等级的顺序信息，应采用秩和检验等非参数方法。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "252_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:267_卫生法律法规（1）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "关于精神障碍患者医疗费用保障，下列说法错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "医疗费用按规定由基本医疗保险基金支付"
+    },
+    {
+     "key": "B",
+     "text": "家庭经济困难的严重精神障碍患者参加医保可获资助"
+    },
+    {
+     "key": "C",
+     "text": "基本医疗保险支付后仍有困难的，可优先获得医疗救助"
+    },
+    {
+     "key": "D",
+     "text": "精神障碍患者医疗费用均由财政全额负担"
+    },
+    {
+     "key": "E",
+     "text": "实现医保支付费用由医疗机构与医保经办机构直接结算"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "精神障碍患者的医疗费用主要按国家社会保险规定由基本医疗保险基金支付，并非均由财政全额负担，D项表述错误。A、B、C、E项均是对患者医疗费用保障的具体规定，旨在减轻患者及家庭的经济负担，保障其获得必要的医疗服务。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "267_卫生法律法规（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:267_卫生法律法规（1）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "职业病防治工作的核心方针是",
+   "options": [
+    {
+     "key": "A",
+     "text": "治疗为主、防治结合"
+    },
+    {
+     "key": "B",
+     "text": "预防为主、防治结合"
+    },
+    {
+     "key": "C",
+     "text": "分类管理、重点防控"
+    },
+    {
+     "key": "D",
+     "text": "综合治理、全程干预"
+    },
+    {
+     "key": "E",
+     "text": "监测为主、及时处置"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "职业病防治工作的核心方针是预防为主、防治结合，强调从源头控制职业病危害，同时兼顾已发生职业病的治疗与管理，这是保障劳动者健康权益的根本原则，也是职业病防治工作的指导思想。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "267_卫生法律法规（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:267_卫生法律法规（1）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "单位和个人违反《中华人民共和国传染病防治法》，导致传染病传播、流行并给他人造成损害的，应承担的法律责任是",
+   "options": [
+    {
+     "key": "A",
+     "text": "仅行政责任"
+    },
+    {
+     "key": "B",
+     "text": "仅刑事责任"
+    },
+    {
+     "key": "C",
+     "text": "民事责任"
+    },
+    {
+     "key": "D",
+     "text": "无需承担责任"
+    },
+    {
+     "key": "E",
+     "text": "行政责任和刑事责任叠加"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "单位和个人违反本法规定，导致传染病传播、流行，给他人人身、财产造成损害的，应当依法承担民事责任。行政责任适用于相关部门或机构未履行法定职责等情形，刑事责任适用于构成犯罪的严重违法行为，本题明确指向“给他人造成损害”，故核心责任为民事责任。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "267_卫生法律法规（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:268_卫生法律法规（2）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "用人单位与劳动者订立劳动合同时，应当如实告知的核心内容不包括",
+   "options": [
+    {
+     "key": "A",
+     "text": "工作过程中可能产生的职业病危害"
+    },
+    {
+     "key": "B",
+     "text": "职业病危害的后果"
+    },
+    {
+     "key": "C",
+     "text": "职业病防护措施"
+    },
+    {
+     "key": "D",
+     "text": "职业病相关的行业平均工资标准"
+    },
+    {
+     "key": "E",
+     "text": "职业病待遇"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用人单位与劳动者订立劳动合同时，必须如实告知工作过程中可能产生的职业病危害、危害后果、防护措施及待遇等关键信息，并在劳动合同中明确写明，不得隐瞒或欺骗。行业平均工资标准不属于职业病防治相关的法定告知内容，与职业病危害防护和劳动者健康保障无直接关联。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "268_卫生法律法规（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:268_卫生法律法规（2）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "下列单位中，不属于法定应当制定突发公共卫生事件应急预案并组织演练的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "医疗卫生机构"
+    },
+    {
+     "key": "B",
+     "text": "大型商场"
+    },
+    {
+     "key": "C",
+     "text": "学校、托育机构"
+    },
+    {
+     "key": "D",
+     "text": "车站、港口、机场"
+    },
+    {
+     "key": "E",
+     "text": "养老机构、康复机构"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "法定应当制定应急预案并组织演练的单位包括医疗卫生机构、学校、托育机构、养老机构、康复机构等福利机构、大型体育场馆、监管场所、车站港口机场、风险源管理使用单位等。大型商场不属于法定必须制定应急预案的单位，鼓励其根据实际情况自行制定，但并非法定义务。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "268_卫生法律法规（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:268_卫生法律法规（2）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "医疗机构未按照规定封存、保管病历资料和实物，情节严重的，应对相关责任人员给予",
+   "options": [
+    {
+     "key": "A",
+     "text": "警告"
+    },
+    {
+     "key": "B",
+     "text": "罚款"
+    },
+    {
+     "key": "C",
+     "text": "行政处分或纪律处分"
+    },
+    {
+     "key": "D",
+     "text": "吊销执业证书"
+    },
+    {
+     "key": "E",
+     "text": "刑事处罚"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "医疗机构违反规定，存在未按要求封存、保管病历资料和实物等情形，情节严重的，卫生行政部门会对负有责任的主管人员和其他直接责任人员依法给予行政处分或者纪律处分。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "268_卫生法律法规（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:268_卫生法律法规（2）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "关于精神障碍患者合法权益的保护，下列说法错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "人格尊严、人身和财产安全不受侵犯"
+    },
+    {
+     "key": "B",
+     "text": "教育、劳动、医疗等合法权益受法律保护"
+    },
+    {
+     "key": "C",
+     "text": "病历资料等隐私信息应严格保密，无例外情况"
+    },
+    {
+     "key": "D",
+     "text": "不得歧视、侮辱、虐待精神障碍患者"
+    },
+    {
+     "key": "E",
+     "text": "不得非法限制精神障碍患者的人身自由"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "精神障碍患者的姓名、肖像、病历资料等可能推断其身份的信息需予以保密，但依法履行职责需要公开的除外，并非无例外情况。其他选项均是对患者合法权益的明确保护规定，是维护患者尊严和权益的重要内容。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "268_卫生法律法规（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:268_卫生法律法规（2）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "国家鼓励率先献血、为树立社会新风尚作表率的人群不包括",
+   "options": [
+    {
+     "key": "A",
+     "text": "国家工作人员"
+    },
+    {
+     "key": "B",
+     "text": "现役军人"
+    },
+    {
+     "key": "C",
+     "text": "高等学校在校学生"
+    },
+    {
+     "key": "D",
+     "text": "企业高级管理人员"
+    },
+    {
+     "key": "E",
+     "text": "军队文职人员"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "国家鼓励国家工作人员、现役军人和高等学校在校学生率先献血，这类人群具有较好的社会影响力和示范作用，其率先参与无偿献血能够带动更多适龄公民积极参与，推动无偿献血工作的开展。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "268_卫生法律法规（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:269_卫生法律法规（3）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "传染病暴发、流行时，县级以上地方人民政府可采取的紧急措施不包括",
+   "options": [
+    {
+     "key": "A",
+     "text": "限制人群聚集活动"
+    },
+    {
+     "key": "B",
+     "text": "停工、停业、停课"
+    },
+    {
+     "key": "C",
+     "text": "封闭被污染的公共饮用水源"
+    },
+    {
+     "key": "D",
+     "text": "强制征用个人全部财产"
+    },
+    {
+     "key": "E",
+     "text": "控制或扑杀染疫家畜家禽"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "传染病暴发、流行时，县级以上地方人民政府可采取限制人群聚集、停工停课、封闭污染水源、扑杀染疫动物等紧急措施。临时征用房屋、交通工具及相关设施设备需依法给予补偿且能返还的及时返还，并非强制征用个人全部财产，后者超出法定权限，故为正确答案。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "269_卫生法律法规（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:269_卫生法律法规（3）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "根据相关规定，提倡自愿献血的健康公民年龄范围是",
+   "options": [
+    {
+     "key": "A",
+     "text": "16周岁至50周岁"
+    },
+    {
+     "key": "B",
+     "text": "18周岁至55周岁"
+    },
+    {
+     "key": "C",
+     "text": "20周岁至60周岁"
+    },
+    {
+     "key": "D",
+     "text": "18周岁至60周岁"
+    },
+    {
+     "key": "E",
+     "text": "20周岁至55周岁"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "为保障献血者身体健康和血液质量，国家提倡18周岁至55周岁的健康公民自愿献血，该年龄范围的公民身体机能相对稳定，献血对自身健康影响较小，同时能满足临床用血需求。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "269_卫生法律法规（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:269_卫生法律法规（3）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "国家对下列哪类药品实行特殊管理？",
+   "options": [
+    {
+     "key": "A",
+     "text": "中成药"
+    },
+    {
+     "key": "B",
+     "text": "化学原料药"
+    },
+    {
+     "key": "C",
+     "text": "麻醉药品"
+    },
+    {
+     "key": "D",
+     "text": "非处方药"
+    },
+    {
+     "key": "E",
+     "text": "中药材"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "麻醉药品具有成瘾性等特殊风险，若管理不当会危害公众健康和社会秩序，因此国家对其实行特殊管理，专门制定管理办法规范其研制、生产、经营、使用等各个环节。中成药、化学原料药、非处方药、中药材均未纳入特殊管理范畴，按常规药品管理规定执行。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "269_卫生法律法规（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:269_卫生法律法规（3）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "医疗机构临床用血应当遵循的原则是",
+   "options": [
+    {
+     "key": "A",
+     "text": "优先保障重症患者用血"
+    },
+    {
+     "key": "B",
+     "text": "合理、科学，避免浪费和滥用"
+    },
+    {
+     "key": "C",
+     "text": "按需供应，不限量使用"
+    },
+    {
+     "key": "D",
+     "text": "优先使用无偿献血者的血液"
+    },
+    {
+     "key": "E",
+     "text": "优先满足急诊患者用血"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "医疗机构临床用血需制定用血计划，遵循合理、科学的原则，不得浪费和滥用血液，同时应积极推行按血液成份针对医疗实际需要输血，提高血液使用效率，保障临床用血的合理分配和有效利用。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "269_卫生法律法规（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:331_历年习题（共用题干单选题）（1）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "某地盛产青皮甘蔗，每年冬季甘蔗成熟后，随着吃甘蔗人数的增加，儿童发生咳嗽、哮喘伴发热、皮疹等症状的人数也同步增加，一般于10天左右自愈。O157：H7大肠杆菌感染有明显的季节性，发病高峰为",
+   "options": [
+    {
+     "key": "A",
+     "text": "1～3月"
+    },
+    {
+     "key": "B",
+     "text": "3～6月"
+    },
+    {
+     "key": "C",
+     "text": "4～5月"
+    },
+    {
+     "key": "D",
+     "text": "6～9月"
+    },
+    {
+     "key": "E",
+     "text": "9～12月"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1、O157：H7大肠杆菌感染有明显的季节性，发病高峰为夏秋季2、青皮甘蔗上有感染性蛔虫卵3、经无害化处理的人粪肥和化肥4、未削洗干净就吃"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "331_历年习题（共用题干单选题）（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:331_历年习题（共用题干单选题）（1）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "某地盛产青皮甘蔗，每年冬季甘蔗成熟后，随着吃甘蔗人数的增加，儿童发生咳嗽、哮喘伴发热、皮疹等症状的人数也同步增加，一般于10天左右自愈。导致该症状发生是由于误食了",
+   "options": [
+    {
+     "key": "A",
+     "text": "钩虫卵"
+    },
+    {
+     "key": "B",
+     "text": "鞭虫卵"
+    },
+    {
+     "key": "C",
+     "text": "蛔虫卵"
+    },
+    {
+     "key": "D",
+     "text": "受精蛔虫卵"
+    },
+    {
+     "key": "E",
+     "text": "感染性蛔虫卵"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1、O157：H7大肠杆菌感染有明显的季节性，发病高峰为夏秋季2、青皮甘蔗上有感染性蛔虫卵3、经无害化处理的人粪肥和化肥4、未削洗干净就吃"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "331_历年习题（共用题干单选题）（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:331_历年习题（共用题干单选题）（1）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "某地盛产青皮甘蔗，每年冬季甘蔗成熟后，随着吃甘蔗人数的增加，儿童发生咳嗽、哮喘伴发热、皮疹等症状的人数也同步增加，一般于10天左右自愈。施用哪种肥料的甘蔗，人吃了被感染的机会最少",
+   "options": [
+    {
+     "key": "A",
+     "text": "新鲜人粪便"
+    },
+    {
+     "key": "B",
+     "text": "新鲜人粪便和化肥混用"
+    },
+    {
+     "key": "C",
+     "text": "以人粪、尿为主作为基肥或追肥"
+    },
+    {
+     "key": "D",
+     "text": "施用经无害化处理的人粪肥或化肥"
+    },
+    {
+     "key": "E",
+     "text": "以上都不是"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1、O157：H7大肠杆菌感染有明显的季节性，发病高峰为夏秋季2、青皮甘蔗上有感染性蛔虫卵3、经无害化处理的人粪肥和化肥4、未削洗干净就吃"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "331_历年习题（共用题干单选题）（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:331_历年习题（共用题干单选题）（1）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "某地盛产青皮甘蔗，每年冬季甘蔗成熟后，随着吃甘蔗人数的增加，儿童发生咳嗽、哮喘伴发热、皮疹等症状的人数也同步增加，一般于10天左右自愈。导致误食感染是由于",
+   "options": [
+    {
+     "key": "A",
+     "text": "甘蔗未削洗干净就吃"
+    },
+    {
+     "key": "B",
+     "text": "甘蔗太新鲜，应该存放10天左右"
+    },
+    {
+     "key": "C",
+     "text": "儿童吃易感染，不能吃。成人吃不会发生"
+    },
+    {
+     "key": "D",
+     "text": "吃了甘蔗露出地面的几节"
+    },
+    {
+     "key": "E",
+     "text": "以上都不是"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1、O157：H7大肠杆菌感染有明显的季节性，发病高峰为夏秋季2、青皮甘蔗上有感染性蛔虫卵3、经无害化处理的人粪肥和化肥4、未削洗干净就吃"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "331_历年习题（共用题干单选题）（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:331_历年习题（共用题干单选题）（1）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "女性，42岁。间歇性寒战、高热、出汗2周就诊。体检∶轻度贫血貌，肝肋下可及，脾肋下2cm，质中，无压痛。怀疑为疟疾，通常首选辅助检查是",
+   "options": [
+    {
+     "key": "A",
+     "text": "厚滴血涂片"
+    },
+    {
+     "key": "B",
+     "text": "血常规"
+    },
+    {
+     "key": "C",
+     "text": "流行病学调查"
+    },
+    {
+     "key": "D",
+     "text": "骨髓穿刺涂片"
+    },
+    {
+     "key": "E",
+     "text": "血清间接荧光抗体测定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "3.诊断疟疾最好方法是在厚滴血片检查，据认为其阳性率比薄血片检查要高出2～3倍。骨髓涂片检查疟原虫其阳性率较外周血片高，但不作首选。流行病学资料有辅助诊断价值，但不作确诊依据。血清学检查在发病后1周出现阳性，持续1～2年后才转阴，在2年内的疟疾显性或隐性感染均可出现阳性，故无诊断价值，只用于疟疾的回顾性诊断，献血员检查和流行病学调查等。如流行病学资料、临床表现均支持疟疾诊断，但未能查到疟原虫，可行氯喹3天治疗试验，一般在服药后24～48小时后发热被控制，而未再发作者可拟诊为疟疾。伯氨喹作用于红细胞外期疟原虫，并能杀灭配子体，只能用作预防复发和防止传播，不能控制症状，故不用于治疗试验。乙胺嘧啶对红细胞前期疟原虫有抑制作用，是较好的病因预防药，并能抑制红细胞内期未成熟的裂殖体，但对已成熟的裂殖体则无作用，不能满意控制症状，亦不用于治疗试验。病人服用3天氯喹，杀灭了红细胞内期的裂殖体，控制了症状。但病人体内红细胞外期疟原虫，休眠子及红细胞内未成熟的裂殖体（滋养体）依然存在，只不过是处于休止期，此期从每年12月直到次年3～4月间。一旦机体免疫力降低，疟疾将复发。如献血可引起受血者疟疾初发，在休止期服用乙胺嘧啶加伯氨喹，既可杀灭血中残存的红细胞内期未成熟裂殖体，又可杀灭红细胞外期疟原虫和配子体。既可防止病人复发，又可避免受血者感染疟疾。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "331_历年习题（共用题干单选题）（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:364_考点特训（单选题）（10）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "人体内华支睾吸虫自囊蚴发育至成虫需要时间",
+   "options": [
+    {
+     "key": "A",
+     "text": "10～20d"
+    },
+    {
+     "key": "B",
+     "text": "21～40d"
+    },
+    {
+     "key": "C",
+     "text": "41～60d"
+    },
+    {
+     "key": "D",
+     "text": "1个月左右"
+    },
+    {
+     "key": "E",
+     "text": "半年以上"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "从囊蚴进入终宿主体内至发育为成虫，随宿主种类而异，犬、猫需20～30d，鼠平均21d，人约需1个月。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "364_考点特训（单选题）（10）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:364_考点特训（单选题）（10）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "寄生虫幼虫时期或无性生殖阶段寄生的宿主，称为",
+   "options": [
+    {
+     "key": "A",
+     "text": "保虫宿主"
+    },
+    {
+     "key": "B",
+     "text": "终宿主"
+    },
+    {
+     "key": "C",
+     "text": "中间宿主"
+    },
+    {
+     "key": "D",
+     "text": "储存宿主"
+    },
+    {
+     "key": "E",
+     "text": "转续宿主"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "中间宿主是寄生虫幼虫时期或无性生殖阶段寄生的宿主。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "364_考点特训（单选题）（10）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:364_考点特训（单选题）（10）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "确诊伤寒、副伤寒血清特异性抗原阳性的依据：伤寒、副伤寒鞭毛抗体凝集效价",
+   "options": [
+    {
+     "key": "A",
+     "text": "≥1∶40"
+    },
+    {
+     "key": "B",
+     "text": "≥1∶50"
+    },
+    {
+     "key": "C",
+     "text": "≥1∶80"
+    },
+    {
+     "key": "D",
+     "text": "≥1∶160"
+    },
+    {
+     "key": "E",
+     "text": "≥1∶320"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "伤寒、副伤寒诊断标准规定，抗体凝集效价＞1∶160，有诊断意义。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "364_考点特训（单选题）（10）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:364_考点特训（单选题）（10）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "长期并殖吸虫感染极少发生的病理改变是",
+   "options": [
+    {
+     "key": "A",
+     "text": "肺癌"
+    },
+    {
+     "key": "B",
+     "text": "化脓性肌炎"
+    },
+    {
+     "key": "C",
+     "text": "视神经受损"
+    },
+    {
+     "key": "D",
+     "text": "皮下肿块"
+    },
+    {
+     "key": "E",
+     "text": "腹部器官广泛炎症、粘连"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "并殖吸虫可侵害人体内各脏器，导致器官受损。①胸肺型：可有肺炎、渗出性胸膜炎、胸腔积液、胸膜粘连、心包炎、心包积液等；②腹型：腹部器官广泛炎症、粘连、腹膜炎、腹水、肝大。③皮下包块型：游走型皮下包块。④脑脊髓型：脑渗出性炎症、脑水肿、脑囊肿；癔病发作、癫痫、瘫痪；视神经受损、蛛网膜下腔出血。⑤其他型。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "364_考点特训（单选题）（10）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:364_考点特训（单选题）（10）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "我国发展城市社区卫生服务的目标是",
+   "options": [
+    {
+     "key": "A",
+     "text": "2000年，建成较为完善的社区卫生服务体系"
+    },
+    {
+     "key": "B",
+     "text": "2005年，建成较为完善的社区卫生服务体系"
+    },
+    {
+     "key": "C",
+     "text": "2010年，建成较为完善的社区卫生服务体系"
+    },
+    {
+     "key": "D",
+     "text": "2015年，建成较为完善的社区卫生服务体系"
+    },
+    {
+     "key": "E",
+     "text": "2020年，建成较为完善的社区卫生服务体系"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "我国发展城市社区卫生服务的目标是到2010年，建成较为完善的社区卫生服务体系。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "364_考点特训（单选题）（10）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:372_考前冲刺（6）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "弥漫性甲状腺肿一般属于地方性甲状腺肿的",
+   "options": [
+    {
+     "key": "A",
+     "text": "中期阶段的形态学变化"
+    },
+    {
+     "key": "B",
+     "text": "晚期阶段的形态学变化"
+    },
+    {
+     "key": "C",
+     "text": "中后期阶段的形态学变化"
+    },
+    {
+     "key": "D",
+     "text": "早期阶段的形态学变化"
+    },
+    {
+     "key": "E",
+     "text": "以上都不是"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "弥漫性甲状腺肿一般属于地方性甲状腺肿的早期阶段，为代偿性增生。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "372_考前冲刺（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:372_考前冲刺（6）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "能引起食物中毒的细菌为",
+   "options": [
+    {
+     "key": "A",
+     "text": "肺炎链球菌"
+    },
+    {
+     "key": "B",
+     "text": "B群链球菌"
+    },
+    {
+     "key": "C",
+     "text": "变异链球菌"
+    },
+    {
+     "key": "D",
+     "text": "铜绿假单胞菌"
+    },
+    {
+     "key": "E",
+     "text": "金黄色葡萄球菌"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "引起细菌性食物中毒的常见细菌包括：沙门菌、志贺氏菌、副溶血性弧菌、致泻性大肠埃希菌、蜡样芽孢杆菌、葡萄球菌、肉毒梭菌等。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "372_考前冲刺（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:372_考前冲刺（6）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "下列不属于非语言传播形式的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "倾听"
+    },
+    {
+     "key": "B",
+     "text": "眼神"
+    },
+    {
+     "key": "C",
+     "text": "仪表服饰"
+    },
+    {
+     "key": "D",
+     "text": "时间和空间"
+    },
+    {
+     "key": "E",
+     "text": "类语言"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "人类运用非言语符号传递和交流信息的过程称非语言传播。主要形式有：①眼神；②表情；③身体姿势和手势；④身体距离；⑤气味；⑥服式与发型。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "372_考前冲刺（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:372_考前冲刺（6）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "下列哪种不是蝇可传播的疾病",
+   "options": [
+    {
+     "key": "A",
+     "text": "急性胃肠炎"
+    },
+    {
+     "key": "B",
+     "text": "乙型脑炎"
+    },
+    {
+     "key": "C",
+     "text": "痢疾"
+    },
+    {
+     "key": "D",
+     "text": "食物中毒"
+    },
+    {
+     "key": "E",
+     "text": "伤寒"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "蝇可机械地运动传播多种疾病，主要是肠道传染病，乙型脑炎是蚊传疾病。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "372_考前冲刺（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:疾病控制:372_考前冲刺（6）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_疾病控制",
+   "question_type": "choice",
+   "stem": "大骨节病是一种地方性、多发性骨关节病，其性质属",
+   "options": [
+    {
+     "key": "A",
+     "text": "退行性"
+    },
+    {
+     "key": "B",
+     "text": "肥大性"
+    },
+    {
+     "key": "C",
+     "text": "变态性"
+    },
+    {
+     "key": "D",
+     "text": "炎性"
+    },
+    {
+     "key": "E",
+     "text": "神经营养性"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "大骨节病是一种地方性、多发性、变形性骨关节病。关节变形特点是多发性、对称性非炎性增粗。我国根据病人关节增粗变形这一主要特征，叫做“大骨节病”。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "疾病控制",
+    "subject_key": "疾病控制",
+    "file": "372_考前冲刺（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  }
+ ]
+}

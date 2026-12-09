@@ -1,0 +1,325 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3c8d352928824fec84a000ead6e7f7f7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列运算中，不正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "（x+1）^{2}＝x^{2}+2x+1"
+    },
+    {
+     "key": "B",
+     "text": "（x^{2}）^{3}＝x^{5}"
+    },
+    {
+     "key": "C",
+     "text": "2x^{4}⋅3x^{2}＝6x^{6}"
+    },
+    {
+     "key": "D",
+     "text": "x^{2}÷x^{﹣1}＝x^{3}（x≠0）"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、原式＝x^{2}+2x+1，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、原式＝x^{6}，符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、原式＝6x^{6}，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、原式＝x^{3}，不符合题意，"
+    },
+    {
+     "step": 5,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "整式的混合运算",
+    "knowledge_points": [
+     "整式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e79888dbd52c44f28306e6504270a372",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "下列算式① $\\sqrt {9}=\\pm 3$ ；​​​​​​​‌② $(-\\frac {1}{3}){^{-2}}=9$ ；③ $2{^{6}}\\div 2{^{3}}=4$ ；④ $(\\sqrt {-2016}){^{2}}=2016$ ；⑤ $a+a=a{^{2}}$ ．运算结果正确的概率是 $($ 　　 $)$",
+   "options": [],
+   "answer": {
+    "value": "A．【分值】3",
+    "values": [
+     "A．【分值】3"
+    ],
+    "expected": "A．【分值】3",
+    "reference": "A．【分值】3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：① $\\sqrt {9}=3$ ，故此选项错误；"
+    },
+    {
+     "step": 2,
+     "text": "② $(-\\frac {1}{3}){^{-2}}=\\frac {1}{(-\\frac {1}{3}){^{2}}}=9$ ，正确；"
+    },
+    {
+     "step": 3,
+     "text": "③ $2{^{6}}\\div 2{^{3}}=2{^{3}}=8$ ，故此选项错误；"
+    },
+    {
+     "step": 4,
+     "text": "④ $(\\sqrt {-2016}){^{2}}=2016$ ，根号下为负数，无意义，故此选项错误；"
+    },
+    {
+     "step": 5,
+     "text": "⑤ $a+a=2a$ ，故此选项错误，"
+    },
+    {
+     "step": 6,
+     "text": "故运算结果正确的概率是： $\\frac {1}{5}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故选：A．"
+    },
+    {
+     "step": 8,
+     "text": "【点评】此题主要考查了二次根式的性质以及负整数指数幂的性质、同底数幂的除法运算、合并同类项、概率公式等知识，正确掌握相关运算法则是解题关键．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "整式的混合运算",
+    "knowledge_points": [
+     "整式的混合运算",
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:40506f8f3f5043c79b810995e09269a2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列计算或运算中，正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "a^{6}÷a^{2}＝a^{3}"
+    },
+    {
+     "key": "B",
+     "text": "(﹣2a^{2})^{3}＝﹣8a^{3}"
+    },
+    {
+     "key": "C",
+     "text": "(a﹣b)^{2}＝a^{2}﹣b^{2}"
+    },
+    {
+     "key": "D",
+     "text": "(a﹣3)(3+a)＝a^{2}﹣9"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A、原式＝a^{4}，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、原式＝﹣8a^{6}，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、原式＝a^{2}﹣2ab+b^{2}，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、原式＝a^{2}﹣9，符合题意，"
+    },
+    {
+     "step": 5,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "整式的混合运算",
+    "knowledge_points": [
+     "整式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:904a23bf718f47d2a6bd90623af8e225",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "先化简，再求值：（2a﹣b）^{2}﹣b（b﹣4a），其中a＝5，b＝﹣1．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "100",
+    "values": [
+     "100"
+    ],
+    "expected": "100",
+    "reference": "100"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：原式＝4a^{2}﹣4ab+b^{2}﹣b^{2}+4ab＝4a^{2}，"
+    },
+    {
+     "step": 2,
+     "text": "当a＝5时，原式＝100．"
+    },
+    {
+     "step": 3,
+     "text": "故答案为100．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "整式的混合运算",
+    "knowledge_points": [
+     "整式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b5eca6c622314e98a3773b38289f4475",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列运算正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a+2a{{}^{2}}=3a{{}^{3}}$"
+    },
+    {
+     "key": "B",
+     "text": "$a{{}^{7}}\\div a{{}^{4}}=a{{}^{3}}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\left ({a-2}\\right ){{}^{2}}=a{{}^{2}}-4$"
+    },
+    {
+     "key": "D",
+     "text": "$\\left ({3b}\\right ){{}^{2}}=6b{{}^{2}}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A、 $a+2a{{}^{2}}\\ne 3a{{}^{3}}$ ，故本选项不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、 $a{{}^{7}}\\div a{{}^{4}}=a{{}^{3}}$ ，故本选项符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、 $\\left ({a-2}\\right ){{}^{2}}=a{{}^{2}}-4a+4\\ne a{{}^{2}}-4$ ，故本选项不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、 $\\left ({3b}\\right ){{}^{2}}=9b{{}^{2}}\\ne 6b{{}^{2}}$ ，故本选项不符合题意."
+    },
+    {
+     "step": 5,
+     "text": "故选：B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "整式的混合运算",
+    "knowledge_points": [
+     "整式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

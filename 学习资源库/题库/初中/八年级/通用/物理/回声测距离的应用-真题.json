@@ -1,0 +1,382 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:9d8dbaf572124afbba9d59d0fc4597c3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，一辆汽车以72km/h的速度匀速驶向正前方的山崖，鸣笛3s后听到回声，已知声音在空气中的传播速度为340m/s，请问：（1）3s内声音传播的距离是多少？（2）3s内汽车行驶的路程是多少？（3）汽车听到回声时到山崖的距离是多少？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）1020m　（2）60m　（3）480m",
+    "values": [
+     "（1）1020m　（2）60m　（3）480m"
+    ],
+    "expected": "（1）1020m　（2）60m　（3）480m",
+    "reference": "（1）1020m　（2）60m　（3）480m"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由 $v=\\frac {s}{t}$ 可得，鸣笛声从发出到听到回声这段时间内通过的路程s_{2}=v_{2}t_{2}=340m/s×3s=1020m。"
+    },
+    {
+     "step": 2,
+     "text": "（2）已知汽车速度v_{1}=72km/h=20m/s，由 $v=\\frac {s}{t}$ 可得，3s内汽车行驶的路程s_{1}=v_{1}t_{1}=20m/s×3s=60m。"
+    },
+    {
+     "step": 3,
+     "text": "（3）听到回声时车离山崖距离 $s=\\frac {s{{}_{2}}-s{{}_{1}}}{2}=\\frac {1020{\\rm{m}}-60{\\rm{m}}}{2}=480{\\rm{m}}$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "回声测距离的应用",
+    "knowledge_points": [
+     "回声测距离的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:aa9cd8e68aac49ae9d50302038c8f9ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一辆客车在某高速公路上行驶，在经过某直线路段时，司机驾车做匀速直线运动。​​​​​​​‌司机发现其正要通过正前方高山悬崖下的隧道，于是鸣笛，经t_{1}=6秒后听到回声，听到回声后又行驶t_{2}=16秒，司机第二次鸣笛，又经t_{3}=2秒后听到回声，客车第一次鸣笛时与悬崖的距离为m；客车的速度为m/s。（假定声音在空气中的速度为340m/s）",
+   "options": [],
+   "answer": {
+    "value": "1122；34；",
+    "expected": "1122；34；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设客车第一次鸣笛时与悬崖的距离为L，客车匀速行驶的速度为v。根据题意可知，第一次鸣笛时客车到悬崖距离的2倍等于声音传播距离与客车行驶距离之和，即"
+    },
+    {
+     "step": 2,
+     "text": "$vt{{}_{1}}+v{{}_{声}}t{{}_{1}}=2L$ ①"
+    },
+    {
+     "step": 3,
+     "text": "听到回声后客车继续行驶t_{2}=16秒，司机第二次鸣笛，此时客车距离悬崖的距离为"
+    },
+    {
+     "step": 4,
+     "text": "$L-vt{{}_{1}}-vt{{}_{2}}$"
+    },
+    {
+     "step": 5,
+     "text": "根据题意可知，第二次鸣笛时客车到悬崖距离的2倍等于声音传播距离与客车行驶距离之和，即"
+    },
+    {
+     "step": 6,
+     "text": "$vt{{}_{3}}+v{{}_{声}}t{{}_{3}}=2\\times \\left ({L-vt{{}_{1}}-vt{{}_{2}}}\\right )$ ②"
+    },
+    {
+     "step": 7,
+     "text": "①式-②式则有"
+    },
+    {
+     "step": 8,
+     "text": "$v=\\frac {t{{}_{1}}-t{{}_{3}}}{t{{}_{1}}+2t{{}_{2}}+t{{}_{3}}}\\times v{{}_{声}}=\\frac {6{\\rm{s}}-2{\\rm{s}}}{6{\\rm{s}}+2\\times 16{\\rm{s}}+2{\\rm{s}}}\\times 340{\\rm{m}}{\\rm{/}}{\\rm{s}}=34{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 9,
+     "text": "客车第一次鸣笛时与悬崖的距离"
+    },
+    {
+     "step": 10,
+     "text": "$L=\\frac {vt{{}_{1}}+v{{}_{声}}t{{}_{1}}}{2}=\\frac {34{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times 6{\\rm{s}}+340{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times 6{\\rm{s}}}{2}=1122{\\rm{m}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "回声测距离的应用",
+    "knowledge_points": [
+     "回声测距离的应用",
+     "速度公式及其应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:64e7c542822d476292220aa32f29a652",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "交通部门常用测速仪来检测车速。​​​​​​​‌测速原理是测速仪前后两次发出并接收到被测车反射回的超声波信号，再根据两次信号的时间差，测出车速，如图甲。某次测速中，测速仪发出与接收超声波的情况如图乙所示，X表示超声波与测速仪之间的距离。（假设越声波的速度为340 m $/$ s，且保持不变）。求：(1)超声波第一次遇到被测汽车时被测汽车与测速仪之间的距离X_{1}为多少？(2)超声波第二次遇到被测汽车时被测汽车与测速仪之间的距离X_{2}为多少？(3)被测汽车在这段时间内的平均速度为多少？(4)若此路段限速为50km/h，该被测汽车是否超速？",
+   "options": [],
+   "answer": {
+    "value": "(1)54.4m；(2)40.8m；(3)14.17m/s；(4)超速",
+    "values": [
+     "(1)54.4m；(2)40.8m；(3)14.17m/s；(4)超速"
+    ],
+    "expected": "(1)54.4m；(2)40.8m；(3)14.17m/s；(4)超速",
+    "reference": "(1)54.4m；(2)40.8m；(3)14.17m/s；(4)超速"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)由图知，汽车第一次遇到测速仪发出的超声波时，经过的时间为"
+    },
+    {
+     "step": 2,
+     "text": "t_{1}=0.16s"
+    },
+    {
+     "step": 3,
+     "text": "由 $v=\\frac {s}{t}$ 可得汽车此时与测速仪之间的距离"
+    },
+    {
+     "step": 4,
+     "text": "$X{{}_{1}}=v{{}_{声}}t{{}_{1}}=340{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times 0.16{\\rm{s}}=54.4{\\rm{m}}$"
+    },
+    {
+     "step": 5,
+     "text": "(2)由图知，汽车第二次接收到超声波时，经过的时间为为0.12s，由 $v=\\frac {s}{t}$ 可得汽车此时与测速仪之间的距离"
+    },
+    {
+     "step": 6,
+     "text": "$X{{}_{2}}=v{{}_{声}}t{{}_{2}}=340{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times 0.12{\\rm{s}}=40.8{\\rm{m}}$"
+    },
+    {
+     "step": 7,
+     "text": "(3)汽车遇到两次超声波信号距离测速仪的距离差"
+    },
+    {
+     "step": 8,
+     "text": "$ΔX=X{{}_{1}}-X{{}_{2}}=54.4{\\rm{m}}-40.8{\\rm{m}}=13.6{\\rm{m}}$"
+    },
+    {
+     "step": 9,
+     "text": "汽车遇到两次超声波信号经过的时间"
+    },
+    {
+     "step": 10,
+     "text": "$Δt=1.12{\\rm{s}}-0.16{\\rm{s}}=0.96{\\rm{s}}$"
+    },
+    {
+     "step": 11,
+     "text": "则被测汽车在这段时间内的平均速度"
+    },
+    {
+     "step": 12,
+     "text": "$v=\\frac {ΔX}{Δt}=\\frac {13.6{\\rm{m}}}{0.96{\\rm{s}}}\\approx 14.17{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 13,
+     "text": "(4)若此路段限速为"
+    },
+    {
+     "step": 14,
+     "text": "$50{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}\\approx 13.89{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 15,
+     "text": "小于车的速度，所以被测汽车超速。"
+    },
+    {
+     "step": 16,
+     "text": "答：(1)超声波第一次遇到被测汽车时被测汽车与测速仪之间的距离X_{1}为54.4m；"
+    },
+    {
+     "step": 17,
+     "text": "(2)超声波第二次遇到被测汽车时被测汽车与测速仪之间的距离X_{2}为40.8m；"
+    },
+    {
+     "step": 18,
+     "text": "(3)被测汽车在这段时间内的平均速度为14.17m/s；"
+    },
+    {
+     "step": 19,
+     "text": "(4)若此路段限速为50km/h，该被测汽车超速。"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "回声测距离的应用",
+    "knowledge_points": [
+     "回声测距离的应用",
+     "速度公式及其应用",
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3b17a5d39de44cb09a7a92da3d8d42e1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "通过（选填“超声波”或“次声波”）传递的信息判断地震的方位和强度。​​​​​​​‌用超声测位仪向海底垂直发射声波，经4s后收到声波，如果海水中声音的传播速度为1500m/s，此处海水深度为km。不能用这种方法测量地月距离的原因是。",
+   "options": [],
+   "answer": {
+    "value": "次声波；3；声音不能在真空中传播",
+    "values": [
+     "次声波；3；声音不能在真空中传播"
+    ],
+    "expected": "次声波；3；声音不能在真空中传播",
+    "reference": "次声波；3；声音不能在真空中传播"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "通过声学仪器接收到的次声波等信息，判断地震的方位和强度；超声波从海面到海底用的时间：t＝ $\\frac {1}{2}$ ×4s＝2s；由 $v=\\frac {s}{t}$ 得该处海水的深度：s＝vt＝1500m/s×2s＝3000m＝3km；因为地球到月球之间是真空，声音的传播需要介质，声音不能在真空中传播，所以用超声波测量法不能测量地球到月球之间的距离。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "回声测距离的应用",
+    "knowledge_points": [
+     "回声测距离的应用",
+     "次声波的特点",
+     "声音的传播条件"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a80cf1e45d3940abae9e809515cda748",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，2020年11月10日8时12分，我国“奋斗者”号载人潜水器，坐底马里亚纳海沟，其下潜的速度为20m/s，从接触水面开始计时，51s时向海底发射一束超声波，13s后收到信息，（超声波在海水中的速度是1500m/s），求：（1）从发射超声波到13s后收到信息，超声波传播的路程；（2）从发射超声波到13s后收到信息，“奋斗者”号下潜的深度；（3）收到信息时，“奋斗者”号距海底的距离；（4）此海域的深度。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）19500m；（2）260m；（3）9620m；（4）10900m",
+    "values": [
+     "（1）19500m；（2）260m；（3）9620m；（4）10900m"
+    ],
+    "expected": "（1）19500m；（2）260m；（3）9620m；（4）10900m",
+    "reference": "（1）19500m；（2）260m；（3）9620m；（4）10900m"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由 $v=\\frac {s}{t}$  可得，从发射超声波到13s后收到信息，超声波传播的路程"
+    },
+    {
+     "step": 2,
+     "text": "s_{1}=v_{声}t=1500m/s×13s=19500m"
+    },
+    {
+     "step": 3,
+     "text": "（2）由 $v=\\frac {s}{t}$  可得，从发射超声波到13s后收到信息，“奋斗者”号下潜的深度"
+    },
+    {
+     "step": 4,
+     "text": "s_{2}=v_{奋}_{斗者}t=20m/s×13s=260m"
+    },
+    {
+     "step": 5,
+     "text": "（3）收到信息时，“奋斗者”号距海底的距离"
+    },
+    {
+     "step": 6,
+     "text": "$s=\\frac {1}{2}(s{{}_{1}}-s{{}_{2}})=\\frac {1}{2}(19500{\\rm{m}}-260{\\rm{m}})=9620{\\rm{m}}$"
+    },
+    {
+     "step": 7,
+     "text": "（4）由 $v=\\frac {s}{t}$  可知，收到信息时，潜水器下潜所用的时间"
+    },
+    {
+     "step": 8,
+     "text": "t′=t+t_{0}=13s+51s=64s"
+    },
+    {
+     "step": 9,
+     "text": "下潜的深度"
+    },
+    {
+     "step": 10,
+     "text": "s′=v_{奋}_{斗者}t′=20m/s×64s=1280m"
+    },
+    {
+     "step": 11,
+     "text": "海域的深度"
+    },
+    {
+     "step": 12,
+     "text": "h=s+s′=9620m+1280m=10900m"
+    },
+    {
+     "step": 13,
+     "text": "答：（1）从发射超声波到13s后收到信息，超声波传播的路程为19500m；"
+    },
+    {
+     "step": 14,
+     "text": "（2）从发射超声波到13s后收到信息，“奋斗者”号下潜的深度为260m；"
+    },
+    {
+     "step": 15,
+     "text": "（3）收到信息时，“奋斗者”号距海底的距离为9620m；"
+    },
+    {
+     "step": 16,
+     "text": "（4）此海域的深度为10900m。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "回声测距离的应用",
+    "knowledge_points": [
+     "回声测距离的应用",
+     "速度公式及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

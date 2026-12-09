@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:89c9a2e3de67465cb5c5ccdb62745f3f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "暑假里父亲、儿子、女儿准备外出旅行，咨询时了解到，甲旅行社规定：若大人买一张全票，则两个孩子的费用可按全票价的七折优惠；乙旅行社规定：三人旅行可按团体票计价，即按原价的$$80 \\%$$收费，若两家旅行社的原价相同，则当实际收费时．",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲比乙低"
+    },
+    {
+     "key": "B",
+     "text": "乙比甲低"
+    },
+    {
+     "key": "C",
+     "text": "甲、乙相同"
+    },
+    {
+     "key": "D",
+     "text": "是甲低还是乙低，视原价而定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设原价为$$a$$元，则  甲旅行社收费$$=a+2\\cdot70 \\%a=2.4a$$，  乙旅行社收费$$=3\\cdot 80 \\%a=2.4a$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的经济问题-打折",
+    "knowledge_points": [
+     "一元一次方程的经济问题-打折"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

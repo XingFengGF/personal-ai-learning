@@ -1,0 +1,174 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:50c3f9c8dbc744e5af06135140dd43b0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "生产、生活中蕴含许多化学知识。​​​​​​​‌（1）图1是中国居民平衡膳食餐盘，其中富含的营养物质为（填一种）。（2）图2是湖北出土的战国古墨，古人用墨绘制的字画能够保存很长时间而不变色，是因为。（3）图3中“花开富贵”是一道豆腐制品，有强筋骨、防贫血等功效。此食物中含有的微量元素是。（4）图4是一款纽扣电池，使用过程中锌粉和氧化银发生置换反应，化学方程式为。",
+   "options": [],
+   "answer": {
+    "value": "（1）维生素（合理即可）（2）碳在常温下化学性质稳定，不容易与其他物质发生化学反应（3）铁（4）Zn+Ag_{2}O=ZnO+2Ag",
+    "values": [
+     "（1）维生素（合理即可）（2）碳在常温下化学性质稳定，不容易与其他物质发生化学反应（3）铁（4）Zn+Ag_{2}O=ZnO+2Ag"
+    ],
+    "expected": "（1）维生素（合理即可）（2）碳在常温下化学性质稳定，不容易与其他物质发生化学反应（3）铁（4）Zn+Ag_{2}O=ZnO+2Ag",
+    "reference": "（1）维生素（合理即可）（2）碳在常温下化学性质稳定，不容易与其他物质发生化学反应（3）铁（4）Zn+Ag_{2}O=ZnO+2Ag"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）蔬菜、水果富含维生素；鱼肉类富含蛋白质；谷薯类富含糖类；"
+    },
+    {
+     "step": 2,
+     "text": "（2）古人用墨绘制的字画能够保存很长时间而不变色，原因是墨的主要成分是碳，碳在常温下化学性质稳定，不容易与其他物质发生化学反应，所以字画能长时间保存不变色；"
+    },
+    {
+     "step": 3,
+     "text": "（3）铁元素是能防止贫血的微量元素，则由“花开富贵”的食用功效可知，这种食物中含有的微量元素是Fe；"
+    },
+    {
+     "step": 4,
+     "text": "（4）根据锌粉和氧化银发生置换反应可知，生成物为氧化锌和银，反应的化学方程式为：Zn+Ag_{2}O=ZnO+2Ag。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "常量元素、微量元素及其作用",
+    "knowledge_points": [
+     "常量元素、微量元素及其作用",
+     "金刚石、石墨与C60",
+     "维生素",
+     "碳单质的稳定性"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3bd8e0a102414289989582cd5f1b1d4a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "人体中含有50多种元素，某些元素缺乏后会对人体健康产生影响。​​​​​​​‌下列说法错误的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "缺铁会引起坏血病"
+    },
+    {
+     "key": "B",
+     "text": "缺钙会使幼儿及青少年患佝偻病"
+    },
+    {
+     "key": "C",
+     "text": "缺碘会引起甲状腺肿大"
+    },
+    {
+     "key": "D",
+     "text": "缺锌会引起食欲不振，生长迟缓，发育不良"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、铁是合成血红蛋白的主要元素，缺乏会患贫血，错误；B、钙主要存在于骨骼和牙齿中，使骨和牙齿具有坚硬的结构支架，幼儿和青少年缺乏会患佝偻病，正确；C、碘是合成甲状腺激素的主要元素，缺乏会患甲状腺肿大，正确；D、锌元素影响人体发育，缺锌会引起食欲不振，生长迟缓，发育不良，智力低下，正确。故选A。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "常量元素、微量元素及其作用",
+    "knowledge_points": [
+     "常量元素、微量元素及其作用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6669980f2b1d4fad94a8b234487c8af4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "分类是化学研究中常用的方法。​​​​​​​‌下列物质分类正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "酸：盐酸、硫酸、碳酸钠"
+    },
+    {
+     "key": "C",
+     "text": "氧化物：五氧化二磷、氧化铝、水"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、盐酸、硫酸属于酸，碳酸钠是由钠离子与碳酸根离子构成的化合物，属于盐，故错误，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、空气是由氮气、氧气等混合而成，属于混合物；石油是由汽油、柴油等混合而成，属于混合物；亚硝酸钠是由一种物质组成，属于纯净物，故错误，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、五氧化二磷是由P、O两种元素组成的化合物，属于氧化物；氧化铝是由Al、O两种元素组成的化合物，属于氧化物，过氧化氢是由H、O元素组成的化合物，属于氧化物，故正确，符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、钙元素属于常量元素，铁、碘、硒属于微量元素，故错误，不符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "常量元素、微量元素及其作用",
+    "knowledge_points": [
+     "常量元素、微量元素及其作用",
+     "纯净物和混合物的定义与区别",
+     "酸碱盐的判断",
+     "氧化物的判断"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

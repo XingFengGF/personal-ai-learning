@@ -1,0 +1,517 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5b55b81612b94f18a4475356d9508575",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电源电压不变，滑动变阻器的滑片P从a端滑到b端的过程中（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "电流表、电压表示数都减小"
+    },
+    {
+     "key": "C",
+     "text": "电流表示数减小、电压表示数增大"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由图所示，滑动变阻器R_{2}和定值电阻R_{1}是串联，电压表测量变阻器两端的电压，当滑动变阻器的滑片P从a端滑到b端的过程中，滑动变阻器的电阻变大，根据串联电路电阻特点，总电阻变大，电源电压不变，由 $I=\\frac {U}{R}$ 可知，电路中电流变小，所以电流表的示数变小；对于定值电阻其两端的电压U_{1}=IR_{1}，电阻不变，电流变小，所以电压变小，根据串联电路电压特点，滑动变阻器两端的电压变大，所以电压表的示数变大。"
+    },
+    {
+     "step": 2,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化",
+     "欧姆定律的应用",
+     "电路的动态分析"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c96797fc3bc04cc4b03d8416d8646d4a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在图所示的电路中，电源电压保持不变，电压表V可能接在电路的AB或CD两点间。​​​​​​​‌现闭合开关S。在滑动变阻器R_{2}滑片P向右端移动的过程中，电压表示数与电流表示数的比值（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "一定变小"
+    },
+    {
+     "key": "B",
+     "text": "可能变小"
+    },
+    {
+     "key": "C",
+     "text": "一定不变"
+    },
+    {
+     "key": "D",
+     "text": "可能不变"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "电压表V接在电路的AB或CD两点间，分别测R_{1}，R_{2}两端电压，电压表示数与电流表示数的比值，分为R_{1}，R_{2}的电阻值，当滑动变阻器R_{2}滑片P向右端移动的过程中，R_{1}电阻不变，R_{2}的电阻值增大，因此电压表示数与电流表示数的比值可能不变，可能增大。"
+    },
+    {
+     "step": 2,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3365e1ab9feb4d6fb138b3fc0f5204cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图是巨磁电阻（GMR）的特性原理示意图，巨磁电阻的阻值随所在磁场强度的增强而减小，闭合 ${\\rm{S}}{{}_{1}}$ 、 ${\\rm{S}}{{}_{2}}$ 并使滑片P向右滑动时，电磁铁的右端是极（选填“S”或“N”）；指示灯亮度将变；电压表示数变，电压表与电流表示数之比变（选填“大”或“小”）。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "S；暗；大；大",
+    "expected": "S；暗；大；大"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "闭合开关S_{1}后，电流从电磁铁右端流入，根据安培定则可知，电磁铁的左端为N极、右端为S极；由图可知，巨磁电阻与指示灯串联，电压表测量巨磁电阻的电压，电流表测量巨磁电阻和指示灯的电流，闭合S_{1}、S_{2}并使滑片P向右滑动，滑动变阻器连入电路的阻值变大，根据欧姆定律 $I=\\frac {U}{R}$ 可知，通过电磁铁电流变小，磁性变弱，则巨磁电阻阻值增大，巨磁电阻所在电路的电流变小，电流表示数变小，指示灯亮度变暗；根据串联分压规律可知，巨磁电阻所分电压变大，电压表示数变大，电压表与电流表示数之比为巨磁电阻的阻值，由于巨磁电阻的阻值变大，则电压表与电流表示数之比变大。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化",
+     "安培定则及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fca53e2122ef4040a8444d3b12e8eeb8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "疫情防控期间，各大公共场所常常用到图甲所示的测温枪测量体温，图乙是它的工作原理图，R_{0}是定值电阻，R是红外线热敏电阻，其阻值随人体温度变化的图象如图丙。​​​​​​​‌对该电路分析错误的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "体温越高，R的阻值越小"
+    },
+    {
+     "key": "B",
+     "text": "体温越高，电路中的电流越大"
+    },
+    {
+     "key": "C",
+     "text": "体温越高，电压表示数越小"
+    },
+    {
+     "key": "D",
+     "text": "体温越高，电路的总电阻越小"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．两电阻串联，电压表测定值电阻的电压，体温越高，由图丙知，红外线热敏电阻越小，故A正确，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．根据 $I=\\frac {U}{R}$ 知，在电源电压不变时，电路的电流越大，故B正确，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．由分压原理知，当热敏电阻减小时，热敏电阻的电压越小，根据串联电路电压的规律，电压表示数越大，故C错误，符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．由B知体温越高，电路中的电流越大，根据 $R=\\frac {U}{I}$ 知电路的总电阻越小，故D正确，不符合题意。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1b5092cdf7b64ee09cbc2b2f4f5c9415",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "新型PTC发热材料可以自动调节电路的电功率，在生活中得到广泛应用。​​​​​​​‌图甲是PTC调试工作电路， $R{{}_{0}}$ 是定值电阻， $R{{}_{1}}$ 是PTC电阻，其阻值随温度变化的图像如图乙所示。闭合开关S，在温度从20℃升高到120℃的过程中，下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "电流表示数先变小后变大"
+    },
+    {
+     "key": "B",
+     "text": "电压表示数先变大后变小"
+    },
+    {
+     "key": "C",
+     "text": "定值电阻的功率先变大后变小"
+    },
+    {
+     "key": "D",
+     "text": "电压表与电流表示数的比值先变小后变大"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由图甲可知，两电阻串联，电压表测R_{1}的电压，电流表测电路中的电流。由图乙可知，当温度从20℃升高到100℃的过程中电阻R_{1}的阻值变小，从100℃升高120℃的过程中电阻R_{1}的阻值变大，根据串联电阻的规律可知，总电阻先变小后变大，由欧姆定律可知，电路中的电流先变大后变小，即电流表示数先变大后变小，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．电压表测R_{1}的电压，R_{1}的阻值先变小后变大，根据串联分压可知，R_{1}的电压先变小后变大，即电压表示数先变小后变大，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．电路中的电流先变大后变小，根据 $P=I{^{2}}R{{}_{0}}$ 可知，定值电阻R_{0}消耗的功率先变大后变小，故C正确；"
+    },
+    {
+     "step": 4,
+     "text": "D．根据欧姆定律可知，电压表与电流表示数的比值等于R_{1}的阻值，R_{1}的阻值先变小后变大，故电压表与电流表示数的比值先变小后变大，故D正确。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d6f0368e789f48f78507f8d5ea6007af",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "酒精测试仪可检测驾驶员是否酒后驾车，下图是它的原理图。​​​​​​​‌电源电压恒定，R_{0}是定值电阻，R是气敏电阻，它的阻值随着酒精气体的浓度增大而减少，如果测试到酒精气体浓度增大，则下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "R的电阻增大"
+    },
+    {
+     "key": "C",
+     "text": "电流表示数变大"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "ABC．由图得，R_{0}与R串联，电压表测量R_{0}电压，电流表测量电路电流，当酒精气体浓度增大，R阻值减少，电路中总电阻减小，电路中电流增大，即电流表示数变大，由欧姆定律得，R_{0}电压变大，即电压表示数变大，故AB错误，C正确；"
+    },
+    {
+     "step": 2,
+     "text": "D．电压表示数与电流表示数的比值为定值电阻R_{0}阻值，保持不变，故D错误。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1153382549f94023ae8bc2d9c23dc41e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "节日期间，亲友聚餐饮酒机会增多，交警在重点路段查处酒驾醉驾以及各类交通违法行为，如图乙是一款酒精浓度监测仪的简化电路图，其电源电压不变，R_{0}为定值电阻，R为酒精气体浓度传感器，R的阻值与酒精浓度的关系如丙所示。​​​​​​​‌当接通电源时，驾驶员呼出的酒精浓度越大，电阻R越，电压表示数越，这时电压表和电流表的比值（填“变大”、“变小”或“不变”）。",
+   "options": [],
+   "answer": {
+    "value": "小；大；不变",
+    "expected": "小；大；不变"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1][2]当驾驶员呼出的酒精浓度越大时，由图丙可知传感器R的阻值越小，则电路的总电阻越小，根据欧姆定律可知，电路中电流也就越大，由欧姆定律可知R_{0}两端电压越大，即电压表示数越大。"
+    },
+    {
+     "step": 2,
+     "text": "[3]由欧姆定律可知，电压表与电流表示数的比值等于定值电阻R_{0}的阻值，所以该比值是不变的。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:94cbd264760e4c2b8500a6464afdfb9e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电源电压不变，滑片P置于滑动变阻器中点，a为电流表或电压表。​​​​​​​‌任意开关闭合，电路都是安全的，下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "a是电流表"
+    },
+    {
+     "key": "B",
+     "text": "只闭合S_{1}，P向右滑动，a的示数的变化量与A_{2}示数的变化量的比值变小"
+    },
+    {
+     "key": "C",
+     "text": "闭合S_{1}、S_{2}，断开S_{3}，A_{1}的示数等于A_{2}的示数"
+    },
+    {
+     "key": "D",
+     "text": "闭合S_{1}、S_{2}、S_{3}，P向左滑动，A_{2}的示数减小"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由电路图可知，当S_{1}与S_{2}闭合时，电表a与电源串联，若a为电流表，会造成电源短路，故a不是电流表；因此时电路是安全的，说明a是电压表，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．只闭合S_{1}，R_{1}和滑动变阻器串联，电压表a测滑动变阻器两端的电压，两电流表测电路中的电流。设P向右滑动前后电路中的电流分别为I_{1}、I_{2}，因串联电路中总电压等于各分电压之和，所以，由欧姆定律可得，电压表a示数的变化量"
+    },
+    {
+     "step": 3,
+     "text": "ΔU_{2}=U_{滑}-U_{滑}′=(U-I_{1}R_{1})-(U-I_{2}R_{1})=(I_{2}-I_{1})R_{1}=ΔIR_{1}"
+    },
+    {
+     "step": 4,
+     "text": "则"
+    },
+    {
+     "step": 5,
+     "text": "$\\frac {{\\rm{Δ}}U{{}_{2}}}{{\\rm{Δ}}I}=R{{}_{1}}$"
+    },
+    {
+     "step": 6,
+     "text": "即a的示数的变化量与A_{2}示数的变化量的比值不变，故B错误；"
+    },
+    {
+     "step": 7,
+     "text": "C．闭合S_{1}、S_{2}，R_{1}短路，A_{1}的示数等于0，电路为变阻器的简单电路，电流表A_{2}测电路的电流（不等于0），故A_{1}的示数不等于A_{2}的示数，故C错误；"
+    },
+    {
+     "step": 8,
+     "text": "D．闭合S_{1}、S_{2}、S_{3}时，R_{1}和A_{1}被短路，R_{2}与滑动变阻器并联，A_{2}测变阻器的电流，P向左滑动，变阻器连入电路的电阻变大，由欧姆定律 $I=\\frac {U}{R}$ 可知，A_{2}的示数减小，故D正确。"
+    },
+    {
+     "step": 9,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a62ffa3c8b5e460782263971ccc8b745",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "常用的某款手持式电子测温仪如图甲，图乙是它工作的原理图，其中电源电压保持不变，R是热敏电阻，用于靠近人体测温，定值电阻R_{0}为保护电阻，显示仪是由电流表或电压表改装而成。​​​​​​​‌在测量人的体温时显示仪的示数会随被测者体温的升高而变大，则下列分析正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "图乙中的显示仪是由电流表改装的"
+    },
+    {
+     "key": "B",
+     "text": "热敏电阻R的阻值随着温度的升高而减小"
+    },
+    {
+     "key": "C",
+     "text": "被测温者体温越高，电路的总功率就越小"
+    },
+    {
+     "key": "D",
+     "text": "将R_{0}更换为阻值更大的电阻，测相同温度，显示仪示数变大"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由图可知，热敏电阻R与保护电阻R_{0}串联，显示仪与热敏电阻并联，因此显示仪是由电压表改装的，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．电压表测热敏电阻两端电压，由题意可知，在测量人的体温时，显示仪的示数会随被测者体温的升高而变大，说明热敏电阻分得的电压变大，根据串联分压规律可知，热敏电阻的阻值随温度的升高而增大，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．被测温者体温越高，热敏电阻的阻值越大，则电路的总电阻变大，根据欧姆定律可知，电路总电流变小，根据P=UI可知，电路的总功率就越小，故C正确；"
+    },
+    {
+     "step": 4,
+     "text": "D．将R_{0}更换为阻值更大的电阻，测相同温度，热敏电阻的阻值在更换保护电阻R_{0}前后相同，根据串联分压规律可知，热敏电阻分得的电压变小，显示仪示数变小，故D错误。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动态电路中电表示数的变化",
+    "knowledge_points": [
+     "动态电路中电表示数的变化"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

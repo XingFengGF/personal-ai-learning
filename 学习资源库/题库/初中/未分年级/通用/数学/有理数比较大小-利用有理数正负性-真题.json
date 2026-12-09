@@ -1,0 +1,616 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d9efd56014da55b58280779",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "四个互不相等的正数$$a$$，$$b$$，$$c$$，$$d$$中，$$a$$最大，$$d$$最小，且$$\\frac{a}{b}=\\frac{c}{d}$$，则$$a+d$$与$$b+c$$的大小关系是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a+d\\textless{}b+c$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a+d\\textgreater b+c$$"
+    },
+    {
+     "key": "C",
+     "text": "$$a+d=b+c$$"
+    },
+    {
+     "key": "D",
+     "text": "不确定的"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在四个互不相等的正数$$a$$，$$b$$，$$c$$，$$d$$中，$$a$$最大，$$d$$最小，  因此有$$a\\textgreater b$$，$$a\\textgreater c$$，$$a\\textgreater d$$，$$b\\textgreater d$$，$$c\\textgreater d$$．  由$$\\frac{a}{b}=\\frac{c}{d}\\Leftrightarrow \\frac{a}{b}-1=\\frac{c}{d}-1\\Leftrightarrow \\frac{a-b}{b}=\\frac{c-d}{d}\\Leftrightarrow \\frac{a-b}{c-d}=\\frac{b}{d}$$．  因为$$b\\textgreater d\\textgreater0$$，所以$$\\frac{a-b}{c-d}=\\frac{b}{d}\\textgreater1$$，  所以$$a-b\\textgreater c-d$$，  所以$$a+b\\textgreater b+c$$成立，选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac49074e442d81014e4d1503f0260c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$P=-\\frac{1}{12345\\times 12346}$$，$$Q=-\\frac{1}{12344\\times 12346}$$，$$R=-\\frac{1}{12344\\times 12345}$$，则$$P$$，$$Q$$，$$R$$的大小关系是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$P\\textgreater Q\\textgreater R$$"
+    },
+    {
+     "key": "B",
+     "text": "$$Q\\textgreater P\\textgreater R$$"
+    },
+    {
+     "key": "C",
+     "text": "$$P\\textgreater R\\textgreater Q$$"
+    },
+    {
+     "key": "D",
+     "text": "$$R\\textgreater Q\\textgreater P$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$12344\\textless{}12345\\textless{}12346$$，  所以$$12344\\times 12345\\textless{}12344\\times 12346\\textless{}12345\\times 12346$$，  所以$$\\frac{1}{12344\\times 12345}\\textgreater\\frac{1}{12344\\times 12346}\\textgreater\\frac{1}{12345\\times 12346}$$，  所以$$-\\frac{1}{12344\\times 12345}\\textless{}-\\frac{1}{12344\\times 12346}\\textless{}-\\frac{1}{12345\\times 12346}$$，  所以$$R\\textless{}Q\\textless{}P$$．选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814d9efd56014daa7506d80a99",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "甲的$$6$$张卡片上分别写有$$-4$$，$$-1$$，$$-2.5$$，$$-0.01$$，$$-3\\frac{3}{4}$$，$$-15$$，乙的$$6$$张卡片上分别写有$$-5$$，$$-1$$，$$0.1$$，$$-0.001$$，$$-8$$，$$-12\\frac{1}{2}$$，则乙的卡片上的最小数$$a$$与甲的卡片上的最大数$$b$$的比$$\\frac{a}{b}$$的值等于（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1250$$"
+    },
+    {
+     "key": "B",
+     "text": "$$0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$0.1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$800$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "观察知，乙的卡片上的最小数$$a=-12\\frac{1}{2}$$，甲的卡片上的最大数$$b=-0.01$$．  所以$$\\frac{a}{b}=\\frac{-12\\frac{1}{2}}{-0.01}=1250$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:cdb23b6731324ecbaa14c7b3b33cad46",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "两个数$$a$$，$$b$$，且$$a\\textless b$$，把$$a$$到$$b$$的所有数记做$$[a, b]$$，例如$$1$$到$$4$$的所有数记做$$[1,4]$$，如果$$5 \\leqslant m \\leqslant 15$$，$$20 \\leqslant n \\leqslant 30$$，那么$$\\frac{m}{n}$$的一切值包含在内．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$[5,30]$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\left[\\frac{1}{4}, \\frac{3}{4}\\right]$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\left[\\frac{1}{6}, \\frac{2}{3}\\right]$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\left[\\frac{1}{6}, \\frac{7}{8}\\right]$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$5 \\leqslant m \\leqslant 15$$，$$20 \\leqslant n \\leqslant 30$$，  所以当$$m=5$$，$$n=30$$时，$$\\frac{m}{n}=\\frac{1}{6}$$是$$\\frac{m}{n}$$中的最小值，  当$$m=15$$，$$n=20$$时，$$\\frac{m}{n}=\\frac{3}{4}\\left(\\textless\\frac{7}{8}\\right)$$是$$\\frac{m}{n}$$中的最大值，  所以$$\\frac{m}{n}$$中的所有值都在$$\\left[\\frac{1}{6}, \\frac{7}{8}\\right]$$内．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814d9efd56014daa79ad010ac2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a=(\\frac{-3.14}{3.13})\\div 3.12$$，$$b=(\\frac{2.14}{-2.13})\\div 2.12$$，$$c=(\\frac{1.14}{1.13})\\div (-1.12)$$，则$$a$$，$$b$$，$$c$$的大小关系是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\textgreater b\\textgreater c$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a\\textgreater c\\textgreater b$$"
+    },
+    {
+     "key": "C",
+     "text": "$$b\\textgreater c\\textgreater a$$"
+    },
+    {
+     "key": "D",
+     "text": "$$c\\textgreater b\\textgreater a$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "容易看出$$a$$，$$b$$，$$c$$均为负数，我们看$$\\left\\textbar{} a \\right\\textbar$$，$$\\left\\textbar{} b \\right\\textbar$$，$$\\left\\textbar{} c \\right\\textbar$$．  ∵$$\\frac{3.14}{3.13}=1+\\frac{1}{313}$$，$$\\frac{2.14}{2.13}=1+\\frac{1}{213}$$，$$\\frac{1.14}{1.13}=1+\\frac{1}{113}$$，  又$$313\\textgreater213\\textgreater113$$，知$$\\frac{3.14}{3.13}\\textless{}\\frac{2.14}{2.13}\\textless{}\\frac{1.14}{1.13}$$，  又$$3.13\\textgreater2.13\\textgreater1.13$$，  ∴$$\\frac{3.14}{3.13}\\div 3.13\\textless{}\\frac{2.14}{2.13}\\div 2.13\\textless{}\\frac{1.14}{1.13}\\div 1.13$$，  ∴$$\\left\\textbar{} a \\right\\textbar\\textless{}\\left\\textbar{} b \\right\\textbar\\textless{}\\left\\textbar{} c \\right\\textbar$$，  ∴$$a\\textgreater b\\textgreater c$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:35549ffcaa8f4b07b6d53fee6f9cb8c2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若四个有理数$$a$$，$$b$$，$$c$$，$$d$$满足$$\\frac{1}{a-1997}=\\frac{1}{b+1998}=\\frac{1}{c-1999}=\\frac{1}{d+2000}$$，则$$a$$，$$b$$，$$c$$，$$d$$的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\textgreater c\\textgreater b\\textgreater d$$"
+    },
+    {
+     "key": "B",
+     "text": "$$b\\textgreater d\\textgreater a\\textgreater c$$"
+    },
+    {
+     "key": "C",
+     "text": "$$c\\textgreater a\\textgreater b\\textgreater d$$"
+    },
+    {
+     "key": "D",
+     "text": "$$d\\textgreater b\\textgreater a\\textgreater c$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$\\frac{1}{a-1997}=\\frac{1}{b+1998}=\\frac{1}{c-1999}=\\frac{1}{d+2000}$$，  可知$$a-1997=b+1998=c-1999=d+2000$$，  由这个连等式可得：$$a\\textgreater b$$，$$a\\textless{}c$$，$$a\\textgreater d$$；$$b\\textless{}c$$，$$b\\textgreater d$$，$$c\\textless{}d$$，  由此可得$$c\\textgreater a\\textgreater b\\textgreater d$$，  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:bf74d980ac604d3fb07486b5ee780bbe",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a=\\dfrac{19961995}{1995}$$，$$b=\\dfrac{19951996}{1996}$$，$$c=\\dfrac{19951996}{1995}$$，$$d=\\dfrac{19961995}{1996}$$，则下列不等关系中成立的是（ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\textgreater b\\textgreater c\\textgreater d$$"
+    },
+    {
+     "key": "B",
+     "text": "$$c\\textgreater a\\textgreater d\\textgreater b$$"
+    },
+    {
+     "key": "C",
+     "text": "$$a\\textgreater d\\textgreater c\\textgreater b$$"
+    },
+    {
+     "key": "D",
+     "text": "$$a\\textgreater c\\textgreater d\\textgreater b$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$a=10001+\\dfrac{10000}{1995}$$，$$b=10001-\\dfrac{10000}{1996}$$，$$c=10001+\\dfrac{1}{1995}$$，$$d=10001-\\dfrac{1}{1996}$$．  所以$$a\\textgreater c\\textgreater d\\textgreater b$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:22c9a1fbec934a88b2693cc4e34acee8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a=\\frac{999}{2011}$$，$$b=\\frac{1000}{2012}$$，$$c=\\frac{1001}{2013}$$，则（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\textless{}b\\textless{}c$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\textasciitilde b\\textless{}c\\textless{}a$$"
+    },
+    {
+     "key": "C",
+     "text": "$$c\\textless{}b\\textless{}a$$"
+    },
+    {
+     "key": "D",
+     "text": "$$a\\textless{}c\\textless{}b$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解法一：  $$a=\\frac{999}{2011}=1-\\frac{1002}{2011}$$，  $$b=\\frac{1000}{2012}=1-\\frac{1002}{2012}$$，  $$c=\\frac{1001}{2013}=1-\\frac{1002}{2013}$$．  ∵$$2011\\textless{}2013\\textless{}2013$$，  ∴$$\\frac{1002}{2011}\\textgreater\\frac{1002}{2012}\\textgreater\\frac{1002}{2013}$$，  ∴$$1-\\frac{1002}{2011}\\textless{}1-\\frac{1002}{2012}\\textless{}1-\\frac{1002}{2013}$$，  ∴$$a\\textless{}b\\textless{}c$$．  解法二：  观察已知三个分数的特征，可设他们分别为$$\\frac{y}{x}$$，$$\\frac{y+1}{x+1}$$，$$\\frac{y+2}{x+2}$$（$$x\\textgreater y\\textgreater0$$），  则$$\\frac{y}{x}-\\frac{y+1}{x+1}=\\frac{y(x+1)-x(y+1)}{x(x+1)}=\\frac{y-x}{x(x+1)}$$，  ∵$$x\\textgreater y\\textgreater0$$，  ∴$$y-x\\textless{}0$$，  ∴$$\\frac{y-x}{x(x+1)}\\textless{}0$$，  ∴$$\\frac{y}{x}\\textless{}\\frac{y+1}{x+1}$$．  同理$$\\frac{y+1}{x+1}\\textless{}\\frac{y+2}{x+2}$$，  ∴$$\\frac{y}{x}\\textless{}\\frac{y+1}{x+1}\\textless{}\\frac{y+2}{x+2}$$，  ∴$$a\\textless{}b\\textless{}c$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814d7978b9014d86d752b6258f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下的运算的结果中，最大的一个数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$(-13579)+0.2468$$"
+    },
+    {
+     "key": "B",
+     "text": "$$(-13579)+\\frac{1}{2468}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$(-13579)\\times \\frac{1}{2468}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$(-13579)\\div \\frac{1}{2468}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "运算结果对负数来说绝对值越小其值越大．  易见$$(-13579)\\times \\frac{1}{2468}$$的绝对值最小，所以其值最大．  选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac49074e023206014e20ea73f3662d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "当$$-1\\textless{}a\\textless{}0$$时，则有（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1}{a}\\textgreater a$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\left\\textbar{} {{a}^{3}} \\right\\textbar\\textgreater{{a}^{3}}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-a\\textgreater{{a}^{2}}$$"
+    },
+    {
+     "key": "D",
+     "text": "$${{a}^{3}}\\textless{}-{{a}^{2}}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "采用特殊值法：  取$$a=-\\frac{1}{2}$$，则$$\\frac{1}{a}=-2$$，$${{a}^{2}}={(-\\frac{1}{2})^{2}}=\\frac{1}{4}$$，$${{a}^{3}}={(-\\frac{1}{2})^{3}}=-\\frac{1}{8}$$．  由$$-2\\textless{}-\\frac{1}{2}$$，排除$$\\text{A}$$；  由$$\\left\\textbar{} -\\frac{1}{8} \\right\\textbar=-(-\\frac{1}{8})$$，排除$$\\text{B}$$；  由$$-\\frac{1}{8}\\textgreater-\\frac{1}{4}$$，排除$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:70f1e67b332340ae8c4cb0f06a23d0da",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "无论$$x$$为何有理数，$${{x}^{2}}+2$$的值总是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "不大于$$2$$"
+    },
+    {
+     "key": "B",
+     "text": "小于$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "不小于$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "大于$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$${{x}^{2}}\\geqslant 0$$，  ∴$${{x}^{2}}+2\\geqslant 2$$，  即$${{x}^{2}}+2$$的值总是不小于$$2$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:0f7bf79d1ed848329d07a1366336bbcc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a\\textgreater0\\textgreater b\\textgreater c$$，$$a+b+c=1$$，$$M=\\frac{b+c}{a}$$，$$N=\\frac{a+c}{b}$$，$$P=\\frac{a+b}{c}$$，则$$M$$，$$N$$，$$P$$之间的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$M\\textgreater N\\textgreater P$$"
+    },
+    {
+     "key": "B",
+     "text": "$$N\\textgreater P\\textgreater M$$"
+    },
+    {
+     "key": "C",
+     "text": "$$P\\textgreater M\\textgreater N$$"
+    },
+    {
+     "key": "D",
+     "text": "$$M\\textgreater P\\textgreater N$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$M+1=\\frac{b+c}{a}+1=\\frac{b+c+a}{a}=\\frac{1}{a}$$，  同理$$N+1=\\frac{1}{b}$$，$$P+1=\\frac{1}{c}$$，  因为$$a\\textgreater0\\textgreater b\\textgreater c$$，  所以$$\\frac{1}{a}\\textgreater\\frac{1}{c}\\textgreater\\frac{1}{b}$$．  所以$$M+1\\textgreater P+1\\textgreater N+1$$．  所以$$M\\textgreater P\\textgreater N$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-利用有理数正负性",
+    "knowledge_points": [
+     "有理数比较大小-利用有理数正负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

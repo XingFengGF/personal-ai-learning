@@ -1,0 +1,1630 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:33a2244720f64bd8bb3034bf2cefedae",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $BC$ 是 $\\odot O$ 的直径， $CE$ 是 $\\odot O$ 的弦，过点E作 $\\odot O$ 的切线，交 $CB$ 的延长线于点G，过点B作 $BF\\bot GE$ 于点F，交 $CE$ 的延长线于点A．(1)求证： $\\angle ABG=2\\angle C$ ；​​​​​​​‌(2)若 ${\\sin}\\angle EGC=\\frac {5}{13}$ ， $\\odot O$ 的半径是2，求 $AF$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $AF=\\frac {36}{13}$",
+    "values": [
+     "(1)见解析(2) $AF=\\frac {36}{13}$"
+    ],
+    "expected": "(1)见解析(2) $AF=\\frac {36}{13}$",
+    "reference": "(1)见解析(2) $AF=\\frac {36}{13}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）"
+    },
+    {
+     "step": 2,
+     "text": "证明：连接 $OE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $EG$ 是 $\\odot O$ 的切线，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $OE\\bot EG$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $BF\\bot GE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $OE{\\rm{/\\mskip-4mu/}}{\\rm{A}}{\\rm{B}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle ABG=\\angle BOE$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $OE=OC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle OEC=\\angle C$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle BOE=2\\angle C$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle ABG=2\\angle C$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（2）"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle ABG=2\\angle C$ ， $\\angle ABG=\\angle C+\\angle A$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle A=\\angle C$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $BA=BC=4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△OEG$ 中，∵ ${\\sin}\\angle EGO=\\frac {OE}{OG}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $OG=\\frac {OE}{{\\sin}\\angle EGO}=\\frac {2}{\\frac {5}{13}}=\\frac {26}{5}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $BG=OG-OB=\\frac {26}{5}-2=\\frac {16}{5}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}FGB$ 中，"
+    },
+    {
+     "step": 21,
+     "text": "∵ ${\\sin}\\angle EGO=\\frac {BF}{BG}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $BF=BG{\\sin}\\angle EGO=\\frac {16}{5}\\times \\frac {5}{13}=\\frac {16}{13}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "则 $AF=AB-BF=4-\\frac {16}{13}=\\frac {36}{13}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "等腰三角形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:736f8fbf11a640469c68053b8b585114",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，AB是⊙O的直径，C为AB延长线上一点，过点C作⊙O的切线CD，D为切点，点F是弧AD的中点，连接OF并延长交CD于点E，连接BD，BF．（1）求证：BD∥OE；​​​​​​​‌（2）若OE＝3 $\\sqrt {10}$ ，tanC＝ $\\frac {3}{4}$ ，求⊙O的半径．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2）⊙O的半径的长3 $\\sqrt {2}$ ．",
+    "values": [
+     "（1）证明见解析；（2）⊙O的半径的长3 $\\sqrt {2}$ ．"
+    ],
+    "expected": "（1）证明见解析；（2）⊙O的半径的长3 $\\sqrt {2}$ ．",
+    "reference": "（1）证明见解析；（2）⊙O的半径的长3 $\\sqrt {2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)∵OB=OF，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠1=∠3，"
+    },
+    {
+     "step": 3,
+     "text": "∵点F是 $\\overset ⌢{{AD}}$ 的中点，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠1=∠2，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠2=∠3，"
+    },
+    {
+     "step": 6,
+     "text": "∴BD∥OE；"
+    },
+    {
+     "step": 7,
+     "text": "(2)连接OD，如图，"
+    },
+    {
+     "step": 9,
+     "text": "∵直线CD是⊙O的切线，"
+    },
+    {
+     "step": 10,
+     "text": "∴OD⊥CD，"
+    },
+    {
+     "step": 11,
+     "text": "在Rt△OCD中，∵tanC= $\\frac {OD}{CD}=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴设OD=3k，CD=4k．"
+    },
+    {
+     "step": 13,
+     "text": "∴OC=5k，BO=3k，"
+    },
+    {
+     "step": 14,
+     "text": "∴BC=2k．"
+    },
+    {
+     "step": 15,
+     "text": "∵BD∥OE，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\frac {BC}{BO}=\\frac {CD}{DE}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "即 $\\frac {2k}{3k}=\\frac {4k}{DE}$ ,"
+    },
+    {
+     "step": 18,
+     "text": "∴DE=6k，"
+    },
+    {
+     "step": 19,
+     "text": "在Rt△ODE中，∵OE^{2}=OD^{2}+DE^{2}，"
+    },
+    {
+     "step": 20,
+     "text": "∴(3 $\\sqrt {10}$ )^{2}=(3k)^{2}+(6k)^{2}，"
+    },
+    {
+     "step": 21,
+     "text": "解得k= $\\sqrt {2}$ ,"
+    },
+    {
+     "step": 22,
+     "text": "∴OB=3 $\\sqrt {2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "即⊙O的半径的长3 $\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "圆周角定理及推论"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b2176c37424a46e98b5c383f3282dfad",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，正五边形 $ABCDE$ 内接于 $\\odot O$ ，过点A的切线与 $CB$ 的延长线相交于点 $F$ ，则 $\\angle F=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$72{}\\degree $",
+    "expected": "$72{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：连接 $OA$ ，如图"
+    },
+    {
+     "step": 2,
+     "text": "∵ $AF$ 与 $\\odot O$ 相切"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle OAF=90{}\\degree $"
+    },
+    {
+     "step": 4,
+     "text": "正五边形 $ABCDE$ 中， $\\angle EAB=\\angle ABC=\\frac {(5-2)\\times 180{}\\degree }{5}=108{}\\degree $"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle OAB=\\frac {1}{2}\\angle EAB=\\frac {1}{2}\\times 108{}\\degree =54{}\\degree $"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle BAF=\\angle OAF-\\angle OAB=90{}\\degree -54{}\\degree =36{}\\degree $"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle ABC=\\angle BAF+\\angle F$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle F=\\angle ABC-\\angle BAF=108{}\\degree -36{}\\degree =72{}\\degree $"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "多边形的内角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:511f6707e6ef437285a65753e869ff5a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ 为 $\\odot O$ 的直径，C为 $\\odot O$ 上一点，过点C作 $\\odot O$ 的切线 $CE$ ，过点B作 $BD\\bot CE$ 于点D．（1）求证： $\\angle ABC=\\angle DBC$ ；​​​​​​​‌（2）若 $CD=6$ ， ${\\sin}\\angle ABC=\\frac {3}{5}$ ，求 $AB$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解；（2） $AB=\\frac {25}{2}$",
+    "values": [
+     "（1）见详解；（2） $AB=\\frac {25}{2}$"
+    ],
+    "expected": "（1）见详解；（2） $AB=\\frac {25}{2}$",
+    "reference": "（1）见详解；（2） $AB=\\frac {25}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $CE$ 是 $\\odot O$ 的切线，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle OCE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $BD\\bot CE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle D=90{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴OC∥BD，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle DBC=\\angle OCB$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵OC=OB，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle OCB=\\angle OBC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ABC=\\angle DBC$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）解：连接AC，如图所示："
+    },
+    {
+     "step": 12,
+     "text": "由（1）及 ${\\sin}\\angle ABC=\\frac {3}{5}$ 可得： ${\\sin}\\angle CBD={\\sin}\\angle ABC=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $CD=6$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BC=\\frac {CD}{{\\sin}\\angle DBC}=10$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $AB$ 为 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴∠ABC+∠CAB=90°，"
+    },
+    {
+     "step": 18,
+     "text": "∴ ${\\cos}\\angle ABC=\\sqrt {1-{\\sin}{^{2}}\\angle ABC}=\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $AB=\\frac {BC}{{\\cos}\\angle ABC}=10\\times \\frac {5}{4}=\\frac {25}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "平行线的判定与性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6a20235a231e4ecea2b6f6e8e14b8d2b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在矩形 $ABCD$ 中 ， $AB=12，BC=16$ ，点O在对角线 $AC$ 上， $\\odot O$ 的半径为4，如果 $\\odot O$ 与矩形 $ABCD$ 的各边都没有公共点，那么线段  $AO$ 长的取值范围是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {20}{3}<AO<\\frac {40}{3}$",
+    "expected": "$\\frac {20}{3}<AO<\\frac {40}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：在矩形 $ABCD$ 中， $AB=12，BC=16$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AC=\\sqrt {AB{^{2}}+BC{^{2}}}=20$ ， $\\angle D=90{}^\\circ $ ， $CD=AB=12$ ，"
+    },
+    {
+     "step": 3,
+     "text": "如图1，设 $\\odot O$ 与 $AD$ 边相切于点 $E$ ，连接 $OE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle AEO=\\angle D=90{}^\\circ $ ，，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore OE/\\mskip-4mu/CD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\vartriangle AOE∽\\vartriangle ACD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\frac {OE}{CD}=\\frac {AO}{AC}$ ，即 $\\frac {4}{12}=\\frac {AO}{20}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AO=\\frac {20}{3}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "如图2，设 $\\odot O$ 与 $BC$ 边相切于 $F$ ，连接 $OF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "同理可证明 $\\vartriangle COF∽\\vartriangle CAB$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\frac {OC}{AC}=\\frac {OF}{AB}$ ，即 $\\frac {OC}{20}=\\frac {4}{12}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore OC=\\frac {20}{3}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore AO=\\frac {40}{3}$ ."
+    },
+    {
+     "step": 16,
+     "text": "综上所述，如果 $\\odot O$ 与矩形 $ABCD$ 的边没有一个公共点，那么 $\\frac {20}{3}<AO<\\frac {40}{3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "勾股定理",
+     "矩形的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0b231b27089043f799718ec061f2dc41",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若两圆的半径分别是1和3，且两圆的位置关系是相切，则圆心距为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2或4",
+    "expected": "2或4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "内切时圆心距为：3-1=2；外切时圆心距为：3+1=4；"
+    },
+    {
+     "step": 2,
+     "text": "故答案为：2或4"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "点和圆的位置关系"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:27fb7ba201164fafae7fcff57ee7e509",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "图1、图2、图3均是7×7的正方形网格，每个小正方形的顶点称为格点，每个小正方形的边长均为 ${\\rm 1，}\\odot O$ 经过格点A，B，C．(1)操作：只用无刻度的直尺，在给定的网格中，按要求画图，保留作图痕迹，不要求写画法．步骤一：在图1、图2、图3中画出圆心O．（直接点出即可）步骤二：在图1中画 $\\odot O$ 的切线 $BE$ ．步骤三：图2中，点D为 $\\odot O$ 与网格线的交点，在 $\\odot O$ 上画点F，使F是 $\\overset{\\frown}{{CD}}$ 的中点．(2)探究：①求 $\\overset{\\frown}{{CF}}$ 的长度（结果保留π）．②图3中，点P，Q，M均在格点上，连接 $PQ$ 与 $\\odot O$ 交于点N，连接 $MN$ ．直接写出 $MN$ 的长．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)① $\\frac {3\\sqrt {2}π}{4}$ ；② $MN=2\\sqrt {6}$",
+    "values": [
+     "(1)见解析(2)① $\\frac {3\\sqrt {2}π}{4}$ ；② $MN=2\\sqrt {6}$"
+    ],
+    "expected": "(1)见解析(2)① $\\frac {3\\sqrt {2}π}{4}$ ；② $MN=2\\sqrt {6}$",
+    "reference": "(1)见解析(2)① $\\frac {3\\sqrt {2}π}{4}$ ；② $MN=2\\sqrt {6}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)解：圆心O，切线 $BE{\\rm ，\\mathit{F}}$ 是 $\\overset{\\frown}{{CD}}$ 的中点，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "(2)解：①由图2可得， $\\mathrm{△}POC$ 是等腰直角三角形，则 $\\mathrm{∠}POC=45\\mathrm{°}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle DOC=135{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵F是 $\\overset{\\frown}{{CD}}$ 的中点，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle FOC=\\frac {1}{2}\\angle DOC=67.5{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵半径 $OB=OC=OF=\\sqrt {2{^{2}}+2{^{2}}}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\overset{\\frown}{{CF}}$ 的长度为 $\\frac {67.5{}\\degree \\cdot π2\\sqrt {2}}{180{}\\degree }=\\frac {3\\sqrt {2}π}{4}$ ；"
+    },
+    {
+     "step": 9,
+     "text": "②连接 $BM$ ，则 $B$ ， $C$ ， $M$ 三点共线，设 $CM$ 与 $PQ$ 交于点 $G$ ，连接 $GO$ ，"
+    },
+    {
+     "step": 10,
+     "text": "由图可得 $MP=MQ=6$ ， $GP=GQ=GM=3\\sqrt {2}$ ， $OG=\\sqrt {2}$ ， $OB=ON=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $CM\\bot PQ$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $GN=\\sqrt {ON{^{2}}-OG{^{2}}}=\\sqrt {{\\left({2\\sqrt {2}}\\right)^{2}}-{\\left({\\sqrt {2}}\\right)^{2}}}=\\sqrt {6}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $MN=\\sqrt {GN{^{2}}+MG{^{2}}}=\\sqrt {{\\left({3\\sqrt {2}}\\right)^{2}}+{\\left({\\sqrt {6}}\\right)^{2}}}=2\\sqrt {6}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "垂径定理及其推论",
+     "弧、弦、圆心角的关系",
+     "弧长公式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9eb7087e51e94bb594f547c7fe6d8506",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系 $xOy$ 中，对于 $\\vartriangle ABC$ 与 $\\odot O$ ，若 $\\vartriangle ABC$ 与 $\\odot O$有且只有两个公共点，其中一个公共点为A，另一个公共点在边 $BC$ 上（不与点B，C重合），则称 $\\vartriangle ABC$ 为 $\\odot O$ 的“点A关联三角形”．（1）如图 ${\\rm 1，}\\odot O$ 的半径为 ${\\rm 1，}C\\left ({0,2}\\right )$ ．设 $A\\left ({a,b}\\right )$ ．①当 $a=b=\\frac {\\sqrt {2}}{2}$ ，说明 $\\mathrm{△}AOC$ 为 $\\odot O$ 的“点A关联三角形”；​​​​​​​‌②若 $\\mathrm{△}AOC$ 为 $\\odot O$ 的“点A关联三角形”，则a的最小值为．（2）如图 ${\\rm 2，}\\odot O$ 的半径为 ${\\rm 1，}A\\left ({1,0}\\right ){\\rm ，\\mathit{B}}$ 是y轴负半轴上的一个动点，点C在x轴下方， $\\vartriangle ABC$ 是等边三角形，且 $\\vartriangle ABC$ 为 $\\odot O$ 的“点A关联三角形”．设点C的横坐标为m，求m的取值范围．（3） $\\odot O$ 的半径为r，直线 $y=x$ 与 $\\odot O$ 在第一象限的交点为 ${\\rm \\mathit{A}．}C\\left ({4,0}\\right )$ ．若平面直角坐标系 $xOy$ 中存在点B，使得 $\\vartriangle ABC$ 是等腰直角三角形，且 $\\vartriangle ABC$ 为 $\\odot O$ 的“点A关联三角形”，直接写出r的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1）①见详解；② $-\\frac {\\sqrt {3}}{2}$（2） $1\\leqslant m4$",
+    "values": [
+     "（1）①见详解；② $-\\frac {\\sqrt {3}}{2}$（2） $1\\leqslant m4$"
+    ],
+    "expected": "（1）①见详解；② $-\\frac {\\sqrt {3}}{2}$（2） $1\\leqslant m4$",
+    "reference": "（1）①见详解；② $-\\frac {\\sqrt {3}}{2}$（2） $1\\leqslant m4$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①如图，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $a=b=\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $A\\left ({\\frac {\\sqrt {2}}{2},\\frac {\\sqrt {2}}{2}}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $OA=\\sqrt {{\\left({\\frac {\\sqrt {2}}{2}}\\right)^{2}}+{\\left({\\frac {\\sqrt {2}}{2}}\\right)^{2}}}=1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "又∵ $\\odot O$ 的半径为1，"
+    },
+    {
+     "step": 7,
+     "text": "∴点 $A$ 在 $\\odot O$ 上，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $OC$ 交 $\\odot O$ 于点 $\\left ({0,1}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\mathrm{△}AOC$ 为 $\\odot O$ 的“点A关联三角形”；"
+    },
+    {
+     "step": 10,
+     "text": "②过点C作 $\\odot O$ 的切线 $CA$ ，连接 $OA$ ，"
+    },
+    {
+     "step": 11,
+     "text": "当点A在y轴右侧时，则 $OA=1$ ， $OC=2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AC=\\sqrt {OC{^{2}}-OA{^{2}}}=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "过点A作 $AH\\bot y$ 轴于H，"
+    },
+    {
+     "step": 14,
+     "text": "则 $S{{}_{\\vartriangle AOC}}=\\frac {1}{2}\\times AC\\cdot OA=\\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $AH=\\frac {AC\\cdot OA}{OC}=\\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $0\\leqslant a\\leqslant \\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "当点A在y轴左侧时，由对称性得 $-\\frac {\\sqrt {3}}{2}\\leqslant a\\leqslant 0$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $-\\frac {\\sqrt {3}}{2}\\leqslant a\\leqslant \\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴a的最小值为 $-\\frac {\\sqrt {3}}{2}$ ."
+    },
+    {
+     "step": 21,
+     "text": "（2）解：如图2，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $\\vartriangle ABC$ 为 $\\odot O$ 的“点A关联三角形”，"
+    },
+    {
+     "step": 24,
+     "text": "∴线段 $AC$ 和 $AB$ 除点A外不与 $\\odot O$ 有交点，"
+    },
+    {
+     "step": 25,
+     "text": "当 $AC$ 与 $\\odot O$ 相切时，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $AC\\bot x$ 轴，此时，点A的横坐标为1，"
+    },
+    {
+     "step": 27,
+     "text": "则点C的横坐标为1，即 $m=1$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $m\\geqslant 1$ 时，线段 $AC$ 除点A外不与 $\\odot O$ 有交点；"
+    },
+    {
+     "step": 29,
+     "text": "当点B恰好在 $\\odot O$ 上，即点B在 $\\left ({0,-1}\\right )$ 处，记作点 $B^{′}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $OB^{′}=1$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $A\\left ({1,0}\\right )$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $OA=1$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $OA=OB^{′}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle OB^{′}A=45{}\\degree $ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $\\vartriangle ABC$ 为等边三角形，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $B^{′}C^{′}=AB^{′}$ ， $\\angle AB^{′}C^{′}=60{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle A^{′}OB^{′}$ 中， $AB^{′}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $B^{′}C^{′}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "过点 $C^{′}$ 作 $C^{′}G\\bot y$ 轴于G，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle B^{′}GC^{′}=90{}\\degree $ ， $\\angle C^{′}B^{′}G=180{}\\degree -45{}\\degree -60{}\\degree =75{}\\degree $ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\angle B^{′}C^{′}G=15{}\\degree $ ，"
+    },
+    {
+     "step": 42,
+     "text": "在 $C^{′}G$ 上取一点M，连接 $B^{′}M$ ，使得 $B^{′}M=C^{′}M$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $\\angle B^{′}MG=30{}\\degree $ ，"
+    },
+    {
+     "step": 44,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle B^{′}GM$ 中，则 $GM=\\sqrt {3}B^{′}G$ ， $B^{′}M=2B^{′}G$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $C^{′}G=GM+C^{′}M=\\left ({\\sqrt {3}+2}\\right )B^{′}G$ ，"
+    },
+    {
+     "step": 46,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle B^{′}GC^{′}$ 中，根据勾股定理得 $B^{′}G{^{2}}+C^{′}G{^{2}}=B^{′}C^{′}{{^{2}}}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "$B^{′}G{^{2}}+\\left [\\left ({\\sqrt {3}+2}\\right )B^{′}G\\right ]{^{2}}={\\left({\\sqrt {2}}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $B^{′}G=\\frac {\\sqrt {3}-1}{2}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $C^{′}G=\\left ({\\sqrt {3}+2}\\right )\\cdot \\frac {\\sqrt {3}-1}{2}=\\frac {1+\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $m<\\frac {1+\\sqrt {3}}{2}$ 时，线段 $AB$ 除点A外不与 $\\odot O$ 有交点；"
+    },
+    {
+     "step": 51,
+     "text": "∴综上所述，m的取值范围为 $1\\leqslant m<\\frac {1+\\sqrt {3}}{2}$ ；"
+    },
+    {
+     "step": 52,
+     "text": "（3）解：∵ $\\vartriangle ABC$ 为 $\\odot O$ 的“点A关联三角形”，"
+    },
+    {
+     "step": 53,
+     "text": "∴分如下情况讨论："
+    },
+    {
+     "step": 54,
+     "text": "①当 $AB$ 与 $\\odot O$ 有交点，直到点 $B$ 落在 $\\odot O$ 上时，"
+    },
+    {
+     "step": 55,
+     "text": "∵直线 $y=x$ 与 $\\odot O$ 在第一象限的交点为A，"
+    },
+    {
+     "step": 56,
+     "text": "∴ $A\\left ({\\frac {\\sqrt {2}}{2}r,\\frac {\\sqrt {2}}{2}r}\\right )$ ，"
+    },
+    {
+     "step": 57,
+     "text": "过点 $A$ 作 $x$ 轴的平行线，交 $y$ 轴于点 $D$ ，过点 $C$ 作 $CE\\bot AD$ ，交 $DA$ 延长线于点 $E$ ，"
+    },
+    {
+     "step": 59,
+     "text": "则 $\\angle ADB=\\angle CEA=90\\mathrm{°}$ ，"
+    },
+    {
+     "step": 60,
+     "text": "∴ $\\angle BAD+\\angle ABD=90{}\\degree $ ，"
+    },
+    {
+     "step": 61,
+     "text": "∵ $\\angle BAC=90{}\\degree $ ，"
+    },
+    {
+     "step": 62,
+     "text": "∴ $\\angle BAD+\\angle CAE=90{}\\degree $ ，"
+    },
+    {
+     "step": 63,
+     "text": "∴ $\\angle ABD=\\angle CAE$ ，"
+    },
+    {
+     "step": 64,
+     "text": "∵ $AB=CA$"
+    },
+    {
+     "step": 65,
+     "text": "∴ $\\vartriangle ABD≌\\vartriangle CAE\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 66,
+     "text": "∴ $BD=AE$ ，即 $\\frac {\\sqrt {2}}{2}r+r=4-\\frac {\\sqrt {2}}{2}r$ ，"
+    },
+    {
+     "step": 67,
+     "text": "解得 $r=4\\sqrt {2}-4$ ，此时不满足题意，"
+    },
+    {
+     "step": 68,
+     "text": "∴ $r>4\\sqrt {2}-4$ ；"
+    },
+    {
+     "step": 69,
+     "text": "②当 $AC$ 与 $\\odot O$ 相切时，如图，"
+    },
+    {
+     "step": 71,
+     "text": "由图可知，点 $B$ 与点 $O$ 重合，"
+    },
+    {
+     "step": 72,
+     "text": "∵ $C\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 73,
+     "text": "∴ $OC=4$ ，"
+    },
+    {
+     "step": 74,
+     "text": "∴ $r=\\frac {OC}{\\sqrt {2}}=\\frac {4}{\\sqrt {2}}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 75,
+     "text": "当 $r>2\\sqrt {2}$ 时， $AC$ 与 $\\odot O$ 有两个交点，不符合题意，"
+    },
+    {
+     "step": 76,
+     "text": "∴ $r\\leqslant 2\\sqrt {2}$ ；"
+    },
+    {
+     "step": 77,
+     "text": "③当 $AC$ 与 $\\odot O$ 相交时，且点 $C$ 在 $\\odot O$ 内，即 $r>4$ ，"
+    },
+    {
+     "step": 78,
+     "text": "过点 $A$ 作 $y$ 轴的平行线，交 $x$ 轴于点 $E$ ，过点 $B$ 作 $BD\\bot AE$ ，交 $EA$ 延长线于点 $D$ ，"
+    },
+    {
+     "step": 80,
+     "text": "同理可证 $\\vartriangle ABD{\\rm{≌}}\\vartriangle CAE$ ，"
+    },
+    {
+     "step": 81,
+     "text": "∴ $BD=AE=\\frac {\\sqrt {2}}{2}r$ ， $AD=CE=4-\\frac {\\sqrt {2}}{2}r$ ，"
+    },
+    {
+     "step": 82,
+     "text": "∴ $OE+BD=\\frac {\\sqrt {2}}{2}r+\\frac {\\sqrt {2}}{2}r=\\sqrt {2}r$ ， $AE+AD=\\frac {\\sqrt {2}}{2}r+4-\\frac {\\sqrt {2}}{2}r=4$ ，"
+    },
+    {
+     "step": 83,
+     "text": "∴ $B\\left ({\\sqrt {2}r,4}\\right )$ ，"
+    },
+    {
+     "step": 84,
+     "text": "∴ $OB{^{2}}={\\left({\\sqrt {2}r}\\right)^{2}}+4{^{2}}=2r{^{2}}+16>r{^{2}}$ ，即 $OB>r$ ，"
+    },
+    {
+     "step": 85,
+     "text": "∴点 $B$ 在 $\\odot O$ 外，"
+    },
+    {
+     "step": 86,
+     "text": "∴ $BC$ 与 $\\odot O$ 必有一个交点，符合题意，"
+    },
+    {
+     "step": 87,
+     "text": "∴ $r>4$ ；"
+    },
+    {
+     "step": 88,
+     "text": "∴综上所述，r的取值范围为 $4\\sqrt {2}-44$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "勾股定理",
+     "直线和圆的位置关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5d17710e6fa84a2597cdbfdc2f1469bb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中，以 $AB$ 为直径的 $\\odot O$ 交 $BC$ 于点D，与 $CA$ 的延长线交于点 ${\\rm \\mathit{E}，}\\odot O$ 的切线 $DF$ 与 $AC$ 垂直，垂足为点F．(1)求证： $AB=AC$ ；​​​​​​​‌(2)若 $AC=6$ ， $\\mathrm{∠}BAE=60{}\\degree $ ，求 $\\overset{\\frown}{{AD}}$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)π",
+    "values": [
+     "(1)见解析(2)π"
+    ],
+    "expected": "(1)见解析(2)π",
+    "reference": "(1)见解析(2)π"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：如图，连接 $OD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $DF$ 是 $\\odot O$ 的切线，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OD\\bot DF$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $DF⊥AC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $OD\\mathrm{/\\mskip-4mu/}AC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle ODB=\\angle ACB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $OB=OD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ODB=\\angle OBD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle OBD=\\angle ACB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $AB=AC$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2）∵ $OD\\mathrm{/\\mskip-4mu/}AC$ ， $\\mathrm{∠}BAE=60{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle AOD=\\angle BAE=60{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $AB=AC=6$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $OA=3$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $l{{}_{{\\mathop {AD}\\limits_{}^{�}}}}=\\frac {60{}\\degree \\times {\\rm{π}}\\times 3}{180{}\\degree }={\\rm{π}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "弧长公式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:95945d7e9cb7471f8e56c9354bcb0206",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在矩形 $ABCD$ 中， $AB=3$ ， $BC=4$ ，点E从点B出发，沿折线段 $BC-CD$ 以每秒1个单位的速度向点D（不与D点重合）运动，与此同时，以 $AE$ 为直径且在 $AE$ 的右侧作半圆O．设点E的运动时间为 $t\\left ({t\\geqslant 0}\\right )$ ．(1)发现：当点D开始落在半圆O上时， $t=$；​​​​​​​‌此时半圆O的半径为；(2)探究：当 $t=\\sqrt {3}$ 秒时，①连接 $OB$ 、 $OC$ ，判断 $OB$ 是否垂直 $OC$ ；②求半圆O与矩形 $ABCD$ 重叠部分的面积；(3)拓展：若半圆O与矩形 $ABCD$ 的边相切时，求点E到 $AC$ 的距离．",
+   "options": [],
+   "answer": {
+    "value": "(1)4； $\\frac {5}{2}$ ；(2)①不垂直；② $\\frac {3}{4}\\sqrt {3}{\\rm{+}}π$ ；(3) $\\frac {12}{5}$ 或 $\\frac {27}{80}$",
+    "values": [
+     "(1)4； $\\frac {5}{2}$ ；(2)①不垂直；② $\\frac {3}{4}\\sqrt {3}{\\rm{+}}π$ ；(3) $\\frac {12}{5}$ 或 $\\frac {27}{80}$"
+    ],
+    "expected": "(1)4； $\\frac {5}{2}$ ；(2)①不垂直；② $\\frac {3}{4}\\sqrt {3}{\\rm{+}}π$ ；(3) $\\frac {12}{5}$ 或 $\\frac {27}{80}$",
+    "reference": "(1)4； $\\frac {5}{2}$ ；(2)①不垂直；② $\\frac {3}{4}\\sqrt {3}{\\rm{+}}π$ ；(3) $\\frac {12}{5}$ 或 $\\frac {27}{80}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)解：∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠B=∠D=90°．"
+    },
+    {
+     "step": 3,
+     "text": "∵AE是半圆O的直径，"
+    },
+    {
+     "step": 4,
+     "text": "∴当A，D，E组成直角三角形时，且AE是斜边时，点D在半圆O上．"
+    },
+    {
+     "step": 5,
+     "text": "∴当点E与点C重合时，点D开始落在半圆O上．"
+    },
+    {
+     "step": 6,
+     "text": "∵AB=3，BC=4，点E的运动速度是每秒1个单位，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $t=\\frac {4}{1}=4$ （秒）， $AC=\\sqrt {AB{^{2}}+BC{^{2}}}=5$ ．"
+    },
+    {
+     "step": 8,
+     "text": "∵AE是半圆O的直径，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $OA=OC=\\frac {1}{2}AC=\\frac {5}{2}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∴此时半圆O的半径为 $\\frac {5}{2}$ ．"
+    },
+    {
+     "step": 11,
+     "text": "故答案为：4； $\\frac {5}{2}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "(2)解：①如下图所示，取BE的中点为P，连接OP，OB，OC．"
+    },
+    {
+     "step": 13,
+     "text": "∵ $t=\\sqrt {3}$ 秒，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BE=1\\times \\sqrt {3}=\\sqrt {3}$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∵点P是BE中点，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $BP=EP=\\frac {1}{2}BE=\\frac {\\sqrt {3}}{2}$ ．"
+    },
+    {
+     "step": 17,
+     "text": "∵BC=4，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $CP=BC-BP=4-\\frac {\\sqrt {3}}{2}$ ， $BC{^{2}}=16$ ．"
+    },
+    {
+     "step": 19,
+     "text": "∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 20,
+     "text": "∴∠ABC=90°．"
+    },
+    {
+     "step": 21,
+     "text": "∵AE是半圆O的直径，"
+    },
+    {
+     "step": 22,
+     "text": "∴点O是AE中点．"
+    },
+    {
+     "step": 23,
+     "text": "∴OP是△ABE的中位线．"
+    },
+    {
+     "step": 24,
+     "text": "∴ $OP/\\mskip-4mu/AB$ ， $OP=\\frac {1}{2}AB$ ．"
+    },
+    {
+     "step": 25,
+     "text": "∴∠OPE=∠ABC=90°．"
+    },
+    {
+     "step": 26,
+     "text": "∴∠OPB=180°-∠OPE=90°．"
+    },
+    {
+     "step": 27,
+     "text": "∵AB=3，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $OP=\\frac {3}{2}$ ．"
+    },
+    {
+     "step": 29,
+     "text": "∴ $OB{^{2}}=OP{^{2}}+BP{^{2}}=3$ ， $OC{^{2}}=OP{^{2}}+CP{^{2}}=19-4\\sqrt {3}$ ．"
+    },
+    {
+     "step": 30,
+     "text": "∵ $16\\ne 3+\\left ({19-4\\sqrt {3}}\\right )$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $BC{^{2}}\\ne OB{^{2}}+OC{^{2}}$ ．"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle BOC\\ne 90\\mathrm{°}$ ．"
+    },
+    {
+     "step": 33,
+     "text": "∴OB与OC不垂直．"
+    },
+    {
+     "step": 35,
+     "text": "②如下图所示，设半圆O与AD的另一交点为M，过点O作ON⊥AM于N．"
+    },
+    {
+     "step": 36,
+     "text": "∵ $BE=\\sqrt {3}$ ，AB=3，"
+    },
+    {
+     "step": 37,
+     "text": "∴ ${\\tan}\\angle AEB=\\frac {AB}{BE}=\\sqrt {3}$ ．"
+    },
+    {
+     "step": 38,
+     "text": "∴∠AEB=60°．"
+    },
+    {
+     "step": 39,
+     "text": "∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $AD\\mathrm{/\\mskip-4mu/}BC$ ，∠ABC=90°．"
+    },
+    {
+     "step": 41,
+     "text": "∴∠OAM=∠AEB=60°， $AE=\\sqrt {AB{^{2}}+BE{^{2}}}=2\\sqrt {3}$ ．"
+    },
+    {
+     "step": 42,
+     "text": "∴ $OA=OE=\\frac {1}{2}AE=\\sqrt {3}$ ．"
+    },
+    {
+     "step": 43,
+     "text": "∵ON⊥AM，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $ON=OA\\times {\\sin}\\angle OAM=\\frac {3}{2}$ ．"
+    },
+    {
+     "step": 45,
+     "text": "∵OA=OM，"
+    },
+    {
+     "step": 46,
+     "text": "∴△OAM是等边三角形．"
+    },
+    {
+     "step": 47,
+     "text": "∴∠AOM=60°， $AM=OA=\\sqrt {3}$ ．"
+    },
+    {
+     "step": 48,
+     "text": "∴ $S{{}_{\\mathrm{△}OAM}}=\\frac {1}{2}AM\\cdot ON=\\frac {3\\sqrt {3}}{4}$ ，∠EOM=180°-∠AOM=120°．"
+    },
+    {
+     "step": 49,
+     "text": "∴ $S{{}_{扇形OME}}=\\frac {120\\times π\\times {\\left({\\sqrt {3}}\\right)^{2}}}{360}=π$ ．"
+    },
+    {
+     "step": 50,
+     "text": "∴半圆O与矩形 $ABCD$ 重叠部分的面积为 $S{{}_{\\mathrm{△}OAM}}+S{{}_{扇形OME}}=\\frac {3\\sqrt {3}}{4}+π$ ．"
+    },
+    {
+     "step": 52,
+     "text": "(3)解：如图1所示，当t=0时，点E与点B重合，此时半圆O与BC相切于点B，与AD相切于点A，连接AC，过点B作BF⊥AC于F．"
+    },
+    {
+     "step": 53,
+     "text": "∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 54,
+     "text": "∴∠ABC=90°．"
+    },
+    {
+     "step": 55,
+     "text": "∵AB=3，BC=4，"
+    },
+    {
+     "step": 56,
+     "text": "∴ $S{{}_{△ABC}}=\\frac {1}{2}AB\\cdot BC=6$ ， $AC=\\sqrt {AB{^{2}}+BC{^{2}}}=5$ ．"
+    },
+    {
+     "step": 57,
+     "text": "∴ $BF=\\frac {2S{{}_{\\mathrm{△}ABC}}}{AC}=\\frac {12}{5}$ ．"
+    },
+    {
+     "step": 58,
+     "text": "∴此时点E到 $AC$ 的距离是 $\\frac {12}{5}$ ．"
+    },
+    {
+     "step": 59,
+     "text": "如图2所示，当半圆O与CD相切于点F时，连接FO并延长交AB于G，连接AC，过点E作EQ⊥AC于Q，设半圆O的半径为x．"
+    },
+    {
+     "step": 60,
+     "text": "∴OA=OE=OF=x．"
+    },
+    {
+     "step": 61,
+     "text": "∵AE是半圆O的直径，"
+    },
+    {
+     "step": 62,
+     "text": "∴ $\\frac {AO}{AE}=\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 63,
+     "text": "∵半圆O与CD相切于点F，"
+    },
+    {
+     "step": 64,
+     "text": "∴∠OFC=90°．"
+    },
+    {
+     "step": 65,
+     "text": "∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 66,
+     "text": "∴ $AB\\parallel DC$ ，∠ABE=∠BCD=90°．"
+    },
+    {
+     "step": 67,
+     "text": "∴∠OGA=∠OFC=90°，四边形BGFC是矩形．"
+    },
+    {
+     "step": 68,
+     "text": "∴ $OA{^{2}}=AG{^{2}}+OG{^{2}}$ ，∠OGA=∠ABE，GF=BC．"
+    },
+    {
+     "step": 69,
+     "text": "∴ $GO\\mathrm{/\\mskip-4mu/}BE$ ．"
+    },
+    {
+     "step": 70,
+     "text": "∴ $\\frac {AG}{AB}=\\frac {AO}{AE}=\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 71,
+     "text": "∵AB=3，BC=4，"
+    },
+    {
+     "step": 72,
+     "text": "∴ $AG=\\frac {1}{2}AB=\\frac {3}{2}$ ，GF=BC=4．"
+    },
+    {
+     "step": 73,
+     "text": "∴OG=GF-OF=4-x．"
+    },
+    {
+     "step": 74,
+     "text": "∴ $x{^{2}}={\\left({\\frac {3}{2}}\\right)^{2}}+{\\left({4-x}\\right)^{2}}$ ．"
+    },
+    {
+     "step": 75,
+     "text": "∴ $x=\\frac {73}{32}$ ．"
+    },
+    {
+     "step": 76,
+     "text": "∴ $OA=OE=\\frac {73}{32}$ ．"
+    },
+    {
+     "step": 77,
+     "text": "∴ $AE=OA+OE=\\frac {73}{16}$ ．"
+    },
+    {
+     "step": 78,
+     "text": "∴ $BE=\\sqrt {AE{^{2}}-AB{^{2}}}=\\frac {55}{16}$ ．"
+    },
+    {
+     "step": 79,
+     "text": "∴ $CE=BC-BE=\\frac {9}{16}$ ．"
+    },
+    {
+     "step": 80,
+     "text": "∴ $S{{}_{\\mathrm{△}AEC}}=\\frac {1}{2}CE\\cdot AB=\\frac {27}{32}$ ．"
+    },
+    {
+     "step": 81,
+     "text": "∵AC=5，"
+    },
+    {
+     "step": 82,
+     "text": "∴ $EQ=\\frac {2S{{}_{\\mathrm{△}AEC}}}{AC}=\\frac {27}{80}$ ．"
+    },
+    {
+     "step": 83,
+     "text": "∴此时点E到 $AC$ 的距离是 $\\frac {27}{80}$ ．"
+    },
+    {
+     "step": 84,
+     "text": "∴若半圆O与矩形 $ABCD$ 的边相切时，点E到 $AC$ 的距离是 $\\frac {12}{5}$ 或 $\\frac {27}{80}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "等边三角形的判定与性质",
+     "勾股定理的逆定理",
+     "圆周角定理及推论",
+     "扇形面积的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ad689326fc4947db9c13e7d17fb7e787",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ 是 $\\odot O$ 的直径，C是 $\\odot O$ 上一点， $∠ACB$ 的平分线交 $\\odot O$ 于点D，过点D作 $\\odot O$ 的切线交CB的延长线于点E．(1)求证： $DE\\textit{∥}AB$ ；​​​​​​​‌(2)若 $OA=5$ ， ${\\sin}A=\\frac {3}{5}$ ，求线段 $DE$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $\\frac {35}{4}$",
+    "values": [
+     "(1)见解析(2) $\\frac {35}{4}$"
+    ],
+    "expected": "(1)见解析(2) $\\frac {35}{4}$",
+    "reference": "(1)见解析(2) $\\frac {35}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明： 连接 $OD$ ，如图1．"
+    },
+    {
+     "step": 2,
+     "text": "∵ $DE$ 是 $\\odot O$ 的切线，切点是D，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $OD⊥DE$ ．"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ODE=90{}^\\circ $ ．"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AB$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle ACB{\\rm{=}}90{}^\\circ $ ．"
+    },
+    {
+     "step": 7,
+     "text": "∵ $∠ACB$ 的平分线交 $\\odot O$ 于点D，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle ACD=\\angle BCD=45{}^\\circ $ ．"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle AOD=90{}^\\circ $ ．"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle AOD=\\angle ODE$ ．"
+    },
+    {
+     "step": 11,
+     "text": "∴ $DE\\textit{∥}AB$ ．"
+    },
+    {
+     "step": 13,
+     "text": "（2）解：作 $BH\\bot DE$ 于H，如图2．"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle BHD=\\angle BHE=90{}^\\circ $ ．"
+    },
+    {
+     "step": 15,
+     "text": "∵ $OD\\bot DE$ ， $\\angle AOD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle BOD=\\angle ODH=90{}^\\circ $ ．"
+    },
+    {
+     "step": 17,
+     "text": "∴ 四边形 $OBHD$ 是矩形．"
+    },
+    {
+     "step": 18,
+     "text": "∵ $OA=OB=OD=5$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ 四边形 $OBHD$ 是正方形．"
+    },
+    {
+     "step": 20,
+     "text": "∴ $BH=OD=DH=5$ ．"
+    },
+    {
+     "step": 21,
+     "text": "∵ 在 ${\\rm{R}}{\\rm{t}}△ABC$ 中， ${\\rm{s}}{\\rm{i}}{\\rm{n}}A=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ ${\\rm{t}}{\\rm{a}}{\\rm{n}}A=\\frac {3}{4}$ ．"
+    },
+    {
+     "step": 23,
+     "text": "∵ $\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle A+\\angle ABC=90{}^\\circ $ ．"
+    },
+    {
+     "step": 25,
+     "text": "∵ $\\angle EBH+\\angle ABC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle A=\\angle EBH$ ．"
+    },
+    {
+     "step": 27,
+     "text": "∴ ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle EBH={\\rm{t}}{\\rm{a}}{\\rm{n}}A=\\frac {3}{4}$ ．"
+    },
+    {
+     "step": 28,
+     "text": "∴ $HE{\\rm{=}}BH⋅{\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle EBH{\\rm{=}}5\\times \\frac {3}{4}=\\frac {15}{4}$ ．"
+    },
+    {
+     "step": 29,
+     "text": "∴ $DE=HE+DH=\\frac {35}{4}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线的性质定理",
+    "knowledge_points": [
+     "切线的性质定理",
+     "圆周角定理及推论",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

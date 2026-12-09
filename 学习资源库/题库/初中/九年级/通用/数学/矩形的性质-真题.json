@@ -1,0 +1,740 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b66b435d31674d088d1e9eda28155f1e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle C=90{}^\\circ $ ， $AC=BC$ ． $AB$ 与矩形 $DEFG$ 的一边 $EF$ 都在直线 $l$ 上，其中 $AB=4$ 、 $DE=1$ 、 $EF=3$ ，且点 $B$ 位于点 $E$ 处．将 $\\vartriangle ABC$ 沿直线，向右平移，直到点 $A$ 与点 $E$ 重合为止．记点 $B$ 平移的距离为 $x$ ， $\\vartriangle ABC$ 与矩形 $DEFG$ 重叠区域面积为 $y$ ，则 $y$ 关于 $x$ 的函数图象大致为（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：当 $BC$ 经过点 $D$ 时，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\vartriangle ABC$ 为等腰直角三角形，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle DBE=45{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because DE=1$ ， $\\angle DEB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore EB=\\frac {DE}{{\\tan}45{}^\\circ }=\\frac {1}{1}=1$ ；"
+    },
+    {
+     "step": 7,
+     "text": "当 $AC$ 经过点 $D$ 时，如图所示："
+    },
+    {
+     "step": 9,
+     "text": "$\\because \\angle A=45{}^\\circ $ ， $DE=1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore AE=1$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore EB=AB-AE=4-1=3$ ；"
+    },
+    {
+     "step": 12,
+     "text": "①当 $0\\leqslant x\\leqslant 1$ 时，如图所示："
+    },
+    {
+     "step": 14,
+     "text": "此时 $EB=x$ ， $\\angle HBE=45{}^\\circ $ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore HE={\\tan}45{}^\\circ \\cdot EB=x$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore y=\\frac {1}{2}EB\\cdot HE=\\frac {1}{2}x\\cdot x=\\frac {1}{2}x{^{2}}$ ；"
+    },
+    {
+     "step": 17,
+     "text": "②当 $1<x\\leqslant 3$ 时，如图所示："
+    },
+    {
+     "step": 19,
+     "text": "过 $M$ 作 $MN⊥AB$ 于 $N$ ，"
+    },
+    {
+     "step": 20,
+     "text": "此时， $MN=1$ ， $\\angle MBN=45{}^\\circ $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore BN=1$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because EB=x$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore EN=EB-NB=x-1$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\because $ 四边形 $DENM$ 是矩形，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore DM=EN=x-1$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore y=\\frac {1}{2}(DM+EB)\\cdot DE=\\frac {1}{2}(x-1+x)\\times 1=x-\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 27,
+     "text": "③当 $3<x\\leqslant 4$ 时，如图所示："
+    },
+    {
+     "step": 29,
+     "text": "此时 $IR=1$ ， $\\angle IBR=45{}^\\circ $"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore BR=1$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\because EB=x$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore ER=DI=x-1$ ， $AE=AB-EB=4-x$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because \\angle B=45{}^\\circ $ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore TE=AE\\cdot {\\tan}45{}^\\circ =4-x$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\because DE=1$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore DT=DE-TE=1-(4-x)=x-3$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\because DG{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\angle DKT=45{}^\\circ $ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore DK=\\frac {DT}{{\\tan}45{}^\\circ }=\\frac {x-3}{1}=x-3$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore y=S{{}_{四边形DERI}}+S{{}_{{\\rm{Δ}}IRB}}-S{{}_{{\\rm{Δ}}DTK}}=1\\times \\left ({x-1}\\right )+\\frac {1}{2}\\times 1\\times 1-\\frac {1}{2}\\times (x-3){^{2}}=-\\frac {1}{2}x{^{2}}+4x-5$ ．"
+    },
+    {
+     "step": 41,
+     "text": "故此题答案为D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的性质",
+    "knowledge_points": [
+     "矩形的性质",
+     "解直角三角形",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ed61d3e5a24747539b69947dcac61879",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，矩形ABCD中， $AB=4$ ，对角线AC，BD交于点O， $\\angle AOD=120{}^\\circ $ ，E为BD上任意一点，F为AE的中点，则 $FB+FO$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2\\sqrt {7}$",
+    "expected": "$2\\sqrt {7}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过 $AB$ 的中点 $M$ 和 $AD$ 的中点 $N$ 作直线 $MN$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because F$ 为 $AE$ 的中点，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore MF//BE$ ， $FN//ED$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore M$ 、 $F$ 、 $N$ 三点共线，即 $F$ 点在线段 $MN$ 上，"
+    },
+    {
+     "step": 5,
+     "text": "作 $B$ 关于 $MN$ 的对称点 $H$ ， $BH$ 与 $MN$ 交于点 $G$ ，连接 $OH$ ， $OH$ 与 $MN$ 交于点 $F$ ，"
+    },
+    {
+     "step": 6,
+     "text": "则 $BF=HF$ ，"
+    },
+    {
+     "step": 7,
+     "text": "此时， $BF+OF=HF+OF=OH$ ，其值为最小值．"
+    },
+    {
+     "step": 8,
+     "text": "$\\because \\angle AOD=120{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle AOB=60{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because $ 四边形 $ABCD$ 为矩形，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore OA=OB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore ΔOAB$ 为等边三角形，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore OB=AB=4$ ， $\\angle ABO=60{}^\\circ $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because MF//BE$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle GMB=\\angle MBE=60{}^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore GH=BG=BM\\centerdot {\\sin}60{}^\\circ =\\frac {1}{2}AB\\centerdot {\\sin}60{}^\\circ =\\sqrt {3}$ ， $\\angle HBM=30{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore BH=2\\sqrt {3}$ ， $\\angle HBO=90\\mathrm{°}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore OH=\\sqrt {BH{^{2}}+OB{^{2}}}=2\\sqrt {7}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "故答案为： $2\\sqrt {7}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的性质",
+    "knowledge_points": [
+     "矩形的性质",
+     "等边三角形的判定与性质",
+     "轴对称的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3eee19ea878c43b1a1d0b156fbf02f6d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在矩形ABCD中，AB＝2，BC＝4，边AD，BC上分别有E，F两点，若直线EF恰好平分矩形ABCD的面积，且与AD的夹角为60°时，则AE的长度为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2＋ $\\frac {\\sqrt {3}}{3}$  ．",
+    "expected": "2＋ $\\frac {\\sqrt {3}}{3}$  ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图所示：过E、F分别作EG⊥BC、FH⊥AD，交BC、AD于G、H，"
+    },
+    {
+     "step": 3,
+     "text": "∵EF恰好平分矩形ABCD的面积，"
+    },
+    {
+     "step": 4,
+     "text": "∴梯形AEFB的面积与梯形CFED的面积相等且等于矩形ABCD面积的一半，"
+    },
+    {
+     "step": 5,
+     "text": "即S_{四}_{边}_{形}AEFB＝S_{四}_{边}_{形}CFED＝ $\\frac {1}{2}$ ×2×4＝4，且AE＝FC，BF＝ED，"
+    },
+    {
+     "step": 6,
+     "text": "又∵在Rt△EFH中，HF＝AB＝2，"
+    },
+    {
+     "step": 7,
+     "text": "∴HE＝HF•tan30°＝2× $\\frac {\\sqrt {3}}{3}$ ＝ $\\frac {2\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "又∵S_{梯形}ABFE＝ $\\frac {1}{2}$ ×（AE＋BF）×HF＝ $\\frac {1}{2}$ ×2×（AE＋BF）＝AE＋BF＝4，"
+    },
+    {
+     "step": 9,
+     "text": "AE＝AH＋HE＝BF＋HE，"
+    },
+    {
+     "step": 10,
+     "text": "AE＋ED＝AH＋HE＋ED＝2AH＋HE＝4，"
+    },
+    {
+     "step": 11,
+     "text": "∴2AH＋ $\\frac {2\\sqrt {3}}{3}$ ＝4，"
+    },
+    {
+     "step": 12,
+     "text": "AH＝2﹣ $\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴AE＝AH＋HE＝2﹣ $\\frac {\\sqrt {3}}{3}$ ＋ $\\frac {2\\sqrt {3}}{3}$ ＝2＋ $\\frac {\\sqrt {3}}{3}$ ．"
+    },
+    {
+     "step": 14,
+     "text": "故答案为：2＋ $\\frac {\\sqrt {3}}{3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的性质",
+    "knowledge_points": [
+     "矩形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6907978953ea41a1989f40085e591e92",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，矩形OABC的边OA任x轴上，OC在y轴上，B（4，3），点M从点A开始，以每秒1个单位长度的速度沿AB→BC→CO运动，设△AOM的面积为S，点M运动的时间为t．（1）当0＜t＜3时，AM＝，当7＜t＜10时，OM＝；​​​​​​​‌（用t的代数式表示）（2）当△AOM为等腰三角形时，t＝；（3）当7＜t＜10时，求S关于t的函数关系式；（4）当S＝4时，求t的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）t，10-t；（2）5；（3）S=20-2t；（4）2或8．",
+    "values": [
+     "（1）t，10-t；（2）5；（3）S=20-2t；（4）2或8．"
+    ],
+    "expected": "（1）t，10-t；（2）5；（3）S=20-2t；（4）2或8．",
+    "reference": "（1）t，10-t；（2）5；（3）S=20-2t；（4）2或8．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）当0<t<3时，点M在线段AB上，即AM=t"
+    },
+    {
+     "step": 2,
+     "text": "当7＜t<10时，点M在线段OC上，OM=10-t"
+    },
+    {
+     "step": 3,
+     "text": "故填：t，10-t；"
+    },
+    {
+     "step": 4,
+     "text": "（2）∵四边形ABCO是矩形，B（4，3）"
+    },
+    {
+     "step": 5,
+     "text": "∴OA=BC=4，AB=OC=3，"
+    },
+    {
+     "step": 6,
+     "text": "∵△AOM为等腰三角形，"
+    },
+    {
+     "step": 7,
+     "text": "∴只有当MA=MO，此时点M在线段BC上，CM=BM=2，"
+    },
+    {
+     "step": 8,
+     "text": "∴t=3+2=5"
+    },
+    {
+     "step": 9,
+     "text": "故填：5；"
+    },
+    {
+     "step": 10,
+     "text": "（3）∵当7<t<10时，点M在线段OC上"
+    },
+    {
+     "step": 11,
+     "text": "∴ ${\\rm S=\\frac {1}{2}\\cdot OA\\cdot OM=\\frac {1}{2}\\times 4\\times (10-t)=20-2t}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（4）①当点M在线段AB上时，4= $\\frac {1}{2}$ ×4t，解得t=2；"
+    },
+    {
+     "step": 13,
+     "text": "②当点M在线段BC上时，S=6，不符合题意；"
+    },
+    {
+     "step": 14,
+     "text": "当点M在线段OC上时，4=20-2t，解得t=8．"
+    },
+    {
+     "step": 15,
+     "text": "综上所述，满足条件的的值为2或8．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的性质",
+    "knowledge_points": [
+     "矩形的性质",
+     "等腰三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b9395928f04b4910853684e6a8d21307",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在矩形 $ABCD$ 中， $AC$ 是对角线， $AB=4$ ， $AD=8$ ．动点 $P$ 从点A出发，沿折线 $AD-DC$ 以每秒4个单位长度的速度向点 $C$ 运动；与此同时，动点 $Q$ 从点 $B$ 出发，沿线段 $BA$ 以每秒1个单位长度的速度向点A运动，当其中一点到达终点时， $P$ 、 $Q$ 两点同时停止运动，以 $AP$ 和 $AQ$ 为邻边作平行四边形 $ AQMP$ ．设点 $ P$ 的运动时间为 $t$ 秒（ $t>0$ ）．(1)用含 $t$ 的代数式表示线段 $AQ$ 的长为．(2) ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle ACB={{}_{.​​​​​​​‌}}$．(3)当 $\\vartriangle ACD$ 与平行四边形 $AQMP$ 重合部分是四边形时，求 $t$ 的取值范围．(4)当直线 $AC$ 将平行四边形 $AQMP$ 分成两部分的面积比为 $1:2$ 时，直接写出 $t$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $4-t$(2) $\\frac {1}{2}$(3)当 $\\frac {4}{3}<t<\\frac {8}{3}$ 时， $\\vartriangle ACD$ 与平行四边形 $AQMP$ 重合部分是四边形(4)t的值为1或 $\\frac {12}{7}$ 或 $\\frac {12}{5}$ 或 $\\frac {14}{5}$",
+    "values": [
+     "(1) $4-t$(2) $\\frac {1}{2}$(3)当 $\\frac {4}{3}<t<\\frac {8}{3}$ 时， $\\vartriangle ACD$ 与平行四边形 $AQMP$ 重合部分是四边形(4)t的值为1或 $\\frac {12}{7}$ 或 $\\frac {12}{5}$ 或 $\\frac {14}{5}$"
+    ],
+    "expected": "(1) $4-t$(2) $\\frac {1}{2}$(3)当 $\\frac {4}{3}<t<\\frac {8}{3}$ 时， $\\vartriangle ACD$ 与平行四边形 $AQMP$ 重合部分是四边形(4)t的值为1或 $\\frac {12}{7}$ 或 $\\frac {12}{5}$ 或 $\\frac {14}{5}$",
+    "reference": "(1) $4-t$(2) $\\frac {1}{2}$(3)当 $\\frac {4}{3}<t<\\frac {8}{3}$ 时， $\\vartriangle ACD$ 与平行四边形 $AQMP$ 重合部分是四边形(4)t的值为1或 $\\frac {12}{7}$ 或 $\\frac {12}{5}$ 或 $\\frac {14}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵四边形 $ABCD$ 为矩形， $AB=4$ ， $AD=8$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=CD=4$ ， $BC=AD=8$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵动点 $Q$ 从点 $B$ 出发，沿线段 $BA$ 以每秒1个单位长度的速度向点 $A$ 运动，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BQ=t$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $AQ=4-t$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故此题答案为: $4-t$ ．"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ACB$ 中， $\\angle B=90{}^\\circ $ ， $AB=4$ ， $BC=8$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ ${\\tan}\\angle ACB=\\frac {AB}{BC}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "故此题答案为： $\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "（3）解：∵ $AD{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle ACB=\\angle DAC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ ${\\tan}\\angle ACB={\\tan}\\angle DAC=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "当 $P$ 在线段 $AD$ 上运动时，平行四边形 $AQMP$ 为矩形，"
+    },
+    {
+     "step": 14,
+     "text": "当 $P$ 在线段 $CD$ 上运动时，四边形 $AQMP$ 为平行四边形，"
+    },
+    {
+     "step": 15,
+     "text": "当点 $M$ 在线段 $AC$ 上时，如图："
+    },
+    {
+     "step": 17,
+     "text": "则 $PM=AQ=4-t$ ，"
+    },
+    {
+     "step": 18,
+     "text": "由题意知， $AP=4t$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ ${\\tan}\\angle PAM=\\frac {PM}{AP}=\\frac {4-t}{4t}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "解得： $t=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "当点 $M$ 和点 $C$ 重合时，如图："
+    },
+    {
+     "step": 23,
+     "text": "则 $DP=4t-8$ ， $AQ=PC=4-t$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $DP+PC=CD$ ，即 $4t-8+4-t=4$ ，"
+    },
+    {
+     "step": 25,
+     "text": "解得： $t=\\frac {8}{3}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴当 $\\vartriangle ACD$ 与平行四边形 $AQMP$ 重合部分是四边形时， $\\frac {4}{3}<t<\\frac {8}{3}$ ．"
+    },
+    {
+     "step": 27,
+     "text": "（4）解：由题意可知，被直线分成的两部分图形分别为梯形和三角形"
+    },
+    {
+     "step": 28,
+     "text": "故梯形的面积是三角形面积的2位"
+    },
+    {
+     "step": 29,
+     "text": "由三角形和梯形的在面积公式可得， $\\left ({上底+下底}\\right )\\times 高\\times \\frac {1}{2}=2\\times \\frac {1}{2}\\times 底\\times 高$ ，"
+    },
+    {
+     "step": 30,
+     "text": "而梯形和三角形的高相等，则可得 $\\left ({上底+下底}\\right )=2\\times 底$ ，"
+    },
+    {
+     "step": 31,
+     "text": "由三角形和梯形的面积公式可得："
+    },
+    {
+     "step": 32,
+     "text": "当点 $0<t\\leqslant \\frac {4}{3}$ ，即点 $M$ 在与线段 $AC$ 重合之前时，如图，设 $PM$ 交 $AC$ 于点 $E$ ，"
+    },
+    {
+     "step": 34,
+     "text": "则 $AP=4t$ ， $AQ=PM=4-t$"
+    },
+    {
+     "step": 35,
+     "text": "由 ${\\tan}\\angle PAE=\\frac {PE}{AP}=\\frac {PE}{4t}=\\frac {1}{2}$ ，得 $PE=2t$"
+    },
+    {
+     "step": 36,
+     "text": "∴ $EM=4-t-2t=4-3t$"
+    },
+    {
+     "step": 37,
+     "text": "由 $\\left ({上底+下底}\\right )=2\\times 底$ ，得 $4-t+4-3t=2\\times 2t$"
+    },
+    {
+     "step": 38,
+     "text": "解得： $t=1$ ；"
+    },
+    {
+     "step": 39,
+     "text": "当点 $\\frac {4}{3}\\mathrm{<}t\\mathrm{\\leqslant }2$ ，即点 $M$ 在与线段 $AC$ 重合后，且点 $M$ 在线段 $AD$ 上时，如图，设 $QM$ 交 $AC$ 于点 $F$ ，"
+    },
+    {
+     "step": 41,
+     "text": "则 $QM=AP=4t$ ， $AQ=4-t$ ，"
+    },
+    {
+     "step": 42,
+     "text": "由 ${\\tan}\\angle DAC={\\tan}\\angle AFQ=\\frac {AQ}{QF}=\\frac {4-t}{QF}=\\frac {1}{2}$ ，得 $QF=8-2t$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $FM=4t-\\left ({8-2t}\\right )=6t-8$ ，"
+    },
+    {
+     "step": 44,
+     "text": "由 $\\left ({上底+下底}\\right )=2\\times 底$ ，得 $4t+6t-8=2\\left ({8-2t}\\right )$ ，"
+    },
+    {
+     "step": 45,
+     "text": "解得： $t=\\frac {12}{7}$ ；"
+    },
+    {
+     "step": 46,
+     "text": "当点 $2<t\\leqslant \\frac {8}{3}$ ，即点 $P$ 在与线段 $CD$ 重合后，且点 $M$ 与点 $C$ 重合前时，如图，设 $QM$ 交 $AC$ 于点 $G$ ，"
+    },
+    {
+     "step": 48,
+     "text": "则 $DP=4t-8$ ， $PM=AQ=4-t$"
+    },
+    {
+     "step": 49,
+     "text": "∴ $DM=4t-8+4-t=3t-4$ ， $CM=4-\\left ({3t-4}\\right )=8-3t$ ， $CP=12-4t$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∵ $AP/\\mskip-4mu/QM$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∴ $\\vartriangle CMG∽\\vartriangle CPA$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∴ $\\frac {GM}{AP}=\\frac {CM}{CP}=\\frac {8-3t}{12-4t}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "假设 $GM=8-3t$ ，则 $AP=12-4t$ ，则 $QM=12-4t$ ， $QG=12-4t-\\left ({8-3t}\\right )=4-t$ ，"
+    },
+    {
+     "step": 54,
+     "text": "由 $\\left ({上底+下底}\\right )=2\\times 底$ ，得 $12-4t+8-3t=2\\left ({4-t}\\right )$ ，"
+    },
+    {
+     "step": 55,
+     "text": "解得： $t=\\frac {12}{5}$ ；"
+    },
+    {
+     "step": 56,
+     "text": "当点 $\\frac {8}{3}<t\\leqslant 3$ ，即点 $P$ 在与线段 $CD$ 上，且点 $M$ 与点 $C$ 重合后时，如图，设 $QM$ 交 $BC$ 于点 $H$ ，"
+    },
+    {
+     "step": 58,
+     "text": "则 $DP=4t-8$ ， $PM=AQ=4-t$ ， $PC=12-4t$ ，"
+    },
+    {
+     "step": 59,
+     "text": "∴ $CM=4-t-\\left ({12t-4t}\\right )=3t-8$ ，"
+    },
+    {
+     "step": 60,
+     "text": "由 $\\left ({上底+下底}\\right )=2\\times 底$ ，得 $4-t+3t-8=2\\left ({12-4t}\\right )$ ，"
+    },
+    {
+     "step": 61,
+     "text": "解得： $t=\\frac {14}{5}$ ．"
+    },
+    {
+     "step": 62,
+     "text": "综上所述，当 $t=1或\\frac {12}{7}或\\frac {12}{5}或\\frac {14}{5}$ 时，直线将平行四边形 $AQMP$ 分成两部分的面积比为 $1:2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的性质",
+    "knowledge_points": [
+     "矩形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,750 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:81e1a6db73f941769378ec022a0d46d7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【实际问题】快递公司将4个相同的长方体物品包装成一个大长方体包裹，每个长方体物品的长、宽、高分别是 $3{\\rm{d}}{\\rm{m}}，3{\\rm{d}}{\\rm{m}}，2{\\rm{d}}{\\rm{m}}$ ．大长方体包裹的表面积最小是多少？【解决问题】如图，将这4个小长方体拼成一个大的长方体，有4种方式：这4种方式中表面积的最小值为dm^{2}；​​​​​​​‌【问题拓展】小明觉得这种问题很有趣，他想研究：将4个长、宽、高分别是 $a$ ， $a$ ， $b\\left ({a>b>0}\\right )$ 的小长方体拼成一个大的长方体．这个大长方体表面积最小是多少？显然，这里也有4种类似的方式：（1）猜想结论：由前面的实际问题我们可以猜想：方式③拼成的大长方体表面积最小．（2）验证结论：设方式①，②，③，④搭成的大长方体表面积分别是 $S{{}_{1}}$ ， $S{{}_{2}}$ ， $S{{}_{3}}$ ， $S{{}_{4}}$ ．因为 $S{{}_{1}}=2\\left ({ab+4ab+4a{^{2}}}\\right )=8a{^{2}}+10ab$ ， $S{{}_{2}}=2\\left ({2ab+2ab+4a{^{2}}}\\right )=8a{^{2}}+8ab$ ， $S{{}_{3}}=2\\left ({2ab+4ab+2a{^{2}}}\\right )=4a{^{2}}+12ab$ ，所以 $S{{}_{1}}-S{{}_{3}}=\\left ({8a{^{2}}+10ab}\\right )-\\left ({4a{^{2}}+12ab}\\right )=4a{^{2}}-2ab=2a\\left ({2a-b}\\right )$ ，因为 $a>b>0$ ，所以 $2a-b>0$ ，所以 $2a\\left ({2a-b}\\right )>0$ ，所以 $S{{}_{1}}>S{{}_{3}}$ ．①请你用上面的方法比较 $S{{}_{2}}$ 和 $S{{}_{3}}$ 的大小；②求出 $S{{}_{4}}$ ，并比较 $S{{}_{4}}$ 和 $S{{}_{3}}$ 的大小；（3）归纳结论：将四个长、宽、高分别是 $a$ ， $a$ ， $b\\left ({a>b>0}\\right )$ 的小长方体拼成一个大的长方体，这个大长方体表面积的最小值是多少？（直接写出你的结论）（4）应用结论：某包装厂需要将长、宽、高分别是 $10{\\rm{c}}{\\rm{m}}，10{\\rm{c}}{\\rm{m}}，4{\\rm{c}}{\\rm{m}}$ 的4个完全相同的长方体零件，包装到一个大长方体形纸盒中，大长方体表面积的最小值是cm^{2}．",
+   "options": [],
+   "answer": {
+    "value": "【问题拓展】①见详解② $S{{}_{4}}=2a{^{2}}+16ab$ ，当 $2b-a>0$ 时， $S{{}_{4}}>S{{}_{3}}$ ；当 $2b-a0$ 时，表面积最小值为 $S{{}_{3}}=4a{^{2}}+12ab$ ；当 $2b-a<0$ 时，表面积最小值为 $S{{}_{4}}=2a{^{2}}+16ab{\\rm （4）}$  $840{\\rm{c}}{\\rm{m}}{^{2}}$",
+    "values": [
+     "【问题拓展】①见详解② $S{{}_{4}}=2a{^{2}}+16ab$ ，当 $2b-a>0$ 时， $S{{}_{4}}>S{{}_{3}}$ ；当 $2b-a0$ 时，表面积最小值为 $S{{}_{3}}=4a{^{2}}+12ab$ ；当 $2b-a<0$ 时，表面积最小值为 $S{{}_{4}}=2a{^{2}}+16ab{\\rm （4）}$  $840{\\rm{c}}{\\rm{m}}{^{2}}$"
+    ],
+    "expected": "【问题拓展】①见详解② $S{{}_{4}}=2a{^{2}}+16ab$ ，当 $2b-a>0$ 时， $S{{}_{4}}>S{{}_{3}}$ ；当 $2b-a0$ 时，表面积最小值为 $S{{}_{3}}=4a{^{2}}+12ab$ ；当 $2b-a<0$ 时，表面积最小值为 $S{{}_{4}}=2a{^{2}}+16ab{\\rm （4）}$  $840{\\rm{c}}{\\rm{m}}{^{2}}$",
+    "reference": "【问题拓展】①见详解② $S{{}_{4}}=2a{^{2}}+16ab$ ，当 $2b-a>0$ 时， $S{{}_{4}}>S{{}_{3}}$ ；当 $2b-a0$ 时，表面积最小值为 $S{{}_{3}}=4a{^{2}}+12ab$ ；当 $2b-a<0$ 时，表面积最小值为 $S{{}_{4}}=2a{^{2}}+16ab{\\rm （4）}$  $840{\\rm{c}}{\\rm{m}}{^{2}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：【解决问题】依题意可得四种拼法对应的大长方体尺寸及表面积分别为："
+    },
+    {
+     "step": 2,
+     "text": "方式①： $2\\times \\left ({12\\times 3+3\\times 2+12\\times 2}\\right )=132\\left ({{\\rm{d}}{\\rm{m}}{^{2}}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "方式②：  $2\\times \\left ({6\\times 6+6\\times 2+6\\times 2}\\right ){\\rm{=}}120\\left ({{\\rm{d}}{\\rm{m}}{^{2}}}\\right )$"
+    },
+    {
+     "step": 4,
+     "text": "方式③： $2\\times \\left ({6\\times 3+6\\times 4+3\\times 4}\\right )=108\\left ({{\\rm{d}}{\\rm{m}}{^{2}}}\\right )$"
+    },
+    {
+     "step": 5,
+     "text": "方式④：  $2\\times \\left ({3\\times 3+3\\times 8+3\\times 8}\\right ){\\rm{=}}114\\left ({{\\rm{d}}{\\rm{m}}{^{2}}}\\right )$"
+    },
+    {
+     "step": 6,
+     "text": "∴四种方式中表面积的最小值是  $108{\\rm{d}}{\\rm{m}}{^{2}}$ ．"
+    },
+    {
+     "step": 7,
+     "text": "【问题拓展】① $S{{}_{2}}-S{{}_{3}}=\\left ({8a{^{2}}+8ab}\\right )-\\left ({4a{^{2}}+12ab}\\right )=4a{^{2}}-4ab=4a\\left ({a-b}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $a>b>0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $a-b\\mathrm{>}0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $4a\\left ({a-b}\\right )>0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $S{{}_{2}}>S{{}_{3}}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "② $S{{}_{4}}=4ab\\times 4+2a{^{2}}=2a{^{2}}+16ab$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$S{{}_{4}}-S{{}_{3}}=\\left ({2a{^{2}}+16ab}\\right )-\\left ({4a{^{2}}+12ab}\\right )=-2a{^{2}}+4ab=2a\\left ({-a+2b}\\right )$ ，"
+    },
+    {
+     "step": 14,
+     "text": "当 $2b-a>0$ 时， $S{{}_{4}}>S{{}_{3}}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "当 $2b-a<0$ 时， $S{{}_{4}}<S{{}_{3}}$ ；"
+    },
+    {
+     "step": 16,
+     "text": "（3）答案为：当 $2b-a>0$ 时，表面积最小值为 $S{{}_{3}}=4a{^{2}}+12ab$ ；"
+    },
+    {
+     "step": 17,
+     "text": "当 $2b-a<0$ 时，表面积最小值为 $S{{}_{4}}=2a{^{2}}+16ab$ ；"
+    },
+    {
+     "step": 18,
+     "text": "（4）∵ $a=10,b=4$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $2b-a<0$ ，"
+    },
+    {
+     "step": 20,
+     "text": "此时 $S{{}_{4}}=2a{^{2}}+16ab$ 最小，"
+    },
+    {
+     "step": 21,
+     "text": "$S{{}_{4}}=2\\times 10{^{2}}+16\\times 10\\times 4=200+640=840\\left ({{\\rm{c}}{\\rm{m}}{^{2}}}\\right )$ ．"
+    },
+    {
+     "step": 22,
+     "text": "故大长方体的最小表面积是  $840{\\rm{c}}{\\rm{m}}{^{2}}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的加减",
+    "knowledge_points": [
+     "整式的加减",
+     "认识立体图形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c77049c8a4194a9ea3973033b28fa037",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "将9个代数式填入九宫格中，使得九宫格的每一横行、每一竖列及两条对角线上的3个代数式的和都相等．已知九宫格中的部分代数式如图所示，则 ${\\rm \\mathit{M}－\\mathit{N}＝}$．(用含有 ${\\rm \\mathit{x}}$ 的代数式表示)${\\rm \\mathit{M}}$${\\rm \\mathit{x}^{2}－\\mathit{x}－1}$${\\rm \\mathit{x}}$${\\rm \\mathit{x}^{2}－\\mathit{x}}$${\\rm \\mathit{x}－1}$${\\rm \\mathit{N}}$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "${\\rm －2\\mathit{x}^{2}＋4\\mathit{x}}$",
+    "expected": "${\\rm －2\\mathit{x}^{2}＋4\\mathit{x}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设最中间的代数式为 ${\\rm \\mathit{P}}$ ．由题意可得， ${\\rm (\\mathit{x}^{2}－\\mathit{x})＋(\\mathit{x}－1)＋\\mathit{N}＝(\\mathit{x}^{2}－\\mathit{x})＋\\mathit{P}＋(\\mathit{x}^{2}－\\mathit{x}－1)}$ ，所以 ${\\rm \\mathit{P}＝－\\mathit{x}^{2}＋2\\mathit{x}＋\\mathit{N}}$ ，所以第一列中间的代数式为 ${\\rm (\\mathit{x}^{2}－\\mathit{x})＋(\\mathit{x}－1)＋\\mathit{N}－(\\mathit{x}－\\mathit{x}^{2}＋2\\mathit{x}＋\\mathit{N})＝2\\mathit{x}^{2}－3\\mathit{x}－1}$ ．因为第一列的三个代数式之和等于第三行的三个代数式之和，所以 ${\\rm \\mathit{M}＋(2\\mathit{x}^{2}－3\\mathit{x}－1)＋(\\mathit{x}^{2}－\\mathit{x})＝(\\mathit{x}^{2}－\\mathit{x})＋(\\mathit{x}－1)＋\\mathit{N}}$ ，化简得 ${\\rm \\mathit{M}－\\mathit{N}＝－2\\mathit{x}^{2}＋4\\mathit{x}}$ ．故答案为 ${\\rm －2\\mathit{x}^{2}＋4\\mathit{x}}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的加减",
+    "knowledge_points": [
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:06770c29c6a54607b20ef5d18df251d6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一个四位自然数 $M={\\overline{abcd}}$ 满足各数位上的数字均不为 $0$ ，且 $a+b=c-d$ ，则称这个四位数为“平衡数”．例如：四位数 $3591$ ，∵ $3+5=9-1$ ，∴ $3591$ 是“平衡数”．最大的“平衡数”是；​​​​​​​‌若 $M={\\overline{abcd}}$ 是一个“平衡数”，设 $F(M)=\\frac {M-2c}{9}$ ，且 $F(M)-{\\overline{bd}}+10a$ 能被 $8$ 整除，则满足条件的 $M$ 的最小值是．",
+   "options": [],
+   "answer": {
+    "value": "$7191$ ； $1351$",
+    "expected": "$7191$ ； $1351$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵根据“平衡数”的定义，各数位上的数字均不为 $0$ ，且 $a+b=c-d$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴要取得最大的平衡数，则千位取值尽量大，"
+    },
+    {
+     "step": 3,
+     "text": "又∵ $a+b=c-d$ ， $c-d$ 的值最大为 $8$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $a+b$ 的值最大为 $8$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴当 $a=9$ 时，不符合题意，"
+    },
+    {
+     "step": 6,
+     "text": "当 $a=8$ 时， 则 $b$ 可取 $0$ ，不符合题意，"
+    },
+    {
+     "step": 7,
+     "text": "当 $a=7$ 时， $b=1$ ，则 $c=9$ ， $d=1$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴最大的“平衡数”为 $7191$ ；"
+    },
+    {
+     "step": 9,
+     "text": "∵ $M={\\overline{abcd}}$ 是一个“平衡数”，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $M=1000a+100b+10c+d$"
+    },
+    {
+     "step": 11,
+     "text": "$=1000a+100b+10\\left ({a+b+d}\\right )+d$"
+    },
+    {
+     "step": 12,
+     "text": "$=1010a+110b+11d$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $F\\left ({M}\\right )=\\frac {M-2c}{9}$"
+    },
+    {
+     "step": 14,
+     "text": "$=\\frac {1010a+110b+11d-2\\left ({a+b+d}\\right )}{9}$"
+    },
+    {
+     "step": 15,
+     "text": "$=\\frac {1008a+108b+9d}{9}$"
+    },
+    {
+     "step": 16,
+     "text": "$=112a+12b+11d$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $F\\left ({M}\\right )-{\\overline{bd}}+10a$ 能被 $8$ 整除，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $F{{ }}\\left ({M}\\right ){{ }}-{{ }}\\left ({10b+d}\\right ){{ }}+10a=112a+12b+d-10b-d+10a=122a+2b$ 能被 $8$ 整除，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $122a+2b=2\\left ({61a+b}\\right )$ 能被 $8$ 整除，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $61a+b$ 能被 $4$ 整除，"
+    },
+    {
+     "step": 21,
+     "text": "∵各数位上的数字均不为 $0$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴要使 $M$ 最小, 先设 $a=1$ ，则 $61\\times 1+b$ 能被 $4$ 整除，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $b$ 最小取 $3$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $c=a+b+d=1+3+d=4+d$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴当 $d=1$ 时， $b=5$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴满足条件的最小的 $M$ 值为 $1351$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的加减",
+    "knowledge_points": [
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:626c52ce235b4cf68b07317dfd932cc2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对任意两个有理数定义一种运算“ $\\otimes $ ”，具体运算方式为 $a\\otimes b=ab+a+b$ ，下列结论正确的是（      ）．​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3\\otimes 4=12$"
+    },
+    {
+     "key": "B",
+     "text": "$2\\otimes \\left ({0\\otimes 2}\\right )=0$"
+    },
+    {
+     "key": "C",
+     "text": "对任意有理数 $a$ ， $b$ ，有 $a\\otimes b=b\\otimes a$"
+    },
+    {
+     "key": "D",
+     "text": "不存在有理数 $a$ ， $b$ ， $c$ ，使 $\\left ({a+b}\\right )\\otimes c=\\left ({a\\otimes c}\\right )+\\left ({b\\otimes c}\\right )$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $a\\otimes b=ab+a+b$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $3\\otimes 4=3\\times 4+3+4=19$ ，故A错误；"
+    },
+    {
+     "step": 3,
+     "text": "$2\\otimes \\left ({0\\otimes 2}\\right )=2\\otimes \\left ({0\\times 2+0+2}\\right )=2\\otimes 2=2\\times 2+2+2=8$ ，故B错误；"
+    },
+    {
+     "step": 4,
+     "text": "∵ $a\\otimes b=ab+a+b$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$b\\otimes a=ba+b+a=ab+a+b$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $a\\otimes b=b\\otimes a$ ，故C正确；"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\left ({a+b}\\right )\\otimes c=\\left ({a+b}\\right )c+\\left ({a+b}\\right )+c=ac+bc+a+b+c$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\left ({a\\otimes c}\\right )+\\left ({b\\otimes c}\\right )=\\left ({ac+a+c}\\right )+\\left ({bc+b+c}\\right )=ac+a+c+bc+b+c=ac+bc+a+b+2c$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\left ({a+b}\\right )\\otimes c-\\left [\\left ({a\\otimes c}\\right )+\\left ({b\\otimes c}\\right )\\right ]$"
+    },
+    {
+     "step": 10,
+     "text": "$=ac+bc+a+b+c-\\left ({ac+bc+a+b+2c}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "$=ac+bc+a+b+c-ac-bc-a-b-2c$"
+    },
+    {
+     "step": 12,
+     "text": "$=-c$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴当 $c=0$ 时， $\\left ({a+b}\\right )\\otimes c=\\left ({a\\otimes c}\\right )+\\left ({b\\otimes c}\\right )$ ，故D错误."
+    },
+    {
+     "step": 14,
+     "text": "故此题答案为C．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的加减",
+    "knowledge_points": [
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:63be1f3410704dcc8a9853411a41928a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "定义新运算“@”与“ $\\oplus $ ”： $a@b=\\frac {a+b}{2}$ , $a\\oplus b=\\frac {a-b}{2}$(1)计算 ${{3}}{\\rm{@}}\\left ({-2}\\right )-\\left ({-2}\\right )\\oplus \\left ({-1}\\right )$ 的值；​​​​​​​‌(2)若 $A=3b@\\left ({-a}\\right )+a\\oplus \\left ({2-3b}\\right ),B=a@\\left ({-3b}\\right )+\\left ({-a}\\right )\\oplus \\left ({-2-9b}\\right )$ ，比较A和B的大小",
+   "options": [],
+   "answer": {
+    "value": "（1）1；（2） $A<B$ .",
+    "values": [
+     "（1）1；（2） $A<B$ ."
+    ],
+    "expected": "（1）1；（2） $A<B$ .",
+    "reference": "（1）1；（2） $A<B$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)根据题意得："
+    },
+    {
+     "step": 2,
+     "text": "${{3}}{\\rm{@}}\\left ({-2}\\right )-\\left ({-2}\\right )\\oplus \\left ({-1}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {3-2}{2}-\\frac {-2+1}{2}$"
+    },
+    {
+     "step": 4,
+     "text": "${\\rm{=}}1$ ；"
+    },
+    {
+     "step": 5,
+     "text": "(2)  $A=3b@\\left ({-a}\\right )+a\\oplus \\left ({2-3b}\\right )=\\frac {3b-a}{2}+\\frac {3b+a-2}{2}=3b-1$ ,"
+    },
+    {
+     "step": 6,
+     "text": "$B=a@\\left ({-3b}\\right )+\\left ({-a}\\right )\\oplus \\left ({-2-9b}\\right ){\\rm{=}}\\frac {a-3b}{2}+\\frac {9b-a+2}{2}=3b+1$ ,"
+    },
+    {
+     "step": 7,
+     "text": "$\\because 3b+1>3b-1$ ,"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore A<B$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的加减",
+    "knowledge_points": [
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0cd11bd277b64df283ebadb320d0d1f3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【知识背景】定义 1：一个关于x，y多项式  $ax²+bxy+cy²+dx+ey+f,$ 如果把其中x，y互换，所得的结果都与原式相同，则称此多项式是关于x，y的二元对称多项式．如  $x+y$ ， $x{^{2}}+3xy+y{^{2}}$ 都是关于x，y的二元对称多项式.​​​​​​​‌定义2: 若多项式组 $\\left [A,B,C\\right ]$  (A，B，C是关于x，y的整式)中的三个整式满足两个条件：①多项式C是二元对称多项式；②整式A，B通过已学过的整式加减运算后可得到多项式C，我们把这样的多项式组称为“二元对称关联式”．例如： $\\left [x{^{2}}+3xy,y{^{2}},x{^{2}}+3xy+y{^{2}}\\right ]$   ， $\\left [2x{^{2}}-xy-y{^{2}},x{^{2}}-xy-2y{^{2}},x{^{2}}+y{^{2}}\\right ]$ ， $\\left [-x{^{2}}+y{^{2}}+xy,2xy+2y{^{2}},x{^{2}}+xy+y{^{2}}\\right ]$ 都是“二元对称关联式”．【知识应用】（1）若  $\\left [A,xy+y{^{2}},x{^{2}}-2xy+y{^{2}}\\right ]$ 是“二元对称关联式”， 写出所有符合条件的多项式A，并说明理由；（2）已知 $\\left [m{^{2}}x{^{2}}+n{^{2}}y{^{2}}+mx+y,-3x{^{2}}+x+my-4my{^{2}},x{^{2}}+y{^{2}}+nx+ny\\right ]$ 是关于x，y多项式组(m，n为常数， $mn\\ne 0$ )，这个多项式组能否为“二元对称关联式”?若可以，分别求出m，n的值；若不能，说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）多项式A可以是 $x{^{2}}-3xy$ ； $x{^{2}}-xy+2y{^{2}}$ ； $-x{^{2}}+3xy$ ；（2）这个多项式组能为“二元对称关联式”，此时 $m=2$ ， $n=3$",
+    "values": [
+     "（1）多项式A可以是 $x{^{2}}-3xy$ ； $x{^{2}}-xy+2y{^{2}}$ ； $-x{^{2}}+3xy$ ；（2）这个多项式组能为“二元对称关联式”，此时 $m=2$ ， $n=3$"
+    ],
+    "expected": "（1）多项式A可以是 $x{^{2}}-3xy$ ； $x{^{2}}-xy+2y{^{2}}$ ； $-x{^{2}}+3xy$ ；（2）这个多项式组能为“二元对称关联式”，此时 $m=2$ ， $n=3$",
+    "reference": "（1）多项式A可以是 $x{^{2}}-3xy$ ； $x{^{2}}-xy+2y{^{2}}$ ； $-x{^{2}}+3xy$ ；（2）这个多项式组能为“二元对称关联式”，此时 $m=2$ ， $n=3$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）若 $A+\\left ({xy+y{^{2}}}\\right )=x{^{2}}-2xy+y{^{2}}$ ，则："
+    },
+    {
+     "step": 2,
+     "text": "$A=x{^{2}}-2xy+y{^{2}}-\\left ({xy+y{^{2}}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "$=x{^{2}}-2xy+y{^{2}}-xy-y{^{2}}$"
+    },
+    {
+     "step": 4,
+     "text": "$=x{^{2}}-3xy$ ；"
+    },
+    {
+     "step": 5,
+     "text": "若 $A-\\left ({xy+y{^{2}}}\\right )=x{^{2}}-2xy+y{^{2}}$ ，则："
+    },
+    {
+     "step": 6,
+     "text": "$A=x{^{2}}-2xy+y{^{2}}+\\left ({xy+y{^{2}}}\\right )$"
+    },
+    {
+     "step": 7,
+     "text": "$=x{^{2}}-2xy+y{^{2}}+xy+y{^{2}}$"
+    },
+    {
+     "step": 8,
+     "text": "$=x{^{2}}-xy+2y{^{2}}$ ；"
+    },
+    {
+     "step": 9,
+     "text": "若 $\\left ({xy+y{^{2}}}\\right )-A=x{^{2}}-2xy+y{^{2}}$ ，则："
+    },
+    {
+     "step": 10,
+     "text": "$A=xy+y{^{2}}-\\left ({x{^{2}}-2xy+y{^{2}}}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "$=xy+y{^{2}}-x{^{2}}+2xy-y{^{2}}$"
+    },
+    {
+     "step": 12,
+     "text": "$=-x{^{2}}+3xy$ ；"
+    },
+    {
+     "step": 13,
+     "text": "综上分析可知，多项式A可以是 $x{^{2}}-3xy$ ； $x{^{2}}-xy+2y{^{2}}$ ； $-x{^{2}}+3xy$ ．"
+    },
+    {
+     "step": 14,
+     "text": "（2）若 $\\left ({m{^{2}}x{^{2}}+n{^{2}}y{^{2}}+mx+y}\\right )+\\left ({-3x{^{2}}+x+my-4my{^{2}}}\\right )=x{^{2}}+y{^{2}}+nx+ny$ ，则："
+    },
+    {
+     "step": 15,
+     "text": "$\\left ({m{^{2}}-3}\\right )x{^{2}}+\\left ({n{^{2}}-4m}\\right )y{^{2}}+\\left ({m+1}\\right )x+\\left ({m+1}\\right )y=x{^{2}}+y{^{2}}+nx+ny$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\begin{cases}m{^{2}}-3=1\\\\n{^{2}}-4m=1\\\\m+1=n\\end{cases}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "由 $m{^{2}}-3=1$ 得： $m=\\pm 2$ ，"
+    },
+    {
+     "step": 18,
+     "text": "由 $n{^{2}}-4m=1$ 得： $n{^{2}}=4m+1\\geqslant 0$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $m\\geqslant -\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $m=\\mathrm{-}2$ 舍去，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $n=m+1=2+1=3$ ；"
+    },
+    {
+     "step": 22,
+     "text": "若 $\\left ({m{^{2}}x{^{2}}+n{^{2}}y{^{2}}+mx+y}\\right )-\\left ({-3x{^{2}}+x+my-4my{^{2}}}\\right )=x{^{2}}+y{^{2}}+nx+ny$ ，则："
+    },
+    {
+     "step": 23,
+     "text": "$\\left ({m{^{2}}x{^{2}}+n{^{2}}y{^{2}}+mx+y}\\right )-\\left ({-3x{^{2}}+x+my-4my{^{2}}}\\right )$"
+    },
+    {
+     "step": 24,
+     "text": "$=m{^{2}}x{^{2}}+n{^{2}}y{^{2}}+mx+y+3x{^{2}}-x-my+4my{^{2}}$"
+    },
+    {
+     "step": 25,
+     "text": "$=\\left ({m{^{2}}+3}\\right )x{^{2}}+\\left ({n{^{2}}+4m}\\right )y{^{2}}+\\left ({m-1}\\right )x+\\left ({1-m}\\right )y$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $m{^{2}}+3\\geqslant 3$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\left ({m{^{2}}+3}\\right )x{^{2}}\\ne x{^{2}}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴此情况不可能成立；"
+    },
+    {
+     "step": 29,
+     "text": "若 $\\left ({-3x{^{2}}+x+my-4my{^{2}}}\\right )-\\left ({m{^{2}}x{^{2}}+n{^{2}}y{^{2}}+mx+y}\\right )=x{^{2}}+y{^{2}}+nx+ny$ ，则："
+    },
+    {
+     "step": 30,
+     "text": "$\\left ({-3x{^{2}}+x+my-4my{^{2}}}\\right )-\\left ({m{^{2}}x{^{2}}+n{^{2}}y{^{2}}+mx+y}\\right )$"
+    },
+    {
+     "step": 31,
+     "text": "$=-3x{^{2}}+x+my-4my{^{2}}-m{^{2}}x{^{2}}-n{^{2}}y{^{2}}-mx-y$"
+    },
+    {
+     "step": 32,
+     "text": "$=\\left ({-m{^{2}}-3}\\right )x{^{2}}+\\left ({-n{^{2}}-4m}\\right )y{^{2}}+\\left ({1-m}\\right )x+\\left ({m-1}\\right )y$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $-m{^{2}}-3\\leqslant -3$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\left ({-m{^{2}}-3}\\right )x{^{2}}\\ne x{^{2}}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴此情况不可能成立；"
+    },
+    {
+     "step": 36,
+     "text": "综上分析可知，这个多项式组能为“二元对称关联式”，此时 $m=2$ ， $n=3$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的加减",
+    "knowledge_points": [
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:881668174cb74252976c9bcec41a4d3c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读材料，并回答问题对于某种满足交换率的运算，如果存在一个确定的有理数n，使得任意有理数a和它进行这种运算后的结果都等于a本身，那么n叫做这种运算下的单位元．如果两个有理数进行这种运算后的结果等于单位元，那么这两个有理数互为逆元．由上述材料可知：(1)有理数在加法运算下的单位元是，在乘法运算下的单位元是；​​​​​​​‌在加法运算下，3的逆元是，在乘法运算下，某个数没有逆元，这个数是；(2)在有理数范围内，我们定义一种新的运算： $x∗y=x+y-xy$ ，例如 $3∗2=3+2-3\\times 2=-1$ ．①求在这种新的运算下的单位元；②在这种新的运算下，求任意有理数m的逆元（用含m的代数式表示）．",
+   "options": [],
+   "answer": {
+    "value": "(1) ${\\rm 0，1，}-3{\\rm ，0}$(2)①0；② $\\frac {m}{m-1}$",
+    "values": [
+     "(1) ${\\rm 0，1，}-3{\\rm ，0}$(2)①0；② $\\frac {m}{m-1}$"
+    ],
+    "expected": "(1) ${\\rm 0，1，}-3{\\rm ，0}$(2)①0；② $\\frac {m}{m-1}$",
+    "reference": "(1) ${\\rm 0，1，}-3{\\rm ，0}$(2)①0；② $\\frac {m}{m-1}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）有理数在加法运算下的单位元是0，在乘法运算下的单位元是1；在加法运算下，3的逆元是 $-3$ ，在乘法运算下，某个数没有逆元，这个数是0"
+    },
+    {
+     "step": 2,
+     "text": "（2）①∵存在一个确定的有理数n，使得任意有理数a和它进行这种运算后的结果都等于a本身，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $a∗n=a+n-an=a$ ，"
+    },
+    {
+     "step": 4,
+     "text": "即 $n\\left ({1-a}\\right )=0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵a为任意有理数a，"
+    },
+    {
+     "step": 6,
+     "text": "∴无论 $1-a$ 取何值， $n\\left ({1-a}\\right )=0$ 均成立，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $n=0$ ；"
+    },
+    {
+     "step": 8,
+     "text": "②设m的逆元为b，"
+    },
+    {
+     "step": 9,
+     "text": "∵两个有理数进行这种运算后的结果等于单位元，那么这两个有理数互为逆元，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $m∗b=0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "即 $m+b-mb=0$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$b-mb=-m$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$b\\left ({1-m}\\right )=-m$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$b=\\frac {m}{m-1}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴任意有理数m的逆元为 $\\frac {m}{m-1}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "整式的加减",
+    "knowledge_points": [
+     "整式的加减",
+     "有理数的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

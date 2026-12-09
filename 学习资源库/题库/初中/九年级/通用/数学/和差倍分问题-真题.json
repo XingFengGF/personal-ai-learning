@@ -1,0 +1,116 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7324644d207f473089771a6adab73c75",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "周末回家，妈妈买了苹果、梨、柚子、橘子四种水果共50个，如果把苹果的个数加4，梨的个数减4，柚子的个数乘4，橘子的个数除以4，最后四种水果的个数相等，那么橘子的个数是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "8个"
+    },
+    {
+     "key": "B",
+     "text": "12个"
+    },
+    {
+     "key": "C",
+     "text": "16个"
+    },
+    {
+     "key": "D",
+     "text": "32个"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设苹果的个数为x，则梨的个数为x+8，柚子的个数为y，橘子的个数为16y，"
+    },
+    {
+     "step": 2,
+     "text": "根据题意得， $\\begin{cases}x+4＝4y\\\\x+x+8+y+16y＝50\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $\\begin{cases}x＝4\\\\y＝2\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴16y=32，"
+    },
+    {
+     "step": 5,
+     "text": "答：橘子有32个，"
+    },
+    {
+     "step": 6,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "和差倍分问题",
+    "knowledge_points": [
+     "和差倍分问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:011d93f21d934c09954453cead7f1182",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "我国古代《算法统宗》里有这样一首诗：‘我问开店李三公，众客都来到居中，一房七客多七客，一房九客一房空．”诗中后两句的意思是：如果每一间客房住7人，那么有7人无房住：如果每一间客房住9人，那么就空出一间客房．设该店有客房x间，可求得x的值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "8",
+    "expected": "8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据题意得： $7x+7=9\\left ({x-1}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得： $x=8$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "和差倍分问题",
+    "knowledge_points": [
+     "和差倍分问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

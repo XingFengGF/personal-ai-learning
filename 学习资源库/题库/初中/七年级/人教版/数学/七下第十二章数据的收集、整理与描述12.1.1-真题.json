@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:273",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下哪种说法是正确的（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "一个数，如果不是正数，一定是负数"
+    },
+    {
+     "key": "B",
+     "text": "数轴上的每个点都可以表示一个有理数"
+    },
+    {
+     "key": "C",
+     "text": "对于某种灯泡使用寿命的调查，应采用全面调查"
+    },
+    {
+     "key": "D",
+     "text": "两点间的最短距离是直线"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察对有理数的理解、数轴、统计调查方法以及基础几何知识的掌握。A选项说一个数如果不是正数必是负数，但忽略了0的可能性，因而不正确。B选项说明所有有理数都能在数轴上定位，这一说法符合数轴的定义，因此是正确的。C选项建议用普查来调查灯泡寿命，但普查会对产品造成破坏，实际应用中通常选用抽样调查，因此这个说法不对。D选项提到两点之间直线最短，但实际应为线段最短，直线一般无法测量两点间距离。根据上述分析，选项B是正确选项。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十二章 数据的收集、整理与描述 12.1.1",
+    "unit": "统计与概率",
+    "knowledge_points": [
+     "正数、负数的意义",
+     "用数轴上的点表示有理数",
+     "两点之间线段最短",
+     "判断全面调查与抽样调查"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

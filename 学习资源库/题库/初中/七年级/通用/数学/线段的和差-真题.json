@@ -1,0 +1,72 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1c8853d6979f42f5b3a56e05c700ade1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， ${\\rm \\mathit{A}，}B$ ， $C$ 三点在同一直线上，点 $D$ 在点C右侧，且 $CD=AB$ ．(1)请用圆规在图中确定 $D$ 点的位置；​​​​​​​‌(2)比较线段的大小： $AC$$BD$ （填“ $>$ ” “ $=$ ”或“ $<$ ”）；(3)若 $AB:BC=3:7$ ， $AC=14$ ，求 $AD$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析;(2) $=$ ;(3)18.2",
+    "values": [
+     "(1)见解析;(2) $=$ ;(3)18.2"
+    ],
+    "expected": "(1)见解析;(2) $=$ ;(3)18.2",
+    "reference": "(1)见解析;(2) $=$ ;(3)18.2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图所示，以点 $C$ 为圆心， $AB$ 长为半径画弧交 $AC$ 的延长线于点 $D$ ，即为所求."
+    },
+    {
+     "step": 3,
+     "text": "（2）解： $\\because AB=CD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AB+BC=CD+BC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore AC=BD$ ."
+    },
+    {
+     "step": 6,
+     "text": "（3）解： $\\because AB:BC=3:7$ ， $AC=14$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $  $AB=\\frac {3}{3+7}AC=4.2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore CD=4{{.}}2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AD=AC+CD=18{{.}}2$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "线段的和差",
+    "knowledge_points": [
+     "线段的和差"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b8d62630254440aab4fda35e5d59b25d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若 $\\sqrt {x-1}$ 有意义，则x的值可以是．（写出一个即可）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "3",
+    "expected": "3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵ $\\sqrt {x-1}$ 有意义，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $x-1\\geqslant 0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x\\geqslant 1$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴x的值可以是3，"
+    },
+    {
+     "step": 5,
+     "text": "故答案为：3"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式有意义的条件",
+    "knowledge_points": [
+     "二次根式有意义的条件"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:aca9dbe7bf0b47389b28a29d24bebd59",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知实数x，y满足 $y=\\sqrt {x-3}+\\sqrt {3-x}+2$  ，则 ${\\left({y-x}\\right)^{2025}}$ 的值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-1$",
+    "expected": "$-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意得， $\\begin{cases}x-3\\geqslant 0\\\\3-x\\geqslant 0\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得： $x=3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore y=\\sqrt {x-3}+\\sqrt {3-x}+2=2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore {\\left({y-x}\\right)^{2025}}={\\left({2-3}\\right)^{2025}}={\\left({-1}\\right)^{2025}}=-1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式有意义的条件",
+    "knowledge_points": [
+     "二次根式有意义的条件",
+     "有理数的乘方"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d8801aa449d142fa98aa4bcd1f9c724c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，O为坐标原点，A、D两点坐标分别为 $A\\left ({0,a}\\right ),D\\left ({b,b}\\right )$ ，且 $a-b=\\sqrt {5-b}+\\sqrt {3b-15}$ ．(1)求A、D两点坐标；​​​​​​​‌(2)点B、C是x轴上两动点（B在C左侧），且使四边形 $ABCD$ 为平行四边形．①如图，当点B、C分别在原点两侧时，连接 $DO$ ，过点O作 $OG\\bot DO$ 交 $AB$ 于点G，连接 $DG$ ，取 $DG$ 中点H，在 $DO$ 上截取 $DE$ ，使 $DE=GO$ ．求证： $4AH{^{2}}+DE{^{2}}=2AE{^{2}}$ ；②当点B在原点左侧时，过点O的直线 $MN⊥AB$ ，分别交 $AB$ 、 $CD$ 于M、N，请直接写出 $OM$ 、 $BM$ 、 $CN$ 三条线段之间的数量关系．",
+   "options": [],
+   "answer": {
+    "value": "(1) $A\\left ({0,5}\\right ),D\\left ({5,5}\\right )$(2)①证明见解析；② $OM=BM+CN$ 或 $OM=BM-CN$",
+    "values": [
+     "(1) $A\\left ({0,5}\\right ),D\\left ({5,5}\\right )$(2)①证明见解析；② $OM=BM+CN$ 或 $OM=BM-CN$"
+    ],
+    "expected": "(1) $A\\left ({0,5}\\right ),D\\left ({5,5}\\right )$(2)①证明见解析；② $OM=BM+CN$ 或 $OM=BM-CN$",
+    "reference": "(1) $A\\left ({0,5}\\right ),D\\left ({5,5}\\right )$(2)①证明见解析；② $OM=BM+CN$ 或 $OM=BM-CN$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because a-b=\\sqrt {5-b}+\\sqrt {3b-15}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\begin{cases}5-b\\geqslant 0\\\\3b-15\\geqslant 0\\end{cases}$ ，解得： $b=5$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore a-5=0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore a=5$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore A\\left ({0,5}\\right ),D\\left ({5,5}\\right )$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：①如图，连接 $EG$ ，延长 $AH$ 交 $CD$ 于点 $T$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because $ 四边形 $ABCD$ 是平行四边形，"
+    },
+    {
+     "step": 9,
+     "text": "$∴AD\\mathrm{/\\mskip-4mu/}BC$ ， $AB{\\rm{/\\mskip-4mu/}}CD$ ， $\\angle B=\\angle ADC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because OA\\bot BC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore OA\\bot AD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because AB{\\rm{/\\mskip-4mu/}}CD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle AGH=\\angle TDH$ ， $\\angle GAH=\\angle DTH$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because H$ 是 $DG$ 中点，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore DH=GH$ ，"
+    },
+    {
+     "step": 16,
+     "text": "在 $\\vartriangle AGH$ 和 $\\vartriangle TDH$ 中，"
+    },
+    {
+     "step": 17,
+     "text": "$\\begin{cases}\\angle AGH=\\angle TDH\\\\\\angle GAH=\\angle DTH\\\\GH=DH\\end{cases}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\vartriangle AGH≌\\vartriangle TDH\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore AG=DT$ ， $AH=TH$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because A\\left ({0,5}\\right ),D\\left ({5,5}\\right )$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore OA=AD=5$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\vartriangle {\\rm{A}}{\\rm{O}}{\\rm{D}}$ 是等腰直角三角形，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle ADO=\\angle AOD=45{}^\\circ $ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\because OG\\bot DO$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\angle DOG=90{}^\\circ $ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\angle AOG=45{}^\\circ =ADE$ ，"
+    },
+    {
+     "step": 27,
+     "text": "在 $\\vartriangle AOG$ 和 $\\vartriangle ADE$ 中，"
+    },
+    {
+     "step": 28,
+     "text": "$\\begin{cases}OA=AD\\\\\\angle AOG=\\angle ADE\\\\OG=DE\\end{cases}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore \\vartriangle AOG≌\\vartriangle ADE\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore AE=AG$ ， $\\angle OAG=\\angle DAE$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore AE=DT$ ， $\\angle GAE=\\angle OAG+\\angle OAE=\\angle DAE+\\angle OAE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\vartriangle AGE$ 是等腰直角三角形，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore EG=\\sqrt {2}AE$ ,"
+    },
+    {
+     "step": 34,
+     "text": "$\\because \\angle OAB+\\angle ABO=90{}^\\circ $ ,"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore \\angle ABO=\\angle OAE$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore \\angle OAE=\\angle ADC$ ，"
+    },
+    {
+     "step": 37,
+     "text": "在 $\\mathrm{△}OAE$ 和 $\\vartriangle ADT$ 中，"
+    },
+    {
+     "step": 38,
+     "text": "$\\begin{cases}OA=AD\\\\\\angle OAE=\\angle DT\\\\AE=DT\\end{cases}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore \\vartriangle OAE≌\\vartriangle ADT\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore OE=AT=2AH$ ，"
+    },
+    {
+     "step": 41,
+     "text": "在 ${\\rm Rt}\\vartriangle OEG$ 中， $OE{^{2}}+OG{^{2}}=EG{^{2}}$ ,"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore {\\left({2AH}\\right)^{2}}+DE{^{2}}={\\left({\\sqrt {2}AE}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "即 $4AH{^{2}}+DE{^{2}}=2AE{^{2}}$ ；"
+    },
+    {
+     "step": 44,
+     "text": "②当点 $C$ 在原点右侧时，过点 $N$ 作 $NE{\\rm{/\\mskip-4mu/}}BC$ 交 $AB$ 延长线于点 $E$ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\because $ 四边形 $ABCD$ 是平行四边形，"
+    },
+    {
+     "step": 47,
+     "text": "$\\therefore AB{\\rm{/\\mskip-4mu/}}CD$ ， $AD=BC$"
+    },
+    {
+     "step": 48,
+     "text": "$\\because NE{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore $ 四边形 $BCNE$ 是平行四边形，"
+    },
+    {
+     "step": 50,
+     "text": "$\\therefore BE=CN$ ， $BC=EN$ ，"
+    },
+    {
+     "step": 51,
+     "text": "$\\therefore EN=AD=OA$ ，"
+    },
+    {
+     "step": 52,
+     "text": "$\\because MN\\bot AB$ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore \\angle AMO=\\angle NME=90{}^\\circ $ ，"
+    },
+    {
+     "step": 54,
+     "text": "$\\therefore \\angle MAO+\\angle AOM=90{}^\\circ $ ，"
+    },
+    {
+     "step": 55,
+     "text": "$\\because \\angle MAO+\\angle AEN=90{}^\\circ $ ，"
+    },
+    {
+     "step": 56,
+     "text": "$\\therefore \\angle AOM=\\angle AEN$ ，"
+    },
+    {
+     "step": 57,
+     "text": "在 $\\vartriangle AOM$ 和 $\\vartriangle NEM$ 中，"
+    },
+    {
+     "step": 58,
+     "text": "$\\begin{cases}\\angle AOM=\\angle NEM\\\\\\angle AMO=\\angle NME\\\\OA=EN\\end{cases}$ ，"
+    },
+    {
+     "step": 59,
+     "text": "$\\therefore \\vartriangle AOM≌\\vartriangle NEM\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 60,
+     "text": "$\\therefore OM=EM$ ，"
+    },
+    {
+     "step": 61,
+     "text": "$\\because EM=BM+BE$ ，"
+    },
+    {
+     "step": 62,
+     "text": "$\\therefore OM=BM+CN$ ；"
+    },
+    {
+     "step": 63,
+     "text": "当点 $C$ 在原点左侧时，过点 $N$ 作 $NF{\\rm{/\\mskip-4mu/}}BC$ 交 $AB$ 于点 $F$ ，"
+    },
+    {
+     "step": 65,
+     "text": "同理可证，四边形 $BCNF$ 是平行四边形， $\\vartriangle AOM≌\\vartriangle NFM\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 66,
+     "text": "$\\therefore OM=FM$ ， $BF=CN$ ，"
+    },
+    {
+     "step": 67,
+     "text": "$\\because BM=FM+BF$ ，"
+    },
+    {
+     "step": 68,
+     "text": "$\\therefore BM=OM+CN$ ，"
+    },
+    {
+     "step": 69,
+     "text": "即 $\\therefore OM=BM-CN$ ，"
+    },
+    {
+     "step": 70,
+     "text": "综上可知， $OM$ 、 $BM$ 、 $CN$ 三条线段之间的数量关系为 $OM=BM+CN$ 或 $OM=BM-CN$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式有意义的条件",
+    "knowledge_points": [
+     "二次根式有意义的条件",
+     "平行四边形的判定与性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:76d9bc9a8da342fdae739b0dc15641cb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知实数 $x$ ， $y$ 满足 $y=\\frac {\\sqrt {x-14}+\\sqrt {14-x}-8}{2}$ ，则 $\\sqrt {x+y}\\cdot \\sqrt {x-y}$ 的值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$6\\sqrt {5}$"
+    },
+    {
+     "key": "B",
+     "text": "$36\\sqrt {5}$"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "18"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\sqrt {x-14}$ 和 $\\sqrt {14-x}$ 同时有意义，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $x-14\\geqslant 0$ 且 $14-x\\geqslant 0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $x=14$ ，"
+    },
+    {
+     "step": 4,
+     "text": "将 $x=14$ 代入 $y=\\frac {\\sqrt {x-14}+\\sqrt {14-x}-8}{2}$ ，得 $y=\\frac {\\sqrt {14-14}+\\sqrt {14-14}-8}{2}$ ，得 $y=\\frac {-8}{2}=-4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\sqrt {x+y}·\\sqrt {x-y}=\\sqrt {\\left ({14-4}\\right )\\left ({14+4}\\right )}=6\\sqrt {5}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式有意义的条件",
+    "knowledge_points": [
+     "二次根式有意义的条件",
+     "二次根式的性质和化简"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

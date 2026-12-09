@@ -1,0 +1,68 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:09828cdc46a346ac89b5173f446be2e6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读下面的材料，回答问题：解方程 $x{^{4}}-5x{^{2}}+4=0$ ，这是一个一元四次方程，根据该方程的特点，它的解法通常是：设 $x{^{2}}=y$ ，那么 $x{^{4}}=y{^{2}}$ ，于是原方程可变为 $y{^{2}}-5y+4=0$  ①，解得 $y{{}_{1}}=1{\\rm{，}}y{{}_{2}}=4$ ．当 $y=1$ 时， $x{^{2}}=1$ ，∴ $x=\\pm 1$ ；​​​​​​​‌当 $y=4$ 时， $x{^{2}}=4$ ，∴x=±2；∴原方程有四个根： $x{{}_{1}}=1{\\rm{，}}x{{}_{2}}=\\mathrm{-}1{\\rm{，}}x{{}_{3}}=2{\\rm{，}}x{{}_{4}}=\\mathrm{-}2$ ．(1)在由原方程得到方程①的过程中，利用法达到的目的，体现了数学的转化思想．(2)解方程 ${\\left({x{^{2}}+x}\\right)^{2}}-4\\left ({x{^{2}}+x}\\right )-12=0$ ．",
+   "options": [],
+   "answer": {
+    "value": "(1)换元，降次(2) $x{{}_{1}}=-3{\\rm{，}}x{{}_{2}}=2$",
+    "values": [
+     "(1)换元，降次(2) $x{{}_{1}}=-3{\\rm{，}}x{{}_{2}}=2$"
+    ],
+    "expected": "(1)换元，降次(2) $x{{}_{1}}=-3{\\rm{，}}x{{}_{2}}=2$",
+    "reference": "(1)换元，降次(2) $x{{}_{1}}=-3{\\rm{，}}x{{}_{2}}=2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：在由原方程得到方程①的过程中，利用换元法达到降次的目的，体现了转化的数学思想"
+    },
+    {
+     "step": 2,
+     "text": "（2）解：设 $x{^{2}}+x=y$ ，则 $y{^{2}}-4y-12=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\left ({y-6}\\right )\\left ({y+2}\\right )=0$ ，解得 $y{{}_{1}}=6{\\rm{，}}y{{}_{2}}=\\mathrm{-}2$ ．"
+    },
+    {
+     "step": 4,
+     "text": "当 $y=6$ 时，即 $x{^{2}}+x=6$ ，解得： $x{{}_{1}}=-3{\\rm{，}}x{{}_{2}}=2$ ．"
+    },
+    {
+     "step": 5,
+     "text": "当 $y=-2$ 时，即 $x{^{2}}+x=-2$ ，则 $x{^{2}}+x+2=0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "由 $   b{^{2}}\\mathrm{-}4ac=1\\mathrm{-}4\\times 2=\\mathrm{-}7<0$ ，此时方程无解．"
+    },
+    {
+     "step": 7,
+     "text": "所以原方程的解为 $x{{}_{1}}=-3{\\rm{，}}x{{}_{2}}=2$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "换元法解一元二次方程",
+    "knowledge_points": [
+     "换元法解一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

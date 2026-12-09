@@ -1,0 +1,144 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7548be6cf5fe45e89c5c00f38c5efee7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "计算（1） $\\frac {6ab}{5c{^{2}}}\\cdot \\frac {10c}{3b}$ ；​​​​​​​‌（2） $\\frac {-7x}{3yz}\\cdot \\left ({-\\frac {9y{^{2}}}{x{^{2}}}}\\right )$ ；（3） $\\frac {2m}{5n}\\div \\frac {4m{^{2}}}{10n{^{3}}}$ ；（4） $\\frac {x}{5y}\\div \\left ({-\\frac {4x{^{2}}}{5y{^{2}}}}\\right )$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {4a}{c}$ ；（2） $\\frac {21y}{xz}$ ；（3） $\\frac {n{^{2}}}{m}$ ；（4） $-\\frac {y}{4x}$",
+    "values": [
+     "（1） $\\frac {4a}{c}$ ；（2） $\\frac {21y}{xz}$ ；（3） $\\frac {n{^{2}}}{m}$ ；（4） $-\\frac {y}{4x}$"
+    ],
+    "expected": "（1） $\\frac {4a}{c}$ ；（2） $\\frac {21y}{xz}$ ；（3） $\\frac {n{^{2}}}{m}$ ；（4） $-\\frac {y}{4x}$",
+    "reference": "（1） $\\frac {4a}{c}$ ；（2） $\\frac {21y}{xz}$ ；（3） $\\frac {n{^{2}}}{m}$ ；（4） $-\\frac {y}{4x}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $\\frac {6ab}{5c{^{2}}}\\cdot \\frac {10c}{3b}$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\frac {{\\mathop {6}\\limits_{}^{2}}ab}{5c{^{2}}}\\cdot \\frac {{\\mathop {10}\\limits_{}^{2}}c}{3b}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {4a}{c}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2） $\\frac {-7x}{3yz}\\cdot \\left ({-\\frac {9y{^{2}}}{x{^{2}}}}\\right )$"
+    },
+    {
+     "step": 5,
+     "text": "$=-\\frac {-7x}{3yz}\\cdot \\frac {{\\mathop {9}\\limits_{}^{3}}y{^{2}}}{x{^{2}}}$"
+    },
+    {
+     "step": 6,
+     "text": "$=\\frac {21y}{xz}$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（3） $\\frac {2m}{5n}\\div \\frac {4m{^{2}}}{10n{^{3}}}$"
+    },
+    {
+     "step": 8,
+     "text": "$=\\frac {2m}{5n}\\cdot \\frac {{\\mathop {10}\\limits_{}^{2}}n{^{{\\mathop {3}\\limits_{}^{2}}}}}{{\\mathop {4}\\limits_{2}^{}}m{^{2}}}$"
+    },
+    {
+     "step": 9,
+     "text": "$=\\frac {2n{^{2}}}{2m}$"
+    },
+    {
+     "step": 10,
+     "text": "$=\\frac {n{^{2}}}{m}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（4） $\\frac {x}{5y}\\div \\left ({-\\frac {4x{^{2}}}{5y{^{2}}}}\\right )$"
+    },
+    {
+     "step": 12,
+     "text": "$=-\\frac {x}{5y}\\cdot \\frac {5y{^{2}}}{4x{^{2}}}$"
+    },
+    {
+     "step": 13,
+     "text": "$=-\\frac {y}{4x}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式的乘除",
+    "knowledge_points": [
+     "分式的乘除"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4a88aab0cdb94f49869bad8ccf18c049",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "美琪在做数学作业时，不小心将式子中除号后边的代数式污染，即 $(\\frac{4-{x}^{2}}{3{x}^{2}-2xy})÷$，通过查看答案，得知结果为 $\\frac{x+2}{3x-2y}$ ，则被污染的代数式为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{2}{x+1}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{x-2}{x}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{2-x}{x}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{x+1}{2x-1}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得 $\\frac{4-{x}^{2}}{3{x}^{2}-2xy}÷\\frac{x+2}{3x-2y}=\\frac{(2+x)(2-x)}{x(3x-2y)}\\cdot \\frac{3x-2y}{x+2}=\\frac{2-x}{x}$ ， $\\therefore $  被污染的代数式为 $\\frac{2-x}{x}$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式的乘除",
+    "knowledge_points": [
+     "分式的乘除"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

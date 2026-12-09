@@ -1,0 +1,104 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1f61319a2ab64491b0e656a8e42cae70",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若方程组 $\\begin{cases}a{{}_{1}}x+b{{}_{1}}y=c{{}_{1}}\\\\a{{}_{2}}x+b{{}_{2}}y=c{{}_{2}}\\end{cases}$ 的解为 $\\begin{cases}x=1\\\\y=-1\\end{cases}$ ，则方程组 $\\begin{cases}a{{}_{1}}\\left ({x+1}\\right )+b{{}_{1}}\\left ({y+1}\\right )=c{{}_{1}}\\\\a{{}_{2}}\\left ({x+1}\\right )+b{{}_{2}}\\left ({y+1}\\right )=c{{}_{2}}\\end{cases}$ 的解为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\begin{cases}x=0\\\\y=-2\\end{cases}$",
+    "expected": "$\\begin{cases}x=0\\\\y=-2\\end{cases}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $ 关于 $x$ ， $y$ 的二元一次方程组 $\\begin{cases}a{{}_{1}}x+b{{}_{1}}y=c{{}_{1}}\\\\a{{}_{2}}x+b{{}_{2}}y=c{{}_{2}}\\end{cases}$ 的解为 $\\begin{cases}x=1\\\\y=-1\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $ 关于 $x$ ， $y$ 的二元一次方程组 $\\begin{cases}a{{}_{1}}\\left ({x+1}\\right )+b{{}_{1}}\\left ({y+1}\\right )=c{{}_{1}}\\\\a{{}_{2}}\\left ({x+1}\\right )+b{{}_{2}}\\left ({y+1}\\right )=c{{}_{2}}\\end{cases}$ 中， $x+1=1$ ， $y+1=-1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x=0$ ， $y=-2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "则该方程组的解为： $\\begin{cases}x=0\\\\y=-2\\end{cases}$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "二元一次方程组的特殊解法",
+    "knowledge_points": [
+     "二元一次方程组的特殊解法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:683cbdc047204bee89852e80e67dd37d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知方程组 $\\begin{cases}a{{}_{1}}x+b{{}_{1}}y=c{{}_{1}}\\\\a{{}_{2}}x+b{{}_{2}}y=c{{}_{2}}\\end{cases}$ 的解是 $\\begin{cases}x=3\\\\y=4\\end{cases}$ ，则方程组 $\\begin{cases}a{{}_{1}}\\left ({x-2}\\right )-b{{}_{1}}\\left ({y+1}\\right )=c{{}_{1}}\\\\a{{}_{2}}\\left ({x-2}\\right )-b{{}_{2}}\\left ({y+1}\\right )=c{{}_{2}}\\end{cases}$ 的解．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\begin{cases}x=5\\\\y=-5\\end{cases}$",
+    "expected": "$\\begin{cases}x=5\\\\y=-5\\end{cases}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：令 $x-2=m,y+1=n$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴方程组 $\\begin{cases}a{{}_{1}}\\left ({x-2}\\right )-b{{}_{1}}\\left ({y+1}\\right )=c{{}_{1}}\\\\a{{}_{2}}\\left ({x-2}\\right )-b{{}_{2}}\\left ({y+1}\\right )=c{{}_{2}}\\end{cases}$ 可转化为： $\\begin{cases}a{{}_{1}}m-b{{}_{1}}n=c{{}_{1}}\\\\a{{}_{2}}m-b{{}_{2}}n=c{{}_{2}}\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵方程组 $\\begin{cases}a{{}_{1}}x+b{{}_{1}}y=c{{}_{1}}\\\\a{{}_{2}}x+b{{}_{2}}y=c{{}_{2}}\\end{cases}$ 的解是 $\\begin{cases}x=3\\\\y=4\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\begin{cases}m=3\\\\n=-4\\end{cases}$ ，即 $\\begin{cases}x-2=3\\\\y+1=-4\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得： $\\begin{cases}x=5\\\\y=-5\\end{cases}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "二元一次方程组的特殊解法",
+    "knowledge_points": [
+     "二元一次方程组的特殊解法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1439 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:30db4b88ba6c4cb8a1d38404eb3e4a4c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，一次函数y_{1}=ax+b（a≠0）的图象与反比例函数y_{2}= $\\frac {k}{x}$ （k≠0）的图象交于A、B两点，与x轴交于点C，过点A作AH⊥x轴于点H，点O是线段CH的中点，AC=4 $\\sqrt {5}$ ，cos∠ACH= $\\frac {\\sqrt {5}}{5}$ ．（1）求该反比例函数和一次函数的解析式；​​​​​​​‌（2）在x轴上是否存在点P，使三角形PAC是等腰三角形？若存在，请求出P点坐标；不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）反比例函数的解析式为：y_{2}=﹣ $\\frac {16}{x}$ ，一次函数解析式为y_{1}=﹣2x+4；（2）P点坐标为(﹣6，0)或(2﹣ $4\\sqrt {5}$ ，0)或( $4\\sqrt {5}$ ＋2，0)或（﹣8，0）．",
+    "values": [
+     "（1）反比例函数的解析式为：y_{2}=﹣ $\\frac {16}{x}$ ，一次函数解析式为y_{1}=﹣2x+4；（2）P点坐标为(﹣6，0)或(2﹣ $4\\sqrt {5}$ ，0)或( $4\\sqrt {5}$ ＋2，0)或（﹣8，0）．"
+    ],
+    "expected": "（1）反比例函数的解析式为：y_{2}=﹣ $\\frac {16}{x}$ ，一次函数解析式为y_{1}=﹣2x+4；（2）P点坐标为(﹣6，0)或(2﹣ $4\\sqrt {5}$ ，0)或( $4\\sqrt {5}$ ＋2，0)或（﹣8，0）．",
+    "reference": "（1）反比例函数的解析式为：y_{2}=﹣ $\\frac {16}{x}$ ，一次函数解析式为y_{1}=﹣2x+4；（2）P点坐标为(﹣6，0)或(2﹣ $4\\sqrt {5}$ ，0)或( $4\\sqrt {5}$ ＋2，0)或（﹣8，0）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)∵AC＝ $4\\sqrt {5}$ ，cos∠ACH＝ $\\frac {\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\frac {CH}{4\\sqrt {5}}＝\\frac {\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得CH＝4，"
+    },
+    {
+     "step": 4,
+     "text": "由勾股定理得，AH＝ $\\sqrt {AC{^{2}}-CH{^{2}}}$ ＝8，"
+    },
+    {
+     "step": 5,
+     "text": "∵点O是线段CH的中点，"
+    },
+    {
+     "step": 6,
+     "text": "∴点A的坐标为(﹣2，8)，点C的坐标为(2，0)，"
+    },
+    {
+     "step": 7,
+     "text": "∴反比例函数的解析式为：y_{2}＝﹣ $\\frac {16}{x}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "由点A，C的坐标列方程组 $\\begin{cases}2a+b＝0\\\\-2a+b＝8\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得， $\\begin{cases}a＝-2\\\\b＝4\\end{cases}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴一次函数解析式为y_{1}＝﹣2x＋4；"
+    },
+    {
+     "step": 11,
+     "text": "(2)设P点坐标为(m，0)，"
+    },
+    {
+     "step": 12,
+     "text": "①当点A为等腰三角形的顶点时，PH＝CH＝4，则OP＝6，"
+    },
+    {
+     "step": 13,
+     "text": "∴P点坐标为(﹣6，0)；"
+    },
+    {
+     "step": 14,
+     "text": "②当点C为等腰三角形的顶点时，PC＝CA＝ $4\\sqrt {5}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "则OP＝ $4\\sqrt {5}$ ＋2或 $4\\sqrt {5}$ ﹣2，"
+    },
+    {
+     "step": 16,
+     "text": "∴P点坐标为(2﹣ $4\\sqrt {5}$ ，0)或( $4\\sqrt {5}$ ＋2，0)；"
+    },
+    {
+     "step": 17,
+     "text": "③当点P为顶点时，点P为AC垂直平分线与x轴的交点，PA＝PC，"
+    },
+    {
+     "step": 18,
+     "text": "则(2﹣m)^{2}＝(﹣2﹣m)^{2}＋8^{2}，"
+    },
+    {
+     "step": 19,
+     "text": "解得，m＝﹣8，"
+    },
+    {
+     "step": 20,
+     "text": "∴P点坐标为(﹣8，0)．，"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦",
+     "反比例函数综合",
+     "勾股定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fba125c6c3b54a039470fd3c5256ac32",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，四边形ABCD内接于⊙O，对角线AC、BD相交于点F，AC是⊙O的直径，延长CB到点E，连接AE，∠BAE＝∠ADB，AN⊥BD，CM⊥BD，垂足分别为点N、M．（1）证明：AE是⊙O的切线；​​​​​​​‌（2）试探究DM与BN的数量关系并证明；（3）若BD＝BC，MN＝2DM，当AE＝ $\\sqrt {2}$ 时，求OF的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2）DM＝BN；证明见解析；（3）OF= $\\frac {\\sqrt {14}}{5}$ ．",
+    "values": [
+     "（1）证明见解析；（2）DM＝BN；证明见解析；（3）OF= $\\frac {\\sqrt {14}}{5}$ ．"
+    ],
+    "expected": "（1）证明见解析；（2）DM＝BN；证明见解析；（3）OF= $\\frac {\\sqrt {14}}{5}$ ．",
+    "reference": "（1）证明见解析；（2）DM＝BN；证明见解析；（3）OF= $\\frac {\\sqrt {14}}{5}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）证明： $\\because AC$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle ADC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle ADB+\\angle BDC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because \\angle BAC=\\angle BDC$ ， $\\angle BAE=\\angle ADB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle BAE+\\angle BAC=90{}^\\circ $ ，即 $\\angle CAE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AE\\bot AC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$AE$ 是 $\\odot O$ 的切线；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解： $DM=BN$ ，理由如下："
+    },
+    {
+     "step": 9,
+     "text": "$\\because AN\\bot BD$ ， $CM\\bot BD$ ， $\\angle ADC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle AND=\\angle ANB=\\angle DMC=\\angle ADC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle ADN+\\angle MDC=\\angle MCD+\\angle MDC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle ADN=\\angle MCD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore ΔDMC∽ΔAND$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore $  $\\frac {DM}{AN}=\\frac {CD}{AD}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because \\angle ABN=\\angle ACD$ ， $\\angle ANB=\\angle ADC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore ΔADC∽ΔANB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  $\\frac {AD}{AN}=\\frac {CD}{BN}$ ，即 $\\frac {BN}{AN}=\\frac {CD}{AD}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $\\frac {DM}{AN}=\\frac {BN}{AN}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore DM=BN$ ；"
+    },
+    {
+     "step": 20,
+     "text": "（3）解：由（2）知 $DM=BN$ ，则 $BM=DN$ ，"
+    },
+    {
+     "step": 21,
+     "text": "设 $DM=BN=a$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because MN=2DM$ ， $BD=BC$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore MN=2a$ ， $BM=DN=3a$ ， $BD=BC=4a$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\because \\angle BMC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore CM=\\sqrt {BC{^{2}}-BM{^{2}}}=\\sqrt {(4a){^{2}}-(3a){^{2}}}=\\sqrt {7}a$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\because AC$ 是 $\\odot O$ 的直径， $AN\\bot BD$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore \\angle ABC=\\angle AND=90{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because \\angle ADB=\\angle ACB$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore ΔADN∽ΔACB$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore $  $\\frac {AN}{AB}=\\frac {DN}{BC}=\\frac {3a}{4a}=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "设 $AN=3b$ ， $AB=4b(b>0)$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\because \\angle ANB=\\angle ABC=90{}^\\circ $ ， $BN=a$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore AN{^{2}}+BN{^{2}}=AB{^{2}}$ ，即 $(3b){^{2}}+a{^{2}}=(4b){^{2}}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "解得： $b=\\frac {\\sqrt {7}}{7}a$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore AN=\\frac {3\\sqrt {7}}{7}a$ ， $AB=\\frac {4\\sqrt {7}}{7}a$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\because BC=4a$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore AC=\\sqrt {AB{^{2}}+BC{^{2}}}=\\sqrt {(\\frac {4\\sqrt {7}}{7}){^{2}}+(4a){^{2}}}=\\frac {8\\sqrt {14}}{7}a$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore {\\cos}\\angle ACB={\\cos}\\angle ADB={\\cos}\\angle EAB=\\frac {BC}{AC}=\\frac {4a}{\\frac {8\\sqrt {14}}{7}a}=\\frac {\\sqrt {14}}{4}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\because AE=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore AB=AE\\times {\\cos}\\angle EAB=\\sqrt {2}\\times \\frac {\\sqrt {14}}{4}=\\frac {\\sqrt {7}}{2}=\\frac {4\\sqrt {7}}{7}a$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore a=\\frac {7}{8}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore AC=\\sqrt {14}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore OC=\\frac {1}{2}AC=\\frac {\\sqrt {14}}{2}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "$\\because \\angle ANF=\\angle CMF=90{}^\\circ $ ， $\\angle AFM=\\angle MFC$ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\therefore ΔANF∽ΔCMF$ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore $  $\\frac {AF}{CF}=\\frac {AN}{MC}=\\frac {\\frac {3\\sqrt {7}}{7}a}{\\sqrt {7}a}=\\frac {3}{7}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "$\\therefore CF=\\frac {7}{10}AC=\\frac {7\\sqrt {14}}{10}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore OF=CF-OC=\\frac {7\\sqrt {14}}{10}-\\frac {\\sqrt {14}}{2}=\\frac {\\sqrt {14}}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦",
+     "圆的综合问题",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:affdde66d50e4a07ab46d21a4c48b797",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图1， $▱ABCD$ 中， $AB=AC$ ， $P,Q$ 分别是 $BD,CD$ 上的点，且满足 $\\angle PAQ=\\angle C$ ．（1）求证： $\\angle APB+\\angle AQC=180^\\circ $（2）在图1中，是否存在与AP相等的线段？若存在，请找出来，并加以证明；​​​​​​​‌若不存在，说明理由．（3）若将“ $AB=AC,P$ 为 $BD$ 上的点”改为：“ $AB=kAC,P$ 为DB延长线上的点”其他条件不变（如图2）若 $\\angle AQC=α$ ，求线段 $CQ,PB,AP$ 之间的数量关系（用含 $k,α$ 的式子表示）",
+   "options": [],
+   "answer": {
+    "value": "（1）证明详见解析；（2）存在， $AQ=AP$ ，理由见解析；（3） $PB+kCQ=2AP\\centerdot {\\cos}α$",
+    "values": [
+     "（1）证明详见解析；（2）存在， $AQ=AP$ ，理由见解析；（3） $PB+kCQ=2AP\\centerdot {\\cos}α$"
+    ],
+    "expected": "（1）证明详见解析；（2）存在， $AQ=AP$ ，理由见解析；（3） $PB+kCQ=2AP\\centerdot {\\cos}α$",
+    "reference": "（1）证明详见解析；（2）存在， $AQ=AP$ ，理由见解析；（3） $PB+kCQ=2AP\\centerdot {\\cos}α$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵四边形ABCD是平行四边形， $AB=AC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴四边形ABCD是菱形，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore AC//BD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle D+\\angle C=180{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle PAQ=\\angle C$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle PAQ+\\angle D=180{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle AQD+\\angle APD=180{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because \\angle AQD+\\angle AQC=180{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle APD=\\angle AQC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because \\angle APD+\\angle APB=180{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle APB+\\angle AQC=180{}^\\circ $ ．"
+    },
+    {
+     "step": 12,
+     "text": "（2）存在， $AQ=AP$ ．"
+    },
+    {
+     "step": 13,
+     "text": "如图，过点A作 $AP=AM$ ，交BD于点M，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠APM=∠AMP，"
+    },
+    {
+     "step": 16,
+     "text": "由（1）知， $\\angle APB+\\angle AQC=180{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴∠APM=∠AQC，"
+    },
+    {
+     "step": 18,
+     "text": "∴∠AMP=∠AQC，"
+    },
+    {
+     "step": 19,
+     "text": "又∵四边形ABCD为菱形，"
+    },
+    {
+     "step": 20,
+     "text": "∴AB=AC，∠B=∠C，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\Delta ABM\\cong \\Delta ACQ$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $AM=AQ$ ，"
+    },
+    {
+     "step": 23,
+     "text": "即AP=AQ．"
+    },
+    {
+     "step": 24,
+     "text": "（3）过点A作 $AP=AM$ ，交BD的延长线于点M，作 $AH\\bot BD$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵四边形ABCD是平行四边形，"
+    },
+    {
+     "step": 27,
+     "text": "∴AC∥BD，∠C+∠BDC=180°，∠ACD=∠ABM，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $\\angle PAQ=\\angle C$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴∠PAQ+∠BDC=180°，"
+    },
+    {
+     "step": 30,
+     "text": "∴∠APB+∠AQD=180°，"
+    },
+    {
+     "step": 31,
+     "text": "∴∠APB=∠AQC，"
+    },
+    {
+     "step": 32,
+     "text": "又∵AP=AM，"
+    },
+    {
+     "step": 33,
+     "text": "∴∠APB=∠AMP，"
+    },
+    {
+     "step": 34,
+     "text": "∴∠AQC=∠AMP，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\Delta ABM\\sim \\Delta ACQ$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\frac {BM}{CQ}=\\frac {AB}{AC}=k$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore BM=kCQ$ ，"
+    },
+    {
+     "step": 38,
+     "text": "在等腰△APM中，AH⊥PM，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $PM=2PH=2HM=2PA\\centerdot {\\cos}\\angle AMH=2PA\\centerdot {\\cos}α$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore PM=PB+BM=PB+kCQ=2AP\\centerdot {\\cos}α$ ，"
+    },
+    {
+     "step": 41,
+     "text": "即 $PB+kCQ=2AP\\centerdot {\\cos}α$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦",
+     "菱形的判定与性质综合",
+     "相似三角形的判定与性质综合",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f19a39ce21f946989284f098cf101282",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在Rt△ABC中，∠C＝90°，AB＝13，AC＝5，则cosA的值是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {5}{13}$",
+    "expected": "$\\frac {5}{13}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：在Rt△ABC中，cosA＝ $\\frac {AC}{AB}$ ＝ $\\frac {5}{13}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "故答案为： $\\frac {5}{13}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:60a0a7797fcc41d682f666bf09baa420",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图所示，在四边形ABCD中，AD∥BC，CD⊥BC，∠ABC＝60°，且AD＝12，BC＝18．动点P从点A出发，以每秒2个单位长度的速度向点D运动，设运动时间为t秒（0＜t⩽6）（1）当t＝6时，cos∠BPC＝；​​​​​​​‌（2）当△BPC的外接圆与AD相切时，求t的值；（3）在点P运动过程中，cos∠BPC是否存在最小值？若存在，请求出这个最小值；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{2}$ ；（2）t＝ $\\frac {3}{2}$ ；（3）存在， $\\frac {1}{7}$",
+    "values": [
+     "（1） $\\frac {1}{2}$ ；（2）t＝ $\\frac {3}{2}$ ；（3）存在， $\\frac {1}{7}$"
+    ],
+    "expected": "（1） $\\frac {1}{2}$ ；（2）t＝ $\\frac {3}{2}$ ；（3）存在， $\\frac {1}{7}$",
+    "reference": "（1） $\\frac {1}{2}$ ；（2）t＝ $\\frac {3}{2}$ ；（3）存在， $\\frac {1}{7}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图1，过点A作AM⊥BC于M，"
+    },
+    {
+     "step": 2,
+     "text": "∵CD⊥BC，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠DCB＝∠AMC＝90°，"
+    },
+    {
+     "step": 4,
+     "text": "∵AD∥BC，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠D＝180°﹣90°＝90°，"
+    },
+    {
+     "step": 6,
+     "text": "∴四边形AMCD为矩形，"
+    },
+    {
+     "step": 7,
+     "text": "∴AD＝MC＝12，"
+    },
+    {
+     "step": 8,
+     "text": "∴BM＝BC﹣MC＝6，"
+    },
+    {
+     "step": 9,
+     "text": "在Rt△ABM中，BM＝6，∠ABC＝60°，"
+    },
+    {
+     "step": 10,
+     "text": "∴AM＝ $\\sqrt {3}$ BM＝6 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴CD＝AM＝6 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "当t＝6时，AP＝2t＝12，"
+    },
+    {
+     "step": 13,
+     "text": "∴点P与点D重合，"
+    },
+    {
+     "step": 14,
+     "text": "如图1，在Rt△BP'C中，P'C＝6 $\\sqrt {3}$ ，BC＝18，"
+    },
+    {
+     "step": 15,
+     "text": "∴BP'＝ $\\sqrt {BC{^{2}}+CP{^{\\prime }}{^{2}}}$ ＝12 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴cos∠BP'C＝ $\\frac {CP{^{\\prime }}}{BP{^{\\prime }}}$ ＝ $\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 17,
+     "text": "故答案为： $\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "（2）如图2，作BC的中垂线PH交BC于点H，交AD于点P'，连接BP'，CP'，作△BP'C的外接圆⊙O，"
+    },
+    {
+     "step": 19,
+     "text": "则P'B＝P'C，圆心O在直线P'H上，"
+    },
+    {
+     "step": 20,
+     "text": "又∵AD∥BC，"
+    },
+    {
+     "step": 21,
+     "text": "∴P'H⊥AD，"
+    },
+    {
+     "step": 22,
+     "text": "∴当点P运动到P'时，∴O与AD相切，"
+    },
+    {
+     "step": 23,
+     "text": "∴∠DP'H＝∠P'HC＝∠HCD＝90°，"
+    },
+    {
+     "step": 24,
+     "text": "∴四边形P'HCD为矩形，"
+    },
+    {
+     "step": 25,
+     "text": "∴P'D＝HC＝ $\\frac {1}{2}$ BC＝9，"
+    },
+    {
+     "step": 26,
+     "text": "则AP'＝AD﹣P'D＝12﹣9＝3，"
+    },
+    {
+     "step": 27,
+     "text": "∴t＝ $\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴当△BPC的外接圆与AD相切时，t＝ $\\frac {3}{2}$ ；"
+    },
+    {
+     "step": 29,
+     "text": "（3）存在，"
+    },
+    {
+     "step": 30,
+     "text": "如图3，由（2）知，"
+    },
+    {
+     "step": 31,
+     "text": "当t＝ $\\frac {3}{2}$ 秒时，△BPC的外接圆OO与AD相切于点P’"
+    },
+    {
+     "step": 32,
+     "text": "∵P'H＝DC＝6 $\\sqrt {3}$ > $\\frac {1}{2}$ BC＝9，"
+    },
+    {
+     "step": 33,
+     "text": "∴P'H>BH，"
+    },
+    {
+     "step": 34,
+     "text": "∴∠BP'C<90°，圆心O在弦BC的上方，P是AD上一动点，"
+    },
+    {
+     "step": 35,
+     "text": "连接PB，PC，设PB交⊙O于点N，连接NC，"
+    },
+    {
+     "step": 36,
+     "text": "则∠BP'C＝∠BNC⩾∠BPC，"
+    },
+    {
+     "step": 37,
+     "text": "∴当动点P处于P’处时，∠BPC最大，则cos∠BPC的值最小，"
+    },
+    {
+     "step": 38,
+     "text": "此时，连接OB，则∠BOH＝2∠BP'H＝∠BP'C，"
+    },
+    {
+     "step": 39,
+     "text": "由题意，知OB＝OP'＝P'H﹣OH＝6 $\\sqrt {3}$ ﹣OH，"
+    },
+    {
+     "step": 40,
+     "text": "在Rt△BOH中，OH^{2}+BH^{2}＝OB^{2}，"
+    },
+    {
+     "step": 41,
+     "text": "∴OH^{2}+9^{2}＝（6 $\\sqrt {3}$ ﹣OH）^{2}，"
+    },
+    {
+     "step": 42,
+     "text": "解得，OH＝ $\\frac {3\\sqrt {3}}{4}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴OB＝6 $\\sqrt {3}$ ﹣OH＝ $\\frac {21\\sqrt {3}}{4}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "在Rt△BOH中，"
+    },
+    {
+     "step": 45,
+     "text": "cos∠BOH＝ $\\frac {OH}{OB}$ ＝ $\\frac {1}{7}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∵∠BOH＝∠BP'C，"
+    },
+    {
+     "step": 47,
+     "text": "∴cos∠BPC的值最小为 $\\frac {1}{7}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦",
+     "四边形综合",
+     "圆的综合问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5dea83bbc45c490e9de595842ff41233",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知扇形AOB的圆心角为120°，点C是半径OA上一点，点D是弧AB上一点．将扇形AOB沿CD对折，使得折叠后的图形恰好与半径OB相切于点E．若∠OCD＝45°，OC＝ $\\sqrt {3}$ +1，则扇形AOB的半径长是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2+ $\\sqrt {3}$",
+    "expected": "2+ $\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：作 $O$ 关于 $CD$ 的对称点 $F$ ，连接 $CF$ 、 $EF$ ，如图1所示："
+    },
+    {
+     "step": 3,
+     "text": "则 $EF$ 为扇形 $AOB$ 的半径，"
+    },
+    {
+     "step": 4,
+     "text": "由折叠的性质得： $\\angle FCD=\\angle OCD=45{}^\\circ $ ， $FC=OC=\\sqrt {3}+1$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle OCF=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore ΔOCF$ 是等腰直角三角形，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle COF=45{}^\\circ $ ， $OF=\\sqrt {2}OC=\\sqrt {6}+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle EOF=\\angle AOB-\\angle COF=75{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because $ 折叠后的图形恰好与半径 $OB$ 相切于点 $E$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle OEF=90{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle OFE=15{}^\\circ $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because {\\cos}\\angle OFE=\\frac {EF}{OF}={\\cos}15{}^\\circ =\\frac {\\sqrt {6}+\\sqrt {2}}{4}$ ，如图2所示："
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore EF=OF\\times {\\cos}15{}^\\circ =(\\sqrt {6})\\times \\frac {\\sqrt {6}+\\sqrt {2}}{4}=2+\\sqrt {3}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "故答案为： $2+\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦",
+     "等腰三角形的判定与性质",
+     "切线的性质定理",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7b104161a2ba4935b20ae4d9010bb94a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在边长为4的正方形ABCD中，点E是CD边上的一点，点F是点D关于直线AE对称的点，连接AF、BF，若tan∠ABF＝2，则DE的长是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {4}{3}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {5}{3}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点F作FN⊥AB于点N，并延长NF交CD于点M，"
+    },
+    {
+     "step": 3,
+     "text": "∵AB∥CD，"
+    },
+    {
+     "step": 4,
+     "text": "∴MN⊥CD，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠FME＝90°，"
+    },
+    {
+     "step": 6,
+     "text": "∵tan∠ABF＝2，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {FN}{BN}$ ＝2，"
+    },
+    {
+     "step": 8,
+     "text": "设BN＝x，则FN＝2x，"
+    },
+    {
+     "step": 9,
+     "text": "∴AN＝4﹣x，"
+    },
+    {
+     "step": 10,
+     "text": "∵点F是点D关于直线AE对称的点，"
+    },
+    {
+     "step": 11,
+     "text": "∴DE＝EF，DA＝AF＝4，"
+    },
+    {
+     "step": 12,
+     "text": "∵AE＝AE，"
+    },
+    {
+     "step": 13,
+     "text": "∴△ADE≌△AFE（SSS），"
+    },
+    {
+     "step": 14,
+     "text": "∴∠D＝∠AFE＝90°，"
+    },
+    {
+     "step": 15,
+     "text": "∵AN^{2}＋NF^{2}＝AF^{2}，"
+    },
+    {
+     "step": 16,
+     "text": "∴（4﹣x）^{2}＋（2x）^{2}＝4^{2}，"
+    },
+    {
+     "step": 17,
+     "text": "∴x_{1}＝0（舍），x_{2}＝ $\\frac {8}{5}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴AN＝4﹣x＝4﹣ $\\frac {8}{5}$ ＝ $\\frac {12}{5}$ ，MF＝4﹣2x＝4﹣ $\\frac {16}{5}$ ＝ $\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵∠EFM＋∠AFN＝∠AFN＋∠FAN＝90°，"
+    },
+    {
+     "step": 20,
+     "text": "∴∠EFM＝∠FAN，"
+    },
+    {
+     "step": 21,
+     "text": "∴cos∠EFM＝cos∠FAN，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\frac {FM}{EF}$ ＝ $\\frac {AN}{AF}$ ，即 $\\frac {\\frac {4}{5}}{{\\rm{E}}{\\rm{F}}}{\\rm{=}}\\frac {\\frac {12}{5}}{4}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴EF＝ $\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴DE＝EF＝ $\\frac {4}{3}$ ．"
+    },
+    {
+     "step": 25,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦",
+     "勾股定理",
+     "正方形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9367d9d8ead44d42ae289f56ef61cc99",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\odot O$ 中， $AC$ 是直径， $AB,BD,CD$ 是切线，点 $E$ 为切点．（1）求证： $AB\\cdot CD=\\frac {1}{4}AC{^{2}}$ ；​​​​​​​‌（2）如图，连接 $AD,BC,$ 交于点 $F$ ，连接 $EF$ 并延长，交 $AC$ 于点 $G$ ，求证： $EF=FG$ ；（3）如图，延长 $DB,CA,$ 交于点 $P,$ 连接 $CE,$ 过点 $P$ 作 $PQ\\bot DO$ ，交 $DO$ 的延长线于点 $Q$ ．若 $CD=6,$   $PE=4,$ 求 $OQ$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）见解析；（3） $OQ=\\sqrt {5}$",
+    "values": [
+     "（1）见解析；（2）见解析；（3） $OQ=\\sqrt {5}$"
+    ],
+    "expected": "（1）见解析；（2）见解析；（3） $OQ=\\sqrt {5}$",
+    "reference": "（1）见解析；（2）见解析；（3） $OQ=\\sqrt {5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：如图，连接OB、OE、OD．"
+    },
+    {
+     "step": 3,
+     "text": "∵AB、BD、CD是 $\\odot O$ 的切线，"
+    },
+    {
+     "step": 4,
+     "text": "∴BA=BE，∠BEO=∠BAO=90 ${}^\\circ $ ，DC=DE，"
+    },
+    {
+     "step": 5,
+     "text": "在Rt△BEO和Rt△BAO中，"
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}BE=BA\\\\OB=OB\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $Rt\\vartriangle BEO\\cong Rt\\vartriangle BAO\\left ({HL}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle BOE=\\angle BOA$ ，"
+    },
+    {
+     "step": 9,
+     "text": "同理可得 $\\angle DOE=\\angle DOC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle BOD=\\angle BOE+\\angle DOE=\\frac {1}{2}\\angle COA=90{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle BEO=\\angle BOD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle BOE+\\angle OBE=\\angle BOE+\\angle DOE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle OBE=\\angle DOE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle BEO=\\angle OED=90{^{\\circ }}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴Rt△BOE $\\sim $ Rt△ODE，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\frac {BE}{OE}=\\frac {OE}{DE}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $OE{^{2}}=BE\\cdot DE=AB\\cdot CD$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $OE=\\frac {1}{2}AC$"
+    },
+    {
+     "step": 19,
+     "text": "∴ $AB\\cdot CD=\\frac {1}{4}AC{^{2}}$ ；"
+    },
+    {
+     "step": 20,
+     "text": "（2）证明：∵AB、CD是 $\\odot O$ 的切线，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $AB\\bot AC，CD\\bot AC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $AB//CD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {AB}{CD}=\\frac {BF}{CF}=\\frac {AF}{DF}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵ $AB=BE，CD=ED$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {BE}{ED}=\\frac {BF}{CF}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $EF//CD//AB$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\frac {AB}{EF}=\\frac {DA}{DF}=1+\\frac {AF}{DF}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\frac {AB}{FG}=\\frac {CB}{CF}=1+\\frac {BF}{CF}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $\\frac {BF}{CF}=\\frac {AF}{DF}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\frac {AB}{EF}=\\frac {AB}{FG}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $EF=FG$ ；"
+    },
+    {
+     "step": 32,
+     "text": "（3）解：∵ $CD=6，DC=DE$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $DE=6$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $PD=DE+PE=10$ ，"
+    },
+    {
+     "step": 35,
+     "text": "在 $Rt\\vartriangle PCD$ 中， $\\angle PCD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $PC=\\sqrt {PD{^{2}}-CD{^{2}}}=\\sqrt {10{^{2}}-6{^{2}}}=8$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\sin \\angle DPC=\\frac {CD}{PD}=\\frac {6}{10}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "在 $Rt\\vartriangle PAB$ 中， $\\sin \\angle BPA=\\sin \\angle DPC=\\frac {3}{5}$  ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\frac {AB}{PB}=\\frac {3}{5}$ ①，"
+    },
+    {
+     "step": 40,
+     "text": "∵ $PE=4$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $PB+BE=PB+AB=4$ ②，"
+    },
+    {
+     "step": 42,
+     "text": "联立①②并解得："
+    },
+    {
+     "step": 43,
+     "text": "∴ $PB=\\frac {5}{2}，BA=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $PA=\\sqrt {PB{^{2}}-BA{^{2}}}=\\sqrt {(\\frac {5}{2}){^{2}}-(\\frac {3}{2}){^{2}}}=2$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $AC=PC-PA=6$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $OC=3，OP=5$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $DO=\\sqrt {CD{^{2}}+OC{^{2}}}=\\sqrt {6{^{2}}+3{^{2}}}=3\\sqrt {5}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∵ $\\cos \\angle DOC=\\frac {OC}{OD}=\\frac {\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ ${\\cos}\\angle POQ={\\cos}\\angle DOC=\\frac {OQ}{OP}=\\frac {\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $OQ=\\sqrt {5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦",
+     "勾股定理的应用",
+     "切线的性质定理",
+     "圆的综合问题",
+     "平行线分线段成比例定理",
+     "相似三角形的判定与性质综合",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a9f850b789664cc6ac383d46a4280832",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ 是 $\\odot O$ 的直径，半径 $OC\\bot AB$ ，垂足为O，直线l为 $\\odot O$ 的切线，A是切点，D是 $OA$ 上一点， $CD$ 的延长线交直线l于点 $E,F$ 是 $OB$ 上一点， $CF$ 的延长线交 $\\odot O$ 于点G，连接 $AC,AG$ ，已知 $\\odot O$ 的半径为3， $CE=\\sqrt {34}$ ， $5BF-5AD=4$ ．（1）求 $AE$ 的长；​​​​​​​‌（2）求 $\\cos \\angle CAG$ 的值及 $CG$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）AE=2；（2）CG= $\\frac {9\\sqrt {10}}{5}$ ，cos∠CAG= $\\frac {\\sqrt {10}}{10}$",
+    "values": [
+     "（1）AE=2；（2）CG= $\\frac {9\\sqrt {10}}{5}$ ，cos∠CAG= $\\frac {\\sqrt {10}}{10}$"
+    ],
+    "expected": "（1）AE=2；（2）CG= $\\frac {9\\sqrt {10}}{5}$ ，cos∠CAG= $\\frac {\\sqrt {10}}{10}$",
+    "reference": "（1）AE=2；（2）CG= $\\frac {9\\sqrt {10}}{5}$ ，cos∠CAG= $\\frac {\\sqrt {10}}{10}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)过点E作EH⊥OC，交OC的延长线于点H，"
+    },
+    {
+     "step": 2,
+     "text": "∵直线l为 ${\\rm \\odot O}$ 的切线，A是切点，"
+    },
+    {
+     "step": 3,
+     "text": "∴OA⊥AE，"
+    },
+    {
+     "step": 4,
+     "text": "∵OC⊥AB，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠EHO=∠OAE=∠AOH=90°，"
+    },
+    {
+     "step": 6,
+     "text": "∴四边形AOHE是矩形，"
+    },
+    {
+     "step": 7,
+     "text": "∴EH=OA=3，AE=OH，"
+    },
+    {
+     "step": 8,
+     "text": "∵ ${\\rm CE=\\sqrt {34}}$ ,"
+    },
+    {
+     "step": 9,
+     "text": "∴ ${\\rm CH=\\sqrt {CE{^{2}}-EH{^{2}}}=\\sqrt {(\\sqrt {34})-3{^{2}}}=5}$ ,"
+    },
+    {
+     "step": 10,
+     "text": "∴AE=OH=CH-OC=2；"
+    },
+    {
+     "step": 12,
+     "text": "(2)∵∠OAE=∠AOC=90°，"
+    },
+    {
+     "step": 13,
+     "text": "∴OC∥AE，"
+    },
+    {
+     "step": 14,
+     "text": "∴△ADE∽△OCD，"
+    },
+    {
+     "step": 15,
+     "text": "∴ ${\\rm \\frac {AD}{OD}=\\frac {AE}{OC}=\\frac {2}{3}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴AD=1.2，OD=1.8，"
+    },
+    {
+     "step": 17,
+     "text": "∵ ${\\rm 5BF-5AD=4}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴BF=2，"
+    },
+    {
+     "step": 19,
+     "text": "∴OF=1，"
+    },
+    {
+     "step": 20,
+     "text": "∴AF=4，CF= ${\\rm \\sqrt {OC{^{2}}+OF{^{2}}}=\\sqrt {10}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "连接BG，"
+    },
+    {
+     "step": 22,
+     "text": "∵∠ACF=∠B，∠AFC=∠GFB，"
+    },
+    {
+     "step": 23,
+     "text": "∴△AFC∽△GFB，"
+    },
+    {
+     "step": 24,
+     "text": "∴ ${\\rm \\frac {AF}{GF}=\\frac {CF}{BF}}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ ${\\rm \\frac {4}{GF}=\\frac {\\sqrt {10}}{2}}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ ${\\rm GF=\\frac {4\\sqrt {10}}{5}}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴CG=CF+GF= $\\frac {9\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "设CO延长线交 ${\\rm \\odot O}$ 于点N，连接GN，则∠CNG=∠CAG，"
+    },
+    {
+     "step": 29,
+     "text": "在Rt△CGN中，∠CGN=90°，CN=6，CG= $\\frac {9\\sqrt {10}}{5}$ ,"
+    },
+    {
+     "step": 30,
+     "text": "∴NG= ${\\rm \\sqrt {CN{^{2}}-CG{^{2}}}=}$  $\\frac {3\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴cos∠CAG=cos∠CNG= ${\\rm \\frac {NG}{CN}=\\frac {3\\sqrt {10}}{5}\\times \\frac {1}{6}=\\frac {\\sqrt {10}}{10}}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "余弦",
+    "knowledge_points": [
+     "余弦",
+     "勾股定理的应用",
+     "圆的综合问题",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:1bb2ab3ccc1542c2b8148bebe636bcf3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$x$$为整数，且$$\\frac{2}{x+3}+\\frac{2}{3-x}+\\frac{2x+18}{{{x}^{2}}-9}$$为整数，则符合条件的$$x$$的所有值的和为(  ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$12$$"
+    },
+    {
+     "key": "B",
+     "text": "$$15$$"
+    },
+    {
+     "key": "C",
+     "text": "$$18$$"
+    },
+    {
+     "key": "D",
+     "text": "$$20$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式$$=\\frac{2x-6-2x-6+2x+18}{(x+3)(x-3)}=\\frac{2(x+3)}{(x+3)(x-3)}=\\frac{2}{x-3}$$  $$\\therefore x-3=1$$，$$-1$$，$$-2$$，$$2$$时，原式的值为整数  此时$${{x}_{1}}=4$$，$${{x}_{2}}=2$$，$${{x}_{3}}=1$$，$${{x}_{4}}=5$$  $$\\therefore {{x}_{1}}+{{x}_{2}}+{{x}_{3}}+{{x}_{4}}=12$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式加减混合运算",
+    "knowledge_points": [
+     "分式加减混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

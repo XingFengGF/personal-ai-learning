@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6ed6611d44c0449ebfc53b5eef7768bb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "火锅是重庆的一张名片，深受广大市民的喜爱.​​​​​​​‌重庆某火锅店采取堂食、外卖、店外摆摊（简称摆摊）三种方式经营，6月份该火锅店堂食、外卖、摆摊三种方式的营业额之比为3：5：2．随着促进消费政策的出台，该火锅店老板预计7月份总营业额会增加，其中摆摊增加的营业额占总增加的营业额的 $\\frac {2}{5}$ ，则摆摊的营业额将达到7月份总营业额的 $\\frac {7}{20}$ ，为使堂食、外卖7月份的营业额之比为8：5，则7月份外卖还需增加的营业额与7月份总营业额之比是．",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {1}{8}$",
+    "expected": "$\\frac {1}{8}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设6月份该火锅店堂食、外卖、摆摊三种方式的营业额分别为3k，5k，2k，7月份总增加的营业额为m，则7月份摆摊增加的营业额为 $\\frac {2}{5}$m，设7月份外卖还需增加的营业额为x．"
+    },
+    {
+     "step": 2,
+     "text": "∵7月份摆摊的营业额是总营业额的 $\\frac {7}{20}$ ，且7月份的堂食、外卖营业额之比为8：5，"
+    },
+    {
+     "step": 3,
+     "text": "∴7月份的堂食、外卖、摆摊三种方式的营业额之比为8：5：7，"
+    },
+    {
+     "step": 4,
+     "text": "∴设7月份的堂食、外卖、摆摊三种方式的营业额分别为8a，5a，7a，"
+    },
+    {
+     "step": 5,
+     "text": "由题意可知： $\\begin{cases}3k+\\frac {3}{5}m-x=8a\\\\5k+x=5a\\\\\\frac {2}{5}m+2k=7a\\end{cases}$  ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $\\begin{cases}k=\\frac {1}{2}a\\\\x=\\frac {5}{2}a\\\\m=15a\\end{cases}$  ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {x}{8a+5a+7a}=\\frac {\\frac {5}{2}a}{20a}=\\frac {1}{8}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故答案为： $\\frac {1}{8}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的应用",
+    "knowledge_points": [
+     "三元一次方程组的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a9b30d303d674af2a6ead6f4b2f19bff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "盲盒为消费市场注入了活力，既能够营造消费者购物过程中的趣味体验，也为商家实现销售额提升拓展了途径．某商家将蓝牙耳机、多接口优盘、迷你音箱共22个，搭配为A，B，C三种盲盒各一个，其中A盒中有2个蓝牙耳机，3个多接口优盘，1个迷你音箱；​​​​​​​‌B盒中蓝牙耳机与迷你音箱的数量之和等于多接口优盘的数量，蓝牙耳机与迷你音箱的数量之比为3：2；C盒中有1个蓝牙耳机，3个多接口优盘，2个迷你音箱．经核算，A盒的成本为145元，B盒的成本为245元（每种盲盒的成本为该盒中蓝牙耳机、多接口优盘、迷你音箱的成本之和），则C盒的成本为元．",
+   "options": [],
+   "answer": {
+    "value": "155",
+    "expected": "155"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据题意，设B盒中蓝牙耳机3a个，迷你音箱2a个，优盘的数量为3a+2a=5a个，则 $2+3+1+3a+2a+5a+1+3+2=22$ ，解得，a=1；"
+    },
+    {
+     "step": 2,
+     "text": "设蓝牙耳机、多接口优盘、迷你音箱的成本分别为x、y、z元，根据题意列方程组得， $\\begin{cases}2x+3y+z=145①\\\\3x+5y+2z=245②\\end{cases}$"
+    },
+    {
+     "step": 3,
+     "text": "②-①得， $x+2y+z=100③$ ，"
+    },
+    {
+     "step": 4,
+     "text": "③×3-①得， $x+3y+2z=155$ ，"
+    },
+    {
+     "step": 5,
+     "text": "故答案为：155．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的应用",
+    "knowledge_points": [
+     "三元一次方程组的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5533dccd67e84b3d8145e42353094017",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "为让市民感受春天，中央公园管委会决定圈出一块地打造一片花园，花园中种植桃花，樱花，李花供市民欣赏．经过一段时间，花园中已种植的桃花，樱花，李花面积之比为 $5:4:6$ ．根据市民的喜爱程度，将在花园的余下空地继续种植这三种花，经测算需将余下土地面积的 $\\frac {8}{15}$ 种植李花，则李花种植的总面积将达到这三种花种植总面积的 $\\frac {23}{45}$ ．为使桃花种植总面积与樱花种植总面积之比达到 $4:5$ ，则花园内种植樱花的面积与花园内种植这三种花的总面积之比是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "22：81．",
+    "expected": "22：81．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设该村已种花面积x，余下土地面积为y，还需种植樱花的面积为z，则总面积为（x+y），桃花已种植面积 $\\frac {5}{15}x$ 、樱花已种植面积 $\\frac {4}{15}x$ ，李花已种植面积 $\\frac {6}{15}x$ ，依题意可得，"
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}\\frac {6}{15}x+\\frac {8}{15}y=\\frac {23}{45}(x+y)\\\\\\frac {\\frac {5}{15}x+(y-\\frac {8}{15}y-z)}{\\frac {4}{15}x+z}=\\frac {4}{5}\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $\\begin{cases}x=\\frac {y}{5}\\\\z=\\frac {184y}{675}\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴花园内种植樱花的面积是： $\\frac {4}{15}x+\\frac {184y}{675}=\\frac {4y}{75}+\\frac {184y}{675}=\\frac {44y}{135}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴花园内种植樱花的面积与花园内种植这三种花的总面积之比是： $\\frac {\\frac {44y}{135}}{x+y}=\\frac {\\frac {44y}{135}}{\\frac {y}{5}+y}=\\frac {22}{81}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故答案为22：81．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的应用",
+    "knowledge_points": [
+     "三元一次方程组的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

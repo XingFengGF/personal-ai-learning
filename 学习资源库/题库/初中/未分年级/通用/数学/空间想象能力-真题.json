@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac50a74e442d83014e4cd195651d91",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "数轴上坐标是整数的点称为整点，某数轴的单位长度是$$1$$厘米，若在这个数轴上随意画出一条长为$$1995$$厘米的线段$$AB$$，则线段$$AB$$盖住的整点有个．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1994$$或$$1995$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1994$$或$$1996$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1995$$或$$1996$$"
+    },
+    {
+     "key": "D",
+     "text": "$$1995$$或$$1997$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "若所画的长为$$1995$$厘米的线段的两个端点$$A$$与$$B$$均为整点时，  此时线段$$AB$$盖住的整点个数是$$1995+1=1996$$个．  若$$A$$点不是整点，则$$B$$点也不是整点，此时线段$$AB$$盖住的整点个数为$$1995$$个，  所以长为$$1995$$厘米的线段盖住的整点是$$1995$$个，  所以长为$$1995$$厘米的线段盖住的整点是$$1995$$或$$1996$$个．选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "空间想象能力",
+    "knowledge_points": [
+     "空间想象能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

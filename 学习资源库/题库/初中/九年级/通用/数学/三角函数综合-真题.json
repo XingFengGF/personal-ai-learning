@@ -1,0 +1,1214 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:e1ce5e0a810846798af84a7450179c85",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在Rt△OAB中，∠AOB＝90°，OA＝OB＝4，以点O为圆心、2为半径画圆，点C是⊙O上任意一点，连接BC，OC．将OC绕点O按顺时针方向旋转90°，交⊙O于点D，连接AD．（1）当AD与⊙O相切时，①求证：BC是⊙O的切线；​​​​​​​‌②求点C到OB的距离．（2）连接BD，CD，当△BCD的面积最大时，点B到CD的距离为．",
+   "options": [],
+   "answer": {
+    "value": "（1）①证明见解析；②点C到OB的距离是 $\\sqrt {3}$ ．（2）4+ $\\sqrt {2}$ .",
+    "values": [
+     "（1）①证明见解析；②点C到OB的距离是 $\\sqrt {3}$ ．（2）4+ $\\sqrt {2}$ ."
+    ],
+    "expected": "（1）①证明见解析；②点C到OB的距离是 $\\sqrt {3}$ ．（2）4+ $\\sqrt {2}$ .",
+    "reference": "（1）①证明见解析；②点C到OB的距离是 $\\sqrt {3}$ ．（2）4+ $\\sqrt {2}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①证明：∵AD与⊙O相切，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠ADO＝90°，"
+    },
+    {
+     "step": 3,
+     "text": "∵∠AOB＝∠COD＝90°，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠AOB﹣∠AOC＝∠COD﹣∠AOC，即∠COB＝∠AOD，"
+    },
+    {
+     "step": 5,
+     "text": "∵OB＝OA，OC＝OD，"
+    },
+    {
+     "step": 6,
+     "text": "∴△BOC≌△AOD（SAS）．"
+    },
+    {
+     "step": 7,
+     "text": "∴∠BCO＝∠ADO＝90°．"
+    },
+    {
+     "step": 8,
+     "text": "∴BC是⊙O的切线；"
+    },
+    {
+     "step": 9,
+     "text": "②如图："
+    },
+    {
+     "step": 11,
+     "text": "过点C作CE⊥OB，垂足为E，则CE即为点C到OB的距离，"
+    },
+    {
+     "step": 12,
+     "text": "在Rt△BOC中，∵OB＝4，OC＝2，"
+    },
+    {
+     "step": 13,
+     "text": "∴BC= ${\\rm \\sqrt {OB{^{2}}-OC{^{2}}}=\\sqrt {4{^{2}}-2{^{2}}}=2\\sqrt {3}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴OB▪CE＝BC▪OC，即4CE＝2×2 $\\sqrt {3}$ ，CE＝ $\\sqrt {3}$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∴点C到OB的距离是 $\\sqrt {3}$ ；"
+    },
+    {
+     "step": 16,
+     "text": "（2）当点C在⊙O上运动到△BCD是等腰三角形，且BO的延长线与CD垂直位置时，"
+    },
+    {
+     "step": 17,
+     "text": "△BCD的面积最大（如图2），"
+    },
+    {
+     "step": 19,
+     "text": "此时OB＝4，OC＝OD＝2，"
+    },
+    {
+     "step": 20,
+     "text": "∵△COD是等腰直角三角形，"
+    },
+    {
+     "step": 21,
+     "text": "∴ ${\\rm OF=OC\\cdot {\\sin}45{^{0}}=2\\times \\frac {\\sqrt {2}}{2}=\\sqrt {2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ ${\\rm BF=4+\\sqrt {2}}$ ．"
+    },
+    {
+     "step": 23,
+     "text": "故答案为4+ $\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角函数综合",
+    "knowledge_points": [
+     "三角函数综合",
+     "圆的综合问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d221341aeb6642b1b21a998c7ba84b32",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "阅读下列材料：如图1.​​​​​​​‌在△ABC中，∠A、∠B、∠C所对的边分别为a、b、c，可以得到：$S{{}_{ΔABC}}=\\frac {1}{2}ab{\\rm{s}}{\\rm{i}}{\\rm{n}}C=\\frac {1}{2}ac{\\rm{s}}{\\rm{i}}{\\rm{n}}B=\\frac {1}{2}bc{\\rm{s}}{\\rm{i}}{\\rm{n}}A$证明：过点A作AD⊥BC，垂足为D．在Rt△ABD中， ${\\rm{s}}{\\rm{i}}{\\rm{n}}B=\\frac {AD}{c}$∴ $AD=c•{\\rm{s}}{\\rm{i}}{\\rm{n}}B$∴ $S{{}_{ΔABC}}=\\frac {1}{2}a•AD=\\frac {1}{2}ac{\\rm{s}}{\\rm{i}}{\\rm{n}}B$同理： $S{{}_{ΔABC}}=\\frac {1}{2}ab{\\rm{s}}{\\rm{i}}{\\rm{n}}C$$S{{}_{ΔABC}}=\\frac {1}{2}bc{\\rm{s}}{\\rm{i}}{\\rm{n}}A$∴ $S{{}_{ΔABC}}=\\frac {1}{2}ab{\\rm{s}}{\\rm{i}}{\\rm{n}}C=\\frac {1}{2}ac{\\rm{s}}{\\rm{i}}{\\rm{n}}B=\\frac {1}{2}bc{\\rm{s}}{\\rm{i}}{\\rm{n}}A$（1）通过上述材料证明：$\\frac {a}{{\\rm{s}}{\\rm{i}}{\\rm{n}}A}=\\frac {b}{{\\rm{s}}{\\rm{i}}{\\rm{n}}B}=\\frac {c}{{\\rm{s}}{\\rm{i}}{\\rm{n}}C}$（2）运用（1）中的结论解决问题：如图2，在 $ΔABC$ 中， $\\angle B=15{}^\\circ ，\\angle C=60{}^\\circ ，AB=20\\sqrt {3}$ ，求AC的长度．（3）如图3，为了开发公路旁的城市荒地，测量人员选择A、B、C三个测量点，在B点测得A在北偏东75°方向上，沿笔直公路向正东方向行驶18km到达C点，测得A在北偏西45°方向上，根据以上信息，求A、B、C三点围成的三角形的面积．（本题参考数值：sin15°≈0.3，sin120°≈0.9， $\\sqrt {2}$ ≈1.4，结果取整数）",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2）12；（3）38",
+    "values": [
+     "（1）证明见解析；（2）12；（3）38"
+    ],
+    "expected": "（1）证明见解析；（2）12；（3）38",
+    "reference": "（1）证明见解析；（2）12；（3）38"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵ $\\frac {1}{2}$absinC$=\\frac {1}{2}$acsinB，∴bsinC=csinB，∴ $\\frac {b}{\\sin B}=\\frac {c}{\\sin C}$ ，：同理得： $\\frac {a}{\\sin A}=\\frac {c}{\\sin C}$ ，∴ $\\frac {a}{\\sin A}=\\frac {b}{\\sin B}=\\frac {c}{\\sin C}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "（2）由题意得：∠B=15°，∠C=60°，AB=20 $\\sqrt {3}$ ，∴ $\\frac {AB}{\\sin C}=\\frac {AC}{\\sin B}$ ，即 $\\frac {20\\sqrt {3}}{\\sin 60{}^\\circ }=\\frac {AC}{\\sin 15{}^\\circ }$ ，∴ $\\frac {20\\sqrt {3}}{\\frac {\\sqrt {3}}{2}}=\\frac {AC}{0.3}$ ，∴AC=40×0.3=12；"
+    },
+    {
+     "step": 3,
+     "text": "（3）由题意得：∠ABC=90°﹣75°=15°，∠ACB=90°﹣45°=45°，∠A=180°﹣15°﹣45°=120°，由 $\\frac {a}{\\sin A}=\\frac {b}{\\sin B}=\\frac {c}{\\sin C}$ 得： $\\frac {18}{\\sin 120{}^\\circ }=\\frac {AC}{\\sin 15{}^\\circ }$ ，∴AC=6，∴S_{△}_{ABC}$=\\frac {1}{2}$AC×BC×sin∠ACB$=\\frac {1}{2}\\times $ 6×18×0.7≈38．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角函数综合",
+    "knowledge_points": [
+     "三角函数综合",
+     "直角三角形的性质",
+     "比例的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a53468133baa43c081ce164f37525f23",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在正方形纸片 $ABCD$ 中， $E$ 是 $AB$ 边的中点，将正方形纸片沿 $EC$ 折叠，点 $B$ 落在点 $P$ 处，延长 $CP$ 交 $AD$ 于点 $Q$ ，连结 $AP$ 并延长交 $CD$ 于点 $F$ .​​​​​​​‌给出以下结论： $\\mathrm{①}△AEP$ 为等腰三角形； $\\mathrm{②}F$ 为 $CD$ 的中点； $\\mathrm{③}AP:PF=2:3$ ； $\\mathrm{④}\\cos \\mathrm{\\angle }DCQ=\\frac{3}{4}$ .其中正确结论是（填序号）.",
+   "options": [],
+   "answer": {
+    "value": "①②③",
+    "expected": "①②③"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because E$ 是 $AB$ 边的中点， $\\therefore EA=EB.\\because $  将正方形纸片沿 $EC$ 折叠，点 $B$ 落在点 $P$ 处， $\\therefore EB=EP$ ， $\\therefore EA=EP$ ， $\\therefore △AEP$ 为等腰三角形，故①正确 ${\\rm .}\\because EA=EP$ ， $\\therefore \\mathrm{\\angle }EAP=\\mathrm{\\angle }EPA.\\because $  将正方形纸片沿 $EC$ 折叠，点 $B$ 落在点 $P$ 处， $\\therefore \\mathrm{\\angle }BEC=\\mathrm{\\angle }PEC.\\because \\mathrm{\\angle }BEP=\\mathrm{\\angle }EAP+\\mathrm{\\angle }EPA$ ， $\\therefore \\mathrm{\\angle }BEC=\\mathrm{\\angle }EAP.\\because $  四边形 $ABCD$ 是正方形， $\\therefore \\mathrm{\\angle }CBE=\\mathrm{\\angle }ADF$ ， $AB//CD$ ， $BC=AD$ ， $\\therefore \\mathrm{\\angle }EAP=\\mathrm{\\angle }DFA$ ， $\\therefore \\mathrm{\\angle }BEC=\\mathrm{\\angle }DFA$ ， $\\therefore △BEC≌△DFA(\\mathrm{A}.\\mathrm{A}.\\mathrm{S}.)$ ， $\\therefore DF=BE$ ， $\\therefore DF=\\frac{1}{2}AB=\\frac{1}{2}CD$ ，即 $F$ 为 $CD$ 的中点，故②正确.如图，过点 $P$ 作 $PM\\perp EC$ 于点 $M$ ，过点 $E$ 作 $EN\\perp AF$ 于点 $N.\\because \\mathrm{\\angle }BEC=\\mathrm{\\angle }EAP$ ， $\\therefore EC//AF$ ， $\\therefore EN=PM$ .设 $AE=BE=EP=DF=CF=a$ ，则 $BC=AD=PC=2a$ ， $\\therefore EC=AF=\\sqrt{E{P}^{2}+P{C}^{2}}=\\sqrt{{a}^{2}+{\\left(2a\\right)^{2}}}=\\sqrt{5}a.\\because {S}_{△PEC}=\\frac{1}{2}EC\\cdot PM=\\frac{1}{2}PE\\cdot PC$ ， $\\therefore PM=\\frac{PE\\cdot PC}{EC}=\\frac{a\\cdot 2a}{\\sqrt{5}a}=\\frac{2\\sqrt{5}a}{5}$ ， $\\therefore EN=\\frac{2\\sqrt{5}a}{5}$ ， $\\therefore PN=\\sqrt{E{P}^{2}-E{N}^{2}}=\\sqrt{{a}^{2}-{\\left(\\frac{2\\sqrt{5}a}{5}\\right)^{2}}}=\\frac{\\sqrt{5}a}{5}$ ， $\\therefore AP=2PN=\\frac{2\\sqrt{5}a}{5}$ ， $PF=AF-AP=\\sqrt{5}a-\\frac{2\\sqrt{5}a}{5}=\\frac{3\\sqrt{5}a}{5}$ ， $\\therefore AP:PF=\\frac{2\\sqrt{5}a}{5}:\\frac{3\\sqrt{5}a}{5}=2:3$ ，故③正确 ${\\rm .}\\because \\mathrm{\\angle }EAP=\\mathrm{\\angle }EPA$ ， $\\mathrm{\\angle }EAD=\\mathrm{\\angle }EPQ={90}^{\\circ }$  ， $\\therefore \\mathrm{\\angle }QAP=\\mathrm{\\angle }QPA$ ， $\\therefore AQ=PQ.\\because AD=CD=CP=2a$ ， $\\therefore QD=2a-AQ$ ， $CQ=2a+PQ=2a+AQ$ .在 $\\mathrm{R}\\mathrm{t}△CDQ$ 中，由勾股定理，得 $C{D}^{2}+Q{D}^{2}=C{Q}^{2}$ ，即 ${\\left(2a\\right)^{2}}+{\\left(2a-AQ\\right)^{2}}={\\left(2a+AQ\\right)^{2}}$ ， $\\therefore AQ=\\frac{1}{2}a$ ， $\\therefore CQ=2a+\\frac{1}{2}a=\\frac{5}{2}a$ ， $\\therefore \\cos \\mathrm{\\angle }DCQ=\\frac{CD}{CQ}=\\frac{2a}{\\frac{5}{2}a}=\\frac{4}{5}$ ,故④不正确.故答案为①②③."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角函数综合",
+    "knowledge_points": [
+     "三角函数综合",
+     "等腰三角形的判定与性质",
+     "全等三角形的判定与性质",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dad1c7c5807540ea9f69141f690c795f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角标系中，抛物线C：y＝ $\\frac {\\sqrt {3}}{3}x{^{2}}+\\frac {2\\sqrt {3}}{3}x-\\sqrt {3}$ 与x轴交于A、B两点（点A在点B的左侧），与y轴交于点C，点D为y轴正半轴上一点．且满足OD＝ $\\frac {2}{3}$ OC，连接BD，（1）如图1，点P为抛物线上位于x轴下方一点，连接PB，PD，当S_{△PBD}最大时，连接AP，以PB为边向上作正△BPQ，连接AQ，点M与点N为直线AQ上的两点，MN＝2且点N位于M点下方，连接DN，求DN+MN+ $\\frac {\\sqrt {3}}{2}$ AM的最小值（2）如图2，在第（1）问的条件下，点C关于x轴的对称点为E，将△BOE绕着点A逆时针旋转60°得到△B′O′E′，将抛物线y＝ $\\frac {\\sqrt {3}}{3}x{^{2}}+\\frac {2\\sqrt {3}}{3}x-\\sqrt {3}$ 沿着射线PA方向平移，使得平移后的抛物线C′经过点E，此时抛物线C′与x轴的右交点记为点F，连接E′F，B′F，R为线段E’F上的一点，连接B′R，将△B′E′R沿着B′R翻折后与△B′E′F重合部分记为△B′RT，在平面内找一个点S，使得以B′、R、T、S为顶点的四边形为矩形，求点S的坐标．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "解：（1） $\\frac {12+17\\sqrt {3}}{6}$ ；（2）（ $\\frac {1}{2}-\\sqrt {3}$ ，3+ $\\frac {\\sqrt {3}}{2}$ ）或（﹣ $\\frac {1}{2}$ ， $\\frac {3\\sqrt {3}}{2}$ ）或（﹣2，2 $\\sqrt {3}$ ）．",
+    "values": [
+     "解：（1） $\\frac {12+17\\sqrt {3}}{6}$ ；（2）（ $\\frac {1}{2}-\\sqrt {3}$ ，3+ $\\frac {\\sqrt {3}}{2}$ ）或（﹣ $\\frac {1}{2}$ ， $\\frac {3\\sqrt {3}}{2}$ ）或（﹣2，2 $\\sqrt {3}$ ）．"
+    ],
+    "expected": "解：（1） $\\frac {12+17\\sqrt {3}}{6}$ ；（2）（ $\\frac {1}{2}-\\sqrt {3}$ ，3+ $\\frac {\\sqrt {3}}{2}$ ）或（﹣ $\\frac {1}{2}$ ， $\\frac {3\\sqrt {3}}{2}$ ）或（﹣2，2 $\\sqrt {3}$ ）．",
+    "reference": "解：（1） $\\frac {12+17\\sqrt {3}}{6}$ ；（2）（ $\\frac {1}{2}-\\sqrt {3}$ ，3+ $\\frac {\\sqrt {3}}{2}$ ）或（﹣ $\\frac {1}{2}$ ， $\\frac {3\\sqrt {3}}{2}$ ）或（﹣2，2 $\\sqrt {3}$ ）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图1，过点D作DD'∥MN，且DD'＝MN＝2，连接D'M；过点D'作D'J⊥y轴于点J；"
+    },
+    {
+     "step": 2,
+     "text": "作直线AP，过点M作MH⊥AP于点H，过点D'作D'K⊥AP于点K"
+    },
+    {
+     "step": 3,
+     "text": "∵y＝ $\\frac {\\sqrt {3}}{3}x{^{2}}+\\frac {2\\sqrt {3}}{3}x-\\sqrt {3}$ ＝0"
+    },
+    {
+     "step": 4,
+     "text": "解得：x_{1}＝﹣3，x_{2}＝1"
+    },
+    {
+     "step": 5,
+     "text": "∴A（﹣3，0），B（1，0）"
+    },
+    {
+     "step": 6,
+     "text": "∵x＝0时，y＝ $\\frac {\\sqrt {3}}{3}x{^{2}}+\\frac {2\\sqrt {3}}{3}x-\\sqrt {3}$ ＝﹣ $\\sqrt {3}$"
+    },
+    {
+     "step": 7,
+     "text": "∴C（0，﹣ $\\sqrt {3}$ ），OC＝ $\\sqrt {3}$"
+    },
+    {
+     "step": 8,
+     "text": "∴OD＝ $\\frac {2}{3}$ OC＝ $\\frac {2\\sqrt {3}}{3}$ ，D（0， $\\frac {2\\sqrt {3}}{3}$ ）"
+    },
+    {
+     "step": 9,
+     "text": "设P（t， $\\frac {\\sqrt {3}}{3}$  t^{2}+ $\\frac {2\\sqrt {3}}{3}$ t﹣ $\\sqrt {3}$ ）（﹣3＜t＜1）"
+    },
+    {
+     "step": 10,
+     "text": "设直线PB解析式为y＝kx+b，与y轴交于点G"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\begin{cases}k+b=0\\\\kt+b=\\frac {\\sqrt {3}}{3}t{^{2}}+\\frac {2\\sqrt {3}}{3}t-\\sqrt {3}\\end{cases}$   解得： $\\begin{cases}k=\\frac {\\sqrt {3}}{3}t+\\sqrt {3}\\\\b=\\frac {\\sqrt {3}}{3}t-\\sqrt {3}\\end{cases}$"
+    },
+    {
+     "step": 12,
+     "text": "∴直线PB：y＝（ $\\frac {\\sqrt {3}}{3}$ t+ $\\sqrt {3}$ ）x﹣ $\\frac {\\sqrt {3}}{3}$ t﹣ $\\sqrt {3}$ ，G（0，﹣ $\\frac {\\sqrt {3}}{3}$ t﹣ $\\sqrt {3}$ ）"
+    },
+    {
+     "step": 13,
+     "text": "∴DG＝ $\\frac {2\\sqrt {3}}{3}$ ﹣（﹣ $\\frac {\\sqrt {3}}{3}$ t﹣ $\\sqrt {3}$ ）＝ $\\frac {\\sqrt {3}}{3}$ t+ $\\frac {5\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 14,
+     "text": "∴S_{△BPD}＝S_{△BDG}+S_{△PDG}＝ $\\frac {1}{2}$ DG•x_{B}+ $\\frac {1}{2}$ DG•|x_{P}|＝ $\\frac {1}{2}$ DG•（x_{B}﹣x_{P}）＝ $\\frac {1}{2}$ （ $\\frac {\\sqrt {3}}{3}$ t+ $\\frac {5\\sqrt {3}}{3}$ ）（1﹣t）＝﹣ $\\frac {\\sqrt {3}}{6}$ （t^{2}+4t﹣5）"
+    },
+    {
+     "step": 15,
+     "text": "∴t＝﹣ $\\frac {4}{2}$ ＝﹣2时，S_{△BPD}最大"
+    },
+    {
+     "step": 16,
+     "text": "∴P（﹣2，﹣ $\\sqrt {3}$ ），直线PB解析式为y＝ $\\frac {\\sqrt {3}}{3}$ x﹣ $\\frac {\\sqrt {3}}{3}$ ，直线AP解析式为y＝﹣ $\\sqrt {3}$ x﹣3 $\\sqrt {3}$"
+    },
+    {
+     "step": 17,
+     "text": "∴tan∠ABP＝ $\\frac {\\left |{y{{}_{P}}}\\right |}{\\left |{x{{}_{B}}-x{{}_{P}}}\\right |}$ ＝ $\\frac {\\sqrt {3}}{1+2}=\\frac {\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 18,
+     "text": "∴∠ABP＝30°"
+    },
+    {
+     "step": 19,
+     "text": "∵△BPQ为等边三角形"
+    },
+    {
+     "step": 20,
+     "text": "∴∠PBQ＝60°，BP＝PQ＝BQ"
+    },
+    {
+     "step": 21,
+     "text": "∴BA平分∠PBQ"
+    },
+    {
+     "step": 22,
+     "text": "∴PQ⊥x轴，PQ与x轴交点I为PQ中点"
+    },
+    {
+     "step": 23,
+     "text": "∴Q（﹣2， $\\sqrt {3}$ ）"
+    },
+    {
+     "step": 24,
+     "text": "∴Rt△AQI中，tan∠QAI＝ $\\frac {QI}{AI}=\\frac {\\sqrt {3}}{-2-(-3)}=\\sqrt {3}$"
+    },
+    {
+     "step": 25,
+     "text": "∴∠QAI＝∠PAI＝60°"
+    },
+    {
+     "step": 26,
+     "text": "∴∠MAH＝180°﹣∠PAI﹣∠QAI＝60°"
+    },
+    {
+     "step": 27,
+     "text": "∵MH⊥AP于点H"
+    },
+    {
+     "step": 28,
+     "text": "∴Rt△AHM＝90°，sin∠MAH＝ $\\frac {MH}{AM}=\\frac {\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 29,
+     "text": "∴MH＝ $\\frac {\\sqrt {3}}{2}$ AM"
+    },
+    {
+     "step": 30,
+     "text": "∵DD'∥MN，DD'＝MN＝2"
+    },
+    {
+     "step": 31,
+     "text": "∴四边形MNDD'是平行四边形"
+    },
+    {
+     "step": 32,
+     "text": "∴D'M＝DN"
+    },
+    {
+     "step": 33,
+     "text": "∴DN+MN+ $\\frac {\\sqrt {3}}{2}$ AM＝2+D'M+MH"
+    },
+    {
+     "step": 34,
+     "text": "∵D'K⊥AP于点K"
+    },
+    {
+     "step": 35,
+     "text": "∴当点D'、M、H在同一直线上时，DN+MN+ $\\frac {\\sqrt {3}}{2}$ AM＝2+D'M+MH＝2+D'K最短"
+    },
+    {
+     "step": 36,
+     "text": "∵DD'∥MN，D（0， $\\frac {2\\sqrt {3}}{3}$ ）"
+    },
+    {
+     "step": 37,
+     "text": "∴∠D'DJ＝30°"
+    },
+    {
+     "step": 38,
+     "text": "∴D'J＝ $\\frac {1}{2}$ DD'＝1，DJ＝ $\\frac {\\sqrt {3}}{2}$ DD'＝ $\\sqrt {3}$"
+    },
+    {
+     "step": 39,
+     "text": "∴D'（1， $\\frac {5\\sqrt {3}}{3}$ ）"
+    },
+    {
+     "step": 40,
+     "text": "∵∠PAI＝60°，∠ABP＝30°"
+    },
+    {
+     "step": 41,
+     "text": "∴∠APB＝180°﹣∠PAI﹣∠ABP＝90°"
+    },
+    {
+     "step": 42,
+     "text": "∴PB∥D'K"
+    },
+    {
+     "step": 43,
+     "text": "设直线D'K解析式为y＝ $\\frac {\\sqrt {3}}{3}$ x+d，"
+    },
+    {
+     "step": 44,
+     "text": "把点D'代入得： $\\frac {\\sqrt {3}}{3}$  +d＝ $\\frac {5\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 45,
+     "text": "解得：d＝ $\\frac {4\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 46,
+     "text": "∴直线D'K：y＝ $\\frac {\\sqrt {3}}{3}$ x+ $\\frac {4\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 47,
+     "text": "把直线AP与直线D'K解析式联立得："
+    },
+    {
+     "step": 48,
+     "text": "$\\begin{cases}y=-\\sqrt {3}x-3\\sqrt {3}\\\\y=\\frac {\\sqrt {3}}{3}x+\\frac {4\\sqrt {3}}{3}\\end{cases}$    解得： $\\begin{cases}x=-\\frac {13}{4}\\\\y=\\frac {\\sqrt {3}}{4}\\end{cases}$"
+    },
+    {
+     "step": 49,
+     "text": "∴K（﹣ $\\frac {13}{4}$ ， $\\frac {\\sqrt {3}}{4}$ ）"
+    },
+    {
+     "step": 50,
+     "text": "∴D'K＝"
+    },
+    {
+     "step": 51,
+     "text": "∴DN+MN+ $\\frac {\\sqrt {3}}{2}$ AM的最小值为 $\\frac {12+17\\sqrt {3}}{6}$"
+    },
+    {
+     "step": 52,
+     "text": "（2）连接B'A、BB'、EA、E'A、EE'，如图2"
+    },
+    {
+     "step": 53,
+     "text": "∵点C（0，﹣ $\\sqrt {3}$ ）关于x轴的对称点为E"
+    },
+    {
+     "step": 54,
+     "text": "∴E（0， $\\sqrt {3}$ ）"
+    },
+    {
+     "step": 55,
+     "text": "∴tan∠EAB＝ $\\frac {0E}{OA}=\\frac {\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 56,
+     "text": "∴∠EAB＝30°"
+    },
+    {
+     "step": 57,
+     "text": "∵抛物线C'由抛物线C平移得到，且经过点E"
+    },
+    {
+     "step": 58,
+     "text": "∴设抛物线C'解析式为：y＝ $\\frac {\\sqrt {3}}{3}$ x^{2}+mx+ $\\sqrt {3}$"
+    },
+    {
+     "step": 59,
+     "text": "∵抛物线C'经过点A（﹣3，0）"
+    },
+    {
+     "step": 60,
+     "text": "∴ $\\frac {\\sqrt {3}}{3}$ ×9﹣3m+ $\\sqrt {3}$ ＝0"
+    },
+    {
+     "step": 61,
+     "text": "解得：m＝ $\\frac {4\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 62,
+     "text": "∴抛物线C'解析式为：y＝ $\\frac {\\sqrt {3}}{3}$ x^{2}+ $\\frac {4\\sqrt {3}}{3}$ x+ $\\sqrt {3}$"
+    },
+    {
+     "step": 63,
+     "text": "∵ $\\frac {\\sqrt {3}}{3}$ x^{2}+ $\\frac {4\\sqrt {3}}{3}$ x+ $\\sqrt {3}$ ＝0，解得：x_{1}＝﹣3，x_{2}＝﹣1"
+    },
+    {
+     "step": 64,
+     "text": "∴F（﹣1，0）"
+    },
+    {
+     "step": 65,
+     "text": "∵将△BOE绕着点A逆时针旋转60°得到△B′O′E′"
+    },
+    {
+     "step": 66,
+     "text": "∴∠BAB'＝∠EAE'＝60°，AB'＝AB＝1﹣（﹣3）＝4，AE'＝AE＝ $\\sqrt {0A{^{2}}+0E{^{2}}}=\\sqrt {3{^{2}}+(\\sqrt {3}){^{2}}}=2\\sqrt {3}$"
+    },
+    {
+     "step": 67,
+     "text": "∴△ABB'、△AEE'是等边三角形"
+    },
+    {
+     "step": 68,
+     "text": "∴∠E'AB＝∠E'AE+∠EAB＝90°，点B'在AB的垂直平分线上"
+    },
+    {
+     "step": 69,
+     "text": "∴E'（﹣3，2 $\\sqrt {3}$ ），B'（﹣1，2 $\\sqrt {3}$ ）"
+    },
+    {
+     "step": 70,
+     "text": "∴B'E'＝2，∠FB'E'＝90°，E'F＝ $\\sqrt {(-1+3){^{2}}+(2\\sqrt {3}){^{2}}}=4$"
+    },
+    {
+     "step": 71,
+     "text": "∴∠B'FE'＝30°，∠B'E'F＝60°"
+    },
+    {
+     "step": 72,
+     "text": "①如图3，点T在E'F上，∠B'TR＝90°"
+    },
+    {
+     "step": 73,
+     "text": "过点S作SW⊥B'E'于点W，设翻折后点E'的对应点为E''"
+    },
+    {
+     "step": 74,
+     "text": "∴∠E'B'T＝30°，B'T＝ $\\frac {\\sqrt {3}}{2}$ B'E'＝ $\\sqrt {3}$"
+    },
+    {
+     "step": 75,
+     "text": "∵△B′E′R翻折得△B'E''R"
+    },
+    {
+     "step": 76,
+     "text": "∴∠B'E''R＝∠B'E'R＝60°，B'E''＝B'E'＝2"
+    },
+    {
+     "step": 77,
+     "text": "∴E''T＝B'E''﹣B'T＝2﹣ $\\sqrt {3}$"
+    },
+    {
+     "step": 78,
+     "text": "∴Rt△RTE''中，RT＝ $\\sqrt {3}$ E''T＝2 $\\sqrt {3}$ ﹣3"
+    },
+    {
+     "step": 79,
+     "text": "∵四边形RTB'S是矩形"
+    },
+    {
+     "step": 80,
+     "text": "∴∠SB'T＝90°，SB'＝RT＝2 $\\sqrt {3}$ ﹣3"
+    },
+    {
+     "step": 81,
+     "text": "∴∠SB'W＝∠SB'T﹣∠E'B'T＝60°"
+    },
+    {
+     "step": 82,
+     "text": "∴B'W＝ $\\frac {1}{2}$ SB'＝ $\\sqrt {3}$ ﹣ $\\frac {3}{2}$ ，SW＝ $\\frac {\\sqrt {3}}{2}$ SB'＝3﹣ $\\frac {3\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 83,
+     "text": "∴x_{S}＝x_{B}'﹣B'W＝ $\\frac {1}{2}-\\sqrt {3}$ ，y_{S}＝y_{B}'+SW＝3+"
+    },
+    {
+     "step": 84,
+     "text": "∴S（ $\\frac {1}{2}-\\sqrt {3}$ ，3+ $\\frac {\\sqrt {3}}{2}$ ）"
+    },
+    {
+     "step": 85,
+     "text": "②如图4，点T在E'F上，∠B'RT＝90°"
+    },
+    {
+     "step": 86,
+     "text": "过点S作SX⊥B'F于点X"
+    },
+    {
+     "step": 87,
+     "text": "∴E'R＝ $\\frac {1}{2}$ B'E'＝1，点E'翻折后落在E'F上即为点T"
+    },
+    {
+     "step": 88,
+     "text": "∴B'S＝RT＝E'R＝1"
+    },
+    {
+     "step": 89,
+     "text": "∵∠SB'X＝90°﹣∠RB'F＝30°"
+    },
+    {
+     "step": 90,
+     "text": "∴XS＝ $\\frac {1}{2}$ B'S＝ $\\frac {1}{2}$ ，B'X＝ $\\frac {\\sqrt {3}}{2}$ B'S＝ $\\frac {\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 91,
+     "text": "∴x_{S}＝x_{B}'+XS＝﹣ $\\frac {1}{2}$ ，y_{S}＝y_{B}'﹣B'X＝ $\\frac {3\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 92,
+     "text": "∴S（﹣ $\\frac {1}{2}$ ， $\\frac {3\\sqrt {3}}{2}$ ）"
+    },
+    {
+     "step": 93,
+     "text": "③如图5，点T在B'F上，∠B'TR＝90°"
+    },
+    {
+     "step": 94,
+     "text": "∴RE''∥E'B'，∠E''＝∠B'E'R＝60°"
+    },
+    {
+     "step": 95,
+     "text": "∴∠E'BE''＝∠E'RE''＝120°"
+    },
+    {
+     "step": 96,
+     "text": "∴四边形B'E'RE''是平行四边形"
+    },
+    {
+     "step": 97,
+     "text": "∵E'R＝E''R"
+    },
+    {
+     "step": 98,
+     "text": "∴▱B'E'RE''是菱形"
+    },
+    {
+     "step": 99,
+     "text": "∴B'E'＝E'R"
+    },
+    {
+     "step": 100,
+     "text": "∴△B'E'R是等边三角形"
+    },
+    {
+     "step": 101,
+     "text": "∵∠B'SR＝90°，即RS⊥B'E'"
+    },
+    {
+     "step": 102,
+     "text": "∴点S为B'E'中点"
+    },
+    {
+     "step": 103,
+     "text": "∴S（﹣2，2 $\\sqrt {3}$ ）"
+    },
+    {
+     "step": 104,
+     "text": "综上所述，使得以B′、R、T、S为顶点的四边形为矩形的点S坐标为（ $\\frac {1}{2}-\\sqrt {3}$ ，3+ $\\frac {\\sqrt {3}}{2}$ ）或（﹣ $\\frac {1}{2}$ ， $\\frac {3\\sqrt {3}}{2}$ ）或（﹣2，2 $\\sqrt {3}$ ）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角函数综合",
+    "knowledge_points": [
+     "三角函数综合",
+     "二次函数的综合",
+     "等边三角形的性质",
+     "几何变换——旋转综合题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b3fc4ead3948499eb3247bf47d3e029b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，将 $\\vartriangle ABC$ 绕点 $A$ 逆时针旋转60°得到 $\\vartriangle ADE$ ，连接 $CD$ ．若 $\\angle CDE=75{}^\\circ $ ， $AD=6$ ，则四边形 $EACD$ 面积的最小值是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$9\\sqrt {3}-9\\sqrt {2}$"
+    },
+    {
+     "key": "B",
+     "text": "$9\\sqrt {3}-9$"
+    },
+    {
+     "key": "C",
+     "text": "$9\\sqrt {2}-9$"
+    },
+    {
+     "key": "D",
+     "text": "$9\\sqrt {3}-9\\sqrt {2}+9$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由旋转得： $\\mathrm{△}BAC≌\\mathrm{△}DEA$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $S{{}_{\\mathrm{△}ABC}}=S{{}_{\\mathrm{△}DEA}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "设四边形 $EACD$ 面积为S，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $S=S{{}_{\\mathrm{△}DCA}}+S{{}_{\\mathrm{△}ADE}}=S{{}_{\\mathrm{△}DCA}}+S{{}_{\\mathrm{△}BCA}}=S{{}_{\\mathrm{△}ABD}}-S{{}_{\\mathrm{△}BCD}}$ ．"
+    },
+    {
+     "step": 5,
+     "text": "由旋转可知，AB＝AD，而∠DAB＝60°，"
+    },
+    {
+     "step": 6,
+     "text": "∴△ABD是等边三角形，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $BD=AD=AB{\\rm{=}}6$ ，∠ADB＝∠ABD＝∠DAB＝60°，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $S{{}_{\\vartriangle ABD}}$  $=\\frac {1}{2}{\\rm{A}}{\\rm{B}}\\cdot {\\rm{B}}{\\rm{D}}\\cdot {\\sin}60{^{\\circ }}{\\rm{=}}\\frac {\\sqrt {3}}{4}\\times 6{^{2}}=9\\sqrt {3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $S{{}_{△BCD}}$ 最大时， $S$ 最小，"
+    },
+    {
+     "step": 10,
+     "text": "作 $\\vartriangle DCB$ 的外接圆 $O$ ，"
+    },
+    {
+     "step": 12,
+     "text": "易知 $\\angle DCB=75{}^\\circ +60{}^\\circ =135{}^\\circ $ ．"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle DOB=90{}^\\circ $ ， $OB=OD=3\\sqrt {2}$ ．"
+    },
+    {
+     "step": 14,
+     "text": "当 $C$ 为 $\\overset ⌢{{BC}}$ 中点时， $\\vartriangle DOB$ 面积最大，"
+    },
+    {
+     "step": 15,
+     "text": "过 $D$ 作 $DF\\bot BF$ 于 $F$ ，则 $\\angle DCF=45{}^\\circ $ ．"
+    },
+    {
+     "step": 16,
+     "text": "设 $DF=CF=a$ ， $DC=BC=\\sqrt {2}a$ ．"
+    },
+    {
+     "step": 17,
+     "text": "∴ $a{^{2}}+{\\left({a+\\sqrt {2}a}\\right)^{2}}=36$ ， $a{^{2}}=18-9\\sqrt {2}$ ．"
+    },
+    {
+     "step": 18,
+     "text": "∴ $S{{}_{\\mathrm{△}CDB}}=\\frac {1}{2}\\times \\sqrt {2}a\\times a=\\frac {\\sqrt {2}}{2}a{^{2}}=9\\sqrt {2}-9$ ．"
+    },
+    {
+     "step": 19,
+     "text": "∴ $S\\geqslant 9\\sqrt {3}-\\left ({9\\sqrt {2}-9}\\right )=9\\sqrt {3}-9\\sqrt {2}+9$ ．"
+    },
+    {
+     "step": 20,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角函数综合",
+    "knowledge_points": [
+     "三角函数综合",
+     "圆的综合问题",
+     "几何变换——旋转综合题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5e77818d460b4b80a3316c360cd62db8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在西山脚下的两个观察点 $A,B$ 测得山顶 $C$ 的仰角 $\\angle DAC=37{}^\\circ ,\\angle DBC=45{}^\\circ $ ，在山顶 $C$ 测得东山脚 $D$ 的俯角 $\\angle ECD=64{}^\\circ $ ．已知 $A,B,C,D$ 在同一平面上， $AB=600$ 米，如果在 $C,D$ 之间修一条索道，求索道 $CD$ 的长（参考数据： ${\\sin}37{}^\\circ \\approx 0.​​​​​​​‌60,{\\tan}37{}^\\circ \\approx 0.75,{\\sin}64{}^\\circ \\approx 0.90,{\\tan}64{}^\\circ \\approx 2.05$ ）",
+   "options": [],
+   "answer": {
+    "value": "2000米",
+    "values": [
+     "2000米"
+    ],
+    "expected": "2000米",
+    "reference": "2000米"
+   },
+   "solution_steps": [
+    {
+     "step": 2,
+     "text": "如图，过点 $C$ 作 $CH\\bot AD$ 于点 $H$ ，"
+    },
+    {
+     "step": 3,
+     "text": "在 $Rt\\Delta ACH$ 中， ${\\tan}37{}^\\circ =\\frac {CH}{AH}$ ，∴ $AH=\\frac {CH}{{\\tan}37^\\circ }$ ，"
+    },
+    {
+     "step": 4,
+     "text": "在 $Rt\\Delta BCH$ 中， $\\angle DBC=45{}^\\circ $ ，∴ $BH=CH$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\frac {CH}{{\\tan}37{}^\\circ }-CH=600$ ，解得 $CH\\approx 1800$ （米）．"
+    },
+    {
+     "step": 6,
+     "text": "∵∠ECD=64°，CE∥AD，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠CDH=∠ECD=64°，"
+    },
+    {
+     "step": 8,
+     "text": "在 $RtΔDCH$ 中， ${\\sin}64^\\circ =\\frac {CH}{CD}$ ，∴ $CD=\\frac {CH}{{\\sin}64^\\circ }$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $CD\\approx 2000$ （米），"
+    },
+    {
+     "step": 10,
+     "text": "答：索道 $CD$ 的长约为2000米．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角函数综合",
+    "knowledge_points": [
+     "三角函数综合",
+     "平行线性质的应用",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:36ea89b46bc646d2a53a04ff6fde05a7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，抛物线 $y=\\frac {1}{3}x{^{2}}+bx+c$ 与 $x$ 轴交于点 $A$ 和点 $B$ ，与 $y$ 轴交于点 $C$ ，点 $B$ 的坐标为 $\\left ({3,0}\\right )$ ，点 $C$ 的坐标为 $\\left ({0,-5}\\right )$ .​​​​​​​‌有一宽度为1，长度足够长的矩形（阴影部分）沿 $x$ 轴方向平移，与 $y$ 轴平行的一组对边交抛物线于点 $P$ 和点 $Q$ ，交直线 $AC$ 于点 $M$ 和点 $N$ ，交 $x$ 轴于点 $E$ 和点 $F$ .（1）求抛物线的解析式及点 $A$ 的坐标；（2）当点 $M$ 和 $N$ 都在线段 $AC$ 上时，连接 $MF$ ，如果 ${\\sin}\\angle AMF=\\frac {\\sqrt {10}}{10}$ ，求点 $Q$ 的坐标；（3）在矩形的平移过程中，是否存在以点 $P$ ， $Q$ ， $M$ ， $N$ 为顶点的四边形是平行四边形，若存在，求出点 $M$ 的坐标；若不存在，请说明理由.",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=\\frac {1}{3}x{^{2}}+\\frac {2}{3}x-5$ ， $A$ 的坐标是 $\\left ({-5,0}\\right )$ ；（2）点 $Q$ 坐标 $\\left ({-4,-\\frac {7}{3}}\\right )$ ；（3）点 $P$ ， $Q$ ， $M$ ， $N$ 为顶点的四边形是平行四边形时，点 $M$ 的坐标为 $\\left ({-2,-3}\\right )$ 或 $(-2+\\sqrt {6},-3-\\sqrt {6})$ 或 $(-2-\\sqrt {6},-3+\\sqrt {6})$ .",
+    "values": [
+     "（1） $y=\\frac {1}{3}x{^{2}}+\\frac {2}{3}x-5$ ， $A$ 的坐标是 $\\left ({-5,0}\\right )$ ；（2）点 $Q$ 坐标 $\\left ({-4,-\\frac {7}{3}}\\right )$ ；（3）点 $P$ ， $Q$ ， $M$ ， $N$ 为顶点的四边形是平行四边形时，点 $M$ 的坐标为 $\\left ({-2,-3}\\right )$ 或 $(-2+\\sqrt {6},-3-\\sqrt {6})$ 或 $(-2-\\sqrt {6},-3+\\sqrt {6})$ ."
+    ],
+    "expected": "（1） $y=\\frac {1}{3}x{^{2}}+\\frac {2}{3}x-5$ ， $A$ 的坐标是 $\\left ({-5,0}\\right )$ ；（2）点 $Q$ 坐标 $\\left ({-4,-\\frac {7}{3}}\\right )$ ；（3）点 $P$ ， $Q$ ， $M$ ， $N$ 为顶点的四边形是平行四边形时，点 $M$ 的坐标为 $\\left ({-2,-3}\\right )$ 或 $(-2+\\sqrt {6},-3-\\sqrt {6})$ 或 $(-2-\\sqrt {6},-3+\\sqrt {6})$ .",
+    "reference": "（1） $y=\\frac {1}{3}x{^{2}}+\\frac {2}{3}x-5$ ， $A$ 的坐标是 $\\left ({-5,0}\\right )$ ；（2）点 $Q$ 坐标 $\\left ({-4,-\\frac {7}{3}}\\right )$ ；（3）点 $P$ ， $Q$ ， $M$ ， $N$ 为顶点的四边形是平行四边形时，点 $M$ 的坐标为 $\\left ({-2,-3}\\right )$ 或 $(-2+\\sqrt {6},-3-\\sqrt {6})$ 或 $(-2-\\sqrt {6},-3+\\sqrt {6})$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $\\because $ 抛物线上的点 $B$ 的坐标为 $\\left ({3,0}\\right )$ ，点 $C$ 的坐标为 $\\left ({0,-5}\\right )$"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $ 将其代入 $y=\\frac {1}{3}x{^{2}}+bx+c$ ，得 $\\begin{cases}3+3b+c=0\\\\c=-5\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $b=\\frac {2}{3}$ ， $c=-5$ ."
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 抛物线的解析式为 $y=\\frac {1}{3}x{^{2}}+\\frac {2}{3}x-5$ ."
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 点 $A$ 的坐标是 $\\left ({-5,0}\\right )$ ."
+    },
+    {
+     "step": 6,
+     "text": "（2）作 $FG\\bot AC$ 于 $G$ ，设点 $F$ 坐标 $\\left ({m,0}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "则 $AF=m+5$ ， $AE=EM=m+6$ ， $FG=\\frac {\\sqrt {2}}{2}\\left ({m+5}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$FM=\\sqrt {EF{^{2}}+EM{^{2}}}=\\sqrt {1+{\\left({m+6}\\right)^{2}}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because {\\rm{s}}{\\rm{i}}{\\rm{n}}\\angle AMF=\\frac {\\sqrt {10}}{10}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\frac {FG}{FM}=\\frac {\\sqrt {10}}{10}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\frac {\\frac {\\sqrt {2}}{2}\\left ({m+5}\\right )}{\\sqrt {1+{\\left({m+6}\\right)^{2}}}}=\\frac {\\sqrt {10}}{10}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "整理得到 $2m{^{2}}+19m+44=0$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\left ({m+4}\\right )\\left ({2m+11}\\right )=0$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore m=-4$ 或 $-5.5$ （舍弃），"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 点 $Q$ 坐标 $\\left ({-4,-\\frac {7}{3}}\\right )$ ."
+    },
+    {
+     "step": 17,
+     "text": "（3）①当 $MN$ 是对角线时，点 $M$ 在 $y$ 轴的右侧，设点 $F\\left ({m,0}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because $ 直线 $AC$ 解析式为 $y=-x-5$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $ 点 $N\\left ({m,-m-5}\\right )$ ，点 $M\\left ({m+1,-m-6}\\right )$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because QN=PM$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore -m-5-\\left ({\\frac {1}{3}m{^{2}}+\\frac {2}{3}m-5}\\right )=\\left [\\frac {1}{3}{\\left({m+1}\\right)^{2}}+\\frac {2}{3}\\left ({m+1}\\right )-5\\right ]-\\left ({-m-6}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "解得 $m=-3+\\sqrt {6}$ 或 $-3-\\sqrt {6}$ （舍弃），"
+    },
+    {
+     "step": 23,
+     "text": "此时 $M\\left ({-2+\\sqrt {6},-3-\\sqrt {6}}\\right )$ ，"
+    },
+    {
+     "step": 24,
+     "text": "当 $MN$ 是对角线时，点 $N$ 在点 $A$ 的左侧时，设点 $F\\left ({m,0}\\right )$ ."
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\left ({\\frac {1}{3}m{^{2}}+\\frac {2}{3}m-5}\\right )-\\left ({-m-5}\\right )=\\left ({-m-6}\\right )-\\left [\\frac {1}{3}{\\left({m+1}\\right)^{2}}+\\frac {2}{3}\\left ({m+1}\\right )-5\\right ]$ ."
+    },
+    {
+     "step": 26,
+     "text": "解得 $m=-3-\\sqrt {6}$ 或 $-3+\\sqrt {6}$ （舍弃），"
+    },
+    {
+     "step": 27,
+     "text": "此时 $M\\left ({-2-\\sqrt {6},-3+\\sqrt {6}}\\right )$ ；"
+    },
+    {
+     "step": 28,
+     "text": "②当 $MN$ 为边时，设点 $Q\\left ({m,\\frac {1}{3}m{^{2}}+\\frac {2}{3}m-5}\\right )$ ，则点 $P\\left ({m+1,\\frac {1}{3}m{^{2}}+\\frac {2}{3}m-6}\\right )$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because NQ=PM$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore \\frac {1}{3}m{^{2}}+\\frac {2}{3}m-6=\\frac {1}{3}{\\left({m+1}\\right)^{2}}+\\frac {2}{3}\\left ({m+1}\\right )-5$ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得 $m=-3$ ."
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore $ 点 $M$ 坐标 $\\left ({-2,-3}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "综上所述，以点 $P$ ， $Q$ ， $M$ ， $N$ 为顶点的四边形是平行四边形时，点 $M$ 的坐标为 $\\left ({-2,-3}\\right )$ 或 $\\left ({-2+\\sqrt {6},-3-\\sqrt {6}}\\right )$ 或 $\\left ({-2-\\sqrt {6},-3+\\sqrt {6}}\\right )$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角函数综合",
+    "knowledge_points": [
+     "三角函数综合",
+     "二次函数的综合",
+     "勾股定理",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5182e583906d41bca8e4d7c3f62bb8ee",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图1，在直角三角形纸片 $ABC$ 中， $\\angle BAC=90{}^\\circ $ ， $AB=6$ ， $AC=8$ ．[数学活动]将三角形纸片 $ABC$ 进行以下操作：第一步：折叠三角形纸片 $ABC$ 使点 $C$ 与点 $A$ 重合，得到折痕 $DE$ ，然后展开铺平；​​​​​​​‌第二步：将 $\\vartriangle DEC$ 绕点 $D$ 顺时针方向旋转得到 $\\vartriangle DFG$ ，点E，C的对应点分别是点F，G，直线 $GF$ 与边 $AC$ 交于点 $M$ （点 $M$ 不与点 $A$ 重合），与边 $AB$ 交于点 $N$ ．(1)折痕 $DE$ 的长为；(2)在 $\\vartriangle DEC$ 绕点 $D$ 旋转的过程中，试判断 $MF$ 与 $ME$ 的数量关系，并证明你的结论；[数学探究](3)如图2，在 $\\vartriangle DEC$ 绕点 $D$ 旋转的过程中，当直线 $GF$ 经过点 $B$ 时，求 $AM$ 的长；[问题延伸](4)如图3，若直角三角形 $ABC$ 的两直角边 $AB=AC=4$ ，按上边的[数学活动]的步骤操作，在点 $G$ 从点 $C$ 开始顺时针旋转 $45{}^\\circ $ 的过程中，设 $\\vartriangle DFG$ 与 $\\vartriangle ABC$ 的重叠部分的面积为 $S$ ，直接写出 $S$ 的最小值．",
+   "options": [],
+   "answer": {
+    "value": "(1)3(2) $MF=ME$ ，证明见解析(3) $\\frac {7}{4}$(4) $12-6\\sqrt {3}$",
+    "values": [
+     "(1)3(2) $MF=ME$ ，证明见解析(3) $\\frac {7}{4}$(4) $12-6\\sqrt {3}$"
+    ],
+    "expected": "(1)3(2) $MF=ME$ ，证明见解析(3) $\\frac {7}{4}$(4) $12-6\\sqrt {3}$",
+    "reference": "(1)3(2) $MF=ME$ ，证明见解析(3) $\\frac {7}{4}$(4) $12-6\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，"
+    },
+    {
+     "step": 3,
+     "text": "由折叠可知： $AE=EC$ ， $DE⊥AC$ ，而 $\\angle BAC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $DE{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\frac {CD}{BD}=\\frac {EC}{AE}=1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore DC=BD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore DE$ 是 $\\vartriangle ABC$ 的中位线，而 $AB=6$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore DE=\\frac {1}{2}AB=3$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2） $MF=ME$ ，理由如下："
+    },
+    {
+     "step": 10,
+     "text": "如图，连接 $DM$ ，由旋转知， $DE=DF$ ， $\\angle DFM=\\angle DEM=90{}^\\circ $ ，"
+    },
+    {
+     "step": 12,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}DMF$ 和 ${\\rm{R}}{\\rm{t}}\\mathrm{△}DME$ 中， $\\left \\{\\begin{array}{l}DF=DE,\\\\DM=DM,\\end{array}\\right.$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $  ${\\rm{R}}{\\rm{t}}△DMF≌{\\rm{R}}{\\rm{t}}△DME({\\rm{H}}{\\rm{L}})$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore MF=ME$ ；"
+    },
+    {
+     "step": 15,
+     "text": "（3）如图，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because DG=DB=DC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle DGB=\\angle DBG$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because \\angle DGB=\\angle C$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle MBC=\\angle C$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore BM=MC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "设 $BM=MC=x$ ，在 ${\\rm{R}}{\\rm{t}}\\vartriangle ABM$ 中， $BM{{}^{2}}=AB{{}^{2}}+AM{{}^{2}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "即 $6{{}^{2}}+(8-x){{}^{2}}=x{{}^{2}}$ ，解得 $x=\\frac {25}{4}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore AM=AC-CM=8-\\frac {25}{4}=\\frac {7}{4}$ ；"
+    },
+    {
+     "step": 25,
+     "text": "（4）设 $DG$ 交 $AC$ 边于 $R$ ，由（2）知 ${\\rm{R}}{\\rm{t}}△DMF≌{\\rm{R}}{\\rm{t}}△DME$ ，"
+    },
+    {
+     "step": 27,
+     "text": "由旋转变化知当 ${\\rm{R}}{\\rm{t}}△DMF≌{\\rm{R}}{\\rm{t}}△DME≌{\\rm{R}}{\\rm{t}}△DRE$ 时，"
+    },
+    {
+     "step": 28,
+     "text": "即当旋转角为 $30{}^\\circ $ 时 $△GMR$ 的面积最大，此时 $S$ 有最小值，如图所示，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because AB=AC=4$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore DE=DF=2$ ，延长DF交AC于点 $T$ ，"
+    },
+    {
+     "step": 31,
+     "text": "则 $\\angle TDE=30{}^\\circ $ ， $\\angle DTM=60{}^\\circ $ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore DT=\\frac {DE}{{\\cos}30{}^\\circ }=\\frac {4\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "即 $FT=DT-DF=\\frac {4\\sqrt {3}}{3}-2$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore FM=FT\\cdot {\\tan}60{}^\\circ =4-2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore MR=2FM=8-4\\sqrt {3}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore S=S{{}_{△DFM}}+S{{}_{△DMR}}$"
+    },
+    {
+     "step": 37,
+     "text": "$=\\frac {1}{2}\\times 2\\times (4-2\\sqrt {3})+\\frac {1}{2}\\times 2\\times (8-4\\sqrt {3})$"
+    },
+    {
+     "step": 38,
+     "text": "$=12-6\\sqrt {3}$ ．"
+    },
+    {
+     "step": 39,
+     "text": "S的最小值为 $12-6\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角函数综合",
+    "knowledge_points": [
+     "三角函数综合",
+     "平行线分线段成比例定理",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

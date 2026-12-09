@@ -1,0 +1,594 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0b6c1f58144443c29fd11d7db80bef88",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如果一个四位自然数M各个数位上的数字均不为0，且前两位数字之和为5，后两位数字之和为8，则称M为“会意数”．把四位数M的前两位数字和后两位数字整体交换得到新的四位数 $M^{′}$ ．规定 $F(M)=\\frac {M^{′}-M}{99}$ ．例如： $M=2335$ ，∵ $2+3=5$ ， $3+5=8$ ，∴2335是“会意数”．则 $F(2335)=\\frac {3523-2335}{99}=12$ ．那么“会意数” $N=4171$ ，则 $F\\left ({N}\\right )=$；​​​​​​​‌已知四位自然数 $S={\\overline{abcd}}$ 是“会意数”，（ $1\\leqslant a$ ， $b\\leqslant 4$ ， $1\\leqslant c$ ， $d\\leqslant 7$ 且a、b、c、d均为正整数），若 $F\\left ({S}\\right )$ 恰好能被8整除，则满足条件的数S的最大值是．",
+   "options": [],
+   "answer": {
+    "value": "30     4117",
+    "expected": "30     4117"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $N=4171$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴“会意数”N前两位数字和后两位数字整体交换得到新的四位数为7141，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $F\\left ({N}\\right )=\\frac {7141-4171}{99}=30$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $S=1000a+100b+10c+d$ 是“会意数”，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $a+b=5$ ， $c+d=8$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $c-a+d-b=3$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $S\\prime =1000c+100d+10a+b$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $F\\left ({S}\\right )=\\frac {\\left ({1000c+100d+10a+b}\\right )-\\left ({1000a+100b+10c+d}\\right )}{99}=10c+d-10a-b=9c-9a+3$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $F\\left ({S}\\right )$ 恰好能被8整除， $1\\leqslant a\\leqslant 4$ ， $1\\mathrm{\\leqslant }b\\mathrm{\\leqslant }4$ ， $1\\leqslant c\\leqslant 7$ ， $1\\leqslant d\\leqslant 7$ ，且a，b，c，d为整数，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $9c-9a+3=8\\left ({c-a}\\right )+\\left ({c-a+3}\\right )$ 能被8整除，"
+    },
+    {
+     "step": 11,
+     "text": "即 $c-a+3$ 能被8整除，"
+    },
+    {
+     "step": 12,
+     "text": "当 $c-a+3=0$ 时，故当 $a=4$ ， $c=1$ 时， $b=1$ ， $d=7$ ，则自然数S为：4117；"
+    },
+    {
+     "step": 13,
+     "text": "当 $c-a+3=8$ 时，故当 $a=1$ ， $c=6$ 时， $b=4$ ， $d=2$ ，则自然数S为：1462；"
+    },
+    {
+     "step": 14,
+     "text": "当 $a=2$ ， $c=7$ 时， $b=3$ ， $d=1$ ，则自然数S为：2371；"
+    },
+    {
+     "step": 15,
+     "text": "当 $a=3$ ， $c=8$ 不符合题意，舍去；"
+    },
+    {
+     "step": 16,
+     "text": "当 $a=4$ ， $c=9$ 不符合题意，舍去；"
+    },
+    {
+     "step": 17,
+     "text": "综上所述：所有满足条件的自然数S的值为：4117或1462或2371，其中最大的数为4117"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:424d770057a1441e8f4db36fb9de05d1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "在汪老师的指导下，同学们进行了积极的数学探究性学习活动，【观察发现】老师提供了下列一组等式：第1个等式： $2\\times 1+1=2{^{2}}-1{^{2}}$ ；​​​​​​​‌第2个等式： $2\\times 2+1=3{^{2}}-2{^{2}}$ ；第3个等式： $2\\times 3+1=4{^{2}}-3{^{2}}$ ；第4个等式： $2\\times 4+1=5{^{2}}-4{^{2}}$ ；…第n个等式可写为： $2n+1=(n+1){^{2}}-n{^{2}}$ ．睿明同学将这n个等式两边分别相加，可得到公式： $1+2+3+\\cdots +n=$．【类比推广】根据上面等式的特点，同学们类比写出下面一些等式：第1个等式： $3\\times \\left ({1{^{2}}+1}\\right )+1=2{^{3}}-1{^{3}}$ ；第2个等式： $3\\times \\left ({2{^{2}}+2}\\right )+1=3{^{3}}-2{^{3}}$ ；第3个等式： $3\\times \\left ({3{^{2}}+3}\\right )+1=4{^{3}}-3{^{3}}$ ；第4个等式： $3\\times \\left ({4{^{2}}+4}\\right )+1=5{^{3}}-4{^{3}}$ ；…【问题解决】(1)请你补充完整睿明同学发现的公式；(2)请你写出【类比推广】中的第5个等式：；猜想第n个等式：，并证明这个猜想；(3)请你根据上述探究思路和成果，直接写出关于 $1{^{2}}+2{^{2}}+3{^{2}}+\\cdots +n{^{2}}$ 的公式．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {n{^{2}}+n}{2}$(2) $3\\times \\left ({5{^{2}}+5}\\right )+1=6{^{3}}-5{^{3}}$ ； $3\\left ({n{^{2}}+n}\\right )+1=(n+1){^{3}}-n{^{3}}$ ；证明见解析(3) $1{^{2}}+2{^{2}}+3{^{2}}+\\cdots +n{^{2}}=\\frac {2n{^{3}}+3n{^{2}}+n}{6}$",
+    "values": [
+     "(1) $\\frac {n{^{2}}+n}{2}$(2) $3\\times \\left ({5{^{2}}+5}\\right )+1=6{^{3}}-5{^{3}}$ ； $3\\left ({n{^{2}}+n}\\right )+1=(n+1){^{3}}-n{^{3}}$ ；证明见解析(3) $1{^{2}}+2{^{2}}+3{^{2}}+\\cdots +n{^{2}}=\\frac {2n{^{3}}+3n{^{2}}+n}{6}$"
+    ],
+    "expected": "(1) $\\frac {n{^{2}}+n}{2}$(2) $3\\times \\left ({5{^{2}}+5}\\right )+1=6{^{3}}-5{^{3}}$ ； $3\\left ({n{^{2}}+n}\\right )+1=(n+1){^{3}}-n{^{3}}$ ；证明见解析(3) $1{^{2}}+2{^{2}}+3{^{2}}+\\cdots +n{^{2}}=\\frac {2n{^{3}}+3n{^{2}}+n}{6}$",
+    "reference": "(1) $\\frac {n{^{2}}+n}{2}$(2) $3\\times \\left ({5{^{2}}+5}\\right )+1=6{^{3}}-5{^{3}}$ ； $3\\left ({n{^{2}}+n}\\right )+1=(n+1){^{3}}-n{^{3}}$ ；证明见解析(3) $1{^{2}}+2{^{2}}+3{^{2}}+\\cdots +n{^{2}}=\\frac {2n{^{3}}+3n{^{2}}+n}{6}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：这n个等式两边分别相加，可得到："
+    },
+    {
+     "step": 2,
+     "text": "$2\\left ({1+2+3+\\cdot \\cdot \\cdot +n}\\right )+1\\times n={\\left({n+1}\\right)^{2}}-1{^{2}}$"
+    },
+    {
+     "step": 3,
+     "text": "$2\\left ({1+2+3+\\cdot \\cdot \\cdot +n}\\right )={\\left({n+1}\\right)^{2}}-n-1$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$2\\left ({1+2+3+\\cdot \\cdot \\cdot +n}\\right )={\\left({n+1}\\right)^{2}}-\\left ({n+1}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$2\\left ({1+2+3+\\cdot \\cdot \\cdot +n}\\right )=\\left ({n+1}\\right )\\left ({n+1-1}\\right )$"
+    },
+    {
+     "step": 6,
+     "text": "$2\\left ({1+2+3+\\cdot \\cdot \\cdot +n}\\right )=n\\left ({n+1}\\right )$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $1+2+3+\\cdots +n=\\frac {n\\left ({n+1}\\right )}{2}$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：第5个等式为： $3\\times \\left ({5{^{2}}+5}\\right )+1=6{^{3}}-5{^{3}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "猜想第n个等式： $3\\left ({n{^{2}}+n}\\right )+1=(n+1){^{3}}-n{^{3}}$"
+    },
+    {
+     "step": 10,
+     "text": "等式左边为： $3n{^{2}}+3n+1$ ，"
+    },
+    {
+     "step": 11,
+     "text": "等式右边为： $(n+1){^{3}}-n{^{3}}=n{^{3}}+n{^{2}}+2n{^{2}}+2n+n+1-n{^{3}}=3n{^{2}}+3n+1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "则等式左边 $=$ 等式右边"
+    },
+    {
+     "step": 13,
+     "text": "即 $3\\left ({n{^{2}}+n}\\right )+1=(n+1){^{3}}-n{^{3}}$ ．"
+    },
+    {
+     "step": 14,
+     "text": "（3）解：第1个等式： $3\\times \\left ({1{^{2}}+1}\\right )+1=2{^{3}}-1{^{3}}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "第2个等式： $3\\times \\left ({2{^{2}}+2}\\right )+1=3{^{3}}-2{^{3}}$ ；"
+    },
+    {
+     "step": 16,
+     "text": "第3个等式： $3\\times \\left ({3{^{2}}+3}\\right )+1=4{^{3}}-3{^{3}}$ ；"
+    },
+    {
+     "step": 17,
+     "text": "第4个等式： $3\\times \\left ({4{^{2}}+4}\\right )+1=5{^{3}}-4{^{3}}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "…"
+    },
+    {
+     "step": 19,
+     "text": "第n个等式： $3\\left ({n{^{2}}+n}\\right )+1=(n+1){^{3}}-n{^{3}}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "将这n个等式两边分别相加，"
+    },
+    {
+     "step": 21,
+     "text": "左边可以得到 $3\\left \\{\\left [n{^{2}}+{\\left({n-1}\\right)^{2}}+\\cdots +1\\right ]+n+\\left ({n-1}\\right )+\\cdots +1\\right \\}+n$"
+    },
+    {
+     "step": 22,
+     "text": "$=3\\left \\{\\left [n{^{2}}+{\\left({n-1}\\right)^{2}}+\\cdots +1\\right ]+\\frac {n{^{2}}+n}{2}\\right \\}+n$"
+    },
+    {
+     "step": 23,
+     "text": "$=3\\left [n{^{2}}+{\\left({n-1}\\right)^{2}}+\\cdots +1\\right ]+\\frac {3n{^{2}}+3n}{2}+n$"
+    },
+    {
+     "step": 24,
+     "text": "$=3\\left [n{^{2}}+{\\left({n-1}\\right)^{2}}+\\cdots +1\\right ]+\\frac {3n{^{2}}+5n}{2}$"
+    },
+    {
+     "step": 25,
+     "text": "右边可以得到 $(n+1){^{3}}-n{^{3}}+n{^{3}}-{\\left({n-1}\\right)^{3}}+\\cdots +2{^{3}}-1=(n+1){^{3}}-1=n{^{3}}+3n{^{2}}+3n$ ，"
+    },
+    {
+     "step": 26,
+     "text": "则 $3\\left [n{^{2}}+{\\left({n-1}\\right)^{2}}+\\cdots +1\\right ]+\\frac {3n{^{2}}+5n}{2}=n{^{3}}+3n{^{2}}+3n$"
+    },
+    {
+     "step": 27,
+     "text": "$n{^{2}}+{\\left({n-1}\\right)^{2}}+\\cdots +1=\\frac {1}{3}\\left ({n{^{3}}+3n{^{2}}+3n-\\frac {3n{^{2}}+5n}{2}}\\right )$"
+    },
+    {
+     "step": 28,
+     "text": "$1{^{2}}+2{^{2}}+3{^{2}}+\\cdots +n{^{2}}=\\frac {2n{^{3}}+3n{^{2}}+n}{6}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3ac1d9a500754ded8bbeea4cdc98c6cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如果一个四位自然数N，满足千位数字与个位数字的差等于百位数字与十位数字的差，则称这个数为“等差数”．将“等差数”N的千位数字与十位数字的和记为 $F(N)$ ．若A，B都是“等差数”，其中 ${\\rm \\mathit{A}=}1000a+10c+2d+420{\\rm ，\\mathit{B}=}$  $1000m+100b+20a-d+210$ （ $1\\leqslant a\\leqslant 4$ ， $0\\leqslant b\\leqslant 7$ ， $0\\leqslant c\\leqslant 7$ ， $1\\leqslant d\\leqslant 4$ ， $1\\leqslant m\\leqslant 9$ ，且a，b，c，d，m均为整数），当 $F\\left ({A}\\right )+F\\left ({B}\\right )=k{^{2}}-1$ （k为整数）时， $b+d=$，在此条件下，当 $\\frac {F\\left ({A}\\right )\\times F\\left ({B}\\right )-32}{2a+2c}$ 为整数时，满足条件的A与B的和为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "8     13332",
+    "expected": "8     13332"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $A=1000a+100\\times 4+10(c+2)+2d$ ， $B=1000m+100(b+2)+10\\times 2a+(10-d)$ ；"
+    },
+    {
+     "step": 2,
+     "text": "$\\because {\\rm \\mathit{A}}$ 、B都是“等差数”，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore a-2d=4-(c+2)$ ， $m-10+d=b+2-2a$ ，"
+    },
+    {
+     "step": 4,
+     "text": "即 $a-2d=2-c$ ， $m+d=b+12-2a$ ，"
+    },
+    {
+     "step": 5,
+     "text": "即 $a+c=2d+2$ ， $m=b+12-2a-d$ ；"
+    },
+    {
+     "step": 6,
+     "text": "由于 $F(A)=a+c+2，F(B)=m+2a$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore F(A)+F(B)=a+c+2+m+2a=3a+c+2+m$ ；"
+    },
+    {
+     "step": 8,
+     "text": "$\\because F(A)+F(B)=k{^{2}}-1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore m+3a+c+3=k{^{2}}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "把 $m=b+12-2a-d$ 代入上式得： $15+a+c+b-d=k{^{2}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "把 $a+c=2d+2$ 代入 $15+a+c+b-d=k{^{2}}$ 中，得 $17+b+d=k{^{2}}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "$\\because 0\\leqslant b\\leqslant 7$ ， $1\\leqslant d\\leqslant 4$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore 1\\leqslant b+d\\leqslant 11$ ，"
+    },
+    {
+     "step": 14,
+     "text": "则 $18\\leqslant k{^{2}}\\leqslant 28$ ；"
+    },
+    {
+     "step": 15,
+     "text": "由于k为正整数，故 $k{^{2}}=25$ ，"
+    },
+    {
+     "step": 16,
+     "text": "从而 $b+d=25-17=8$ ；"
+    },
+    {
+     "step": 17,
+     "text": "∵ $F(A)\\times F(B)=(a+c+2)(m+2a)$"
+    },
+    {
+     "step": 18,
+     "text": "$=(2d+4)(b-d+12)$"
+    },
+    {
+     "step": 19,
+     "text": "$=(2d+4)(20-2d)$ ，"
+    },
+    {
+     "step": 20,
+     "text": "则 $\\frac {F(A)\\times F(B)-32}{2a+2c}=\\frac {(2d+4)(20-2d)-32}{2(2d+2)}=\\frac {12+8d-d{^{2}}}{d+1}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "故 $\\frac {F(A)\\times F(B)-32}{2a+2c}=9-d+\\frac {3}{d+1}$ 为整数，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because 1\\leqslant d\\leqslant 4$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore 2\\leqslant d+1\\leqslant 5$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore d+1=3$ ，即 $d=2$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore b=8-d=6$ ；"
+    },
+    {
+     "step": 26,
+     "text": "∵ $a+c=2d+2$ ， $m=b+12-2a-d$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $c=6-a，m=16-2a$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because 1\\leqslant m\\leqslant 9$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore \\frac {7}{2}\\leqslant a\\leqslant \\frac {15}{2}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "但 $1\\leqslant a\\leqslant 4$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore a=4$ ，则 $m=8$ ， $c=2$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore A+B=4000+20+4+420+8000+600+80-2+210=13332$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理",
+     "数字问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:385935f710d64cedbaf269b026ad6bea",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "我们规定：如果一个自然数A的个位数字不为0，且能分解成 $m\\times n$ ，其中m与n都是两位数，m与n的十位数字相同，个位数字之和为10，则称数A为“十合数”，并把数A分解成 $A=m\\times n$ 的过程，称为“十合分解”．例如：因为 $616=22\\times 28{\\rm ，22}$ 和28的十位数字相同，个位数字之和为10，所以616是“十合数”，616分解成 $616=22\\times 28$ 的过程就是“十合分解”．按照这个规定，最小的“十合数”是；​​​​​​​‌把一个“十合数”A进行“十合分解”，即 $A=m\\times n$ ，若 $F(A)=m+n$ ， $G(A)=\\left |{m-n}\\right |$ ，令 $H(A)=\\frac {F(A)}{G(A)}$ ，若 $H(A)$ 能被3整除，则满足条件的A的最小值为．",
+   "options": [],
+   "answer": {
+    "value": "209；224",
+    "expected": "209；224"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设m和n的十位数字为 $y\\left ({1\\leqslant y\\leqslant 9}\\right ){\\rm ，\\mathit{m}}$ 的个位数字为 $x\\left ({1\\leqslant x\\leqslant 9}\\right )$ ，则n的个位数字为 $10-x$ ，其中x，y均为整数．"
+    },
+    {
+     "step": 2,
+     "text": "∵最小“十合数”，"
+    },
+    {
+     "step": 3,
+     "text": "∴取 $y=1,x=1$ 或9，"
+    },
+    {
+     "step": 4,
+     "text": "此时 $A=\\left ({10\\times 1+1}\\right )\\times \\left ({10\\times 1+9}\\right )=11\\times 19=209$ ．"
+    },
+    {
+     "step": 5,
+     "text": "根据题意得： $F\\left ({A}\\right )=m+n=10y+x+10y+\\left ({10-x}\\right )=20y+10$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$G\\left ({A}\\right )=\\left |{m-n}\\right |=\\left |{10y+x-10y-\\left ({10-x}\\right )}\\right |=2\\left |{x-5}\\right |$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $H\\left ({A}\\right )=\\frac {F\\left ({A}\\right )}{G\\left ({A}\\right )}=\\frac {20y+10}{2\\left |{x-5}\\right |}=\\frac {5\\left ({2y+1}\\right )}{\\left |{x-5}\\right |}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $H\\left ({A}\\right )$ 能被3整除，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {5\\left ({2y+1}\\right )}{3\\left |{x-5}\\right |}$ 为整数，"
+    },
+    {
+     "step": 10,
+     "text": "∵“十合数”最小，"
+    },
+    {
+     "step": 11,
+     "text": "∴y优先取最小数，"
+    },
+    {
+     "step": 12,
+     "text": "当 $y=1$ 时， $\\frac {5\\left ({2y+1}\\right )}{3\\left |{x-5}\\right |}=\\frac {5}{\\left |{x-5}\\right |}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "此时 $x=4$ 或6，"
+    },
+    {
+     "step": 14,
+     "text": "∴当 $y=1$ ， $x=4$ 时，“十合数”最小，"
+    },
+    {
+     "step": 15,
+     "text": "此时 $m=14,n=16$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$A=m\\times n=14\\times 16=224$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:45e1f5429b4f476ba28179743021e2c5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若一个四位自然数，满足千位数字与个位数字之和为6，百位数字与十位数字之和也为6，则称它为“顺利数”，请问最小的“顺利数”为．将“顺利数”M的前三位数字组成的三位数记为m，它的后三位数字组成的三位数记为n，规定： $F\\left ({M}\\right )=\\frac {m+n}{9}$ ，若 $F\\left ({M}\\right )$ 能被7整除，则满足条件的M的最大值与最小值的差为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$1065$  $5175$",
+    "expected": "$1065$  $5175$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设“顺利数” $M={\\overline{abcd}}$ ，则 $a+d=6$ ， $b+c=6$ ，"
+    },
+    {
+     "step": 2,
+     "text": "当 $M$ 最小时，则 $a=1$ ， $d=5$ ， $b=0$ ， $c=6$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴最小的“顺利数”为 $1065$ ，"
+    },
+    {
+     "step": 4,
+     "text": "由“顺利数”的定义可得： $1\\leqslant a\\leqslant 6$ ， $0\\leqslant b\\leqslant 6$ ， $0\\leqslant c\\leqslant 6$ ， $0\\leqslant d\\leqslant 5$ ，且为整数，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $a+d=6$ ， $b+c=6$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $m=100a+10b+c=100a+9b+6，n=100b+10c+d=90b+66-a$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $F\\left ({M}\\right )=\\frac {100a+9b+6+90b+66-a}{9}=11a+11b+8$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $F\\left ({M}\\right )$ 能被7整除，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $11a+11b+8=\\left ({7a+7b+7}\\right )+\\left ({4a+4b+1}\\right )$ 能被7整除，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\left ({4a+4b+1}\\right )$ 能被7整除，"
+    },
+    {
+     "step": 11,
+     "text": "∴当 $a=6,b=6$ 时， $M=6600$ 最大，"
+    },
+    {
+     "step": 12,
+     "text": "当 $a=1,b=4$ 时， $M=1425$ 最小，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $6600-1425=5175$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

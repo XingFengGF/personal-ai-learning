@@ -9,13 +9,17 @@
 * ``self_report`` —— 学生自评「会做」：只记低权重 E3（0.20），不进入独立
   计数；同时保留 ``self_report`` 标记以便审计与后续复测。
 
-``grade_answer`` 的行为与改造前 ``assessment.service`` 中的实现逐字一致，
-由该模块复导出，既有 ``from app.modules.assessment.service import ...`` 不破坏。
+``grade_answer`` 在原有归一化/数值比较之上增加一层“符号等价”兜底
+（``x^2-1`` == ``(x-1)*(x+1)``，仅对白名单内的数学文本生效），由该模块
+权威实现并被 ``assessment.service`` 复导出，既有
+``from app.modules.assessment.service import ...`` 不破坏；此前已能判对的
+字符串/数值/多选题输入行为不变。
 """
 
 from __future__ import annotations
 
 import math
+import re
 import unicodedata
 from dataclasses import dataclass
 from enum import Enum
@@ -29,6 +33,36 @@ from app.kernel.contracts.evidence import (
     EvidenceType,
     HintLevel,
 )
+
+# 符号等价兜底：sympy 只作为“字符串/数值都判不出相等”时的最后一步。
+# 导入失败时静默降级为旧行为（sympy 是生产依赖，正常部署不会走到这里）。
+try:  # pragma: no cover - 分支由部署环境决定
+    from sympy import (
+        Abs,
+        E,
+        Float,
+        Integer,
+        Rational,
+        Symbol,
+        cos,
+        exp,
+        log,
+        pi,
+        simplify,
+        sin,
+        sqrt,
+        tan,
+    )
+    from sympy.parsing.sympy_parser import (
+        convert_xor,
+        implicit_multiplication_application,
+        parse_expr,
+        standard_transformations,
+    )
+
+    _SYMPY_AVAILABLE = True
+except ImportError:  # pragma: no cover - 仅缺依赖的部署会命中
+    _SYMPY_AVAILABLE = False
 
 #: 可自动判分的题型（小写）。
 OBJECTIVE_SINGLE: frozenset[str] = frozenset(
@@ -122,11 +156,15 @@ def answers_equal(expected: Any, submitted: Any) -> bool:
         return True
     # 数值等价：``1`` == ``1.0`` == ``1.00``（只在两边都能解析为有限浮点时生效）。
     left_number, right_number = _as_number(left), _as_number(right)
-    return (
+    if (
         left_number is not None
         and right_number is not None
         and left_number == right_number
-    )
+    ):
+        return True
+    # 最后兜底：符号等价（``x^2-1`` == ``(x-1)*(x+1)``）；前面已判对的输入
+    # 不会走到这里，行为保持不变。
+    return _symbolic_equal(left, right)
 
 
 def _as_number(text: str) -> float | None:
@@ -137,6 +175,194 @@ def _as_number(text: str) -> float | None:
     except (TypeError, ValueError):
         return None
     return value if math.isfinite(value) else None
+
+
+# ---------------------------------------------------------------------------
+# 符号等价兜底（只接受白名单内的数学文本；任何异常/可疑输入一律 False）
+# ---------------------------------------------------------------------------
+_SYMBOLIC_MAX_LENGTH = 200
+#: 允许的字符：数字、字母、四则/乘方/括号/比较符、逗号、点、空格。
+_SYMBOLIC_ALLOWED_CHARS = re.compile(r"[0-9A-Za-z+\-*/^()\[\]{}.,=<> ]+")
+_SYMBOLIC_IDENTIFIER = re.compile(r"[A-Za-z]+")
+#: 指数必须是短的整数字面量；超过 3 位（如 ``9^999999999``）直接放弃。
+_SYMBOLIC_EXPONENT = re.compile(r"(?:\^|\*\*)\s*\(?\s*[-+]?(\d+)")
+#: 科学计数法的指数同样限制（``1e999999999`` 会让 sympy/mpmath 卡死）。
+_SYMBOLIC_SCIENTIFIC_EXPONENT = re.compile(r"[eE]\s*[-+]?(\d+)")
+#: 右结合幂链 ``9^9^9`` 会在解析期膨胀成天文数字，直接放弃。
+_SYMBOLIC_CHAINED_EXPONENT = re.compile(r"\d+\s*(?:\^|\*\*)\s*\d+\s*(?:\^|\*\*)")
+_SYMBOLIC_BANNED_TOKENS = (
+    "__",
+    "_",
+    "import",
+    "eval",
+    "exec",
+    "lambda",
+    "\\",
+    "'",
+    '"',
+    ":",
+    ";",
+    "`",
+)
+_SYMBOLIC_MATH_MARKERS = frozenset("0123456789+-*/^()")
+#: 只允许已知变量名/常量/函数名；不认识的标识符（如 ``hello``）不送解析器。
+_SYMBOLIC_ALLOWED_NAMES = frozenset(
+    {
+        "x",
+        "y",
+        "z",
+        "a",
+        "b",
+        "c",
+        "n",
+        "m",
+        "k",
+        "t",
+        "pi",
+        "e",
+        "sin",
+        "cos",
+        "tan",
+        "log",
+        "ln",
+        "exp",
+        "sqrt",
+        "abs",
+    }
+)
+_SYMBOLIC_LOCALS: dict[str, Any] = {}
+_SYMBOLIC_GLOBALS: dict[str, Any] = {}
+_SYMBOLIC_TRANSFORMATIONS: tuple[Any, ...] = ()
+if _SYMPY_AVAILABLE:  # pragma: no branch - 依赖缺失时保持空实现
+    _SYMBOLIC_LOCALS = {
+        "x": Symbol("x"),
+        "y": Symbol("y"),
+        "z": Symbol("z"),
+        "a": Symbol("a"),
+        "b": Symbol("b"),
+        "c": Symbol("c"),
+        "n": Symbol("n"),
+        "m": Symbol("m"),
+        "k": Symbol("k"),
+        "t": Symbol("t"),
+        "e": E,
+        "pi": pi,
+        "sin": sin,
+        "cos": cos,
+        "tan": tan,
+        "log": log,
+        "ln": log,
+        "exp": exp,
+        "sqrt": sqrt,
+        "abs": Abs,
+    }
+    #: ``__builtins__`` 必须显式置空：parse_expr 内部走 ``eval``，否则会注入
+    #: 真实 builtins（``__import__``/``open``/``eval`` 等）。
+    _SYMBOLIC_GLOBALS = {
+        "__builtins__": {},
+        "Integer": Integer,
+        "Float": Float,
+        "Rational": Rational,
+        "Symbol": Symbol,
+        "sin": sin,
+        "cos": cos,
+        "tan": tan,
+        "log": log,
+        "exp": exp,
+        "sqrt": sqrt,
+        "Abs": Abs,
+        "pi": pi,
+        "E": E,
+    }
+    _SYMBOLIC_TRANSFORMATIONS = standard_transformations + (
+        implicit_multiplication_application,
+        convert_xor,
+    )
+
+
+def _has_nested_exponent(text: str) -> bool:
+    """幂的指数里再含幂（如 ``9^(9^9)``）时返回 True。"""
+
+    for index, char in enumerate(text):
+        if char == "^":
+            cursor = index + 1
+        elif char == "*" and text.startswith("**", index):
+            cursor = index + 2
+        else:
+            continue
+        while cursor < len(text) and text[cursor] == " ":
+            cursor += 1
+        if cursor >= len(text) or text[cursor] != "(":
+            continue
+        depth = 0
+        for position in range(cursor, len(text)):
+            if text[position] == "(":
+                depth += 1
+            elif text[position] == ")":
+                depth -= 1
+                if depth == 0:
+                    inner = text[cursor + 1 : position]
+                    if "^" in inner or "**" in inner:
+                        return True
+                    break
+    return False
+
+
+def _looks_like_math(text: str) -> bool:
+    """严格白名单校验：只有“看起来像数学表达式”的文本才送 sympy。"""
+
+    if not text or len(text) > _SYMBOLIC_MAX_LENGTH:
+        return False
+    if _SYMBOLIC_ALLOWED_CHARS.fullmatch(text) is None:
+        return False
+    lowered = text.casefold()
+    if any(token in lowered for token in _SYMBOLIC_BANNED_TOKENS):
+        return False
+    # 纯字母选项（A/B/C）与纯中文答案不进入符号解析。
+    if not any(char in _SYMBOLIC_MATH_MARKERS for char in text):
+        return False
+    if any(
+        token not in _SYMBOLIC_ALLOWED_NAMES
+        for token in _SYMBOLIC_IDENTIFIER.findall(lowered)
+    ):
+        return False
+    if any(len(match.group(1)) > 3 for match in _SYMBOLIC_EXPONENT.finditer(text)):
+        return False
+    if any(
+        len(match.group(1)) > 3
+        for match in _SYMBOLIC_SCIENTIFIC_EXPONENT.finditer(text)
+    ):
+        return False
+    if _SYMBOLIC_CHAINED_EXPONENT.search(text):
+        return False
+    return not _has_nested_exponent(text)
+
+
+def _symbolic_equal(left: str, right: str) -> bool:
+    """最后兜底的符号等价判定；不改变已能判对的字符串/数值路径。"""
+
+    if not _SYMPY_AVAILABLE:
+        return False
+    if not _looks_like_math(left) or not _looks_like_math(right):
+        return False
+    try:
+        left_expr = parse_expr(
+            left,
+            local_dict=dict(_SYMBOLIC_LOCALS),
+            global_dict=dict(_SYMBOLIC_GLOBALS),
+            transformations=_SYMBOLIC_TRANSFORMATIONS,
+        )
+        right_expr = parse_expr(
+            right,
+            local_dict=dict(_SYMBOLIC_LOCALS),
+            global_dict=dict(_SYMBOLIC_GLOBALS),
+            transformations=_SYMBOLIC_TRANSFORMATIONS,
+        )
+        return bool(simplify(left_expr - right_expr) == 0) or bool(
+            left_expr.equals(right_expr)
+        )
+    except Exception:  # noqa: BLE001 - 判分兜底绝不向调用方抛错
+        return False
 
 
 def extract_answer_value(payload: Any) -> Any:

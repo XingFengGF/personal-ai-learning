@@ -1,0 +1,5273 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:chemistry:test:21",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "过氧化氢（H2O2）是一种在工业上广泛应用的氧化剂，同时也是一种常用的医药消毒剂。\n（1）在H2O2中，氧元素的化合价为__价，其中氢和氧两种元素的质量比为__。\n（2）某种过氧化氢的水溶液中，溶质与溶剂的质量比为1:3，该溶液中溶质的质量分数为__，100克这种溶液中氧元素的质量为__克。（精确到0.1克）",
+   "options": [],
+   "answer": {
+    "value": "-1,1:16；25%,84.4",
+    "values": [
+     "-1,1:16",
+     "25%,84.4"
+    ],
+    "expected": "-1,1:16；25%,84.4",
+    "reference": "-1,1:16；25%,84.4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据题意，过氧化氢的化学式是H2O2。氢元素的常见化合价是+1，2个氢元素共提供2个正价，为了使H2O2分子整体电中性，2个氧元素需共提供2个负价，即每个氧元素的化合价为-1。氢氧两种元素的质量比通过相对原子质量计算得出：1（氢）：16（氧）为2（氢）：32（氧）=1:16。\n（2）溶质与溶剂的质量比为1:3，表示溶质质量占总质量的1/4，即溶质的质量分数为1/(1+3)×100% = 25%。计算100克溶液中过氧化氢的质量：100克×25% = 25克；过氧化氢中氧元素的质量占比为32/34（因为H2O2的相对分子质量为2×1+2×16=34，其中氧元素的相对原子质量为16，氧的总质量为32）。再计算溶剂水中氧元素的质量：水的质量为100克-25克=75克，水中氧的质量占比为16/18（因为H2O的相对分子质量为2×1+16=18，其中氧元素的相对原子质量为16）。\n最后，将过氧化氢中的氧元素质量与水中的氧元素质量相加，即25克×(32/34) + 75克×(16/18) ≈ 84.4克。因此，100克溶液中氧元素的总质量约为84.4克。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学式的简单计算",
+     "溶质质量分数与溶液中各组分质量的相互求算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:24",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "世界卫生组织将铝列为食品中的一种污染物，建议成人每日摄入铝的量不超过0.004克。在我国许多城市，炸油条是常见的传统早餐食品，每300克油条中含有1克明矾(KAl(SO4)2·12H2O)。请计算并说明，如果每天摄入120克油条，是否会超出铝的安全摄入量。（请列出计算过程）",
+   "options": [],
+   "answer": {
+    "value": "超过安全摄入量",
+    "values": [
+     "超过安全摄入量"
+    ],
+    "expected": "超过安全摄入量",
+    "reference": "超过安全摄入量"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要判断每天摄入120克油条中的铝是否超出安全标准，需先计算120克油条中包含的明矾质量，再计算铝的质量。首先，120克油条中所含明矾的质量为：(1克 * 120克 / 300克)。明矾的化学式是KAl(SO4)2·12H2O，其中铝的原子量为27，整分子量为(39+27+[(32+16*4)*2]+12*(1*2+16))。根据质量比例：铝的质量 / 明矾的质量 = 27 / 整分子量。应用这个比例计算时可以得出120克油条中铝的质量为：1克 * (120克 / 300克) * (27 / 整分子量) * 100% = 0.024克。由于0.024克超过了0.004克的安全标准，因此每天摄入120克油条的铝摄入量超出了安全标准。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:31",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "学校化学兴趣小组使用6克铜锡合金粉末与120克稀硝酸进行充分反应，最终剩余物质的质量为125.92克。求：\n(1) 合金中铜的质量\n(2) 反应后溶液的质量分数。（保留两位小数）",
+   "options": [],
+   "answer": {
+    "value": "4.89g；4.21%",
+    "values": [
+     "4.89g",
+     "4.21%"
+    ],
+    "expected": "4.89g；4.21%",
+    "reference": "4.89g；4.21%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据质量守恒定律，铜锡合金与稀硝酸反应生成二氧化氮和硝酸锌，反应前后物质的总质量保持不变。\n(1) 反应前铜锡合金和稀硝酸的总质量为126g，反应后总质量为125.92g，减少的0.08g为生成的二氧化氮。根据化学方程式Zn + 2HNO3 = Zn(NO3)2 + H2，计算出消耗锌的质量为1.11g，因此合金中铜的质量为6g - 1.11g = 4.89g。\n(2) 硝酸锌的质量通过化学方程式计算得3.87g。反应后溶液总质量为125.92g，扣除铜的质量4.89g，则硝酸锌溶液的质量为121.03g。溶液中硝酸锌的质量分数为(3.87g / 121.03g) × 100 ≈ 4.21%。\n【点睛】通过比较反应前后物质的质量，同时利用化学方程式中的相对分子质量和生成气体的质量比，可以计算出参与反应的固体质量，进而确认合金中各成分的质量，以及溶液中硝酸锌的质量分数。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学式的简单计算",
+     "金属与酸反应原理",
+     "有关金属性质的计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:55",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "将一定量的氧化铁和氧化铜的混合物加入到100g 15%的稀盐酸中，完全反应后，混合物中氧元素的质量为__g；写出氧化铁与稀盐酸反应的化学方程式__。",
+   "options": [],
+   "answer": {
+    "value": "3.3；Fe2O3+6HCl=2FeCl3+3H2O",
+    "values": [
+     "3.3",
+     "Fe2O3+6HCl=2FeCl3+3H2O"
+    ],
+    "expected": "3.3；Fe2O3+6HCl=2FeCl3+3H2O",
+    "reference": "3.3；Fe2O3+6HCl=2FeCl3+3H2O"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，需要确定反应中生成的氧元素来自于生成的水分子。稀盐酸中的氯化氢与氧化物反应生成水，而水中的氧元素即为氧化物中的氧元素的质量。在100g的15%稀盐酸中，氯化氢的质量为15g。按照化学方程式可知，2摩尔的HCl生成1摩尔的H2O，反应关系式如下：\n2HCl（73g）→ H2O（18g）→ O（16g）\n通过比例计算得到氧元素的质量：\n73g氯化氢对应16g氧，那么15g氯化氢对应的氧元素质量x为：\n73g : 16g = 15g : x\nx = (16g × 15g) / 73g\nx = 3.3g\n所以，氧化铁与稀盐酸的反应化学方程式为Fe2O3+6HCl=2FeCl3+3H2O。这是一种典型的氧化还原反应，氧化铁被还原，氯化氢被氧化。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学式的简单计算",
+     "酸的通性"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:101",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "过多的二氧化碳排放是导致温室效应和全球变暖的主要因素之一。低碳生活方式可以减少能源的使用，从而降低二氧化碳的排放量。\n（1）下列哪种生活习惯不属于低碳生活？__（填选项对应的字母）。\nA. 减少使用私家车     B. 经常使用塑料袋      C. 使用高效节能灯\n（2）从燃煤电厂尾气中捕获的二氧化碳纯度较高，可用于制作固体食品保鲜剂，即固态二氧化碳，其俗称是__；此外，二氧化碳还能被储存在地下含盐水层中，最终转化为固态碳酸盐，相关的化学反应方程式为__。",
+   "options": [],
+   "answer": {
+    "value": "B；干冰；H2O + CO2 = H2CO3",
+    "values": [
+     "B",
+     "干冰",
+     "H2O + CO2 = H2CO3"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "考点解析：（1）使用高效节能灯和减少使用私家车都有助于减少能源消耗，从而降低二氧化碳排放量，这些都是低碳生活方式的一部分。相反，经常使用塑料袋不仅增加了制造过程中的碳排放，还难以降解，因此不属于低碳生活的范畴。正确答案是B经常使用塑料袋。（2）捕获的高纯度二氧化碳可以制成干冰，这是一种常用于食品保鲜的固态二氧化碳。干冰与水反应生成碳酸，反应方程式为H2O + CO2 = H2CO3。这说明二氧化碳可以通过化学反应被固定成碳酸盐形式，展示了二氧化碳的多种处理方式。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "二氧化碳与水的反应及相关实验",
+     "常见几种燃料使用对环境的影响"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:119",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "根据提示写出相应的化学反应方程式。\n（1）医疗领域使用含有氢氧化铝的药物来中和过多的胃酸__。\n（2）使用稀盐酸来清除铁锈__。\n（3）利用氢氧化钠溶液吸收二氧化碳__。\n（4）用稀盐酸清除附着在盛石灰水的实验瓶上的白色沉淀物__。",
+   "options": [],
+   "answer": {
+    "value": "Al（OH）3 + 3HCl = AlCl3 + 3H2O；Fe2O3 + 6HCl = 2FeCl3 + 3H2O；2NaOH + CO2 = Na2CO3 + H2O；CaCO3 + 2HCl = CaCl2 + H2O + CO2↑",
+    "values": [
+     "Al（OH）3 + 3HCl = AlCl3 + 3H2O",
+     "Fe2O3 + 6HCl = 2FeCl3 + 3H2O",
+     "2NaOH + CO2 = Na2CO3 + H2O",
+     "CaCO3 + 2HCl = CaCl2 + H2O + CO2↑"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解析如下：\\n（1）在医学上使用氢氧化铝来中和胃酸。胃酸的主要成分是盐酸（HCl），氢氧化铝（Al（OH）3）与盐酸反应生成氯化铝（AlCl3）和水（H2O）。相应的化学方程式是：Al（OH）3 + 3HCl = AlCl3 + 3H2O。\\n（2）铁锈的主要成分是氧化铁（Fe2O3），使用稀盐酸（HCl）除铁锈时，氧化铁与盐酸反应生成氯化铁（FeCl3）和水（H2O）。所以化学方程式是：Fe2O3 + 6HCl = 2FeCl3 + 3H2O。\\n（3）用氢氧化钠（NaOH）溶液吸收二氧化碳（CO2），生成碳酸钠（Na2CO3）和水（H2O）。因此化学反应方程式为：2NaOH + CO2 = Na2CO3 + H2O。\\n（4）附着在盛石灰水的试剂瓶上的白色物质是碳酸钙（CaCO3），它与稀盐酸（HCl）反应生成氯化钙（CaCl2）、水（H2O）和二氧化碳（CO2）。相应的化学方程式为：CaCO3 + 2HCl = CaCl2 + H2O + CO2↑。\\n【考点】考察学生根据反应原理书写化学方程式的能力。要求化学方程式符合事实、遵守质量守恒定律、正确写出反应条件，并标注相应的符号。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "二氧化碳与碱的反应及相关实验",
+     "酸的通性",
+     "中和反应的实际应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:33",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "能源、材料、健康与安全直接影响社会的进步与发展。请回答：\n(1)煤、石油、天然气是__能源(填“可再生”或“不可再生”)。煤作为重要的化石燃料之一，在燃烧时排放的__进入大气可以导致酸雨的形成。\n(2)缺乏__元素会导致儿童生长发育迟缓或佝偻病，老年人则可能引发骨质疏松。\n(3)华为推动了“中国芯”的诞生。“中国芯”主要是由高纯度单质硅制造的，工业上通过SiO2和碳单质在高温下反应来制得，这一过程中会生成一种可燃性气体。请写出反应的化学方程式__。\n(4)基本的营养素包括蛋白质、碳水化合物、__、维生素、无机盐以及水。小丽设计了一份中考期间的饮食计划：米饭、红烧肉、清蒸鱼、牛奶，你认为还需要添加的食物是__(填字母)。\nA 牛肉             B 蔬菜           C 鸡肉",
+   "options": [],
+   "answer": {
+    "value": "不可再生；二氧化硫(SO2)、二氧化氮(NO2)；钙；SiO2 + 2C 高温 → Si + 2CO↑；油脂；B",
+    "values": [
+     "不可再生",
+     "二氧化硫(SO2)、二氧化氮(NO2)",
+     "钙",
+     "SiO2 + 2C 高温 → Si + 2CO↑",
+     "油脂",
+     "B"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）煤、石油、天然气在自然界中形成需要很长的时间，一旦使用后无法再生，所以被归类为不可再生能源。在煤的燃烧过程中，会释放二氧化硫(SO2)和二氧化氮(NO2)等气体，这些气体在大气中与水分反应形成酸性物质从而导致酸雨，因此填写：不可再生；二氧化硫(SO2)、二氧化氮(NO2)。\n（2）钙是孩子成长和老人骨骼健康的必需元素。缺乏钙会导致儿童生长发育不良或佝偻病，而老年人则容易出现骨质疏松。因此该部分填写：钙。\n（3）工业上生产单质硅的原料是SiO2和碳单质，在高温条件下，这两者发生反应生成高纯度单质硅和一氧化碳气体。该反应的化学方程式为：SiO2 + 2C 高温 → Si + 2CO↑。\n（4）人体必须的营养素有蛋白质、碳水化合物、油脂、维生素、无机盐和水。在小丽设计的中考饮食计划中，已经包含了蛋白质、碳水化合物、无机盐等，但缺少含有丰富维生素的蔬菜。所以答案为B 蔬菜。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "维生素的来源",
+     "化石燃料的形成及现状",
+     "常见几种燃料使用对环境的影响"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:55",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "运用化学知识回答以下问题。\n(1)金刚石、石墨和富勒烯的物理性质差异明显，其中石墨具有__性，可以用来制作电极。\n(2)钢铁在日常生活中用途广泛，在潮湿的环境下铁制品容易生锈（主要成分是Fe2O3），请写出使用稀硫酸清除铁锈的化学反应方程式：__。",
+   "options": [],
+   "answer": {
+    "value": "导电；Fe2O3 + 3H2SO4 = Fe2(SO4)3 + 3H2O",
+    "values": [
+     "导电",
+     "Fe2O3 + 3H2SO4 = Fe2(SO4)3 + 3H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由于金刚石、石墨和富勒烯（C60）是同素异形体，其内部碳原子的结构和排列方式不同，因此它们的物理性质各异。金刚石的硬度高，因为每个碳原子都与其他四个碳原子形成四面体结构。而石墨由层状结构组成，每层碳原子之间形成共价键，层间由弱的范德华力相连，这使得石墨容易分层，且层内自由电子可以流动，使石墨成为优良的导电材料，因此可以用来做电极。\n（2）铁锈的主要成分是氧化铁（Fe2O3），与稀硫酸反应时会生成硫酸铁（Fe2(SO4)3）和水。这一反应的化学方程式为：Fe2O3 + 3H2SO4 = Fe2(SO4)3 + 3H2O。该反应用于清除铁制品表面的铁锈。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "石墨的相关知识",
+     "酸的通性"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:70",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下化学方程式正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\text{Mg+}{{\\text{H}}_{\\text{2}}}\\text{S}{{\\text{O}}_{\\text{4}}}\\text{=MgS}{{\\text{O}}_{\\text{4}}}\\text{+}{{\\text{H}}_{\\text{2}}}\\text{O}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\text{4Fe+3O}_{\\text{2}}\\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\\\\\end{array}\\text{2Fe}_{\\text{2}}\\text{O}_{\\text{3}}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\text{3CO+Fe}_{\\text{2}}\\text{O}_{\\text{3}}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array}\\text{2Fe+3CO}_{\\text{2}}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\text{C+C}{{\\text{O}}_{\\text{2}}}\\text{= 2CO}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题目考察的是识别正确的化学方程式。A选项描述的是镁和稀硫酸反应生成硫酸镁和水，然而方程式中应该生成氢气(H2)，正确的化学方程式应该是 $\\text{Mg+}{{\\text{H}}_{\\text{2}}}\\text{S}{{\\text{O}}_{\\text{4}}}\\text{=MgS}{{\\text{O}}_{\\text{4}}}\\text{+}{{\\text{H}}_{\\text{2}}}\\uparrow$；所以A选项不正确。B选项描述铁和氧气反应生成氧化铁(III)，正确的产物是四氧化三铁，而且方程式也应该为 $\\text{3Fe+2O}_{\\text{2}}\\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\\\\\end{array}\\text{Fe}_{\\text{3}}\\text{O}_{\\text{4}}$，因此B项错误。D选项表示的是碳和二氧化碳反应生成一氧化碳，但正确的反应方程式应为 $\\text{C+CO}_{\\text{2}}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array}\\text{2CO}$；因此D选项也是错误的。C选项是正确的，一氧化碳和三氧化二铁在高温下反应生成铁和二氧化碳。综上所述，正确答案是C。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "各类物质间反应的总结"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:138",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "燃烧与人类生产、生活息息相关。\n(1)下列成语中哪个与燃烧无关？请填写相应的字母编号。\nA 火上浇油         B 煽风点火         C 卧薪尝胆         D 釜底抽薪\n(2)古籍《天工开物》中记载了“煤饼烧石成灰”。“烧石成灰”是指在高温条件下，碳酸钙转化为生石灰。\n①此反应属于哪种基本化学反应类型？请填写答案。\n②生石灰遇水生成浆的化学方程式是？\n(3)室内着火时，如果急忙打开门窗，火势会更猛。原因是？",
+   "options": [],
+   "answer": {
+    "value": "C；分解反应；CaO+H2O=Ca(OH)2；打开门窗会增加氧气供应，助长火势蔓延",
+    "values": [
+     "C",
+     "分解反应",
+     "CaO+H2O=Ca(OH)2",
+     "打开门窗会增加氧气供应，助长火势蔓延"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）C项'卧薪尝胆'原意是讲述勾践为了复国而忍辱负重，这与火没有直接关系，故答案为C。A'火上浇油'比喻使情况更恶劣，B'煽风点火'比喻挑拨、刺激，D'釜底抽薪'意为从根本上解决问题，这三项都与火和燃烧有关，所以选C。\n（2）①在《天工开物》的记载中，“烧石成灰”指的是碳酸钙在高温下分解成氧化钙和二氧化碳。此反应为分解反应，因为它由一个反应物生成了多个产物。②氧化钙遇水变成氢氧化钙，化学方程式为CaO+H2O=Ca(OH)2。\n（3）当室内发生火灾时，急于打开门窗会导致空气流通增加，进而提供更多的氧气，使得燃烧更加剧烈。所以在火灾现场应避免急于打开门窗，以减缓火势蔓延。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "分解反应",
+     "化学方程式的书写",
+     "生石灰的性质及用途",
+     "燃烧的定义及条件"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:167",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "请从Fe、KMnO4、O2、H2、P中选择合适的物质，按要求写出化学方程式。\n(1)化合反应（产物在常温下为液体）__；\n(2)分解反应（产生三种产物）__；\n(3)会产生大量白烟的反应__；\n(4)伴随火星四溅的反应__。\n(请配平以下化学方程式)\n(5)__CH4+__O2$\\begin{matrix}\n   \\underline{\\underline{点燃}}  \\\\\n   {}  \\\\\n\\end{matrix}$__CO2+__H2O\n(6)__C2H5OH+__O2$\\begin{matrix}\n   \\underline{\\underline{点燃}}  \\\\\n   {}  \\\\\n\\end{matrix}$__CO2+__H2O\n(7)__CO+__Fe2O3$\\begin{matrix}\n   \\underline{\\underline{高温}}  \\\\\n   {}  \\\\\n\\end{matrix}$__Fe+__CO2\n(8)__NaOH+__CO2=__Na2CO3+__H2O",
+   "options": [],
+   "answer": {
+    "value": "2H2+O2点燃2H2O；2KMnO4热分解K2MnO4+MnO2+O2↑；4P+5O2点燃2P2O5；3Fe+2O2点燃Fe3O4；1CH4+2O2点燃1CO2+2H2O；1C2H5OH+3O2点燃2CO2+3H2O；3CO+1Fe2O3高温2Fe+3CO2；2NaOH+1CO2=1Na2CO3+1H2O",
+    "values": [
+     "2H2+O2点燃2H2O",
+     "2KMnO4热分解K2MnO4+MnO2+O2↑",
+     "4P+5O2点燃2P2O5",
+     "3Fe+2O2点燃Fe3O4",
+     "1CH4+2O2点燃1CO2+2H2O",
+     "1C2H5OH+3O2点燃2CO2+3H2O",
+     "3CO+1Fe2O3高温2Fe+3CO2",
+     "2NaOH+1CO2=1Na2CO3+1H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）要求产物在常温下为液体，唯一符合条件的是水，因此是氢气燃烧的化学方程式：2H2+O2点燃2H2O；\n（2）产生三种产物的分解反应指的是KMnO4的热分解反应：2KMnO4热分解K2MnO4+MnO2+O2↑；\n（3）产生大量白烟通常是指磷燃烧生成五氧化二磷（P2O5），这里的反应物为红磷，因此是红磷燃烧反应：4P+5O2点燃2P2O5；\n（4）火星四溅是指铁的燃烧反应，具体为铁丝在氧气中燃烧，生成四氧化三铁：3Fe+2O2点燃Fe3O4；\n（5）使用“定一法”配平：首先将CH4的系数定为1，由此确定C的系数也为1，H为4。因此，得出CO2的系数为1，H2O的系数为2。然后根据O2的原子数进行配平，最终得出O2的系数为2，化学方程式为CH4+2O2点燃CO2+2H2O；\n（6）使用“定一法”配平：首先将C2H5OH的系数定为1，由此确定C的系数为2，H为6，O为1。因此，得出CO2的系数为2，H2O的系数为3。同样，根据O2的原子数进行配平，最终得出O2的系数为3，化学方程式为C2H5OH+3O2点燃2CO2+3H2O；\n（7）从得失氧的角度进行配平：CO获得一个氧变为CO2，由于Fe2O3中O的数目为3个，因此CO和CO2前面的系数均为3，配平铁Fe后，得出Fe的系数为2，化学方程式为3CO+Fe2O3高温2Fe+3CO2；\n（8）使用“定一法”配平：将Na2CO3的系数定为1，则CO2的系数为1，NaOH的系数为2，H2O的系数为1，化学方程式为2NaOH+CO2=Na2CO3+H2O。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学反应现象和结论具体含义和区别",
+     "化学方程式的书写",
+     "化学方程式配平"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:286",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "高铁已经成为中国的一张重要名片。\n(1)地铁列车的钢轨材料为锰钢，它属于__(选填“合成材料”、“复合材料”、“金属材料”)，相比于纯铁，它的熔点__(填“高”或“低”)。\n(2)地铁系统中的某些零部件由金属钛(Ti)制成，此金属是通过利用二氧化钛和铝在高温下进行置换反应提取的，该反应的化学方程式为__。\n(3)将一定量的铁粉加入Cu(NO3)2、Al(NO3)3和AgNO3的混合溶液中，反应后过滤，并在滤出的固体上滴加稀硫酸产生气泡，此时反应后所得溶液中存在的金属离子为__，过滤后的固体成分是__(填化学符号)",
+   "options": [],
+   "answer": {
+    "value": "金属材料；低；4Al+3TiO2 高温 2Al2O3+3Ti；Al3+和Fe2+；Cu、Ag、Fe",
+    "values": [
+     "金属材料",
+     "低",
+     "4Al+3TiO2 高温 2Al2O3+3Ti",
+     "Al3+和Fe2+",
+     "Cu、Ag、Fe"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)首先确认锰钢是一种合金，属于金属材料，而不是合成材料或复合材料。一般来说，合金的熔点低于其主要成分的熔点，因此锰钢较纯铁的熔点低。\\n(2)此处需要书写置换反应的化学方程式，高温条件下，金属铝Al与二氧化钛TiO2反应生成氧化铝Al2O3和金属钛Ti，化学方程式为：4Al+3TiO2 高温 2Al2O3+3Ti。\\n(3)在混合溶液中，Cu(NO3)2和AgNO3会被铁粉还原成金属铜Cu和金属银Ag，铁粉被氧化为Fe2+，同时溶液中存在的金属离子包括Al3+（由Al(NO3)3提供）和Fe2+。滤渣中有生成的Cu、Ag和未反应的铁Fe。\\n点评：此题考查合金的识别、化学反应方程式的书写和化学反应理论。透彻了解合金特性、正确书写化学反应方程式和掌握金属活动性顺序是解答此题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "几种重要的金属",
+     "金属材料选择依据",
+     "合金",
+     "合金概念、组成、性质与用途的关系",
+     "应用金属活动性解释相关现象"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:382",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "钛被誉为21世纪的重要金属。使用钛白粉（TiO2）制造海绵钛（Ti）的第一步反应方程式如下：$\\mathrm{TiO}_{2}+2\\mathrm{Cl}_{2}+2\\mathrm{C}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array}\\mathrm{TiCl}_{4}+2\\mathrm{CO}$。\n(1)该反应中涉及的元素种类共有__种。\n(2)在高温条件下，用镁还原TiCl4可以准备得海绵钛，并生成另一产物，该产物是一种盐，请写出该反应的化学方程式_。",
+   "options": [],
+   "answer": {
+    "value": "4；$\\mathrm{TiCl}_{4}+2\\mathrm{Mg}\\xrightarrow{高温}\\mathrm{Ti}+2\\mathrm{MgCl}_{2}$",
+    "values": [
+     "4",
+     "$\\mathrm{TiCl}_{4}+2\\mathrm{Mg}\\xrightarrow{高温}\\mathrm{Ti}+2\\mathrm{MgCl}_{2}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）依据题干中提供的化学反应方程式，反应物包括TiO2、Cl2和C，通过对它们化学式的分析可以确定元素的种类：TiO2中含有Ti（钛）和O（氧），Cl2中有Cl（氯），而C是碳。所以，总共有4种独立的元素。\\n（2）已知高温条件下TiCl4与镁反应生成海绵钛，根据化学反应规律，该反应的产物是Ti和MgCl2。因此，依据题目提示信息和化学反应规律可以写出以下化学方程式：\\n$\\mathrm{TiCl}_{4}+2\\mathrm{Mg}\\xrightarrow{高温}\\mathrm{Ti}+2\\mathrm{MgCl}_{2}$。\\n综上所述，这是一道典型的化学反应类型判断题和化学方程式书写题目，考核的主要是学生对化学反应原理的理解及其实际应用能力。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式含义",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:409",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列化学方程式中正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲烷燃烧时CH4+2O2=CO2+2H2O"
+    },
+    {
+     "key": "B",
+     "text": "二氧化碳溶于石灰水CO2+Ca(OH)2=CaCO3↓+H2O"
+    },
+    {
+     "key": "C",
+     "text": "用赤铁矿炼铁时CO+Fe2O3$\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array}$2Fe+CO2"
+    },
+    {
+     "key": "D",
+     "text": "实验室用过氧化氢制取氧气2H2O2$\\begin{matrix} \\underline{\\underline{\\text{Mn}{{\\text{O}}_{\\text{2}}}}} \\\\ {} \\\\\\end{matrix}$2H2+2O2↑"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查的是学生对化学反应方程式书写的准确性。A选项有误，因为甲烷燃烧需要点燃条件，正确的化学方程式应为CH4+2O2$\\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\\\\\end{array}$CO2+2H2O。B选项正确，二氧化碳与石灰水反应生成碳酸钙沉淀，符合实际的化学反应过程。C选项的化学方程式未配平，正确的方程式应为3CO+Fe2O3$\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array}$2Fe+3CO2。D选项中反应产物错误，过氧化氢分解生成水和氧气，正确的化学方程式应为2H2O2$\\begin{matrix} \\underline{\\underline{\\text{MnO2}}} \\\\ {} \\\\\\end{matrix}$2H2O+O2↑。因此，正确答案是B。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化学方程式配平",
+     "过氧化氢制取氧气实验",
+     "甲烷的燃烧"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:523",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "1918年，弗里茨·哈伯因发明了工业合成氨的技术而获得诺贝尔化学奖。\n（1）氮气和氢气在高温、高压以及催化剂的条件下反应生成氨气（NH3），请写出该反应的化学方程式__。\n（2）合成氨的工业生产提供的氮肥促进了全球农业的发展。以下哪种物质属于氮肥？（填字母）\nA. 尿素 CO(NH2)2\nB. 氯化铵 NH4Cl\nC. 硫酸钾 K2SO4\n（3）液氨气化吸热，可以用作制冷剂，这个过程是__（填“物理”或“化学”）变化。",
+   "options": [],
+   "answer": {
+    "value": "\\text{N}_{\\text{2}}\\text{+3H}_{\\text{2}}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}、\\mathrm{高压}}}\\\\\\mathrm{催化剂}\\end{array}\\text{2NH}_{\\text{3}}；AB；物理",
+    "values": [
+     "\\text{N}_{\\text{2}}\\text{+3H}_{\\text{2}}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}、\\mathrm{高压}}}\\\\\\mathrm{催化剂}\\end{array}\\text{2NH}_{\\text{3}}",
+     "AB",
+     "物理"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 根据题意，合成氨的反应条件是高温、高压和催化剂，反应物是氮气（N2）和氢气（H2），生成物是氨气（NH3）。所以，化学方程式为：$\\text{N}_{\\text{2}}\\text{+3H}_{\\text{2}}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}、\\mathrm{高压}}}\\\\\\mathrm{催化剂}\\end{array}\\text{2NH}_{\\text{3}}$。\n(2) 对于识别氮肥，尿素 CO(NH2)2 只含氮元素，是氮肥；氯化铵 NH4Cl 也只含氮元素，是氮肥；硫酸钾 K2SO4 只含钾元素，是钾肥。所以氮肥是尿素和氯化铵，即选项 A 和 B。\n(3) 液氨气化吸热过程中没有新物质生成，仅是物态变化，因此这是物理变化。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学方程式的书写",
+     "常见化肥的种类及性质"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:554",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "请阅读以下科普短文，并完成相关问题。\n①紫菜泡不烂？难道是用废旧塑料袋制成的吗？曾经，一段关于“废旧塑料袋做成紫菜”的视频在网络上迅速传播。紫菜到底有没有被造假呢？\n②紫菜生长在海洋中，吸收海水中的氮、磷、二氧化碳等多种营养物质，通过光合作用生长，是一种富含高蛋白、低脂肪的优质大型红藻类海洋食品。\n③紫菜营养丰富，富含大量人体必需的氨基酸、矿物质和维生素。紫菜的蛋白质含量约为30%，优质紫菜的蛋白质含量甚至超过50%，是牛肉的2.5倍、猪肉的3.8倍。此外，紫菜的脂肪含量较低，且富含EPA（二十碳五烯酸）和DHA（二十二碳六烯酸），有助于儿童神经系统发育，预防衰老。\n④许多业内专家也指出，用塑料薄膜制作紫菜不切实际，而且紫菜成本低廉，根本没有造假的必要，大家无需担心紫菜的问题！\n（1）紫菜富含EPA（二十碳五烯酸），其化学式为C20H30O2，属于__物（填“有机”或“无机”）。\n（2）塑料的主要成分通常是聚乙烯、聚氯乙烯等。聚乙烯是乙烯（C2H4）的聚合物，请写出乙烯完全燃烧的化学方程式__。\n（3）紫菜、海带等海产品富含__元素，可以预防因缺乏该元素引起的“甲状腺肿大”。\n（4）以下关于紫菜的说法正确的是__\nA可以用燃烧法辨别紫菜和塑料\nB紫菜能够提供丰富的营养物质\nC紫菜呈紫色，不含叶绿素，不进行光合作用",
+   "options": [],
+   "answer": {
+    "value": "有机物；C2H4 + 3O2 → 2CO2 + 2H2O；碘/I；AB",
+    "values": [
+     "有机物",
+     "C2H4 + 3O2 → 2CO2 + 2H2O",
+     "碘/I",
+     "AB"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）分析：化学式C20H30O2是由碳、氢和氧元素组成，根据有机物的定义，凡是含碳的化合物（除了一些简单的碳化合物如CO、CO2、H2CO3等）通常都属于有机物。\\\\n结论：C20H30O2属于有机物。\\\\n（2）分析：乙烯（C2H4）是一种烯烃，在完全燃烧时，乙烯与氧气反应生成二氧化碳和水。根据化学反应的定量关系书写反应方程式。\\\\n结论：乙烯完全燃烧的化学方程式为C2H4 + 3O2 → 2CO2 + 2H2O。\\\\n（3）分析：紫菜和海带等海产品因富含碘元素，可以补充人体对碘的需求，预防因缺碘引起的甲状腺肿大。\\\\n结论：填写“碘”或其化学符号“I”。\\\\n（4）分析：A选项通过燃烧过程可以区分紫菜和塑料，因为它们的燃烧特征不同；B选项准确描述了紫菜的营养价值；C选项错误，因为紫菜通过光合作用生长，含有叶绿素。\\\\n结论：正确的答案是AB。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "有机物定义和常见的有机物",
+     "人体内的微量元素——碘、铁元素"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:622",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列化学方程式书写和对反应类型的判断，都正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "3Fe + 2O2$\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\\\ \\end{matrix}$ Fe3O4 合成反应"
+    },
+    {
+     "key": "B",
+     "text": "Cu + 2AgCl$\\rightarrow$ 2Ag + CuCl2 置换反应"
+    },
+    {
+     "key": "C",
+     "text": "SiO2 + C$\\begin{matrix} \\underline{\\underline{高温}} \\\\ {} \\\\ \\end{matrix}$ Si + CO↑ 分解反应"
+    },
+    {
+     "key": "D",
+     "text": "BaCO3 + 2HCl$\\rightarrow$ BaCl2 + CO2↑ + H2O 复分解反应"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查化学方程式的书写及反应类型的判断。\nA项中，正确的化学方程式应为3Fe + 2O2$\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\\\ \\end{matrix}$ Fe3O4，但不属于合成反应，而是氧化还原反应，故A选项错误。\nB项中，氯化银是难溶物，铜不能将银置换出来，故B选项错误。\nC项表达的反应实际上是二氧化硅与碳高温反应生成硅和一氧化碳，这是一种还原反应，不是分解反应，故C错误。\nD项表示的是碳酸钡与盐酸发生复分解反应，产生氯化钡、水和二氧化碳气体，D项的化学方程式书写和反应类型判断都正确，故D正确。最终答案选D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "复分解反应的定义",
+     "置换反应",
+     "化学方程式的书写",
+     "金属与盐溶液反应"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:662",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "化学在日常生活中无处不在，它能够提升我们的生活质量。运用所学知识回答以下问题：\n(1)如果被蚊虫叮咬(蚊虫会分泌蚁酸)，以下哪种物质可以用于涂抹以减轻疼痛？__（填字母）\nA 食盐水  B 氢氧化钠溶液  C 肥皂水  D 食醋\n(2)为了节约资源和减少空气污染，应使常用燃料完全燃烧。增加燃料与空气的接触面积并提供充足的__都有助于燃料的完全燃烧。\n(3)在公共场所常使用“84消毒液”（NaClO溶液）进行消毒。NaClO中氯元素的化合价为__。\n(4)吸烟有害健康。在公共场所，非吸烟者会因少数吸烟者吸烟而被动吸烟，这是因为__。\n(5)漂白粉可用于自来水的杀菌消毒，其有效成分是次氯酸钙[化学式为Ca(ClO)2]。次氯酸钙可发生如下反应：Ca(ClO)2 + X + H2O = CaCO3↓ + 2HClO，则X的化学式为__。\n(6)水溶液在生产和生活中广泛应用。冬天在汽车水箱中加入少量乙二醇，可以使水溶液的凝固点__，防止水结冰。\n(7)人类通过化学反应获得的能量，大多来自于化石燃料。石油是一种化石燃料，它属于__(填“纯净物”或“混合物”)\n(8)在调馅时使用铁强化酱油，酱油中添加铁是为了预防__。",
+   "options": [],
+   "answer": {
+    "value": "C；氧气；+1；微观粒子是不断地运动的；CO2；降低；混合物；缺铁性贫血",
+    "values": [
+     "C",
+     "氧气",
+     "+1",
+     "微观粒子是不断地运动的",
+     "CO2",
+     "降低",
+     "混合物",
+     "缺铁性贫血"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)蚂蚁分泌蚁酸，具有酸性特性，通过涂抹显碱性物质可以中和蚁酸，缓解疼痛；A项食盐水是中性物质；B项氢氧化钠溶液虽显碱性，但太过腐蚀性，不适合皮肤涂抹；C项肥皂水是显碱性物质，可以涂抹；D项食醋是酸性物质。故答案选C。\n(2)燃料彻底燃烧需要充足的氧气供给，才能形成燃烧所需组分。故填：氧气。\n(3)在NaClO中，钠的化合价为+1，氧的化合价为-2，根据电荷守恒，氯的化合价为+1。故填：+1。\n(4)吸烟者吸入的烟雾中含有大量微观粒子，这些粒子散布在空气中，非吸烟者因此被迫吸入这些微观粒子。故填：微观粒子是不断运动的。\n(5)根据反应物和生成物的组成，可以推断出X的化学式为CO2。因为反应物中需要含有1个碳原子和2个氧原子，且质量守恒。故填：CO2。\n(6)乙二醇作为防冻剂，能够降低水溶液的凝固点，从而防止水箱中的水结冰。故填：降低。\n(7)石油包含多种化合物，属于典型的混合物。故填：混合物。\n(8)铁是人体生成血红蛋白的重要元素，缺铁性贫血可以通过食用铁强化食品来预防。故填：缺铁性贫血。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "中和反应的实际应用",
+     "人体内的微量元素——碘、铁元素",
+     "燃料充分燃烧的方法及其重要性"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:676",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "对抗“新冠肺炎”疫情是一项长期的任务，我们需要采取有效的防控措施来防止病毒入侵。\n（1）为了增强免疫力，我们每天需补充足够的蛋白质。下列哪种食物富含蛋白质？__（填写字母序号）。\na．米饭       b．南瓜       c．菠菜       d．牛奶\n（2）使用医用酒精对室内进行消毒时，若不慎引起小面积失火，可以用湿布扑灭。该灭火的主要原理是__。\n（3）医用口罩的中间层是起到过滤病毒作用的聚丙烯熔喷布。聚丙烯属于__（填写“有机合成”或“复合”）材料。生产外科医用口罩需要用环氧乙烷进行灭菌，环氧乙烷的化学式为C2H4O。环氧乙烷属于__（填写“有机”或“无机”）化合物，其组成元素的质量比为__。\n（4）氯气（Cl2）溶于水后生成的次氯酸（HClO）也是一种有效的消毒剂，能够有效杀灭病毒。氯气溶于水生成次氯酸和另一种常见的酸，反应的化学方程式为__。",
+   "options": [],
+   "answer": {
+    "value": "d；隔绝空气（或氧气）；有机合成；有机；6：1：4；Cl2+H2O=HClO+HCl",
+    "values": [
+     "d",
+     "隔绝空气（或氧气）",
+     "有机合成",
+     "有机",
+     "6：1：4",
+     "Cl2+H2O=HClO+HCl"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）对比不同食物中主要的营养成分：a.米饭-主要含糖类；b.南瓜和c.菠菜-主要含维生素；d.牛奶-主要含蛋白质。因此，选择项d.牛奶为富含蛋白质的食物。\n（2）湿布扑灭火源的原理是通过隔绝空气中的氧气，使得火焰无法继续燃烧，达到灭火效果。\n（3）聚丙烯是由丙烯聚合形成的，属于有机合成材料。环氧乙烷是有机物，因为它是含碳的化合物。根据C2H4O的化学式计算组成元素的质量比为：碳、氢、氧的相对原子质量分别为12、1、16，质量比为(12*2):(1*4):16，即6：1：4。\n（4）氯气溶于水生成次氯酸（HClO）和盐酸（HCl），反应的化学方程式为Cl2+H2O=HClO+HCl。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "某些元素的食物来源",
+     "塑料、合成橡胶、合成纤维",
+     "灭火原理与方法"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:678",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "醉酒驾驶是一种危险驾驶行为，通常使用重铬酸钾 (K2Cr2O7) 在酸性条件下与乙醇反应来检测司机是否过量饮酒，化学反应方程式为 $\\text{2}{{\\text{K}}_{\\text{2}}}\\text{C}{{\\text{r}}_{\\text{2}}}{{\\text{O}}_{\\text{7}}}\\text{+3}{{\\text{C}}_{\\text{2}}}{{\\text{H}}_{\\text{5}}}\\text{OH+8}{{\\text{H}}_{\\text{2}}}\\text{S}{{\\text{O}}_{\\text{4}}}\\text{=3C}{{\\text{H}}_{\\text{3}}}\\text{COOH+2}{{\\text{K}}_{\\text{2}}}\\text{S}{{\\text{O}}_{\\text{4}}}\\text{+ 2C}{{\\text{r}}_{\\text{2}}}{{\\left( \\text{S}{{\\text{O}}_{\\text{4}}} \\right)}_{\\text{3}}}\\text{+11}{{\\text{H}}_{\\text{2}}}\\text{O}$。已知：\\nCH3COOH\\nCr(OH)3\\nK2CrO4\\nCr2(SO4)3\\nKCr(OH)4\\nK2Cr2O7\\n无色\\n灰蓝色\\n黄色\\n蓝紫色\\n绿色\\n橙红色\\n易溶于水\\n难溶于水\\n易溶于水\\n易溶于水\\n易溶于水\\n易溶于水。\\n（1）用重铬酸钾酸性溶液检测司机是否大量饮酒时，溶液的变化现象是__________。\\n（2）硫酸铬 (Cr2(SO4)3) 溶液与氢氧化钡 (Ba(OH)2) 溶液反应时，实验现象为__________，反应的化学方程式是__________。反应过程中溶液中减少的离子是__________（填写离子符号）。",
+   "options": [],
+   "answer": {
+    "value": "溶液由橙红色变为蓝紫色；生成白色和灰蓝色沉淀；${Cr}_2{( {SO}_4 )}_3 + 3Ba {(OH)}_2 = 2Cr {(OH)}_3 \\\\downarrow {+ 3BaSO}_4 \\\\downarrow；Ba2+、SO42-、Cr3+、OH-",
+    "values": [
+     "溶液由橙红色变为蓝紫色",
+     "生成白色和灰蓝色沉淀",
+     "${Cr}_2{( {SO}_4 )}_3 + 3Ba {(OH)}_2 = 2Cr {(OH)}_3 \\\\downarrow {+ 3BaSO}_4 \\\\downarrow",
+     "Ba2+、SO42-、Cr3+、OH-"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 重铬酸钾溶液在酸性条件下为橙红色，与乙醇反应后生成硫酸铬，溶液颜色变为蓝紫色。因此，当溶液颜色从橙红色变为蓝紫色时，表示司机可能大量饮酒。\\n(2) 硫酸铬 (Cr2(SO4)3) 溶液与氢氧化钡 (Ba(OH)2) 反应生成硫酸钡 (BaSO4) 和氢氧化铬 (Cr(OH)3) 两种沉淀，前者为白色沉淀，后者为灰蓝色沉淀。因此，实验现象是生成白色和灰蓝色沉淀。反应的化学方程式为 ${Cr}_2{( {SO}_4 )}_3 + 3Ba {(OH)}_2 = 2Cr {(OH)}_3 \\\\downarrow {+ 3BaSO}_4 \\\\downarrow ，反应中减少的离子包括 Ba2+、SO42-、Cr3+ 和 OH-，因为它们形成了沉淀，不再作为自由离子存在于溶液中。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学反应现象和结论具体含义和区别",
+     "化学方程式的书写",
+     "盐类参与的反应",
+     "物质的推断"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:711",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "已知：①Na2SO4溶液的pH值为7；②亚硫酸钠溶液具有与碳酸钠溶液相似的化学特性。亚硫酸钠（Na2SO3）是一种重要的化工原料，某实验小组对其性质进行了如下探究：\n（1）取1.0克亚硫酸钠固体于试管中，加入10毫升滴有酚酞的蒸馏水，振荡后观察到固体逐渐溶解，溶液变红。据此现象，你能推断出亚硫酸钠的化学性质：__。将溶液分成两份。\n（2）①取其中一份溶液，滴加BaCl2溶液，观察到白色沉淀生成，写出生成白色沉淀的化学方程式__，接着滴加盐酸，沉淀溶解并产生刺激性气味的SO2，写出沉淀溶解的化学方程式__。\n②取另一份溶液，通入足量空气，观察到红色逐渐消失。实验小组猜测红色消失的原因可能是Na2SO3与O2发生了化合反应，该反应的化学方程式是__。请设计实验证明：向褪色后的溶液中滴加__，观察到__，则猜测合理。",
+   "options": [],
+   "answer": {
+    "value": "易溶于水、水溶液呈碱性；Na2SO3+BaCl2=BaSO3↓+2NaCl；BaSO3+2HCl=BaCl2+H2O+SO2↑；2Na2SO3+O2=2Na2SO4；稀盐酸；无气泡产生",
+    "values": [
+     "易溶于水、水溶液呈碱性",
+     "Na2SO3+BaCl2=BaSO3↓+2NaCl",
+     "BaSO3+2HCl=BaCl2+H2O+SO2↑",
+     "2Na2SO3+O2=2Na2SO4",
+     "稀盐酸",
+     "无气泡产生"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）观察到亚硫酸钠固体在水中逐渐溶解且溶液变红，可以判断亚硫酸钠是易溶于水的物质，并且其水溶液显碱性，因为酚酞在碱性条件下会变红。\n（2）①亚硫酸钠与氯化钡反应生成白色沉淀亚硫酸钡和氯化钠，化学方程式：Na2SO3+BaCl2=BaSO3↓+2NaCl；继续向其中滴加盐酸，白色沉淀溶解，且产生有刺激味的二氧化硫，化学方程式：BaSO3+2HCl=BaCl2+H2O+SO2↑。\n②亚硫酸钠与氧气反应可能导致溶液褪色，推测反应生成硫酸钠，化学方程式：2Na2SO3+O2=2Na2SO4。为了验证，可以向褪色后溶液滴加稀盐酸，若观察到无气泡产生，说明溶液中不存在亚硫酸钠，由此验证Na2SO3已转化为Na2SO4，实验猜想是合理的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "无明显现象的中和反应的判断",
+     "盐类参与的反应"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:740",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "2019年12月27日，长征五号系列运载火箭（以下简称“胖五”）成功发射。请回答下列问题。 “胖五”使用的两种发动机分别以液氢、液氧和煤油、液氧为推进剂。而之前的长征火箭使用的推进剂是有毒的偏二甲肼（N2H4）和液态四氧化二氮（N2O4）。这些推进剂在燃烧时会因泄漏和不完全燃烧产生大量的氮氧化物。\n（1）在“胖五”使用的两种推进剂中，哪些属于可燃物？__。\n（2）科学家发现，煤在特定条件下加氢可制成煤油，这个过程被称为煤的液化，它属于什么类型的变化？__。\n（3）写出煤油（以C12H16为例）完全燃烧的化学方程式。__。\n（4）从环保角度分析，“胖五”使用的两种发动机的推进剂有什么优点？__。",
+   "options": [],
+   "answer": {
+    "value": "液氢、煤油；化学变化；C12H16 + 16O2 \\xrightarrow{点燃} 12CO2 + 8H2O；无毒原料，产物无污染",
+    "values": [
+     "液氢、煤油",
+     "化学变化",
+     "C12H16 + 16O2 \\xrightarrow{点燃} 12CO2 + 8H2O",
+     "无毒原料，产物无污染"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）液氢和煤油都是作为发动机推进剂的可燃物，因此它们属于可燃物。\n（2）煤的液化过程是通过加氢反应将煤转化为煤油，这个过程属于化学变化，因为它生成了新的物质。\n（3）作为烃类，煤油在充足氧气下完全燃烧会生成二氧化碳和水。化学方程式为C12H16 + 16O2 \\xrightarrow{点燃} 12CO2 + 8H2O。\n（4）从环保角度看，“胖五”使用的液氢和煤油作为推进剂的优点在于，这些原料无毒，燃烧后的产物（如水和二氧化碳）对环境污染较小，具有环保优势。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:773",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "人类的生活离不开化学的帮助。\n(1)①制作服装的材料包括：a 蚕丝  b 棉线  c 涤纶  d 羊毛  e 羽绒，其中属于有机合成材料的是__(填写字母)。\n②医用口罩的中间层使用熔喷布来阻挡病毒。口罩的作用类似于化学实验中的__(填写实验操作名称)。\n(2)均衡饮食对健康至关重要。\n①小明的妈妈为即将中考的小明准备了午餐：米饭、清炖羊肉、红烧鱼块、青菜和牛奶，其中富含维生素的食物是__。\n②樱桃是人们喜爱的水果，富含矿物质如钙、铁、磷，樱桃中的钙、铁、磷是指__(填写“分子”“原子”或“元素”)。\n(3)良好的家居环境提升生活品质。\n①装修房屋时应使用环保材料，装修后要保持长时间通风，使甲醛和含铅物质挥发。铅的元素符号是__。\n②家庭常用的水基灭火器通过泡沫喷射在可燃物上形成水膜，以达到灭火目的。其灭火原理是__。\n(4)汽车是现代生活中常见的交通工具。\n①汽车外壳的材料是钢铁，钢铁属于__(填写“纯净物”或“混合物”)。\n②汽车尾气的排气管装有催化转换器，可以将NO与CO转化为无毒的CO2和N2，该反应的化学方程式为__。",
+   "options": [],
+   "answer": {
+    "value": "c；过滤；青菜；元素；Pb；隔绝空气中氧气；混合物；$\\text{2NO+2CO}\\begin{array}{c}\\underline{\\underline{\\mathrm{催化剂}}}\\\\\\end{array}\\text{N}_{2}\\text{+2CO}_{2}$",
+    "values": [
+     "c",
+     "过滤",
+     "青菜",
+     "元素",
+     "Pb",
+     "隔绝空气中氧气",
+     "混合物",
+     "$\\text{2NO+2CO}\\begin{array}{c}\\underline{\\underline{\\mathrm{催化剂}}}\\\\\\end{array}\\text{N}_{2}\\text{+2CO}_{2}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)①有机合成材料包括合成纤维、塑料和合成橡胶。涤纶是合成纤维，属于有机合成材料，其他如羽绒、蚕丝、棉线、羊毛都是天然材料。②口罩隔离病毒的原理类似于过滤，通过物理方法将物质分离。\\n(2)①在所列的食物中，青菜富含维生素。②钙、铁、磷是元素，因为物质由元素构成。\\n(3)①元素符号通常由一个大写字母及一个小写字母组成，铅的符号是Pb。②水基型灭火器利用泡沫覆盖可燃物，形成水膜隔绝空气中的氧气以灭火。\\n(4)①钢铁是多种金属或金属与非金属的合金，属于混合物。②NO和CO在催化剂作用下转化为无毒的N2和CO2，反应方程为$\\text{2NO+2CO}\\begin{array}{c}\\underline{\\underline{\\mathrm{催化剂}}}\\\\\\end{array}\\text{N}_{2}\\text{+2CO}_{2}$。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "合理饮食",
+     "塑料、合成橡胶、合成纤维",
+     "灭火原理与方法"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:777",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "仔细阅读以下材料，然后回答问题。\n1772年，英国科学家普利斯特里通过让铜与稀硝酸反应，得到了一种微溶于水的无色气体，这种气体是氮氧化物。当一氧化氮与空气混合后，容易与空气中的氧气发生反应，生成一种红棕色气体，即二氧化氮。二氧化氮溶于水后，会与水发生反应生成硝酸（HNO3）和一氧化氮。\n（1）请列举一氧化氮的一项物理性质：__。\n（2）请写出二氧化氮与水反应生成硝酸的化学方程式：__。",
+   "options": [],
+   "answer": {
+    "value": "微溶于水或无色气体；3NO2 + H2O → 2HNO3 + NO",
+    "values": [
+     "微溶于水或无色气体",
+     "3NO2 + H2O → 2HNO3 + NO"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 物理性质指的是物质在常温常压下的自然状态特征。根据材料描述，一氧化氮是微溶于水的无色气体，因此其物理性质可以为微溶于水或者无色气体。\n(2) 根据题目中描述的化学反应过程，二氧化氮溶于水并与水反应生成硝酸和一氧化氮。通过平衡化学方程式的原子守恒原理，得到的化学方程式为：3NO2 + H2O → 2HNO3 + NO。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:830",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "请写出以下反应的化学方程式：\n（1）在工业中使用一氧化碳还原赤铁矿以提取铁：__。\n（2）氯化钠生成过程中的中和反应：__。",
+   "options": [],
+   "answer": {
+    "value": "$\\text{Fe}_{\\text{2}}\\text{O}_{\\text{3}}\\text{+3CO}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array}\\text{2Fe+3CO}_{\\text{2}}$；$\\text{HCl+ NaOH=NaCl+}{{\\text{H}}_{\\text{2}}}\\text{O}$",
+    "values": [
+     "$\\text{Fe}_{\\text{2}}\\text{O}_{\\text{3}}\\text{+3CO}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array}\\text{2Fe+3CO}_{\\text{2}}$",
+     "$\\text{HCl+ NaOH=NaCl+}{{\\text{H}}_{\\text{2}}}\\text{O}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）该反应在高温下进行，利用一氧化碳作为还原剂，将赤铁矿中的铁元素还原为金属铁。此过程基于还原反应的原理，即一氧化碳从赤铁矿中去除氧，最终生成铁和二氧化碳。化学方程式为$\\text{Fe}_{\\text{2}}\\text{O}_{\\text{3}}\\text{+3CO}\\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array}\\text{2Fe+3CO}_{\\text{2}}$。这体现了还原剂在去除氧化物中的氧时的典型应用。\n（2）中和反应是酸和碱反应生成盐和水的过程。在此例中，盐酸与氢氧化钠反应生成氯化钠和水。反应遵循酸碱中和反应的基本原则，化学方程式为$\\text{HCl+ NaOH=NaCl+}{{\\text{H}}_{\\text{2}}}\\text{O}$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "一氧化碳还原氧化铁实验及注意事项",
+     "中和反应的概念及微观本质"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:841",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在三星堆遗址的发掘过程中，考古人员在“考古棚”内设立了类似“手术室”的发掘区，以全面保护出土文物。\n（1）出土的黄金面具、黄金权杖等物品依旧光亮如新。在日常生活中，黄金饰品应避免拉扯以防变形，这是因为黄金具有良好的__性。\n（2）“考古棚”是钢制结构。用钢筋混凝土预制件建造桥梁和房屋，具有施工速度快、稳定性好、节约材料等优点。钢筋混凝土预制件属于__（填“无机”、“合成”或“复合”）材料。\n（3）在三星堆时期，人类已经开始使用丝绸。在生活中，辨别某品牌的蚕丝被是否为天然蚕丝的方法是：取样燃烧并闻气味，若有__气味，证明是天然蚕丝。\n（4）“青铜神树”的出土显示了三星堆文明已掌握成熟的青铜冶炼技术。青铜的熔点比纯铜__（填“高”或“低”）。火法冶铜常用孔雀石作为原料，其主要成分是碱式碳酸铜[Cu2(OH)2CO3]，加热时会分解生成三种氧化物，写出该反应的化学方程式__。",
+   "options": [],
+   "answer": {
+    "value": "延展；复合；烧焦羽毛；低；$\\text{Cu}_2(\\text{OH})_2\\text{CO}_3\\xrightarrow{\\Delta}\\text{2CuO}+\\text{CO}_2\\uparrow+\\text{H}_2\\text{O}$",
+    "values": [
+     "延展",
+     "复合",
+     "烧焦羽毛",
+     "低",
+     "$\\text{Cu}_2(\\text{OH})_2\\text{CO}_3\\xrightarrow{\\Delta}\\text{2CuO}+\\text{CO}_2\\uparrow+\\text{H}_2\\text{O}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）黄金饰品需要避免拉扯以防止变形，说明黄金具有良好的延展性。\n（2）钢筋混凝土由钢筋和水泥组成，钢筋提供抗拉能力，水泥砂浆提供抗压能力，这使得钢筋混凝土成为复合材料。\n（3）鉴别天然蚕丝的方法是通过燃烧样品，如果闻到类似烧焦羽毛的气味，说明其含有蛋白质成分，是天然蚕丝。\n（4）青铜的熔点比纯铜低。青铜是铜和其他金属（如锡）的合金，熔点较低，便于铸造。火法冶铜使用孔雀石作为原料，其主要成分是碱式碳酸铜[Cu2(OH)2CO3]，在加热时分解为氧化铜、二氧化碳和水。该反应的化学方程式为：$\\text{Cu}_2(\\text{OH})_2\\text{CO}_3\\xrightarrow{\\Delta}\\text{2CuO}+\\text{CO}_2\\uparrow+\\text{H}_2\\text{O}$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "几种重要的金属",
+     "金属的物理通性与用途",
+     "常见物品质材的辨别",
+     "羊毛、合成纤维、棉的鉴别"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:848",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "丙烷（C3H8）是液化石油气的重要成分之一。丙烷完全燃烧的化学方程式是__。在氧气不足的情况下，丙烷会不完全燃烧并产生一氧化碳。若44g丙烷不完全燃烧生成的二氧化碳和一氧化碳的质量比为22:7，则反应中消耗的氧气质量为__。",
+   "options": [],
+   "answer": {
+    "value": "\\text{C}_{\\text{3}}\\text{H}_{\\text{8}}\\text{+5O}_{\\text{2}}\\rightarrow\\text{3CO}_{\\text{2}}\\text{+4H}_{\\text{2}}\\text{O}；144g",
+    "values": [
+     "\\text{C}_{\\text{3}}\\text{H}_{\\text{8}}\\text{+5O}_{\\text{2}}\\rightarrow\\text{3CO}_{\\text{2}}\\text{+4H}_{\\text{2}}\\text{O}",
+     "144g"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，我们需要确定丙烷完全燃烧的化学方程式：$\\text{C}_{\\text{3}}\\text{H}_{\\text{8}}\\text{+5O}_{\\text{2}}\\rightarrow\\text{3CO}_{\\text{2}}\\text{+4H}_{\\text{2}}\\text{O}$。接着，考虑44g丙烷在氧气不足的条件下不完全燃烧生成二氧化碳和一氧化碳，且二者的质量比为22:7。设生成的二氧化碳和一氧化碳的分子个数比为a:b，可以得到44a:28b=22:7，化简得a:b=2:1。由此确定二氧化碳和一氧化碳中碳元素的质量比为2:1。计算丙烷中碳元素的质量，得到丙烷中碳元素的质量为36g。根据碳质量比，推算出二氧化碳中含碳24g，一氧化碳中含碳12g。因此，生成的二氧化碳质量为88g，一氧化碳质量为28g。计算丙烷中氢元素的质量，得到氢元素质量为8g，从而推算出生成的水的质量为72g。根据质量守恒定律，加总各生成物质量并减去反应前丙烷的质量，可得氧气的质量为144g。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "有关质量守恒定律的计算",
+     "质量守恒定律在确定物质组成方面的应用",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:872",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "由于铁锈结构疏松，容易吸水，因此生锈过程会加速。为避免钢铁进一步生锈，应及时去除锈迹。常见的物理方法是__，如果采用化学方法，可以使用稀盐酸除锈， 请写出反应的化学方程式__。",
+   "options": [],
+   "answer": {
+    "value": "用砂纸打磨；$\\text{Fe}_2\\text{O}_3\\text{+ 6HCl = 2FeCl}_3\\text{ + 3H}_2\\text{O}$",
+    "values": [
+     "用砂纸打磨",
+     "$\\text{Fe}_2\\text{O}_3\\text{+ 6HCl = 2FeCl}_3\\text{ + 3H}_2\\text{O}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在去除钢铁上的锈迹时，通常可以使用物理和化学两种方法。物理方法包括用砂纸打磨，即通过摩擦去除表面的铁锈；化学方法则利用化学反应进行处理，使用稀盐酸可以有效去除铁锈。具体反应为氧化铁与盐酸反应生成氯化铁和水，化学方程式为：$\\text{Fe}_2\\text{O}_3\\text{+ 6HCl = 2FeCl}_3\\text{ + 3H}_2\\text{O}$。这个方程式展示了每摩尔氧化铁与六摩尔盐酸反应，生成两摩尔氯化铁和三摩尔水。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "钢铁的锈蚀",
+     "酸的通性"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:877",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "我国力争在2060年实现“碳中和”（即CO2的排放与吸收达到平衡，实现“零排放”）。\n(1)大量燃烧煤炭会导致环境污染，使得雨水的pH值降到__以下，从而形成酸雨。\n(2)为了充分利用石油，可以根据其各组分的__不同，将其分离，生产出多种产品。\n(3)目前，我国部分地区在使用乙醇汽油（在汽油中添加适量乙醇）作为汽车燃料，以下说法中错误的是__(填字母序号)。\nA. 使用乙醇汽油能够适当节约石油资源\nB. 使用乙醇汽油能在一定程度上减少汽车尾气污染\nC. 乙醇汽油是一种新型化合物\nD. 燃料中的乙醇可以通过粮食发酵或化工合成等方法制取，是一种可再生能源\n(4)为了控制二氧化碳的排放量，科学家采用新技术，将二氧化碳和氢气在催化剂和加热条件下转化为重要的化工原料乙烯（C2H4）和水，反应的化学方程式为__",
+   "options": [],
+   "answer": {
+    "value": "5.6；沸点；C；2CO2 + 6H2 \\begin{array}{c} \\underline{\\underline{\\text{催化剂}}} \\\\ \\Delta \\end{array} C2H4 + 4H2O",
+    "values": [
+     "5.6",
+     "沸点",
+     "C",
+     "2CO2 + 6H2 \\begin{array}{c} \\underline{\\underline{\\text{催化剂}}} \\\\ \\Delta \\end{array} C2H4 + 4H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 煤炭燃烧时会释放出二氧化硫等酸性气体，这些气体溶于雨水后，会使雨水的pH值降到5.6以下，从而形成酸雨。因此，答案是5.6。\n(2) 石油是一种混合物，其各组分的沸点不同，通过分馏的方法可以将其各组分分离，得到不同的石油产品，如汽油、柴油等。因此，这里的答案是沸点。\n(3) A项说使用乙醇汽油能够节约石油资源，这是正确的；B项说使用乙醇汽油能够减少汽车尾气污染，这也是正确的；C项说乙醇汽油是一种新型化合物，这是错误的，因为乙醇汽油实际上是一种混合物；D项说乙醇可以通过粮食发酵或化工合成方法制得，是一种可再生能源，这也是正确的。因此，不正确的选项是C。\n(4) 控制二氧化碳排放的新技术是将二氧化碳和氢气在催化剂和加热条件下转化为乙烯和水，其化学反应方程式是2CO2 + 6H2 \\begin{array}{c} \\underline{\\underline{\\text{催化剂}}} \\\\ \\Delta \\end{array} C2H4 + 4H2O。因此，答案是2CO2 + 6H2 \\begin{array}{c} \\underline{\\underline{\\text{催化剂}}} \\\\ \\Delta \\end{array} C2H4 + 4H2O。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "资源综合利用和新能源开发的重要意义"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:959",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "通过学习化学，我们能够更好地理解和处理实际问题。\n（1）洗洁精能去除油污的原因是它具有__功能，使油滴分散成微小液滴并被水冲走。\n（2）由于稀有气体具有__，因此常被用作保护气体。\n（3）铵态氮肥不能与碱性物质混合使用，否则会降低肥效。请用化学方程式解释原因__。\n（4）以下是制备高纯度硅的步骤：①在高温下，用碳还原二氧化硅，得到含有杂质的硅，并生成一氧化碳；②将这种含杂质的硅在高温下与氯气反应，生成四氯化硅；③经过提纯的四氯化硅在高温下与氢气反应，可以得到高纯度的硅，同时生成氯化氢。请写出各步骤对应的化学方程式：①__、②__、③__。",
+   "options": [],
+   "answer": {
+    "value": "乳化；化学性质稳定；2NH4Cl+Ca(OH)2$\\triangleq$CaCl2+2H2O+2NH3↑；2C+SiO2$\\xrightarrow{高温}$Si+2CO↑；Si+2Cl2$\\xrightarrow{高温}$SiCl4；2H2+SiCl4$\\xrightarrow{高温}$Si+4HCl",
+    "values": [
+     "乳化",
+     "化学性质稳定",
+     "2NH4Cl+Ca(OH)2$\\triangleq$CaCl2+2H2O+2NH3↑",
+     "2C+SiO2$\\xrightarrow{高温}$Si+2CO↑",
+     "Si+2Cl2$\\xrightarrow{高温}$SiCl4",
+     "2H2+SiCl4$\\xrightarrow{高温}$Si+4HCl"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）洗洁精中的乳化剂能够将油脂乳化成微小的液滴，从而使它们能够被水冲洗掉。这是由于乳化剂降低了油和水之间的界面张力。\n（2）稀有气体的化学性质非常稳定，不容易与其他物质发生反应，所以常被用作保护气体，防止某些敏感物质与外界环境反应。\n（3）铵态氮肥如氯化铵与碱如氢氧化钙反应时会释放氨气，导致氮素以气体形式散失，从而减少可供植物吸收的氮肥，降低肥效。反应方程式为：2NH4Cl+Ca(OH)2$\\xrightarrow{\\Delta}$CaCl2+2H2O+2NH3↑。\n（4）制备高纯硅的步骤如下：①碳在高温下与二氧化硅反应，生成含有杂质的硅和一氧化碳，化学方程式为2C+SiO2$\\xrightarrow{高温}$Si+2CO↑；②含杂质的硅在高温下与氯气反应生成四氯化硅，化学方程式为Si+2Cl2$\\xrightarrow{高温}$SiCl4；③提纯后的四氯化硅在高温下与氢气反应，生成高纯度硅和氯化氢，化学方程式为2H2+SiCl4$\\xrightarrow{高温}$Si+4HCl。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学反应现象和结论具体含义和区别",
+     "化学方程式的书写",
+     "铵根离子的验证"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:963",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "2020年11月24日，长征五号遥五运载火箭（俗称“胖五”）搭载嫦娥五号月球探测器从海南文昌发射升空，标志着我国探月工程“绕、落、回”三步走战略的圆满完成。“胖五”的发动机使用了两种不同的燃料系统，即液氢和液氧作为一种推进剂，以及煤油和液氧作为另一种推进剂。\n（1）在“胖五”的两种推进剂中，属于可燃物的是__；\n（2）科学家通过在特定条件下将氢气添加到煤中以制备出煤油，这一过程称为煤的液化，属于__变化；\n（3）写出煤油（假设其分子式为 C12H16）完全燃烧的化学方程式__。",
+   "options": [],
+   "answer": {
+    "value": "液氢、煤油；化学；C12H16+16O2$\\begin{matrix}\\underline{\\underline{点燃}}\\\\{}\\end{matrix}$12CO2+8H2O",
+    "values": [
+     "液氢、煤油",
+     "化学",
+     "C12H16+16O2$\\begin{matrix}\\underline{\\underline{点燃}}\\\\{}\\end{matrix}$12CO2+8H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在两种推进剂中，液氢和煤油都可以燃烧，而液氧是用作助燃剂的，不能自己燃烧，所以属于可燃物的物质是液氢和煤油；\n（2）当煤与氢气在一定条件下发生反应生成煤油时，这就涉及到新物质的生成，因此这个过程是一种化学变化；\n（3）要使煤油（分子式假定为 C12H16）完全燃烧，它需要与氧气反应并生成二氧化碳和水。根据质量守恒定律，化学反应过程中的原子数目和种类是保持不变的，因此煤油完全燃烧的化学方程式应该是 C12H16+16O2 在点燃条件下生成 12CO2 和 8H2O。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学方程式的书写",
+     "氢气",
+     "化石燃料的形成及现状"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:969",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "煤炭是一种关键的化工原料，在无氧条件下高温加热会分解成多种物质。\n煤炭$\\begin{matrix}\n   \\underrightarrow{\\text{   }无氧条件\\text{   }}  \\\\\n   高温  \\\\\n\\end{matrix}$焦炭+煤焦油+煤气\n请回答以下问题：\n（1）上述过程属于__。（填“物理变化”或“化学变化”）。\n（2）焦炭的一项用途是__。\n（3）煤气中含有氢气和一氧化碳等气体。氢气和一氧化碳在特定条件下反应生成甲烷和水，该反应的化学方程式为__。",
+   "options": [],
+   "answer": {
+    "value": "化学变化；高炉炼铁等；3H2+CO$\\begin{matrix}\\underline{\\underline{特定条件}} \\\\ {}\\end{matrix}$CH4+H2O",
+    "values": [
+     "化学变化",
+     "高炉炼铁等",
+     "3H2+CO$\\begin{matrix}\\underline{\\underline{特定条件}} \\\\ {}\\end{matrix}$CH4+H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）煤炭在无氧条件下高温加热，生成的焦炭、煤焦油和煤气都与原煤的化学性质不同，这表明这是一个化学变化。\\n（2）焦炭具有还原性，可以用作高炉炼铁的还原剂，将铁矿石中的铁还原出来。\\n（3）氢气和一氧化碳在特定条件下发生反应，生成甲烷和水。根据反应物和生成物的定量关系，化学方程式为：3H2+CO$\\begin{matrix}\\underline{\\underline{特定条件}} \\\\ {}\\end{matrix}$CH4+H2O。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学方程式的书写",
+     "结构、性质与用途的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:971",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "“在高空中，臭氧是地球的保护伞；但在近地面，它是健康的隐患。”我们需要辩证地看待臭氧（O3）对环境的影响。臭氧具有极强的氧化和杀菌能力，其反应产物是氧气。臭氧主要存在于15000至30000米的高空，能减弱高能紫外线对地表的辐射。\n（1）臭氧被视为无污染的氧化剂的原因是__。\n（2）有人说：你呼吸的空气中的某个氧原子可能曾经是几百万年前恐龙身体的一部分。这一说法表明的观点是__（填字母）。\nA 分子聚集形成物质，分子在不停地运动\nB 在化学变化中，原子既不会消失，也不会产生\nC 原子结构复杂，原子不是构成物质的最小微粒\n（3）高空中的臭氧层可以吸收紫外线，有学者认为，制冷剂氟利昂进入高空大气后会释放氯原子（Cl•），引发以下反应：Ⅰ、Cl•+O3═ClO•+O2 Ⅱ、2ClO•═2Cl•+O2。氯原子加速了上述反应的总体速率，但其质量和化学性质在反应前后没有变化，其作用是__，该反应的总化学方程式是__。",
+   "options": [],
+   "answer": {
+    "value": "反应后产物为氧气，不造成污染；B；催化作用；2O3 → 3O2",
+    "values": [
+     "反应后产物为氧气，不造成污染",
+     "B",
+     "催化作用；2O3 → 3O2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）臭氧在反应后生成氧气，而氧气不污染环境，因此臭氧被认为是一种无污染的氧化剂。答案是：反应后产物为氧气，不造成污染。\n（2）根据质量守恒定律，原子在化学反应中既不会被创造也不会消失，它们只是重新组合成新的物质。因此，当前我们呼吸的氧原子可能来自于过去的生物，包括恐龙。答案是B。\n（3）氯原子（Cl•）在催化臭氧分解成氧气的过程中，未被消耗，保持其质量和化学性质不变，这是催化作用的典型特征。因此，氯原子的作用是催化剂。总体反应是两分子的臭氧转化成三分子的氧气，催化剂Cl•未被消耗，总反应的化学方程式为2O3 → 3O2。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:976",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某电镀厂排放的废水中含有硫酸，需进行无害化处理，以下是两种方法：\n（方法一）与含氢氧化钠的废水混合。\n（方法二）制成硫酸钾晶体，具体步骤如下：\nⅠ、将含硫酸的废水与过量碳酸钙粉末充分混合，生成含硫酸钙（微溶）的浑浊液；\nⅡ、依次通入氨气（NH3）和产生的二氧化碳，使其充分反应并过滤，得到硫酸铵溶液和碳酸钙；\nⅢ、将饱和的氯化钾溶液与浓缩后的硫酸铵溶液混合并过滤，生成硫酸钾晶体和氯化铵溶液。\n资料：常温下，氨气易溶于水。\n（1）在方法一中，为判断混合后的废水是否中性，需要使用的试剂或用品是__。\n（2）在方法二的步骤Ⅰ中，碳酸钙粉末可用粉碎的石灰石替代（其中杂质不溶于水，且与其他物质不反应），粉碎石灰石的目的是__。步骤Ⅱ中发生反应的化学方程式是__；实验中先通入氨气再通入二氧化碳的目的是__。步骤Ⅰ和Ⅱ中，可循环利用的物质是__。\n（3）下表列出了几种物质在常温下的溶解度。根据表中的数据，分析步骤Ⅲ中的复分解反应在常温下能发生的原因是__。\n物质\nKCI\nK2SO4\nNH4Cl\n（NH4）2SO4\n溶解度/g\n34.0\n11.0\n37.2\n75.4",
+   "options": [],
+   "answer": {
+    "value": "pH试纸；增大接触面积，提高反应速率；$2\\text{NH}_{3}+\\text{CO}_{2}+\\text{H}_{2}\\text{O}+\\text{CaSO}_{4}=\\text{(NH}_{4}\\text{)}_{2}\\text{SO}_{4}+\\text{CaCO}_{3}\\downarrow$；增加二氧化碳在水中的溶解度，提高原料利用率；碳酸钙；硫酸钾在常温下溶解度为11.0g，而氯化钾、氯化铵和硫酸铵的溶解度都大于硫酸钾，因此在饱和氯化钾溶液与浓缩硫酸铵溶液混合时，硫酸钾会析出成固体",
+    "values": [
+     "pH试纸",
+     "增大接触面积，提高反应速率",
+     "$2\\text{NH}_{3}+\\text{CO}_{2}+\\text{H}_{2}\\text{O}+\\text{CaSO}_{4}=\\text{(NH}_{4}\\text{)}_{2}\\text{SO}_{4}+\\text{CaCO}_{3}\\downarrow$",
+     "增加二氧化碳在水中的溶解度，提高原料利用率",
+     "碳酸钙",
+     "硫酸钾在常温下溶解度为11.0g，而氯化钾、氯化铵和硫酸铵的溶解度都大于硫酸钾，因此在饱和氯化钾溶液与浓缩硫酸铵溶液混合时，硫酸钾会析出成固体"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）为了检测废水混合后是否为中性，可使用pH试纸来测定其酸碱度；\n（2）粉碎石灰石是为了增加其表面积，从而加快与硫酸的反应速度。步骤Ⅱ中，氨气、二氧化碳、水和硫酸钙反应生成硫酸铵和碳酸钙沉淀的化学方程式为$2\\text{NH}_{3}+\\text{CO}_{2}+\\text{H}_{2}\\text{O}+\\text{CaSO}_{4}=\\text{(NH}_{4}\\text{)}_{2}\\text{SO}_{4}+\\text{CaCO}_{3}\\downarrow$；首先通入氨气是为了使氨气充分溶解于水中，由于氨气易溶于水，形成碱性环境，有助于二氧化碳的溶解，这样可以提高碳酸钙的生成效率，从而提高原料的利用率。步骤Ⅰ和Ⅱ中均产生碳酸钙，因此碳酸钙可循环利用；\n（3）根据溶解度数据，常温下硫酸钾的溶解度为11.0g，而氯化钾、氯化铵和硫酸铵的溶解度都大于硫酸钾。这意味着在饱和氯化钾溶液与浓缩硫酸铵溶液混合时，溶解度较低的硫酸钾会优先析出，形成固体，从而使反应发生并得到硫酸钾晶体。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "固体溶解度的影响因素",
+     "溶液酸碱性及pH相关关系",
+     "盐类参与的反应"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:979",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "二氧化氯是一种常见的自来水消毒剂。常温下，二氧化氯呈橙绿色，有强烈的刺激性气味，在低于11℃时为红棕色液体，易溶于水。遇光容易分解生成氯气和氧气。根据以上描述，请回答以下问题：\n(1) 二氧化氯的物理特性包括__；\n(2) 二氧化氯的化学特性包括__；\n(3) 写出二氧化氯在光照下分解的化学方程式：__。",
+   "options": [],
+   "answer": {
+    "value": "常温下呈橙绿色气体，有刺激性气味，11℃以下为红棕色液体，易溶于水；遇光容易分解；ClO2$\\xrightarrow{光照}$Cl2 + O2",
+    "values": [
+     "常温下呈橙绿色气体，有刺激性气味，11℃以下为红棕色液体，易溶于水",
+     "遇光容易分解",
+     "ClO2$\\xrightarrow{光照}$Cl2 + O2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解析如下：\n(1) 二氧化氯的物理特性是指在不发生化学变化的情况下，其可观察到的属性。包括其常温下为橙绿色气体、有刺激性气味、低于11℃时为红棕色液体、易溶于水。\n(2) 化学特性是指物质在发生化学反应时表现的特征。二氧化氯在遇光条件下容易分解，表明其化学性质。\n(3) 二氧化氯在光照下的分解反应可以用化学方程式表示为：ClO2$\\xrightarrow{光照}$Cl2 + O2。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:985",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "写出以下化学变化的方程式：\n(1)铁丝在纯氧中燃烧：__。\n(2)碳酸氢钠用于缓解胃酸过多：__。",
+   "options": [],
+   "answer": {
+    "value": "3Fe+2O2 点燃 Fe3O4；NaHCO3+HCl=NaCl+H2O+CO2↑",
+    "values": [
+     "3Fe+2O2 点燃 Fe3O4",
+     "NaHCO3+HCl=NaCl+H2O+CO2↑"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 铁丝在纯氧中燃烧：题干中提到铁丝在纯氧中燃烧。根据化学知识，铁与氧气反应生成的是铁的氧化物。铁的常见氧化物有FeO、Fe2O3和Fe3O4。实际上在充足的氧气条件下，铁的主要燃烧产物是Fe3O4（四氧化三铁），因此生成的化学方程式为：$3\\\\mathrm{Fe}+2\\\\mathrm{O}_{2}\\\\begin{array}{c}\\\\underline{\\\\underline{\\\\mathrm{点燃}}}\\\\\\\\\\\\end{array}\\\\mathrm{Fe}_{3}\\\\mathrm{O}_{4}$。\n(2) 碳酸氢钠用于缓解胃酸过多：碳酸氢钠是弱碱，可与胃酸中的强酸HCl反应，中和产生盐（NaCl）、水（H2O）和二氧化碳气体(CO2)，从而缓解胃酸过多的情况，反应的化学方程式为：$\\\\mathrm{NaHCO}_{3}+\\\\mathrm{HCl}=\\\\mathrm{NaCl}+\\\\mathrm{H}_{2}\\\\mathrm{O}+\\\\mathrm{CO}_{2}\\\\uparrow$。这些化学方程式的编写需要根据反应物质的化学性质及生成物的可能性，运用化学反应方程式的编写原则及所学的相关化学知识得出。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "铁在氧气中燃烧及其实验",
+     "中和反应的实际应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1001",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在一次科学实验中，小致同学用塑料吸管向新配制的澄清石灰水中不断吹气，结果发现澄清石灰水先变浑浊后又变澄清，他对此感到很惊讶。于是，小致同学又将纯净的二氧化碳持续通入新配制的澄清石灰水中，一段时间后，观察到的现象与前次相同。\n(1)小致同学进行第二次实验的目的是__。\n(2)小致同学从老师那里了解到：二氧化碳能与碳酸钙和水继续反应生成碳酸氢钙。由此推测出碳酸氢钙的一种物理性质是__。\n(3)请写出碳酸钙、水与持续通入的二氧化碳发生化合反应生成碳酸氢钙的化学方程式__。",
+   "options": [],
+   "answer": {
+    "value": "排除呼出气体中其它气体的干扰；能溶于水；$\\\\text{CaCO}_3 + \\\\text{H}_2\\\\text{O} + \\\\text{CO}_2 = \\\\text{Ca}(\\\\text{HCO}_3)_2$",
+    "values": [
+     "排除呼出气体中其它气体的干扰",
+     "能溶于水",
+     "$\\\\text{CaCO}_3 + \\\\text{H}_2\\\\text{O} + \\\\text{CO}_2 = \\\\text{Ca}(\\\\text{HCO}_3)_2$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先分析小致同学进行第二次实验的目的是为了排除在吹气过程中除了二氧化碳之外的气体对实验结果可能产生的干扰。第二次实验中，他使用了纯净的二氧化碳，以此来验证第一次实验中观察到的浑浊后又变澄清的现象确实是由二氧化碳造成的。\n在实验现象部分，通过观察澄清石灰水先是变得浑浊，再次变成澄清的现象，可以推断出二氧化碳与碳酸钙和水反应生成的碳酸氢钙是一种水溶性的物质。\n最后，写出化学反应方程式，根据题意得出：碳酸钙固体与水液体和二氧化碳气体反应，生成碳酸氢钙溶液。因此化学方程式表示为：$\\text{CaCO}_3 + \\text{H}_2\\text{O} + \\text{CO}_2 = \\text{Ca}(\\text{HCO}_3)_2$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写",
+     "二氧化碳与碱的反应及相关实验"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1008",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "氨气（NH3）是一种无色并具有浓烈刺鼻气味的气体。其密度低于空气，有毒，极易溶解于水，可以容易地液化成无色液体。在高温条件下会分解成氮气和氢气，在高温且有催化剂存在时可与氧气反应生成一氧化氮。请根据以上信息回答以下问题：\n（1）氨气的物理特征是__，化学特性是__。\n（2）氨气在高温下分解的化学方程式是__，氨气在高温条件和催化剂存在下与氧气反应形成一氧化氮（NO）和水的化学方程式是__。",
+   "options": [],
+   "answer": {
+    "value": "1. 无色、浓烈刺鼻气味、气体、密度低于空气、极易溶解于水、易液化 2. 有毒，高温下分解，在催化剂存在下可氧化为一氧化氮 3. 2NH3$\\begin{matrix}   \\underline{\\underline{\\text{  }高温\\text{  }}}  \\\\   {}  \\\\\\end{matrix}$N2+3H2 4. 4NH3+5O2$\\begin{matrix}   \\underline{\\underline{\\text{    }高温\\text{    }}}  \\\\   催化剂  \\\\\\end{matrix}$4NO+6H2O",
+    "expected": "1. 无色、浓烈刺鼻气味、气体、密度低于空气、极易溶解于水、易液化 2. 有毒，高温下分解，在催化剂存在下可氧化为一氧化氮 3. 2NH3$\\begin{matrix}   \\underline{\\underline{\\text{  }高温\\text{  }}}  \\\\   {}  \\\\\\end{matrix}$N2+3H2 4. 4NH3+5O2$\\begin{matrix}   \\underline{\\underline{\\text{    }高温\\text{    }}}  \\\\   催化剂  \\\\\\end{matrix}$4NO+6H2O",
+    "values": [
+     "1. 无色、浓烈刺鼻气味、气体、密度低于空气、极易溶解于水、易液化 2. 有毒，高温下分解，在催化剂存在下可氧化为一氧化氮 3. 2NH3$\\begin{matrix}   \\underline{\\underline{\\text{  }高温\\text{  }}}  \\\\   {}  \\\\\\end{matrix}$N2+3H2 4. 4NH3+5O2$\\begin{matrix}   \\underline{\\underline{\\text{    }高温\\text{    }}}  \\\\   催化剂  \\\\\\end{matrix}$4NO+6H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "物理特征是指物质在不进行化学变化时表现出来的性质，比如：无色、浓烈刺鼻气味、气体形态、密度低于空气、极易溶于水、易于液化。氨气的化学特性包括：有毒性意味着其接触对有机体有害，在高温条件下氨气会分解生成氮气和氢气，在高温且有催化剂的情况下可与氧气反应生成一氧化氮和水。分解反应的化学方程式为2NH3$\\begin{matrix}   \\underline{\\underline{\\text{  }高温\\text{  }}}  \\\\   {}  \\\\\\end{matrix}$N2+3H2。与氧气反应生成一氧化氮和水的化学方程式则是4NH3+5O2$\\begin{matrix}   \\underline{\\underline{\\text{    }高温\\text{    }}}  \\\\   催化剂  \\\\\\end{matrix}$4NO+6H2O。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1009",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "根据要求写出以下操作生成的化学反应方程式。\n(1) 实验室里使用乙醇作为燃料。__\n(2) 工厂里使用稀盐酸去除铁锈。__",
+   "options": [],
+   "answer": {
+    "value": "$\\text{C}_{2}\\text{H}_{5}\\text{OH} + 3\\text{O}_{2}\\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\\\\\end{array}\\text{2CO}_{2} + \\text{3H}_{2}\\text{O}$；$\\text{Fe}_{2}\\text{O}_{3} + 6\\text{HCl} = 2\\text{FeCl}_{3} + \\text{3H}_{2}\\text{O}$",
+    "values": [
+     "$\\text{C}_{2}\\text{H}_{5}\\text{OH} + 3\\text{O}_{2}\\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\\\\\end{array}\\text{2CO}_{2} + \\text{3H}_{2}\\text{O}$",
+     "$\\text{Fe}_{2}\\text{O}_{3} + 6\\text{HCl} = 2\\text{FeCl}_{3} + \\text{3H}_{2}\\text{O}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） 乙醇燃烧反应：乙醇（化学式为$\\text{C}_{2}\\text{H}_{5}\\text{OH}$）在充分氧气的条件下燃烧，生成二氧化碳和水。因此，乙醇燃烧的化学方程式为：$\\text{C}_{2}\\text{H}_{5}\\text{OH} + 3\\text{O}_{2}\\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\\\\\end{array}\\text{2CO}_{2} + \\text{3H}_{2}\\text{O}$。\n（2） 稀盐酸除铁锈反应：铁锈（化学式为$\\text{Fe}_{2}\\text{O}_{3}$）与稀盐酸（化学式为HCl）反应，生成氯化铁和水。相应的化学方程式为：$\\text{Fe}_{2}\\text{O}_{3} + 6\\text{HCl} = 2\\text{FeCl}_{3} + \\text{3H}_{2}\\text{O}$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "酸的通性",
+     "乙醇"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1019",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某些天然气中含有微量的硫化氢（化学符号：H2S），这种气体具有难闻的气味。在通常情况下，硫化氢呈无色，与氧气外观相似，且有毒。在空气中硫化氢不完全燃烧（与氧气反应）会生成一种黄色固体硫和一种常见的液态物质。根据以上信息，请回答以下问题：\n（1）硫化氢的物理性质包括__。\n（2）写出硫化氢不完全燃烧的化学反应方程式（可使用文字或化学符号表示）__。",
+   "options": [],
+   "answer": {
+    "value": "无色、有难闻气味的气体；H2S + O2 -> S + H2O 或 硫化氢 + 氧气 -> 硫 + 水",
+    "values": [
+     "无色、有难闻气味的气体",
+     "H2S + O2 -> S + H2O 或 硫化氢 + 氧气 -> 硫 + 水"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 物理性质是在不改变物质化学成分和结构的情况下，可以观察或测量的性质。它们通常包括颜色、气味、状态（如气体、液体或固体）、熔点、沸点、硬度、密度、溶解性、导电性等。根据题干信息，硫化氢在通常情况下为无色并具有难闻气味。这两点是其明显的物理性质，因此硫化氢的物理性质包括无色和有难闻气味。\n（2）不完全燃烧意指在氧气不足的情况下，燃料会未完全氧化。根据题干信息，硫化氢（H2S）在不完全燃烧时生成硫（固体）和水（液体）。因此，化学反应方程式可以表示为硫化氢（H2S）和氧气（O2）在点燃的条件下反应，生成硫（S）和水（H2O）。方程为：硫化氢 + 氧气 -> 硫 + 水 或 H2S + O2 -> S + H2O。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1025",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "松花蛋，也叫皮蛋，是中国特有的美食。制作松花蛋的主要材料有新鲜鸭蛋、生石灰、食盐、纯碱和草木灰等。\n（1）在制作过程中，生石灰与水的反应方程式是__。\n（2）松花蛋的腌制液呈碱性，其pH值__7（填“”）。\n（3）松花蛋可以用来制作多种美食，其中在皮蛋瘦肉粥中含有的营养成分是__（选择下列正确的选项填空）。\nA．水                B．蛋白质                C．糖类",
+   "options": [],
+   "answer": {
+    "value": "CaO+H2O=Ca(OH)2；>；BAC",
+    "values": [
+     "CaO+H2O=Ca(OH)2",
+     ">",
+     "BAC"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在制作松花蛋过程中，生石灰与水会发生化学反应生成氢氧化钙，这个反应的化学方程式是CaO+H2O=Ca(OH)2。\n（2）由于腌制液是碱性的，因此溶液中氢离子的浓度低于氢氧根离子的浓度，所以pH值会大于7。\n（3）松花蛋含有丰富的营养成分，其中蛋白质是主要成分；瘦肉中也含丰富的蛋白质；粥的主要成分是水和米，米是碳水化合物，属于糖类。因此皮蛋瘦肉粥中含有蛋白质、水和糖类。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "溶液酸碱性及pH相关关系",
+     "蛋白质",
+     "糖类的来源"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1031",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "《本草纲目拾遗》中提到“强水的腐蚀性极强，能够侵蚀各种金属（金、银、铜、铅、铁）……，其水力量之强，五金八石都能被穿透，唯一可以容纳的是玻璃”，“铁锈研成粉末，用水调和后内服，可以治疗疔疮”。\n（1）以下物质中最有可能是“强水”的是__。\nA硫酸溶液        B稀盐酸      C稀硫酸     D浓硝酸和浓盐酸的混合物\n（2）玻璃（SiO2）是__（填“无机材料”或“合成材料”），尽管玻璃相当稳定，但氢氟酸（HF）可以腐蚀玻璃，氢氟酸与玻璃反应生成四氟化硅气体和水，写出该反应的化学方程式__。\n（3）铁生锈需要同时接触__和__，要除去铁锈，需要用__（填化学式）。",
+   "options": [],
+   "answer": {
+    "value": "D；无机材料；4HF + SiO2 = SiF4↑ + 2H2O；H2O；O2；HCl（或 H2SO4）",
+    "values": [
+     "D",
+     "无机材料",
+     "4HF + SiO2 = SiF4↑ + 2H2O",
+     "H2O",
+     "O2",
+     "HCl（或 H2SO4）"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）“强水”是历史上对一些特别具有强腐蚀性的液体的古称，浓硝酸和浓盐酸的混合物被称为王水，它能溶解包括黄金在内的贵金属，具有极强腐蚀性。因此选择D。\n（2）玻璃是一种主要由二氧化硅构成的无机非金属材料，尽管其稳定，但氢氟酸能与二氧化硅反应生成四氟化硅气体和水，化学反应方程式为：4HF + SiO2 = SiF4↑ + 2H2O。\n（3）铁生锈是铁与水和氧气接触而发生的缓慢氧化反应形成氧化铁，通常的锈蚀。除去铁锈，常用盐酸（HCl）或硫酸（H2SO4）因为这些酸可与氧化铁反应，将其转化为可溶性的化合物。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "金属材料和非金属材料",
+     "探究铁生锈的条件",
+     "酸的通性"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1044",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在日常生活中，许多物品都与水银相关，其中包括体温计。小宇同学偶感风寒，在用体温计时不慎将其摔破，银色的小珠散落了一地。该如何进行清理？小宇通过网络查找，得到了以下关于水银的信息，依据这些资料回答问题：\n水银(汞)的化学式是Hg，它在常温下呈银白色液态，具有高密度、易挥发以及良好的吸附性，不溶于水。汞主要以硫化汞(朱砂)的形式存在，古代就能通过空气中加热提取汞，收集蒸汽并冷凝得到金属汞，其过程会形成一种有刺激性气味的气体。汞及大多数汞化合物是有毒的，汞可以与硫反应生成难溶于水的无毒硫化汞。\n(1)硫化汞的化学式是HgS，其中硫离子的符号为__。\n(2)写出古代用朱砂提取汞的化学方程式：__。\n(3)小宇关掉所有热源并开窗通风，这种处理方法说明水银具有什么物理性质__；\n(4)小宇戴着手套用小勺把水银收集到装有水的玻璃瓶中，并在难以收集的细小水银珠上撒硫粉以降低危害，他的依据是__(用化学方程式表示)。",
+   "options": [],
+   "answer": {
+    "value": "S2-；HgS+O2$\\begin{matrix} \\underline{\\underline{\\text{ }\\!\\!\\Delta\\!\\!\\text{ }}} \\\\ {} \\\\\\end{matrix}$Hg+SO2；易挥发且吸附性良好；Hg+S=HgS",
+    "values": [
+     "S2-",
+     "HgS+O2$\\begin{matrix} \\underline{\\underline{\\text{ }\\!\\!\\Delta\\!\\!\\text{ }}} \\\\ {} \\\\\\end{matrix}$Hg+SO2",
+     "易挥发且吸附性良好",
+     "Hg+S=HgS"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)硫化汞化学式HgS中的硫离子符号是S2-。\n(2)古代通过加热朱砂在空气中提取汞的化学反应方程式为：HgS+O2$\\begin{matrix} \\underline{\\underline{\\text{ }\\!\\!\\Delta\\!\\!\\text{ }}} \\\\ {} \\\\\\end{matrix}$Hg+SO2。此过程通过加热分解朱砂得到汞和二氧化硫气体。\n(3)由于水银易挥发且具有良好的吸附性，因此在处理时应关闭热源以防止其挥发，并通过开窗通风稀释室内汞的浓度，以保护人体健康。\n(4)小宇依据汞与硫发生反应生成难溶于水的无毒硫化汞(Hg+S=HgS)的特性，用硫粉处理细小的水银珠。这种方法能够将有毒的水银转化为无毒的硫化汞，减少对环境和健康的危害。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写",
+     "离子符号的含义及书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1045",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "文本内容: 空气质量是生活质量的关键要素。\n(1)“在高空中是地球的保护伞，而在身边却可能是健康隐患。”对于臭氧(O3)在环境中的作用需要辩证地看待。①高空的臭氧层能够吸收紫外线，有学者认为氟利昂进入高空大气后会产生氯原子(Cl)，并引发以下反应：① Cl + O3 = ClO + O2，② 2ClO = 2Cl + O2。氯原子加速了上述转化过程的总反应速度，但其自身的质量和化学性质在总反应前后没有发生变化，它的作用是__，该转化过程总反应的化学方程式为__。\n②地面的臭氧是一种空气污染物，臭氧属于__(填“单质”或“化合物”)，O3 表示一个__(填“原子”“分子”或“离子”)。\n(2)有人说，你吸入的空气中的某个氧原子可能来自数百万年前某只恐龙的身体。这个观点的含义是__。(填字母)\nA 分子聚集形成物质，分子在不断运动\nC 在化学变化中原子既不会生成，也不会消失\nB 原子的内部结构复杂，原子不是构成物质的最小微粒",
+   "options": [],
+   "answer": {
+    "value": "催化剂;2O3$\\rightarrow$3O2；单质;分子；C",
+    "values": [
+     "催化剂;2O3$\\rightarrow$3O2",
+     "单质;分子",
+     "C"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)首先，我们需要理解臭氧对环境有正面和负面效应。在臭氧层中，它能吸收紫外线保护地球，但氟利昂进入高层大气后，会释放出氯原子。在反应过程中，氯原子 (Cl) 和臭氧 (O3) 反应生成氯氧和氧气（反应式：Cl + O3 = ClO + O2）。随后，氯氧 (ClO) 进一步反应生成氯原子和氧气（反应式：2ClO = 2Cl + O2）。氯原子在反应过程中起到加速反应速率的作用，但自身质量和化学性质不变，其作用为“催化剂”。因此，这个化学过程的总反应为：2O3 (催化剂: Cl) → 3O2。②臭氧（O3）由相同元素（氧）组成，所以属于单质。O3 表示一个分子，而不是单个原子或离子。\n(2)这段话意指原子在化学变化中不生成或消失。即使经过漫长的时间，不同原子通过化学反应形成不同的分子并存在于不同物体内，因此答案选择C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "化学方程式的书写",
+     "单质和化合物的定义和区别",
+     "化学式、分子式及涵义"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1047",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某化学研究小组在地面收集了一些刚刚降下的雨水样品，并使用pH计（用于测量pH的仪器）每隔几分钟检测一次pH值，得到了如下数据表：\n检测时间\n5:05\n5:10\n5:15\n5:20\n5:25\n5:30\npH值\n4.95\n4.94\n4.93\n4.88\n4.86\n4.85\n（1）所收集的雨水__（填写“是”或“不是”）酸雨。\n（2）在测量期间，雨水的酸性逐渐__。\n（3）调查发现，燃烧煤时会产生SO2，据此推断煤中肯定含有__（填写一种元素符号）；SO2在空气中的转化过程为：$\\text{S}{{\\text{O}}_{\\text{2}}}\\xrightarrow{{{\\text{H}}_{\\text{2}}}\\text{O}}{{\\text{H}}_{\\text{2}}}\\text{S}{{\\text{O}}_{\\text{3}}}$（亚硫酸）$\\xrightarrow{{{\\text{O}}_{\\text{2}}}}{{\\text{H}}_{\\text{2}}}\\text{S}{{\\text{O}}_{\\text{4}}}$（硫酸），硫酸的酸性比亚硫酸强。请写出亚硫酸转化为硫酸的化学方程式__。",
+   "options": [],
+   "answer": {
+    "value": "是；增强；S；2H2SO3+O2=2H2SO4",
+    "values": [
+     "是",
+     "增强",
+     "S",
+     "2H2SO3+O2=2H2SO4"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据酸雨的定义，雨水的pH值低于5.6可被视为酸雨。由于检测数据显示雨水的pH值在4.85到4.95之间，因此，这场雨属于酸雨。\n（2）pH值的下降意味着酸性增强；在测试期间，雨水的pH值从4.95降至4.85，表明酸性逐渐增强。\n（3）因为煤燃烧会产生SO2，所以可以推断煤中含有元素硫（符号S）。在大气中，SO2转化为H2SO3（亚硫酸），然后在氧气的作用下转化为H2SO4（硫酸）。化学方程式为：2H2SO3 + O2 = 2H2SO4。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "溶液酸碱性及pH相关关系",
+     "酸碱性对生命活动和农作物生长的影响"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1049",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "以下表格列出了100克某品牌酸奶的主要营养成分，请回答问题。\n主要营养成分\n蛋白质\n脂肪\n碳水化合物\n钠\n钙\n含量\n3.2克\n3.6克\n11.9克\n60毫克\n80毫克\n（1）钙元素是人体必须的常量元素，青少年如果缺乏钙，会导致__。\nA坏血病         B夜盲症         C佝偻病        D贫血症\n（2）表中能为人体提供能量的营养成分包括__、脂肪和蛋白质。\n（3）在人体内，葡萄糖（C6H12O6）在酶的作用下与氧气反应生成水和二氧化碳，请写出该反应的化学方程式__。",
+   "options": [],
+   "answer": {
+    "value": "C；碳水化合物；$\\text{C}_{6}\\text{H}_{12}\\text{O}_{6}+6\\text{O}_{2}\\rightarrow 6\\text{CO}_{2}+6\\text{H}_{2}\\text{O}$",
+    "values": [
+     "C",
+     "碳水化合物",
+     "$\\text{C}_{6}\\text{H}_{12}\\text{O}_{6}+6\\text{O}_{2}\\rightarrow 6\\text{CO}_{2}+6\\text{H}_{2}\\text{O}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）钙元素是青少年成长过程中不可或缺的，如果青少年缺钙，会导致佝偻病；对于中老年人，缺钙可能导致骨质疏松。因此答案是C。（2）碳水化合物、脂肪和蛋白质是人体的主要供能营养成分。根据表中数据显示，每100克酸奶中这些营养成分均有体现，所以能为人体提供能量的营养成分有碳水化合物、脂肪和蛋白质。（3）葡萄糖（C6H12O6）在酶的作用下，通过有氧呼吸与氧气发生反应，生成水和二氧化碳，化学方程式为$\\text{C}_{6}\\text{H}_{12}\\text{O}_{6}+6\\text{O}_{2}\\rightarrow 6\\text{CO}_{2}+6\\text{H}_{2}\\text{O}$。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "糖类的组成与作用",
+     "某些元素的缺乏症"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1059",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某品牌84消毒液产品部分信息如下表所示。\n84消毒液\n产品特点：主要成分为次氯酸钠(NaClO)，有效氯的质量分数为5.1%～6.9%。\n餐具消毒：使用有效氯的质量分数为0.04%的消毒液浸泡20分钟，之后用自来水冲洗干净。\n注意事项：①仅供外用，使用前需稀释。\n②不可与酸性产品（如厕所清洁类产品）共同使用。\n①根据表中信息，将含6.0%有效氯的84消毒液与水按质量比1：__稀释后可用于餐具消毒。\n②若将厕所清洁剂（主要成分为盐酸）与84消毒液混合，会产生有毒氯气(Cl2)。填完整该反应的化学方程式：$\\text{2HCl+NaClO= }\\!\\!\\_\\!\\!\\text{  }\\!\\!\\_\\!\\!\\text{  }\\!\\!\\_\\!\\!\\text{ +C}{{\\text{l}}_{\\text{2}}}\\uparrow \\text{+}{{\\text{H}}_{\\text{2}}}\\text{O}$__。",
+   "options": [],
+   "answer": {
+    "value": "149；NaCl",
+    "values": [
+     "149",
+     "NaCl"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)为了获得0.04%有效氯的餐具消毒液，我们需计算稀释时加入的水量。假设取1克6.0%有效氯的84消毒液，其中0.06克是有效氯。把有效氯的质量稀释到0.04%，需计算加入水的质量。利用'稀释前后溶质质量不变'的原则，设加入水的质量为a克，建立以下方程 $1\\mathrm{g} \\times 6\\% = (a+1\\mathrm{g}) \\times 0.04\\%$，解得 $a = 149\\mathrm{g}$。\n(2)为了写出盐酸（HCl）与次氯酸钠（NaClO）反应生成氯气（Cl2）的化学方程式，我们需要确保反应前后的原子数守恒。反应前后氢、氯和氧原子数量需相等，生成物包括氯原子和钠原子，反应生成氯气和水，其他生成物为NaCl。方程式为 $\\text{2HCl+NaClO= NaCl +Cl}{{\\text{2}}}\\uparrow \\text{+}{{\\text{H}}_{\\text{2}}} \\text{O}$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "有关溶液浓缩、稀释的计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1065",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在疫情期间，一家食品企业向医院捐赠了一批“即热米饭”，这类“即热米饭”是利用氧化钙和水的反应来产生热量的，请你写出这个化学反应方程式__；并指出这个反应属于__（填写基本反应类型）。",
+   "options": [],
+   "answer": {
+    "value": "CaO + H2O = Ca(OH)2；化合反应",
+    "values": [
+     "CaO + H2O = Ca(OH)2",
+     "化合反应"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先要明确氧化钙(CaO)是生石灰，与水(H2O)反应生成氢氧化钙(Ca(OH)2)，并且放出大量热量。这一反应的化学方程式是：CaO + H2O = Ca(OH)2。在这个过程中，氧化钙与水结合生成一种新物质氢氧化钙，符合多种物质合并成一种新物质的特点，因此该反应属于化合反应。考点：理解生石灰与水反应并掌握化合反应的特征。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化合反应",
+     "化学方程式的书写",
+     "生石灰的性质及用途"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1068",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "请根据以下关于打火机燃料的主要成分——丁烷（C4H10）的描述，回答问题: \n① 丁烷在常温下为无色气体；② 丁烷在压缩或冷却后变成无色液体；③ 丁烷有急性毒性；④ 丁烷在空气中燃烧时产生二氧化碳和水，并释放大量热量。\n（1）请根据描述将序号填入空格：属于物理性质的是___，属于化学性质的是___。\n（2）请写出描述④中反应的化学方程式___。",
+   "options": [],
+   "answer": {
+    "value": "①②；③④；2C4H10 + 13O2 → 点燃 → 8CO2 + 10H2O",
+    "values": [
+     "①②",
+     "③④",
+     "2C4H10 + 13O2 → 点燃 → 8CO2 + 10H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）物理性质指不改变物质的化学本质的性质，而化学性质指物质在化学反应中表现出的特性。①和②描述了丁烷的物理状态，属于物理性质；③和④涉及丁烷的毒性及燃烧反应，属于化学性质。\n（2）根据丁烷在空气中燃烧生成二氧化碳和水并释放热量的描述，化学方程式可以表示为：2C4H10 + 13O2在点燃条件下生成8CO2和10H2O。书写化学方程式时要平衡反应物和生成物的物质的量，确保遵守质量守恒定律。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1072",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "2020年6月23日，我国“长三乙”火箭成功发射，将第55颗北斗卫星送入预订轨道，完成了北斗导航系统的组建任务。火箭的第三级燃料采用液氢和液氧的混合物，请从微观角度进行分析：\n(1)分离液态空气获得液氧的过程是__(填“物理变化”或“化学变化”)，判断依据是__，最先分离出来的气体主要成分是__(写出具体分子名称)。\n(2)液氢在液化过程中，__发生变化。\n(3)氢气和氧气表现出不同化学性质的原因是__，他们之间发生反应的本质是__，其化学方程式表示为__。",
+   "options": [],
+   "answer": {
+    "value": "物理变化；分子结构不变；氮分子；分子间距离；分子构成差异；氢原子与氧原子的重新排列组合；2H2+O2$\\underline{点燃}$2H2O",
+    "values": [
+     "物理变化",
+     "分子结构不变",
+     "氮分子",
+     "分子间距离",
+     "分子构成差异",
+     "氢原子与氧原子的重新排列组合",
+     "2H2+O2$\\underline{点燃}$2H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）从微观角度看，液态空气中的氮分子和氧分子在分离过程中保持不变，这表明这是一个物理变化。工业生产中，通过液态氮和液态氧的沸点差别进行分馏，较低沸点的氮气会更早挥发。该过程中，气体微粒的化学结构没有变化，所以依据是分子结构不变，最先分离出来的主要是氮分子。\n（2）当氢气由气态变为液态时，氢分子之间的间距减小，但没有新物质形成，这是物理变化。\n（3）氢气和氧气具有不同的分子构成，这是它们化学性质不同的原因。化学反应主要涉及原来键的断裂和新键的形成，即原子的重新排列组合。在此过程中，氢分子裂解为氢原子，氧分子裂解为氧原子，然后重新组合形成水，这可由化学方程式表示为：2H2 + O2 $\\underline{点燃}$ 2H2O。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学方程式的书写",
+     "微粒的观点解释某些常见现象",
+     "氢气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1082",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "“嫦娥五号“上使用的仍然成为世界关注焦点的记忆合金、SiC颗粒增强铝基复合材料和高性能芳纶纤维等材料。\n（1）下列选项中，哪一项是有机合成材料（填序号）。\nA. 芳纶纤维                B. 记忆合金                   C. 羊毛\n（2）SiC硬度极大，类似金刚石，其构成的基本粒子是__ （填序号）。\nA. 原子                 B. 分子              C. 离子\n（3）工业中制取记忆合金中的钛时，钛铁矿（主要成分FeTiO3）与热浓硫酸反应，生成硫酸钛[Ti(SO4)2]、硫酸亚铁和一种氧化物，且反应过程中元素的化合价不变。硫酸钛中钛元素的化合价是__，相应的化学方程式为__。",
+   "options": [],
+   "answer": {
+    "value": "A；A；+4；$\\text{FeTiO}_{\\text{3}}\\text{+3H}_{\\text{2}}\\text{SO}_{\\text{4}}\\text{(}浓\\text{)}\\begin{matrix}\\underline{\\underline{\\Delta }}\\\\\\end{matrix}\\text{FeSO}_{\\text{4}}\\text{+Ti(SO}_{\\text{4}})\\text{}_{\\text{2}}\\text{+3H}_{\\text{2}}\\text{O}$",
+    "values": [
+     "A",
+     "A",
+     "+4",
+     "$\\text{FeTiO}_{\\text{3}}\\text{+3H}_{\\text{2}}\\text{SO}_{\\text{4}}\\text{(}浓\\text{)}\\begin{matrix}\\underline{\\underline{\\Delta }}\\\\\\end{matrix}\\text{FeSO}_{\\text{4}}\\text{+Ti(SO}_{\\text{4}})\\text{}_{\\text{2}}\\text{+3H}_{\\text{2}}\\text{O}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）判断是否为有机合成材料：记忆合金属于金属材料，羊毛是天然材料，而芳纶纤维是人工合成的纤维，因此选项A符合题意。\\n（2）SiC的硬度令人惊叹，其结构类似于金刚石，而金刚石是由原子构成的，因此SiC也是由原子构成的。故选A。\\n（3）确定硫酸钛中钛元素的化合价：硫酸根离子的化合价为-2，设钛元素的化合价为x，列式为 x+(-2)×2=0，求得 x=+4。根据质量守恒定律，钛铁矿与热浓硫酸反应生成硫酸钛、硫酸亚铁和水，化学方程式为：$\\text{FeTiO}_{\\text{3}}\\text{+3H}_{\\text{2}}\\text{SO}_{\\text{4}}\\text{(}浓\\text{)}\\begin{matrix}\\underline{\\underline{\\Delta }}\\\\\\end{matrix}\\text{FeSO}_{\\text{4}}\\text{+Ti(SO}_{\\text{4}})\\text{}_{\\text{2}}\\text{+3H}_{\\text{2}}\\text{O}$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化合价代数和的计算与应用",
+     "塑料、合成橡胶、合成纤维"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1098",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "请用化学术语回答以下问题：\n（1）三个铝原子的表示__。\n（2）空气中含量最高的单质气体__。\n（3）稀盐酸与铁锈的反应方程式__。\n（4）硝酸钾中的负离子__。",
+   "options": [],
+   "answer": {
+    "value": "3Al；N2；Fe2O3+6HCl=2FeCl3+3H2O；NO3-",
+    "values": [
+     "3Al",
+     "N2",
+     "Fe2O3+6HCl=2FeCl3+3H2O",
+     "NO3-"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 表示三个铝原子应该在铝元素符号Al前添加基数3，所以写作3Al。\\n (2) 空气中含量最多的单质气体是氮气，约占78%的体积比例，它的化学符号是N2。\\n (3) 稀盐酸与铁锈反应时，铁锈的主要成分是三氧化二铁（Fe2O3），与盐酸（HCl）反应生成氯化铁（FeCl3）和水（H2O），平衡后的化学方程式是：Fe2O3+6HCl=2FeCl3+3H2O。\\n (4) 硝酸钾（KNO3）包含钾离子（K+）和硝酸根离子（NO3-），其中负离子是硝酸根离子NO3-。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "离子符号的含义及书写",
+     "元素符号书写及含义",
+     "空气各成分及其体积分数"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1101",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "根据题意写出以下反应的化学方程式：\n（1）白磷在氧气中燃烧__。\n（2）铁与盐酸反应__。\n（3）氯化铁与氢氧化钠反应__。",
+   "options": [],
+   "answer": {
+    "value": "4P+5O2→2P2O5；Fe+2HCl=FeCl2+H2↑；FeCl3+3NaOH=Fe(OH)3↓+3NaCl",
+    "values": [
+     "4P+5O2→2P2O5",
+     "Fe+2HCl=FeCl2+H2↑",
+     "FeCl3+3NaOH=Fe(OH)3↓+3NaCl"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "书写化学方程式需要明确反应物和生成物及其数量关系。分析步骤如下：\n（1）确定白磷燃烧的反应物为白磷(P)和氧气(O2)，生成物为五氧化二磷(P2O5)。经过配平，得到方程式为4P+5O2→2P2O5，需注明反应条件为点燃。\n（2）对铁和盐酸的反应，初始方程式为Fe+HCl→FeCl2+H2。配平后得到Fe+2HCl→FeCl2+H2↑，其中↑表示气体产生。\n（3）对于氯化铁和氢氧化钠的反应，反应物是FeCl3和NaOH，生成物是Fe(OH)3和NaCl。配平后方程式为FeCl3+3NaOH→Fe(OH)3↓+3NaCl，其中↓表示沉淀物的形成。\n书写过程中，用到了化学反应原理和原子守恒原则，确保方程式的表述正确、完整。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "物质与氧气反应的共性分析",
+     "酸的通性"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1103",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "锰被广泛用于冶金工业中的增效剂。使用以碳酸锰矿(主要成分为MnCO3，含有FeCO3、NiCO3等杂质)为基础的工艺流程来生产纯金属锰如下：\n(1)在“酸溶”步骤中，碳酸锰和硫酸发生反应，写出其化学方程式__。\n(2)在“除铁”步骤中，首先加入MnO2，反应的化学方程式为：MnO2+2FeSO4+2X=MnSO4+2H2O+Fe2(SO4)3，请补全X的化学式__。\n(3)在“电解”过程中，电解槽的阳极发生氧化反应，阴极发生还原反应，那么金属锰将在电解槽的__(填“阳极”或“阴极”)析出。",
+   "options": [],
+   "answer": {
+    "value": "MnCO3+H2SO4=MnSO4+CO2↑+H2O；H2SO4；阴极",
+    "values": [
+     "MnCO3+H2SO4=MnSO4+CO2↑+H2O",
+     "H2SO4",
+     "阴极"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)通过分析反应物和生成物可以得出，碳酸锰和硫酸反应生成硫酸锰、二氧化碳和水，化学方程式为：MnCO3+H2SO4=MnSO4+CO2↑+H2O。\n(2)在“除铁”步骤中，反应物包括MnO2和FeSO4，通过加入X生成MnSO4、H2O和Fe2(SO4)3。根据反应前后元素守恒和氧化数变化，X应为硫酸，从而化学方程式为：MnO2+2FeSO4+2H2SO4=MnSO4+2H2O+Fe2(SO4)3。\n(3)在电解过程中，阳极发生失电子的氧化反应，阴极发生得电子的还原反应，因此生成金属锰在电解槽的阴极上析出。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "根据方程式推测化学式"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1106",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "为了减缓温室效应，中国计划在2060年实现‘碳中和’的目标。碳排放存在于各个环节，以手机生产为例。请回答以下问题：\n（1）制造手机中的塑料、金属等材料会产生二氧化碳。\n①塑料是属于哪种材料？\nA 金属材料\nB 合成有机高分子材料\nC 天然有机高分子材料\nD 无机非金属材料\n②在工业中使用一氧化碳与赤铁矿（主要成分Fe2O3）进行还原反应来提取铁时会生成CO2，请写出该反应的化学方程式：__。\n（2）手机的运输过程中使用的交通工具会消耗化石燃料。\n①化石燃料包括天然气、煤和什么？__\n②‘CNG’汽车以天然气为燃料，产生二氧化碳的化学方程式是__。\n（3）实现‘碳中和’需要一方面减少二氧化碳排放，另一方面尽可能吸收不可避免的碳排放。请提供一种自然界中能够吸收二氧化碳的化学方程式：__。",
+   "options": [],
+   "answer": {
+    "value": "B；3CO+Fe2O3\\xrightarrow{高温}3CO2+2Fe；石油；CH4+2O2\\xrightarrow{点燃}CO2+2H2O；6CO2+6H2O\\xrightarrow{光照，叶绿素}C6H12O6+6O2",
+    "values": [
+     "B",
+     "3CO+Fe2O3\\xrightarrow{高温}3CO2+2Fe",
+     "石油",
+     "CH4+2O2\\xrightarrow{点燃}CO2+2H2O",
+     "6CO2+6H2O\\xrightarrow{光照，叶绿素}C6H12O6+6O2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①塑料是一种合成有机高分子材料，故正确答案是B。合成有机高分子材料是通过化学方法制造的，不包括天然有机高分子材料、金属材料或无机非金属材料；②在工业中，赤铁矿与一氧化碳在高温下反应生成铁和二氧化碳，它的化学方程式是3CO+Fe2O3\\xrightarrow{高温}3CO2+2Fe；\n（2）①化石燃料包括石油、天然气和煤，因此答案是石油；②‘CNG’汽车燃烧天然气（主要成分是甲烷），其燃烧的化学方程式为CH4+2O2\\xrightarrow{点燃}CO2+2H2O；\n（3）植物通过光合作用吸收二氧化碳，在光照和叶绿素的作用下，二氧化碳和水反应生成葡萄糖和氧气，化学方程式为6CO2+6H2O\\xrightarrow{光照，叶绿素}C6H12O6+6O2。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "工业炼铁的原理及装置",
+     "化石燃料的形成及现状",
+     "甲烷的燃烧"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1127",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "请用化学方程式解释以下现象。\n（1）尽管铝具有较强的化学活性，但为什么铝制品具有良好的抗腐蚀性？__。\n（2）为什么在医疗上常用碳酸氢钠来治疗胃酸过多？__。",
+   "options": [],
+   "answer": {
+    "value": "4Al + 3O2 = 2Al2O3；NaHCO3 + HCl = NaCl + H2O + CO2↑",
+    "values": [
+     "4Al + 3O2 = 2Al2O3",
+     "NaHCO3 + HCl = NaCl + H2O + CO2↑"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）铝的化学活性很强，在空气中容易与氧气发生反应，生成一层致密的氧化铝保护膜，这层保护膜能够防止铝继续与其他物质发生反应，起到抗腐蚀的作用。反应方程式为：4Al + 3O2 = 2Al2O3。这一化学反应说明了铝与氧气反应生成的氧化铝保护膜，是铝抗腐蚀的原因。\n（2）在医疗上，碳酸氢钠（俗称小苏打）用于中和过多的胃酸时，会与胃液中的盐酸发生反应，生成氯化钠、水和二氧化碳气体。反应方程式为：NaHCO3 + HCl = NaCl + H2O + CO2↑。这一反应通过释放二氧化碳气体，减少了胃酸的浓度，从而有效地缓解胃酸过多的问题。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "铝与氧气反应原理及探究",
+     "碳酸氢钠、碳酸钠、碳酸钙"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1136",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "根据英国《新科学家》杂志的报道，以色列的科学家研发了一种车用制氢装置，该装置的制氢原理如下：在高温下，硼（B）与水反应，生成氢氧化硼（B(OH)3）和氢气。由于氢气不易储存，可以将其转化为固态氢化物（如氢化钠等）。请写出车用制氢装置中生成氢气的化学方程式：__。这种反应属于__反应。（请填写基本反应类型）",
+   "options": [],
+   "answer": {
+    "value": "2B+6H2O\\begin{matrix} \\underline{\\underline{高温}} \\\\ {} \\\\\\end{matrix}2B(OH)3+3H2↑；置换",
+    "values": [
+     "2B+6H2O\\begin{matrix} \\underline{\\underline{高温}} \\\\ {} \\\\\\end{matrix}2B(OH)3+3H2↑",
+     "置换"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分析该制氢反应过程，首先需要根据题目描述写出化学方程式。已知硼（B）为单质，水（H2O）为化合物，它们在高温条件下反应生成新的化合物氢氧化硼（B(OH)3）及新的单质氢气（H2）。具体的反应方程式为：2B+6H2O\\begin{matrix} \\underline{\\underline{高温}} \\\\ {} \\\\\\end{matrix}2B(OH)3+3H2↑。其次，确定该反应类型，单质和化合物反应生成另一种单质和化合物，这符合置换反应的特征，因此这是一个置换反应。需注意，氢气由于在常温常压下为气态，方程式中用↑符号表示其生成并向上逸出。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "置换反应",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1150",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "问题：请写出下列反应的化学方程式\n(1) 铝在空气中被氧化的化学方程式。\n(2) 一氧化碳与氧化铁在高温下的反应方程式。\n(3) 氢氧化钠与盐酸中和反应的方程式。",
+   "options": [],
+   "answer": {
+    "value": "4Al + 3O2 = 2Al2O3；Fe2O3 + 3CO \\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array} 2Fe + 3CO2；NaOH + HCl = NaCl + H2O",
+    "values": [
+     "4Al + 3O2 = 2Al2O3",
+     "Fe2O3 + 3CO \\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array} 2Fe + 3CO2",
+     "NaOH + HCl = NaCl + H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 铝 (Al) 是一种非常活泼的金属，能够在空气中与氧气 (O2) 反应生成氧化铝 (Al2O3)。该反应的化学方程式为 4Al + 3O2 = 2Al2O3。\n(2) 在高温条件下，一氧化碳 (CO) 可以作为还原剂将氧化铁 (Fe2O3) 还原成铁 (Fe)，同时生成二氧化碳 (CO2)。这个反应的化学方程式是 Fe2O3 + 3CO \\begin{array}{c}\\underline{\\underline{\\mathrm{高温}}}\\\\\\end{array} 2Fe + 3CO2。\n(3) 氢氧化钠 (NaOH) 和盐酸 (HCl) 发生中和反应，生成氯化钠 (NaCl) 和水 (H2O)。这个典型的酸碱中和反应的化学方程式为 NaOH + HCl = NaCl + H2O。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "铝与氧气反应原理及探究",
+     "一氧化碳还原氧化铁实验及注意事项",
+     "中和反应的概念及微观本质"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1162",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "化学在我们的日常生产和生活中起着重要作用\n（1）在“蛋糕、胡萝卜、椰子油”中，蛋白质含量最高的是__。\n（2）我们要时刻注意生活安全，以下灭火措施不正确的是__。\nB炒菜时油锅着火—盖上锅盖\nA在图书馆内图书着火—用高压水枪灭火\nC电气线路老化短路导致火灾—先切断电源，再使用干粉灭火器灭火\n（3）酒精在空气中燃烧会释放大量热量，可作为酒精灯、内燃机等的燃料，请写出酒精在空气中燃烧的化学方程式__。\n（4）燃煤工业产生的二氧化硫是大气污染物之一，二氧化硫在空气中反应生成的物质溶于雨水后可形成__，为了减少空气污染，工业上将二氧化硫与氧化钙、氧气共同反应生成硫酸钙，写出其化学方程式__。",
+   "options": [],
+   "answer": {
+    "value": "蛋糕；A；${{C}_2{{H}_5OH + 3O}_2\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\end{matrix}2CO}_2 + 3H_2O$；酸雨；$2CaO+2SO}_2 + O}_2\\begin{matrix} \\underline{\\underline{高温}} \\\\ {} \\end{matrix}2CaSO}_4$",
+    "values": [
+     "蛋糕",
+     "A",
+     "${{C}_2{{H}_5OH + 3O}_2\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\end{matrix}2CO}_2 + 3H_2O$",
+     "酸雨",
+     "$2CaO+2SO}_2 + O}_2\\begin{matrix} \\underline{\\underline{高温}} \\\\ {} \\end{matrix}2CaSO}_4$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)‘蛋糕’中富含蛋白质，而胡萝卜主要含有丰富的维生素，椰子油则含有较多的油脂。\n（2）选项A是错误的，因为在图书馆内使用高压水枪灭火可能会对图书造成较大的水损害，应该使用不留痕迹的二氧化碳灭火器。选项B、C的灭火处理方法是正确的。\n（3）酒精完全燃烧生成二氧化碳和水，反应方程式为：${{C}_2{{H}_5OH + 3O}_2\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\end{matrix}2CO}_2 + 3H_2O}。 \n（4）燃煤产生的二氧化硫会形成酸雨，通过与水和氧气反应生成硫酸。减少空气污染可以通过用氧化钙与二氧化硫、氧气反应生成硫酸钙，其化学反应方程式为：$2CaO+2SO}_2 + O}_2\\begin{matrix} \\underline{\\underline{高温}} \\\\ {} \\end{matrix}2CaSO}_4$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "蛋白质",
+     "灭火原理与方法",
+     "常用的灭火器相关知识"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1163",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "请写出以下反应的化学方程式。\n（1）硫在氧气中燃烧形成__。\n（2）氢气与氧化铜在加热条件下反应生成__。\n（3）碳酸氢钠与稀盐酸反应生成__。",
+   "options": [],
+   "answer": {
+    "value": "（1）$\\text{S+O}_{\\text{2}}\\rightarrow\\text{SO}_{\\text{2}}$；（2）${{\\text{H}}_{\\text{2}}}\\text{+CuO}\\xrightarrow{\\Delta}\\text{Cu+}{{\\text{H}}_{\\text{2}}}\\text{O}$；（3）$\\text{HCl+NaHC}{{\\text{O}}_{3}}\\rightarrow\\text{NaCl+}{{\\text{H}}_{\\text{2}}}\\text{O+C}{{\\text{O}}_{2}}\\uparrow$",
+    "values": [
+     "（1）$\\text{S+O}_{\\text{2}}\\rightarrow\\text{SO}_{\\text{2}}$",
+     "（2）${{\\text{H}}_{\\text{2}}}\\text{+CuO}\\xrightarrow{\\Delta}\\text{Cu+}{{\\text{H}}_{\\text{2}}}\\text{O}$",
+     "（3）$\\text{HCl+NaHC}{{\\text{O}}_{3}}\\rightarrow\\text{NaCl+}{{\\text{H}}_{\\text{2}}}\\text{O+C}{{\\text{O}}_{2}}\\uparrow$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）硫在氧气中燃烧生成二氧化硫。这个反应是典型的氧化反应，其中硫与氧气结合生成二氧化硫，化学方程式为$\\text{S+O}_{\\text{2}}\\rightarrow\\text{SO}_{\\text{2}}$。\\\\n（2）氢气与氧化铜在加热条件下反应生成铜和水。氢气作为还原剂，能够将氧化铜还原为铜，这一反应需要加热条件，化学方程式为${{\\text{H}}_{\\text{2}}}\\text{+CuO}\\xrightarrow{\\Delta}\\text{Cu+}{{\\text{H}}_{\\text{2}}}\\text{O}$。\\\\n（3）碳酸氢钠与稀盐酸反应生成氯化钠、水和二氧化碳。这是酸碱中和反应，其中生成的二氧化碳会以气体形式逸出，化学方程式为$\\text{HCl+NaHC}{{\\text{O}}_{3}}\\rightarrow\\text{NaCl+}{{\\text{H}}_{\\text{2}}}\\text{O+C}{{\\text{O}}_{2}}\\uparrow$。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "硫在氧气中燃烧及其实验",
+     "氢气",
+     "酸的通性"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1175",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "完成下列反应方程式\n（1）碳在氧气不充足时燃烧__。\n（2）碳酸氢钠遇稀盐酸反应__。\n（3）氢氧化钠与盐酸溶液的反应__。",
+   "options": [],
+   "answer": {
+    "value": "1. $2\\mathrm{C}+\\mathrm{O}_{2}\\overset{\\mathrm{点燃}}{=}2\\mathrm{CO}$；2. $\\mathrm{NaHCO}_{3}+\\mathrm{HCl}=\\mathrm{NaCl}+\\mathrm{H}_{2}\\mathrm{O}+\\mathrm{CO}_{2}\\uparrow $；3. $\\mathrm{NaOH}~ +~ \\mathrm{HCl}=~ \\mathrm{NaCl}+\\mathrm{H}_{2}\\mathrm{O}$",
+    "values": [
+     "1. $2\\mathrm{C}+\\mathrm{O}_{2}\\overset{\\mathrm{点燃}}{=}2\\mathrm{CO}$",
+     "2. $\\mathrm{NaHCO}_{3}+\\mathrm{HCl}=\\mathrm{NaCl}+\\mathrm{H}_{2}\\mathrm{O}+\\mathrm{CO}_{2}\\uparrow $",
+     "3. $\\mathrm{NaOH}~ +~ \\mathrm{HCl}=~ \\mathrm{NaCl}+\\mathrm{H}_{2}\\mathrm{O}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 碳在氧气不足的环境中燃烧时，生成一氧化碳而不是二氧化碳。化学方程式为：$2\\mathrm{C}+\\mathrm{O}_{2}\\overset{\\mathrm{点燃}}{=}2\\mathrm{CO}$。\n(2) 当碳酸氢钠与稀盐酸反应时，生成氯化钠、水和二氧化碳气体（用上升箭头表示）。化学方程式为：$\\mathrm{NaHCO}_{3}+\\mathrm{HCl}=\\mathrm{NaCl}+\\mathrm{H}_{2}\\mathrm{O}+\\mathrm{CO}_{2}\\uparrow $。\n(3) 氢氧化钠与盐酸的反应是强碱与强酸的中和反应，生成氯化钠和水。化学方程式为：$\\mathrm{NaOH}~ +~ \\mathrm{HCl}=~ \\mathrm{NaCl}+\\mathrm{H}_{2}\\mathrm{O}$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1188",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "请从A～C中任选两项作答，若均作答，按前两项计。说明以下物质在特定场景中的化学反应原理。\n序号\n物质应用场景\n结合化学方程式解释原理\nA\n用盐酸去除铁锈（主要成分为Fe2O3）\n__\nB\n用赤铁矿（主要成分为Fe2O3）和一氧化碳炼铁\n__\nC\n天然气（主要成分为CH4）用作燃料\n__",
+   "options": [],
+   "answer": {
+    "value": "$\\text{Fe}_2\\text{O}_3+6\\text{HCl}=2\\text{FeCl}_3+3\\text{H}_2\\text{O}$；$\\text{Fe}_2\\text{O}_3+3\\text{CO}\\xrightarrow{高温}2\\text{Fe}+3\\text{CO}_2$；$\\text{CH}_4+2\\text{O}_2\\xrightarrow{点燃}\\text{CO}_2+2\\text{H}_2\\text{O}$",
+    "values": [
+     "$\\text{Fe}_2\\text{O}_3+6\\text{HCl}=2\\text{FeCl}_3+3\\text{H}_2\\text{O}$",
+     "$\\text{Fe}_2\\text{O}_3+3\\text{CO}\\xrightarrow{高温}2\\text{Fe}+3\\text{CO}_2$",
+     "$\\text{CH}_4+2\\text{O}_2\\xrightarrow{点燃}\\text{CO}_2+2\\text{H}_2\\text{O}$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）盐酸与氧化铁（Fe2O3）发生酸碱反应，生成氯化铁和水，化学方程式为：$\\text{Fe}_2\\text{O}_3+6\\text{HCl}=2\\text{FeCl}_3+3\\text{H}_2\\text{O}$。\n（2）赤铁矿（主要成分为Fe2O3）在高温下与一氧化碳（CO）反应，CO作为还原剂将Fe2O3还原为铁，同时CO被氧化为CO2，化学方程式为：$\\text{Fe}_2\\text{O}_3+3\\text{CO}\\xrightarrow{高温}2\\text{Fe}+3\\text{CO}_2$。\n（3）天然气（主要成分为CH4）燃烧时与氧气反应，生成二氧化碳和水，同时放出热量，化学方程式为：$\\text{CH}_4+2\\text{O}_2\\xrightarrow{点燃}\\text{CO}_2+2\\text{H}_2\\text{O}$。理解这些反应有助于日常生活中的化学应用。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "一氧化碳还原氧化铁实验及注意事项",
+     "酸的通性",
+     "甲烷的燃烧"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1224",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "材料在文明的进程中起着关键作用，它们的发展离不开化学。\n（1）有机玻璃和聚氨酯橡胶归属于__ （填字母）。\nb无机非金属材料       a金属材料       c有机高分子材料\n（2）钢筋混凝土在基础设施建设中经常使用，__（填“属于”或“不属于”）复合材料的范畴。\n（3）铝是我们日常生活中常见的金属，它能够被制成铝箔，表现了金属的__性。\n（4）碳化硅（SiC）被广泛用于功能陶瓷。在高温条件下，二氧化硅（SiO2）和石墨反应生成一种可燃气体，该反应方程式为__。",
+   "options": [],
+   "answer": {
+    "value": "c；属于；延展；\\text{SiO}_{2}+3\\text{C}\\rightarrow \\text{(高温)}\\text{SiC}+2\\text{CO}\\uparrow",
+    "values": [
+     "c",
+     "属于",
+     "延展",
+     "\\text{SiO}_{2}+3\\text{C}\\rightarrow \\text{(高温)}\\text{SiC}+2\\text{CO}\\uparrow"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）有机玻璃是一类合成塑料，主要成分是聚甲基丙烯酸甲酯，聚氨酯橡胶是高分子材料。因此，这二者都被归类为有机高分子材料。答案选择c。\n（2）复合材料是由不同特性的材料结合形成的。钢筋混凝土由钢筋和混凝土构成，具备不同材料的优势，因此它属于复合材料。答案是属于。\n（3）铝具有优秀的延展性，这一特性使得铝可以被加工成薄铝箔。答案是延展。\n（4）在高温条件下，二氧化硅和石墨反应生成碳化硅（SiC）和一氧化碳（CO）。一氧化碳是可燃的气体，对应的反应方程式为：\\text{SiO}_{2}+3\\text{C}\\rightarrow \\text{(高温)}\\text{SiC}+2\\text{CO}\\uparrow。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "金属材料和非金属材料",
+     "金属的物理通性与用途",
+     "塑料、合成橡胶、合成纤维"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1234",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "化学在药物合成领域有着重要的应用。以下是几种常见的合成药物，请根据所给信息回答问题：\n（1）解热镇痛药：阿司匹林广泛用于治疗感冒，具有解热和镇痛效果，其化学式为C9H8O4，计算其相对分子质量为__。服用褪黑素时不应同时服用含阿司匹林的药物，因为这会破坏褪黑素，导致__（填“物理”或“化学”）变化。\n（2）抗生素：青霉素是一种重要的抗生素，常用于治疗肺炎和外伤感染。青霉素钠（C16H17O4N2SNa）是常用的形式，它属于__（填“有机”或“无机”）化合物。\n（3）抗酸药：抗酸药用于缓解胃痛，通过中和胃酸来减轻不适。“胃舒平”的主要成分是氢氧化铝，服用后在胃中发生的化学反应方程式为__。",
+   "options": [],
+   "answer": {
+    "value": "180；化学；有机；Al(OH)3 + 3HCl = AlCl3 + 3H2O",
+    "values": [
+     "180",
+     "化学",
+     "有机",
+     "Al(OH)3 + 3HCl = AlCl3 + 3H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）要计算阿司匹林的相对分子质量，需要将组成阿司匹林的各元素的原子个数乘以其相对原子质量，然后相加：阿司匹林（C9H8O4）的计算方法为：12×9（碳的相对原子质量）+ 1×8（氢的相对原子质量）+ 16×4（氧的相对原子质量），总和为180。当阿司匹林与褪黑素同时服用时，会生成新物质，说明发生了化学变化。\n（2）青霉素钠含有碳元素，因此是有机化合物。\n（3）抗酸药氢氧化铝与胃酸中的盐酸发生化学反应，其化学方程式为：Al(OH)3 + 3HCl = AlCl3 + 3H2O，表明氢氧化铝与盐酸反应生成氯化铝和水。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学方程式的书写",
+     "有机物定义和常见的有机物",
+     "根据化学式计算相对分子质量"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1258",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "硫化氢（H2S）在化学研究和化工业中应用广泛。请参阅以下资料，并结合你的所学知识作答：\n资料一：硫化氢是一种无色、带臭鸡蛋气味的气体，密度大于空气，能溶解于水，并生成氢硫酸，其化学性质与稀盐酸类似。硫化氢在密闭容器中受热分解生成硫和氢气。\n资料二：在常温常压下，将硫化氢与氧气混合燃烧时，其体积比例不同生成产物也不同。当硫化氢与氧气按2∶3的体积比例混合燃烧时，恰好完全反应生成二氧化硫和水。（已知：在等温等压条件下，气体体积与气体分子数成正比）\n（1）根据资料一指出硫化氢的一种化学性质是__。\n（2）从微观角度解释氢硫酸与稀盐酸具有相似化学性质的原因__。\n（3）书写资料二中反应的化学方程式：__。",
+   "options": [],
+   "answer": {
+    "value": "易分解；溶液中都有氢离子；2H2S+3O2点燃2SO2+2H2O",
+    "values": [
+     "易分解",
+     "溶液中都有氢离子",
+     "2H2S+3O2点燃2SO2+2H2O"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）通过在密闭环境中加热实验可知，硫化氢加热后分解为硫和氢气，这反映了其化学性质。\n（2）氢硫酸与稀盐酸都在水中电离出氢离子（H+），使溶液呈酸性，因此它们具有相似的化学性质。因为酸的一大共同特点就是在水中都能释放氢离子。\n（3）根据题目资料，当硫化氢与氧气按2∶3比例混合燃烧可以完全反应生成二氧化硫和水。依据气体反应的体积分数，我们可以写出该反应的化学方程式为：$2H2S+3O2点燃2SO2+2H2O$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写",
+     "酸的通性的微观实质"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1279",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "自2008年以来，我市市民主要使用的燃料是天然气。天然气的主要成分是甲烷（CH4），它无色无味，密度小于空气，几乎不溶于水，具有可燃性。当点燃甲烷时，会观察到蓝色火焰。在火焰上方放置一个干燥的冷烧杯，烧杯内壁会形成水雾；将烧杯倒置后加入澄清的石灰水并摇动，石灰水变得浑浊。根据上述信息，回答以下问题：\n（1）甲烷的物理性质是什么？\n（2）甲烷的化学性质是什么？\n（3）写出甲烷燃烧的化学方程式。",
+   "options": [],
+   "answer": {
+    "value": "无色无味的气体，密度小于空气，几乎不溶于水；具有可燃性；$\\text{CH4} + 2O2 \\xrightarrow{点燃} CO2 + 2H2O$",
+    "values": [
+     "无色无味的气体，密度小于空气，几乎不溶于水",
+     "具有可燃性",
+     "$\\text{CH4} + 2O2 \\xrightarrow{点燃} CO2 + 2H2O$"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 物质在不改变化学成分的情况下表现出的特征称为物理性质。根据描述，甲烷是无色无味的气体，比空气轻，几乎不溶于水，这些特征属于甲烷的物理性质。\n(2) 物质在发生化学反应时表现出的特征称为化学性质。甲烷点燃后产生蓝色火焰，说明它具有可燃性，这是其化学性质的表现。\n(3) 甲烷燃烧时与氧气反应，生成二氧化碳和水。该反应的化学方程式为：$\\text{CH4} + 2O2 \\xrightarrow{点燃} CO2 + 2H2O$。烧杯内壁形成的水雾以及澄清石灰水变浑浊的现象，验证了该化学反应的发生。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写",
+     "甲烷的燃烧"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1283",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "将碳酸钙在高温下煅烧，生成氧化钙和二氧化碳。现在有一份100克的碳酸钙样品，经过一段时间的高温煅烧后，剩余固体的质量为64克。下列推断不符合客观事实的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "生成的CO2质量为36克"
+    },
+    {
+     "key": "B",
+     "text": "生成的CaO质量为64克"
+    },
+    {
+     "key": "C",
+     "text": "剩余固体中钙元素的质量百分比大于40%"
+    },
+    {
+     "key": "D",
+     "text": "剩余固体中碳元素与氧元素的质量比大于1:4"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查碳酸钙在高温煅烧后的质量变化关系及质量守恒定律。对每个选项的分析如下：A选项推断生成了36克二氧化碳，符合质量守恒定律：100克碳酸钙减去剩余的64克固体，即生成了36克二氧化碳，推断正确。B选项暗示所有剩余固体均为氧化钙CaO，通过摩尔比计算可知，生成36克二氧化碳时，对应生成的氧化钙应为56克，因此生成物中CaO的质量不可能是64克，B选项错误。C选项关于剩余固体中钙元素的质量百分比推断正确，碳酸钙中钙元素质量百分比为40%，高温煅烧后固体总质量减少而钙元素质量不变，所以剩余固体中钙元素质量百分比必然大于40%，C选项正确。D选项讨论剩余固体中碳元素与氧元素的质量比，煅烧前该比为1:4，煅烧过程中全部碳元素转化为二氧化碳，部分氧元素转化为二氧化碳，剩余的留在氧化钙中，因此剩余固体中碳与氧的质量比必然小于1:4，D选项错误。综上所述，正确答案为BD。"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1332",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下描述哪些是正确的?",
+   "options": [
+    {
+     "key": "A",
+     "text": "等质量的CO和CO2中，氧原子的质量比为11:14"
+    },
+    {
+     "key": "B",
+     "text": "密封容器中5g的CO和CO2混合气体与足量的CuO反应，生成6.6g的CO2，那么混合气中C元素与O元素的质量比是2:3"
+    },
+    {
+     "key": "C",
+     "text": "一样品包含氢氧化钾、碳酸钾和水三种成分。在常温下往该样品中加入100g浓度为14.6%的稀盐酸，恰好完全反应生成中性溶液，蒸发该溶液可得固体质量为7.45g"
+    },
+    {
+     "key": "D",
+     "text": "质量和质量分数相等的氢氧化钠溶液与稀硫酸完全反应后，所得溶液呈碱性"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查物质的定量关系以及化学反应后的产物性质。A选项解析：在CO和CO2分子中，氧原子的比例分别为16/(12+16)=4/7 和 32/(12+32)=4/11，当等质量的情况下，氧元素的质量比为(4/7)/(4/11)=11:14，因此A是正确的。B选项解析：根据CO与CuO的反应原理，5g的混合气体产生6.6g的CO2，由此推算混合气体中的C元素和O元素的质量比为9:16，而不是2:3，因此B是错误的。C选项解析：通过计算KOH与HCl和K2CO3与HCl的反应生成的KCl质量，并依稀盐酸中HCl的质量进行质量平衡计算，得到固体质量不符合题目描述，因此C是错误的。D选项解析：氢氧化钠和硫酸按1:2的质量比反应，如果它们的质量和质量分数相等，则氢氧化钠会有剩余，反应后的溶液呈碱性，因此D是正确的。综上所述，选项A和D是正确答案。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "有关质量守恒定律的计算",
+     "根据化学方程式计算反应物与生成物的质量比",
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1347",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "将16克混合KClO3和MnO2的物质加热一段时间后，测得有1/3质量的KClO3发生分解，冷却后剩余固体重量为14.08克。请问原混合物中KClO3和MnO2各多少克？",
+   "options": [],
+   "answer": {
+    "value": "12g；4g",
+    "values": [
+     "12g",
+     "4g"
+    ],
+    "expected": "12g；4g",
+    "reference": "12g；4g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，根据题干信息，加热后产生的氧气质量是加热前后固体质量的差值，即16克 - 14.08克 = 1.92克。这个质量对应的是KClO3分解产生的氧气。\\n其次，由于MnO2作为催化剂，其在反应前后质量不会变。题干说明有1/3的KClO3发生了分解。\\n假设原混合物中KClO3的质量为x克，根据质量守恒定律和化学反应方程式，我们可以建立如下比例关系： (2 KClO3) / (1/3 x) = (3 O2) / 1.92克。通过计算得出x = 12克。\\n在原混合物中除了KClO3还有MnO2，因此MnO2的质量为16克 - 12克 = 4克。\\n最终得出原混合物中KClO3和MnO2的质量分别为12克和4克。这里用到了质量守恒定律以及催化剂在反应中的质量不变原则。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "有关质量守恒定律的计算",
+     "化学方程式的书写",
+     "化学方程式有关计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1353",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "过氧化钠(Na2O2)常被用作防毒面具和潜艇供氧剂，其反应原理是过氧化钠与二氧化碳发生反应生成碳酸钠和氧气，请写出该反应的化学方程式__；如果34.4克的二氧化碳和氧气混合气体通过足量的过氧化钠吸收后，固体质量增加了5.6克，求混合气体中CO2和O2的质量比__。",
+   "options": [],
+   "answer": {
+    "value": "1. 2Na2O2 + 2CO2 = 2Na2CO3 + O2；2. 质量比为1:7.6",
+    "values": [
+     "1. 2Na2O2 + 2CO2 = 2Na2CO3 + O2",
+     "2. 质量比为1:7.6"
+    ],
+    "expected": "1. 2Na2O2 + 2CO2 = 2Na2CO3 + O2；2. 质量比为1:7.6",
+    "reference": "1. 2Na2O2 + 2CO2 = 2Na2CO3 + O2；2. 质量比为1:7.6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，我们知道过氧化钠与二氧化碳反应的化学方程式是：2Na2O2 + 2CO2 = 2Na2CO3 + O2。接下来进行质量变化分析：反应中，两个Na2O2分子和两个CO2分子生成两个Na2CO3分子和一个O2分子。需要注意的是，固体物质的增加是因为二氧化碳变成了碳酸钠。 每增加一摩尔碳酸钠就相应减少一摩尔二氧化碳和半摩尔氧气。因此，1摩尔CO2转化为Na2CO3时，质量增加为Na2CO3和CO2的摩尔质量差，即(106 - 44)克=62克。 根据题目条件，固体质量增加了5.6克，反应消耗的二氧化碳质量为：5.6克对应的CO2质量为5.6克 × (44克/摩尔) / 62克/摩尔 = 4克，这意味着原混合气体中CO2质量为4克。 已知混合气体总质量为34.4克，其中CO2质量为4克，那么O2的质量为34.4克 - 4克 = 30.4克。 因此，混合气体中CO2和O2的质量比为4克:30.4克，化简为1:7.6。 这个计算过程不仅需要运用化学方程式的质量守恒，还要用到摩尔之间的换算，整个过程是典型的化学计算题的解法，考点包括质量守恒定律和气体质量比计算。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化学方程式有关计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1366",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "肼（N2H4），也称联氨，熔点1.4℃，沸点113.5℃，暴露在空气中时间过长或短时间加热容易分解，储存时需要用氨气保护并密封。点燃时，它与助燃剂液态N2O4发生反应，生成氮气（N2）和水（H2O），常用于火箭燃料。以下说法中不正确的是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "肼在常温下为固态"
+    },
+    {
+     "key": "B",
+     "text": "肼易分解属于化学性质"
+    },
+    {
+     "key": "C",
+     "text": "肼完全燃烧会释放大量热量"
+    },
+    {
+     "key": "D",
+     "text": "肼作为火箭燃料燃烧时反应的化学方程式为2N2H4+N2O4$\\begin{matrix}\n \\underline{\\underline{点燃}} \\\\\n {} \\\\\n\\end{matrix}$3N2↑+4H2O"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A: 肼的熔点为1.4℃，沸点为113.5℃，因此在常温（约20℃）下是液态的，而不是固态。因此A选项不正确。 B: 肼的分解过程中会生成新物质，这是物质的化学性质，因此B选项正确。 C: 肼作为火箭燃料，燃烧时会释放大量热量，这是其特性之一，因此C选项正确。 D: 题干中提供的反应方程式是2N2H4+N2O4$\\begin{matrix}    \\underline{\\underline{点燃}}  \\\\    {}  \\\\ \\end{matrix}$3N2↑+4H2O，但应生成N2和H2O，因此正确方程式为2N2H4+N2O4$\\begin{matrix}    \\underline{\\underline{点燃}}  \\\\    {}  \\\\ \\end{matrix}$3N2↑+4H2O。D选项提供的方程式错误，因此D选项不正确。综上，错误的选项为A和D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学性质和物理性质",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1398",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "在第三届中欧先进材料研讨会上，专家指出，镁是一种很好的储氢材料，未来镁合金储氢技术有望在汽车领域得到广泛应用，成为新的汽车动力来源。\n(1)镁铜合金作为储氢材料，其镁元素的质量分数为42.9%。若镁和铜的原子个数比为x:y，求其化学式。\n(2)镁铝合金的化学式为Mg17Al12。Mg17Al12吸收H2发生置换反应，生成MgH2和铝单质。请写出该反应的化学方程式。\n(3)称取73.2g的Mg17Al12在氧气中完全燃烧，生成氧化铝(Al2O3)和氧化镁(MgO)。计算生成的氧化铝的质量。请写出详细计算过程。",
+   "options": [],
+   "answer": {
+    "value": "Mg2Cu；Mg17Al12 + 17H2 = 17MgH2 + 12Al；61.2",
+    "values": [
+     "Mg2Cu",
+     "Mg17Al12 + 17H2 = 17MgH2 + 12Al",
+     "61.2"
+    ],
+    "expected": "Mg2Cu；Mg17Al12 + 17H2 = 17MgH2 + 12Al；61.2",
+    "reference": "Mg2Cu；Mg17Al12 + 17H2 = 17MgH2 + 12Al；61.2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）镁元素的质量分数为42.9%，铜元素的质量分数为57.1%。设镁的原子个数为x，铜的原子个数为y，根据质量分数公式：质量分数 =（相对原子质量 × 原子个数）÷ 物质的相对分子质量 × 100%。所以有24x / 64y = 42.9% / 57.1%，解得x : y = 2 : 1，因此化学式为Mg2Cu。\n（2）根据题意，Mg17Al12与H2发生置换反应，生成MgH2和铝单质。因此化学方程式为：Mg17Al12 + 17H2 = 17MgH2 + 12Al。\n（3）在燃烧反应中，Mg17Al12与O2反应生成Al2O3和MgO。根据质量守恒定律，列出化学方程式的质量关系：2Mg17Al12 + 35O2 = 12Al2O3 + 34MgO。由此可得1464g Mg17Al12生成1224g Al2O3。称取73.2g Mg17Al12燃烧生成Al2O3的质量通过比例计算得：73.2g ÷ 1464g = z ÷ 1224g，解得z = 61.2g。因此，73.2g Mg17Al12燃烧生成61.2g的Al2O3。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "根据方程式推测化学式",
+     "化学方程式有关计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1437",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "近五年来，我国在科技、文化、环境等方面持续创新发展。\nI．我国在航天、航空领域取得了重大突破。2018年4月2日，天宫一号目标飞行器顺利完成各项任务后重返大气层。这标志着我国的航天航空事业迈入了一个新的时代。\n（1）天宫一号的动力来源于太阳能电池，其主要材料是硅。单质硅是通过石英（SiO2）与碳在高温下反应制得，同时生成一种可燃性气体。该反应的化学方程式为__。\n（2）硅也是计算机芯片的主要材料，但其导热性能不佳，而金刚石的导热性能远超硅，因此金刚石成为芯片基体材料的理想选择。\n①从原子结构分析，金刚石（C）和硅具有相似化学性质的原因是__。\nA 最外层电子数相同   B 都是固态非金属单质\n②由于天然金刚石资源稀缺，难以满足需求。人们通过模拟金刚石的组成和结构制造人造金刚石。目前有两种方法：一是以石墨为原料，在高温高压及催化剂的条件下合成；二是以甲烷（CH4）等为原料，在较低温度和压力下制造金刚石薄膜。\n下列说法中错误的是__（写字母序号）。\nA 一种元素可以形成多种不同性质的单质\nB 石墨合成金刚石是物理变化\nC 石墨与金刚石的物理性质不同是因为结构不同\nD 物质的性质在很大程度上决定其用途，但不是唯一决定因素",
+   "options": [],
+   "answer": {
+    "value": "SiO2+2C（高温）→Si+2CO↑；A；B",
+    "values": [
+     "SiO2+2C（高温）→Si+2CO↑",
+     "A",
+     "B"
+    ],
+    "expected": "SiO2+2C（高温）→Si+2CO↑；A；B",
+    "reference": "SiO2+2C（高温）→Si+2CO↑；A；B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据题目描述，单质硅通过石英（SiO2）与碳（C）在高温条件下反应制得，同时生成一种可燃性气体一氧化碳（CO）。该反应的化学方程式为SiO2+2C（高温）→Si+2CO↑。\\n（2）①金刚石（C）和硅（Si）的相似化学性质是由于它们的最外层电子数相同，因此选项A是正确的。\\n（2）②选项A中提到一种元素可以组成性质不同的单质（如氧气O2和臭氧O3，金刚石和石墨），故A选项正确。石墨合成金刚石涉及的是化学变化，因为形成了新物质，因此B选项错误。选项C正确说明了石墨与金刚石由于结构不同而具有不同的物理性质。选项D指出物质用途的决定因素不唯一，也正确。因此，不正确的选项是B。\\n【点评】本题考查了物质的性质及其与用途的关系。解答此类题目时，需要根据已知物质的性质及相关物理化学规律进行综合分析和判断，以得出正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学方程式的书写",
+     "最外层电子在化学变化中的作用",
+     "结构、性质与用途的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1499",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "2019年诺贝尔化学奖颁给了三位在锂离子电池研发方面作出杰出贡献的科学家。一种锂离子电池的正极材料为LiCoO2，其负极由嵌入石油焦炭或石墨的锂离子组成。电池在充放电过程中的化学反应方程为LiCoO2 + C = Li1-xCoO2 + LixC。请判断下列说法的正确性：",
+   "options": [
+    {
+     "key": "A",
+     "text": "LiCoO2中的钴元素的化合价为+2"
+    },
+    {
+     "key": "B",
+     "text": "锂离子电池在手机和电动汽车中得到广泛应用"
+    },
+    {
+     "key": "C",
+     "text": "负极材料具有多孔结构"
+    },
+    {
+     "key": "D",
+     "text": "LixC中的x值大于1"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题主要考查对锂离子电池化学反应及其材料性质的理解。A，按照化合价要求，LiCoO2中，锂的化合价为+1，氧为-2，总化合价为零，所以钴的化合价应为+3，该选项的钴化合价表述错误，故A错误；B，锂离子电池因其大能量密度在便携电子设备如手机和绿色能源交通工具如电动汽车中广泛应用，此说法正确，故B正确；C，负极材料如石油焦炭和石墨因其疏松多孔的特性，有利于锂离子的嵌入和脱嵌，提升电池的性能，故C准确，C正确；D，根据方程式中Li1-xCoO2的化学计量数x，x值不能超过1，说LixC中的x值大于1是错误的，故D错误。综上所述，正确答案是B和C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化合价代数和的计算与应用",
+     "金属矿物",
+     "能量转化与化学变化的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1518",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某品牌钙片的主要成分是碳酸钙(杂质不含钙元素)，在12g这种钙片样品中逐渐加入稀盐酸，盐酸的质量和产生气体的质量如下表所示(杂质可溶于水，不与盐酸反应)。请根据数据进行计算(写出简明计算过程，结果保留一位小数)：这份钙片中含钙的质量分数。\n \n第一次\n第二次\n第三次\n加入稀盐酸的质量/g\n12.5\n38.2\n42.0\n生成气体的质量/g\n2.5\n5.0\n5.0",
+   "options": [],
+   "answer": {
+    "value": "33.3%",
+    "values": [
+     "33.3%"
+    ],
+    "expected": "33.3%",
+    "reference": "33.3%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题目提供的生成气体的质量，我们可以计算出碳酸钙与生成的二氧化碳的质量关系。根据化学反应方程式：\n$\\mathrm{CaCO}_3 + 2\\mathrm{HCl} = \\mathrm{CaCl}_2 + \\mathrm{H}_2\\mathrm{O} + \\mathrm{CO}_2\\uparrow$\n可以知道，碳酸钙的摩尔质量为100g/mol，生成的二氧化碳摩尔质量为44g/mol。由题干提供的生成气体的质量进行计算，得到碳酸钙的质量x。\n根据摩尔质量的比例关系可知：\n$\\frac{100}{44} = \\frac{x}{5.0g}$\n解得：\nx = 11.4g\n这是碳酸钙的质量。由于碳酸钙由钙元素Ca和碳酸根$\\mathrm{CO}_3$组成，其中钙元素的相对分子质量为40。因此碳酸钙中钙元素的质量为：\n$11.4g \\times \\frac{40}{100} = 4.6g$\n然后，根据钙片总质量12g计算钙元素的质量分数：\n$\\frac{4.6g}{12g} \\times 100\\% = 38.3\\%$\n最终得出这份钙片含钙的质量分数为38.3%。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1588",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列化学方程式书写正确的是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\text{CuS}{{\\text{O}}_{\\text{4}}}\\text{+2NaOH=N}{{\\text{a}}_{\\text{2}}}\\text{S}{{\\text{O}}_{\\text{4}}}\\text{+Cu}{{\\left( \\text{OH} \\right)}_{\\text{2}}}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\text{4Fe+3}{{\\text{O}}_{\\text{2}}}\\begin{matrix}\n \\underline{\\underline{点燃}} \\\\\n {} \\\\\n\\end{matrix}\\text{2F}{{\\text{e}}_{\\text{2}}}{{\\text{O}}_{\\text{3}}}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\text{2KMn}{{\\text{O}}_{\\text{4}}}\\begin{matrix}\n \\underline{\\underline{\\Delta }} \\\\\n {} \\\\\n\\end{matrix}{{\\text{K}}_{\\text{2}}}\\text{Mn}{{\\text{O}}_{\\text{4}}}\\text{+Mn}{{\\text{O}}_{\\text{2}}}\\text{+}{{\\text{O}}_{\\text{2}}}\\uparrow$"
+    },
+    {
+     "key": "D",
+     "text": "$\\text{2C+}{{\\text{O}}_{\\text{2}}}\\begin{matrix}\n \\underline{\\underline{点燃}}\\\\\\\n {}\\\\\\\n\\end{matrix}\\text{2CO}$"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查化学方程式的书写是否正确。分析每个选项：A. 书写错误，因为表示沉淀应使用向下的箭头记号，故正确的化学方程式应为$\\text{CuSO}_{\\text{4}}\\text{+2NaOH}\\text{=Na}_{\\text{2}}\\text{SO}_{\\text{4}}\\text{+Cu(OH)}_{\\text{2}}↓$；B. 书写错误，因为铁在氧气中燃烧应生成的是四氧化三铁，即$\\text{3Fe+2O}_{\\text{2}}\\text{点燃}\\text{Fe}_{\\text{3}}\\text{O}_{\\text{4}}$。正确的化学方程式比例为3:2而不是4:3；C. 书写正确，加热高锰酸钾分解为锰酸钾、二氧化锰和氧气，化学方程式$\\text{2KMnO}_{\\text{4}}\\text{加热}\\text{K}_{\\text{2}}\\text{MnO}_{\\text{4}}\\text{+MnO}_{\\text{2}}\\text{+O}_{\\text{2}}↑$正确无误；D. 书写正确，碳不完全燃烧确实生成一氧化碳，化学方程式$\\text{2C+O}_{\\text{2}}\\text{点燃}\\text{2CO}$反映了此反应。综上分析，只有选项C和D的化学方程式书写正确。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1641",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下应用及其对应的化学方程式和基本反应类型全都正确的是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "二氧化碳使石蕊溶液由紫色变红： CO2 + H2O=H2CO3 化合反应"
+    },
+    {
+     "key": "B",
+     "text": "用电解水来制取氢气： 2H2O$\\begin{matrix} \\underline{\\underline{通电}} \\\\ {} \\\\\\end{matrix}$2H2↑+O2↑ 分解反应"
+    },
+    {
+     "key": "C",
+     "text": "用铁制容器存放硫酸铜溶液：Fe+CuSO4=FeSO4+Cu 置换反应"
+    },
+    {
+     "key": "D",
+     "text": "在氧气中燃烧铁丝：3Fe+2O2$\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\\\\\end{matrix}$Fe3O4 化合反应"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查了化学方程式的书写及反应类型的判断。A项中，CO2与H2O反应生成H2CO3，该反应为化合反应，表述正确。B项中，电解水应为2H2O $\\begin{matrix}\\underline{\\underline{电解}} \\end{matrix}$ 2H2↑+O2↑，应为电解而非通电，描述错误。C项中，Fe与CuSO4溶液发生置换反应，但实际中铁制容器不可用于盛装硫酸铜溶液，应用错误。D项中，铁与氧气反应生成的应是Fe3O4，而非Fe2O3，化学方程式书写错误。因此，只有A项应用、化学方程式及反应类型均正确，故选A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化合反应",
+     "分解反应",
+     "置换反应",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1648",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "我国自主研发了“蛟龙号”深海载人潜水器。为了让潜水器长时间在水下工作，需要使用供氧装置。常见的一种供氧技术是利用过氧化钠（Na2O2）与二氧化碳反应来产生氧气。以下是相关问题：\n（1）请写出过氧化钠与二氧化碳反应生成碳酸钠和氧气的化学方程式__。\n（2）如果要制取100克氧气，至少需要多少克过氧化钠？",
+   "options": [],
+   "answer": {
+    "value": "2Na2O2 + 2CO2 = 2Na2CO3 + O2；487.5",
+    "values": [
+     "2Na2O2 + 2CO2 = 2Na2CO3 + O2",
+     "487.5"
+    ],
+    "expected": "2Na2O2 + 2CO2 = 2Na2CO3 + O2；487.5",
+    "reference": "2Na2O2 + 2CO2 = 2Na2CO3 + O2；487.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据题目提示，过氧化钠与二氧化碳反应生成碳酸钠和氧气，该化学反应方程式为：2Na2O2 + 2CO2 = 2Na2CO3 + O2。\\n（2）为了制取100克氧气，根据化学方程式，过氧化钠与氧气的摩尔比为2:1。首先，我们计算过氧化钠和氧气的摩尔质量：过氧化钠Na2O2的摩尔质量为(2×23 + 2×16)g/mol = 62g/mol×2 = 124g/mol，氧气O2的摩尔质量为32g/mol。根据质量守恒定律，通过比例计算得出：\\n124g过氧化钠→32g氧气\\nX克过氧化钠→100g氧气\\n交叉相乘得X = (124/32)×100 = 387.5g。\\n因此，至少需要387.5克过氧化钠才能制取100克氧气。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化学方程式有关计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1732",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "使用金红石（主要成分为TiO2）生产金属钛的工艺主要包括以下步骤：①在高温条件下，将氯气（Cl2）通入金红石与碳的混合物中，生成四氯化钛（TiCl4）和一种可燃气体；②在稀有气体的环境中，Mg与TiCl4在加热条件下反应生成金属钛（Ti）和氯化镁（MgCl2）。下列说法错误的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "反应①的化学方程式为$\\text{Ti}{{\\text{O}}_{2}}+\\text{C}+2\\text{C}{{\\text{l}}_{2}}\\begin{matrix}\n \\underline{\\underline{高温}} \\\\\n {} \\\\\n\\end{matrix}\\text{TiC}{{\\text{l}}_{4}}+\\text{CO}$"
+    },
+    {
+     "key": "B",
+     "text": "反应②中稀有气体的作用是防止空气进入反应体系"
+    },
+    {
+     "key": "C",
+     "text": "在反应①和反应②中，钛元素的氧化态都发生了变化"
+    },
+    {
+     "key": "D",
+     "text": "反应②中金属的质量总和在反应前后保持一致"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题主要考查学生对化学反应的理解和分析能力。逐一分析各选项如下：\nA. 反应①的方程式给出了TiCl4和一种可燃性气体的生成，常识告诉我们CO是可燃气体，而CO2不是，所以生成物应为CO。因此，选项A的描述不正确。\nB. 稀有气体在反应②中作为保护气，阻止空气进入反应体系，防止氧化，因此选项B是正确的。\nC. 在反应①中，TiO2转化为TiCl4，钛的氧化态保持+4不变；在反应②中，钛的氧化态从+4变为0。因此，钛元素的氧化态只在反应②中发生了变化，选项C的描述不正确。\nD. 根据质量守恒定律，反应②中金属的总质量在反应前后保持一致，因此选项D是正确的。综合分析，选项A和C是不正确的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "置换反应",
+     "化学方程式的书写",
+     "金属冶炼的计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1798",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "将一定量的空气和甲烷混合燃烧，生成二氧化碳和水，同时产生一氧化碳。已知1.8g甲烷燃烧后，总生成物质量为8.1g，则：\n（1）生成的水的质量为__g。\n（2）符合上述质量变化的化学反应方程式为__。",
+   "options": [],
+   "answer": {
+    "value": "3.8；$4\\mathrm{CH}_{4}+7\\mathrm{O}_{2}~ \\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\end{array}~ 2\\mathrm{CO}_{2}+2\\mathrm{CO}+8\\mathrm{H}_{2}\\mathrm{O}$",
+    "values": [
+     "3.8",
+     "$4\\mathrm{CH}_{4}+7\\mathrm{O}_{2}~ \\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\end{array}~ 2\\mathrm{CO}_{2}+2\\mathrm{CO}+8\\mathrm{H}_{2}\\mathrm{O}$"
+    ],
+    "expected": "3.8；$4\\mathrm{CH}_{4}+7\\mathrm{O}_{2}~ \\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\end{array}~ 2\\mathrm{CO}_{2}+2\\mathrm{CO}+8\\mathrm{H}_{2}\\mathrm{O}$",
+    "reference": "3.8；$4\\mathrm{CH}_{4}+7\\mathrm{O}_{2}~ \\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\end{array}~ 2\\mathrm{CO}_{2}+2\\mathrm{CO}+8\\mathrm{H}_{2}\\mathrm{O}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）要找出生成的水的质量，首先确定反应前后氢元素守恒。甲烷中的氢元素全部转化为水中的氢元素，所以先计算甲烷中氢元素的质量：(1.8g \\times \\frac{4}{16})。随后，这部分质量在水中以相同的值存在，所以通过氢在水中的占比：(\\frac{2}{18})，转换成水的质量，得到水的质量为3.8g。\n（2）要找出生成物中一氧化碳和二氧化碳的质量，首先从总生成物质量减去水的质量得到(8.1g - 3.8g = 4.3g)。接下来，设二氧化碳为x克，一氧化碳为(4.3g - x)，根据碳的守恒定律建立方程(1.8g \\times \\frac{12}{16} = \\frac{12}{44} \\times x + \\frac{12}{28} \\times (4.3g - x))，解得(x = 2.4g)。其中一氧化碳质量(4.3g - 2.4g = 1.9g)。据守恒定律，氧气质量为(8.1g - 1.8g = 6.3g)。最后通过各反应物和生成物的摩尔质量得到它们的摩尔比关系，从而写出化学方程式。质量比转换为摩尔比，得到(4\\mathrm{CH}_4 + 7\\mathrm{O}_2 \\rightarrow 2\\mathrm{CO}_2 + 2\\mathrm{CO} + 8\\mathrm{H}_2\\mathrm{O})，确保化学方程式反映了实际反应的计量比。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律内容及适用范围",
+     "有关质量守恒定律的计算",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1865",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "尿素（化学式CO(NH2)2）和碳酸氢铵（化学式NH4HCO3）均为常见的氮肥。某农田计划使用60千克尿素补充氮元素。如果改用碳酸氢铵，所需碳酸氢铵的质量是多少千克？",
+   "options": [],
+   "answer": {
+    "value": "158",
+    "values": [
+     "158"
+    ],
+    "expected": "158",
+    "reference": "158"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先计算尿素中氮元素的质量百分比。尿素的分子量为(12+16+(14+1*2)*2)，其中含有2个氮原子，每个氮原子的相对原子质量为14，因此尿素中氮的质量百分比为$\\frac{14\\times 2}{12+16+(14+1*2)\\times 2}\\times 100%$。接着计算碳酸氢铵中氮元素的质量百分比。碳酸氢铵的分子量为(14+1*5+12+16*3)，其中含有1个氮原子，因此氮的质量百分比为$\\frac{14}{14+1*5+12+16*3}\\times 100%$。因为使用的尿素和碳酸氢铵需要提供相同质量的氮元素，设所需碳酸氢铵的质量为x千克，则有以下等式：\\n60千克×$\\frac{14\\times 2}{12+16+(14+1*2)\\times 2}$=x千克×$\\frac{14}{14+1*5+12+16*3}$。\\n通过计算得x=158千克，因此改用碳酸氢铵所需的质量是158千克。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1868",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "由于酸雨带来的影响不断扩大和恶化，酸雨问题已成为当今世界主要的环境问题之一。汽车排放的NOx是酸雨形成的原因之一，通常在汽车尾气处理中会安装“三元催化转化器”，该反应可以表示为：2NOx + 2CO = N2 + 2CO2。据此判断NOx中x的值是多少。",
+   "options": [],
+   "answer": {
+    "value": "1",
+    "values": [
+     "1"
+    ],
+    "expected": "1",
+    "reference": "1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，根据题中给出的化学反应方程式2NOx + 2CO = N2 + 2CO2，我们可以确定化学反应前后原子的守恒。在反应物一侧，有2个碳原子和2x个氧原子；而在生成物一侧，有2个碳原子、4个氧原子和2个氮原子。根据原子守恒定律，反应前后的每种原子数量是相等的，因此我们可以列出方程2x = 4。解此方程可得x = 2。然而，考虑到生成物中氮的数量是2，说明每个NOx分子应包含1个氮原子和1个氧原子，即NO，所以x = 1。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律在确定物质组成方面的应用",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1903",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "氢化钙（CaH₂）固体是登山队员常用的燃料来源，它与水反应生成氢氧化钙和氢气，氢气用于燃烧。现有56 g氢化钙与足量水反应，可以生成多少克氢气？",
+   "options": [],
+   "answer": {
+    "value": "4克",
+    "values": [
+     "4克"
+    ],
+    "expected": "4克",
+    "reference": "4克"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "氢化钙和水反应生成氢气，根据化学方程式$\\mathrm{CaH}_{2} + 2\\mathrm{H}_{2}\\mathrm{O} = \\mathrm{Ca}\\left(\\mathrm{OH}\\right)_{2} + 2\\mathrm{H}_{2}\\uparrow$可知，1摩尔$\\mathrm{CaH}_{2}$可以生成2摩尔$\\mathrm{H}_{2}$氢气。因此42 g（1摩尔）的氢化钙可以生成4 g（2摩尔）氢气。现在有56 g氢化钙，是42 g的$\frac{56}{42}=4/3$倍，故生成的氢气质量也是4 g的$\frac{4}{3}$倍，即为4克。通过比例关系$\\frac{42}{4}=\\frac{56}{x}$，解得x=4 g，即可生成4克氢气。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化学方程式有关计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1923",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "高铁的迅速发展极大地便利了人们的出行。在工业生产中，可以通过铝粉和Fe2O3在高温下发生置换反应来获取铁用于钢轨焊接。已知使用18.0kg铝粉，可以生成多少质量的铁？",
+   "options": [],
+   "answer": {
+    "value": "37.2 kg",
+    "values": [
+     "37.2 kg"
+    ],
+    "expected": "37.2 kg",
+    "reference": "37.2 kg"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先根据题干中的化学反应方程式：2Al + Fe2O3 → 2Fe + Al2O3，我们得知铝和三氧化二铁在高温下发生置换反应，生成铁和氧化铝。接着，按照化学反应方程式中铝和铁的摩尔质量分别为27g/mol与56g/mol。由题目中告诉我们使用18.0kg铝粉（即18000g），将其换算为摩尔数：18000g ÷ 27g/mol = 666.67mol。根据化学方程式，2mol铝可以生成2mol铁，因此666.67mol铝可以生成666.67mol铁。最后，计算666.67 mol铁的质量：666.67 mol × 56g/mol = 37333.52g，转换为千克即为37.2kg。因此，使用18.0kg铝粉可以制得37.2kg的铁。这是我们需要求解的答案。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化学方程式有关计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1941",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "甲烷是天然气的主要成分，其完全燃烧的化学方程式为：CH4 + 2O2 $\\begin{array}{c}\\underline{\\underline{\\mathrm{点燃}}}\\\\\\end{array}$ 2H2O + CO2。请计算：\n（1）甲烷中碳元素的质量百分比是多少（精确到0.1%）。\n（2）5.0g甲烷完全燃烧需要消耗多少克的氧气？（请给出计算过程）",
+   "options": [],
+   "answer": {
+    "value": "75.0%；20.0g",
+    "values": [
+     "75.0%",
+     "20.0g"
+    ],
+    "expected": "75.0%；20.0g",
+    "reference": "75.0%；20.0g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）计算甲烷中碳元素的质量百分比，甲烷的分子式为CH4，其中碳的相对原子质量为12，氢的相对原子质量为1。碳元素的质量百分比可以通过碳的相对原子质量与甲烷分子总相对原子质量之比来计算，公式为：\n质量百分比 = (碳的相对原子质量 / 甲烷的相对分子质量) × 100% = (12 g/mol / (12 g/mol + 4×1 g/mol)) × 100% = 75.0%。\n（2）根据化学反应的质量守恒定律，我们可以通过甲烷与氧气反应的化学方程式来计算5.0g甲烷燃烧需要的氧气量。根据化学方程式系数比：CH4 : 2O2 = 1 : 2，我们可以知道在摩尔数量上，燃烧1 mol甲烷需要2 mol氧气。甲烷的摩尔质量为16 g/mol，氧气的摩尔质量为32 g/mol，因此2 mol氧气的质量为64 g。建立比例关系，得到5.0g甲烷燃烧需要的氧气质量为：(5.0 g / 16 g/mol) × (64 g/mol) = 20.0g。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2018",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "甲、乙、丙、丁四种物质在密闭容器内充分反应，测得反应前后各物质的质量如下表所示；下列说法正确的是\n物质\n甲\n乙\n丙\n丁\n反应前质量/g\n5\n30\n20\n12\n反应后质量/g\nn\n38\n5\n17",
+   "options": [
+    {
+     "key": "A",
+     "text": "该反应一定是分解反应"
+    },
+    {
+     "key": "B",
+     "text": "乙和丁在反应中的质量比约为19：7"
+    },
+    {
+     "key": "C",
+     "text": "甲一定是该反应的催化剂"
+    },
+    {
+     "key": "D",
+     "text": "丙物质一定属于化合物"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考查了化学反应中的质量守恒定律和反应类型的判断。首先，我们来分析各物质质量的变化：甲的质量从5g变成n，乙的质量从30g增加到38g，丙的质量从20g减少到5g，丁的质量从12g增加到17g。根据这些信息，可以判断各选项的正确性。\n\nA选项：通过计算丙的质量变化，丙从20g减少到5g，同时乙和丁的质量增加，说明丙分解生成了乙和丁，这符合分解反应的特点。因此，A选项是正确的。\n\nB选项：通过计算乙和丁的质量比，可得知反应后它们的质量比为38：17，几乎为19：7，因此B选项是正确的。\n\nC选项：甲的质量由5g变为n，但我们没有具体的反应后质量数据，无法确认甲的质量是否保持不变，因此不能确定甲是催化剂，C选项是不确定的。\n\nD选项：丙在反应中质量减少并且分解成其他物质，说明丙是由不同元素组成的化合物，因此D选项是正确的。结合上述分析，答案为AD。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "分解反应",
+     "质量守恒定律的应用",
+     "单质和化合物的定义和区别"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2041",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下列出的化学反应方程式中，书写正确的是哪几个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "硫在氧气中燃烧：S + O2$\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\\\ \\end{matrix}$ SO2"
+    },
+    {
+     "key": "B",
+     "text": "氧化汞加热分解：HgO = Hg + O2$\\uparrow $"
+    },
+    {
+     "key": "C",
+     "text": "磷在空气中燃烧：4P + 5O2$\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\\\ \\end{matrix}$ 2P2O5"
+    },
+    {
+     "key": "D",
+     "text": "细铁丝在氧气中燃烧：3Fe + 2O2$\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\\\ \\end{matrix}$ Fe3O4"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题旨在考察学生对化学反应方程式书写是否正确的理解。A选项中，硫在氧气中燃烧生成二氧化硫的化学方程式是准确的，因此A正确。B选项中的氧化汞加热分解的化学方程式书写错误，正确的应为2HgO$\\triangleq$ 2Hg + O2$\\uparrow$，故B错误。C选项中磷在空气中燃烧的化学方程式也正确，应为4P + 5O2$\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\\\ \\end{matrix}$ 2P2O5，C正确。D选项中，细铁丝在氧气中燃烧生成四氧化三铁的化学方程式也是书写正确的，即3Fe + 2O2$\\begin{matrix} \\underline{\\underline{点燃}} \\\\ {} \\\\ \\end{matrix}$ Fe3O4，D正确。因此，正确答案为AD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化学方程式配平"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2085",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "铜制品在空气中暴露久了会生成一层铜绿，主要成分是碱式碳酸铜（Cu2(OH)2CO3）。这种物质生成时，除Cu外，还需以下哪些物质作为反应物：①氮气（N2）、②氧气（O2）、③二氧化碳（CO2）、④水（H2O）？",
+   "options": [
+    {
+     "key": "A",
+     "text": "①"
+    },
+    {
+     "key": "B",
+     "text": "②"
+    },
+    {
+     "key": "C",
+     "text": "③"
+    },
+    {
+     "key": "D",
+     "text": "④"
+    }
+   ],
+   "answer": {
+    "value": "BCD",
+    "values": [
+     "B",
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查的是化学反应中元素的守恒以及反应物的组成。碱式碳酸铜的化学式为Cu2(OH)2CO3，从中可以看出其包含的元素有铜（Cu）、碳（C）、氧（O）和氢（H）。①氮气（N2）不包含在生成物的元素中，因此可排除。②氧气（O2）包含氧元素，由于生成物中有氧元素，所以氧气是反应物之一。③二氧化碳（CO2）提供碳元素和部分氧元素，应作为反应物。④水（H2O）提供氢元素和部分氧元素，也应作为反应物。因此，正确答案为BCD。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律在确定物质组成方面的应用",
+     "化学方程式的书写"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2092",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下说法正确的有几个",
+   "options": [
+    {
+     "key": "A",
+     "text": "某种碳酸钙和氧化钙的混合物含钙元素质量分数为60%，将100g该混合物高温煅烧至质量不再变化，生成了16g二氧化碳"
+    },
+    {
+     "key": "B",
+     "text": "某硝酸铵(NH4NO3)样品(杂质不含氮)中氮元素的质量分数为30%，则样品中硝酸铵的质量分数是35%"
+    },
+    {
+     "key": "C",
+     "text": "某金属和铁的混合物7g与足量稀硫酸完全反应，生成0.28g氢气，则该金属可能是镁"
+    },
+    {
+     "key": "D",
+     "text": "若SO2和SO3中氧元素的质量相等，则SO2和SO3的质量比为5:4"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题旨在考查质量分数计算和化学反应原理。A选项，通过计算可知，含有60g钙元素的氧化钙应为84g，因此煅烧后生成16g二氧化碳的结论是正确的。B选项，纯净的硝酸铵中氮元素的质量分数是35%，因此样品中氮元素的质量分数为30%，说明硝酸铵的质量分数是85%，而非题目中所示的35%，所以是错误的。C选项，依据化学反应的质量关系，7g镁所生成的氢气应当是0.28g，而该混合物生成0.28g氢气，表明混合物中含有镁，因此说法成立。D选项，在SO2与SO3中氧元素的质量相等时，所得质量比应为6:5，而非题目中给出的5:4，因此是错误的。综上分析，正确答案应为AC。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "有关质量守恒定律的计算",
+     "化学方程式有关计算",
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2109",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在托盘天平的两侧分别放置一个相同质量的烧杯，然后在每个烧杯中加入100g溶质质量百分比为19.6%的稀硫酸，将天平调节至平衡状态。随后，在左侧烧杯中加入一定质量的铁，在右侧烧杯中加入相同质量的镁，两者完全反应后，下列说法正确的是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "实验结束后，指针向左移动"
+    },
+    {
+     "key": "B",
+     "text": "因为消耗的硫酸质量相同，实验结束后指针不移动"
+    },
+    {
+     "key": "C",
+     "text": "实验结束后，如果要使天平恢复平衡，需要向右侧烧杯中加入6.4g镁"
+    },
+    {
+     "key": "D",
+     "text": "实验结束后，如果要使天平恢复平衡，需要向左侧烧杯中加入6.4g铁"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题考查物质的量关系和质量守恒定律的应用。根据化学反应方程式和物质的量，可以知道消耗相同质量的硫酸意味着反应的摩尔数相同。对于铁和硫酸的反应，每56g铁消耗98g硫酸，生成1mol硫酸亚铁（FeSO4）和氢气，质量增加为56g-2g（氢气）=54g。计算10.8g铁消耗的硫酸质量。对于镁和硫酸的反应，每24g镁消耗98g硫酸，生成1mol硫酸镁（MgSO4）和氢气，质量增加为24g-2g（氢气）=22g。计算4.4g镁消耗的硫酸质量。因为铁的产物质量增加比镁多，所以实验结束后指针会向左偏移（A项正确）。实验结束后，为了使天平恢复平衡，需要向质量较少的一端增加6.4g镁（C项正确）。向左烧杯中添加铁会增加左侧质量，与想要重新平衡的目标相冲突（D项错误），因此B、D两项错误。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "实验探究质量守恒定律"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2117",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "将两只等质量的烧杯分别放在托盘天平的两边，调节至平衡。在两只烧杯中分别加入等体积、等质量分数的稀盐酸，然后在两只烧杯中分别加入等质量的碳酸钙和碳酸钠。充分反应后，如果碳酸钠有剩余，则可能观察到的现象是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "天平指针最终偏向放碳酸钠的烧杯一边"
+    },
+    {
+     "key": "B",
+     "text": "天平平衡"
+    },
+    {
+     "key": "C",
+     "text": "天平指针最终偏向放碳酸钙的烧杯一边"
+    },
+    {
+     "key": "D",
+     "text": "左边烧杯中碳酸钙有剩余"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "对于这道题目，首先需要理解碳酸钙和碳酸钠与稀盐酸反应的化学方程式，并计算它们反应完全时所需的盐酸量以及生成的二氧化碳质量。根据化学方程式，碳酸钙与稀盐酸反应生成氯化钙、水和二氧化碳；碳酸钠与稀盐酸反应生成氯化钠、水和二氧化碳。由于碳酸钠的摩尔质量大于碳酸钙，生成相同质量的二氧化碳需要更多的碳酸钠。题目中提到碳酸钠有剩余，表明稀盐酸不足以完全反应掉所有的碳酸钠，而碳酸钙已经完全反应，这说明加入的稀盐酸与碳酸盐反应释放出的二氧化碳质量相等。因此，天平最终应保持平衡，选项B正确。同时，根据以上分析可以判断，碳酸钙已经完全反应无剩余，所以选项D错误。天平指针不会偏向任何一边，所以选项A和C都是错误的。综上所述，正确答案是选项B。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "实验探究质量守恒定律",
+     "盐类参与的反应"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2134",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在一定条件下，一个密闭容器中发生某化学反应，测得反应前后各物质的质量如下表所示。依据这些数据，下列哪项描述是正确的？\n物质名称\nA\nB\nC\nD\n反应前的质量(g)\n4\n6\n18\n8\n反应后的质量(g)\n12\n6\n5\n待测",
+   "options": [
+    {
+     "key": "A",
+     "text": "反应后物质D的质量为13g"
+    },
+    {
+     "key": "B",
+     "text": "物质B一定是催化剂"
+    },
+    {
+     "key": "C",
+     "text": "该反应是合成反应"
+    },
+    {
+     "key": "D",
+     "text": "物质A和物质D是生成物"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题主要考核化学反应中质量变化及反应类型的判断。对选项进行分析：A选项，通过计算可知，物质A反应后质量增加了8g，因此物质D反应后的质量应增加8g，由于反应前物质D的质量为8g，所以反应后为16g，A错误；B选项，物质B反应前后质量未变，可能是催化剂，也可能是未参与反应的物质，不能确保是催化剂，B错误；C选项，根据反应产物有两种物质A和D，但消耗了一种物质C，因此这是一个分解反应，不是合成反应，C错误；D选项，因为物质A和D在反应后质量增加，可以确认它们是生成物，D正确。综合分析，正确选项是D，即物质A和物质D是生成物。理解质量守恒定律及反应类型是解题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2138",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "依据化学反应方程式S + O2 $\\xrightarrow{\\text{点燃}}$ SO2，以下结论中不正确的是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "该方程式表明反应物是硫和氧气，生成物是二氧化硫"
+    },
+    {
+     "key": "B",
+     "text": "该方程式反映了各反应物和生成物的质量比为32:32:64"
+    },
+    {
+     "key": "C",
+     "text": "该方程式中标注了反应需要点燃"
+    },
+    {
+     "key": "D",
+     "text": "该方程式说明生成物是有刺激性气味的气体"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查学生对化学方程式的理解。A项正确指出了方程式表示的反应物和生成物信息。B项错误，质量比应为32:32:64，即1:1:2。C项正确，方程式上方的注释显示反应条件为点燃。D项错误，方程式没有说明生成物的气味。因此，正确答案是BD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式含义",
+     "化学方程式的书写",
+     "根据化学方程式计算反应物与生成物的质量比"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2151",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在以下实验中，使用了控制变量法的是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "通过调节溶剂或温度来测量溶解度，以研究影响溶解性的因素"
+    },
+    {
+     "key": "B",
+     "text": "通过比较不同状态物质在反应前后的质量变化，验证质量守恒定律"
+    },
+    {
+     "key": "C",
+     "text": "电解水实验中，通过检测两极产物来分析水的组成"
+    },
+    {
+     "key": "D",
+     "text": "在密闭容器中燃烧过量的红磷，以验证空气中氧气的体积分数"
+    }
+   ],
+   "answer": {
+    "value": "AB",
+    "values": [
+     "A",
+     "B"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "控制变量法是在实验过程中仅改变一个因素，保持其他因素不变，以观察该因素对实验结果的影响。选项A中，研究溶解性因素时控制其他条件不变，符合控制变量法的原则，因此选择A正确。选项B中，验证质量守恒定律时，需要对比反应前后的质量变化，此时保持其他变量不变，亦符合控制变量法的要求，因此选择B正确。选项C中，电解水实验中没有提到控制其他变量的情况，不符合控制变量法的定义，选择C错误。选项D中，燃烧红磷的实验没有明确说明控制其他变量，因此无法确定是否使用了控制变量法，选择D错误。综上所述，正确答案为AB。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "实验探究质量守恒定律",
+     "测定空气中氧气的含量实验的原理、操作、现象",
+     "溶解性相关的实验探究"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2153",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在一个密闭容器中加入A、B、C、D四种物质，在一定条件下发生化学反应，一段时间后，测得相关数据如下表。关于此反应的下列说法不正确的是（    ）\n物质\nA\nB\nC\nD\n反应前的质量\n18\n6\n3\n38\n反应后的质量\n待测\n33\n3\n14",
+   "options": [
+    {
+     "key": "A",
+     "text": "物质C可能是该反应的催化剂"
+    },
+    {
+     "key": "B",
+     "text": "待测物质的值为10"
+    },
+    {
+     "key": "C",
+     "text": "物质B一定是单质"
+    },
+    {
+     "key": "D",
+     "text": "反应中B和D的质量比为11:12"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查反应物和生成物的质量变化以及质量守恒定律。根据题目中的数据，我们可以做以下分析：\nA. 物质C在反应前后质量未变，这提示我们它可能只是参与反应，并未被消耗，类似于催化剂的角色，选项A可能是正确的。\nB. 根据质量守恒定律，反应后物质A的质量应等于总质量减去各反应后质量的和，即 18g + 6g + 3g + 38g - 33g - 3g - 14g = 15g。因此，待测物质A的质量为15g，选项B是错误的。\nC. 从化合物生成的角度出发，物质B反应后质量增加，这意味着它由反应物变成了生成物。常见的反应类型中，化合反应的生成物是化合物，而不是单质。因此，断定物质B为单质是错误的，选项C错误。\nD. 结合反应物与生成物的变化，B从6增至33，增加了27；D从38减至14，减少了24。故反应中B和D的质量比是 \\frac{27}{24} = \\frac{9}{8}，而不是选项中的11:12，选项D错误。\n综上所述，选项B和C是错误的认识，所以正确答案是BC。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2160",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "某密闭容器中有A、氧气、二氧化碳三种物质，在一定条件下充分反应，反应前后各物质质量的数据记录如下：\n 物质\n A\n O2\n CO2\n H2O\n 反应前的质量/g\n 50\n 120\n 0\n 0\n 反应后的质量/g\n 0\n 待测\n 88\n 48\n在下列判断中，正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "物质A由碳、氢元素组成"
+    },
+    {
+     "key": "B",
+     "text": "物质A由碳、氢、氧元素组成"
+    },
+    {
+     "key": "C",
+     "text": "充分反应后剩余氧气质量为12克"
+    },
+    {
+     "key": "D",
+     "text": "生成CO2与H2O的分子个数比是2：3"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题涉及化学反应过程中质量守恒定律的应用。首先根据题意，我们知道物质A完全反应，而生成的CO2和H2O的质量有所增加，所以我们可以通过质量守恒定律来推断反应物和生成物的变化规律。A选项认为A由碳和氢元素组成，通过计算可以发现，生成的CO2和H2O的质量增加总和为88g+48g，小于A消耗的50g与氧气原质量120g的总和，这意味着氧气不可能完全用于生成这两种物质，因此A中还应该含有氧元素，A选项错误。B选项认为A还含有氧元素，由前面的推断可以得出这是正确的，因而B选项正确。C选项描述剩余的氧气质量为12g，实际计算得出的是32g，因此C选项错误。D选项关于生成的CO2与H2O分子个数的比例为2:3，这个比例可以通过计算它们分子量所占的比例得到，计算结果是正确的，因此D选项正确。综上，正确答案为BD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律分析",
+     "质量守恒定律在确定物质组成方面的应用",
+     "根据化学方程式计算反应物与生成物的质量比"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2162",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "题目：两种溶液混合后发生反应：X + 2NaOH = 2Z + Cu(OH)2↓。以下关于该反应的描述中，错误的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "X的溶液呈现蓝色"
+    },
+    {
+     "key": "B",
+     "text": "在此条件下，Cu(OH)2不会和Z反应"
+    },
+    {
+     "key": "C",
+     "text": "X和Z的相对分子质量相差是18"
+    },
+    {
+     "key": "D",
+     "text": "X可能是CuSO4，也可能是CuCl2"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题目考查学生对化学反应中物质颜色、反应条件和分子质量关系的理解。\nA项：产生了氢氧化铜，说明反应溶液中含有铜离子，而铜离子在溶液中呈蓝色。因此，A项正确。\nB项：Cu(OH)2是反应的生成物之一，根据题目的条件，它不与Z反应，因此B项也是正确的。\nC项：根据化学反应的质量守恒定律，X中的铜离子与2NaOH反应生成2Z和Cu(OH)2，在这种情况下，X的质量应等于2个Z的质量再加上Cu(OH)2的质量，因此不能简单说X和Z的相对分子质量相差18，所以C项错误。\nD项：如果X是CuCl2，则反应生成氯化钠，若是CuSO4，则生成硫酸钠，但题目给出了2个Z，这意味着生成的钠盐不能仅有一个系数，故X不可能是CuSO4。因此，D项错误。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式含义",
+     "化学方程式的书写",
+     "根据方程式推测化学式",
+     "化学方程式配平"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2169",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下实验设计中不合理的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "通过气味识别白酒与白醋"
+    },
+    {
+     "key": "B",
+     "text": "将生锈的铁刀放入盐水中浸泡以去除铁锈"
+    },
+    {
+     "key": "C",
+     "text": "在空气中直接燃烧镁条来验证质量守恒定律"
+    },
+    {
+     "key": "D",
+     "text": "让过量的红磷在充满空气的密闭容器中燃烧以去除氧气"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察化学知识及实验方法的可行性。A项，酒精和醋酸气味不同，可以通过气味区别白酒和白醋，故A项合理。B项，盐水除锈效果不佳，常用食醋酸除锈，故B项不合理。C项，镁条在空气中燃烧后生成的氧化物可能散落，无法准确验证质量守恒定律，故C项不合理。D项，红磷燃烧可除去氧气，故D项合理。综上所述，B和C项不合理，正确答案为BC。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "实验探究质量守恒定律",
+     "氧气助燃性及实验",
+     "金属的防锈措施"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2170",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列方案正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "制备NaOH溶液：将饱和的纯碱溶液与适量的石灰水混合后过滤"
+    },
+    {
+     "key": "B",
+     "text": "检验碳酸根离子：将被检验物与稀盐酸混合后观察气泡产生情况"
+    },
+    {
+     "key": "C",
+     "text": "验证质量守恒定律：选择CuSO4溶液与NaOH溶液混合前后的质量进行比较"
+    },
+    {
+     "key": "D",
+     "text": "鉴别O2、N2、CO2三种气体：将燃烧的木条分别插入集气瓶中，看燃烧情况"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查化学实验操作和验证方法。A选项合理，用纯碱溶液和石灰水生成NaOH溶液，过滤得到NaOH。B选项错误，仅观察气泡无法区分是否是二氧化碳，还需用澄清石灰水验证。C选项用于验证质量守恒定律合理，适合无气体参与的反应。D选项错误，不同气体单靠木条燃烧情况无法区别，需要进一步辨别。因此，正确答案是A和C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "实验探究质量守恒定律",
+     "氧气助燃性及实验",
+     "盐类参与的反应",
+     "碳酸根离子的验证"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2182",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下哪些选项符合质量守恒定律？",
+   "options": [
+    {
+     "key": "A",
+     "text": "10g的水与10g的乙醇混合后，得到20g的混合液"
+    },
+    {
+     "key": "B",
+     "text": "分解30g的水，得到20ml的氢气和10ml的氧气"
+    },
+    {
+     "key": "C",
+     "text": "燃烧10g的硫与10g的氧气生成20g的二氧化硫"
+    },
+    {
+     "key": "D",
+     "text": "木材燃烧后剩下的灰烬质量减少"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考查的是质量守恒定律。C项中，硫与氧气完全反应生成的二氧化硫的质量等于反应前硫和氧气的质量总和，即20g，符合质量守恒定律。B项描述了水的分解，但只提到生成气体的体积，没有提及质量关系，不能证明其符合质量守恒定律。A项描述混合液体的质量等于各成分质量之和，虽然似乎符合质量守恒定律，但混合是物理过程，与质量守恒定律无关。D项中，木材燃烧后灰烬质量减少，这表明部分质量转化为气体逸出，但总质量仍保持不变，符合质量守恒定律。因此，符合质量守恒定律的选项是CD。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律分析"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2186",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "关于“1+1是否总是等于2”的讨论，下列说法错误的是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "将1kg的铜粉和1kg的铁粉混合，所得质量等于2kg"
+    },
+    {
+     "key": "B",
+     "text": "将1g的石灰石与1g的盐酸混合反应后，液体质量等于2g"
+    },
+    {
+     "key": "C",
+     "text": "1g硫粉在1g氧气中完全燃烧生成2g二氧化硫"
+    },
+    {
+     "key": "D",
+     "text": "将1mL的水与1mL的酒精混合，所得体积等于2mL"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查物质的混合与化学反应中质量的保守。A. 将1kg的铜粉和1kg的铁粉混合，两者只是物理混合，不发生化学反应，因此质量守恒，所得质量等于2kg，是正确的。B. 1g的石灰石与1g的盐酸发生化学反应，由于反应后生成的物质可能会有气体逸出或有其他物质的参与，质量并非简单相加，所以质量不一定等于2g，是错误的。C. 在化学反应中，1g硫粉和1g氧气按照质量守恒完全燃烧，会生成2g二氧化硫，这是正确的。D. 当1mL的水与1mL的酒精混合时，由于分子间有间隔，体积并不严格相加，所得体积实际小于2mL，所以是错误的。综合以上分析，错误的选项是B和D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律的应用",
+     "化学方程式有关计算",
+     "微粒的观点解释某些常见现象"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2189",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "三甲基一氯硅烷[(CH3)3SiCl]被广泛应用于有机硅化合物的生产。该物质遇火可燃并可能爆炸，遇水生成盐酸。以下说法不正确的是：选项: A. 三甲基一氯硅烷必须保存在密封、防水的条件下 B. 三甲基一氯硅烷包含碳、氢、硅、氯四种元素 C. 三甲基一氯硅烷中元素的质量比为C：H：Si：Cl=27：9：32：35.5 D. 三甲基一氯硅烷完全燃烧后会生成二氧化硅和氯化氢",
+   "options": [],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "BC"
+    ],
+    "expected": "BC",
+    "reference": "BC"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察三甲基一氯硅烷的化学性质与成分。A项说法正确，三甲基一氯硅烷容易与水反应生成盐酸，且具有易燃性和爆炸性，需密封保存。B项内容指出三甲基一氯硅烷含有碳、氢、硅、氯，此为正确描述，因此B选项是错误的。C项关于三甲基一氯硅烷各元素质量比说法错误，根据化合物的质量比计算，碳元素的质量比应为12×3=36，氢元素为1×9=9，硅元素为28，氯元素为35.5，最终质量比应为36：9：28：35.5，和给出的比例对比有误。D项基于有机物燃烧生成二氧化碳和水的基础原理，但题干中提及的是二氧化硅，此结果不符，因此错误。综上所述，B和C选项是不正确的，答案是BC。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律分析",
+     "化学式",
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2191",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下关于化学反应的方程式正确的是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "过氧化氢在二氧化锰催化下分解: $2{{\\text{H}}_{\\text{2}}}{{\\text{O}}_{\\text{2}}}\\rightarrow 2{{\\text{H}}_{\\text{2}}}\\text{O}+{{\\text{O}}_{\\text{2}}}$"
+    },
+    {
+     "key": "B",
+     "text": "实验室通过加热氯酸钾制取氧气: $2\\text{KCl}{{\\text{O}}_{\\text{3}}}\\xrightarrow[\\text{Mn}{{\\text{O}}_{\\text{2}}}]{{\\Delta}} 2\\text{KCl}+3{{\\text{O}}_{\\text{2}}}$"
+    },
+    {
+     "key": "C",
+     "text": "碳在氧气中燃烧生成二氧化碳: $\\text{C}+{{\\text{O}}_{\\text{2}}}\\rightarrow \\text{CO}_{2}\\uparrow$"
+    },
+    {
+     "key": "D",
+     "text": "磷在氧气中燃烧生成五氧化二磷: $4\\text{P}+5{{\\text{O}}_{\\text{2}}}\\rightarrow 2{{\\text{P}}_{\\text{2}}}{{\\text{O}}_{\\text{5}}}$"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考查的是正确书写化学方程式的能力。A选项中的化学方程式表示的是过氧化氢在二氧化锰催化下分解，但化学方程式写错了，正确的式子应为 $2{{\\text{H}}_{\\text{2}}}{{\\text{O}}_{\\text{2}}}\\xrightarrow[\\text{Mn}{{\\text{O}}_{\\text{2}}}]{} 2{{\\text{H}}_{\\text{2}}}\\text{O}+{{\\text{O}}_{\\text{2}}}$，生成的是水和氧气，因此A不正确。B选项是氯酸钾在加热条件下分解制取氧气的反应，化学方程式书写正确，所以B正确。C选项是碳在氧气中燃烧生成二氧化碳的反应，化学方程式正确，但没有标注生成物为气体，正确的方程式应为 $\\text{C}+{{\\text{O}}_{\\text{2}}}\\rightarrow \\text{CO}_{2}\\uparrow$，因此C不正确。D选项是磷在氧气中燃烧生成五氧化二磷的反应，化学方程式书写正确，故D正确。综上所述，正确答案为BD。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化学方程式配平",
+     "过氧化氢制取氧气实验",
+     "碳单质的可燃性"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2196",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列方程式中，书写正确的是哪两个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2{H_2O_2} \\xrightarrow{MnO_2} 2{H_2O} + {O_2}\\uparrow$"
+    },
+    {
+     "key": "B",
+     "text": "$3Fe + 2{O_2} \\xrightarrow{点燃} Fe_3O_4$"
+    },
+    {
+     "key": "C",
+     "text": "$CaO + H_2O \\rightarrow Ca(OH)_2$"
+    },
+    {
+     "key": "D",
+     "text": "${S + O_2} \\xrightarrow{点燃} SO_2$"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查正确书写化学方程式的能力。选项A中的方程式错误，应为$2{H_2O_2} \\xrightarrow{MnO_2} 2{H_2O} + {O_2}\\uparrow$，氢过氧化物分解时生成物为水和氧气。选项B中的方程式错误，正确的方程式应为$3Fe + 2{O_2} \\xrightarrow{点燃} Fe_3O_4$，铁和氧气生成的是四氧化三铁$Fe_3O_4$。选项C正确，氧化钙与水反应确实生成氢氧化钙$Ca(OH)_2$。选项D也正确，硫和氧气反应生成的是二氧化硫$SO_2$。因此，符合题意的是C和D选项。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式的书写",
+     "化学方程式配平"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2201",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在特定条件下，一个密闭容器内发生某化学反应，记录了反应过程中各物质质量的部分数据如下表所示。以下未知数据计算正确的是（ ）\n物质活性\nx\ny\nz\nw\n反应前的质量（g）\n12\n8\n0\n0\n反应过程中的质量（g）\n9\n4\n2\n①\n反应后的质量（g）\n②\n0\n③\n④",
+   "options": [
+    {
+     "key": "A",
+     "text": "①为8.5"
+    },
+    {
+     "key": "B",
+     "text": "②为7"
+    },
+    {
+     "key": "C",
+     "text": "③为2.5"
+    },
+    {
+     "key": "D",
+     "text": "④为14.5"
+    }
+   ],
+   "answer": {
+    "value": "AB",
+    "values": [
+     "A",
+     "B"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查的是化学反应的质量守恒定律。首先，依据题目提供的表格数据进行分析。\n\n选项A：反应过程中w物质的质量（①），根据质量守恒定律，反应过程中x和y的总质量减少量为（12-9）+（8-4）=7g, 因此z和w增加的总质量也应是7g。已知z增加了2g，所以w的质量应增加5g。因此，①应为5g。A选项符合，所以正确。\n\n选项B：反应后x物质的质量（②），反应过程中x的质量减少了3g。如果完全反应，z和w物质也应减少相应比例。则反应后的质量=初始质量-减少量=(12-9)=7g。因此B选项正确。\n\n选项C：通过分析y和z的质量比计算出z和y反应的质量比为(8-4):(2)=4:2=y的物质完全反应需要的z的质量应为2.5g，不正确。\n\n选项D：反应后w物质的质量（④），通过计算得知质量守恒定律，得出结论为w+z的质量比为3，即(2.5)=7/3= 14。因此D选项不正确。\n\n综合分析后得出，选项A和B为正确答案。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律分析",
+     "有关质量守恒定律的计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2202",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在一个密闭的容器中有四种物质，它们在一定条件下完全反应。测得反应前后各物质的质量如下：\n物质\nA\nB\nC\nD\n反应前质量/g\n20.0\n9.0\n32.0\n0.5\n反应后质量/g\n未知\n18.0\n0\n4.0\n已知A与C的相对分子质量之比为200∶160，下列推断正确的是(　　)。",
+   "options": [
+    {
+     "key": "A",
+     "text": "反应后密闭容器中A的质量为20.0 g"
+    },
+    {
+     "key": "B",
+     "text": "反应过程中，B与D的质量变化比为90∶40"
+    },
+    {
+     "key": "C",
+     "text": "C一定是化合物，D可能是单质"
+    },
+    {
+     "key": "D",
+     "text": "反应中A与C的化学计量数之比为5∶4"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查物质的化学反应和质量守恒定律。根据信息，反应前后质量总和不变，可以确定反应中每种物质的变化。\nA. 反应后A的质量应为反应物总质量减去B和D增加的质量，即61.5g-18.0g-4.0g=39.5g，所以A错误。\nB. 反应中B的质量增加了18.0g-9.0g=9.0g，D的质量增加了4.0g-0.5g=3.5g，质量比计算为9.0g:3.5g，故B错误。\nC. 由于C的质量减少至0且是反应产物，说明它分解成其他物质，因此C是化合物。D的质量增加，但未说明是否由C分解得来，故D可能是单质，C正确。\nD. 根据A与C的质量之比及相对分子质量之比，通过跨乘可得A与C的计量数比为5:4，因此D正确。\n考查两点：物质在化学反应中的质量守恒定律和物质的化学计量数之间的关系。通过分析每个选项，我们得出正确答案是C和D。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律分析",
+     "有关质量守恒定律的计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2204",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "现有一气体样品，含有C、O两种元素，总质量为11g，其中C元素的质量为3g。关于此样品的说法正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "此样品一定是CO2"
+    },
+    {
+     "key": "B",
+     "text": "若此样品含两种物质，其中一种物质的质量分数为7/11"
+    },
+    {
+     "key": "C",
+     "text": "此样品的组成有多种可能"
+    },
+    {
+     "key": "D",
+     "text": "此样品可能是CO和O2的混合物"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查元素的质量比例及化合物的组成推断。根据题意，气体样品总质量为11g，其中C元素质量为3g，因此O元素的质量为11g - 3g = 8g。元素C与O的质量比为3:8。选项A说此样品一定是CO2是错误的，因为CO2的质量比为C:O=12:32=3:8，符合条件但不唯一。选项B说若此样品含两种物质，其中一种物质质量分数为7/11是正确的，因为如果为CO（28g/mol）和O2（32g/mol），一物质占较大质量分数。选项C说此样品的组成有多种可能是正确的，因为可能是CO2、CO、或氧气的任意组合。选项D说此样品可能是CO和O2的混合物是正确的，符合质量比条件。综合考虑，应选择BD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "质量守恒定律在确定物质组成方面的应用",
+     "根据化学方程式计算反应物与生成物的质量比",
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2208",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在托盘天平的两盘上各放置一个质量相同的烧杯，两只烧杯分别注入200g质量分数为7.3%的稀盐酸，天平处于平衡状态。向左盘烧杯中加入8g含有碳酸钙和氧化钙的固体混合物，钙元素的质量分数为50%，充分反应。下列说法中，正确的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "左盘烧杯中生成2.4g的气体"
+    },
+    {
+     "key": "B",
+     "text": "反应结束后，左盘烧杯中的溶液含有两种溶质"
+    },
+    {
+     "key": "C",
+     "text": "若向右盘烧杯中加入5.6g铁粉，天平将再次平衡"
+    },
+    {
+     "key": "D",
+     "text": "若向右盘烧杯中加入5.6g质量分数为10%的硝酸银溶液，天平将重新平衡"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查碳酸钙和氧化钙与稀盐酸反应的情景以及对质量守恒定律的应用。首先，根据题干信息分析：A选项中的气体是二氧化碳（由碳酸钙反应生成），其质量需要通过物质的量和摩尔质量换算获得，计算可知气体质量为2.4g，A错误。B选项中，充分反应后，氯化钙和氯化氢残留表示溶液中含有两种溶质，B正确。C选项，左盘减去生成气体的质量后增加的质量是5.6g，右盘加铁粉无法产生等量氯化物质，导致质量不足，天平无法平衡，C错误。D选项，由于氯化银沉淀，硝酸银溶液中硝酸部分不发生反应，加入5.6g能够使天平重新平衡，D正确。结合以上分析，确定答案为BD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "化学式的简单计算",
+     "金属与酸反应原理",
+     "盐类参与的反应"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2223",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下描述正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "相同质量的氧化镁和硫酸镁中，镁元素的质量比为1:2"
+    },
+    {
+     "key": "B",
+     "text": "同等质量的硫和碳在氧气中充分燃烧时，硫消耗的氧气质量更大"
+    },
+    {
+     "key": "C",
+     "text": "在硝酸铵和氯化钾的混合物中，氮元素的质量百分比为14%，混合物中硝酸铵的质量百分比为50%"
+    },
+    {
+     "key": "D",
+     "text": "相同质量和质量百分比的氢氧化钠和稀盐酸充分反应后，向产出的溶液中滴加紫色石蕊试液，溶液变为红色"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察对化学反应和相关计算的理解。A项：通过计算得出，质量相等的氧化镁和硫酸镁中，镁元素的质量比为3:1，而不是1:2，因此A项错误。B项：根据质量守恒定律和摩尔质量，计算发现氧气消耗量是碳燃烧消耗多于硫，因此B项正确。C项：化学计算显示，氮元素质量百分比是14%，那么硝酸铵在混合物中的质量百分比为50%，C项正确。D项：根据化学反应方程式和物质的量关系，反应后溶液仍为碱性，加紫色石蕊试液后呈蓝色而非红色，D项错误。正确答案为B，C。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第5单元 化学反应的定量关系",
+    "unit": "物质的化学变化",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "化学式的简单计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

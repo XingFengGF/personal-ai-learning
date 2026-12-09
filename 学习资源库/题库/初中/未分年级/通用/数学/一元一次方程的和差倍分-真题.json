@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:02fc657a91884990bf00b62b72d4c0f0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校初一，初二年级的学生人数相同，初三年级的学生人数是初二年级学生人数的$$\\frac{4}{5}$$．已知初一年级的男生人数与初二年级的女生人数相同，初三年级男生人数占三个年级男生人数的$$\\frac{1}{4}$$，那么三个年级女生人数占三个年级学生人数的．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{9}{19}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{10}{19}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{11}{21}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{10}{21}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设初一年级男生有$$m$$人，女生有$$n$$人，则初二年级男生有$$n$$人，女生有$$m$$人；初三年级的学生共有$$\\frac{4}{5}(m+n)$$人；三个年级共有学生$$\\frac{14}{5}(m+n)$$人．  设初三年级男生有$$x$$人，则$$x=\\frac{1}{4}(m+n+x)$$，  解得$$x=\\frac{1}{3}(m+n)$$，  所以，初三年级的女生人数为$$\\frac{4}{5}(m+n)-\\frac{1}{3}(m+n)=\\frac{7}{15}(m+n)$$，  故全校女生人数为$$\\frac{22}{15}(m+n)$$人，占三个年级学生人数的$$\\frac{11}{21}$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的和差倍分",
+    "knowledge_points": [
+     "一元一次方程的和差倍分"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a36fe09b03c449eb80bcc69012020188",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "甲乙两人沿同一路线骑车（匀速）从$$A$$到$$B$$，甲需要$$30$$分钟，乙需要$$40$$分钟，如果乙比甲早出发$$6$$分钟，则甲追上乙以后，乙再经过（~ ）分钟到达$$B$$．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$25$$"
+    },
+    {
+     "key": "B",
+     "text": "$$20$$"
+    },
+    {
+     "key": "C",
+     "text": "$$16$$"
+    },
+    {
+     "key": "D",
+     "text": "$$10$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "甲每分钟走全程的$$\\frac{1}{30}$$，乙每分钟走全程的$$\\frac{1}{40}$$，  设甲$$t$$分钟追上乙，  则$$\\frac{t}{30}=\\frac{(6+t)}{40}$$，解得$$t=18$$（分钟）．  $$40-6-18=16$$（分钟）．  此后，乙还要走$$16$$分钟才能到达$$B$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的和差倍分",
+    "knowledge_points": [
+     "一元一次方程的和差倍分"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

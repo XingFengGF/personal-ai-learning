@@ -1,0 +1,92 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d04dc924f8d94b67865cc270873f5493",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "某工厂有甲、乙、丙、丁、戊五台车床．若同时启动其中两台车床，加工10000个W型零件所需时间如表：车床编号甲、乙乙、丙丙、丁丁、戊甲、戊所需时间（h）13910128则加工W型零件最快的一台车床的编号是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "丙",
+    "expected": "丙"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据表格可得："
+    },
+    {
+     "step": 2,
+     "text": "甲乙一起的效率为 $\\frac {10000}{13}$ ，乙丙一起的效率为 $\\frac {10000}{9}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴甲的效率<丙的效率；"
+    },
+    {
+     "step": 4,
+     "text": "乙丙一起的效率为 $\\frac {10000}{9}$ ，丙丁一起的效率为1000，"
+    },
+    {
+     "step": 5,
+     "text": "∴丁的效率<乙的效率；"
+    },
+    {
+     "step": 6,
+     "text": "丙丁一起的效率为 $1000$ ，丁戊一起的效率为 $\\frac {2500}{3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴戊的效率<丙的效率；"
+    },
+    {
+     "step": 8,
+     "text": "丁戊一起的效率为 $\\frac {2500}{3}$ ，甲戊一起的效率为 $1250$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴丁的效率<甲的效率；"
+    },
+    {
+     "step": 10,
+     "text": "甲乙一起的效率为 $\\frac {10000}{13}$ ，甲戊一起的效率为 $1250$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴乙的效率<戊的效率；"
+    },
+    {
+     "step": 12,
+     "text": "综上可得：丁的效率<乙的效率<戊的效率<丙的效率，甲的效率<丙的效率；"
+    },
+    {
+     "step": 13,
+     "text": "最快的车床编号为丙，"
+    },
+    {
+     "step": 14,
+     "text": "故答案为：丙．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数大小比较的应用",
+    "knowledge_points": [
+     "有理数大小比较的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

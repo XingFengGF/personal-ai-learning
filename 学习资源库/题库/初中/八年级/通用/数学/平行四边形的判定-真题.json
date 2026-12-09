@@ -1,0 +1,150 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f6b1bb48406e402f87a9c9c436288c43",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle ACB=90{}\\degree ,\\angle CAB=30{}\\degree $ ，将 $\\vartriangle ABC$ 绕点 $B$ 顺时针旋转一定角度后得到 $\\mathrm{△}EBF$ ，点 $F$ 恰好落在 $AB$ 边上，连接 $CF$ 并延长交 $AE$ 于点 $H$ ．（1）求证： $HE=HF$ ；​​​​​​​‌（2）判断四边形 $BCHE$ 的形状，并说明理由；（3）若 $BC=1$ ，点 $M$ ， $N$ 分别为线段 $EF$ ， $BE$ 上的一个动点，连接 $BM$ ， $MN$ ，则 $BM+MN$ 的最小值为．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2）平行四边形，理由见详解（3） $\\sqrt {3}$",
+    "values": [
+     "（1）见详解（2）平行四边形，理由见详解（3） $\\sqrt {3}$"
+    ],
+    "expected": "（1）见详解（2）平行四边形，理由见详解（3） $\\sqrt {3}$",
+    "reference": "（1）见详解（2）平行四边形，理由见详解（3） $\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵在 $\\vartriangle ABC$ 中， $\\angle ACB=90{}\\degree ,\\angle CAB=30{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $∠ABC=180{}\\degree -90-30{}\\degree =60{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "由旋转的性质可得 $BC=BF，AB=EB，∠ABE=∠CBF=60{}\\degree $ ， $\\angle BFE=\\angle BCA=90{}\\degree $ ， $∠BEF=∠BAC=30{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $△BCF，△ABE$ 都是等边三角形，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $∠BFC=∠BEA=60{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle HFE=180{}\\degree -\\angle BFE-\\angle BFC=30{}\\degree $ ， $∠HEF=∠BEA-∠BEF=30{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle HFE=\\angle HEF$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $HF=HE$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：四边形 $BCHE$ 是平行四边形，理由如下："
+    },
+    {
+     "step": 10,
+     "text": "∵ $△BCF，△ABE$ 都是等边三角形，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $∠BCF=∠BEA=60{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $∠CBE=∠CBF+∠ABE=120{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $∠BCH+∠CBE=∠BEH+∠CBE=180{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BC/\\mskip-4mu/EH，CH/\\mskip-4mu/BE$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴四边形 $BCHE$ 是平行四边形；"
+    },
+    {
+     "step": 16,
+     "text": "（3）解；如图所示，连接 $AM，AN$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $\\vartriangle ABE$ 是等边三角形， $\\angle BFE=90{}\\degree $ ，即 $EF\\bot AB$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $EF$ 垂直平分 $AB$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $AM=BM$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $BM+MN=AM+MN$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴当A、M、N三点共线且 $AN⊥BE$ 时， $AM+MN$ 有最小值，即此时 $BM+MN$ 有最小值，最小值为 $AN$ 的长，"
+    },
+    {
+     "step": 23,
+     "text": "∵此时 $EF，AN$ 都是等边三角形 $\\vartriangle ABE$ 的高，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $AN=EF$ ，"
+    },
+    {
+     "step": 25,
+     "text": "由旋转的性质可得 $BF=BC=1$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $BE=2BF=2$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $AN=EF=\\sqrt {BE{^{2}}-BF{^{2}}}=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $BM+MN$ 的最小值为 $\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平行四边形的判定",
+    "knowledge_points": [
+     "平行四边形的判定",
+     "等边三角形的判定与性质",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

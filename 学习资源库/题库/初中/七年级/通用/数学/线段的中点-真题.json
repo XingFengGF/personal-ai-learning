@@ -1,0 +1,386 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:71876140c49d4d72a598986cbc231bc7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【初步探究】（1）如图1，已知线段 $AB=12{\\rm cm}$ ，点 $C$ 和点 $D$ 为线段 $AB$ 上的两个动点，且 $CD=3{\\rm cm}$ ，点 $M$ 、 $N$ 分别是 $AC$ 和 $BD$ 的中点，求 $MN$ 的长是多少？【类比探究】如图2，已知，直角 $\\angle COD$ 与平角 $∠AOB$ 如图摆放在一起，且 $OM$ 和 $ON$ 分别是 $∠AOC$ ， $\\angle BOD$ 的角平分线，则 $\\angle MON$ 的度数为多少？【知识迁移】（3）当 $\\angle AOB=α$ ， $\\angle COD=β$ 时，如图3摆放在一起，且 $OM$ 和 $ON$ 分别是 $∠AOC$ ， $\\angle BOD$ 的角平分线，则 $\\angle MON$ 的度数为多少？（ $α$ 和 $β$ 均为小于平角的角）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $7.5{\\rm cm}$    （2） $135{}\\degree $    （3） $\\frac {α+β}{2}$",
+    "values": [
+     "（1） $7.5{\\rm cm}$    （2） $135{}\\degree $    （3） $\\frac {α+β}{2}$"
+    ],
+    "expected": "（1） $7.5{\\rm cm}$    （2） $135{}\\degree $    （3） $\\frac {α+β}{2}$",
+    "reference": "（1） $7.5{\\rm cm}$    （2） $135{}\\degree $    （3） $\\frac {α+β}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\because $ 点 $M$ 、 $N$ 分别是 $AC$ 和 $BD$ 的中点，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AM=\\frac {1}{2}AC,BN=\\frac {1}{2}BD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $  $AB=12{\\rm cm}$ , $CD=3{\\rm cm}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AC+BD=12-3=9$  $cm$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore MN=CD+MC+DN=CD+\\frac {1}{2}\\left ({AC+BD}\\right )=3+\\frac {9}{2}=7.5cm$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2） $\\because $  $OM$ 和 $ON$ 分别是 $∠AOC$ ， $\\angle BOD$ 的角平分线，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle AOM=\\angle MOC,\\angle BON=\\angle NOD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle MOC=\\frac {1}{2}\\angle AOC,\\angle DON=\\frac {1}{2}\\angle BOD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because \\angle COD=90{}\\degree ，\\angle AOB=180{}\\degree $ , $\\angle AOC+\\angle COD+\\angle BOD=\\angle AOB$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle AOC+\\angle BOD=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle MOC+\\angle NOD=45{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle MON=\\angle MOC+\\angle COD+\\angle DON=90{}\\degree +45{}\\degree =135{}\\degree $ ；"
+    },
+    {
+     "step": 13,
+     "text": "（3）∵ $OM$ 是 $∠AOC$ 的角平分线，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle MOC=\\frac {1}{2}\\angle AOC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $ON$ 是 $\\angle BOD$ 的角平分线，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle NOD=\\frac {1}{2}\\angle BOD$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle AOB=α$ ， $\\angle COD=β$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle MON=\\angle MOC+\\angle COD-\\angle NOD$"
+    },
+    {
+     "step": 19,
+     "text": "$=\\frac {1}{2}\\angle AOC+\\angle BOC+\\angle BOD-\\angle NOD$"
+    },
+    {
+     "step": 20,
+     "text": "$=\\frac {1}{2}\\angle AOC+\\angle BOC+\\frac {1}{2}\\angle BOD$"
+    },
+    {
+     "step": 21,
+     "text": "$=\\frac {1}{2}\\angle AOC+\\frac {1}{2}\\angle BOC+\\frac {1}{2}\\angle BOC+\\frac {1}{2}\\angle BOD$"
+    },
+    {
+     "step": 22,
+     "text": "$=\\frac {1}{2}(\\angle AOB+\\angle COD)$"
+    },
+    {
+     "step": 23,
+     "text": "$=\\frac {α+β}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "线段的中点",
+    "knowledge_points": [
+     "线段的中点",
+     "线段的和差",
+     "角的运算",
+     "角平分线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e438526c7a7d4af4a4a9cbb092924431",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【实例】求值： $1+2+2{^{2}}+2{^{3}}+2{^{4}}\\cdots \\cdots +2{^{10}}$解：设 $P=1+2+2{^{2}}+2{^{3}}+2{^{4}}\\cdots \\cdots +2{^{10}}$ ①将等式两边同时乘2，得： $2P=2+2{^{2}}+2{^{3}}+2{^{4}}+2{^{5}}\\cdots \\cdots +2{^{11}}$ ②将②式减去①式，得： $2P-P=2{^{11}}-1$ ，即 $P=1+2+2{^{2}}+2{^{3}}+2{^{4}}\\cdots \\cdots +2{^{10}}=2{^{11}}-1$【运用】（1） $1+2+2{^{2}}+2{^{3}}+2{^{4}}\\cdots \\cdots +2{^{20}}=$﹔【拓展】（2）计算： $1+3+3{^{2}}+3{^{3}}+3{^{4}}+\\cdots \\cdots +3{^{10}}$ ；​​​​​​​‌【迁移】（3）如图，点 $M$ 在线段 $AN$ 的延长线上，且线段 $MN=20$ ，第一次操作：分别取线段 $AM$ 和 $AN$ 的中点 $M{{}_{1}}$ 、 $N{{}_{1}}$ ﹔第二次操作：分别取线段 $AM{{}_{1}}$ 和 $AN{{}_{1}}$ 的中点 $M{{}_{2}}$ 、 $N{{}_{2}}$ ；第三次操作：分别取线段 $AM{{}_{2}}$ 和 $AN{{}_{2}}$ 的中点 $M{{}_{3}}$ 、 $N{{}_{3}}$ ； $\\ldots \\ldots $ 连续这样操作 $10$ 次，则每次的两个中点所形成的所有线段之和 $M{{}_{1}}N{{}_{1}}+M{{}_{2}}N{{}_{2}}+M{{}_{3}}N{{}_{3}}+\\cdots \\cdots M{{}_{10}}N{{}_{10}}$ 的值为多少 $?$",
+   "options": [],
+   "answer": {
+    "value": "（1） $2{^{21}}-1$ ；（2） $\\frac {3{^{11}}-1}{2}$ ；（3）  $20-20\\times {\\left({\\frac {1}{2}}\\right)^{10}}$ 或 $\\frac {5115}{256}$",
+    "values": [
+     "（1） $2{^{21}}-1$ ；（2） $\\frac {3{^{11}}-1}{2}$ ；（3）  $20-20\\times {\\left({\\frac {1}{2}}\\right)^{10}}$ 或 $\\frac {5115}{256}$"
+    ],
+    "expected": "（1） $2{^{21}}-1$ ；（2） $\\frac {3{^{11}}-1}{2}$ ；（3）  $20-20\\times {\\left({\\frac {1}{2}}\\right)^{10}}$ 或 $\\frac {5115}{256}$",
+    "reference": "（1） $2{^{21}}-1$ ；（2） $\\frac {3{^{11}}-1}{2}$ ；（3）  $20-20\\times {\\left({\\frac {1}{2}}\\right)^{10}}$ 或 $\\frac {5115}{256}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设 $P=1+2+2{^{2}}+2{^{3}}+2{^{4}}\\cdots \\cdots +2{^{20}}$ ①"
+    },
+    {
+     "step": 2,
+     "text": "将等式①的两边同时乘以2得： $2P\\mathrm{=}2+2{^{2}}+2{^{3}}+2{^{4}}\\cdots \\cdots +2{^{21}}$^{ }②"
+    },
+    {
+     "step": 3,
+     "text": "将②式减去①式，得： $P=2{^{21}}-1$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $1+2+2{^{2}}+2{^{3}}+2{^{4}}\\cdots \\cdots +2{^{20}}=2{^{21}}-1$ ．"
+    },
+    {
+     "step": 5,
+     "text": "故答案为： $2{^{21}}-1$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（2）设 $S=1+3+3{^{2}}+3{^{3}}+3{^{4}}+\\cdots \\cdots +3{^{10}}$ ①"
+    },
+    {
+     "step": 7,
+     "text": "将等式两边同时乘3，得： $3S=3+3{^{2}}+3{^{3}}+3{^{4}}+\\cdots \\cdots +3{^{11}}$ ②"
+    },
+    {
+     "step": 8,
+     "text": "将②式减去①式，得 $2S=3{^{11}}-1$"
+    },
+    {
+     "step": 9,
+     "text": "∴ $S=\\frac {3{^{11}}-1}{2}$ ，即 $1+3+3{^{2}}+3{^{3}}+3{^{4}}+\\cdots \\cdots +3{^{10}}=\\frac {3{^{11}}-1}{2}$"
+    },
+    {
+     "step": 10,
+     "text": "（3）∵ $MN=20$ ， $M{{}_{1}}$ 、 $N{{}_{1}}$ 是线段 $AM$ 和 $AN$ 的中点，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $M{{}_{1}}N{{}_{1}}=AM{{}_{1}}-AN{{}_{1}}=\\frac {1}{2}\\left ({AM-AN}\\right )=\\frac {1}{2}MN=10$ ，"
+    },
+    {
+     "step": 12,
+     "text": "同理可得 $M{{}_{2}}N{{}_{2}}=\\frac {1}{2}M{{}_{1}}N{{}_{1}}=5$"
+    },
+    {
+     "step": 13,
+     "text": "……"
+    },
+    {
+     "step": 14,
+     "text": "$M{{}_{10}}N{{}_{10}}=\\frac {1}{2}M{{}_{9}}N{{}_{9}}$"
+    },
+    {
+     "step": 15,
+     "text": "∴ $M{{}_{1}}N{{}_{1}}+M{{}_{2}}N{{}_{2}}+M{{}_{3}}N{{}_{3}}+\\cdots \\cdots M{{}_{10}}N{{}_{10}}=\\frac {1}{2}\\times 20+{\\left({\\frac {1}{2}}\\right)^{2}}\\times 20+\\cdot \\cdot \\cdot +{\\left({\\frac {1}{2}}\\right)^{10}}\\times 20$"
+    },
+    {
+     "step": 16,
+     "text": "$=20\\times \\left [\\frac {1}{2}+{\\left({\\frac {1}{2}}\\right)^{2}}+\\cdot \\cdot \\cdot +{\\left({\\frac {1}{2}}\\right)^{10}}\\right ]$"
+    },
+    {
+     "step": 17,
+     "text": "设 $Q=20\\times \\left [\\frac {1}{2}+{\\left({\\frac {1}{2}}\\right)^{2}}+\\cdot \\cdot \\cdot +{\\left({\\frac {1}{2}}\\right)^{10}}\\right ]$ ①"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\frac {1}{2}Q=20\\times \\left [{\\left({\\frac {1}{2}}\\right)^{2}}+{\\left({\\frac {1}{2}}\\right)^{3}}+\\cdot \\cdot \\cdot +{\\left({\\frac {1}{2}}\\right)^{11}}\\right ]$ ②"
+    },
+    {
+     "step": 19,
+     "text": "将①式减去②式，得 $\\frac {1}{2}Q=20\\times \\left [\\frac {1}{2}-{\\left({\\frac {1}{2}}\\right)^{11}}\\right ]$"
+    },
+    {
+     "step": 20,
+     "text": "∴ $Q=20\\times \\left [1-{\\left({\\frac {1}{2}}\\right)^{10}}\\right ]=20-20\\times {\\left({\\frac {1}{2}}\\right)^{10}}=20-\\frac {20}{1024}=\\frac {5115}{256}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "线段的中点",
+    "knowledge_points": [
+     "线段的中点",
+     "规律型：数与式的变化类",
+     "规律型：图形的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:79b11b18290f456f8cfb5f8ab137de83",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，点C在线段 $AB$ 上， $AC=10$ ， $BC=\\frac {1}{3}AB$ ．(1)求 $AB$ 的长．(2)若 $DE=8$ ，线段 $DE$ 在线段 $AB$ 上移动，且点D在点E的左侧．①当D为 $AC$ 的中点时，求 $BE$ 的长．②点F（不与点A，B，C重合）在线段 $AB$ 上，且 $AF=2AD$ ， $CF=2$ ，求出 $AE$ 的长．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $15$(2)① $2$ ；②12或14",
+    "values": [
+     "(1) $15$(2)① $2$ ；②12或14"
+    ],
+    "expected": "(1) $15$(2)① $2$ ；②12或14",
+    "reference": "(1) $15$(2)① $2$ ；②12或14"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $BC=\\frac {1}{3}AB$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC=\\frac {2}{3}AB$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AC=10$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB=\\frac {3}{2}AC=15$ ．"
+    },
+    {
+     "step": 5,
+     "text": "（2）①∵D为 $AC$ 的中点，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $DC=\\frac {1}{2}AC=5$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CE=DE-DC=8-5=3$ ．"
+    },
+    {
+     "step": 8,
+     "text": "∵ $AB=15$ ， $AC=10$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BC=5$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BE=BC-CE=5-3=2$ ．"
+    },
+    {
+     "step": 11,
+     "text": "②分两种情况讨论："
+    },
+    {
+     "step": 12,
+     "text": "（ⅰ）如图1，当点F在点C的左侧时．"
+    },
+    {
+     "step": 14,
+     "text": "∵ $AC=10$ ， $CF=2$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $AF=AC-CF=10-2=8$ ."
+    },
+    {
+     "step": 16,
+     "text": "∵ $AF=2AD$ ， $DE=8$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AD=\\frac {1}{2}AF=4$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $AE=AD+DE=4+8=12$ ；"
+    },
+    {
+     "step": 19,
+     "text": "（ⅱ）如图2，当点F在点C的右侧时．"
+    },
+    {
+     "step": 21,
+     "text": "∵ $AC=10$ ， $CF=2$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $AF=AC+CF=10+2=12$ ．"
+    },
+    {
+     "step": 23,
+     "text": "∵ $AF=2AD$ ， $DE=8$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $AD=\\frac {1}{2}AF=6$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AE=AD+DE=6+8=14$ ．"
+    },
+    {
+     "step": 26,
+     "text": "综上所述， $AE$ 的长为12或14．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "线段的中点",
+    "knowledge_points": [
+     "线段的中点",
+     "线段的和差"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

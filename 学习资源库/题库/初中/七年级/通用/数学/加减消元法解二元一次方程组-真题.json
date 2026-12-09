@@ -1,0 +1,503 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3eaf76fe821a436d82fcf524483ec0b8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "我们知道方程组的解与方程组中每个方程的系数和常数项有联系，系数和常数项经过一系列变形、运算就可以求出方程组的解．因此，在现代数学的高等代数学科将系数和常数项排成一个表的形式，规定：关于x，y的二元一次方程组 $\\begin{cases}a{{}_{1}}x+b{{}_{1}}y=c{{}_{1}}\\\\a{{}_{2}}x+b{{}_{2}}y=c{{}_{2}}\\end{cases}$ 可以写成矩阵 $\\begin{pmatrix}a{{}_{1}}&b{{}_{1}}&c{{}_{1}}\\\\a{{}_{2}}&b{{}_{2}}&c{{}_{2}}\\end{pmatrix}$ 的形式．例如： $\\begin{cases}2x+3y=7\\\\4x-5y=3\\end{cases}$ 可以写成矩阵 $\\begin{pmatrix}2&3&7\\\\4&-5&3\\end{pmatrix}$ 的形式．(1)填空：将 $\\begin{cases}2y-3=x\\\\3x-4y-7=0\\end{cases}$ 写成矩阵形式为：_；​​​​​​​‌(2)若矩阵 $\\begin{pmatrix}3&a&5\\\\b&-1&3\\end{pmatrix}$ 所对应的方程组的解为 $\\begin{cases}x=-1\\\\y=-4\\end{cases}$ ，求a与b的值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\begin{pmatrix}-1&2&3\\\\3&-4&7\\end{pmatrix}$(2)a，b的值分别是 $-2$ 和1",
+    "values": [
+     "(1) $\\begin{pmatrix}-1&2&3\\\\3&-4&7\\end{pmatrix}$(2)a，b的值分别是 $-2$ 和1"
+    ],
+    "expected": "(1) $\\begin{pmatrix}-1&2&3\\\\3&-4&7\\end{pmatrix}$(2)a，b的值分别是 $-2$ 和1",
+    "reference": "(1) $\\begin{pmatrix}-1&2&3\\\\3&-4&7\\end{pmatrix}$(2)a，b的值分别是 $-2$ 和1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：将方程组 $\\begin{cases}2y-3=x\\\\3x-4y-7=0\\end{cases}$ 变形为 $\\begin{cases}-x+2y=3\\\\3x-4y=7\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "所以，将 $\\begin{cases}2y-3=x\\\\3x-4y-7=0\\end{cases}$ 写成矩阵形式为： $\\begin{pmatrix}-1&2&3\\\\3&-4&7\\end{pmatrix}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故答案为： $\\begin{pmatrix}-1&2&3\\\\3&-4&7\\end{pmatrix}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：矩阵 $\\begin{pmatrix}3&a&5\\\\b&-1&3\\end{pmatrix}$ 所对应的关于x，y的二元一次方程组为 $\\begin{cases}3x+ay=5\\\\bx-y=3\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵此方程组的解为 $\\begin{cases}x=-1\\\\y=-4\\end{cases}$"
+    },
+    {
+     "step": 6,
+     "text": "∴将 $\\begin{cases}x=-1\\\\y=-4\\end{cases}$ 代入方程组 $\\begin{cases}3x+ay=5\\\\bx-y=3\\end{cases}$ 得： $\\begin{cases}-3-4a=5①\\\\-b+4=3②\\end{cases}$"
+    },
+    {
+     "step": 7,
+     "text": "由①得 $a=-2$ ；"
+    },
+    {
+     "step": 8,
+     "text": "由②得 $b=1$ ；"
+    },
+    {
+     "step": 9,
+     "text": "所以a，b的值分别是 $-2$ 和1"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "加减消元法解二元一次方程组",
+    "knowledge_points": [
+     "加减消元法解二元一次方程组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:351632e7adef42d581e68229c2de985b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "对于长方形 $OABC$ ， $AB\\parallel OC{\\rm{，}}AO\\parallel BC{\\rm{，}}{\\rm \\mathit{O}}$ 为坐标原点，点 ${\\rm \\mathit{B}}$ 在第三象限 ${\\rm ．}B\\left ({x，y}\\right )$ 满足 $\\sqrt {x-y+2}+{\\left({-x+2y+1}\\right)^{2}}=0$ ，(1)直接写出点 ${\\rm \\mathit{B}}$ 的坐标 _；​​​​​​​‌(2)如图1，点 ${\\rm \\mathit{Q}}$ 从原点出发，以每秒2个单位长度的速度沿着 $O—A—B—C—O$ 的路线移动，①当点 ${\\rm \\mathit{Q}}$ 移动了3秒时，直接写出此时点 ${\\rm \\mathit{Q}}$ 的坐标 _；②当点 ${\\rm \\mathit{Q}}$ 到与 ${\\rm \\mathit{y}}$ 轴距离为4个单位长度时，求出点 ${\\rm \\mathit{Q}}$ 移动的时间．(3)如图1，若过点 ${\\rm \\mathit{B}}$ 的直线 $BP$ 与长方形 $OABC$ 的边交于点  ${\\rm \\mathit{P}}$ ，且将长方形  $OABC$ 的面积分为 $1{\\rm{：}}2$ 两部分，求点  ${\\rm \\mathit{P}}$ 的坐标；(4)如图 ${\\rm 2，\\mathit{M}}$ 为 ${\\rm \\mathit{x}}$ 轴负半轴上一点，且 $\\angle CBM=\\angle CMB$ ，点 ${\\rm \\mathit{N}}$ 是 ${\\rm \\mathit{x}}$ 轴正半轴上一动点， $\\angle MCN$ 的平分线 $CD$ 交 $BM$ 的延长线于点 ${\\rm \\mathit{D}}$ ，在点 ${\\rm \\mathit{N}}$ 运动的过程中， $\\frac {\\angle D}{\\angle CNM}$ 的值是否变化？若不变，求出其值；若变化，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $B\\left ({-5{\\rm{，}}-3}\\right )$(2)① $Q(-5,-1)$ ；② $t=2$ 或 $t=4.5$(3) $P$ 点坐标为 $00$ 或 $(0,-1)$ ；(4) $\\frac {\\angle D}{\\angle CNM}=\\frac {1}{2}$",
+    "values": [
+     "(1) $B\\left ({-5{\\rm{，}}-3}\\right )$(2)① $Q(-5,-1)$ ；② $t=2$ 或 $t=4.5$(3) $P$ 点坐标为 $00$ 或 $(0,-1)$ ；(4) $\\frac {\\angle D}{\\angle CNM}=\\frac {1}{2}$"
+    ],
+    "expected": "(1) $B\\left ({-5{\\rm{，}}-3}\\right )$(2)① $Q(-5,-1)$ ；② $t=2$ 或 $t=4.5$(3) $P$ 点坐标为 $00$ 或 $(0,-1)$ ；(4) $\\frac {\\angle D}{\\angle CNM}=\\frac {1}{2}$",
+    "reference": "(1) $B\\left ({-5{\\rm{，}}-3}\\right )$(2)① $Q(-5,-1)$ ；② $t=2$ 或 $t=4.5$(3) $P$ 点坐标为 $00$ 或 $(0,-1)$ ；(4) $\\frac {\\angle D}{\\angle CNM}=\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $B\\left ({x，y}\\right )$ 满足 $\\sqrt {x-y+2}+{\\left({-x+2y+1}\\right)^{2}}=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\begin{cases}x-y+2=0\\\\-x+2y+1=0\\end{cases}$"
+    },
+    {
+     "step": 3,
+     "text": "解得 $y+3=0$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $y{\\rm{=}}-{{3}}$"
+    },
+    {
+     "step": 5,
+     "text": "把 $y{\\rm{=}}-{{3}}$ 代入 $x-y+2=0$ ，得出 $x+3+2=0$"
+    },
+    {
+     "step": 6,
+     "text": "∴ $x=-5$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $B\\left ({-5，-3}\\right )$"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：①点 $Q$ 从原点出发，以每秒2个单位长度的速度沿着 $O-A-B-C-O$ 的路线移动，"
+    },
+    {
+     "step": 9,
+     "text": "当点 $Q$ 移动了3秒时， $Q$ 运动了6个单位，此时 $Q$ 在 $AB$ 上，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because OA=5$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore QA=6-5=1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore Q(-5,-1)$ ；"
+    },
+    {
+     "step": 13,
+     "text": "故答案为： $Q(-5,-1)$ ；"
+    },
+    {
+     "step": 14,
+     "text": "② $\\because $ 点 $Q$ 到 $y$ 轴距离为4个单位长度，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 点 $Q$ 在 $OA$ 或 $BC$ 上，"
+    },
+    {
+     "step": 16,
+     "text": "当 $Q$ 在 $OA$ 上时， $QO=4$ ，此时 $t=2$ （秒 $)$ ，"
+    },
+    {
+     "step": 17,
+     "text": "当 $Q$ 在 $BC$ 上时，此时 $Q$ 运动了 $5+5+3-4=9$ 个单位， $t=9\\div 2=4.5$ （秒 $)$ ，"
+    },
+    {
+     "step": 18,
+     "text": "（3）解：①当点 $P$ 在 $OA$ 上时，设 $P(x，0)(x<0)$"
+    },
+    {
+     "step": 19,
+     "text": "$\\because S{{}_{\\vartriangle ABP}}:S{{}_{四边形BCOP}}=1:2$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore S{{}_{\\vartriangle ABP}}=\\frac {1}{3}S{{}_{矩形OABC}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "即 $\\frac {1}{2}\\times 3(x+5)=\\frac {1}{3}\\times 5\\times 3$ ，"
+    },
+    {
+     "step": 22,
+     "text": "解得 $x=-\\frac {5}{3}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore P(-\\frac {5}{3},0)$ ；"
+    },
+    {
+     "step": 24,
+     "text": "②当点 $P$ 在 $OC$ 上时，设 $P(0，y)(y<0)$"
+    },
+    {
+     "step": 25,
+     "text": "$\\because S{{}_{\\vartriangle CBP}}:S{{}_{四边形BPOA}}=1:2$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore S{{}_{\\vartriangle CBP}}=\\frac {1}{3}S{{}_{矩形OABC}}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "即 $\\frac {1}{2}\\times 5(y+3)=\\frac {1}{3}\\times 5\\times 3$ ，"
+    },
+    {
+     "step": 28,
+     "text": "解得 $y=-1$"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore P(0,-1)$ ，"
+    },
+    {
+     "step": 30,
+     "text": "综上所述， $P$ 点坐标为 $00$ 或 $(0,-1)$ ；"
+    },
+    {
+     "step": 31,
+     "text": "（4）解： $\\frac {\\angle D}{\\angle CNM}$ 的值不会变化，理由如下："
+    },
+    {
+     "step": 32,
+     "text": "延长 $BC$ 至点 $F$ ，如图，"
+    },
+    {
+     "step": 34,
+     "text": "$\\because $ 四边形 $OABC$ 为长方形，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore OA\\parallel BC$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore \\angle CBM=\\angle AMB$ ， $\\angle AMC=\\angle MCF$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\because \\angle CBM=\\angle CMB$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\angle MCF=2\\angle CMB$ ，"
+    },
+    {
+     "step": 39,
+     "text": "过点 $M$ 作 $ME\\parallel CD$ 交 $BC$ 于点 $E$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore \\angle EMC=\\angle MCD$ ， $\\angle D=\\angle BME$ ，"
+    },
+    {
+     "step": 41,
+     "text": "又 $\\because CD$ 平分 $\\angle MCN$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore \\angle NCM=2\\angle EMC$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore \\angle D=\\angle BME=\\angle CMB-\\angle EMC$ ，"
+    },
+    {
+     "step": 44,
+     "text": "$\\angle CNM=\\angle NCF=\\angle MCF-\\angle NCM=2\\angle BMC-2\\angle DCM=2\\angle D$ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\therefore $  $\\frac {\\angle D}{\\angle CNM}=\\frac {1}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "加减消元法解二元一次方程组",
+    "knowledge_points": [
+     "加减消元法解二元一次方程组",
+     "坐标与图形性质",
+     "角平分线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d53c91a93dcf44bdb4cd3ddda4f666a7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， 点A在y轴上，点B在x轴上， 且 $OA=OB$ ，点C在x轴的负半轴上，若点C的横坐标x与点A的纵坐标y满足方程组  $\\begin{cases}y-x=9\\\\x+3y=15\\end{cases}.​​​​​​​‌$(1)求  $\\vartriangle ABC$ 的面积：(2)动点D从点A出发，沿射线 $AO$ 方向运动，速度为2个单位长度/秒，运动时间为t秒，在动点D运动的同时，线段 $OB$  以同样的速度沿x轴正半轴运动，对应线段表示为 $MN$ ，用含t的式子表示  $ADMN$ 的面积，直接写出t的取值范围：(3)在（2）的条件下，若  $\\vartriangle DAN$ 的面积是  $\\mathrm{△}ACO$ 的面积的一半时，求t值，并求此时N点的坐标.",
+   "options": [],
+   "answer": {
+    "value": "(1) $27$(2)四边形 $ADMN$ 的面积为 $2t{^{2}}+18$ ；(3) $t=\\frac {3\\sqrt {2}-3}{2}$ ， $N\\left ({3\\sqrt {2}+3,0}\\right )$",
+    "values": [
+     "(1) $27$(2)四边形 $ADMN$ 的面积为 $2t{^{2}}+18$ ；(3) $t=\\frac {3\\sqrt {2}-3}{2}$ ， $N\\left ({3\\sqrt {2}+3,0}\\right )$"
+    ],
+    "expected": "(1) $27$(2)四边形 $ADMN$ 的面积为 $2t{^{2}}+18$ ；(3) $t=\\frac {3\\sqrt {2}-3}{2}$ ， $N\\left ({3\\sqrt {2}+3,0}\\right )$",
+    "reference": "(1) $27$(2)四边形 $ADMN$ 的面积为 $2t{^{2}}+18$ ；(3) $t=\\frac {3\\sqrt {2}-3}{2}$ ， $N\\left ({3\\sqrt {2}+3,0}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $\\begin{cases}y-x=9\\\\x+3y=15\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得： $\\begin{cases}x=-3\\\\y=6\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $C\\left ({-3,0}\\right )$ ， $A\\left ({0,6}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $OA=OB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $B\\left ({6,0}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $S{{}_{\\vartriangle ABC}}=\\frac {1}{2}\\times \\left ({6+3}\\right )\\times 6=27$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：当 $0<t<3$ 时，如图，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AD=2t=OM$ ， $MN=OB=6$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $OD=6-2t$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴四边形 $ADMN$ 的面积为 $S{{}_{\\vartriangle AON}}-S{{}_{\\vartriangle DOM}}$"
+    },
+    {
+     "step": 12,
+     "text": "$=\\frac {1}{2}\\times 6\\times \\left ({6+2t}\\right )-\\frac {1}{2}\\times 2t\\left ({6-2t}\\right )$"
+    },
+    {
+     "step": 13,
+     "text": "$=18+6t-6t+2t{^{2}}$"
+    },
+    {
+     "step": 14,
+     "text": "$=2t{^{2}}+18$ ；"
+    },
+    {
+     "step": 15,
+     "text": "如图，当 $t>3$ 时， $OD=2t-6$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴四边形 $ADMN$ 的面积为 $S{{}_{\\vartriangle AON}}+S{{}_{\\vartriangle DOM}}$"
+    },
+    {
+     "step": 18,
+     "text": "$=\\frac {1}{2}\\times 6\\times \\left ({6+2t}\\right )+\\frac {1}{2}\\times 2t\\left ({2t-6}\\right )$"
+    },
+    {
+     "step": 19,
+     "text": "$=18+6t-6t+2t{^{2}}$"
+    },
+    {
+     "step": 20,
+     "text": "$=2t{^{2}}+18$ ；"
+    },
+    {
+     "step": 21,
+     "text": "综上：四边形 $ADMN$ 的面积为 $2t{^{2}}+18$ ；"
+    },
+    {
+     "step": 22,
+     "text": "（3）解：∵ $S{{}_{\\vartriangle ACO}}=\\frac {1}{2}\\times 3\\times 6=9$ ， $\\vartriangle DAN$ 的面积是  $\\mathrm{△}ACO$ 的面积的一半时，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\vartriangle DAN$ 的面积是 $\\frac {9}{2}$ ,"
+    },
+    {
+     "step": 24,
+     "text": "当 $0<t\\leqslant 3$ 时，如图，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\frac {1}{2}\\times 2t\\times \\left ({6+2t}\\right )=\\frac {9}{2}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $4t{^{2}}+12t=9$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $4t{^{2}}+12t+9=9+9$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ ${\\left({2t+3}\\right)^{2}}=18$ ，"
+    },
+    {
+     "step": 30,
+     "text": "解得： $t=\\frac {3\\sqrt {2}-3}{2}$ ，（负根舍去）"
+    },
+    {
+     "step": 31,
+     "text": "∴ $ON=2\\times \\frac {3\\sqrt {2}-3}{2}+6=3\\sqrt {2}+3$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $N\\left ({3\\sqrt {2}+3,0}\\right )$ ；"
+    },
+    {
+     "step": 33,
+     "text": "当 $t>3$ 时，如图，"
+    },
+    {
+     "step": 35,
+     "text": "同理可得： $S{{}_{\\vartriangle DAN}}>S{{}_{\\vartriangle AOB}}=\\frac {1}{2}\\times 6\\times 6=18$ ，不符合题意，舍去"
+    },
+    {
+     "step": 36,
+     "text": "综上： $t=\\frac {3\\sqrt {2}-3}{2}$ ， $N\\left ({3\\sqrt {2}+3,0}\\right )$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "加减消元法解二元一次方程组",
+    "knowledge_points": [
+     "加减消元法解二元一次方程组",
+     "坐标与图形性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cc6b743f6d124b259d913a3ae42cb9fa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知 $\\begin{cases}x=3\\\\y=1\\end{cases}$ 是关于x，y的二元一次方程组 $\\begin{cases}2x-my=1\\\\3x+ny=10\\end{cases}$ 的解，则关于x，y的二元一次方程组 $\\begin{cases}2(x+y)+m(x-y)=1\\\\3(x+y)-n(x-y)=10\\end{cases}$ 的解是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\begin{cases}x=1\\\\y=2\\end{cases}$",
+    "expected": "$\\begin{cases}x=1\\\\y=2\\end{cases}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because \\begin{cases}x=3\\\\y=1\\end{cases}$ 是关于x，y的二元一次方程组 $\\begin{cases}2x-my=1\\\\3x+ny=10\\end{cases}$ 的解，"
+    },
+    {
+     "step": 2,
+     "text": "关于 $x$ 、 $y$ 的二元一次方程组 $\\begin{cases}2(x+y)+m(x-y)=1\\\\3(x+y)-n(x-y)=10\\end{cases}$ 变形为 $\\begin{cases}2(x+y)-m(y-x)=1\\\\3(x+y)+n(y-x)=10\\end{cases}$"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 关于 $x$ 、 $y$ 的二元一次方程组 $\\begin{cases}2(x+y)-m(y-x)=1\\\\3(x+y)+n(y-x)=10\\end{cases}$ 的解为 $\\begin{cases}x+y=3\\\\y-x=1\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得： $\\begin{cases}x=1\\\\y=2\\end{cases}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "加减消元法解二元一次方程组",
+    "knowledge_points": [
+     "加减消元法解二元一次方程组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

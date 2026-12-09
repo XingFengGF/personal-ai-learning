@@ -1,0 +1,1316 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:47f880eaf68a4563aaf9d23d8cf611e5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，正方形 $ABCD$ 的对角线 $AC$ 上有一点E，且 $CE=4AE$ ，点F在 $DC$ 的延长线上，连接 $EF$ ，过点E作 $EG\\bot EF$ ，交 $CB$ 的延长线于点G，连接 $GF$ 并延长，交 $AC$ 的延长线于点P，若 $AB=5$ ， $CF=2$ ，求线段 $EP$ 的长（      ）．​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$5\\sqrt {2}$"
+    },
+    {
+     "key": "B",
+     "text": "$6\\sqrt {2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {13\\sqrt {2}}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {15\\sqrt {2}}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，作 $FH\\bot PE$ 于 $H$ ．"
+    },
+    {
+     "step": 2,
+     "text": "$\\because $ 四边形 $ABCD$ 是正方形， $AB=BC=5$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore AC=\\sqrt {AB{^{2}}+BC{^{2}}}=5\\sqrt {2}$ ， $\\angle ACD=\\angle FCH=45{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because \\angle FHC=90{}\\degree $ ， $CF=2$ ， $\\angle FCH=\\angle ACB=45{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\vartriangle CHF$ 是等腰直角三角形，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $CH=HF$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CF=\\sqrt {CH{^{2}}+HF{^{2}}}=\\sqrt {2}CH=\\sqrt {2}FH=2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $CH=HF=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because CE=4AE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore EC=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore EH=EC+CH=5\\sqrt {2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△EFH$ 中， $EF{^{2}}=EH{^{2}}+FH{^{2}}={\\left({5\\sqrt {2}}\\right)^{2}}+{\\left({\\sqrt {2}}\\right)^{2}}=52$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because \\angle GEF=\\angle GCF=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴G、E、F、C四点共圆，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle EFG=\\angle ECG=45{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle ECF=\\angle EFP=135{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because \\angle CEF=\\angle FEP$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\vartriangle CEF∽\\vartriangle FEP$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $  $\\frac {EF}{EP}=\\frac {EC}{EF}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore EF{^{2}}=EC\\cdot EP$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore EP=\\frac {52}{4\\sqrt {2}}=\\frac {13\\sqrt {2}}{2}$ ．"
+    },
+    {
+     "step": 22,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆内接四边形",
+    "knowledge_points": [
+     "圆内接四边形",
+     "正方形的性质",
+     "相似三角形的判定与性质综合",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dbdc4c1f0d6c4c579c5c639deb4c88ae",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB=90{}\\degree ，CA=CB=3$ ，线段 $CD$ 绕点C在平面内旋转，过点B作 $AD$ 的垂线，交射线 $AD$ 于点E．若 $CD=1$ ，则 $AE$ 的取值范围是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2\\sqrt {2}-1\\leqslant AE\\leqslant 2\\sqrt {2}+1$",
+    "expected": "$2\\sqrt {2}-1\\leqslant AE\\leqslant 2\\sqrt {2}+1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\angle ACB\\mathrm{=}90{}\\degree $ ， $CA=CB=3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle BAC=\\angle ABC=\\frac {1}{2}\\times 90{}\\degree =45{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵线段 $CD$ 绕点C在平面内旋转， $CD=1$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴点D在以点C为圆心，1为半径的圆上，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $BE\\mathrm{⊥}AE$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle AEB=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴点E在以 $AB$ 为直径的圆上，"
+    },
+    {
+     "step": 8,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△ABE$ 中， $AE=AB\\cdot {\\cos}\\angle BAE$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $AB$ 为定值，"
+    },
+    {
+     "step": 10,
+     "text": "∴当 ${\\cos}\\angle BAE$ 最大时， $AE$ 最大， ${\\cos}\\angle BAE$ 最小时， $AE$ 最小，"
+    },
+    {
+     "step": 11,
+     "text": "∴当 $AE$ 与 $\\odot C$ 相切于点D，且点D在 $\\vartriangle ABC$ 内部时， $∠BAE$ 最小， $AE$ 最大，连接 $CD$ ， $CE$ ，如图所示："
+    },
+    {
+     "step": 13,
+     "text": "则 $CD\\bot AE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle ADC=\\angle CDE=90{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $AD=\\sqrt {AC{^{2}}-CD{^{2}}}=\\sqrt {3{^{2}}-1{^{2}}}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $∠CED=∠ABC=45{}\\degree $ ， $\\angle CDE=90{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\vartriangle CDE$ 为等腰直角三角形，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $DE=CD=1$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $AE=AD+DE=2\\sqrt {2}+1$ ，"
+    },
+    {
+     "step": 20,
+     "text": "即 $AE$ 的最大值为 $2\\sqrt {2}+1$ ；"
+    },
+    {
+     "step": 21,
+     "text": "当 $AE$ 与 $\\odot C$ 相切于点D，且点D在 $\\vartriangle ABC$ 外部时， $∠BAE$ 最大， $AE$ 最小，连接 $CD$ ， $CE$ ，如图所示："
+    },
+    {
+     "step": 23,
+     "text": "则 $CD\\bot AE$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle CDE=90{}\\degree $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AD=\\sqrt {AC{^{2}}-CD{^{2}}}=\\sqrt {3{^{2}}-1{^{2}}}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵四边形 $ABCE$ 为圆内接四边形，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $∠CEA=180{}\\degree -∠ABC=135{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $∠CED=180{}\\degree -∠CEA=45{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $\\angle CDE=90{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\vartriangle CDE$ 为等腰直角三角形，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $DE=CD=1$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $AE=AD-DE=2\\sqrt {2}-1$ ，"
+    },
+    {
+     "step": 33,
+     "text": "即 $AE$ 的最小值为 $2\\sqrt {2}-1$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆内接四边形",
+    "knowledge_points": [
+     "圆内接四边形",
+     "圆周角定理及推论",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:141915cc4c7d4780b09118256df42bbf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，矩形 $ABCD$ 中， $AB=6$ ， $BC=6\\sqrt {3}$ ，点E在边 $AB$ 上运动，点F在 $BC$ 上，且 $BF=\\sqrt {3}AE$ ，连接 $EF$ ，将线段 $EF$ 绕点E逆时针旋转 $60{}\\degree $ ，得到线段 $EG$ ，点H是 $EG$ 的中点，连接 $BH,HF$ ．（1）若E为 $AB$ 的中点，判断 $\\mathrm{△}BFH$ 的形状，并说明理由；​​​​​​​‌（2）试探究，随着E的运动，点H的位置的变化规律，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\mathrm{△}BFH$ 为等边三角形，理由见详解（2）H的位置不变，理由见详解",
+    "values": [
+     "（1） $\\mathrm{△}BFH$ 为等边三角形，理由见详解（2）H的位置不变，理由见详解"
+    ],
+    "expected": "（1） $\\mathrm{△}BFH$ 为等边三角形，理由见详解（2）H的位置不变，理由见详解",
+    "reference": "（1） $\\mathrm{△}BFH$ 为等边三角形，理由见详解（2）H的位置不变，理由见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\vartriangle BFH$ 为等边三角形，理由如下："
+    },
+    {
+     "step": 2,
+     "text": "∵四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle ABC=90{}\\degree $ ．"
+    },
+    {
+     "step": 4,
+     "text": "连接 $FG$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵线段 $EF$ 绕点E逆时针旋转 $60{}\\degree $"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle GEF=60{}\\degree ,EF=EG$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore △EFG$ 为等边三角形，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore EF=FG$ ， $\\angle GFE=60{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵H是 $EG$ 的中点，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore FH\\bot EG$ ， $\\angle HFE=\\frac {1}{2}\\angle GFE=30{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}△EFH$ 中， $FH=EF\\cdot {\\rm{c}}{\\rm{o}}{\\rm{s}}\\angle HFE=\\frac {\\sqrt {3}}{2}EF$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵E为 $AB$ 的中点，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore AE=BE$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because BF=\\sqrt {3}AE$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}△BEF$ 中， ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle BFE=\\frac {BE}{BF}=\\frac {AE}{\\sqrt {3}AE}=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\angle BFE=30{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle BFH=60{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△BEF$ 中， $BF=EF\\cdot {\\rm{c}}{\\rm{o}}{\\rm{s}}\\angle BFE=\\frac {\\sqrt {3}}{2}EF=FH$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\vartriangle BFH$ 为等边三角形；"
+    },
+    {
+     "step": 21,
+     "text": "（2）H的位置不变；"
+    },
+    {
+     "step": 22,
+     "text": "$\\because \\angle ABC=90{}\\degree $ ， $\\angle EHF=90{}\\degree $"
+    },
+    {
+     "step": 23,
+     "text": "取 $EF$ 中点O，则 $OH=OE=OF=OB$ ，连 $AH$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴E、H、F、B四点共圆，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\angle BEH+\\angle BFH=180{}\\degree $ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\because \\angle BEH+\\angle AEH=180{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore \\angle AEH=\\angle BFH$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because BF=\\sqrt {3}AE$ ， $HF=\\sqrt {3}EH$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore \\frac {AE}{BF}=\\frac {EH}{HF}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore △AEH∽△BFH$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\angle HBF=\\angle HAE$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because \\overset{\\frown}{{FH}}=\\overset{\\frown}{{FH}}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore \\angle HBF=\\angle GEF=60{}\\degree $"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore \\angle ABH=\\angle ABC-\\angle HBF=30{}\\degree ,\\angle ABH=\\angle ABF=30{}\\degree {\\rm \\mathit{，}}$"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore \\angle AHB=90{}\\degree {\\rm \\mathit{，}}$"
+    },
+    {
+     "step": 37,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABH$ 中， $AH=\\frac {1}{2}AB=3$ ，"
+    },
+    {
+     "step": 38,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle BAC=\\frac {BC}{AB}=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore \\angle BAC=60{}\\degree $ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵ $AH$ 和 $AC$ 都在 $AB$ 的同侧，"
+    },
+    {
+     "step": 41,
+     "text": "∴A，H，C三点共线，"
+    },
+    {
+     "step": 42,
+     "text": "∴H的位置不变．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆内接四边形",
+    "knowledge_points": [
+     "圆内接四边形",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:98dcd01e1a014b32b4554d89a626de5f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ 是 $\\odot O$ 的直径， $\\vartriangle ACD$ 内接于 $\\odot O$ ， $\\overset{\\frown}{{CD}}=\\overset{\\frown}{{DB}}$ ， $AB，CD$ 的延长线相交于点 $E$ ，且 $DE=AD$ ．(1)求证： $\\vartriangle CAD∽\\vartriangle CEA$ ；​​​​​​​‌(2)求 $\\angle ADC$ 的度数．",
+   "options": [],
+   "answer": {
+    "value": "(1)见详解；(2) $45{}\\degree $",
+    "values": [
+     "(1)见详解；(2) $45{}\\degree $"
+    ],
+    "expected": "(1)见详解；(2) $45{}\\degree $",
+    "reference": "(1)见详解；(2) $45{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $\\overset{\\frown}{{CD}}=\\overset{\\frown}{{DB}}$ ，∴ $\\angle CAD=\\angle DAB$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∵ $DE=AD$ ，∴ $\\angle DAB=\\angle E$ ，∴ $\\angle CAD=\\angle E$ ，"
+    },
+    {
+     "step": 3,
+     "text": "又∵ $\\angle C=\\angle C$ ，∴ $\\vartriangle CAD∽\\vartriangle CEA$ ，"
+    },
+    {
+     "step": 4,
+     "text": "（2）连接 $BD$ ，如下图："
+    },
+    {
+     "step": 5,
+     "text": "∵ $AB$ 为直径，∴ $\\angle ADB=90{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "设 $\\angle CAD=\\angle DAB=α$ ，∴ $\\angle CAE=2α$ ，"
+    },
+    {
+     "step": 7,
+     "text": "由（1）知 $\\vartriangle CAD∽\\vartriangle CEA$ ，∴ $\\angle ADC=\\angle CAE=2α$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵四边形 $ABDC$ 是圆的内接四边形，∴ $\\angle CAB+\\angle CDB=180{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "即 $2α+2α+90{}\\degree =180{}\\degree $ ，解得 $α=22.5{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\angle ADC=\\angle CAE=2\\times 22.5{}\\degree =45{}\\degree $ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆内接四边形",
+    "knowledge_points": [
+     "圆内接四边形",
+     "弧、弦、圆心角的关系",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c4b4288d41124548a1e40905215f1186",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在正方形 $ABCD$ 中，连接 $BD$ ， $E$ 为 $BC$ 中点， $F$ 为 $BD$ 上一点，连接 $EF$ ， $AF$ ，满足 $AF=EF$ ，延长 $AF$ 交 $CD$ 于点N，连接 $EN$ ，若 $\\angle DAF=α$ ，则 $\\angle ENC$ 用含 $α$ 的式子表示为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$45{}^\\circ -\\frac {α}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$45{}^\\circ -α$"
+    },
+    {
+     "key": "C",
+     "text": "$2α$"
+    },
+    {
+     "key": "D",
+     "text": "$90{}^\\circ -2α$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：连接 $CF$ ，如图："
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB=BC$ ， $\\angle ABD=\\angle CBD=\\angle ADB=45{}^\\circ $ ， $\\angle BAD=\\angle BCD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle DAF=α$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle BAF=90{}^\\circ -α$ ， $\\angle AFB=\\angle ADB+\\angle DAF=45{}^\\circ +α$ ，"
+    },
+    {
+     "step": 7,
+     "text": "在 $\\mathrm{△}ABF$ 和 $\\vartriangle CBF$ 中，"
+    },
+    {
+     "step": 8,
+     "text": "$\\begin{cases}AB=BC\\\\\\angle ABD=\\angle CBD\\\\BF=BF\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\vartriangle ABF≌\\vartriangle CBF$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $AF=CF$ ， $\\angle BCF=\\angle BAF=90{}^\\circ -α$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $AF=EF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $CF=EF$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle FEC=\\angle BCF=90{}^\\circ -α$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle BFE=\\angle FEC-\\angle CDB=90{}^\\circ -α-45{}^\\circ =45{}^\\circ -α$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $\\angle AFB=45{}^\\circ +α$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle AFE=\\angle AFB+\\angle BFE=45{}^\\circ +α+45{}^\\circ -α=90{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle EFN=180{}^\\circ -\\angle AFE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 18,
+     "text": "又∵ $\\angle BCD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle EFN+\\angle BCD=180{}^\\circ $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $N、F、E、C$ 四点共圆，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle ENC=\\angle EFC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $\\angle FEC=\\angle BCF=90{}^\\circ -α$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴在 $\\vartriangle EFC$ 中， $\\angle EFC=180{}^\\circ -\\angle FEC-\\angle BCF=2α$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle ENC=\\angle EFC=2α$ ，"
+    },
+    {
+     "step": 25,
+     "text": "故此题答案为C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆内接四边形",
+    "knowledge_points": [
+     "圆内接四边形",
+     "正方形的性质",
+     "弧、弦、圆心角的关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fe636dbb4f984e128e0c7c446cd88789",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：四边形 $ABCD$ 为 $\\odot O$ 的内接四边形， $BD$ 、 $AC$ 相交于点 $E$ ， $AB=AC$ ．(1)如图1，求证： $2\\angle ADB+\\angle CDB=180{}\\degree $ ；​​​​​​​‌(2)如图2，过点 $C$ 作 $CF\\bot AB$ 于点 $F$ ，交 $BD$ 于点 $G$ ，当 $\\angle DBC=45{}\\degree $ 时，求证： $CE=CG$ ；(3)如图3，在（2）的条件下，连接 $AO$ 并延长交 $BD$ 于点 $H$ ，当 $AE=CE=3$ 时，求 $CD$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析；(2)见解析；(3)10．",
+    "values": [
+     "(1)见解析；(2)见解析；(3)10．"
+    ],
+    "expected": "(1)见解析；(2)见解析；(3)10．",
+    "reference": "(1)见解析；(2)见解析；(3)10．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明： $\\because AB=AC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle ACB=\\angle ABC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 四边形 $ABCD$ 为 $\\odot O$ 的内接四边形，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle ADC+\\angle ABC=180{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle ADB=\\angle ACB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle ADB=\\angle ABC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because \\angle ADC=\\angle CDB+\\angle ADB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle ADC+\\angle ABC=\\angle CDB+\\angle ADB+\\angle ADB=\\angle CDB+2\\angle ADB=180{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore 2\\angle ADB+\\angle CDB=180{}\\degree $ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）证明：过点 $C$ 作 $CN\\bot DB$ 交 $BD$ 于点 $N$ ，交 $\\odot O$ 于点 $M$ ，如图1，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because \\angle DBC=45{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle MCB=180{}\\degree -\\angle CNB-\\angle DBC=45{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle MCB=\\angle DBC=45{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $  $\\overset{\\frown}{{MB}}=\\overset{\\frown}{{DC}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because AB=AC$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  $\\overset{\\frown}{{AB}}=\\overset{\\frown}{{AC}}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $\\overset{\\frown}{{AD}}=\\overset{\\frown}{{AM}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\angle ACM=\\angle DBA$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because \\angle CNG=\\angle GFB$ ， $∠NGC=∠FGB$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\angle NCG=180{}\\degree -\\angle CNG-\\angle NGC=180{}\\degree -\\angle GFB-\\angle FGB=\\angle GBF=\\angle ECN$ ，"
+    },
+    {
+     "step": 22,
+     "text": "在 $\\vartriangle CEN$ 与 $\\vartriangle CGN$ 中，"
+    },
+    {
+     "step": 23,
+     "text": "$\\begin{cases}\\angle ENC=\\angle GNC\\\\CN=CN\\\\\\angle ECN=\\angle GCN\\end{cases}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore \\vartriangle CEN≌\\vartriangle CGN({\\rm{A}}{\\rm{S}}{\\rm{A}})$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore CE=CG$ ；"
+    },
+    {
+     "step": 26,
+     "text": "（3）解：如图2，在 $DE$ 上取 $EP=EH$ ，连接 $AP$ ， $OE$ ， $CH$ ，延长 $AO$ 交 $BC$ 于 $Q$ ，过 $O$ 作 $OM\\bot AB$ 于 $M$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because E$ 为 $AC$ 的中点，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore OE\\bot AC$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\because AB=AC$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore OE=OM$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\mathbf{∴}AQ$ 平分 $∠CAB$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore AQ\\bot BC$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\because CQ=BQ$ ，点 $H$ 在 $AQ$ 上，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore CH=BH$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\because \\angle DBC=45{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore \\angle HCB=\\angle DBC=45{}\\degree $ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\angle CHB=180{}\\degree -\\angle HCB-\\angle DBC=90{}\\degree $ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore CH\\bot BD$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\because CE=CG$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore EH=GH$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\because $ 在 $DE$ 上取 $EP=EH$ ，"
+    },
+    {
+     "step": 43,
+     "text": "则四边形 $APCH$ 为 $▱APCH$ ，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore AP\\mathrm{/\\mskip-4mu/}CH$ ， $AP=CH$ ， $\\angle APH=90{}\\degree $ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\because \\angle AHP=\\angle BHQ=45{}\\degree $ ，"
+    },
+    {
+     "step": 46,
+     "text": "设 $PE=x$ ，"
+    },
+    {
+     "step": 47,
+     "text": "$\\therefore AP=PH=2PE=2x$ ， $AH=\\sqrt {2}PH=2\\sqrt {2}x$ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\because AH{^{2}}-PH{^{2}}=AE{^{2}}-PE{^{2}}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore 8x{^{2}}-4x{^{2}}=3{^{2}}-x{^{2}}{\\rm ，3}$"
+    },
+    {
+     "step": 50,
+     "text": "解得： $x=\\frac {3\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 51,
+     "text": "$\\therefore PE=HE=\\frac {3\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 52,
+     "text": "$\\therefore AP=PH=CH=BH=\\frac {6\\sqrt {5}}{5}$ ， $BE=\\frac {9\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore AH=\\sqrt {2}PH=\\frac {6\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 54,
+     "text": "$\\therefore HQ=\\frac {\\sqrt {2}}{2}BH=\\frac {3\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 55,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ABQ$ 中， $BQ=HQ=\\frac {3\\sqrt {10}}{5}$ ， $AQ=\\frac {6\\sqrt {10}}{5}+\\frac {3\\sqrt {10}}{5}=\\frac {9\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "$\\therefore AB=\\sqrt {AQ{^{2}}+BQ{^{2}}}=6$ ，"
+    },
+    {
+     "step": 58,
+     "text": "$\\because $ 弦 $AC$ 与 $BD$ 相交于 $E$ ，"
+    },
+    {
+     "step": 59,
+     "text": "$\\therefore \\vartriangle CDE∽\\vartriangle BAE$ ，"
+    },
+    {
+     "step": 60,
+     "text": "$\\therefore $  $\\frac {CD}{AB}=\\frac {CE}{BE}$ ，"
+    },
+    {
+     "step": 61,
+     "text": "$\\therefore CD=\\frac {AB\\cdot CE}{BE}=\\frac {6\\times 3}{\\frac {9\\sqrt {5}}{5}}=2\\sqrt {5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆内接四边形",
+    "knowledge_points": [
+     "圆内接四边形",
+     "圆周角定理及推论",
+     "圆的综合问题",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:50965c49709e45d48eb9ae793db9a52f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，等边三角形 $△ABE$ 和矩形 $ABCD$ 有共同的外接圆⊙O，且 $AB=30$ ．（1）求证： $\\angle CED=120{}^\\circ $ ；​​​​​​​‌（2）在劣弧 $\\overset ⌢{{AB}}$ 上有动点 $F$ ，连接 $DF$ 、 $CF$ 、 $BF$ ， $DF$ 分别交 $AE$ 、 $AB$ 于点 $M$ 、 $P$ ， $CF$ 交 $BE$ 于点 $N$ ．①设 $\\vartriangle MNF$ 与 $\\vartriangle CDF$ 的周长分别为 $C{{}_{1}}$ 和 $C{{}_{2}}$ ，试判断 $C{{}_{2}}-C{{}_{1}}$ 的值是否发生变化，若不变则求出该值；若变化请说明理由；②若 $PN=5\\sqrt {3}$ ，求 $BF$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2）① $C{{}_{2}}-C{{}_{1}}$ 的值为30，不变，理由见解析；② $\\frac {10\\sqrt {21}}{7}$ ．",
+    "values": [
+     "（1）证明见解析；（2）① $C{{}_{2}}-C{{}_{1}}$ 的值为30，不变，理由见解析；② $\\frac {10\\sqrt {21}}{7}$ ．"
+    ],
+    "expected": "（1）证明见解析；（2）① $C{{}_{2}}-C{{}_{1}}$ 的值为30，不变，理由见解析；② $\\frac {10\\sqrt {21}}{7}$ ．",
+    "reference": "（1）证明见解析；（2）① $C{{}_{2}}-C{{}_{1}}$ 的值为30，不变，理由见解析；② $\\frac {10\\sqrt {21}}{7}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明：（1）如图，连接 $AC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 等边 $△ABE$ 和矩形 $ABCD$ 有共同的外接圆 $\\odot O$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 点 $O$ 在 $AC$ 上，且 $AC$ 平分 $\\angle BAE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\vartriangle ABE$ 是等边三角形，四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle BAE=60{}^\\circ ,\\angle BAD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle BAC=\\frac {1}{2}\\angle BAE=30{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle DAC=\\angle BAD-\\angle BAC=60{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "由圆内接四边形的性质得： $\\angle CED=180{}^\\circ -\\angle DAC=120{}^\\circ $ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）① $C{{}_{2}}-C{{}_{1}}=30$ ，不变，理由如下："
+    },
+    {
+     "step": 11,
+     "text": "如图，连接 $AC,BD,OE,OM,ON$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because \\vartriangle ABE$ 是等边三角形，四边形 $ABCD$ 是矩形， $AB=30$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle ABE=\\angle AEB=60{}^\\circ ,\\angle ABC=90{}^\\circ ,CD=AB=30$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle CBE=\\angle ABC-\\angle ABE=30{}^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle COE=2\\angle CBE=60{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "又 $\\because OE=OC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\vartriangle COE$ 是等边三角形，"
+    },
+    {
+     "step": 19,
+     "text": "同理可证： $\\mathrm{△}DOE$ 是等边三角形，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle OEC=60{}^\\circ ,OE=CE$ ， $\\angle DOE=60{}^\\circ $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because \\odot O$ 是等边 $△ABE$ 的外接圆，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle OEN=\\frac {1}{2}\\angle AEB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle CEN=\\angle OEC-\\angle OEN=30{}^\\circ =\\angle OEN$ ，"
+    },
+    {
+     "step": 24,
+     "text": "在 $\\vartriangle OEN$ 和 $\\vartriangle CEN$ 中， $\\begin{cases}OE=CE\\\\\\angle OEN=\\angle CEN\\\\EN=EN\\end{cases}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\vartriangle OEN\\cong \\vartriangle CEN(SAS)$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore ON=CN$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore \\angle CON=\\angle OCN$ ，"
+    },
+    {
+     "step": 28,
+     "text": "同理可证： $OM=DM,\\angle DOM=\\angle ODM$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because \\angle OCN+\\angle ODM$ 所对的弧为劣弧 $\\overset ⌢{{AB}}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore \\angle OCN+\\angle ODM=\\angle AEB=60{}^\\circ $ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore \\angle CON+\\angle DOM=60{}^\\circ $ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\angle CON+\\angle DOM+\\angle DOE+\\angle COE=60{}^\\circ +60{}^\\circ +60{}^\\circ =180{}^\\circ $ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore $ 点 $M,O,N$ 在同一条直线上，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore MN=OM+ON=DM+CN$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore C{{}_{2}}-C{{}_{1}}=(CD+DF+CF)-(MN+MF+NF)$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$=30+DF+CF-(DM+CN+MF+NF)$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$=30+DF+CF-(DF+CF)$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$=30$ ，"
+    },
+    {
+     "step": 39,
+     "text": "即 $C{{}_{2}}-C{{}_{1}}=30$ ；"
+    },
+    {
+     "step": 40,
+     "text": "②如图，连接 $BD$ ，"
+    },
+    {
+     "step": 42,
+     "text": "由（1）已证： $\\angle CED=120{}^\\circ $ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore \\angle PFN=180{}^\\circ -\\angle CED=60{}^\\circ =\\angle ABE$ ，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore $ 点 $B,F,P,N$ 共圆，"
+    },
+    {
+     "step": 45,
+     "text": "$\\because \\angle DAB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore BD$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 47,
+     "text": "$\\mathbf{∴}\\angle BFD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore \\angle BNP=180{}^\\circ -\\angle BFD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 49,
+     "text": "在 $Rt△BNP$ 中， $BP=\\frac {PN}{{\\sin}\\angle PBN}=\\frac {5\\sqrt {3}}{{\\sin}60{}^\\circ }=10$ ，"
+    },
+    {
+     "step": 50,
+     "text": "$\\therefore AP=AB-BP=20$ ，"
+    },
+    {
+     "step": 51,
+     "text": "由圆周角定理得： $\\angle ADB=\\angle AEB=60{}^\\circ $ ，"
+    },
+    {
+     "step": 52,
+     "text": "在 $\\mathrm{R}\\mathrm{t}△ABD$ 中， $AD=\\frac {AB}{{\\tan}\\angle ADB}=\\frac {30}{{\\tan}60{}^\\circ }=10\\sqrt {3}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "在 $\\mathrm{R}\\mathrm{t}△ADP$ 中， $DP=\\sqrt {AD{^{2}}+AP{^{2}}}=10\\sqrt {7}$ ，"
+    },
+    {
+     "step": 54,
+     "text": "在 $\\mathrm{△}ADP$ 和 $\\vartriangle FBP$ 中， $\\begin{cases}\\angle DAP=\\angle BFP=90{}^\\circ \\\\\\angle APD=\\angle FPB\\end{cases}$ ，"
+    },
+    {
+     "step": 55,
+     "text": "$\\therefore \\vartriangle ADP\\mathrm{∼}\\vartriangle FBP$ ，"
+    },
+    {
+     "step": 56,
+     "text": "$\\therefore \\frac {BF}{AD}=\\frac {BP}{DP}$ ，即 $\\frac {BF}{10\\sqrt {3}}=\\frac {10}{10\\sqrt {7}}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "解得 $BF=\\frac {10\\sqrt {21}}{7}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆内接四边形",
+    "knowledge_points": [
+     "圆内接四边形",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b6752d35160148c3a290ce641b74b165",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知A、B、C、D是⊙O上的四点，延长DC、AB相交于点E．若BC=BE．求证：△ADE是等腰三角形．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "证明见解析.",
+    "values": [
+     "证明见解析."
+    ],
+    "expected": "证明见解析.",
+    "reference": "证明见解析."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：求出 $\\angle A=\\angle BCE=\\angle E，$  即可得出 $AD=DE$ ，从而判定等腰三角形．"
+    },
+    {
+     "step": 2,
+     "text": "试题解析： $\\because A、D、C、B$ 四点共圆，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle A=\\angle BCE，$"
+    },
+    {
+     "step": 4,
+     "text": "$\\because BC=BE，$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle BCE=\\angle E，$"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle A=\\angle E，$"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore AD=DE，$"
+    },
+    {
+     "step": 8,
+     "text": "即 $\\vartriangle ADE$ 是等腰三角形．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆内接四边形",
+    "knowledge_points": [
+     "圆内接四边形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

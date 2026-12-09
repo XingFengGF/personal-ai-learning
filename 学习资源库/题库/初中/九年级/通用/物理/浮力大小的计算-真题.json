@@ -1,0 +1,305 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4f814b450ab54c239ebbe2466e241ee7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示重力为4.9牛、体积为10^{-3}米^{3}的长方体木块静止在水面上，木块受到水的浮力大小为牛，方向。​​​​​​​‌若木块下表面所处的深度为0.1米，则长方体的底面积为米^{2}。",
+   "options": [],
+   "answer": {
+    "value": "4.9；竖直向上；5×10^{-3}",
+    "expected": "4.9；竖直向上；5×10^{-3}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "木块漂浮在水面上，受到的浮力F_{浮}=G=4.9N"
+    },
+    {
+     "step": 2,
+     "text": "浮力的方向竖直向上。"
+    },
+    {
+     "step": 3,
+     "text": "浮力是物体上下表面所受的压力差，下表面的压力大于上表面所受的压力，浮力方向与下表面所受压力方向相同，则F=pS=ρghS"
+    },
+    {
+     "step": 4,
+     "text": "即4.9N=1.0×10^{3}kg/m^{3}×9.8N/kg×0.1m×S"
+    },
+    {
+     "step": 5,
+     "text": "解得S=5×10^{-3}m^{2}。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e59a6914d46f4a6884bc226ec7a0bfda",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，底面积为100cm^{2}的圆柱体容器放在水平桌面的中央，容器中装有10cm深的水，此时水对容器底压强Pa。​​​​​​​‌将一个重4N，高为10cm底面积为25cm^{2}的实心长方体A挂在弹簧测力计上，物体A下表面刚碰到水面，然后竖直缓慢使物体A下移4.5cm，使物体A保持静止（水没有溢出），则此时弹簧测力计的读数为N。（g＝10N/kg）",
+   "options": [],
+   "answer": {
+    "value": "1000；2.5",
+    "expected": "1000；2.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]容器中装有10cm深的水，即"
+    },
+    {
+     "step": 2,
+     "text": "h＝10cm＝0.1m"
+    },
+    {
+     "step": 3,
+     "text": "则容器底部受到的水的压强"
+    },
+    {
+     "step": 4,
+     "text": "p＝ρgh＝1.0×10^{3}kg/m^{3}×10N/kg×0.1m＝1000Pa"
+    },
+    {
+     "step": 5,
+     "text": "[2]竖直缓慢使物体A下移4.5cm后，若水面不动，则排开水的体积"
+    },
+    {
+     "step": 6,
+     "text": "V_{排}＝S_{A}h_{下移}＝25cm^{2}×4.5cm＝112.5cm^{3}"
+    },
+    {
+     "step": 7,
+     "text": "事实上，物体浸入后会排开周围的水，导致水面升高，所以，排开水的体积又可表示为"
+    },
+    {
+     "step": 8,
+     "text": "V_{排}＝（S_{容}﹣S_{A}）△h"
+    },
+    {
+     "step": 9,
+     "text": "则水面升高的高度"
+    },
+    {
+     "step": 10,
+     "text": "△h＝ $\\frac {V{{}_{排}}}{S{{}_{容}}-S{{}_{{\\rm{A}}}}}$ ＝ $\\frac {112.5{\\rm{c}}{\\rm{m}}{^{3}}}{100{\\rm{c}}{\\rm{m}}{^{2}}-25{\\rm{c}}{\\rm{m}}{^{2}}}$ ＝1.5cm"
+    },
+    {
+     "step": 11,
+     "text": "因此，物体实际浸入深度为"
+    },
+    {
+     "step": 12,
+     "text": "h_{浸}′＝h_{下移}+△h＝4.5cm+1.5m＝6cm"
+    },
+    {
+     "step": 13,
+     "text": "此时物体实际排开水的体积为"
+    },
+    {
+     "step": 14,
+     "text": "V_{排}′＝S_{A}h_{浸}′＝25cm^{2}×6cm＝150cm^{3}＝1.5×10^{﹣}^{4}m^{3}"
+    },
+    {
+     "step": 15,
+     "text": "此时物体A受到的浮力"
+    },
+    {
+     "step": 16,
+     "text": "F_{浮}′＝ρ_{水}gV_{排}′＝1×10^{3}kg/m^{3}×10N/kg×1.5×10^{﹣}^{4}m^{3}＝1.5N"
+    },
+    {
+     "step": 17,
+     "text": "则此时弹簧测力计的读数"
+    },
+    {
+     "step": 18,
+     "text": "F_{示}＝G﹣F_{浮}′＝4N﹣1.5N＝2.5N"
+    },
+    {
+     "step": 19,
+     "text": "即此时弹簧测力计的读数为2.5N。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算",
+     "液体压强的大小及其计算",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5e279aac84864f4dafbd2ff7ec2ade49",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "一物体（长方体）漂浮在液面上，如图（甲）所示．对物体施加力的作用，使物体下降至图中的虚线位置．已知物体的下表面到水面的高度为h，水对物体下表面的压强为p，物体受到的浮力为F_{浮}，p、F_{浮}与h的关系如图（乙）所示．其中正确的是​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "①③"
+    },
+    {
+     "key": "B",
+     "text": "①④"
+    },
+    {
+     "key": "C",
+     "text": "②③"
+    },
+    {
+     "key": "D",
+     "text": "②④"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "液体内部压强随深度的增加而增大，所以物体下表面的压强图象应是逐渐升高的，图象①正确，②错误；浮力的大小与排开液体的体积成正比，当物体完全浸入水中后，其浮力大小将不再变化，故图象③正确，④错误，故本题答案为A."
+    },
+    {
+     "step": 2,
+     "text": "思路分析：液体内部压强随深度的增加而增大，所以物体下表面的压强图象应是逐渐升高的，图象①正确；浮力的大小与排开液体的体积成正比，当物体完全浸入水中后，其浮力大小将不再变化，故图象③正确．"
+    },
+    {
+     "step": 3,
+     "text": "试题点评：本试题考查的是浮力和液体压强的知识．液体内部压强随深度的增加而增大，所以物体下表面的压强图象应是逐渐升高的，根据阿基米德原理可知浮力的大小与排开液体的体积成正比，当物体完全浸入水中后，其浮力大小将不再变化．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算",
+     "液体压强的大小及其计算",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ec53dea463264cc99cf70047f14e6a54",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，将重为 $10{\\rm{N}}$ 的小球挂在弹簧测力计下，当小球的一半体积浸在水中时，测力计示数为 $4{\\rm{N}}$ 。​​​​​​​‌下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小球的体积为 $800{\\rm{c}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "key": "B",
+     "text": "小球的密度为 $1.25{\\rm{g}}/{\\rm{c}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "key": "C",
+     "text": "缓缓向下移动弹簧测力计，小球对测力计的拉力最小可达到 $2{\\rm{N}}$"
+    },
+    {
+     "key": "D",
+     "text": "剪断悬吊小球的细线，小球在水中稳定时受到的浮力为 $10{\\rm{N}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "${\\rm A}$ ．由题知，当小球的一半体积浸在水中时受到的浮力为 $F{{}_{浮}}=G-F{{}_{示}}=10{\\rm{N}}-4{\\rm{N}}=6{\\rm{N}}$ ，由阿基米德原理可知，小球的体积为 $V=2V{{}_{排}}=2\\times \\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=2\\times \\frac {6{\\rm{N}}}{1\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}}=1.2\\times 10{^{-3}}{\\rm{m}}{^{3}}=1200{\\rm{c}}{\\rm{m}}{^{3}}$ ，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．由 $G=ρVg$ 可知，小球的密度为 $ρ=\\frac {G}{Vg}=\\frac {10{\\rm{N}}}{1200\\times 10{^{-6}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}}\\approx 0.8\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ ，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．缓缓向下移动弹簧测力计，当小球全部浸没时受到的浮力为 $F{{}_{浮}}{^{\\prime }}=ρ{{}_{水}}gV{{}_{排}}{^{\\prime }}=ρ{{}_{水}}gV=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}\\times 1.2\\times 10{^{-3}}{\\rm{m}}{^{3}}=12{\\rm{N}}$ ，小球浸没时"
+    },
+    {
+     "step": 4,
+     "text": "$F{{}_{浮}}{^{\\prime }}>G$ ，小球会上浮，弹簧测力计对小球没有拉力，测力计的示数为0，故C错误；"
+    },
+    {
+     "step": 5,
+     "text": "D．当小球全部浸没时受到的浮力大于小球的重力，剪断悬吊小球的细线，小球在水中漂浮，受到的浮力为 $F{{}_{浮}}=G=10{\\rm{N}}$ ，故D正确。"
+    },
+    {
+     "step": 6,
+     "text": "故选 ${\\rm D}$ 。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算",
+     "重力公式的应用",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

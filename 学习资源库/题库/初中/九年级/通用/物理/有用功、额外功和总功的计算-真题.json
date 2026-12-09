@@ -1,0 +1,370 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7be4f5617dc240d3ae6f3e17a8af32ab",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图甲所示装置，小欢用力F向下拉绳子，使物体M在水平地面匀速移动，地面ab、bc粗糙程度不同。​​​​​​​‌物体M重为400N，动滑轮重为5N，ab=2m，bc=3m。物体M从a点到c点过程中，拉力F与M移动距离的关系如图乙，不考虑物体大小对运动的影响，忽略绳子重力及滑轮转轴摩擦，对此过程的分析，下列结论正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "绳子自由端移动的距离为15m"
+    },
+    {
+     "key": "B",
+     "text": "拉力F做的功为840J"
+    },
+    {
+     "key": "C",
+     "text": "拉力F在ab段做的额外功等于在bc段做的额外功"
+    },
+    {
+     "key": "D",
+     "text": "物体从ab段到bc段，滑轮组的机械效率变大"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由图可知，绳子段数有2段，物体移动的距离s_{物}=2m+3m=5m，则绳子自由端移动的距离为s=5m×2=10m，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．由图乙可知，物体M从a点到b点过程中，拉力F'=60N，绳子自由端移动距离s'=2m×2=4m"
+    },
+    {
+     "step": 3,
+     "text": "拉力F做的功为W'=F's'=60N×4m=240J，物体M从b点到c点过程中，拉力F\"=100N，绳子自由端移动距离s\"=3m×2=6m，拉力F做的功为W\"=F\"s\"=100N×6m=600J，则拉力F做的总功为W=240J+600J=840J，故B正确；"
+    },
+    {
+     "step": 4,
+     "text": "C．忽略绳子重力及滑轮转轴摩擦，拉力F在ab段做的额外功W_{额}'=G_{动}s_{ab}=5N×2m=10J，拉力F在bc段做的额外功W_{额}\"=G_{动}s_{bc}=5N×3m=15J，所以拉力F在ab段做的额外功小于在bc段做的额外功，故C错误；"
+    },
+    {
+     "step": 5,
+     "text": "D．在ab段，滑轮组的机械效率 $η^{′}=\\frac {W{{}_{有}}{^{^{′}}}}{W{{}_{总}}{^{^{′}}}}\\times 100{\\rm{\\%}}{\\rm{=}}\\frac {W{{}_{总}}{^{^{′}}}{{-}}W{{}_{额}}{^{^{′}}}}{W{{}_{总}}{^{^{′}}}}\\times 100{\\rm{\\%}}{\\rm{=}}\\frac {{{2}}{{4}}{{0}}{\\rm{J}}-{{1}}{{0}}{\\rm{J}}}{{{2}}{{4}}{{0}}{\\rm{J}}}≈96{\\rm{\\%}}$ ，在bc段，滑轮组的机械效率 $η{^{^{′′}}}=\\frac {W{{}_{有}}{^{^{′′}}}}{W{{}_{总}}{^{^{′′}}}}\\times 100{\\rm{\\%}}{\\rm{=}}\\frac {W{{}_{总}}{^{^{′′}}}{{-}}W{{}_{额}}{^{^{′′}}}}{W{{}_{总}}{^{^{′′}}}}\\times 100{\\rm{\\%}}{\\rm{=}}\\frac {600{\\rm{J}}-15{\\rm{J}}}{600{\\rm{J}}}=97.5{\\rm{\\%}}$ ，故D正确。"
+    },
+    {
+     "step": 6,
+     "text": "故选BD。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "有用功、额外功和总功的计算",
+    "knowledge_points": [
+     "有用功、额外功和总功的计算",
+     "滑轮组及其工作特点",
+     "机械效率的大小比较"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cef743952fc649a88a127848154fade2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小铭用如图所示滑轮组将重为80N的物体匀速提升3m，动滑轮重为20N，不计绳重和摩擦，则小铭所用拉力F的大小为N，拉力F做的功为J。​​​​​​​‌增大所提升物体的重力，该滑轮组的机械效率将（选填“变大”“变小”或“不变”）。",
+   "options": [],
+   "answer": {
+    "value": "50；300；变大",
+    "expected": "50；300；变大"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "图中所示承担总重的绳子股数n=2，不计绳重和摩擦，拉力 $F=\\frac {1}{2}\\times \\left ({G+G{{}_{0}}}\\right )=\\frac {1}{2}\\times \\left ({80{\\rm{N}}+20{\\rm{N}}}\\right )=5{{0}}{\\rm{N}}$ ，拉力F移动的距离s=2h=2×3m=6m，拉力F做的功W=Fs=50N×6m=300J，不计绳重和摩擦，滑轮组的机械效率 $η{\\rm{=}}\\frac {W{{}_{有}}}{W{{}_{总}}}=\\frac {W{{}_{有}}}{W{{}_{有}}+W{{}_{额}}}=\\frac {Gh}{Gh+G{{}_{动}}h}=\\frac {G}{G+G{{}_{动}}}=\\frac {1}{1+\\frac {G{{}_{动}}}{G}}$ ，动滑轮重不变时，物重增大，机械效率将变大。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "有用功、额外功和总功的计算",
+    "knowledge_points": [
+     "有用功、额外功和总功的计算",
+     "滑轮组绳子拉力的计算",
+     "机械效率的大小比较"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6d97403d93d0448e854089bb19cbe707",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "用如图所示的装置将体积为10dm^{3}，重为900N的重物A从水中提升出来。​​​​​​​‌在卷扬机对绳子的拉力作用下，使A经历了三个过程：过程I为A浸没在水中竖直匀速上升的过程，过程Ⅱ为A上表面刚露出水面到下表面刚离开水面竖直匀速上升的过程，过程Ⅲ为A在空中竖直匀速上升的过程。过程Ⅲ中卷扬机对绳子的拉力大小为F=500N。不计水中提升时水对A的阻力，不计A被提出水面所带水的质量，下列判断中正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "若过程Ⅰ和过程Ⅲ中提升A的高度相同，则两过程中所做的额外功一定相同"
+    },
+    {
+     "key": "B",
+     "text": "过程I和过程Ⅱ中卷扬机对绳子的拉力大小一定不相同"
+    },
+    {
+     "key": "C",
+     "text": "过程Ⅲ中提升A的机械效率 $η$ 为90%"
+    },
+    {
+     "key": "D",
+     "text": "此装置中动滑轮的重力为100N"
+    }
+   ],
+   "answer": {
+    "value": "BCD",
+    "values": [
+     "B",
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．从图中可以看到，这是一个动滑轮，若过程Ⅰ和过程Ⅲ中提升A的高度相同，那么卷扬机的绳子自由端移动的距离也相同；过程Ⅰ中重物A匀速上升，处于平衡状态，受到重力G_{A}、卷扬机的绳子拉力 $F{{}_{拉}}$ 、水的浮力 $F{{}_{浮}}$ 的作用而处于平衡状态，即"
+    },
+    {
+     "step": 2,
+     "text": "$G{{}_{{\\rm{A}}}}=F{{}_{拉}}+F{{}_{浮}}$"
+    },
+    {
+     "step": 3,
+     "text": "过程Ⅲ中重物A匀速上升，处于平衡状态，受到重力G_{A}、卷扬机的绳子拉力 $F{{}_{拉}^{^{′}}}$ 的作用而处于平衡状态，即"
+    },
+    {
+     "step": 4,
+     "text": "$G{{}_{{\\rm{A}}}}=F{{}_{拉}^{^{′}}}$"
+    },
+    {
+     "step": 5,
+     "text": "从上面两式可知 $F{{}_{拉}^{^{′}}}>F{{}_{拉}}$ ，而卷扬机的绳子自由端移动的距离s相同，则过程Ⅰ和过程Ⅲ所做的总功"
+    },
+    {
+     "step": 6,
+     "text": "$W{{}_{1}}=F{{}_{拉}}s$"
+    },
+    {
+     "step": 7,
+     "text": "$W{{}_{{\\rm{3}}}}=F{{}_{拉}^{^{′}}}s$"
+    },
+    {
+     "step": 8,
+     "text": "那么 $W{{}_{{\\rm{1}}}}<W{{}_{{\\rm{3}}}}$ ；过程Ⅰ和过程Ⅲ中所做的有用功，重物A重力相同，升高的高度相同，那么两个过程所做的有用功相同，设为 $W{{}_{有用功}}$ ，那么过程Ⅰ和过程Ⅲ中所做的额外功"
+    },
+    {
+     "step": 9,
+     "text": "$W{{}_{{\\rm{1}}额}}=W{{}_{{\\rm{1}}}}-W{{}_{有用功}}$"
+    },
+    {
+     "step": 10,
+     "text": "$W{{}_{{\\rm{3}}额}}=W{{}_{{\\rm{3}}}}-W{{}_{有用功}}$"
+    },
+    {
+     "step": 11,
+     "text": "$W{{}_{{\\rm{1}}}}<W{{}_{{\\rm{3}}}}$ ，则 $W{{}_{{\\rm{1}}额}}<W{{}_{{\\rm{3}}额}}$ ，即两过程中所做的额外功不相同，故A错误；"
+    },
+    {
+     "step": 12,
+     "text": "B．由A解析可知过程Ⅰ中"
+    },
+    {
+     "step": 13,
+     "text": "$F{{}_{拉}}=G{{}_{{\\rm{A}}}}-F{{}_{浮}}$"
+    },
+    {
+     "step": 14,
+     "text": "过程Ⅱ中，重物A所受的浮力在变小，对这个过程的重物A受力分析，受到重力、变小的浮力、卷扬机的绳子拉力作用，即"
+    },
+    {
+     "step": 15,
+     "text": "$G{{}_{{\\rm{A}}}}=F{{}_{拉}^{^{′′}}}+F{{}_{浮}^{^{′}}}$"
+    },
+    {
+     "step": 16,
+     "text": "转化可得"
+    },
+    {
+     "step": 17,
+     "text": "$F{{}_{拉}^{^{′′}}}=G{{}_{{\\rm{A}}}}-F{{}_{浮}^{^{′}}}$"
+    },
+    {
+     "step": 18,
+     "text": "那么可知 $F{{}_{拉}^{^{′′}}}$ 在不断变大，过程I和过程Ⅱ中卷扬机对绳子的拉力大小一定不相同，故B正确；"
+    },
+    {
+     "step": 19,
+     "text": "C．由题意可知，过程Ⅲ中卷扬机对绳子的拉力大小为F=500N，重物A上升的高度设为h，两条绳子托着动滑轮，那么绳子自由端移动的距离 $s=2h$ ，重物A重为900N，过程Ⅲ中提升A的机械效率"
+    },
+    {
+     "step": 20,
+     "text": "$η=\\frac {W{{}_{有用功}}}{W{{}_{总功}}}\\times {\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{\\%}}=\\frac {G{{}_{{\\rm{A}}}}h}{F{{}_{拉}}s}\\times {\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{\\%}}=\\frac {{\\rm{9}}{\\rm{0}}{\\rm{0}}{\\rm{N}}\\cdot h}{{\\rm{5}}{\\rm{0}}{\\rm{0}}{\\rm{N}}\\cdot {\\rm{2}}h}\\times {\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{\\%}}={\\rm{9}}{\\rm{0}}{\\rm{\\%}}$"
+    },
+    {
+     "step": 21,
+     "text": "过程Ⅲ中提升A的机械效率 $η$ 为90%，故C正确；"
+    },
+    {
+     "step": 22,
+     "text": "D．根据"
+    },
+    {
+     "step": 23,
+     "text": "$W{{}_{额外功}}=W{{}_{总功}}-W{{}_{有用功}}$"
+    },
+    {
+     "step": 24,
+     "text": "可知"
+    },
+    {
+     "step": 25,
+     "text": "$G{{}_{动滑轮}}\\cdot h={\\rm{5}}{\\rm{0}}{\\rm{0}}{\\rm{N}}\\cdot {\\rm{2}}h-{\\rm{9}}{\\rm{0}}{\\rm{0}}{\\rm{N}}\\cdot h$"
+    },
+    {
+     "step": 26,
+     "text": "解得 $G{{}_{动滑轮}}={\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{N}}$ ，此装置中动滑轮的重力为100N，故D正确。"
+    },
+    {
+     "step": 27,
+     "text": "故选BCD。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "有用功、额外功和总功的计算",
+    "knowledge_points": [
+     "有用功、额外功和总功的计算",
+     "滑轮组绳子拉力的计算",
+     "滑轮（组）的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5610b8fe333749eab78ebb4808cc4977",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，一根均匀的细木棒OC， $OA=\\frac {1}{4}OC$ ，B为OC的中点。​​​​​​​‌在C点用始终竖直向上的50N的拉力将挂在A点的重为180N的物体匀速提升0.1m。提升该物体做的有用功是J，总功是J，木棒的机械效率为，木棒重为N（不计摩擦），如果将拉力从C点移动至B点，则机械效率会（增加、不变或减小）。",
+   "options": [],
+   "answer": {
+    "value": "18；20；90%；10N；增加；",
+    "expected": "18；20；90%；10N；增加；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1][2][3][4][5]提升该物体做的有用功"
+    },
+    {
+     "step": 2,
+     "text": "$W{{}_{有用}}=Gh={\\rm{1}}{\\rm{8}}{\\rm{0}}{\\rm{N}}\\times {\\rm{0}}{\\rm{.}}{\\rm{1}}{\\rm{m}}{\\rm{=}}{\\rm{1}}{\\rm{8}}{\\rm{J}}$"
+    },
+    {
+     "step": 3,
+     "text": "因为 $OA=\\frac {1}{4}OC$  所以"
+    },
+    {
+     "step": 4,
+     "text": "$s=4h={\\rm{0}}{\\rm{.}}{\\rm{1}}{\\rm{m}}\\times {\\rm{4}}{\\rm{=}}{\\rm{0}}{\\rm{.}}{\\rm{4}}{\\rm{m}}$"
+    },
+    {
+     "step": 5,
+     "text": "提升该物体做的总功"
+    },
+    {
+     "step": 6,
+     "text": "$W{{}_{总}}=Fs={\\rm{5}}{\\rm{0}}{\\rm{N}}\\times {\\rm{0}}{\\rm{.}}{\\rm{4}}{\\rm{m}}{\\rm{=}}{\\rm{2}}{\\rm{0}}{\\rm{J}}$"
+    },
+    {
+     "step": 7,
+     "text": "由"
+    },
+    {
+     "step": 8,
+     "text": "$η=\\frac {W{{}_{有}}}{W{{}_{总}}}\\times 100\\%=\\frac {{\\rm{1}}{\\rm{8}}{\\rm{J}}}{{\\rm{2}}{\\rm{0}}{\\rm{J}}}\\times {\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{\\%}}{\\rm{=}}{\\rm{9}}{\\rm{0}}{\\rm{\\%}}$"
+    },
+    {
+     "step": 9,
+     "text": "因为W_{总}=W_{有用}+W_{额}，所以，克服木棒重力做的额外功"
+    },
+    {
+     "step": 10,
+     "text": "$W{{}_{额}}=W{{}_{总}}-W{{}_{有用}}={\\rm{2}}{\\rm{0}}{\\rm{J}}{\\rm{-}}{\\rm{1}}{\\rm{8}}{\\rm{J}}{\\rm{=}}{\\rm{2}}{\\rm{J}}$"
+    },
+    {
+     "step": 11,
+     "text": "因为 $OA=\\frac {1}{4}OC$  ，B为OC的中点，所以OB= 2OA，所以，由相似三角形的知识可知，当物体上升0.1m时，B点(重心)将上升h'=0.2m，不计摩擦和绳子重，由W_{额}=G_{木}h'可得木棒重"
+    },
+    {
+     "step": 12,
+     "text": "$G{{}_{木}}=\\frac {W{{}_{额}}}{h{^{\\prime }}}=\\frac {{\\rm{2}}{\\rm{J}}}{{\\rm{0}}{\\rm{.}}{\\rm{2}}{\\rm{m}}}{\\rm{=}}{\\rm{1}}{\\rm{0}}{\\rm{N}}$"
+    },
+    {
+     "step": 13,
+     "text": "不计摩擦，如果将拉力从C点移动至B点，提高相同的高度，有用功不变，总功减小，机械效率将增加。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "有用功、额外功和总功的计算",
+    "knowledge_points": [
+     "有用功、额外功和总功的计算",
+     "杠杆的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

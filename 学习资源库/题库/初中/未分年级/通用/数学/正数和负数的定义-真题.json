@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:0383131d593a48fb9d0040dd45d7b84b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a\\textless{}0$$，在$$\\left\\textbar{} a \\right\\textbar$$，$$-a$$，$${{a}^{2009}}$$，$${{a}^{2010}}$$，$$\\left\\textbar{} -a \\right\\textbar$$，$$\\left( \\frac{{{a}^{2}}}{a}+a \\right)$$，$$\\left( \\frac{{{a}^{2}}}{a}-a \\right)$$中负数的个数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$a\\textless{}0$$，  所以$$\\left\\textbar{} a \\right\\textbar$$，$$-a$$，$${{a}^{2010}}$$，$$\\left\\textbar{} -a \\right\\textbar$$均为正数，  而$$\\left( \\frac{{{a}^{2}}}{a}-a \\right)=a-a=0$$，$$\\left( \\frac{{{a}^{2}}}{a}+a \\right)=a+a=2a$$，  所以只有$${{a}^{2009}}$$，$$\\left( \\frac{{{a}^{2}}}{a}+a \\right)$$为负数．  故负数的个数是$$2$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "正数和负数的定义",
+    "knowledge_points": [
+     "正数和负数的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

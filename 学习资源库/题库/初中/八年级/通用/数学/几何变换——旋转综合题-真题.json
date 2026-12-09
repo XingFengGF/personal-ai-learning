@@ -1,0 +1,142 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f96d474180394d309476a5c1588ccbdf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $\\vartriangle ABC$ 为等腰直角三角形， $\\angle ACB\\mathrm{=}90{}\\degree $ ．若 $\\angle AOB=45{}\\degree $ ，则 $OA$ 、 $OB$ 、 $OC$ 之间满足（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$OA{^{2}}+OB{^{2}}=OC{^{2}}$"
+    },
+    {
+     "key": "B",
+     "text": "$OA{^{2}}+OB{^{2}}=2OC{^{2}}$"
+    },
+    {
+     "key": "C",
+     "text": "$OA{^{2}}+OB{^{2}}+OA\\cdot OB=2OC{^{2}}$"
+    },
+    {
+     "key": "D",
+     "text": "$OA{^{2}}+OB{^{2}}+\\sqrt {2}OA\\cdot OB=2OC{^{2}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：，如图，将 $\\vartriangle OCB$ 绕点C逆时针旋转 $90{}\\degree $ 得到 $\\mathrm{△}O^{′}AC$ ，连接 $OO^{′}$ ，过点 $O^{′}$ 作 $O^{′}H\\bot OA$ 交 $OA$ 延长线于点H，"
+    },
+    {
+     "step": 3,
+     "text": "设 $OA=a,OB=b,OC=c$ ，"
+    },
+    {
+     "step": 4,
+     "text": "由旋转的性质得： $\\vartriangle OCB{\\rm{≌}}\\vartriangle O^{′}AC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle CO^{′}A=\\angle COB$ ， $OC=OC=c,O^{′}A=OB=b$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because \\angle O^{′}CO=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\vartriangle O^{′}CO$ 是等腰直角三角形，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore OO^{′}=\\sqrt {2}c$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle O^{′}OC=45{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $  $\\angle O^{′}OA=45{}\\degree -\\angle AOC=\\angle BOC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle O^{′}OA=\\angle CO^{′}A$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because \\angle AO^{′}C+\\angle OO^{′}A=45{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle O^{′}OA+\\angle OO^{′}A=45{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle O^{′}AH=\\angle O^{′}OA+\\angle OO^{′}A=45{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore O^{′}H\\bot OA$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\vartriangle AHO$ 是等腰直角三角形，"
+    },
+    {
+     "step": 17,
+     "text": "$O^{′}H=AH=\\frac {\\sqrt {2}}{2}O^{′}A=\\frac {\\sqrt {2}}{2}b$ ，"
+    },
+    {
+     "step": 18,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle OO^{′}H$ 中， $OH=OA+AH=a+\\frac {\\sqrt {2}}{2}b$ ，"
+    },
+    {
+     "step": 19,
+     "text": "根据勾股定理得： $O^{′}H{^{2}}+OH{^{2}}=OO^{′}{{^{2}}}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "${\\left({\\frac {\\sqrt {2}}{2}b}\\right)^{2}}+{\\left({a+\\frac {\\sqrt {2}}{2}b}\\right)^{2}}={\\left({\\sqrt {2}c}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "整理得 $b{^{2}}+a{^{2}}+\\sqrt {2}ab=2c{^{2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $  $OA{^{2}}+OB{^{2}}+\\sqrt {2}OA\\cdot OB=2OC{^{2}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "故此题答案为D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "几何变换——旋转综合题",
+    "knowledge_points": [
+     "几何变换——旋转综合题",
+     "勾股定理",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

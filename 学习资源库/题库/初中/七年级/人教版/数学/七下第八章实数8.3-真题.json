@@ -1,0 +1,349 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:test:0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "（1）计算：|√3−3| + √(1/4) − ∛27；（2）解方程组：{ \\begin{align} & x/3 - (5/3)y = 1 \\\\ & 3x + y = 4 \\end{align} }。",
+   "options": [],
+   "answer": {
+    "value": "1/2 - √3；{ x=1, y=1 }",
+    "values": [
+     "1/2 - √3",
+     "{ x=1, y=1 }"
+    ],
+    "expected": "1/2 - √3；{ x=1, y=1 }",
+    "reference": "1/2 - √3；{ x=1, y=1 }"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】（1）依据绝对值的定义计算|√3−3|，再计算算术平方根和立方根并合并；（2）化简和应用加减消元法求解方程组。（1）绝对值定义为 |√3−3| = 3−√3（因为 3 > √3）。算术平方根 √(1/4) = 1/2，立方根 ∛27 = 3。因此，原式 = |√3−3| + √(1/4) − ∛27 = (3−√3) + (1/2) − 3 = 1/2 − √3。（2）将方程组化为整式方程组：{ x − 5y = 3, 3x + y = 12 }。利用加减消元法解：方程1乘以3得 3x − 15y = 9，减去方程2后得 -14y = -4，解得 y=1。将 y=1 代入方程 x - 5y = 3，得 x=1。因此，方程组的解为 { x=1, y=1 }。【点评】核实实数运算规则和线性方程组解法（加减消元法和代入法）是解决本题的关键。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第八章 实数 8.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "实数的运算",
+     "加减消元法解二元一次方程组"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:test:12",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "请计算如下问题（1）$\\left | \\sqrt{3}-\\text{2} \\right |+\\left | \\sqrt{4}-\\sqrt{5} \\right |+\\left | \\sqrt{5}-\\sqrt{6} \\right |$（2）$\\sqrt[3]{-1}+\\sqrt{3\\frac{4}{9}}+\\sqrt[3]{\\left ( \\frac{1}{2} \\right )^2}-\\left | -\frac{3}{2} \\right |$（3）解以下方程组：$\\left \\{ \\begin{matrix} x+y=5 \\\\ 2x+3y=10 \\\\end{matrix} \\right .$（4）解以下方程组：$\\left \\{ \\begin{matrix} 17x+15y=14 \\\\ 13x+11y=12 \\\\end{matrix} \\right .$",
+   "options": [],
+   "answer": {
+    "value": "1；0；x=2, y=3；x=1, y=-1",
+    "values": [
+     "1",
+     "0",
+     "x=2, y=3",
+     "x=1, y=-1"
+    ],
+    "expected": "1；0；x=2, y=3；x=1, y=-1",
+    "reference": "1；0；x=2, y=3；x=1, y=-1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）为了计算绝对值操作，先去掉绝对值符号：$\\left | \\sqrt{3}-2 \\right |=2-\\sqrt{3}, \\left | \\sqrt{4}-\\sqrt{5} \\right |=\\sqrt{5}-2, \\left | \\sqrt{5}-\\sqrt{6} \\right |=\\sqrt{6}-\\sqrt{5}$。合并这些项：$2-\\sqrt{3}+\\sqrt{5}-2+\\sqrt{6}-\\sqrt{5}=1$。对于总和来说，结果是1。 （2）通过计算每个部分的立方根和平方根：$\\sqrt[3]{-1}=-1$，$\\sqrt{3+\\frac{4}{9}}=\\sqrt{\\frac{49}{9}}=\\frac{7}{3}$，$\\sqrt[3]{\\left ( \\frac{1}{2} \\right )^2}=\\frac{1}{4}$，$\\left | -\\frac{3}{2} \\right |=\\frac{3}{2}$。将这些结果加在一起：$-1+\\frac{7}{3}+\\frac{1}{4}-\\frac{3}{2}=0$。 （3）使用代入消元法解方程组：从方程$x+y=5$中得到解$y=5-x$，并将其代入到另一个方程中$2x+3(5-x)=10$，简化得到$x=2$，然后代入$y=5-x$来得到$y=3$，方程组的解为$x=2, y=3$。 （4）使用加减消元法解方程组：相减两个方程得到方程$17x+15y-13x-11y=14-12$，简化得到$4x+4y=2$，即$x+y=\\frac{1}{2}$。然后通过适当的加减最终解得$y=-1$，代回$x+y=\\frac{1}{2}$得到$x=1$，于是最终结果为$x=1, y=-1$。考点：1. 实数运算 2. 解决线性方程组。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第八章 实数 8.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "实数的运算",
+     "加减消元法解二元一次方程组"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:test:51",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "（1）求：（$\\sqrt{}$49 + $\\sqrt[3]$（-27） - $\\sqrt{}$25）是多少？（2）解方程组：$\\begin{cases}3x+y=7 \\\\ 2x-2y=-8 \\end{cases}$",
+   "options": [],
+   "answer": {
+    "value": "-1；\\begin{cases}x=2 \\\\ y=1 \\end{cases}",
+    "values": [
+     "-1",
+     "\\begin{cases}x=2 \\\\ y=1 \\end{cases}"
+    ],
+    "expected": "-1；\\begin{cases}x=2 \\\\ y=1 \\end{cases}",
+    "reference": "-1；\\begin{cases}x=2 \\\\ y=1 \\end{cases}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先来看（1），计算式中的各个根式分别是：$\\sqrt{}49=7$，$\\sqrt[3]{-27}=-3$（因为立方根可以包含负数），$\\sqrt{}25=5$。将它们相加：$7+(-3)-5$ 得到： −1。再来看（2），我们用代入法解这个方程组。先从第二个方程中解出 $x$ 的表达式：$2x = 2y - 8 => x = y - 4$。将这个表达式代入第一个方程：$3(y - 4) + y = 7 => 4y - 12 = 7 => 4y = 19 => y = 1$。然后代入 $x = 1 - 4 => x = -3$。所以方程组的解是$x=2, y=1$。本题考查了平方根、立方根和二元一次方程组的解法，理解基本的计算方法和解题策略是关键。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第八章 实数 8.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "实数的运算",
+     "加减消元法解二元一次方程组"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:test:66",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "进行简化： (1) 计算：$\\sqrt{50} + (2 - \\sqrt{3})^2 - \\left(\\frac{3}{4}\\right)^{-1}$ (2) $\\begin{cases} 0.6x - 2y = 3 \\\\ 0.4x - 0.3y = 8 \\end{cases}$",
+   "options": [],
+   "answer": {
+    "value": "2\\sqrt{2}；\\begin{cases} x = 105 \\\\ y = 30 \\end{cases}",
+    "values": [
+     "2\\sqrt{2}",
+     "\\begin{cases} x = 105 \\\\ y = 30 \\end{cases}"
+    ],
+    "expected": "2\\sqrt{2}；\\begin{cases} x = 105 \\\\ y = 30 \\end{cases}",
+    "reference": "2\\sqrt{2}；\\begin{cases} x = 105 \\\\ y = 30 \\end{cases}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）首先，计算根号内的值：$\\sqrt{50} = 5\\sqrt{2}$。接下来，展开平方：$(2 - \\sqrt{3})^2 = 4 - 4\\sqrt{3} + 3$。然后计算倒数：$\\left(\\frac{3}{4}\\right)^{-1} = \\frac{4}{3}$。代入原始表达式进行简化：$5\\sqrt{2} + (4 - 4\\sqrt{3} + 3) - \\frac{4}{3} = 2\\sqrt{2}$。 \n（2）首先，将第二个方程中的x系数乘以1.5，使得x的系数变为整数：$0.6x - 0.45y = 12$。然后我们得到了新的方程组：$\\begin{cases} 0.6x - 2y = 3 \\\\ 0.6x - 0.45y = 12 \\end{cases}$。用减法求解两个方程，得到$-1.55y = 9$，结果$y = 30$。将y的值代入第一个方程中，解得$x = 105$。因此，方程组的解为$\\begin{cases} x = 105 \\\\ y = 30 \\end{cases}$。这个题目考查了实数的运算以及解二元一次方程组的技巧，属于基础题目，解答的关键是熟练掌握各种运算法则。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第八章 实数 8.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "实数的运算",
+     "加减消元法解二元一次方程组"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:20",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "(1)计算：（1）|-5| - $\\sqrt{16}$ + (2 - $\\sqrt{3}$)0 - (-4) (2) 求解以下不等式组：$\\left \\{ \\begin{array}{*{35}{l}} 2(x - 1)  x. \\\\ \\end{array} \\right.$",
+   "options": [],
+   "answer": {
+    "value": "6；x < 3",
+    "values": [
+     "6",
+     "x < 3"
+    ],
+    "expected": "6；x < 3",
+    "reference": "6；x < 3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "考查知识点：实数的运算法则和解一元一次不等式组。首先针对计算题部分：\n1. |-5| 表示5的绝对值，结果为5。\n2. $\\sqrt{16}$ 的值为4。\n3. (2 - $\\sqrt{3}$)0 任何非零实数的零次幂都是1。\n4. -(-4) 消去负号得4。\n综合以上结果，求得原式等于 5 - 4 + 1 + 4 = 6。\n其次，解不等式组部分：\n1. 从不等式 $2(x - 1)  x$ 转换得 $x + 5 > 2x$，再经过移项和合并同类项得 $x < 5$。\n3. 最后找出两个不等式解集的公共部分，即 $x < 3$。\n考核重点是能否熟练运用实数运算法则解决计算问题，和掌握不等式组求解技巧，正确找出二者的交集。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第八章 实数 8.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "实数的运算",
+     "求不等式组的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:27",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "{'题目内容': '（1）$\\\\sqrt{75} \\\\div \\\\sqrt{5} - \\\\sqrt{\\\\frac{1}{3}} \\\\times \\\\sqrt{9} + \\\\sqrt{32}$ （2）$\\\\frac{2x}{x+2} - 1 = \\\\frac{3x}{4x+8}$'}",
+   "options": [],
+   "answer": {
+    "value": "3 + \\sqrt{2}；x = -\\frac{4}{5}",
+    "values": [
+     "3 + \\sqrt{2}",
+     "x = -\\frac{4}{5}"
+    ],
+    "expected": "3 + \\sqrt{2}；x = -\\frac{4}{5}",
+    "reference": "3 + \\sqrt{2}；x = -\\frac{4}{5}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "改写后解析"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第八章 实数 8.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "实数的运算",
+     "解分式方程"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1877",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "(1)假设数a的相反数等于它本身，负数b的绝对值为5，c是最小的正奇数，求代数式3a-(a-2b+c)的值。 (2)若p和q均为有理数，定义一种新运算@，p@q=$\\frac     {p+3q}{p-2q}$，求(﹣1) @ (﹣4) @8的值。",
+   "options": [],
+   "answer": {
+    "value": "-13；-12/13",
+    "values": [
+     "-13",
+     "-12/13"
+    ],
+    "expected": "-13；-12/13",
+    "reference": "-13；-12/13"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)根据题意，若a的相反数等于它本身，得a=0；负数b的绝对值为5，即b=-5；c为最小的正奇数，因此c=1。代入代数式3a-(a-2b+c)，先展开括号得到3a-a+2b-c，然后代入a、b、c的值，计算得到3×0-0+2×(-5)-1，最终结果为-13。（2）根据给定的新运算规则p@q=(p+3q)/(p-2q)，首先计算(﹣1) @ (﹣4)，代入公式得(-1+3×(-4))/(-1-2×(-4))，计算结果为-13/(7)。接下来计算-13/7 @ 8的值，代入公式得(-13/7 + 3×8)/(-13/7 - 2×8)，化简计算结果为-12/13。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第八章 实数 8.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "实数的运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1908",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "将以下每个数填入相应的集合中：$-{{(-3)}^{2}}, -1.25, 0.92, -3, -(-5), 1, 0, -{{(-2)}^{1003}}, \\frac{-7}{2}$负整数集合：（                      …）负分数集合：（                       …）正分数集合：（                     …）",
+   "options": [],
+   "answer": {
+    "value": "负整数集合：（$-{{(-3)}^{2}}$, $-3$ …）负分数集合：（$-1.25$, $\\frac{-7}{2}$ …）正分数集合：（$0.92$ …）",
+    "values": [
+     "负整数集合：（$-{{(-3)}^{2}}$, $-3$ …）负分数集合：（$-1.25$, $\\frac{-7}{2}$ …）正分数集合：（$0.92$ …）"
+    ],
+    "expected": "负整数集合：（$-{{(-3)}^{2}}$, $-3$ …）负分数集合：（$-1.25$, $\\frac{-7}{2}$ …）正分数集合：（$0.92$ …）",
+    "reference": "负整数集合：（$-{{(-3)}^{2}}$, $-3$ …）负分数集合：（$-1.25$, $\\frac{-7}{2}$ …）正分数集合：（$0.92$ …）"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【优化后解析】\\n首先明确正分数、负分数和负整数的定义。\\n然后计算各数值的实际值: \\n1. $-{{(-3)}^{2}}=-9$ 是一个负整数。\\n2. $-3$ 是一个负整数。\\n3. $-(-5)=5$ 是一个正整数，不在正负分数的范围内。\\n4. $-{{(-2)}^{1003}}=-1$ 是一个负整数。\\n5. $\\frac{-7}{2}=-3.5$ 是一个负分数。\\n6. $-1.25$ 也是一个负分数。\\n7. $0.92$ 是大于零小于一的数，对应于正分数的定义。\\n据此判定各数填入对应集合：\\n负整数集合包括 $-{{(-3)}^{2}}$, $-3$, $-{{(-2)}^{1003}}$。\\n负分数集合包括 $-1.25$, $\\frac{-7}{2}$。正分数集合包括 $0.92$。 \\n本题考查负整数、负分数、正分数的判断，重点是进行定义判定和实际计算。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第八章 实数 8.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "实数的运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:074e77d8f25d4d75b1914287179a1d81",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小王沿街匀速行走，发现每隔$$6$$分钟从背后驶过一辆$$18$$路公交车，每隔$$3$$分钟从迎面驶来一辆$$18$$路公交车．假设每辆$$18$$路公交车行驶速度相同，而且$$18$$路公交车总站每隔固定时间发一辆车，那么发车间隔的时间是~\\uline{~~~~~~~~~~}~分钟．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$"
+    },
+    {
+     "key": "C",
+     "text": "$$6$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$18$$路公交车的速度是$$x$$米/分，小王行走的速度是$$y$$米/分，同向行驶的相邻两车的间距为$$s$$米．  每隔$$6$$分钟从背后开过一辆$$18$$路公交车，则  $$6x-6y=s$$．①  每隔$$3$$分钟从迎面驶来一辆$$18$$路公交车，则  $$3x+3y=s$$．②  由①②得，$$s=4x$$，所以$$\\frac{s}{x}=4$$.  即$$18$$路公交车总站发车间隔的时间是$$4$$分钟．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二元一次方程组的行程问题",
+    "knowledge_points": [
+     "二元一次方程组的行程问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

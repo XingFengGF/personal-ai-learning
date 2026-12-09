@@ -1,0 +1,477 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:38d1d8074372418eaeaa1b4a642de929",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "计算： $\\frac {1}{-2}+\\frac {1}{-6}+\\frac {1}{-12}+\\frac {1}{-20}+\\frac {1}{-30}+\\frac {1}{-42}=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-\\frac {6}{7}$",
+    "expected": "$-\\frac {6}{7}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式 $=-\\left ({\\frac {1}{2}+\\frac {1}{6}+\\frac {1}{12}+\\frac {1}{20}+\\frac {1}{30}+\\frac {1}{42}}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$=-\\left ({\\frac {1}{1\\times 2}+\\frac {1}{2\\times 3}+\\frac {1}{3\\times 4}+\\frac {1}{4\\times 5}+\\frac {1}{5\\times 6}+\\frac {1}{6\\times 7}}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$=-\\left ({1-\\frac {1}{2}+\\frac {1}{2}-\\frac {1}{3}+\\frac {1}{3}-\\frac {1}{4}+\\frac {1}{4}-\\frac {1}{5}+\\frac {1}{5}-\\frac {1}{6}+\\frac {1}{6}-\\frac {1}{7}}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$=-\\left ({1-\\frac {1}{7}}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$=-\\frac {6}{7}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的混合运算",
+    "knowledge_points": [
+     "有理数的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:02176136836041919a9486e3eabb2528",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读下列材料：计算： $\\left ({-\\frac {1}{12}}\\right )\\div \\left ({\\frac {2}{3}-\\frac {1}{4}+\\frac {5}{6}}\\right )$ ．淇淇：原式 $=\\left ({-\\frac {1}{12}}\\right )\\div \\frac {2}{3}+\\left ({-\\frac {1}{12}}\\right )\\div \\left ({-\\frac {1}{4}}\\right )+\\left ({-\\frac {1}{12}}\\right )\\div \\frac {5}{6}=\\frac {13}{120}$ ；​​​​​​​‌嘉嘉：原式 $=\\left ({-\\frac {1}{12}}\\right )\\div \\left ({\\frac {8}{12}-\\frac {3}{12}+\\frac {10}{12}}\\right )=\\left ({-\\frac {1}{12}}\\right )\\div \\frac {15}{12}=-\\frac {1}{15}$ ．(1)你认为的解法是错误的，错误的原因是．(2)请你选择合适的解法计算： $\\left ({-\\frac {1}{21}}\\right )\\div \\left ({\\frac {4}{7}+\\frac {1}{2}-\\frac {9}{14}}\\right )$ ．",
+   "options": [],
+   "answer": {
+    "value": "(1)淇淇，除法没有分配律；(2) $-\\frac {1}{9}$",
+    "values": [
+     "(1)淇淇，除法没有分配律；(2) $-\\frac {1}{9}$"
+    ],
+    "expected": "(1)淇淇，除法没有分配律；(2) $-\\frac {1}{9}$",
+    "reference": "(1)淇淇，除法没有分配律；(2) $-\\frac {1}{9}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：淇淇的解法是错误的，错误的原因是除法没有分配律."
+    },
+    {
+     "step": 2,
+     "text": "（2）解： $\\left ({-\\frac {1}{21}}\\right )\\div \\left ({\\frac {4}{7}+\\frac {1}{2}-\\frac {9}{14}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\left ({-\\frac {1}{21}}\\right )\\div \\left ({\\frac {16}{28}+\\frac {14}{28}-\\frac {18}{28}}\\right )$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\left ({-\\frac {1}{21}}\\right )\\div \\frac {12}{28}$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\left ({-\\frac {1}{21}}\\right )\\times \\frac {28}{12}$"
+    },
+    {
+     "step": 6,
+     "text": "$=-\\frac {1}{9}$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的混合运算",
+    "knowledge_points": [
+     "有理数的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:63b24da52a254361907f058109ac86bb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "计算：(1)(－0.​​​​​​​‌6)－ $\\left ({-3\\frac {1}{4}}\\right )$ － $\\left ({+7\\frac {2}{5}}\\right )$ ＋2 $\\frac {3}{4}$ －1；(2)12× $\\left ({-\\frac {2}{3}}\\right )$ ＋ $\\left ({-\\frac {3}{4}}\\right )$ ÷(－0.25)；(3)3－[(－1)^{3}－1]－|－2^{2}×5|.",
+   "options": [],
+   "answer": {
+    "value": "(1)－3；(2)－5；(3)－15.",
+    "values": [
+     "(1)－3；(2)－5；(3)－15."
+    ],
+    "expected": "(1)－3；(2)－5；(3)－15.",
+    "reference": "(1)－3；(2)－5；(3)－15."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)原式＝－0.6＋3.25－7.4＋2.75－1"
+    },
+    {
+     "step": 2,
+     "text": "＝（-0.6-7.4）+（3.25+2.75）-1"
+    },
+    {
+     "step": 3,
+     "text": "＝－8＋6－1"
+    },
+    {
+     "step": 4,
+     "text": "＝－3；"
+    },
+    {
+     "step": 5,
+     "text": "(2)原式＝－8＋3＝－5；"
+    },
+    {
+     "step": 6,
+     "text": "(3)原式＝3－(－1－1)－20＝3＋2－20＝－15."
+    },
+    {
+     "step": 7,
+     "text": "【点睛】本题考查了有理数的混合运算，熟练掌握有理数混合运算的运算顺序及运算法则是解题的关键."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的混合运算",
+    "knowledge_points": [
+     "有理数的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9790bec3bcdc459297606e276b6acfff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "定义“*”运算：当a，b同号时，a*b＝＋（a^{2}＋b^{2}）；​​​​​​​‌当a，b异号时，a*b＝﹣（a^{2}﹣b^{2}）．（1）求4*1的值．（2）求 $\\frac {5}{2}$ *[（﹣2）*3]的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）17；（2） $\\frac {125}{4}$ ．",
+    "values": [
+     "（1）17；（2） $\\frac {125}{4}$ ．"
+    ],
+    "expected": "（1）17；（2） $\\frac {125}{4}$ ．",
+    "reference": "（1）17；（2） $\\frac {125}{4}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）根据已知新定义得：4*1=4^{2}+1^{2}=17；"
+    },
+    {
+     "step": 2,
+     "text": "（2）根据已知新定义得：（﹣2）*3=-（a^{2}﹣b^{2}）=b^{2}-a^{2}=3^{2}-(−2)^{2}=5，"
+    },
+    {
+     "step": 3,
+     "text": "则 $\\frac {5}{2}$ *[（﹣2）*3]= $ \\frac {5}{2}$ *5=( $\\frac {5}{2}$ )^{2}+5^{2}= $\\frac {125}{4}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的混合运算",
+    "knowledge_points": [
+     "有理数的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c98383d6734e46d38ef0f88289bb0185",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "甲同学说：“我定义了一种新的运算，叫*（加乘）运算．“然后他写出了一些按照*（加乘）运算的运算法则进行运算的算式： $\\left ({+2}\\right )*\\left ({+3}\\right )=+5$ ；​​​​​​​‌ $\\left ({-1}\\right )*\\left ({-9}\\right )=+10$ ； $\\left ({-3}\\right )*\\left ({+6}\\right )=-9$ ； $\\left ({+4}\\right )*\\left ({-4}\\right )=-8$ ； $0*\\left ({+1}\\right )=1$ ； $0*\\left ({-7}\\right )=7$ ．乙同学看了这些算式后说：“我知道你定义的*（加乘）—运算的运算法则了．”聪明的你也明白了吗？（1）请你根据甲同学定义的*（加乘）运算的运算法则，计算下列式子：$\\left ({-2}\\right )*\\left ({-7}\\right )=$； $\\left ({+4}\\right )*\\left ({-3}\\right )=$； $0*\\left ({-5}\\right )=$； $\\left ({-11}\\right )*\\left [\\left ({-5}\\right )*0\\right ]=$．（2）请你尝试归纳甲同学定义的*（加乘）运算的运算法则．两数进行*（加乘）运算时，同号得、异号得、并把相加．特别地，0和任何数进行*（加乘）运算，．（3）我们知道有理数的加法有结合律，请判断这种新运算“*”是否具有结合律？并举一个例子验证你的结论．",
+   "options": [],
+   "answer": {
+    "value": "（1） $+9,-7,5,-16$ ；（2）正；负；绝对值；等于这个数的绝对值；（3）新运算不具有结合律；见详解",
+    "values": [
+     "（1） $+9,-7,5,-16$ ；（2）正；负；绝对值；等于这个数的绝对值；（3）新运算不具有结合律；见详解"
+    ],
+    "expected": "（1） $+9,-7,5,-16$ ；（2）正；负；绝对值；等于这个数的绝对值；（3）新运算不具有结合律；见详解",
+    "reference": "（1） $+9,-7,5,-16$ ；（2）正；负；绝对值；等于这个数的绝对值；（3）新运算不具有结合律；见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据加乘运算的运算法则可得："
+    },
+    {
+     "step": 2,
+     "text": "$\\left ({-2}\\right )∗\\left ({-7}\\right )=+9$ ； $\\left ({+4}\\right )∗\\left ({-3}\\right )=-7$ ； $0∗\\left ({-5}\\right )=5$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\left ({-11}\\right )*\\left [\\left ({-5}\\right )*0\\right ]=\\left ({-11}\\right )*5=-16$ ."
+    },
+    {
+     "step": 4,
+     "text": "（2）解：两数进行*（加乘）运算时，同号得正，异号得负，并把绝对值相加．"
+    },
+    {
+     "step": 5,
+     "text": "特别地，0和任何数进行*（加乘）运算，等于这个数的绝对值．"
+    },
+    {
+     "step": 6,
+     "text": "（3）解：新运算不具有结合律，"
+    },
+    {
+     "step": 7,
+     "text": "例如： $\\left [0∗\\left ({-3}\\right )\\right ]∗\\left ({-5}\\right )=3∗\\left ({-5}\\right )=-8$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$0∗\\left [\\left ({-3}\\right )∗\\left ({-5}\\right )\\right ]=0∗\\left ({+8}\\right )=8$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\left [0∗\\left ({-3}\\right )\\right ]∗\\left ({-5}\\right )\\ne 0∗\\left [\\left ({-3}\\right )∗\\left ({-5}\\right )\\right ],$"
+    },
+    {
+     "step": 10,
+     "text": "故新运算不具有结合律．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的混合运算",
+    "knowledge_points": [
+     "有理数的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:79c4ae62173d4c66ba041476157c6d23",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知 $a$ ， $b$ 为有理数，定义新运算： $a※b=\\begin{cases}\\begin{matrix}3aa\\geqslant b\\\\2ab-ba<b\\end{matrix}\\end{cases}$ ，则 $\\left ({3※2}\\right )-\\left [\\left ({-3}\\right )※2\\right ]{\\rm{=}}$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$23$",
+    "expected": "$23$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：对于 $\\left ({3※2}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because 3\\geqslant 2$ ， $\\therefore 3※2=3\\times 3=9$ ；"
+    },
+    {
+     "step": 3,
+     "text": "对于 $\\left [\\left ({-3}\\right )※2\\right ]$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because -3<2$ ， $\\therefore \\left ({-3}\\right )※2=2\\times \\left ({-3}\\right )\\times 2-2=-12-2=-14$ ；"
+    },
+    {
+     "step": 5,
+     "text": "因此 $\\left ({3※2}\\right )-\\left [\\left ({-3}\\right )※2\\right ]=9-\\left ({-14}\\right )=9+14=23$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的混合运算",
+    "knowledge_points": [
+     "有理数的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:11f8458e7b0f4c24a1082f6bbe50eee3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "为体现社会对教师的尊重，9月10日教师节这一天上午，出租车司机小王在东西向的公路上免费接送老师．如果规定向东为正，向西为负，出租车的行程如下（单位：千米）：＋5，﹣4，＋3，﹣7，﹣2，＋3，﹣8，＋7（1）最后一名老师送到目的地时，小王在什么位置？离出发点最远的老师在什么位置？（2）若汽车耗油量为0.​​​​​​​‌2升/千米，这天下午汽车共耗油多少升？",
+   "options": [],
+   "answer": {
+    "value": "（1）在出发点西边，离出发点最远的老师在出发点西边10千米位置；（2）7.8升",
+    "values": [
+     "（1）在出发点西边，离出发点最远的老师在出发点西边10千米位置；（2）7.8升"
+    ],
+    "expected": "（1）在出发点西边，离出发点最远的老师在出发点西边10千米位置；（2）7.8升",
+    "reference": "（1）在出发点西边，离出发点最远的老师在出发点西边10千米位置；（2）7.8升"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）根据题意得："
+    },
+    {
+     "step": 2,
+     "text": "5﹣4+3﹣7﹣2+3﹣8+7"
+    },
+    {
+     "step": 3,
+     "text": "＝（5+3+3+7）+（﹣4﹣7﹣2﹣8）"
+    },
+    {
+     "step": 4,
+     "text": "＝18+（﹣21）"
+    },
+    {
+     "step": 5,
+     "text": "＝﹣3（千米），"
+    },
+    {
+     "step": 6,
+     "text": "则最后一名老师送到目的地时，小王在出发点西边；"
+    },
+    {
+     "step": 7,
+     "text": "第一次＋5，在出发点东边，距离出发点5千米，"
+    },
+    {
+     "step": 8,
+     "text": "第二次＋5−4＝＋1，在出发点东边，距离出发点1千米，"
+    },
+    {
+     "step": 9,
+     "text": "第三次＋1＋3＝＋4，在出发点东边，距离出发点4千米，"
+    },
+    {
+     "step": 10,
+     "text": "第四次＋4−7＝−3，在出发点西边，距离出发点3千米，"
+    },
+    {
+     "step": 11,
+     "text": "第五次−3−2＝−5，在出发点西边，距离出发点5千米，"
+    },
+    {
+     "step": 12,
+     "text": "第六次−5＋3＝−2，在出发点西边，距离出发点2千米，"
+    },
+    {
+     "step": 13,
+     "text": "第七次−2−8＝−10，在出发点西边，距离出发点10千米，"
+    },
+    {
+     "step": 14,
+     "text": "第八次−10+7＝−3，在出发点西边，距离出发点3千米，"
+    },
+    {
+     "step": 15,
+     "text": "故离出发点最远的老师在出发点西边10千米位置；"
+    },
+    {
+     "step": 16,
+     "text": "（2）根据题意得："
+    },
+    {
+     "step": 17,
+     "text": "（|5|+|﹣4|+|3|+|﹣7|+|﹣2|+|3|+|﹣8|+|7|）×0.2"
+    },
+    {
+     "step": 18,
+     "text": "＝（5+4+3+7+2+3+8+7）×0.2"
+    },
+    {
+     "step": 19,
+     "text": "＝39×0.2"
+    },
+    {
+     "step": 20,
+     "text": "＝7.8（升），"
+    },
+    {
+     "step": 21,
+     "text": "则这天下午汽车共耗油7.8升．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的混合运算",
+    "knowledge_points": [
+     "有理数的混合运算",
+     "正负数在实际生活中的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

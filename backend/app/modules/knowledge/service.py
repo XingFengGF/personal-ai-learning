@@ -1065,6 +1065,9 @@ class SqlKnowledgeGraphService(KnowledgeGraphService):
                 code=row.code,
                 name=row.name,
                 parent_id=row.parent_id,
+                scope=row.scope,
+                space_id=row.space_id,
+                topic_id=row.topic_id,
             )
 
     async def prerequisite_ids(

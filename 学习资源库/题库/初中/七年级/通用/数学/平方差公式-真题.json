@@ -1,0 +1,158 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7c4a39fafc5e4f81915a8fcae902c2e5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "观察下列算式：① $\\left ({a-1}\\right )\\left ({a+1}\\right )=a{^{2}}-1$ ；​​​​​​​‌② $\\left ({a-1}\\right )\\left ({a{^{2}}+a+1}\\right )=a{^{3}}-1$ ；③ $\\left ({a-1}\\right )\\left ({a{^{3}}+a{^{2}}+a+1}\\right )=a{^{4}}-1$ ；…结合你观察到的规律判断 $2{^{2025}}+2{^{2024}}+\\cdot \\cdot \\cdot +2{^{2}}+2+1$ 的计算结果的末位数字为．",
+   "options": [],
+   "answer": {
+    "value": "3",
+    "expected": "3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵① $\\left ({a-1}\\right )\\left ({a+1}\\right )=a{^{2}}-1$ ，"
+    },
+    {
+     "step": 2,
+     "text": "② $\\left ({a-1}\\right )\\left ({a{^{2}}+a+1}\\right )=a{^{3}}-1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "③ $\\left ({a-1}\\right )\\left ({a{^{3}}+a{^{2}}+a+1}\\right )=a{^{4}}-1$ ，"
+    },
+    {
+     "step": 4,
+     "text": "…，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\left ({a-1}\\right )\\left ({a{^{n-1}}+a{^{n-2}}+\\cdots +1}\\right )=a{^{n}}-1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $2{^{2025}}+2{^{2024}}+\\cdot \\cdot \\cdot +2{^{2}}+2+1$"
+    },
+    {
+     "step": 7,
+     "text": "$=\\left ({2-1}\\right )\\left ({2{^{2025}}+2{^{2024}}+\\cdot \\cdot \\cdot +2{^{2}}+2+1}\\right )$"
+    },
+    {
+     "step": 8,
+     "text": "$=2{^{2026}}-1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $2{^{1}}=2$ ， $2{^{2}}=4$ ， $2{^{3}}=8$ ， $2{^{4}}=16$ ， $2{^{5}}=32$ ， $\\cdots $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴2的乘方运算，其末位数字分别为2，4，8，6，每4个为一组，依次循环，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $2026\\div 4=506\\cdots \\cdots 2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $2{^{2026}}$ 的末位数字为4，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $2{^{2026}}-1$ 的末位数字为3，"
+    },
+    {
+     "step": 14,
+     "text": "即 $2{^{2025}}+2{^{2024}}+\\cdot \\cdot \\cdot +2{^{2}}+2+1$ 的计算结果的末位数字为3．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "平方差公式",
+    "knowledge_points": [
+     "平方差公式",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d1654bbc22e64b51b52082e615c31019",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若一个正整数能表示为两个正整数的平方差，称这个正整数为“智慧数”．例如： $3=2{^{2}}-1{^{2}},5=3{^{2}}-2{^{2}},7=4{^{2}}-3{^{2}},8=3{^{2}}-1{^{2}},9=5{^{2}}-4{^{2}},11=6{^{2}}-5{^{2}}$ ，那么 $3$ 、 $5$ 、 $7$ 、 $8$ 、 $9$ 、 $11$ 为“智慧数”．根据以上信息，第 $2025$ 个“智慧数”是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2703$",
+    "expected": "$2703$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设 $k$ 是正整数，由于 ${\\left({k+1}\\right)^{2}}-k{^{2}}=\\left ({k+1+k}\\right )\\left ({k+1-k}\\right )=2k+1$ ，"
+    },
+    {
+     "step": 2,
+     "text": "所以，除1外，所有奇数都是智慧数；"
+    },
+    {
+     "step": 3,
+     "text": "又因为 ${\\left({k+1}\\right)^{2}}-{\\left({k-1}\\right)^{2}}=\\left ({k+1+k-1}\\right )\\left ({k+1-k+1}\\right )=4k$ ，"
+    },
+    {
+     "step": 4,
+     "text": "所以，除4外，所有能被4整除的偶数都是智慧数；被4除余2的正整数都不是智慧数．"
+    },
+    {
+     "step": 5,
+     "text": "从1开始的正整数依次每4个分成一组，除第一组有1个智慧数外，其余各组都有3个智慧数，而且每组中第二个不是智慧数．"
+    },
+    {
+     "step": 6,
+     "text": "因此，在正整数列中前四个正整数只有 $3$ 为“智慧数”，此后，每连续四个数中有三个“智慧数”．"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\left ({2025+2}\\right )\\div 3=675……2$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $2025$ 是第 $676$ 组的第2个数，又每组中第二个不是智慧数．则 $4\\times 675+3=2703$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "平方差公式",
+    "knowledge_points": [
+     "平方差公式",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

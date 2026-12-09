@@ -1,0 +1,749 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:00c3359652da4d6b870384d518807fcc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "我国魏晋时期的数学家刘徽首创割圆术：割之弥细，所失弥少，割之又割，以至于不可割，则与圆周合体，而无所失矣\"，即通过圆内接正多边形割圆，从正六边形开始，每次边数成倍增加，依次可得圆内接正十二边形，内接正二十四边形，……．边数越多割得越细，正多边形的周长就越接近圆的周长．再根据“圆周率等于圆周长与该圆直径的比”来计算圆周率．设圆的半径为R，图1中圆内接正六边形的周长 $l{{}_{6}}=6R$ ，则 $π\\approx \\frac {l{{}_{6}}}{2R}=3$ ．再利用圆的内接正十二边形来计算圆周率则圆周率约为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$12\\sin 15{}\\degree $"
+    },
+    {
+     "key": "B",
+     "text": "$12{\\cos}15{}\\degree $"
+    },
+    {
+     "key": "C",
+     "text": "$12\\sin 30{}\\degree $"
+    },
+    {
+     "key": "D",
+     "text": "$12{\\cos}30{}\\degree $"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵十二边形 $A{{}_{1}}A{{}_{2}}\\cdots A{{}_{12}}$ 是正十二边形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle A{{}_{6}}OA{{}_{7}}=\\frac {360{}\\degree }{12}=30{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $OH\\bot A{{}_{6}}A{{}_{7}}$ 于H，又 $OA{{}_{6}}=OA{{}_{7}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle A{{}_{6}}OH=15{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴圆内接正十二边形的周长 $l{{}_{12}}=12\\times 2R\\sin 15{}\\degree =24R\\sin 15{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $π\\approx \\frac {l{{}_{12}}}{2R}=12\\sin 15{}\\degree $"
+    },
+    {
+     "step": 7,
+     "text": "故此题答案为A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形和圆",
+    "knowledge_points": [
+     "正多边形和圆",
+     "等腰三角形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9333c9f18ce74c338f98c3bf16474dee",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，正三角形 $AMN$ 与正五边形 $ABCDE$ 内接于 $\\odot O$ ，则 $∠BOM$ 的度数是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$48{}\\degree $",
+    "expected": "$48{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：连接 $OA$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∵正三角形 $AMN$ 与正五边形 $ABCDE$ 内接于 $\\odot O$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle AOM=\\frac {360{}\\degree }{3}=120{}\\degree ,\\angle AOB=\\frac {360{}\\degree }{5}=72{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BOM=\\angle AOM-\\angle AOB=120{}\\degree -72{}\\degree =48{}\\degree $"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形和圆",
+    "knowledge_points": [
+     "正多边形和圆"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:840097354a274a47b8be4e358731983f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将两个相同的正六边形的一边重合得到如图所示的图形，连接 $AB$ ，则  ${\\tan}\\angle 1=$ （      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {\\sqrt {3}}{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {\\sqrt {3}}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {\\sqrt {3}}{4}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {\\sqrt {3}}{5}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：作右下角正六边形的外接圆 $\\odot O$ ，连接 $BD$ ， $CE$ ， $OB$ ，设 $BD$ 和 $CE$ 相交于点G，"
+    },
+    {
+     "step": 3,
+     "text": "根据正六边形的性质，可得 $\\overset{\\frown}{{CF}}=120{}\\degree $ ， $\\angle BFE=\\angle AEM=120{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle CEF=\\angle CEM=60{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle AEM{{+}}\\angle CEM=180{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore {\\rm \\mathit{A}}$ 、E、C三点共线，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle CEF{{+}}\\angle BFE=180{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore AC\\mathrm{/\\mskip-4mu/}BF$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle 1=\\angle BAG$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because \\overset{\\frown}{{CME}}=180{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore CE$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because OB=OC$ ， $\\angle BOC=60{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\vartriangle BOC$ 是等边三角形，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore OC=BC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "设 $OC=OB=a$ ，"
+    },
+    {
+     "step": 16,
+     "text": "则 $CE=2a$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because CE$ 是 $\\odot O$ 的直径， $\\overset{\\frown}{{BC}}=\\overset{\\frown}{{DC}}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore AC\\bot BD$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because \\overset{\\frown}{{CD}}=60{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle CBD=30{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore BG=BC\\cdot {\\cos}30{}\\degree =\\frac {\\sqrt {3}}{2}a$ ， $CG=BC\\cdot \\sin 30{}\\degree =\\frac {1}{2}a$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore EG=2a-\\frac {1}{2}a=\\frac {3}{2}a$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore AG=AE+EG=a+\\frac {3}{2}a=\\frac {5}{2}a$ ，"
+    },
+    {
+     "step": 24,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABG$ 中， ${\\tan}\\angle BAG=\\frac {BG}{AG}=\\frac {\\frac {\\sqrt {3}}{2}a}{\\frac {5}{2}a}=\\frac {\\sqrt {3}}{5}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore {\\tan}\\angle 1=\\frac {\\sqrt {3}}{5}$ ．"
+    },
+    {
+     "step": 26,
+     "text": "故此题答案为D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形和圆",
+    "knowledge_points": [
+     "正多边形和圆",
+     "等边三角形的判定与性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2ea2805b483e495ca0b14da15a4281f7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，正八边形各边中点构成四边形，则正八边形边长与AB的比是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "2﹣ $\\sqrt {2}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {3\\sqrt {2}}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {1+2\\sqrt {2}}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {2+\\sqrt {2}}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "过E作EF⊥AD于F，过G作GH⊥AD于H，"
+    },
+    {
+     "step": 3,
+     "text": "则△AEF与△DGH是等腰直角三角形，四边形EFHG是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "∴AF＝EF＝DH＝GH，EG＝FH，"
+    },
+    {
+     "step": 5,
+     "text": "设AF＝EF＝GH＝DH＝k，"
+    },
+    {
+     "step": 6,
+     "text": "∴AE＝DG＝ $\\sqrt {2}$k，"
+    },
+    {
+     "step": 7,
+     "text": "∴EG＝2AE＝2 $\\sqrt {2}$k，"
+    },
+    {
+     "step": 8,
+     "text": "∴AB＝AD＝2 $\\sqrt {2}$k+2k，"
+    },
+    {
+     "step": 9,
+     "text": "∴正八边形边长与AB的比＝ $\\frac {2\\sqrt {2}{\\rm{k}}}{2\\sqrt {2}{\\rm{k}}+2{\\rm{k}}}=2-\\sqrt {2}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形和圆",
+    "knowledge_points": [
+     "正多边形和圆"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5d99d66c70374494bcf05fcd37535f72",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，已知圆O是正六边形ABCDEF外接圆，直径BE=8，点G、H分别在射线CD、EF上（点G不与点C、D重合），且∠GBH=60°，设CG=x，EH=y．（1）如图①，当直线BG经过弧CD的中点Q时，求∠CBG的度数；​​​​​​​‌（2）如图②，当点G在边CD上时，试写出y关于x的函数关系式，并写出x的取值范围；（3）联结AH、EG，如果△AFH与△DEG相似，求CG的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）∠CBG=15°；（2） $y=\\frac {8x}{x+4}$ （ $0<x<4$ ）；（3）CG的长为12",
+    "values": [
+     "（1）∠CBG=15°；（2） $y=\\frac {8x}{x+4}$ （ $0<x<4$ ）；（3）CG的长为12"
+    ],
+    "expected": "（1）∠CBG=15°；（2） $y=\\frac {8x}{x+4}$ （ $0<x<4$ ）；（3）CG的长为12",
+    "reference": "（1）∠CBG=15°；（2） $y=\\frac {8x}{x+4}$ （ $0<x<4$ ）；（3）CG的长为12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图，连接OQ．"
+    },
+    {
+     "step": 3,
+     "text": "∵六边形ABCDEF是正六边形，"
+    },
+    {
+     "step": 4,
+     "text": "∴BC=DE，∠ABC=120°．"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\overset ⌢{{BC}}=\\overset ⌢{{DE}}$ ，∠EBC=$\\frac {1}{2}$ ∠ABC=60°．"
+    },
+    {
+     "step": 6,
+     "text": "∵点Q是 $\\overset ⌢{{CD}}$ 的中点，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\overset ⌢{{CQ}}=\\overset ⌢{{DQ}}$ ．"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\overset ⌢{{BC}}+\\overset ⌢{{CQ}}=\\overset ⌢{{QD}}+\\overset ⌢{{DE}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "即 $\\overset ⌢{{BQ}}=\\overset ⌢{{EQ}}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∴∠BOQ=∠EOQ，"
+    },
+    {
+     "step": 11,
+     "text": "又∵∠BOQ+∠EOQ=180°，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠BOQ=∠EOQ=90°．"
+    },
+    {
+     "step": 13,
+     "text": "又∵BO=OQ，"
+    },
+    {
+     "step": 14,
+     "text": "∴∠OBQ=∠BQO=45°，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠CBG=60° $-$ 45°=15°．"
+    },
+    {
+     "step": 16,
+     "text": "（2）如图，在BE上截取EM=HE，连接HM．"
+    },
+    {
+     "step": 18,
+     "text": "∵六边形ABCDEF是正六边形，直径BE=8，"
+    },
+    {
+     "step": 19,
+     "text": "∴BO=OE=BC=4，∠C=∠FED=120°，"
+    },
+    {
+     "step": 20,
+     "text": "∴∠FEB=$\\frac {1}{2}$ ∠FED=60°．"
+    },
+    {
+     "step": 21,
+     "text": "∵EM=HE，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\vartriangle EHM$ 是等边三角形，"
+    },
+    {
+     "step": 23,
+     "text": "∴EM=HE=HM=y，∠HME=60°，"
+    },
+    {
+     "step": 24,
+     "text": "∴∠C=∠HMB=120°．"
+    },
+    {
+     "step": 25,
+     "text": "∵∠EBC=∠GBH=60°，"
+    },
+    {
+     "step": 26,
+     "text": "∴∠EBC$-$ ∠GBE=∠GBH$-$ ∠GBE，"
+    },
+    {
+     "step": 27,
+     "text": "即∠GBC=∠HBE．"
+    },
+    {
+     "step": 28,
+     "text": "∴△BCG∽△BMH，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\frac {BC}{BM}=\\frac {CG}{MH}$ ．"
+    },
+    {
+     "step": 30,
+     "text": "又∵CG= x，BE=8，BC=4，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\frac {4}{8-y}=\\frac {x}{y}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴y与x的函数关系式为 $y=\\frac {8x}{x+4}$ （ $0<x<4$ ）．"
+    },
+    {
+     "step": 33,
+     "text": "（3）如图，当点G在边CD上时．"
+    },
+    {
+     "step": 35,
+     "text": "由于△AFH∽△EDG，且∠CDE=∠AFE=120°，"
+    },
+    {
+     "step": 36,
+     "text": "① 当 $\\frac {AF}{ED}=\\frac {FH}{DG}$ 时，"
+    },
+    {
+     "step": 37,
+     "text": "∵AF=ED，"
+    },
+    {
+     "step": 38,
+     "text": "∴FH=DG，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $CG=EH$ ，"
+    },
+    {
+     "step": 40,
+     "text": "即： $x=y=\\frac {8x}{x+4}$ ，解分式方程得 $x=4$ ．"
+    },
+    {
+     "step": 41,
+     "text": "经检验 $x=4$ 是原方程的解，但不符合题意舍去．"
+    },
+    {
+     "step": 42,
+     "text": "② 当 $\\frac {AF}{DG}=\\frac {FH}{DE}$ 时，"
+    },
+    {
+     "step": 43,
+     "text": "即： $\\frac {4}{4-x}=\\frac {4-y}{4}$ ，解分式方程得 $x=12$ ．"
+    },
+    {
+     "step": 44,
+     "text": "经检验 $x=12$ 是原方程的解，但不符合题意舍去．"
+    },
+    {
+     "step": 45,
+     "text": "如图，当点G在CD的延长线上时．"
+    },
+    {
+     "step": 47,
+     "text": "由于△AFH∽△EDG，且∠EDG=∠AFH=60°，"
+    },
+    {
+     "step": 48,
+     "text": "① 当 $\\frac {AF}{ED}=\\frac {FH}{DG}$ 时，"
+    },
+    {
+     "step": 49,
+     "text": "∵AF=ED，"
+    },
+    {
+     "step": 50,
+     "text": "∴FH=DG，"
+    },
+    {
+     "step": 51,
+     "text": "∴ $CG=EH$ ，"
+    },
+    {
+     "step": 52,
+     "text": "即： $x=y=\\frac {8x}{x+4}$ ，解分式方程得 $x=4$ ．"
+    },
+    {
+     "step": 53,
+     "text": "经检验 $x=4$ 是原方程的解，但不符合题意舍去．"
+    },
+    {
+     "step": 54,
+     "text": "② 当 $\\frac {AF}{DG}=\\frac {FH}{DE}$ 时，"
+    },
+    {
+     "step": 55,
+     "text": "即： $\\frac {4}{x-4}=\\frac {y-4}{4}$ ，解分式方程得 $x=12$ ．"
+    },
+    {
+     "step": 56,
+     "text": "经检验 $x=12$ 是原方程的解，且符合题意．"
+    },
+    {
+     "step": 57,
+     "text": "∴综上所述，如果△AFH与△DEG相似，那么CG的长为12．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形和圆",
+    "knowledge_points": [
+     "正多边形和圆",
+     "解分式方程",
+     "等边三角形的判定与性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:299378b25b7b419fa6464381b137669b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "图1是一种拼装玩具的零件，它可以看作是底面为正六边形的六棱柱，其内部挖去一个底面为正方形的长方体后得到的几何体，图2是该零件的俯视图，正方形 $ABCD$ 的两个相对的顶点A，C分别在正六边形一组平行的对边上，另外两个顶点B，D在正六边形内部（包括边界），点E，F分别是正六边形的顶点．已知正六边形的边长为2，正方形边长为a．（1）连接 $EF$ ， $EF$ 的长为；​​​​​​​‌（2）a的取值范围是．",
+   "options": [],
+   "answer": {
+    "value": "$2\\sqrt {3}$       $\\sqrt {6}\\leqslant a\\leqslant 6-2\\sqrt {3}$",
+    "expected": "$2\\sqrt {3}$       $\\sqrt {6}\\leqslant a\\leqslant 6-2\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，过点 $O$ 作 $OM\\bot EF$ ，垂足为点 $M$ ， $ON\\bot CD$ ，垂足为点 $N$ ，连接 $OE$ ， $OC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "则 $EM=FM=\\frac {1}{2}EF$ ， $CN=DN=\\frac {1}{2}CD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because EF$ 是正六边形的一条对角线，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle EOM=\\frac {360{}^\\circ }{6}\\times \\frac {1}{2}=60{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle EOM$ 中， $OE=2$ ， $\\angle EOM=60{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore EM=\\frac {\\sqrt {3}}{2}OE=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore EF=2EM=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "故此题答案为： $2\\sqrt {3}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "如图①，当正方形 $ABCD$ 的对角线 $AC$ 在正六边形一组平行的对边的中点上时，"
+    },
+    {
+     "step": 11,
+     "text": "正方形边长 $a$ 的值最小， $AC$ 是正方形的对角线，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore AC=A^{′}D=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore a=\\sqrt {6}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "如图②，当正方形 $ABCD$ 的四个顶点都在正六边形的边上时，正方形边长 $a$ 的值最大， $AC$ 是正方形的对角线 $AC$ ，"
+    },
+    {
+     "step": 17,
+     "text": "设 $A^{′}(t,\\sqrt {3})$ 时，正方形的边长最大，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because OB^{′}{\\bot }OA^{′}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore B^{′}{\\left ({-\\sqrt {3}，t}\\right )}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "设直线 $MN$ 的解析式为 $y=kx+b$ ， $M(-2,0)$ ， $N(-1,-\\sqrt {3})$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $  $\\begin{cases}-2k+b=0\\\\-k+b=-\\sqrt {3}\\end{cases}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $  $\\begin{cases}k=-\\sqrt {3}\\\\b=-2\\sqrt {3}\\end{cases}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $ 直线 $MN$ 的解析式为 $y=-\\sqrt {3}x-2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "将 $B^{′}{\\left ({-\\sqrt {3}，t}\\right )}$ 代入得 $t=3-2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "此时， $A^{′}B^{′}$ 取最大值，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore a=\\sqrt {{\\left({3-2\\sqrt {3}+\\sqrt {3}}\\right)^{2}}+{\\left({\\sqrt {3}-3+2\\sqrt {3}}\\right)^{2}}}=6-2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $ 正方形边长 $a$ 的取值范围是： $\\sqrt {6}\\leqslant a\\leqslant 6-2\\sqrt {3}$ ．"
+    },
+    {
+     "step": 28,
+     "text": "故此题答案为： $\\sqrt {6}\\leqslant a\\leqslant 6-2\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正多边形和圆",
+    "knowledge_points": [
+     "正多边形和圆",
+     "正方形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

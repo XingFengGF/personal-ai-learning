@@ -1,0 +1,387 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4de9c63360d2474d85e56d31a0fe6a1e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "根据以下素材，完成任务．解决挖掘机的租用和保养问题素材 $1$“迎亚运，共期盼”，为了建设“亚运新城”，现对奥体中心附近的主干道进行改造 $.​​​​​​​‌$ 施工方考虑到封道区域的限定，计划每小时挖掘土石方 $1760{\\rm{m}}{^{3}}$ ，现租用甲、乙两种型号的挖掘机，租赁公司提供的挖掘机有关信息如下表：型号挖掘土石方量 $($ 单位： ${\\rm{m}}{^{3}}/$ 台 $\\cdot $ 时 $)$租金 $($ 单位：元 $/$ 台 $\\cdot $ 时 $)$甲型$160$$190$乙型$240$$260$素材 $2$为使得挖掘机正常运行，应注重对自锁机构的维修与保养，对失去定位效能的弹簧、钢球应及时更换 $.$ 现预估保养费用为 $w$ 元，若购买 $20$ 根弹簧和 $15$ 颗钢球，则保养费用 $w$ 还缺 $25$ 元；若购买 $19$ 根弹簧和 $13$ 颗钢球，则保养费用 $w$ 还剩 $15$ 元．问题解决任务 $1$制定租用计划若租用甲、乙两种型号的挖掘机共 $8$ 台，恰好完成每小时的挖掘量 $.$ 甲、乙两种型号的挖掘机各需租用多少台？任务 $2$探究租用方案若租用的挖掘机不限台数，又恰好完成每小时的挖掘量，请问有哪几种租用方案？任务 $3$确定保养费用基于任务 $2$ 中租金最少的方案，现为每台挖掘机分别配备 $2$ 根弹簧和 $1$ 颗钢球，并额外购买 $1$ 根弹簧和 $1$ 颗钢球作为备用，则实际保养费用为元 $($ 用含 $w$ 的代数式表示 $)$ ．",
+   "options": [],
+   "answer": {
+    "value": "任务1：租用甲型挖掘机 $2$ 台，乙型挖掘机 $6$ 台；任务2：共有 $3$ 种租用方案，:方案 $1$ ：租用 $8$ 台甲型挖掘机， $2$ 台乙型挖据机；方案 $2$ ：租用 $5$ 台甲型挖掘机， $4$ 台乙型挖据机；方案 $3$ ：租用 $2$ 台甲型挖掘机， $6$ 台乙型挖据机；任务3： $\\left ({w-95}\\right )$",
+    "values": [
+     "任务1：租用甲型挖掘机 $2$ 台，乙型挖掘机 $6$ 台；任务2：共有 $3$ 种租用方案，:方案 $1$ ：租用 $8$ 台甲型挖掘机， $2$ 台乙型挖据机；方案 $2$ ：租用 $5$ 台甲型挖掘机， $4$ 台乙型挖据机；方案 $3$ ：租用 $2$ 台甲型挖掘机， $6$ 台乙型挖据机；任务3： $\\left ({w-95}\\right )$"
+    ],
+    "expected": "任务1：租用甲型挖掘机 $2$ 台，乙型挖掘机 $6$ 台；任务2：共有 $3$ 种租用方案，:方案 $1$ ：租用 $8$ 台甲型挖掘机， $2$ 台乙型挖据机；方案 $2$ ：租用 $5$ 台甲型挖掘机， $4$ 台乙型挖据机；方案 $3$ ：租用 $2$ 台甲型挖掘机， $6$ 台乙型挖据机；任务3： $\\left ({w-95}\\right )$",
+    "reference": "任务1：租用甲型挖掘机 $2$ 台，乙型挖掘机 $6$ 台；任务2：共有 $3$ 种租用方案，:方案 $1$ ：租用 $8$ 台甲型挖掘机， $2$ 台乙型挖据机；方案 $2$ ：租用 $5$ 台甲型挖掘机， $4$ 台乙型挖据机；方案 $3$ ：租用 $2$ 台甲型挖掘机， $6$ 台乙型挖据机；任务3： $\\left ({w-95}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $($ 任务 $1)$ 设租用甲型挖掘机 $x$ 台，乙型挖掘机 $y$ 台，"
+    },
+    {
+     "step": 2,
+     "text": "根据题意得： $\\begin{cases}x+y=8\\\\160x+240y=1760\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $\\begin{cases}x=2\\\\y=6\\end{cases}$ ．"
+    },
+    {
+     "step": 4,
+     "text": "答：租用甲型挖掘机 $2$ 台，乙型挖掘机 $6$ 台；"
+    },
+    {
+     "step": 5,
+     "text": "$($ 任务 $2)$ 设租用甲型挖掘机 $m$ 台，乙型挖掘机 $n$ 台，"
+    },
+    {
+     "step": 6,
+     "text": "根据题意得： $160m+240n=1760$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore m=11-\\frac {3}{2}n.$"
+    },
+    {
+     "step": 8,
+     "text": "又 $\\because m$ ， $n$ 均为正整数，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\begin{cases}m=8\\\\n=2\\end{cases}$ 或 $\\begin{cases}m=5\\\\n=4\\end{cases}$ 或 $\\begin{cases}m=2\\\\n=6\\end{cases}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ 共有 $3$ 种租用方案，"
+    },
+    {
+     "step": 11,
+     "text": "方案 $1$ ：租用 $8$ 台甲型挖掘机， $2$ 台乙型挖据机；"
+    },
+    {
+     "step": 12,
+     "text": "方案 $2$ ：租用 $5$ 台甲型挖掘机， $4$ 台乙型挖据机；"
+    },
+    {
+     "step": 13,
+     "text": "方案 $3$ ：租用 $2$ 台甲型挖掘机， $6$ 台乙型挖据机；"
+    },
+    {
+     "step": 14,
+     "text": "$($ 任务 $3)$ 当 $m=8$ ， $n=2$ 时，所需租金为 $190\\times 8+260\\times 2=2040($ 元 $)$ ；"
+    },
+    {
+     "step": 15,
+     "text": "当 $m=5$ ， $n=4$ 时，所需租金为 $190\\times 5+260\\times 4=1990($ 元 $)$ ；"
+    },
+    {
+     "step": 16,
+     "text": "当 $m=2$ ， $n=6$ 时，所需租金为 $190\\times 2+260\\times 6=1940($ 元 $)$ ．"
+    },
+    {
+     "step": 17,
+     "text": "$\\because 1940<1990<2040$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $ 租用 $2$ 台甲型挖掘机， $6$ 台乙型挖掘机时租金最少．"
+    },
+    {
+     "step": 19,
+     "text": "所需弹簧数量为 $2\\times \\left ({2+6}\\right )+1=17($ 根 $)$ ，"
+    },
+    {
+     "step": 20,
+     "text": "所需钢球数量为 $1\\times \\left ({2+6}\\right )+1=9($ 颗 $)$ ．"
+    },
+    {
+     "step": 21,
+     "text": "设弹簧的单价为 $a$ 元，钢球的单价为 $b$ 元，"
+    },
+    {
+     "step": 22,
+     "text": "根据题意得： $\\begin{cases}w=20a+15b-25\\\\w=19a+13b+15\\end{cases}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore 20a+15b-25=19a+13b+15$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore a+2b=40$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$17a+9b=\\left ({19a+13b}\\right )-2a-4b=\\left ({w-15}\\right )-2\\left ({a+2b}\\right )=w-15-2\\times 40=\\left ({w-95}\\right )($ 元 $)$ ．"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $ 实际保养费用为 $\\left ({w-95}\\right )$ 元．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "和差倍分问题",
+    "knowledge_points": [
+     "和差倍分问题",
+     "方案问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:38099e3304354e6ea8afa4bf205690b9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "龙年将至，乐乐和丽丽所在的活动小组计划做一批“龙年贺卡”．如果每人做8个，那么比计划多了6个；​​​​​​​‌如果每人做5个，那么比计划少30个．问题：该小组共有多少人？计划做多少个“龙年贺卡”？她俩经过独立思考后，分别列出了如下尚不完整的方程：乐乐的方法： $8x\\mathrm{□}({\\rm{\\;}}{\\rm{\\;}}{\\rm{\\;}})=5x\\mathrm{□}({\\rm{\\;}}{\\rm{\\;}}{\\rm{\\;}}{\\rm{\\;}})$ ；丽丽的方法： $\\frac {y\\mathrm{□}({\\rm{\\;}}{\\rm{\\;}}{\\rm{\\;}})}{8}=\\frac {y\\mathrm{□}({\\rm{\\;}}{\\rm{\\;}}{\\rm{\\;}})}{5}$ ．(1)在乐乐、丽丽所列的方程中，“ $\\square $ ”中是运算符号，“ $($     $)$ ”中是数字，试分别指出未知数 $x,y$ 表示的意义；(2)试选择一种方法，将原题中的问题解答完成．",
+   "options": [],
+   "answer": {
+    "value": "(1)x表示该小组人数，y表示活动小组计划做的“龙年贺卡”数(2)该小组共有12人，计划做的“龙年贺卡”有 $90$ 个",
+    "values": [
+     "(1)x表示该小组人数，y表示活动小组计划做的“龙年贺卡”数(2)该小组共有12人，计划做的“龙年贺卡”有 $90$ 个"
+    ],
+    "expected": "(1)x表示该小组人数，y表示活动小组计划做的“龙年贺卡”数(2)该小组共有12人，计划做的“龙年贺卡”有 $90$ 个",
+    "reference": "(1)x表示该小组人数，y表示活动小组计划做的“龙年贺卡”数(2)该小组共有12人，计划做的“龙年贺卡”有 $90$ 个"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据两个尚不完整方程知，x表示该小组人数，y表示活动小组计划做的“龙年贺卡”数；"
+    },
+    {
+     "step": 2,
+     "text": "（2）解：选择乐乐的方法："
+    },
+    {
+     "step": 3,
+     "text": "设该小组有x人，由题意得： $8x-6=5x+30$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得： $x=12$ ；"
+    },
+    {
+     "step": 5,
+     "text": "计划做的“龙年贺卡”有 $8\\times 12-6=90$ （个）"
+    },
+    {
+     "step": 6,
+     "text": "即该小组共有12人，计划做的“龙年贺卡”有 $90$ 个；"
+    },
+    {
+     "step": 7,
+     "text": "丽丽的方法："
+    },
+    {
+     "step": 8,
+     "text": "设该小组计划做“龙年贺卡”有 $y$ 个，"
+    },
+    {
+     "step": 9,
+     "text": "由题意得： $\\frac {y+6}{8}=\\frac {y-30}{5}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "解得： $y=90$ ，"
+    },
+    {
+     "step": 11,
+     "text": "该小组人数有 $\\frac {90+6}{8}=12$ （人），"
+    },
+    {
+     "step": 12,
+     "text": "即该小组共有12人，计划做的“龙年贺卡”有 $90$ 个．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "和差倍分问题",
+    "knowledge_points": [
+     "和差倍分问题",
+     "解一元一次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9881a33b16e747b999c4148cc9057841",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "2024年火爆出圈的“广西小砂糖橘哈尔滨游学”带动了哈尔滨的旅游热， $\\mathrm{A}$ 班老师们也准备组织学生前往哈尔滨“冰雪大世界”开展研学旅游活动， $\\mathrm{A}$ 班老师们了解到，成人票每张300元，学生票按成人票五折优惠．他们一共23人，分别购票需门票3900元．(1)问 $\\mathrm{A}$ 班一共去了几名老师？几名学生？（请用一元一次方程解决问题）(2)若 $B$ 班也想和 $\\mathrm{A}$ 班一起购票去“冰雪大世界”研学旅游， $B$ 班有5名老师和24名学生．他们上网查到：如果按团体票（30人及以上）购票，每人按成人票六折优惠．请你通过计算比较说明他们怎样购票更省钱．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\mathrm{A}$ 班一共去了 $3$ 名老师， $20$ 名学生(2)8个老师和22名学生购买团体票，22名学生购买半票更省钱",
+    "values": [
+     "(1) $\\mathrm{A}$ 班一共去了 $3$ 名老师， $20$ 名学生(2)8个老师和22名学生购买团体票，22名学生购买半票更省钱"
+    ],
+    "expected": "(1) $\\mathrm{A}$ 班一共去了 $3$ 名老师， $20$ 名学生(2)8个老师和22名学生购买团体票，22名学生购买半票更省钱",
+    "reference": "(1) $\\mathrm{A}$ 班一共去了 $3$ 名老师， $20$ 名学生(2)8个老师和22名学生购买团体票，22名学生购买半票更省钱"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设 $\\mathrm{A}$ 班有 $x$ 名老师，则有 $\\left ({23-x}\\right )$ 名学生，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $300x+\\left ({23-x}\\right )\\times 300\\times 50{\\rm{\\%}}=3900$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得， $x=3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $23-x=23-3=20$ （名），"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\mathrm{A}$ 班一共去了 $3$ 名老师， $20$ 名学生；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $B$ 班有5名老师和24名学生，"
+    },
+    {
+     "step": 7,
+     "text": "∴不按团体购票的费用为： $300\\times 5+300\\times 50\\%\\times 24=5100$ （元），"
+    },
+    {
+     "step": 8,
+     "text": "$300\\times 3+300\\times 50\\%\\times 20=3900$ （元），"
+    },
+    {
+     "step": 9,
+     "text": "一共的费用为 $5100+3900=9000$ （元），"
+    },
+    {
+     "step": 10,
+     "text": "两个班组合按团体购买的费用为： $300\\times 60{\\rm{\\%}}\\times \\left ({23+29}\\right )=9360$ （元），"
+    },
+    {
+     "step": 11,
+     "text": "8个老师和22名学生购买团体票，22名学生购买半票，此时费用为："
+    },
+    {
+     "step": 12,
+     "text": "$300\\times 60\\%\\times 30=5400$ （元）， $300\\times 50\\%\\times 22=3300$ （元），"
+    },
+    {
+     "step": 13,
+     "text": "一共的费用为 $5400+3300=8700$ （元），"
+    },
+    {
+     "step": 14,
+     "text": "∵ $8700<9000<9360$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴8个老师和22名学生购买团体票，22名学生购买半票更省钱．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "和差倍分问题",
+    "knowledge_points": [
+     "和差倍分问题",
+     "方案选择问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:914d920990214565bf5141e4969f01ca",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "“今有鸡兔同笼，上有三十五头，下有九十四足，问鸡兔各几何”是《孙子算经》卷中著名数学问题．意思是：鸡兔同笼，从上面数，有35个头；​​​​​​​‌从下面数，有94条腿．问鸡兔各有多少只？若设鸡有 $x$ 只，兔有 $y$ 只，则所列方程组正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\begin{cases}x+y=35\\\\4x+2y=94\\end{cases}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\begin{cases}x+y=35\\\\2x+4y=94\\end{cases}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\begin{cases}x+y=94\\\\4x+2y=35\\end{cases}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\begin{cases}x+y=94\\\\2x+4y=35\\end{cases}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设鸡有 $x$ 只，兔有 $y$ 只，则由题意可得"
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}x+y=35\\\\2x+4y=94\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "和差倍分问题",
+    "knowledge_points": [
+     "和差倍分问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

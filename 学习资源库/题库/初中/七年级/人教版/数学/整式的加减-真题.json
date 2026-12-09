@@ -1,0 +1,366 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:476",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一辆出租车从$B$地出发，沿着一条南北方向的街道来回行驶，每次的行驶距离（记向北为正)如下(假设$y>7$且$y<17$，单位：$km$)：第一次第二次第三次第四次$y$$-\\frac{1}{3}y$$y-5$$3\\left( 7-y \\right)$$\\left( 1 \\right)$写出这辆出租车每次行驶的方向：第一次向__；第二次向__；第三次向__ ；第四次向__ ；$\\left( 2 \\right)$求经过连续$4$次行驶后，这辆出租车行驶到$B$地的哪个方向上，此时距离$B$地有多远?(结果可用含$y$的式子表示)；$\\left( 3 \\right)$这辆出租车一共行驶了多少路程?(结果用含$y$的式子表示)",
+   "options": [],
+   "answer": {
+    "value": "向北；向南；向北；向南；（14-\\frac{2}{3}y）km；（\\frac{8y}{3}-15）km",
+    "values": [
+     "向北",
+     "向南",
+     "向北",
+     "向南",
+     "（14-\\frac{2}{3}y）km",
+     "（\\frac{8y}{3}-15）km"
+    ],
+    "expected": "向北；向南；向北；向南；（14-\\frac{2}{3}y）km；（\\frac{8y}{3}-15）km",
+    "reference": "向北；向南；向北；向南；（14-\\frac{2}{3}y）km；（\\frac{8y}{3}-15）km"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由于是南北走向的街道，向北行驶记为正，向南行驶记为负。第一次$y$是正，所以向北；第二次$-\\frac{1}{3}y$是负，所以向南；第三次$y-5$是正（因为$y>7$），所以向北；第四次$3(7-y)$为负（因为$y7$，则$14-\\frac{2}{3}y$为正，得出结论：出租车相对B地在北边，且距离B地为$（14-\\frac{2}{3}y）km。 \\n（3）因为第二次行驶是负值，所以绝对值为正，即$|\\frac{-1}{3}y|=|\\frac{1}{3}y|$；同理第四次行驶的绝对值也为正。所以一共行驶的路程为$y+\\frac{1}{3}y+y-5+3y-21$即$（\\frac{8y}{3}-15）km。\\n本题考查用代数式表示具有相反意义的量，理解相反意义的量，掌握用相反意义表示的正负数进行计算，会合并同类项是解题关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "整式的加减",
+    "unit": "整式的加减",
+    "knowledge_points": [
+     "相反意义的量",
+     "合并同类项",
+     "去括号",
+     "整式的加减运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:920",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "请阅读以下信息：在数轴上，点$A$表示的数为$a$，点$B$表示的数$b$，点$A$到点$B$的距离记作$AB$。线段$AB$的长度可以用右边的数减去左边的数来表示，即$AB=b-a$。请利用上述知识解答以下问题：某点从数轴上的原点出发，首先向左移动1个单位长度到达$A$点，再向左移动2个单位长度到达$B$点，然后向右移动7个单位长度到达$C$点。（1）$A$点表示的数是　　；$B$点表示的数是　　；$C$点表示的数是　　；（2）$C$点和$A$点之间的距离$CA=$　　；如果数轴上有一点$D$，且$AD=4$，那么点$D$表示的数是　　；（3）若将点$A$向右移动$x$个单位长度，移动后的点表示的数是　　；（用代数式表示）（4）若点$B$以每秒2个单位长度的速度向左移动，而$A$点和$C$点分别以每秒1个单位长度和每秒4个单位长度向右移动，设移动时间为$t$秒，探究：$CA$和$AB$之差是否会随$t$的变化而改变？请说明理由。",
+   "options": [],
+   "answer": {
+    "value": "-1；-3；4；5；-5或者3；-1+x；不会改变",
+    "values": [
+     "-1",
+     "-3",
+     "4",
+     "5",
+     "-5或者3",
+     "-1+x",
+     "不会改变"
+    ],
+    "expected": "-1；-3；4；5；-5或者3；-1+x；不会改变",
+    "reference": "-1；-3；4；5；-5或者3；-1+x；不会改变"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解析1】点$A$先向左移动了1个单位，因此数值为负，即$A=-1$。\\\\n【解析2】从$A$点继续向左移动2个单位长度到达$B$点，因此$B$的值为$A$的值减去2，即$B=-1-2=-3$。\\\\n【解析3】从$B$点向右移动7个单位长度到达$C$点，向右移动表示数值增加，因此$C$的值为$B$的数值加上7，即$C=-3+7=4$。\\\\n【解析4】点$C$到点$A$的距离$CA$是$C$减去$A$的数值的绝对值，即$CA=|4-(-1)|=|5|=5$。\\\\n【解析5】若有一点$D$，且$AD=4$，则$D$的值可以是$A$减去4（在$A$左侧），或$A$加上4（在$A$的右侧），即$D=-1-4=-5$或$D=-1+4=3$。\\\\n【解析6】将$A$点向右移动$x$个单位，即$A$点的数值加上$x$，新的$A$点值为$-1+x$。\\\\n【解析7】$CA-AB$的表达式为$(4+4t)-(-1+t)=5+3t$和$(-1+t)-(-3-2t)=2+3t$，两者相减即$CA-AB=(5+3t)-(2+3t)=3$，结果为3，与$t$无关。\\\\n【考点】掌握数轴上两点间距离的计算方法，并能用代数式进行解题。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "整式的加减",
+    "unit": "整式的加减",
+    "knowledge_points": [
+     "数轴上的动点问题",
+     "整式的加减运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:995",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "小强刚刚进入中学阶段，他在某个周末参观了爸爸的公司。期间，他注意到一位叔叔在检查一批包装相同的产品，并对抽取的5件产品逐一称重，记录结果分别为：-3，+1，+2，-1，+4（单位为千克）。(1)如果产品说明书中标明每件产品的标准重量为b千克，你能解释叔叔记录的“-3”是什么意思吗？(2)假设每件产品的标准重量为b千克，那么这5件产品的总质量是多少？若这种产品在市场上的售价为每千克n元，那么这5件产品的总价是多少？请用代数式表示。(3)小强从叔叔那了解到该产品的标准重量b为75千克，市场售价为n等于20元每千克，计算出这5件产品的总价是多少元？",
+   "options": [],
+   "answer": {
+    "value": "(b-3)kg；(5b+3)kg，总价是(5bn+3n)元；7740元",
+    "values": [
+     "(b-3)kg",
+     "(5b+3)kg，总价是(5bn+3n)元",
+     "7740元"
+    ],
+    "expected": "(b-3)kg；(5b+3)kg，总价是(5bn+3n)元；7740元",
+    "reference": "(b-3)kg；(5b+3)kg，总价是(5bn+3n)元；7740元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】（1）结合正负数的概念，'-'表示少于标准重量，因此‘-3’意味着该产品比标准重量轻3千克。 (2) 先计算出每件产品的具体质量，然后求总质量和总价。（3）将具体的b和n代入公式计算出总价。【详解】（1）‘-3’表示该产品比标准重量轻3千克，即(b-3)kg。（2）各产品的质量分别为(b-3)kg, (b+1)kg, (b+2)kg, (b-1)kg, (b+4)kg，总质量是(b-3)+(b+1)+(b+2)+(b-1)+(b+4) = 5b+3 kg，总价是(5b+3)n = 5bn+3n 元。（3）代入数值 b=75, n=20，计算得 5bn+3n = 5*75*20+3*20=7740元。所以，这5件产品的总价为7740元。本题考查了正负数的含义和代数式求值。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "整式的加减",
+    "unit": "整式的加减",
+    "knowledge_points": [
+     "正负数在实际生活中的应用",
+     "整式的加减运算",
+     "利用单项式乘法求字母或代数式的值"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1527",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "距离能够产生美感。唐代著名文学家韩愈曾写道：“天街小雨润如酥，草色遥看近却无。”泰戈尔在《世界上最遥远的距离》中说：“世界上最遥远的距离不是瞬间便无处寻觅，而是尚未相遇便注定无法相聚。”距离是数学、天文学、物理学中的重要主题。只有测量宇宙的距离，人类才能掌握世界的尺度。同学们通过学习知道点$P$和$Q$分别表示数轴上的有理数$p$和$q$，则$P$和$Q$之间的距离表示为$PQ=|p-q|$。请回答：（1）数轴上表示3和6的两点之间的距离是__，数轴上表示$-3$和$-6$的两点之间的距离是__，数轴上表示2和$-4$的两点之间的距离是__。（2）数轴上表示$x$和$-2$的两个点之间的距离是__，若$PQ=3$，则$x$为__。（3）当$|x-5|-|x+2|$取最大值时，求$x$的取值范围。（4）数轴上不同的有理数$a$，$b$，$c$对应的点为$M$，$N$，$O$。若$|a-b|+|c-a|=|b-c|$，请判断哪个点位于中间？",
+   "options": [],
+   "answer": {
+    "value": "3；3；6；3；1 或 -5；x≤-2；M点",
+    "values": [
+     "3",
+     "3",
+     "6",
+     "3",
+     "1 或 -5",
+     "x≤-2",
+     "M点"
+    ],
+    "expected": "3；3；6；3；1 或 -5；x≤-2；M点",
+    "reference": "3；3；6；3；1 或 -5；x≤-2；M点"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）计算两点之间的距离就是计算两个数字的差的绝对值。数轴上表示3和6的两点之间的距离是$|3-6|=3$。数轴上表示$-3$和$-6$的两点之间的距离是$|-3-(-6)|=|-3+6|=3$。数轴上表示2和$-4$的两点之间的距离是$|2-(-4)|=|2+4|=6$。\\n（2）两点之间的距离是$|x-(-2)|=|x+2|$。要使$PQ=3$，则$|x+2|=3$，即$x = -2 + 3 = 1$或$x = -2 - 3 = -5$。\\n（3）为了找到最大值，需要分情况讨论$x$的区间。当$x > 5$，$|x-5|-|x+2|$为负值；当$-2<x≤5$，$|x-5|-|x+2|$的值在$-7$到$7$之间变化；当$x≤-2$，$|x-5|-|x+2|$取最大值$7$。因此，当$x≤-2$时，取得最大值。\\n（4）根据绝对值的性质，$|a-b|+|c-a|=|b-c|$，这意味着$a$在$b$和$c$之间。因此，$M$点位于中间。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "整式的加减",
+    "unit": "整式的加减",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "整式的加减运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1612",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "大家都了解：$\\left | 5 - ( -2 ) \\right |$代表的是5和-2之间的绝对差值。事实上，这可以看作是数轴上5和-2所对应的两点之间的距离。类似地，$\\left | x + 2 \\right | + \\left | x + 3 \\right |$ 表示数轴上有理数$x$到-2和3所对应的两点距离的总和。那么，$\\left | x + 2 \\right | + \\left | x + 3 \\right |$ 的最小值是__。",
+   "options": [],
+   "answer": {
+    "value": "1",
+    "expected": "1",
+    "values": [
+     "1"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "我们知道数轴上，绝对值$|a|$表示数$a$与0的距离。同样地，$|x+2|$表示点$x$到点-2的距离，$|x+3|$表示点$x$到点3的距离。因此，$|x+2| + |x+3|$表示点$x$到点-2和点3的总距离。为了找到这个总距离的最小值，考虑$x$在不同区间时的情况：\n\n首先，分析$x$在哪些区间内总距离会变化：\n1. 当$x > -2$时，两个绝对值内部的数都是正数，即$x+2>0$，$x+3>0$，所以$|x+2| + |x+3| = (x+2) + (x+3) = 2x + 5$。显然，这个表达式的最小值会大于1。\n2. 当$-3 \\leq x \\leq -2$时，$x+2 \\leq 0$，但$x+3 \\geq 0$，于是$|x+2| = -(x+2)$，$|x+3| = x+3$。因此，实际计算结果是$-(x+2) + (x+3) = 1$，在这个区间内，总距离始终为1。\n3. 当$x < -3$时，两个绝对值内部的数都是负数，即$x+2<0$，$x+3<0$，而此时$|x+2| + |x+3| = -((x+2) + (x+3)) = -2x - 5$。这个表达式的最小值仍会大于1。\n\n由此可见，当$x$在区间$[-3, -2]$内时，$|x+2| + |x+3|$的最小值为1。\n\n考察知识点：数轴、绝对值、整式加减的性质。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "整式的加减",
+    "unit": "整式的加减",
+    "knowledge_points": [
+     "数轴上的动点问题",
+     "绝对值方程",
+     "整式的加减运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1619",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "（1）代数式|x-5|-18所能取到的最小值是 __；（2）|7-3|可表示为7与3两个数在数轴上所对应的两个点之间的距离，探索代数式|x-2|+|x-0|+|x+4|的最小值是 __．",
+   "options": [],
+   "answer": {
+    "value": "-18；6",
+    "values": [
+     "-18",
+     "6"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分析题目可知：（1）绝对值表示的是非负数，|x-5|的值总是大于等于0，所以|x-5|-18的值最小能取到-18，当x=5时取到；（2）|x-2|+|x-0|+|x+4|表示点x到2、0、-4三点距离之和。需要找到x的位置使得整个表达式值达到最小。我们可以通过分段讨论以确定x的位置：a) 当x≤-4时，表达式中的三个绝对值分别变为：-(x-2) - (x-0) - (x+4)，化简得-3x+6，其中x=-4时取最小值为6；b) 当-4  2时，表达式同样取不到最小值；综合各个区间，我们可以发现表达式的最小值是6。本题要求熟悉数轴上的点与绝对值的关系，理解绝对值在几何意义上可以表示点之间的距离，并能通过分段讨论求出表达式的最小值。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "整式的加减",
+    "unit": "整式的加减",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值的其他应用",
+     "整式的加减运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1852",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知情况如下：在数轴上，点 $A$ 位于原点 $O$ 左侧，距离 $O$ 有 10 个单位长度；点 $B$ 在原点右侧，从 $A$ 到 $B$ 的距离为 30 个单位长度。（1）求 $A$ 和 $B$ 两点所对应的数值；（2）假设点 $C$ 也在数轴上，且 $C$ 到原点的距离是 $C$ 到 $B$ 距离的 2 倍，求点 $C$ 在数轴上对应数的相反数；（3）已知点 $M$ 从 $A$ 向右出发，速度为 1 单位/秒，同时 $N$ 从 $B$ 向右出发，速度为 2 单位/秒。设 $NO$ 的中点为 $P$，则下列结论：① $PO+AM$ 的值保持不变；② $PO-AM$ 的值保持不变，其中只有一条结论是正确的，请选出正确结论并求其值。",
+   "options": [],
+   "answer": {
+    "value": "-10和20；-4和8；12",
+    "values": [
+     "-10和20",
+     "-4和8",
+     "12"
+    ],
+    "expected": "-10和20；-4和8；12",
+    "reference": "-10和20；-4和8；12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在数轴上找出点与实数的对应关系的基础上，本题主要考查数轴上的距离问题、数的相反数概念及运动问题中的相对位置变化。详细解析如下：（1）点 $A$ 在原点 $O$ 左侧10个单位，根据数轴上点与实数的对应关系可知，点 $A$ 代表的数为 -10。点 $B$ 在原点右侧，从 $A$ 到 $B$ 距离为 30 个单位，因此 $B$ 代表的数为 $-10 + 30 = 20$。（2）设点 $C$ 代表的数为 $c$，根据题意有 $3|c| = |c-20|$。进行分类讨论：若 $c > 0$，则 $2c=20$，解得 $c = 10$；若 $c < 0$，则 $-2c = 20$，解得 $c=-10$。因此点 $C$ 在数轴上对应数的相反数分别为 -10 和 10。（3）设运动时间为 $t$ 秒，点 $M$ 从 $A$ 向右移动，速度为 1 单位/秒，则经过 $t$ 秒后 $AM=t$；点 $N$ 从 $B$ 向右移动，速度为 2 单位/秒，则经过时间后为 $20+2t$。点 $P$ 为 $NO$ 的中点，因此 $PO=10+t$。计算 $PO-AM$ 得 $10+t-t=10$，可见其值与 $t$ 无关，始终为 12。而 $PO+AM$ 为 $10+t+t=10+2t$，随着 $t$ 的增加值会变化。因此结论② “$PO-AM$ 的值不变” 是正确的，其数值为 10。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "整式的加减",
+    "unit": "整式的加减",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "数轴上的动点问题",
+     "整式的加减运算",
+     "一元一次方程的应用——几何问题"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2057",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知数轴上有两个点A和B，且A、B之间的距离为m，点A与原点O的距离为n(n>m)。求所有满足条件的点B与原点O的距离之和为__",
+   "options": [],
+   "answer": {
+    "value": "4n",
+    "expected": "4n",
+    "values": [
+     "4n"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意，点A与原点O的距离为n，所以点A可以位于数轴上的n或-n处。由于A、B之间的距离为m，我们需要分别考虑这两种情况。当点A在n位置时，点B到点A的距离为m，即|B-n|=m，解得B的两个可能位置为n+m或n-m。同理，当点A在-n位置时，点B到点A的距离为m，即|B+n|=m，解得B的两个可能位置为-m-n或-n+m。根据数轴上两点间距离的定义，点B到原点O的距离是B点坐标的绝对值。所以，四个可能的B点到原点O的距离分别为|n+m|、|n-m|、|-m-n|和|-n+m|。由于题目中给出n>m，经过计算可得|n+m|=n+m、|n-m|=n-m、|-m-n|=n+m、|-n+m|=n-m。将这四个值相加得到4n。因此，所有满足条件的点B与原点O的距离之和为4n。正确计算数轴上两点之间的距离是解题的关键。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "整式的加减",
+    "unit": "整式的加减",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "化简绝对值",
+     "整式的加减运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

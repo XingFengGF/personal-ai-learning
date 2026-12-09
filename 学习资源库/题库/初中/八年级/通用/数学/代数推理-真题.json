@@ -1,0 +1,172 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:e12e8a64b63a4980968602bf837dd6be",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "我校以“心善如水，行善如流”为校训，集中体现学校的文化传承和精神风貌．校训要求我们要有波澜不惊的心境，泽润万物的心态；​​​​​​​‌帮助他人，要像流水那样自然．在自然数中又这样一类三位数N，它的百位与个位数字之和是十位的3倍，我们称这类自然数为“善行数”，例如： $N=323$ ，因为 $3+3=2\\times 3$ ，所以323是“善行数”．(1)判断：211，955是否为“善行数”？并说明理由；(2)对于“善行数”N，当百位与十位数字之和是6的倍数时，记为 $f\\left ({N}\\right )$ ，百位与个位数字之差的绝对值记为 $Q\\left ({N}\\right )$ ，求满足 $\\frac {f\\left ({N}\\right )}{Q\\left ({N}\\right )}$ 为自然数且为偶数的所有N．",
+   "options": [],
+   "answer": {
+    "value": "(1)211是“善行数”，955不是“善行数”，见解析(2) $N=336$ 或758",
+    "values": [
+     "(1)211是“善行数”，955不是“善行数”，见解析(2) $N=336$ 或758"
+    ],
+    "expected": "(1)211是“善行数”，955不是“善行数”，见解析(2) $N=336$ 或758",
+    "reference": "(1)211是“善行数”，955不是“善行数”，见解析(2) $N=336$ 或758"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $2+1=1\\times 3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ 211是“善行数”；"
+    },
+    {
+     "step": 3,
+     "text": "∵ $9+5\\ne 5\\times 3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴955不是“善行数”．"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：“善行数”N，设 $f\\left ({N}\\right )=100a+10b+c$ ，则 $c=3b-a$ ， $a+b=6k$ (k是正整数)，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $a=1$ 、2、3、4、5、6、7、8、9，"
+    },
+    {
+     "step": 7,
+     "text": "当 $k=1$ 时， $b=5$ 、4、3、2、1、0，"
+    },
+    {
+     "step": 8,
+     "text": "当 $k=2$ 时，"
+    },
+    {
+     "step": 9,
+     "text": "$b=9$ 、8、7、6、5、4、3，"
+    },
+    {
+     "step": 10,
+     "text": "当 $k=3$ 时， $b=9$ ；"
+    },
+    {
+     "step": 11,
+     "text": "又∵c是 $0-9$ 的自然数，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $f\\left ({N}\\right )=336$ 、422、758、844、930，"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $Q\\left ({N}\\right )=\\left |{a-c}\\right |=3$ 、2、1、4、9，"
+    },
+    {
+     "step": 14,
+     "text": "∴  $\\frac {f\\left ({N}\\right )}{Q\\left ({N}\\right )}=112$ 、211、758、211、 ${\\rm 103}\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "又∵  $\\frac {f\\left ({N}\\right )}{Q\\left ({N}\\right )}$ 为自然数且为偶数，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $N=336$ 或758．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:938d4d1668dc46f58d4b8f9215e9e0c2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "定义：若一个正整数能表示为两个正整数 $m$ ， $n$ 的平方差，且 $m-n=4$ ，则称这个正整数为“师一优数”．例如： $9-5=4$ ， $56=9{^{2}}-5{^{2}}{\\rm ，56}$ 就是一个“师一优数”．若将“师一优数”按从小到大排列，则第1个“师一优数”是，第150个“师一优数”是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "24     1216",
+    "expected": "24     1216"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设满足“师一优数”的定义的两个正整数分别为 $a$ 和 $a+4$ ，"
+    },
+    {
+     "step": 2,
+     "text": "则“师一优数”可表示为 ${\\left({a+4}\\right)^{2}}-a{^{2}}=\\left ({a+4-a}\\right )\\left ({a+4+a}\\right )=8\\left ({a+2}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $a$ 为正整数，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 当 $a=1$ 时，第1个“师一优数”为 $8\\times 3=24$ ；"
+    },
+    {
+     "step": 5,
+     "text": "当 $a=2$ 时，第2个“师一优数”为 $8\\times 4=32$ ；"
+    },
+    {
+     "step": 6,
+     "text": "当 $a=3$ 时，第3个“师一优数”为 $8\\times 5=40$ ；"
+    },
+    {
+     "step": 7,
+     "text": "$\\cdots \\cdots $"
+    },
+    {
+     "step": 8,
+     "text": "归纳类推得，第 $n$ 个“师一优数”可表示为 $8\\left ({n+2}\\right )$ （ $n$ 为正整数）．"
+    },
+    {
+     "step": 9,
+     "text": "当 $n=150$ 时， $8\\left ({n+2}\\right )=8\\times 152=1216$ ，即第150个“师一优数”为1216."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

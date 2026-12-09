@@ -1,0 +1,339 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:08faef009d0e48289f228f42dc326d48",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "为了测量一条两岸平行的河流宽度，三个数学研究小组设计了不同的方案，他们在河南岸的点A处测得河北岸的树H恰好在A的正北方向．测量方案与数据如下表：（1）哪个小组的数据无法计算出河宽？（2）请选择其中一个方案及其数据求出河宽（精确到0.​​​​​​​‌1m）．（参考数据：sin70°≈0.94，sin35°≈0.57，tan70°≈2.75，tan35°≈0.70）",
+   "options": [],
+   "answer": {
+    "value": "（1）第二个小组的数据无法计算河宽；（2）河宽为56.4m",
+    "values": [
+     "（1）第二个小组的数据无法计算河宽；（2）河宽为56.4m"
+    ],
+    "expected": "（1）第二个小组的数据无法计算河宽；（2）河宽为56.4m",
+    "reference": "（1）第二个小组的数据无法计算河宽；（2）河宽为56.4m"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）第二个小组的数据无法计算河宽；"
+    },
+    {
+     "step": 2,
+     "text": "（2）第一个小组的解法："
+    },
+    {
+     "step": 3,
+     "text": "∵∠ABH＝∠ACH+∠BHC，∠ABH＝70°，∠ACH＝35°，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠BHC＝∠BCH＝35°，"
+    },
+    {
+     "step": 5,
+     "text": "∴BC＝BH＝60m，"
+    },
+    {
+     "step": 6,
+     "text": "∴AH＝BH•sin70°＝60×0.94≈56.4（m）．"
+    },
+    {
+     "step": 7,
+     "text": "第三个小组的解法："
+    },
+    {
+     "step": 8,
+     "text": "设AH＝xm，则CA＝ $\\frac {{\\rm{A}}{\\rm{H}}}{{\\tan}35^\\circ }$ ，AB＝ $\\frac {{\\rm{A}}{\\rm{H}}}{{\\tan}70^\\circ }$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵CA+AB＝CB，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {x}{0.70}+\\frac {x}{2.75}$ ＝101，"
+    },
+    {
+     "step": 11,
+     "text": "解得x≈56.4．"
+    },
+    {
+     "step": 12,
+     "text": "答：河宽为56.4m．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "等腰三角形的判定与性质",
+    "knowledge_points": [
+     "等腰三角形的判定与性质",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:889f50e57bb1476ab3489af7065847c1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，坐标平面内一点A(2，－1)，O为原点，P是x轴上的一个动点，如果以点P、O、A为顶点的三角形是等腰三角形，那么符合条件的动点P的个数为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "4"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "以O点为圆心，OA为半径作圆与x轴有两交点，这两点显然符合题意．以A点为圆心，OA为半径作圆与x轴交于两点（O点除外）．以OA中点为圆心OA长一半为半径作圆与x轴有一交点．共4个点符合，"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "等腰三角形的判定与性质",
+    "knowledge_points": [
+     "等腰三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ee0583c06b6b4e4aaf0ee72917d3cfa7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平面直角坐标系中，直线l：y=x+2交x轴于点A，交y轴于点A_{1}，点A_{2}，A_{3}，…在直线l上，点B_{1}，B_{2}，B_{3}，…在x轴的正半轴上，若△A_{1}OB_{1}，△A_{2}B_{1}B_{2}，△A_{3}B_{2}B_{3}，…，依次均为等腰直角三角形，直角顶点都在x轴上，则第n个等腰直角三角形A_{n}B_{n}_{﹣}_{1}B_{n}顶点B_{n}的横坐标为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2{^{n+1}}-2$  ．",
+    "expected": "$2{^{n+1}}-2$  ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得OA=OA_{1}=2，"
+    },
+    {
+     "step": 2,
+     "text": "∴OB_{1}=OA_{1}=2，B_{1}B_{2}=B_{1}A_{2}=4，B_{2}A_{3}=B_{2}B_{3}=8，"
+    },
+    {
+     "step": 3,
+     "text": "∴B_{1}（2，0），B_{2}（6，0），B_{3}（14，0）…，"
+    },
+    {
+     "step": 4,
+     "text": "2=2^{2}﹣2，6=2^{3}﹣2，14=2^{4}﹣2，…"
+    },
+    {
+     "step": 5,
+     "text": "∴B_{n}的横坐标为 $2{^{n+1}}-2$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故答案为： $2{^{n+1}}-2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "等腰三角形的判定与性质",
+    "knowledge_points": [
+     "等腰三角形的判定与性质",
+     "规律型：图形的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:71195c49a4634c66a4a5f8e900805e72",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知:在 $ΔABC$ 中, $AC<AB<BC$ ,线段 $AB$ 的垂直平分线交 $BC$ 于点 $D$ ,点 $E$ 在 $BC$ 上，且 $BE=AB$ ,连接 $AD,AE,\\angle AEC=3\\angle BAD.​​​​​​​‌$$\\left ({1}\\right )$ 如图1 ,求证: $AD=AE;$$\\left ({2}\\right )$ 如图2,当 $\\angle B=2\\angle CAE$ 时.在不添加任何辅助线情况下,请直接写出图2中的四个等腰三角形．",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({1}\\right )$ 见解析； $\\left ({2}\\right )$  $ΔABD$ ， $\\Delta ABE$ ， $\\Delta ADE$ ， $ΔACD$",
+    "values": [
+     "$\\left ({1}\\right )$ 见解析； $\\left ({2}\\right )$  $ΔABD$ ， $\\Delta ABE$ ， $\\Delta ADE$ ， $ΔACD$"
+    ],
+    "expected": "$\\left ({1}\\right )$ 见解析； $\\left ({2}\\right )$  $ΔABD$ ， $\\Delta ABE$ ， $\\Delta ADE$ ， $ΔACD$",
+    "reference": "$\\left ({1}\\right )$ 见解析； $\\left ({2}\\right )$  $ΔABD$ ， $\\Delta ABE$ ， $\\Delta ADE$ ， $ΔACD$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\left ({1}\\right )$ 证明：令 $\\angle B=α$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because $ 线段 $AB$ 的垂直平分线交 $BC$ 于点 $D$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore AD=BD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle BAD=\\angle B=α$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle ADE=\\angle B+\\angle BAD=2α$ ， $\\angle AEC=3\\angle BAD=3α$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle BAE=\\angle AEC-\\angle B=3α-α=2α$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because AB=BE$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle AEB=\\angle BAE=2α=\\angle ADE$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AD=AE$ ；"
+    },
+    {
+     "step": 11,
+     "text": "$\\left ({2}\\right )$ 如图2，"
+    },
+    {
+     "step": 12,
+     "text": "∵AB的垂直平分线交BC于D，"
+    },
+    {
+     "step": 13,
+     "text": "∴AD=BD，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $ΔABD$ 是等腰三角形；"
+    },
+    {
+     "step": 15,
+     "text": "∵AB=BE，"
+    },
+    {
+     "step": 16,
+     "text": "∴△ABE是等腰三角形；"
+    },
+    {
+     "step": 17,
+     "text": "由（1）知 $\\angle AEB=\\angle BAE=2α=\\angle ADE$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴△ADE是等腰三角形；"
+    },
+    {
+     "step": 19,
+     "text": "∵ $\\angle BAE=2α$ ， $\\angle BAD=α$  ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle DAE=α$"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\angle B=2\\angle CAE$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle CAE=\\frac {1}{2}α$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle DAC=\\frac {3}{2}α$ ， $\\angle C=\\angle AEB-\\angle CAE=\\frac {3}{2}α$  ，"
+    },
+    {
+     "step": 24,
+     "text": "∴∠DAC=∠C，"
+    },
+    {
+     "step": 25,
+     "text": "∴AD=CD，"
+    },
+    {
+     "step": 26,
+     "text": "∴△ACD是等腰三角形；"
+    },
+    {
+     "step": 27,
+     "text": "∴图中的等腰三角形是： $ΔABD$ ， $\\Delta ABE$ ， $\\Delta ADE$ ， $ΔACD$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "等腰三角形的判定与性质",
+    "knowledge_points": [
+     "等腰三角形的判定与性质",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

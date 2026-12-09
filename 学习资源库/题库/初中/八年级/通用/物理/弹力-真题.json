@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5940f42ca7844a74b401b130b25cabe7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，劲度系数为k_{1}的轻质弹簧A一端固定在地面上并竖直放置，质量为m的物块压在弹簧A上，用一细绳跨过定滑轮，一端与m相连，另一端与劲度系数为k_{2}的轻质弹簧B相连。​​​​​​​‌现用手握住弹簧B的右端使其位于c点时，弹簧B恰好呈水平且没有形变，将弹簧B的右端水平拉到d点时，弹簧A恰好没有形变。已知：k_{2}＜k_{1}，则c、d之间的距离为。",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {\\left ({k{{}_{1}}+k{{}_{2}}}\\right )mg}{k{{}_{1}}k{{}_{2}}}$",
+    "expected": "$\\frac {\\left ({k{{}_{1}}+k{{}_{2}}}\\right )mg}{k{{}_{1}}k{{}_{2}}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "现用手握住弹簧B的右端使其位于c点时，弹簧B恰好没有形变，说明弹簧B没有压力，由胡克定律可得，弹簧A压缩"
+    },
+    {
+     "step": 2,
+     "text": "$x{{}_{1}}=\\frac {mg}{k{{}_{1}}}$"
+    },
+    {
+     "step": 3,
+     "text": "将弹簧B的右端水平拉到d点时，弹簧A恰好没有形变，说明弹簧B中拉力等于mg，弹簧B拉伸"
+    },
+    {
+     "step": 4,
+     "text": "$x{{}_{2}}=\\frac {mg}{k{{}_{2}}}$"
+    },
+    {
+     "step": 5,
+     "text": "所以c、d之间的距离为"
+    },
+    {
+     "step": 6,
+     "text": "$x=x{{}_{1}}+x{{}_{2}}=\\frac {mg}{k{{}_{1}}}+\\frac {mg}{k{{}_{2}}}=\\frac {\\left ({k{{}_{1}}+k{{}_{2}}}\\right )mg}{k{{}_{1}}k{{}_{2}}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "弹力",
+    "knowledge_points": [
+     "弹力",
+     "弹簧测力计原理及其使用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

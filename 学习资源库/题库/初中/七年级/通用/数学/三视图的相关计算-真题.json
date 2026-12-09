@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fa74c3cfb3724385bd15fae93bc4303d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "把棱长为 ${{1}}{\\rm{c}}{\\rm{m}}$ 的若干个小正方体摆放成如图所示的几何体，然后再露出的表面上涂上颜色（不含底面）．(1)画出该几何体从正面看到的图形．(2)求出涂上颜色部分的总面积．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析；(2)涂上颜色部分的总面积是 $33{\\rm{c}}{\\rm{m}}{^{{{2}}}}$ ．",
+    "values": [
+     "(1)见解析；(2)涂上颜色部分的总面积是 $33{\\rm{c}}{\\rm{m}}{^{{{2}}}}$ ．"
+    ],
+    "expected": "(1)见解析；(2)涂上颜色部分的总面积是 $33{\\rm{c}}{\\rm{m}}{^{{{2}}}}$ ．",
+    "reference": "(1)见解析；(2)涂上颜色部分的总面积是 $33{\\rm{c}}{\\rm{m}}{^{{{2}}}}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图所示，即为所求；"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：先算侧面：底层12个小面，中层8个，上层4个，"
+    },
+    {
+     "step": 4,
+     "text": "再算上面：上层1个，中层3个（正方体是可以移动的，不管放在哪里，它压住的面积总是它的底面积，也就是一个，所以中层是4减1个），底层 $9-4=5$ 个，总共33个小面．"
+    },
+    {
+     "step": 5,
+     "text": "涂上颜色部分的总面积： $1\\times 1\\times 33=33{\\rm{c}}{\\rm{m}}{^{{{2}}}}$ ．"
+    },
+    {
+     "step": 6,
+     "text": "故涂上颜色部分的总面积是 $33{\\rm{c}}{\\rm{m}}{^{{{2}}}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三视图的相关计算",
+    "knowledge_points": [
+     "三视图的相关计算",
+     "画三视图"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

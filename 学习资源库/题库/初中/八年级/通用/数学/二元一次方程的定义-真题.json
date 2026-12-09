@@ -1,0 +1,93 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3612f9efff8246b49f41067559feb007",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "把 $y=ax+b$ （其中 $a$ ， $b$ 是常数， $x$ ， $y$ 是未知数）这样的方程称为“雅系二元一次方程”．当 $y=x$ 时，“雅系二元一次方程 $y=ax+b$ ”中 $x$ 的值称为“雅系二元一次方程”的“完美值”．例如：当 $y=x$ 时，“雅系二元一次方程” $y=3x-4$ 化为 $x=3x-4$ ，其“完美值”为 $x=2$ ．（1）求“雅系二元一次方程” $y=2x-6$ 的“完美值”；​​​​​​​‌（2） $x=-6$ 是“雅系二元一次方程” $y=\\frac {1}{3}x+m$ 的“完美值”，求 $m$ 的值；（3）是否存在 $n$ ，使得“雅系二元一次方程” $y=-\\frac {3}{2}x+5n$ 与 $y=3x-4n+1$ （ $n$ 是常数）的“完美值”相同？若存在，请求出 $n$ 的值及此时的“完美值”：若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $x=6$（2） $m=-4$（3）不存在，理由见详解",
+    "values": [
+     "（1） $x=6$（2） $m=-4$（3）不存在，理由见详解"
+    ],
+    "expected": "（1） $x=6$（2） $m=-4$（3）不存在，理由见详解",
+    "reference": "（1） $x=6$（2） $m=-4$（3）不存在，理由见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据定义，得到 $x=2x-6$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $x=6$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $  “雅系二元一次方程” $y=2x-6$ 的“完美值”为6．"
+    },
+    {
+     "step": 4,
+     "text": "（2）根据定义，得到 $x=\\frac {1}{3}x+m$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because x=-6$ 是“雅系二元一次方程” $y=\\frac {1}{3}x+m$ 的“完美值”，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore -6=\\frac {1}{3}\\times \\left ({-6}\\right )+m$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $m=-4$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（3）不存在，理由如下："
+    },
+    {
+     "step": 9,
+     "text": "根据定义，得到 $x=-\\frac {3}{2}x+5n$ ， $x=3x-4n+1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "解得 $x=2n,x=\\frac {4n-1}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "假设存在 $n$ ，使得“雅系二元一次方程” $y=-\\frac {3}{2}x+5n$ 与 $y=3x-4n+1$ （ $n$ 是常数）的“完美值”相同，"
+    },
+    {
+     "step": 12,
+     "text": "则 $2n=\\frac {4n-1}{2}$ ，无解，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $ 不存在 $n$ ，使得“雅系二元一次方程” $y=-\\frac {3}{2}x+5n$ 与 $y=3x-4n+1$ （ $n$ 是常数）的“完美值”相同；"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二元一次方程的定义",
+    "knowledge_points": [
+     "二元一次方程的定义",
+     "解一元一次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

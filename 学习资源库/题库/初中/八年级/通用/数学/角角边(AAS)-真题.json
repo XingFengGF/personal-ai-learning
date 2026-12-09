@@ -1,0 +1,288 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:19a5649558df44298a1fa07f8ba100d9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $AE\\parallel DF$ ， $AE=DF$ ．添加下列条件中的一个：① $AB=CD$ ；​​​​​​​‌② $\\angle E=\\angle F$ ；③ $EC=BF$ ；④ $EC\\mathrm{/\\mskip-4mu/}BF$ ．其中可以得到 $△ACE{\\rm{≌}}△DBF$ 的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "①②④"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because AE\\mathrm{/\\mskip-4mu/}DF$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle A=\\angle D$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because AB=CD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AB+BC=CD+BC$ ，即 $AC=DB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because AE=DF$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\vartriangle ACE≌\\vartriangle DBF\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故①能证明 $\\vartriangle ACE≌\\vartriangle DBF$ ；"
+    },
+    {
+     "step": 8,
+     "text": "$\\because AE\\mathrm{/\\mskip-4mu/}DF$ ， $AE=DF$ ,"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle A=\\angle D$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because \\angle E=\\angle F$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\vartriangle ACE≌\\vartriangle DBF\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "故②能证明 $\\vartriangle ACE\\mathrm{≌}\\vartriangle DBF$ ；"
+    },
+    {
+     "step": 13,
+     "text": "$\\because AE\\mathrm{/\\mskip-4mu/}DF$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle A=\\angle D$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because AE=DF$ ， $EC=FB$ ，"
+    },
+    {
+     "step": 16,
+     "text": "而： ${\\rm{S}}{\\rm{S}}{\\rm{A}}$ 不能判定三角形全等，故③不能；"
+    },
+    {
+     "step": 17,
+     "text": "$\\because AE\\mathrm{/\\mskip-4mu/}DF$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle A=\\angle D$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because EC/\\mskip-4mu/BF$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle ECA=\\angle FBD$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\vartriangle ACE≌\\vartriangle DBF\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 22,
+     "text": "故④能证明 $\\vartriangle ACE\\mathrm{≌}\\vartriangle DBF$ ；"
+    },
+    {
+     "step": 23,
+     "text": "故此题答案为A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "角角边(AAS)",
+    "knowledge_points": [
+     "角角边(AAS)",
+     "边角边(SAS)",
+     "角边角(ASA)",
+     "边边边(SSS)"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f6e33be6048b40beafa0106fc83dca4e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图所示：△ABC是等腰直角三角形，BC=AC，直角顶点C在x轴上，一锐角顶点B在y轴上.​​​​​​​‌（1）如图1所示，若C的坐标是（2，0），点A的坐标是（﹣2，﹣2），求：点B的坐标；（思路提示：过点A作AD⊥x轴于点D，通过证明△BOC≌△CDA来达到目的.）（2）如图2，若y轴恰好平分∠ABC，AC与y轴交于点D，过点A作AE⊥y轴 于E，问BD与AE有怎样的数量关系，并说明理由；（3）如图3，直角边BC的两个端点在两坐标轴上滑动，使点A在第四象限内，过A点作AF⊥y轴于F，在滑动的过程中，两个结论① $\\frac {OC-AF}{OB}$ 为定值；② $\\frac {OC+AF}{OB}$ 为定值，只有一个结论成立，请你判断正确的结论加以证明，并求出定值．",
+   "options": [],
+   "answer": {
+    "value": "(1) （0，4）；(2)BD=2AE,理由见解析；（3）1",
+    "values": [
+     "(1) （0，4）；(2)BD=2AE,理由见解析；（3）1"
+    ],
+    "expected": "(1) （0，4）；(2)BD=2AE,理由见解析；（3）1",
+    "reference": "(1) （0，4）；(2)BD=2AE,理由见解析；（3）1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）过点A作AD⊥x轴，"
+    },
+    {
+     "step": 3,
+     "text": "∵∠DAC+∠ACD=90°，∠ACD+∠BCD=90°，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠BCD=∠DAC，"
+    },
+    {
+     "step": 5,
+     "text": "在△ADC和△COB中，"
+    },
+    {
+     "step": 6,
+     "text": "，"
+    },
+    {
+     "step": 7,
+     "text": "∴△ADC≌△COB（AAS），"
+    },
+    {
+     "step": 8,
+     "text": "∴AD=OC，CD=OB，"
+    },
+    {
+     "step": 9,
+     "text": "∴点B坐标为（0，4）；"
+    },
+    {
+     "step": 10,
+     "text": "（2）延长BC，AE交于点F，"
+    },
+    {
+     "step": 12,
+     "text": "∵AC=BC，AC⊥BC，"
+    },
+    {
+     "step": 13,
+     "text": "∴∠BAC=∠ABC=45°，"
+    },
+    {
+     "step": 14,
+     "text": "∵BD平分∠ABC，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠COD=22.5°，∠DAE=90°﹣∠ABD﹣∠BAD=22.5°，"
+    },
+    {
+     "step": 16,
+     "text": "在△ACF和△BCD中，"
+    },
+    {
+     "step": 17,
+     "text": "，"
+    },
+    {
+     "step": 18,
+     "text": "∴△ACF≌△BCD（ASA），"
+    },
+    {
+     "step": 19,
+     "text": "∴AF=BD，"
+    },
+    {
+     "step": 20,
+     "text": "在△ABE和△FBE中，"
+    },
+    {
+     "step": 21,
+     "text": "，"
+    },
+    {
+     "step": 22,
+     "text": "∴△ABE≌△FBE（ASA），"
+    },
+    {
+     "step": 23,
+     "text": "∴AE=EF，    ∴BD=2AE；"
+    },
+    {
+     "step": 24,
+     "text": "（3）作AE⊥OC，则AF=OE，"
+    },
+    {
+     "step": 26,
+     "text": "∵∠CBO+∠OBC=90°，∠OBC+∠ACO=90°，"
+    },
+    {
+     "step": 27,
+     "text": "∴∠ACO=∠CBO，"
+    },
+    {
+     "step": 28,
+     "text": "在△BCO和△ACE中，"
+    },
+    {
+     "step": 29,
+     "text": "，"
+    },
+    {
+     "step": 30,
+     "text": "∴△BCO≌△ACE（AAS），  ∴CE=OB，  ∴OB+AF=OC．"
+    },
+    {
+     "step": 31,
+     "text": "∴=1．"
+    },
+    {
+     "step": 32,
+     "text": "【点睛】本题考查了全等三角形的判定及性质，再本题中的每一问都找出全等三角形并证明其全等是解题的关键．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "角角边(AAS)",
+    "knowledge_points": [
+     "角角边(AAS)",
+     "角边角(ASA)"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:c07e939daabc4e19b4d0f95df0ea021d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a$$，$$b$$是常数，不等式$$\\frac{x}{a}+\\frac{1}{b}\\textgreater0$$的解集为$$x\\textless{}\\frac{1}{5}$$，则关于$$x$$的不等式$$bx-a\\textgreater0$$的解集是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$x\\textgreater\\frac{1}{5}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x\\textless{}-\\frac{1}{5}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$x\\textgreater-\\frac{1}{5}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$x\\textless{}\\frac{1}{5}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原不等式变形得：$$\\frac{x}{a}\\textgreater-\\frac{1}{b}$$，  ∵$$x\\textless{}\\frac{1}{5}$$，  ∴$$a\\textless{}0$$．  解不等式得：$$x\\textless{}-\\frac{a}{b}$$，$$-\\frac{a}{b}=\\frac{1}{5}$$，即$$b=-5a$$．  ∴$$-5ax-a\\textgreater0$$，  ∴$$x\\textgreater-\\frac{1}{5}$$．  因为不等式等$$\\frac{x}{a}+\\frac{1}{b}\\textgreater0$$的解集为$$x ~\\textless{} ~\\frac{1}{5}$$，故必有$$a ~\\textless{} ~0$$，所以$$\\frac{-a}{b}=\\frac{1}{5}$$，并且$$b\\textgreater0$$，所以由$$bx-a\\textgreater0$$得到$$x\\textgreater-\\frac{1}{5}$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式",
+    "knowledge_points": [
+     "解一元一次不等式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:c61bb6f52c064154bde99c7da1a63c43",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若关于$$x$$的不等式$$\\left { \\begin{matrix}2x-1\\textgreater3(x-2)    2x+m-1\\textgreater0   \\end{matrix} \\right.$$，只有四个整数解，则$$m$$的取值范围是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-1\\textless{}m\\textless{}1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-1\\leqslant m\\textless{}1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-1\\textless{}m\\leqslant 1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-1\\leqslant m\\leqslant 1$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解$$2x-1\\textgreater3(x-2)$$，得$$x\\textless{}5$$；  解$$2x+m-1\\textgreater0$$，得$$x\\textgreater\\frac{1-m}{2}$$．  ∵不等式组只有四个整数解，  ∴$$0\\leqslant \\frac{1-m}{2}\\textless{}1$$，  解得$$-1\\textless{}m\\leqslant 1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式",
+    "knowledge_points": [
+     "解一元一次不等式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

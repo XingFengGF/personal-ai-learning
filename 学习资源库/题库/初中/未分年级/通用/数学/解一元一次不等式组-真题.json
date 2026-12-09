@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:81091b0f5e7941a08ab5f5ea71ff2394",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知关于$$x$$的方程$$9x-3=kx+14$$有整数解，且关于$$x$$的不等式组$$\\begin{cases}\\dfrac{x+15}{2}\\textgreater x+5    \\dfrac{3x}{2}\\geqslant \\dfrac{k-2}{8}-2x    \\end{cases}$$有且只有$$4$$个整数解，则满足条件的整数$$k$$有个．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$0$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解关于$$x$$的方程$$9x-3=kx+14$$得：$$x=\\frac{17}{9-k}$$，  ∵方程有整数解，  ∴$$9-k=\\pm 1$$或$$9-k=\\pm 17$$，  解得：$$k=8$$或$$10$$或$$-8$$或$$26$$，  解不等式组$$\\begin{cases}\\dfrac{x+15}{2}\\textgreater x+5    \\dfrac{3x}{2}\\geqslant \\dfrac{k-2}{8}-2x    \\end{cases}$$，得不等式组的解集为$$\\frac{k-2}{28}\\leqslant x\\textless{}5$$，  ∵不等式组有且只有四个整数解，  ∴$$0\\textless{}\\frac{k-2}{28}\\leqslant 1$$，解得：$$2\\textless{}k\\leqslant 30$$，  所以满足条件的整数$$k$$的值为$$8$$或$$10$$或$$26$$．  故答案选：$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "解一元一次不等式组",
+    "knowledge_points": [
+     "解一元一次不等式组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

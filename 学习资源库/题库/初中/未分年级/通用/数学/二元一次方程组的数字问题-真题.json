@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac49074e724b45014e87cc50d55157",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在某浓度的盐水中加入一杯水后，得到新盐水，它的浓度为$$20 \\%$$，又在新盐水中加入与前述一杯水的重量相等的纯盐合，盐水浓度变为$$33\\frac{1}{3} \\%$$，那么原来盐水的浓度是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$23 \\%$$"
+    },
+    {
+     "key": "B",
+     "text": "$$25 \\%$$"
+    },
+    {
+     "key": "C",
+     "text": "$$30 \\%$$"
+    },
+    {
+     "key": "D",
+     "text": "$$32 \\%$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设原盐水溶液为$$a$$克，其中含纯盐$$m$$克，后加入``一杯水''为$$x$$克，  依题意得$$\\begin{cases}(a+x)\\times 20 \\%=m    (a+x+x)\\times 33\\dfrac{1}{3} \\%=m+x \\end{cases}$$，  整理得$$\\begin{cases}a+x=5m    a-x=3m \\end{cases}$$，  解得$$2a=8m$$，∴$$a=4m$$．  于是原盐水的浓度为$$\\frac{m}{a}=\\frac{m}{4m}=25 \\%$$，选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二元一次方程组的数字问题",
+    "knowledge_points": [
+     "二元一次方程组的数字问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:f91b180aad8d4c5982602e0699b2035e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将$$2013$$表示成两个三位数的正整数的平方的差，这两个三位数中较大的一个是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$671$$"
+    },
+    {
+     "key": "B",
+     "text": "$$337$$"
+    },
+    {
+     "key": "C",
+     "text": "$$183$$"
+    },
+    {
+     "key": "D",
+     "text": "$$107$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$x$$为较大的数，$$y$$为较小的数，  则$$2013={{x}^{2}}-{{y}^{2}}=(x+y)(x-y)$$．  ∵$$2013=1\\times 3\\times 11\\times 61$$，  ∴满足题意的$$x+y$$是三位数或者四位数，  只能是$$\\left { \\begin{matrix}x+y=671    x-y=3   \\end{matrix} \\right.$$①  或$$\\left { \\begin{matrix}x+y=2013    x-y=1   \\end{matrix} \\right.$$②  或$$\\left { \\begin{matrix}x+y=183    x-y=11   \\end{matrix} \\right.$$③，  解①得$$\\left { \\begin{matrix}x=337    y=334   \\end{matrix} \\right.$$，  解②得$$\\left { \\begin{matrix}x=1007    y=1006   \\end{matrix} \\right.$$，（因为$$x$$，$$y$$都是四位数，故舍去）  解③得$$\\left { \\begin{matrix}x=97    y=86   \\end{matrix} \\right.$$，（因为$$x$$，$$y$$都是两位数，故舍去）．  综上，$$\\left { \\begin{matrix}x=337    y=334   \\end{matrix} \\right.$$，  ∴这两个三位数中较大的一个是$$337$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二元一次方程组的数字问题",
+    "knowledge_points": [
+     "二元一次方程组的数字问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

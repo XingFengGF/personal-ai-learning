@@ -1,0 +1,251 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ff836cac41bf45428d34dae328c6d9e9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "等腰 $\\vartriangle ABC$ 中， $AB=AC$ ， $\\angle BAC=α$ ，点 $P$ 为 $\\vartriangle ABC$ 角平分线 $AM$ 上一点，点 $E$ 、 $F$ 分别在边 $AB$ 、 $AC$ 上， $\\angle EPF=180{}\\degree -α$ ，且点 $\\mathrm{A}$ 在 $\\angle EPF$ 的内部，在 $EA$ 上截 $EH=FC$ .​​​​​​​‌（1）如图1，若点 $P$ 与点 $M$ 重合，且 $\\angle AEP=90{}\\degree $ ．①求证： $PE=PF$ ；②判断 $HC$ 和 $AB$ 的位置关系，并证明；（2）若点 $P$ 与线段 $AM$ 两个端点均不重合，且 $BC=BE+CF$ ，请直接写出 $∠APC$ 的大小（用含 $α$ 的式子表示）．",
+   "options": [],
+   "answer": {
+    "value": "（1）①见详解；② $HC\\bot AB$ ，见详解（2） $\\angle APC=135{}\\degree -\\frac {α}{4}$",
+    "values": [
+     "（1）①见详解；② $HC\\bot AB$ ，见详解（2） $\\angle APC=135{}\\degree -\\frac {α}{4}$"
+    ],
+    "expected": "（1）①见详解；② $HC\\bot AB$ ，见详解（2） $\\angle APC=135{}\\degree -\\frac {α}{4}$",
+    "reference": "（1）①见详解；② $HC\\bot AB$ ，见详解（2） $\\angle APC=135{}\\degree -\\frac {α}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①证明：在四边形 $AEPF$ 中， $\\angle BAC=α$ ， $\\angle EPF=180{}\\degree -α$ ， $\\angle AEP=90{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle AFP=360{}\\degree -\\angle BAC-\\angle EPF-\\angle AEP=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $PF\\bot AC$ ， $PE\\bot AB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "又∵ $AP$ 为 $∠BAC$ 的平分线，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $PE=PF$ ；"
+    },
+    {
+     "step": 6,
+     "text": "② $HC\\bot AB$ ．"
+    },
+    {
+     "step": 7,
+     "text": "证明：由①已证： $PE=PF$ ， $\\angle AFP=90{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle PFC=90{}\\degree =\\angle PEH$ ．"
+    },
+    {
+     "step": 9,
+     "text": "在 $△PEH$ 和 $\\mathrm{△}PFC$ 中"
+    },
+    {
+     "step": 10,
+     "text": "$\\begin{cases}PE=PF\\\\\\angle PEH=\\angle PFC\\\\EH=FC\\end{cases}$"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\mathrm{△}PEH≌\\mathrm{△}PFC$ （ ${\\rm{S}}{\\rm{A}}{\\rm{S}}$ ）"
+    },
+    {
+     "step": 12,
+     "text": "∴ $PH=PC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle 1=\\angle 2$ ，"
+    },
+    {
+     "step": 15,
+     "text": "又∵ $AB=AC$ ， $AP$ 为 $∠BAC$ 的平分线，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $PB=PC$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $PB=PH$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle 3=\\angle B$ ，"
+    },
+    {
+     "step": 19,
+     "text": "又∵在 $\\mathrm{△}BHC$ 中， $\\angle 1+\\angle 2+\\angle 3+\\angle B=180{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle BHC=\\angle 1+\\angle 3=90{}\\degree $ ．"
+    },
+    {
+     "step": 21,
+     "text": "∴ $HC\\bot AB$ ；"
+    },
+    {
+     "step": 22,
+     "text": "（2）当 $AB>BC$ 时，在 $AC$ 上任取点 $F$ ，在 $AB$ 上取 $H$ ，使得 $BH=BC$ ，"
+    },
+    {
+     "step": 23,
+     "text": "在 $BH$ 上取点 $E$ ，使得 $EH=FC$ ，关于 $AD$ 作 $E$ 点的对称点 $E^{′}$ ，连接 $PE{^{\\prime }}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle AEP=\\angle AE^{′}P$ ， $PE=PE^{′}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $\\angle EPF=180{}\\degree -α$ ，"
+    },
+    {
+     "step": 27,
+     "text": "即 $\\angle EPF+\\angle BAC=180{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle AEP+\\angle AFP=180{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $\\angle AE^{′}P+\\angle PE^{′}F=180{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle PE^{′}F=\\angle PFE^{′}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\angle PE^{′}=PF$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $PF=PE,\\angle PFC=\\angle PEH$ ，"
+    },
+    {
+     "step": 33,
+     "text": "在 $△PEH$ 和 $\\mathrm{△}PFC$ 中，"
+    },
+    {
+     "step": 34,
+     "text": "$\\left \\{\\hspace{-0.5em}\\begin{array}{}\\hspace{-0.5em}\\begin{array}{}PE=PF\\\\\\angle PEH=\\angle PFC\\end{array}\\hspace{-0.5em}\\\\EH=FC\\end{array}\\hspace{-0.5em}\\right.$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\vartriangle PEH{\\rm{≌}}\\vartriangle PFC({\\rm{S}}{\\rm{A}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $PH=PC$ ，"
+    },
+    {
+     "step": 37,
+     "text": "在 $\\vartriangle HBP$ 和 $\\vartriangle CBP$ 中，"
+    },
+    {
+     "step": 38,
+     "text": "$\\left \\{\\hspace{-0.5em}\\begin{array}{}\\hspace{-0.5em}\\begin{array}{}BH=BC\\\\BP=BP\\end{array}\\hspace{-0.5em}\\\\PH=PC\\end{array}\\hspace{-0.5em}\\right.$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\vartriangle HBP{\\rm{≌}}\\vartriangle CBP({\\rm{S}}{\\rm{S}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle HBP=\\angle CBP=\\frac {1}{2}\\angle ABC=\\frac {1}{2}\\times \\frac {180{}\\degree -α}{2}=45{}\\degree -\\frac {α}{4}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∵点 $P$ 在 $AD$ 上，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $PB=PC$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $\\angle PCB=\\angle PBC=45{}\\degree -\\frac {α}{4}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\angle DPC=90{}\\degree -(45{}\\degree -\\frac {α}{4})=45{}\\degree +\\frac {α}{4}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\angle APC=180{}\\degree -\\angle DPC=180{}\\degree -(45{}\\degree +\\frac {α}{4})=135{}\\degree -\\frac {α}{4}$ ；"
+    },
+    {
+     "step": 46,
+     "text": "当 $AB<BC$ 时，"
+    },
+    {
+     "step": 48,
+     "text": "同理可得 $\\angle APC=135{}\\degree -\\frac {α}{4}$ ；"
+    },
+    {
+     "step": 49,
+     "text": "当 $AB=BC$ 时，则点 $H$ 与点 $\\mathrm{A}$ 重合，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $\\vartriangle ABC$ 为等边三角形，"
+    },
+    {
+     "step": 51,
+     "text": "∴ $α=60{}\\degree $ ，"
+    },
+    {
+     "step": 53,
+     "text": "同理可证 $PH=PC$ ，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $\\angle PAC=\\angle PCA=\\frac {1}{2}α=30$ ，"
+    },
+    {
+     "step": 55,
+     "text": "∴ $\\angle APC=180{}\\degree -30{}\\degree -30{}\\degree =120{}\\degree =135{}\\degree -\\frac {α}{4}$ ；"
+    },
+    {
+     "step": 56,
+     "text": "综上所述： $\\angle APC=135{}\\degree -\\frac {α}{4}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "两直线平行同位角相等",
+    "knowledge_points": [
+     "两直线平行同位角相等",
+     "角平分线的性质",
+     "等腰三角形的判定与性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

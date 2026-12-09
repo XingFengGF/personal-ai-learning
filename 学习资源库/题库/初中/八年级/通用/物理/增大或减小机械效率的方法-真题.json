@@ -1,0 +1,294 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6287679324e7486f8e60f69da598a011",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "用如图所示的滑轮组竖直匀速提升质量为 $m$ 的物体，绳子的拉力大小为 $F$ ，在时间 $t$ 内物体上升的高度为 $h$ ，滑轮组的机械效率为 $η$ ，每个滑轮重力大小均为 $G$ （绳子与滑轮间摩擦不能忽略、不计绳子重力）。​​​​​​​‌下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$G=3F-mg$"
+    },
+    {
+     "key": "B",
+     "text": "增加提升物体的重力，滑轮组机械效率 $η$ 变大"
+    },
+    {
+     "key": "C",
+     "text": "若将物体质量增大到 $5m$ ，则拉力大小增大到 $5F$"
+    },
+    {
+     "key": "D",
+     "text": "$t$ 时间内，额外功为 $W{{}_{额外}}=\\frac {1-η}{η}mgh$ 或 $W{{}_{额外}}=\\left ({3F-mg}\\right )h$"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．忽略摩擦时，每个滑轮重力大小为"
+    },
+    {
+     "step": 2,
+     "text": "$G=3F-mg$"
+    },
+    {
+     "step": 3,
+     "text": "但绳子与滑轮间摩擦不能忽略，故A错误；"
+    },
+    {
+     "step": 4,
+     "text": "B．若仅增加提升物体的重力，额外功不变，有用功增大，有用功在总功中所占的比例增大，机械效率增大，故B正确；"
+    },
+    {
+     "step": 5,
+     "text": "C．物体质量增大到5m时，有用功变成5倍，额外功包括动滑轮自重和摩擦力，克服动滑轮的重力所做的额外功不变，即使克服摩擦所做的额外功增大，但总的额外功不会变成5倍，有用功和额外功之和不可能变成5倍，根据W=Fs，拉力大小也不可能变成原来的5倍，故C错误；"
+    },
+    {
+     "step": 6,
+     "text": "D．机械效率为"
+    },
+    {
+     "step": 7,
+     "text": "$η=\\frac {W{{}_{有}}}{W{{}_{有}}+W{{}_{额}}}=\\frac {mgh}{mgh+W{{}_{额}}}$"
+    },
+    {
+     "step": 8,
+     "text": "故额外功"
+    },
+    {
+     "step": 9,
+     "text": "$W{{}_{额}}=\\frac {mgh-ηmgh}{η}=\\frac {1-η}{η}mgh$"
+    },
+    {
+     "step": 10,
+     "text": "因W_{有}=mgh，W_{总}=3Fh，那么额外功"
+    },
+    {
+     "step": 11,
+     "text": "W_{额}=W_{总}-W_{有}=3Fh-mgh=h(3F-mg)"
+    },
+    {
+     "step": 12,
+     "text": "故D正确。"
+    },
+    {
+     "step": 13,
+     "text": "故选BD。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "增大或减小机械效率的方法",
+    "knowledge_points": [
+     "增大或减小机械效率的方法",
+     "滑轮组及其工作特点",
+     "滑轮（组）的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:98e0be19ad6d4245b5babee1fbee9ff4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，沿斜面将一个质量为6kg的物体匀速由A点拉到B点的拉力为40N，升高的高度为0.5m，AB的长度为1m，求：（g取10N/kg）（1）拉力做的有用功；（2）斜面的机械效率；（3）物体受到的摩擦力；（4）请写出一条提高该斜面机械效率的方法。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）30J；（2）75%；（3）10N；（4）增大斜面的倾角",
+    "values": [
+     "（1）30J；（2）75%；（3）10N；（4）增大斜面的倾角"
+    ],
+    "expected": "（1）30J；（2）75%；（3）10N；（4）增大斜面的倾角",
+    "reference": "（1）30J；（2）75%；（3）10N；（4）增大斜面的倾角"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）拉力做的有用功"
+    },
+    {
+     "step": 2,
+     "text": "W_{有}=Gh=mgh=6kg×10N/kg×0.5m=30J"
+    },
+    {
+     "step": 3,
+     "text": "（2）拉力F做的功"
+    },
+    {
+     "step": 4,
+     "text": "W_{总}=Fs=40N×1m=40J"
+    },
+    {
+     "step": 5,
+     "text": "斜面的机械效率"
+    },
+    {
+     "step": 6,
+     "text": "$η=\\frac {W{{}_{有}}}{W{{}_{总}}}\\times 100\\%=\\frac {{\\rm{3}}{\\rm{0}}{\\rm{J}}}{{\\rm{4}}{\\rm{0}}{\\rm{J}}}\\times 100\\%=75\\%$"
+    },
+    {
+     "step": 7,
+     "text": "（3）额外功"
+    },
+    {
+     "step": 8,
+     "text": "W_{额}=W_{总}-W_{有}=40J-30J=10J"
+    },
+    {
+     "step": 9,
+     "text": "物体在斜面上受的摩擦力为"
+    },
+    {
+     "step": 10,
+     "text": "f= $\\frac {W{{}_{额}}}{s}{\\rm{=}}\\frac {{\\rm{1}}{\\rm{0}}{\\rm{J}}}{{\\rm{1}}{\\rm{m}}}{\\rm{=}}{\\rm{1}}{\\rm{0}}{\\rm{N}}$"
+    },
+    {
+     "step": 11,
+     "text": "（4）提高斜面机械效率的方法：增大斜面的倾角，或者减小斜面与物体之间的摩擦。"
+    },
+    {
+     "step": 12,
+     "text": "答：（1）拉力做的有用功为30J；"
+    },
+    {
+     "step": 13,
+     "text": "（2）斜面的机械效率为75%；"
+    },
+    {
+     "step": 14,
+     "text": "（3）物体受到的摩擦力为10N。"
+    },
+    {
+     "step": 15,
+     "text": "（4）增大斜面的倾角；减小斜面与物体之间的摩擦。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "增大或减小机械效率的方法",
+    "knowledge_points": [
+     "增大或减小机械效率的方法",
+     "有用功、额外功和总功的计算",
+     "斜面的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:92468ffdd6f6425abee9636b0ac10afd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图，用相同的滑轮安装成甲、乙两种装置，分别用F_{A}、F_{B}匀速提升A、B两物体，已知G_{A}=38N，G_{B}=60N，不计绳重和摩擦，η_{甲}η_{乙}（选填“>”“=”或“<”）；若F_{A}=F_{B}，则动滑轮的重力G_{动}=N。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "＜；6；",
+    "expected": "＜；6；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "不计绳重和摩擦，克服物体重力做的功为有用功，克服物体重力和动滑轮重力做的功为总功，则滑轮组的机械效率"
+    },
+    {
+     "step": 2,
+     "text": "$η=\\frac {W{{}_{有}}}{W{{}_{总}}}\\times 100\\%=\\frac {Gh}{(G+G{{}_{动}})h}\\times 100\\%=\\frac {G}{G+G{{}_{动}}}\\times 100\\%=\\frac {1}{1{\\rm{+}}\\frac {G{{}_{动}}}{G}}{\\rm{\\;}}\\times 100\\%$"
+    },
+    {
+     "step": 3,
+     "text": "动滑轮的重力G_{动}不变，物体的重力G越大，滑轮组的机械效率越大，因为"
+    },
+    {
+     "step": 4,
+     "text": "G_{A}＜G_{B}"
+    },
+    {
+     "step": 5,
+     "text": "所以"
+    },
+    {
+     "step": 6,
+     "text": "η_{甲}＜η_{乙}"
+    },
+    {
+     "step": 7,
+     "text": "甲图中滑轮组的动滑轮绕2段绳，乙图中滑轮组的动滑轮绕3段绳，所以"
+    },
+    {
+     "step": 8,
+     "text": "F_{A}= $\\frac {1}{2}$ (G_{A}+G_{动})"
+    },
+    {
+     "step": 9,
+     "text": "F_{B}= $\\frac {1}{3}$ (G_{B}+G_{动})"
+    },
+    {
+     "step": 10,
+     "text": "F_{A}=F_{B}"
+    },
+    {
+     "step": 11,
+     "text": "$\\frac {1}{2}$ (G_{A}+G_{动})= $\\frac {1}{3}$ (G_{B}+G_{动})"
+    },
+    {
+     "step": 12,
+     "text": "$\\frac {1}{2}$ ×(38N+G_{动})= $\\frac {1}{3}$ ×(60N+G_{动})"
+    },
+    {
+     "step": 13,
+     "text": "G_{动}=6N"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "增大或减小机械效率的方法",
+    "knowledge_points": [
+     "增大或减小机械效率的方法",
+     "滑轮组及其工作特点"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

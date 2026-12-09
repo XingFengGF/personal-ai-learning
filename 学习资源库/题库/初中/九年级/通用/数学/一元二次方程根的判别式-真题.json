@@ -1,0 +1,602 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:eb05a7fe924143b091eeb38128c4bbe5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知关于x的一元二次方程 $x{^{2}}-(m+2)x+m+1=0$ ．(1)求证：无论m取何值，方程总有两个实数根；​​​​​​​‌(2)若方程的一个实数根是另一个实数根的两倍，求m的值．",
+   "options": [],
+   "answer": {
+    "value": "(1)见详解(2) $-\\frac {1}{2}$ 或 $1$",
+    "values": [
+     "(1)见详解(2) $-\\frac {1}{2}$ 或 $1$"
+    ],
+    "expected": "(1)见详解(2) $-\\frac {1}{2}$ 或 $1$",
+    "reference": "(1)见详解(2) $-\\frac {1}{2}$ 或 $1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据题意， ${\\rm{Δ}}=b{^{2}}-4ac=\\left [-\\left ({m+2}\\right )\\right ]{^{2}}-4\\left ({m+1}\\right )=m\\geqslant 0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴无论m取何值，方程总有两个实数根."
+    },
+    {
+     "step": 3,
+     "text": "（2）由题意，根据公式法得， $x=\\frac {-b\\pm \\sqrt {b{^{2}}-4ac}}{2a}=\\frac {\\left ({m+2}\\right )\\pm \\sqrt {m{^{2}}}}{2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $x{{}_{1}}=\\frac {\\left ({m+2}\\right )+\\sqrt {m{^{2}}}}{2}，x{{}_{2}}=\\frac {\\left ({m+2}\\right )-\\sqrt {m{^{2}}}}{2}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\frac {\\left ({m+2}\\right )+\\sqrt {m{^{2}}}}{2}=2\\cdot \\frac {\\left ({m+2}\\right )-\\sqrt {m{^{2}}}}{2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $m{{}_{1}}=-\\frac {1}{2}，m{{}_{2}}=1$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根的判别式",
+    "knowledge_points": [
+     "一元二次方程根的判别式",
+     "公式法解一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:03aba35e6da44919b07e9903240ae1bf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系 $xOy$ 中， $\\odot O$ 的半径为 $1$ ，对于平面上的点 $N$ 和 $M$ 给出如下定义：若在 $\\odot O$ 上能找到一点 $P$ ，使得 $NM=k\\cdot NP$ （ $k$ 为常数），且 $\\angle PNM=α\\left ({0<α\\leqslant 180{}\\degree }\\right )$ ，则称点 $M$ 是 $\\odot O$ 关于点 $N$ 的 $\\left ({k,α}\\right )$ 关联点．(1)已知点 $A\\left ({3,3}\\right )$ ．$①$ 点 $B\\left ({4,0}\\right ),C\\left ({6,1}\\right ),D\\left ({1,6}\\right )$ 中，是 $\\odot O$ 关于点 $A\\left ({1,90{}\\degree }\\right )$ 关联点的是；​​​​​​​‌$②$ 若点 $E\\left ({a,b}\\right )$ 是 $\\odot O$ 关于点 $\\mathrm{A}$ 的 $\\left ({2,90{}\\degree }\\right )$ 关联点，则 $b$ 的取值范围是；(2)点 $F\\left ({x{{}_{1}},y{{}_{1}}}\\right )$ 是直线 $y=x$ 上一点，点 $G$ 是 $\\odot O$ 关于点 $F$ 的 $\\left ({\\sqrt {2},45{}\\degree }\\right )$ 关联点，若存在点 $G$ 在直线 $x=-2$ 上，求点 $F$ 横坐标 $x{{}_{1}}$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $①$  $C$ 和 $D$ ； $②$  $7\\leqslant b\\leqslant 11$ ， $-5\\leqslant b\\leqslant -1$ ；(2) $-2-\\sqrt {2}\\leqslant x\\leqslant -2+\\sqrt {2}$ 或 $2-\\sqrt {2}\\leqslant x\\leqslant 2+\\sqrt {2}$ ．",
+    "values": [
+     "(1) $①$  $C$ 和 $D$ ； $②$  $7\\leqslant b\\leqslant 11$ ， $-5\\leqslant b\\leqslant -1$ ；(2) $-2-\\sqrt {2}\\leqslant x\\leqslant -2+\\sqrt {2}$ 或 $2-\\sqrt {2}\\leqslant x\\leqslant 2+\\sqrt {2}$ ．"
+    ],
+    "expected": "(1) $①$  $C$ 和 $D$ ； $②$  $7\\leqslant b\\leqslant 11$ ， $-5\\leqslant b\\leqslant -1$ ；(2) $-2-\\sqrt {2}\\leqslant x\\leqslant -2+\\sqrt {2}$ 或 $2-\\sqrt {2}\\leqslant x\\leqslant 2+\\sqrt {2}$ ．",
+    "reference": "(1) $①$  $C$ 和 $D$ ； $②$  $7\\leqslant b\\leqslant 11$ ， $-5\\leqslant b\\leqslant -1$ ；(2) $-2-\\sqrt {2}\\leqslant x\\leqslant -2+\\sqrt {2}$ 或 $2-\\sqrt {2}\\leqslant x\\leqslant 2+\\sqrt {2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $A\\left ({3,3}\\right )$ ， $B\\left ({4,0}\\right ),C\\left ({6,1}\\right ),D\\left ({1,6}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB{^{2}}={\\left({3-4}\\right)^{2}}+{\\left({3-0}\\right)^{2}}=10$ ， $AC{^{2}}={\\left({3-6}\\right)^{2}}+{\\left({3-1}\\right)^{2}}=13$ ， $AD{^{2}}={\\left({3-1}\\right)^{2}}+{\\left({3-3}\\right)^{2}}=13$ ，"
+    },
+    {
+     "step": 3,
+     "text": "设 $\\odot O$ 上的点 $P(x,y)$ ，则 $PA{^{2}}={\\left({x-3}\\right)^{2}}+{\\left({y-3}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵点 $P(x,y)$ 是 $\\odot O$ 上的点， $\\odot O$ 的半径为1，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x{^{2}}+y{^{2}}=1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$①$ 根据新定义知：当 $PA\\bot AB$ 时，则 $AB=1\\times PA$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AB{^{2}}=PA{^{2}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "即 ${\\left({x-3}\\right)^{2}}+{\\left({y-3}\\right)^{2}}=10$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $x{^{2}}-6x+9+y{^{2}}-6y+9=10$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $x+y=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $y=\\frac {3}{2}-x$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $x{^{2}}+{\\left({\\frac {3}{2}-x}\\right)^{2}}=1$ ，"
+    },
+    {
+     "step": 13,
+     "text": "化简整理，得 $8x{^{2}}-12x+5=0$ ，"
+    },
+    {
+     "step": 14,
+     "text": "${\\rm{Δ}}={\\left({-12}\\right)^{2}}-4\\times 8\\times 5=-16<0$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴方程无解，"
+    },
+    {
+     "step": 16,
+     "text": "∴点 $B$ 不是 $\\odot O$ 关于点 $A\\left ({1,90{}\\degree }\\right )$ 关联点；"
+    },
+    {
+     "step": 17,
+     "text": "根据新定义知：当 $PA\\bot AC$ 时，则 $AC=1\\times PA$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $AC{^{2}}=PA{^{2}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "即 ${\\left({x-3}\\right)^{2}}+{\\left({y-3}\\right)^{2}}=13$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $x{^{2}}-6x+9+y{^{2}}-6y+9=13$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $x+y=1$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $y=1-x$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $x{^{2}}+{\\left({1-x}\\right)^{2}}=1$ ，"
+    },
+    {
+     "step": 24,
+     "text": "化简整理，得 $x{^{2}}-x=0$ ，"
+    },
+    {
+     "step": 25,
+     "text": "解得： $x{{}_{1}}=0$ ， $x{{}_{2}}=1$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $P\\left ({0,1}\\right )$ 或 $P\\left ({1,0}\\right )$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴点 $C$ 是 $\\odot O$ 关于点 $A\\left ({1,90{}\\degree }\\right )$ 关联点；"
+    },
+    {
+     "step": 28,
+     "text": "同理点 $D$ 是 $\\odot O$ 关于点 $A\\left ({1,90{}\\degree }\\right )$ 关联点；"
+    },
+    {
+     "step": 29,
+     "text": "故答案为： $\\odot O$ 关于点 $A\\left ({1,90{}\\degree }\\right )$ 关联点的是点 $C$ 、点 $D$ 点；"
+    },
+    {
+     "step": 30,
+     "text": "$②$ ∵点 $E\\left ({a,b}\\right )$ 是 $\\odot O$ 关于点 $\\mathrm{A}$ 的 $\\left ({2,90{}\\degree }\\right )$ 关联点，即 $\\angle PAE=90{}\\degree $ ，且 $AE=2AP$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴将 $O$ 绕点 $\\mathrm{A}$ 顺时针旋转 $90{}\\degree $ ，并延长使得 $AA{{}_{1}}=2OA$ ，同理将 $O$ 绕点 $\\mathrm{A}$ 逆时针旋转 $90{}\\degree $ ，并延长使得 $AA{{}_{2}}=2OA$ ，"
+    },
+    {
+     "step": 32,
+     "text": "则 $\\odot O$ 关于点 $\\mathrm{A}$ 的 $\\left ({2{\\rm{,}}90{}\\degree }\\right )$ 关联点在以 $A{{}_{1}}$ 与 $A{{}_{2}}$ 为圆心，半径为 $2$ 的圆上，"
+    },
+    {
+     "step": 33,
+     "text": "如图，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $7\\leqslant b\\leqslant 11$ 或 $-5\\leqslant b\\leqslant -1$ ；"
+    },
+    {
+     "step": 36,
+     "text": "（2）解：∵点 $F\\left ({x{{}_{1}},y{{}_{1}}}\\right )$ 是直线 $y=x$ 上一点，"
+    },
+    {
+     "step": 37,
+     "text": "∴先任取一点 $F\\left ({m,m}\\right )$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∵点 $G$ 是 $\\odot O$ 关于点 $F$ 的 $\\left ({\\sqrt {2}{\\rm{,}}45{}\\degree }\\right )$ 关联点，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\angle PFG=45{}\\degree $ ，且 $FG=\\sqrt {2}PF$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴作等腰 ${\\rm{R}}{\\rm{t}}\\vartriangle OF{{}_{1}}F$ 与等腰 ${\\rm{R}}{\\rm{t}}\\vartriangle OF{{}_{2}}F$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∵点 $G$ 是 $\\odot O$ 关于点 $F$ 的 $\\left ({\\sqrt {2}{\\rm{,}}45{}\\degree }\\right )$ 关联点，"
+    },
+    {
+     "step": 42,
+     "text": "∴点 $G$ 在以 $F{{}_{1}}\\left ({-m{\\rm{,}}m}\\right )$ 为圆心，半径为 $\\sqrt {2}$ 的 $\\odot F{{}_{1}}$ 上，或以 $F{{}_{2}}\\left ({m{\\rm{,}}-m}\\right )$ 为圆心，半径为 $\\sqrt {2}$ 的 $\\odot F{{}_{2}}$ 上，"
+    },
+    {
+     "step": 43,
+     "text": "如图，"
+    },
+    {
+     "step": 45,
+     "text": "若存在点 $G$ 在直线 $x=-2$ 上，则 $-m-\\sqrt {2}\\leqslant -2\\leqslant -m+\\sqrt {2}$ 或 $m-\\sqrt {2}\\leqslant -2\\leqslant m+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "解得 $2-\\sqrt {2}\\leqslant m\\leqslant 2+\\sqrt {2}$ 或 $-2-\\sqrt {2}\\leqslant m\\leqslant -2+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "即 $-2-\\sqrt {2}\\leqslant x\\leqslant -2+\\sqrt {2}$ 或 $2-\\sqrt {2}\\leqslant x\\leqslant 2+\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根的判别式",
+    "knowledge_points": [
+     "一元二次方程根的判别式",
+     "坐标与图形性质",
+     "圆的综合问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9fac0a44652a40d6b957a530e2368f30",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "材料：对于一个关于 $x$ 的二次三项式 $ax{^{2}}+bx+c$ （ $a\\ne 0$ ），除了可以利用配方法求该多项式的取值范围外，爱思考的小宁同学还想到了利用根的判别式的方法，如下例：例：求 $x{^{2}}+2x+5$ 的最小值；​​​​​​​‌解：令 $x{^{2}}+2x+5=y$$\\therefore x{^{2}}+2x+\\left ({5-y}\\right )=0$$\\therefore Δ=4-4\\times \\left ({5-y}\\right )\\geqslant 0$$\\therefore y\\geqslant 4$ ， $\\therefore x{^{2}}+2x+5$ 的最小值为 $4$ ．请利用上述方法解决下列问题：题一：如图1，在 $\\vartriangle ABC$ 中， $BC=10$ ，高 $AD=8$ ，矩形 $EFPQ$ 的一边 $QP$ 在边上， $E$ 、 $F$ 两点分别在 $AB$ 、 $AC$ 上， $AD$ 交 $EF$ 于点 $H$ ．设 $EQ=x$ ．①用含 $x$ 的代数式表示 $EF$ 的长为；②求矩形 $EFPQ$ 的面积最大值．题二：如图2，有一老板打算利用一些篱笆，一面利用墙，围成中间隔有一道篱笆的长方形花圃．若要围成面积为 $300$ 平方米的花圃，需要用的篱笆最少是多少米？",
+   "options": [],
+   "answer": {
+    "value": "题一：① $10-\\frac {5}{4}x$ ；②最大值为 $20$ ；题二： $60$ 米",
+    "values": [
+     "题一：① $10-\\frac {5}{4}x$ ；②最大值为 $20$ ；题二： $60$ 米"
+    ],
+    "expected": "题一：① $10-\\frac {5}{4}x$ ；②最大值为 $20$ ；题二： $60$ 米",
+    "reference": "题一：① $10-\\frac {5}{4}x$ ；②最大值为 $20$ ；题二： $60$ 米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵四边形EFPQ是矩形,"
+    },
+    {
+     "step": 2,
+     "text": "∴EQ=DH=PF，EF∥BC，"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\rm △\\mathit{AEF}∽△\\mathit{ABC}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\frac {AH}{AD}=\\frac {EF}{BC}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\frac {8-x}{8}=\\frac {EF}{10}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $EF=10-\\frac {5}{4}x$ ."
+    },
+    {
+     "step": 7,
+     "text": "（2）∵四边形EFPQ是矩形,"
+    },
+    {
+     "step": 8,
+     "text": "∴EQ=DH=PF，EF∥BC，"
+    },
+    {
+     "step": 9,
+     "text": "∴ ${\\rm △\\mathit{AEF}∽△\\mathit{ABC}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {AH}{AD}=\\frac {EF}{BC}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {8-x}{8}=\\frac {EF}{10}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $EF=10-\\frac {5}{4}x$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore S=EF\\cdot EQ=x\\left ({10-\\frac {5}{4}x}\\right )=-\\frac {5}{4}x{^{2}}+10x$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\frac {5}{4}x{^{2}}-10x+S=0$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\Delta =100-5S\\geqslant 0$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore S\\leqslant 20$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore S{{}_{矩形EFPQ}}$ 有最大值，最大值为 $20$ ．"
+    },
+    {
+     "step": 18,
+     "text": "题二：设 $AD$ 的长为 $x$ 米，则 $AB=\\frac {300}{x}$ 米，需要用的篱笆长为 $l$ 米，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore l=3x+\\frac {300}{x}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "整理，得 $3x{^{2}}-lx+300=0$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore Δ=l{^{2}}-3600=\\left ({l+60}\\right )\\left ({l-60}\\right )\\geqslant 0$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because l+60>0$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $l-60\\geqslant 0$"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore l\\geqslant 60$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore $ 需要用的篱笆最少是 $60$ 米．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根的判别式",
+    "knowledge_points": [
+     "一元二次方程根的判别式",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8b44b7e87e494669987df5905e65be69",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "关于 $x$ 的一元二次方程 $x{^{2}}+2x+k=0$ 有实数根，则 $k$ 的取值范围在数轴上表示正确的是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据题意得△=2^{2}-4k⩾0，解得k⩽1．"
+    },
+    {
+     "step": 2,
+     "text": "故选：D"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根的判别式",
+    "knowledge_points": [
+     "一元二次方程根的判别式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c202cb418d2b4638afedc07a4295b826",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "关于x的多项式 $M=a{{}_{n}}x{^{n}}+a{{}_{n-1}}x{^{n-1}}+\\cdots +a{{}_{1}}x+a{{}_{0}}$ ，其中 ${\\rm \\mathit{n}，}a{{}_{n}}$ ， $a{{}_{n-1}}$ ，…， $a{{}_{0}}$ 为正整数，且 $a{{}_{n}}>a{{}_{n-1}}>\\cdots >a{{}_{1}}>a{{}_{0}}$ ， $a{{}_{n}}\\cdot a{{}_{n-1}}\\cdots a{{}_{1}}\\cdot a{{}_{0}}=k$ ，下列说法正确的个数是（      ）①若 $k=6$ ，则多项式M可以为二次三项式；​​​​​​​‌②若 $k=12$ ，满足条件的多项式M共有5个；③若方程 $M=0$ ，只有两个不同的实数解，则当k取最小值时，代数式 $\\frac {M-1}{M+1}$ 的最小值为 $-\\frac {25}{23}$ ；",
+   "options": [
+    {
+     "key": "A",
+     "text": "0"
+    },
+    {
+     "key": "B",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：①若 $k=6$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because 6=3\\times 2\\times 1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 多项式M可以为 $3x{^{2}}+2x+1$ ，是二次三项式，故①正确；"
+    },
+    {
+     "step": 4,
+     "text": "②若 $k=12$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because 12=6\\times 2\\times 1=4\\times 3\\times 1=12\\times 1=6\\times 2=4\\times 3$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $ 满足条件的多项式M为 $6x{^{2}}+2x+1$ ， $4x{^{2}}+3x+1$ ， $12x+1$ ， $6x+2$ ， $4x+3$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 满足条件的多项式M共有5个，故②正确；"
+    },
+    {
+     "step": 8,
+     "text": "③ $\\because $ 方程 $M=0$ 只有两个不同的实数解，且当k取最小值，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $ 多项式M为二次三项式 $a{{}_{2}}x{^{2}}+a{{}_{1}}x+a{{}_{0}}$ ，且 $k=a{{}_{2}}a{{}_{1}}a{{}_{0}}$ ， $Δ=a{{}_{1}^{2}}-4a{{}_{2}}a{{}_{0}}>0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because k$ 取最小值，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore a{{}_{0}}=1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "当 $a{{}_{1}}=2$ 时， $Δ=2{^{2}}-4a{{}_{2}}>0$ ，解得 $a{{}_{2}}<1$ ，此时 $a{{}_{2}}\\mathrm{<}a{{}_{1}}$ ，不符合题意，舍去；"
+    },
+    {
+     "step": 13,
+     "text": "当 $a{{}_{1}}=3$ 时， $Δ=3{^{2}}-4a{{}_{2}}>0$ ，解得 $a{{}_{2}}<\\frac {9}{4}$ ，此时 $a{{}_{2}}\\mathrm{<}a{{}_{1}}$ ，不符合题意，舍去；"
+    },
+    {
+     "step": 14,
+     "text": "当 $a{{}_{1}}=4$ 时， $Δ=4{^{2}}-4a{{}_{2}}>0$ ，解得 $a{{}_{2}}<4$ ，此时 $a{{}_{2}}\\mathrm{<}a{{}_{1}}$ ，不符合题意，舍去；"
+    },
+    {
+     "step": 15,
+     "text": "当 $a{{}_{1}}=5$ 时， $Δ=5{^{2}}-4a{{}_{2}}>0$ ，解得 $a{{}_{2}}<\\frac {25}{4}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "又 $\\because a{{}_{2}}>a{{}_{1}}$ ，且 $a{{}_{2}}$ 是正整数，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore a{{}_{2}}=6$ ，此时多项式M为 $6x{^{2}}+5x+1$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\frac {M-1}{M+1}=\\frac {6x{^{2}}+5x}{6x{^{2}}+5x+2}=1-\\frac {2}{6x{^{2}}+5x+2}=1-\\frac {2}{6{\\left({x+\\frac {5}{12}}\\right)^{2}}+\\frac {23}{24}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "当 $x=-\\frac {5}{12}$ 时， $6{\\left({x+\\frac {5}{12}}\\right)^{2}}+\\frac {23}{24}$ 有最小值 $\\frac {23}{24}$ ，此时 $1-\\frac {2}{6{\\left({x+\\frac {5}{12}}\\right)^{2}}+\\frac {23}{24}}$ 有最小值 $1-2\\div \\frac {23}{24}=-\\frac {25}{23}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $ 代数式 $\\frac {M-1}{M+1}$ 的最小值为 $-\\frac {25}{23}$ ，故③正确；"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $ 综上所述，正确的个数是3．"
+    },
+    {
+     "step": 22,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根的判别式",
+    "knowledge_points": [
+     "一元二次方程根的判别式",
+     "二次函数的最值",
+     "多项式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

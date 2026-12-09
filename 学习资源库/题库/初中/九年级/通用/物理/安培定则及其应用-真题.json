@@ -1,0 +1,612 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f0c5f690d69f4688b5838104ddf55f9f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "为了在光照较弱时，某太阳能热水器能利用电能加热以保证正常用水，其内部电路如图甲所示。​​​​​​​‌控制电路电源电压U_{0}为12V，定值电阻R_{0}阻值为10Ω，电磁继电器线圈电阻不计，光敏电阻R_{1}阻值随光强的减小而增大，如图乙所示（“光强”表示光强弱的程度，照射光越强，光强越大，单位为cd）。当控制电路中线圈的电流小于或等于0.3A时，弹簧将衔铁拉起，工作电路接通，电热丝工作。（1）根据安培定则判断，电磁继电器螺线管的下端为极。（2）当光强在什么范围时，工作电路工作？（3）工作电路中的电热丝上标有“220V 2000W”字样，若电热丝正常工作10min，其消耗的电能能使如图丙所示电能表表盘转多少圈？（4）为了满足家庭不同成员随时要用热水的需求，需要在不同光照强度根据个人需求控制工作电路的通断。请你提出一种方便可行的改进方案。",
+   "options": [],
+   "answer": {
+    "value": "N；小于或等于1×10^{5}cd；1000r；见解析",
+    "values": [
+     "N；小于或等于1×10^{5}cd；1000r；见解析"
+    ],
+    "expected": "N；小于或等于1×10^{5}cd；1000r；见解析",
+    "reference": "N；小于或等于1×10^{5}cd；1000r；见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]根据安培定则，右手握住螺线管，四指指向电流的方向，大拇指指向螺线管的下端，则电磁铁下端为N极，上端为S极。"
+    },
+    {
+     "step": 2,
+     "text": "（2）[2]由题意可知，当控制电路中线圈的电流小于或等于0.3A时，弹簧将衔铁拉起，工作电路接通，电热丝工作，控制电路中的总电阻"
+    },
+    {
+     "step": 3,
+     "text": "R_{总}≥ $\\frac {U{{}_{0}}}{I}=\\frac {12{\\rm{V}}}{0.3{\\rm{A}}}$ ＝40Ω"
+    },
+    {
+     "step": 4,
+     "text": "控制电路中R_{0}、R_{1}串联，因串联电路中总电阻等于各分电阻之和，所以，光敏电阻的阻值范围"
+    },
+    {
+     "step": 5,
+     "text": "R_{1}＝R_{总}﹣R_{0}≥40Ω﹣10Ω＝30Ω"
+    },
+    {
+     "step": 6,
+     "text": "由图像可知，对应的光照强度小于或等于"
+    },
+    {
+     "step": 7,
+     "text": "10×10^{4}cd＝1×10^{5}cd"
+    },
+    {
+     "step": 8,
+     "text": "时，工作电路工作。"
+    },
+    {
+     "step": 9,
+     "text": "（3）[3]已知电热丝功率"
+    },
+    {
+     "step": 10,
+     "text": "P＝2000W＝2kW"
+    },
+    {
+     "step": 11,
+     "text": "正常工作时间"
+    },
+    {
+     "step": 12,
+     "text": "t＝10min＝ $\\frac {1}{6}$ h"
+    },
+    {
+     "step": 13,
+     "text": "电热丝正常工作10min消耗的电能"
+    },
+    {
+     "step": 14,
+     "text": "W＝Pt＝2kW× $\\frac {1}{6}$ h＝ $\\frac {1}{3}$ kW·h"
+    },
+    {
+     "step": 15,
+     "text": "则电能表表盘转的圈数"
+    },
+    {
+     "step": 16,
+     "text": "n＝W×3000r/(kW·h)＝ $\\frac {1}{3}$ kW·h×3000r/(kW·h)＝1000r"
+    },
+    {
+     "step": 17,
+     "text": "（4）[4]因为本装置启动的电流是一定的，因此，可在电路中串联一个滑动变阻器通过改变电阻来改变电流，可以通过将控制电路的电源改为可调压电源来实现对其控制。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "安培定则及其应用",
+    "knowledge_points": [
+     "安培定则及其应用",
+     "欧姆定律的应用",
+     "电能表的读数及电能的求解",
+     "电功率的计算及应用",
+     "电磁继电器的构造及原理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e08a3e853cab4cb5925c24fecb9796aa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "(1)如图所示，通电螺线管的上端为极；（选填“N”或“S”）(2)如图所示，两个相同瓶子的瓶口相对，之间用一块玻璃板隔开，上面的瓶中装有空气，下面的瓶中装有密度比空气大的红棕色二氧化氮气体。​​​​​​​‌抽掉玻璃板后，可以看到，两个瓶中的气体会混合在一起，最后颜色变得均匀，这属于现象。",
+   "options": [],
+   "answer": {
+    "value": "S   ；  扩散",
+    "expected": "S   ；  扩散"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)[1]电流从螺线管的上端流入，下端流出，根据螺线管的线圈绕向，再利用安培定则即可确定螺线管的下端为N极，则上端为S极。"
+    },
+    {
+     "step": 2,
+     "text": "(2)[2]抽掉玻璃板后，可看到两种气体逐渐混合在一起，颜色变得均匀，这是分子运动的结果，是扩散现象。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "安培定则及其应用",
+    "knowledge_points": [
+     "安培定则及其应用",
+     "扩散现象"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:954b946dbb5145e391e5740415fd08c1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，请根据通电螺线管中的电流方向，判断通电螺线管的左端是极。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "N",
+    "expected": "N"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，电流从螺线管右端流入，左端流出；根据安培定则，用右手握住螺线管，四指的的环绕方向为螺线管中电流的方向，大拇指指向的一端就是螺线管的N极，即左端为螺线管的N极。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "安培定则及其应用",
+    "knowledge_points": [
+     "安培定则及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d8b4650345104ead9a9e17ebf01573f8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "巨磁电阻（GMR）效应是指某些材料的电阻值随外磁场减小而增大的现象。​​​​​​​‌如图所示，闭合开关S_{1}和S_{2}，通电螺线管的左端是极。若要使电流表示数增大，滑动变阻器应向移动。（填“左”或“右”），此时灯泡的亮度（填“变暗”、“变亮”、“不变”）。",
+   "options": [],
+   "answer": {
+    "value": "S；左；不变",
+    "expected": "S；左；不变"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据右手螺旋定则可知，当开关闭合时，螺线管的左端是S极。"
+    },
+    {
+     "step": 2,
+     "text": "由图示可知，当电流表示数变大时，应是右侧电路中的总电阻变小时，也就是巨磁电阻变小，即它所处的磁场增大时，所以应向左移动滑片增大电流使螺线管的磁性增强。"
+    },
+    {
+     "step": 3,
+     "text": "灯泡与巨磁电阻是并联的，所以对灯泡不会造成影响，故灯泡的亮度是不变的。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "安培定则及其应用",
+    "knowledge_points": [
+     "安培定则及其应用",
+     "电磁铁在实际生活中的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:04df9804c1654dcdb66a94bf8f92abcc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "阅读下面的短文，回答问题。​​​​​​​‌电动自动玻璃门小明进入商场时，发现商场大门采用的是电动自动玻璃门。当小明靠近玻璃门时，玻璃门A、B自动滑向两侧开门，如图甲箭头方向所示；无人通行时，玻璃门自动关闭。电动自动玻璃门装置中的电路如图乙所示。控制电路主要元件：电磁铁（不计电磁铁线圈的电阻）、电源（电压恒定为U₁）、红外线传感器R、定值电阻R_{1}=120Ω工作电路主要元件：静触点a、动触点b、电源（电压恒定为 $U₂=24V$ ）电动机。当电磁铁线圈中的电流为50mA时，衔铁刚好被吸下，动触点b与静触点α接触，电动机开始工作，玻璃门被打开。红外线传感器R的电阻随人体到大门的距离L的变化关系如图丙所示。（1）小明走近玻璃门的过程中，在玻璃门上所成像的大小（选填“变大”“变小”或“不变”）；当小明走到距离玻璃门L=2m时，刚好触发电动机工作，带动左右两扇玻璃门滑向两侧而开门，若玻璃门滑动过程中小明不动，则他的像的位置（选填“不变”或“改变”）；通过计算，控制电路的电源电压U₁为V。（2）闭合开关S时，电磁铁上端是极。（3）若将一个电压表并联在R两端，则电压表示数U_{R}随L的变化关系式为。",
+   "options": [],
+   "answer": {
+    "value": "不变；不变；12；N； $U{{}_{R}}=\\begin{cases}\\frac {12L+12}{4+L}（0⩽L⩽4{\\rm{m}}）\\\\7.5{\\rm{V}}（L>4{\\rm{m}}）\\end{cases}$",
+    "values": [
+     "不变；不变；12；N； $U{{}_{R}}=\\begin{cases}\\frac {12L+12}{4+L}（0⩽L⩽4{\\rm{m}}）\\\\7.5{\\rm{V}}（L>4{\\rm{m}}）\\end{cases}$"
+    ],
+    "expected": "不变；不变；12；N； $U{{}_{R}}=\\begin{cases}\\frac {12L+12}{4+L}（0⩽L⩽4{\\rm{m}}）\\\\7.5{\\rm{V}}（L>4{\\rm{m}}）\\end{cases}$",
+    "reference": "不变；不变；12；N； $U{{}_{R}}=\\begin{cases}\\frac {12L+12}{4+L}（0⩽L⩽4{\\rm{m}}）\\\\7.5{\\rm{V}}（L>4{\\rm{m}}）\\end{cases}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）平面镜所成的是正立、等大的虚像，当小明走近玻璃门的过程中，小明的大小不变，则他所成的像的大小不变。"
+    },
+    {
+     "step": 2,
+     "text": "平面镜所成的像与物体关于镜面对称，玻璃门滑向两侧过程中，小明相对玻璃门所在的对称面的位置不变，则其所成的像位置不变。"
+    },
+    {
+     "step": 3,
+     "text": "由丙知当L为2m时，R=120Ω，此时电路中的总电阻为"
+    },
+    {
+     "step": 4,
+     "text": "$R{{}_{总}}=R+R{{}_{1}}{\\rm{=}}120{\\rm{Ω}}+120{\\rm{Ω}}=240{\\rm{Ω}}$"
+    },
+    {
+     "step": 5,
+     "text": "控制电路的电源电压U₁为"
+    },
+    {
+     "step": 6,
+     "text": "$U{{}_{1}}=IR{{}_{总}}=50\\times 10{^{-3}}{\\rm{A}}\\times 240{\\rm{Ω}}=12{\\rm{V}}$"
+    },
+    {
+     "step": 7,
+     "text": "（2）通电后电流从电磁铁的下端流入，上端流出，根据安培定则可判断电磁铁的上端为N极。"
+    },
+    {
+     "step": 8,
+     "text": "（3）由图丙可知，R与L的数学关系为"
+    },
+    {
+     "step": 9,
+     "text": "$R=40L+40(4{\\rm{m}}⩾L⩾0)$    ①"
+    },
+    {
+     "step": 10,
+     "text": "根据串联电路的分压规律有"
+    },
+    {
+     "step": 11,
+     "text": "$\\frac {U{{}_{{\\rm{R}}}}}{U{{}_{1}}-U{{}_{{\\rm{R}}}}}=\\frac {R}{R{{}_{1}}}$"
+    },
+    {
+     "step": 12,
+     "text": "将U_{1}=12V，R_{1}=120Ω，代入化简得"
+    },
+    {
+     "step": 13,
+     "text": "$U{{}_{{\\rm{R}}}}=\\frac {12R}{120+R}$ ； ②"
+    },
+    {
+     "step": 14,
+     "text": "将①式代入②式得"
+    },
+    {
+     "step": 15,
+     "text": "$U{{}_{{\\rm{R}}}}=\\frac {12L+12}{4+L}(4{\\rm{m}}⩾L⩾0)$"
+    },
+    {
+     "step": 16,
+     "text": "当L>4m时，R不再改变，始终为200Ω，则"
+    },
+    {
+     "step": 17,
+     "text": "$U{{}_{{\\rm{R}}}}=\\frac {U{{}_{1}}}{R+R{{}_{1}}}\\times R=\\frac {12{\\rm{V}}}{200{\\rm{Ω}}+120{\\rm{Ω}}}\\times 200{\\rm{Ω}}=7.5{\\rm{V}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "安培定则及其应用",
+    "knowledge_points": [
+     "安培定则及其应用",
+     "平面镜成像的特点、原理及现象",
+     "欧姆定律的应用",
+     "电路的动态分析"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:76f7ed2d6f274f9e8e52cdca3fa71e5e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "阅读短文，回答问题∶干簧管干簧管也叫干簧继电器，其外壳是一只密封的玻璃管，管内充有某种惰性气体。​​​​​​​‌比一般机械开关结构简单，体积小，工作寿命长，它又有抗负载冲击能力强的特点，工作可靠性很高，有单触点和双触点之分。单触点干簧管结构如图甲，其中磁簧片是一种有弹性的薄铁片，被固定于玻璃管上。双触点干簧管结构如图乙，装有A。B和C三块簧片，A的端点与C的端点是固定端点，B的端点是自由端点，正常时B的端点在自身弹力作用下与A的端点接触，当绕在干簧管上的线圈通电时，如图丙所示，B的端点与C的端点分别被磁化而相互吸引，当吸引力大于B的弹力时，B与A的端点分开，并与C的端点接触。而当B与C的吸引力减小到一定程度时，B在弹力的作用下与C的端点分开，重新恢复与A的端点接触。请回答下列问题∶（1）在图丙中，若要使螺线管的右端为N极，则电源左端是极。（2）如图丁所示，当将一个条形磁铁与干簧管平行放置时，干簧管的两磁簧片被磁化，则磁簧片ab的b端为极；磁簧片cd的c端为极。（3）干簧管在工作中所利用的电磁现象不包括",
+   "options": [],
+   "answer": {
+    "value": "负；N；S；B；红；绿；",
+    "values": [
+     "负；N；S；B；红；绿；"
+    ],
+    "expected": "负；N；S；B；红；绿；",
+    "reference": "负；N；S；B；红；绿；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)[1]螺线管的右端为N极，右手握住螺线管，大拇指朝右，电流从左侧流进，左侧流出，所以电源的右端是负极。"
+    },
+    {
+     "step": 2,
+     "text": "(2)[2][3]磁簧片ab的a端靠近条形磁铁的N极，所以a端是S极，则b端是N极；磁簧片cd的d端靠近条形磁铁的S极，所以d端是N极，则c端是S极。异名磁极相互吸引。"
+    },
+    {
+     "step": 3,
+     "text": "(3)[4] S闭合时，控制电路接通，线圈产生磁场，舌簧被磁化，在两舌簧端面形成异名磁极，因相互吸引而吸合，于是工作电路接通，S断开时，两舌簧退磁，在弹力作用下分开，工作电路断开。故该装置中利用了电流的磁效应、磁化及磁极间的相互作用。没有利用磁场对电流的作用。故选B。"
+    },
+    {
+     "step": 4,
+     "text": "(4)[5][6]当水面上升到最高水位A处时，条形磁铁位于干簧管2的右边，此时两个磁簧片被磁化后，由于是异名磁极相互吸引而相互接触，此时接通电路, 红灯发光电铃响；当水面下降到最低水位B处时，条形磁铁位于干簧管1的右边，此时两个磁簧片被磁化后，由于是异名磁极相互吸引而相互接触，此时接通电路，绿灯发光电铃响。"
+    },
+    {
+     "step": 5,
+     "text": "(5)[7]电池、光敏电阻与开关及干簧管继电器开关的里面两个接线构成一个回路;而另一组电池、蜂鸣器与干簧管继电器开关外面线圈的两个接线构成又一个回路。当有光照时，光敏电阻变小，使得干簧管继电器开关存在磁场，导致开关接通，最终使得蜂鸣器发声，如图所示："
+    },
+    {
+     "step": 6,
+     "text": "。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "安培定则及其应用",
+    "knowledge_points": [
+     "安培定则及其应用",
+     "电路图设计",
+     "磁极间的相互作用",
+     "电流的磁效应"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f0b0b13d5b104254bbc507480179eef8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "阅读短文，回答问题：观光电梯电梯是一种用于多层建筑乘人或载物的运输工具。​​​​​​​‌电梯的简易结构如图甲所示。电梯轿厢和配重分别挂在主电动机的两侧，在电梯半载时，轿厢总重和配重的重力基本相等。满载上升时，主电动机提供动力，驱动轿厢。如图乙所示，为某商业大厦安装的观光电梯，其相关参数如上表。为了安全，电梯设置了超载自动报警系统，其工作原理如图丙所示。控制电路的电源电压U为12V，压力传感器的电阻R与所受压力F的关系图象如图丁所示，电磁继电器阻值可忽略。当电流大于0.2A时，会启动警报系统，同时无论如何按压电梯控制器，门电动机均不工作。此外，电梯需经常保养，“运行频次比ω”是电梯养护的重要指标，ω一般用电梯每天平均待机时间与运行时间之比来表示。(1)为便于观光，电梯的外壁采用玻璃材料，主要是因为玻璃有较好的性。该观光电梯配重的重力约为N。（g＝10N/kg）(2)下列有关该电梯的说法中，正确的是。",
+   "options": [],
+   "answer": {
+    "value": "透光； 7000； C； 上升； 大于；； 20； 小； 3.8",
+    "values": [
+     "透光； 7000； C； 上升； 大于；； 20； 小； 3.8"
+    ],
+    "expected": "透光； 7000； C； 上升； 大于；； 20； 小； 3.8",
+    "reference": "透光； 7000； C； 上升； 大于；； 20； 小； 3.8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)[1]乘客在随电梯竖直上升的过程中，可透过玻璃欣赏到楼外美丽的城市景色，所以为便于观光，电梯的外壁采用玻璃材料，主要是因为玻璃有较好的透光性。"
+    },
+    {
+     "step": 2,
+     "text": "[2]轿厢的重力为"
+    },
+    {
+     "step": 3,
+     "text": "G_{轿厢}＝mg＝500kg×10N/kg＝5000N"
+    },
+    {
+     "step": 4,
+     "text": "电梯半载时"
+    },
+    {
+     "step": 5,
+     "text": "G_{半载}=12G_{最大}=12×4000N＝2000N"
+    },
+    {
+     "step": 6,
+     "text": "由题意知，配重的重力"
+    },
+    {
+     "step": 7,
+     "text": "G_{配}＝G_{轿厢}+G_{半载}＝5000N+2000N＝7000N"
+    },
+    {
+     "step": 8,
+     "text": "(2)[3]A．主电机与钢丝绳之间的摩擦使钢丝绳上升，该摩擦属于有益摩擦，故A错误；"
+    },
+    {
+     "step": 9,
+     "text": "B．超载自动报警系统报警时，电流从电磁铁的右端导线流入，利用安培定则判断出电磁铁的右端为N极，左端为S极，故B错误；"
+    },
+    {
+     "step": 10,
+     "text": "C．电梯满载上行时，钢丝绳对轿厢由向上的拉力，所以电动机需顺时针转动对其产生向上的摩擦力，故C正确；"
+    },
+    {
+     "step": 11,
+     "text": "D．报警电铃的工作原理是电的磁效应，故D错误。"
+    },
+    {
+     "step": 12,
+     "text": "故选C。"
+    },
+    {
+     "step": 13,
+     "text": "(3)[4][5]当站在上升的B电梯里的乘客看到A电梯在上升，此时B电梯里的乘客以自己的电梯为参照物，可推知A电梯在 上升，且速度大于B电梯的速度。"
+    },
+    {
+     "step": 14,
+     "text": "(4)[6]①由题意可知，当电梯超载时，压力增大，控制电路电阻减小，电磁铁的磁性增强，将衔铁吸向左侧，动触点与左侧触电接触，电铃所在的电路接通，电铃工作，发出报警声；当电梯未超载时，压力较小，控制电路电阻较大，电磁铁的磁性较弱，在弹簧的作用下，动触点与右侧触电接触，电动机所在的电路接通，电动机工作，电梯正常运行；电路如图所示："
+    },
+    {
+     "step": 15,
+     "text": "。"
+    },
+    {
+     "step": 16,
+     "text": "[7]②当电梯刚好满载时，即压力传感器所受压力F＝G_{最大}＝4000N；由图象可知，压力传感器的电阻R＝40Ω，由欧姆定律得，电路总电阻为"
+    },
+    {
+     "step": 17,
+     "text": "$R{{}_{总}}=\\frac {U}{I}=\\frac {{\\rm{1}}{\\rm{2}}{\\rm{V}}}{{\\rm{0}}{\\rm{.}}{\\rm{2}}{\\rm{A}}}={\\rm{2}}{\\rm{4}}{\\rm{Ω}}$"
+    },
+    {
+     "step": 18,
+     "text": "根据串联电路电阻特点可知，R_{0}的阻值为"
+    },
+    {
+     "step": 19,
+     "text": "R_{0}＝R_{总}﹣R＝60Ω﹣40Ω＝20Ω"
+    },
+    {
+     "step": 20,
+     "text": "[8]当电梯未满载时，压力传感器所受压力变小，由图象可知，压力传感器的电阻变大，由于电梯报警时的电流和电源电压不变，根据 $R{{}_{总}}=\\frac {U}{I}$ 可知，电路总电阻不变，则说明R_{0}的阻值变小。"
+    },
+    {
+     "step": 21,
+     "text": "(5)[9]由 $P=\\frac {W}{t}$ 得，电梯运行消耗的电能为"
+    },
+    {
+     "step": 22,
+     "text": "W_{运行}＝P_{额}t_{运行}＝25kW×t_{运行}"
+    },
+    {
+     "step": 23,
+     "text": "电梯待机消耗的电能为"
+    },
+    {
+     "step": 24,
+     "text": "W_{待机}＝P_{待机}t_{待机}＝1kW×t_{待机}"
+    },
+    {
+     "step": 25,
+     "text": "则电梯平均每天消耗的电能为"
+    },
+    {
+     "step": 26,
+     "text": "W＝W_{运行}+W_{待机}"
+    },
+    {
+     "step": 27,
+     "text": "即"
+    },
+    {
+     "step": 28,
+     "text": "25kW×t_{运行}+1kW×t_{待机}＝72kW•h"
+    },
+    {
+     "step": 29,
+     "text": "t_{运行}+t_{待机}＝12h"
+    },
+    {
+     "step": 30,
+     "text": "联立可解得"
+    },
+    {
+     "step": 31,
+     "text": "t_{运行}＝2.5h，t_{待机}＝9.5h"
+    },
+    {
+     "step": 32,
+     "text": "则该观光电梯的“运行频次比”为"
+    },
+    {
+     "step": 33,
+     "text": "$ω=\\frac {t{{}_{待机}}}{t{{}_{运行}}}=\\frac {{\\rm{9}}{\\rm{.}}{\\rm{5}}{\\rm{h}}}{{\\rm{2}}{\\rm{.}}{\\rm{5}}{\\rm{h}}}=3.8$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "安培定则及其应用",
+    "knowledge_points": [
+     "安培定则及其应用",
+     "物质的物理属性",
+     "欧姆定律的应用",
+     "电功与电能的计算",
+     "电流的磁效应"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7413dbbe748e4c9b91e88a92e080871a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "根据图中的电流方向，可知通电螺线管的端是N极。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "A",
+    "expected": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用右手握住螺线管，四指的方向和电流方向相同，那么大拇指所指的A端即为螺线管的N极。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "安培定则及其应用",
+    "knowledge_points": [
+     "安培定则及其应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

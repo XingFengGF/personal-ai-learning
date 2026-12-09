@@ -1,0 +1,82 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f2cdcdf2cd3f496cafeeafe7227bf00c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）已知代数式： $\\frac {1}{2}x{^{a-1}}y{^{3}}$ 与 $-3x{^{-b}}y{^{2a+b}}$ 可以合并，则 $a=$ _， $b=$ _．（2）先化简，再求值： $\\frac {a{^{2}}-6ab+9b{^{2}}}{a{^{2}}-2ab}\\div \\left ({\\frac {5b{^{2}}}{a-2b}-a-2b}\\right )$ ，其中 $a$ 和 $b$ 为（1）中的值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "${\\rm （1）2，}-1$ ； ${\\rm （2）}\\frac {3b-a}{a\\left ({3b+a}\\right )}$ ， $\\frac {5}{2}$",
+    "values": [
+     "${\\rm （1）2，}-1$ ； ${\\rm （2）}\\frac {3b-a}{a\\left ({3b+a}\\right )}$ ， $\\frac {5}{2}$"
+    ],
+    "expected": "${\\rm （1）2，}-1$ ； ${\\rm （2）}\\frac {3b-a}{a\\left ({3b+a}\\right )}$ ， $\\frac {5}{2}$",
+    "reference": "${\\rm （1）2，}-1$ ； ${\\rm （2）}\\frac {3b-a}{a\\left ({3b+a}\\right )}$ ， $\\frac {5}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵代数式： $\\frac {1}{2}x{^{a-1}}y{^{3}}$ 与 $-3x{^{-b}}y{^{2a+b}}$ 可以合并，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\frac {1}{2}x{^{a-1}}y{^{3}}$ 与 $-3x{^{-b}}y{^{2a+b}}$ 是同类项，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $a-1=-b$ ， $2a+b=3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得： $a=2$ ， $b=-1$ ；"
+    },
+    {
+     "step": 5,
+     "text": "${\\rm （2）}\\frac {a{^{2}}-6ab+9b{^{2}}}{a{^{2}}-2ab}\\div \\left ({\\frac {5b{^{2}}}{a-2b}-a-2b}\\right )$"
+    },
+    {
+     "step": 6,
+     "text": "$=\\frac {{\\left({a-3b}\\right)^{2}}}{a\\left ({a-2b}\\right )}\\div \\left [\\frac {5b{^{2}}}{a-2b}-\\frac {\\left ({a-2b}\\right )\\left ({a+2b}\\right )}{a-2b}\\right ]$"
+    },
+    {
+     "step": 7,
+     "text": "$=\\frac {{\\left({a-3b}\\right)^{2}}}{a\\left ({a-2b}\\right )}\\div \\frac {9b{^{2}}-a{^{2}}}{a-2b}$"
+    },
+    {
+     "step": 8,
+     "text": "$=\\frac {{\\left({a-3b}\\right)^{2}}}{a\\left ({a-2b}\\right )}\\cdot \\frac {a-2b}{\\left ({3b-a}\\right )\\left ({3b+a}\\right )}$"
+    },
+    {
+     "step": 9,
+     "text": "$=\\frac {3b-a}{a\\left ({3b+a}\\right )}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "由（1）可得 $a=2$ ， $b=-1$ ，原式 $=\\frac {3\\times \\left ({-1}\\right )-2}{2\\times \\left [3\\times \\left ({-1}\\right )+2\\right ]}=\\frac {-5}{-2}=\\frac {5}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "代入消元法解二元一次方程组",
+    "knowledge_points": [
+     "代入消元法解二元一次方程组",
+     "同类项",
+     "分式化简求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

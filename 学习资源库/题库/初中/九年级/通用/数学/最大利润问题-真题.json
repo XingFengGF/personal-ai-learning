@@ -1,0 +1,109 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2c94f00831fe4ac3a02871d72ba054bd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "小李回乡创业，销售一种批发价为4元/千克的水产品．根据市场调查发现，此种水产品的年销售量y（万千克）与售价x（元/千克）之间的关系如图所示：（1）求出销售此种水产品的年销售量y与售价x之间的函数表达式；​​​​​​​‌（2）市场调查还发现：销售此种水产品需要先投入成本10万元（不含以批发价购入这种水产品所需资金），如果市场管理部门规定此种水产品的销售价不准超过20元/千克，求销售此种水产品售价为多少元时，获得的年利润最大？最大年利润是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）y＝ $\\begin{cases}-x+21(415)\\end{cases}$ ；（2）销售此种水产品售价为20元时，获得的年利润最大，最大年利润是70万元",
+    "values": [
+     "（1）y＝ $\\begin{cases}-x+21(415)\\end{cases}$ ；（2）销售此种水产品售价为20元时，获得的年利润最大，最大年利润是70万元"
+    ],
+    "expected": "（1）y＝ $\\begin{cases}-x+21(415)\\end{cases}$ ；（2）销售此种水产品售价为20元时，获得的年利润最大，最大年利润是70万元",
+    "reference": "（1）y＝ $\\begin{cases}-x+21(415)\\end{cases}$ ；（2）销售此种水产品售价为20元时，获得的年利润最大，最大年利润是70万元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）当4＜x⩽15时，设函数解析式为y＝kx+b，将（4，17），（15，6）代入得："
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}17=4k+b\\\\6=15k+b\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $\\begin{cases}k=-1\\\\b=21\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴y＝﹣x+21；"
+    },
+    {
+     "step": 5,
+     "text": "当x＞15时，y＝5．"
+    },
+    {
+     "step": 6,
+     "text": "∴年销售量y与售价x之间的函数表达式为：y＝ $\\begin{cases}-x+21(415)\\end{cases}$ ."
+    },
+    {
+     "step": 7,
+     "text": "（2）设获得的年利润为w万元，则由题意得："
+    },
+    {
+     "step": 8,
+     "text": "当4＜x⩽15时，"
+    },
+    {
+     "step": 9,
+     "text": "w＝（x﹣4）（﹣x+21）﹣10"
+    },
+    {
+     "step": 10,
+     "text": "＝﹣（x﹣12.5）^{2}+62.25，"
+    },
+    {
+     "step": 11,
+     "text": "∵二次项系数为﹣1＜0，"
+    },
+    {
+     "step": 12,
+     "text": "∴当x＝12.5时，w有最大值，为62.25万元；"
+    },
+    {
+     "step": 13,
+     "text": "当15＜x⩽20时，"
+    },
+    {
+     "step": 14,
+     "text": "w＝（x﹣4）×5﹣10＝5x﹣30，"
+    },
+    {
+     "step": 15,
+     "text": "∴当x＝20时，w有最大值，为70万元，"
+    },
+    {
+     "step": 16,
+     "text": "∵70＞62.25，"
+    },
+    {
+     "step": 17,
+     "text": "∴销售此种水产品售价为20元时，获得的年利润最大，最大年利润是70万元．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "最大利润问题",
+    "knowledge_points": [
+     "最大利润问题",
+     "销售问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

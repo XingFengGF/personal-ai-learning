@@ -1,0 +1,677 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f49f3e1314644ebc994d98d2ee465032",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图在Rt△ABC中，∠C=90°，AC=8，AB=10．(1)用尺规作图作AB的垂直平分线EF，交AB于点E，交AC于点F（保留作图痕迹,不要求写作法）；​​​​​​​‌(2)在（1）的条件下，求EF的长度；",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析；(2) $\\frac {15}{4}$ ；",
+    "values": [
+     "(1)见解析；(2) $\\frac {15}{4}$ ；"
+    ],
+    "expected": "(1)见解析；(2) $\\frac {15}{4}$ ；",
+    "reference": "(1)见解析；(2) $\\frac {15}{4}$ ；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，分别以点A、B为圆心，以AB长为半径作弧交AB两侧于点M、N，连接MN交AB于E，交AC于F；"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：∵ $\\angle ACB=90{}^\\circ $ ， $AC=8$ ， $AB=10$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BC=\\sqrt {AB{^{2}}-AC{^{2}}}=\\sqrt {10{^{2}}-8{^{2}}}=6$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $EF$ 垂直平分线段 $AB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AE=EB=5$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle A=\\angle A$ ， $\\angle AEF=\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ ${\\rm{Δ}}AEF∽{\\rm{Δ}}ACB$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {AE}{AC}=\\frac {EF}{CB}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {5}{8}=\\frac {EF}{6}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $EF=\\frac {15}{4}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作线段垂直平分线",
+    "knowledge_points": [
+     "尺规作图——作线段垂直平分线",
+     "相似三角形的判定与性质综合",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:600016de615f44048b919cd6ac9a6e85",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某地举办中学生科技创新夏令营，小梧的团队要用轻型材料搭建几何艺术小展区，他们参考了各种屋顶桁架结构设计了含有“自相似形”的展区顶棚．顶棚由2个等腰三角形（顶角为钝角）桁架组成，他们要在每个桁架（如图的 $△CAB$ ）的左右两侧斜梁 $AC$ ， $BC$ 和横梁 $AB$ 之间对称安装若干连接杆，其中在左侧的操作步骤如下：①在横梁上确定点 $P{{}_{1}}$ ，使 $\\vartriangle P{{}_{1}}AC$ 与 $△CAB$ 相似，且 $P{{}_{1}}$ 与点 $C$ 对应，得到连接杆 $P{{}_{1}}C$ ；②在斜梁上确定点 $P{{}_{2}}$ ，使 $\\vartriangle P{{}_{2}}AP{{}_{1}}$ 与 $△CAB$ 相似，且 $P{{}_{2}}$ 与点 $C$ 对应，得到连接杆 $P{{}_{2}}P{{}_{1}}$ ；③在横梁上确定点 $P{{}_{3}}$ ，使 $\\vartriangle P{{}_{3}}AP{{}_{2}}$ 与 $△CAB$ 相似，且 $P{{}_{3}}$ 与点 $C$ 对应，得到连接杆 $P{{}_{3}}P{{}_{2}}$ ；……依此类推．（1）如图是桁架的平面设计图，请在该图中作出点 $P{{}_{1}}$ ；（作图要求：尺规作图，不写作法，保留作图痕迹）（2）若他们设计的桁架斜梁长度为 $3{\\rm{m}}$ ，且与横梁夹角为 $30{}\\degree $ ．根据测算，为确保安全性和稳定性，每个桁架的左右两侧至少要各安装2个连接杆，每个桁架配 $5.​​​​​​​‌2{\\rm{m}}$ 的连接杆材料是否够用？请说明理由；（3）从数学的角度，上述操作可不断进行．设 $∠CAB$ 为 $α$ ， $CA$ 为 $p$ ，直接写出表示左侧连接杆的线段的长度变化规律的代数式．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2）不够用；理由见详解（3） $P{{}_{n}}P{{}_{n-1}}=\\frac {p}{{\\left({2{\\rm{c}}{\\rm{o}}{\\rm{s}}α}\\right)^{n}}}$",
+    "values": [
+     "（1）见详解（2）不够用；理由见详解（3） $P{{}_{n}}P{{}_{n-1}}=\\frac {p}{{\\left({2{\\rm{c}}{\\rm{o}}{\\rm{s}}α}\\right)^{n}}}$"
+    ],
+    "expected": "（1）见详解（2）不够用；理由见详解（3） $P{{}_{n}}P{{}_{n-1}}=\\frac {p}{{\\left({2{\\rm{c}}{\\rm{o}}{\\rm{s}}α}\\right)^{n}}}$",
+    "reference": "（1）见详解（2）不够用；理由见详解（3） $P{{}_{n}}P{{}_{n-1}}=\\frac {p}{{\\left({2{\\rm{c}}{\\rm{o}}{\\rm{s}}α}\\right)^{n}}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：点 $P{{}_{1}}$ 如图所示；"
+    },
+    {
+     "step": 2,
+     "text": "；"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：如图，作 $CD\\bot AB$ 于点 $D$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AC=BC=3$ ， $\\mathrm{∠}A=\\mathrm{∠}B=30{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AD=AC\\cdot {\\cos}30{}\\degree =\\frac {3\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AB=2AD=3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $\\vartriangle P{{}_{1}}AC∽△CAB$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {P{{}_{1}}C}{BC}=\\frac {AC}{AB}$ ，即 $\\frac {P{{}_{1}}C}{3}=\\frac {3}{3\\sqrt {3}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $P{{}_{1}}C=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $P{{}_{1}}A=P{{}_{1}}C=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $\\vartriangle P{{}_{2}}AP{{}_{1}}∽△CAB$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\frac {P{{}_{1}}P{{}_{2}}}{BC}=\\frac {AP{{}_{1}}}{AB}$ ，即 $\\frac {P{{}_{1}}P{{}_{2}}}{3}=\\frac {\\sqrt {3}}{3\\sqrt {3}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $P{{}_{1}}P{{}_{2}}=1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "根据题意需要连接杆的长度为 $2\\left ({P{{}_{1}}C+P{{}_{2}}P{{}_{1}}}\\right )=2\\sqrt {3}+2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $2\\sqrt {3}+2>5.2$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴每个桁架配 $5.2{\\rm{m}}$ 的连接杆材料不够用；"
+    },
+    {
+     "step": 18,
+     "text": "（3）解：∵ $AC=BC=p$ ， $\\angle A=\\angle B=α$ ，如图，作 $CD\\bot AB$ 于点 $D$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $AD=AC\\cdot {\\cos}α=p{\\cos}α$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $AB=2AD=2p{\\cos}α$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $\\vartriangle P{{}_{1}}AC∽△CAB$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {P{{}_{1}}C}{BC}=\\frac {AC}{AB}$ ，即 $\\frac {P{{}_{1}}C}{p}=\\frac {p}{2p{\\cos}α}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $P{{}_{1}}C=\\frac {p}{2{\\cos}α}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $P{{}_{1}}A=P{{}_{1}}C=\\frac {p}{2{\\cos}α}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $\\vartriangle P{{}_{2}}AP{{}_{1}}∽△CAB$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\frac {P{{}_{1}}P{{}_{2}}}{BC}=\\frac {AP{{}_{1}}}{AB}$ ，即 $\\frac {P{{}_{1}}P{{}_{2}}}{p}=\\frac {\\frac {p}{2{\\cos}α}}{2p{\\cos}α}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $P{{}_{1}}P{{}_{2}}=\\frac {p}{{\\left({2{\\cos}α}\\right)^{2}}}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\cdots $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $P{{}_{n}}P{{}_{n-1}}=\\frac {p}{{\\left({2{\\rm{c}}{\\rm{o}}{\\rm{s}}α}\\right)^{n}}}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作线段垂直平分线",
+    "knowledge_points": [
+     "尺规作图——作线段垂直平分线",
+     "规律型：图形的变化类",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2d63741f375149e7b65fdf81fdedc123",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $∠C$ 是钝角．(1)实践与操作：用尺规作图法，作 $AC$ 的垂直平分线交 $AB$ 于点D，作 $BC$ 的垂直平分线交 $AB$ 于点E；​​​​​​​‌（保留作图痕迹，不要求写作法）(2)应用与计算：在（1）的条件下，连接 $DC$ ， $EC$ ，若 $\\angle A=24{}\\degree ,\\angle B=37{}\\degree $ ，求 $∠DCE$ 的大小．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $58{}\\degree $",
+    "values": [
+     "(1)见解析(2) $58{}\\degree $"
+    ],
+    "expected": "(1)见解析(2) $58{}\\degree $",
+    "reference": "(1)见解析(2) $58{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图1，垂直平分线及交点D，E即为所求．"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：由垂直平分线的性质可得， $DA=DC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ACD=\\angle A=24{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "同理， $\\angle ECB=\\angle B=37{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "在 $\\vartriangle ABC$ 中， $\\angle ACB=180{}\\degree -\\angle A-\\angle B=119{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle DCE=\\angle ACB-\\angle ACD-\\angle ECB=58{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作线段垂直平分线",
+    "knowledge_points": [
+     "尺规作图——作线段垂直平分线",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1e7aaa0aa88a42f3b9b8200347affb8c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，在平行四边形 $ABCD$ 中， $BD$ 是对角线．（1）实践与操作：利用尺规作线段 $BD$ 的垂直平分线，交 $AD$ 于点E，交 $BC$ 于点F（要求：保留作图痕迹，不写作法）；​​​​​​​‌（2）猜想与证明：连接 $BE$ ， $DF$ ，判断四边形 $BEDF$ 的形状，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2）四边形 $BEDF$ 为菱形，理由见详解",
+    "values": [
+     "（1）见详解（2）四边形 $BEDF$ 为菱形，理由见详解"
+    ],
+    "expected": "（1）见详解（2）四边形 $BEDF$ 为菱形，理由见详解",
+    "reference": "（1）见详解（2）四边形 $BEDF$ 为菱形，理由见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，直线 $EF$ 即为所求．"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：四边形 $BEDF$ 是菱形，"
+    },
+    {
+     "step": 4,
+     "text": "理由：∵ $EF$ 垂直平分 $BD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $BE=DE$ ， $BO=DO$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵四边形 $ABCD$ 为平行四边形，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AD\\mathrm{/\\mskip-4mu/}BC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $DE/\\mskip-4mu/BF$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ODE=\\angle OBF$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\angle DEO=\\angle BFO$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\vartriangle DOE=\\vartriangle BOF\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $DE=BF$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴四边形 $BEDF$ 为平行四边形，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $DE=BE$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴平行四边形 $BEDF$ 是菱形．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作线段垂直平分线",
+    "knowledge_points": [
+     "尺规作图——作线段垂直平分线",
+     "平行四边形的判定与性质",
+     "菱形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:220b12ea589f4ce5884943bcdf5641df",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知：线段 $a$ 和 $\\angle 1$ ．求作：菱形 $ABCD$ ，使对角线 $AC=a$ ， $\\angle BAD=\\angle 1$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "见解析",
+    "values": [
+     "见解析"
+    ],
+    "expected": "见解析",
+    "reference": "见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，菱形 $ABCD$ 即为所求，使对角线 $AC=a$ ， $\\angle BAD=\\angle 1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作线段垂直平分线",
+    "knowledge_points": [
+     "尺规作图——作线段垂直平分线",
+     "尺规作图——作角",
+     "菱形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c1f8bf93d0d14057ba1d50b4a28fe797",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，已知 $\\angle PAQ$ 及边 $AP$ 上一点 $C$ ．(1)用无刻度直尺和圆规在射线 $AQ$ 上求作点 $O$ ，使得 $\\angle COQ=2\\angle CAQ$ （保留作图痕迹，写出必要的文字说明）；​​​​​​​‌(2)在（1）的条件下，以点 $O$ 为圆心， $OA$ 为半径的圆交射线 $AQ$ 于点 $B$ ，用无刻度直尺和圆规在射线 $CP$ 上求作点 $M$ ，使点 $M$ 到点 $C$ 的距离与点 $M$ 到射线 $AQ$ 的距离相等（保留作图痕迹，写出必要的文字说明）；",
+   "options": [],
+   "answer": {
+    "value": "(1)见详解(2)见详解",
+    "values": [
+     "(1)见详解(2)见详解"
+    ],
+    "expected": "(1)见详解(2)见详解",
+    "reference": "(1)见详解(2)见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，作 $AC$ 的垂直平分线交 $AB$ 于 $O$ ，"
+    },
+    {
+     "step": 2,
+     "text": "由垂直平分线的性质可知， $OC=OA$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle CAQ=\\angle OCA$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle COQ=\\angle CAQ+\\angle OCA=2\\angle CAQ$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle COQ=2\\angle CAQ$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴点 $O$ 即为所作；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：如图，作 $\\angle CBQ$ 的角平分线交 $AP$ 于 $M$ ，"
+    },
+    {
+     "step": 9,
+     "text": "则 $\\angle CBM=\\angle MBQ$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because OA=OC=OB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle OCB=\\angle OBC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "又 ∵ $\\angle CAQ+\\angle OCA+\\angle OCB+\\angle OBC=180{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle ACB=\\angle OCA+\\angle OCB=90{}\\degree $ ，即 $CM\\bot BC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "如图，作 $MH\\bot BQ$ 于 $H$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle MHB=\\angle MCB=90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore MH=CM$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴点 $M$ 即为所作．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作线段垂直平分线",
+    "knowledge_points": [
+     "尺规作图——作线段垂直平分线",
+     "角平分线的性质",
+     "尺规作图——作角平分线",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:aefab738813640d4a6e519b6ca903a84",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "在学习了平行四边形的相关知识后，小西同学进行了更深入的研究，他发现，过矩形的一条对角线的中点作两条互相垂直的直线，这两条直线与矩形各边的交点所构成的四边形是菱形，可利用证明三角形全等得到此结论,根据他的想法与思路，完成以下作图与填空：(1)如图，在矩形 $ABCD$ 中，点O是对角线 $AC$ 的中点，过点O的直线分别交 $AD，BC$ 于点E，F,用尺规过点O作 $EF$ 的垂线，分别交 $AB{\\rm{，}}CD$ 于点M，N，连接 $FM{\\rm{，}}EM{\\rm{，}}FN{\\rm{，}}EN$ ;（不写作法，保留作图痕迹）(2)已知在矩形 $ABCD$ 中，点E，F，M，N分别在 $AD$ ， $BC$ ， $AB$ ， $CD$ 上， $EF{\\rm{，}}MN$ 经过对角线 $AC$ 的中点O，且 $EF\\bot MN$ ,求证：四边形 $MFNE$ 是菱形．证明：∵四边形 $ABCD$ 是矩形，∴ $AB{\\rm{/\\mskip-4mu/}}CD$ ，∴ $\\angle OAM=\\angle OCN$ ，∵点O是 $AC$ 的中点，∴①，在 $\\mathrm{△}OAM$ 和 $\\vartriangle OCN$ 中， $\\begin{cases}②\\\\OA=OC\\\\\\angle AOM=\\angle CON\\end{cases}$ ，∴ $\\vartriangle OAM≌\\vartriangle OCN\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，∴③,同理可得 $\\vartriangle OAE≌\\vartriangle OCF\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$∴ $OE=OF$ ，∴四边形 $MFNE$ 是平行四边形，∵ $EF\\bot MN$ ，∴四边形 $MFNE$ 是菱形．猜想：过平行四边形的一条对角线的中点作直线，再作这条直线的垂线，与平行四边形四边相交的四点构成的四边形是菱形．进一步思考，如果四边形 $ABCD$ 是平行四边形呢？请你模仿题中表述，写出你猜想的④．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析;(2)① $OA=OC$ ；② $\\angle OAM=\\angle OCN$ ；③ $OM=ON$ ；④四边形 $MFNE$ 是菱形.",
+    "values": [
+     "(1)见解析;(2)① $OA=OC$ ；② $\\angle OAM=\\angle OCN$ ；③ $OM=ON$ ；④四边形 $MFNE$ 是菱形."
+    ],
+    "expected": "(1)见解析;(2)① $OA=OC$ ；② $\\angle OAM=\\angle OCN$ ；③ $OM=ON$ ；④四边形 $MFNE$ 是菱形.",
+    "reference": "(1)见解析;(2)① $OA=OC$ ；② $\\angle OAM=\\angle OCN$ ；③ $OM=ON$ ；④四边形 $MFNE$ 是菱形."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图所示，直线 $MN$ 即为所求作的 $EF$ 的垂线;"
+    },
+    {
+     "step": 3,
+     "text": "（2）证明：∵四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB{\\rm{/\\mskip-4mu/}}CD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle OAM=\\angle OCN$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵点O是 $AC$ 的中点，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $OA=OC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "在 $\\mathrm{△}OAM$ 和 $\\vartriangle OCN$ 中， $\\begin{cases}\\angle OAM=\\angle OCN\\\\OA=OC\\\\\\angle AOM=\\angle CON\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\vartriangle OAM≌\\vartriangle OCN\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $OM=ON$ ，"
+    },
+    {
+     "step": 11,
+     "text": "同理可得 $\\vartriangle OAE≌\\vartriangle OCF\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $OE=OF$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴四边形 $MFNE$ 是平行四边形，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $EF\\bot MN$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴四边形 $MFNE$ 是菱形．"
+    },
+    {
+     "step": 16,
+     "text": "猜想：过平行四边形的一条对角线的中点作两条互相垂直的直线，这两条直线与矩形各边的交点所构成的四边形是菱形．"
+    },
+    {
+     "step": 17,
+     "text": "故答案为① $OA=OC$ ；② $\\angle OAM=\\angle OCN$ ；③ $OM=ON$ ；④四边形 $MFNE$ 是菱形．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作线段垂直平分线",
+    "knowledge_points": [
+     "尺规作图——作线段垂直平分线",
+     "菱形的判定",
+     "矩形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e33c9b58a95644de8a901e0d10bd8c69",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知 $∠AOB$ ，点C在射线 $OA$ 上．若 $\\angle AOB=30{}\\degree $ ，请用尺规作图法，在射线 $OB$ 上求作两点P，Q，使 $\\vartriangle CPQ$ 为等边三角形．（保留作图痕迹，不写作法）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "见解析",
+    "values": [
+     "见解析"
+    ],
+    "expected": "见解析",
+    "reference": "见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图， $\\vartriangle CPQ$ 即为所求作："
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作线段垂直平分线",
+    "knowledge_points": [
+     "尺规作图——作线段垂直平分线",
+     "等边三角形的判定",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

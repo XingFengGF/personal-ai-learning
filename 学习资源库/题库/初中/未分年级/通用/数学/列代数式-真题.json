@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:e40962f4fcf142f19faea625d3b48852",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$n$$个人完成一项工程需要$$m$$天，则$$(m+n)$$个人完成这项工程需要（~ ）天．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{mn}{m+n}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{m-n}{m+n}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{m+n}{mn}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{mn}{m+2n}$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$n$$个人完成一项工程需要$$m$$天，  则$$1$$个人完成这项工程需要$$mn$$天，  ∴$$(m+n)$$个人完成这项工程需要$$\\frac{mn}{m+n}$$天．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814d4b1928014d4c1128e90552",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小明带$$a$$元钱去超市买文具，买铅笔用去了所带钱数的$$\\frac13$$，买橡皮用去余下钱数的$$\\frac14$$，然后他又用剩下的钱数的$$\\frac12$$买了把尺子．这时小明还剩（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac12a$$元"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac13a$$元"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac14a$$元"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac25a$$元"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意，小明剩余的钱为$$(1-\\frac{1}{3})\\times (1-\\frac{1}{4})\\times (1-\\frac{1}{2})\\times a=\\frac{1}{4}a$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814d7978b9014d866912cc2431",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "杯子中有大半杯水，第二天较第一天减少了$$10 \\%$$，第三天又较第二天增加了$$10 \\%$$，那么，第三天杯中的水量与第一天杯中的水量相比的结果是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "一样多"
+    },
+    {
+     "key": "B",
+     "text": "多了"
+    },
+    {
+     "key": "C",
+     "text": "少了"
+    },
+    {
+     "key": "D",
+     "text": "多少都可能"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设杯中原有水量为$$a$$，依题意可得，  第二天杯中水量为$$a\\times (1-10 \\%)=0.9a$$；  第三天杯中水量为$$(0.9a)\\times (1+10 \\%)=0.9\\times 1.1\\times a$$；  第三天杯中水量与第一天杯中水量之比为$$\\frac{0.9\\times 1.1\\times a}{a}=0.99\\textless1$$．  所以第三天杯中水量比第一天杯中水量少了，选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

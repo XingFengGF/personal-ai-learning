@@ -1,0 +1,616 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:3367",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在实数 $\\pi, \\frac{1}{3}, \\sqrt{2}, \\sin 30^{\\circ}$ 中, 无理数的个数为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先把 $\\sin 30^{\\circ}$ 化为 $\\frac{1}{2}$ 的形式, 再根据无理数的定义进行解答."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1114",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $2 x=3 y$, 则下列比例式成立的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{x}{2}=\\frac{y}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{x}{y}=\\frac{2}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{x}{3}=\\frac{y}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{x+y}{x}=\\frac{5}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "依据比例的性质, 将各选项变形即可得到正确结论.\n\n【详解】解: A. 由 $\\frac{x}{2}=\\frac{y}{3}$ 可得, $2 \\mathrm{y}=3 \\mathrm{x}$, 不合题意;\n\nB. 由 $\\frac{x}{y}=\\frac{2}{3}$ 可得, $2 y=3 x$, 不合题意;\n\nC. 由 $\\frac{x}{3}=\\frac{y}{2}$ 可得, $3 \\mathrm{y}=2 \\mathrm{x}$, 符合题意;\n\nD. 由 $\\frac{x+y}{x}=\\frac{5}{2}$ 可得, $3 \\mathrm{x}=2 \\mathrm{y}$, 不合题意;\n\n故选: C.\n\n【点睛】本题主要考查了比例的性质, 解决问题的关键是掌握: 内项之积等于外项之积."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1127",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "由 $\\frac{x}{y}=\\frac{2}{3}$ 不能推出的比例式是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{x}{2}=\\frac{y}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{x+y}{y}=\\frac{5}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{x-y}{y}=\\frac{1}{3}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{x+2}{y+3}=\\frac{2}{3}(y \\neq-3)$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据比例的性质依次判断即可.\n\n【详解】设 $\\mathrm{x}=2 \\mathrm{a}, \\mathrm{y}=3 \\mathrm{a}$,\n\nA. $\\frac{x}{2}=\\frac{y}{3}$ 正确, 不符合题意;\n\nB. $\\frac{x+y}{y}=\\frac{2 a+3 a}{3 a}=\\frac{5}{3}$, 故该项正确, 不符合题意;\n\nC. $\\frac{x-y}{y}=\\frac{2 a-3 a}{3 a}=-\\frac{1}{3}$, 故该项不正确, 符合题意;\n\nD. $\\frac{x+2}{y+3}=\\frac{2 a+2}{3 a+3}=\\frac{2(a+1)}{3(a+1)}=\\frac{2}{3}(y \\neq-3)$ 正确, 不符合题意;\n\n【点睛】此题考查比例的基本性质, 熟记性质并运用解题是解此题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:152",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某超市销售一种商品, 每件成本为 50 元, 销售人员经调查发现, 该商品每月的销售量 $y$ (件) 与销售单价 $x$ （元）之间满足函数关系式 $y=-5 x+550$, 若要求销售单价不得低于成本, 为了每月所获利润最大, 该商品销售单价应定为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "85 元"
+    },
+    {
+     "key": "B",
+     "text": "80 元"
+    },
+    {
+     "key": "C",
+     "text": "75元"
+    },
+    {
+     "key": "D",
+     "text": "70 元"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设每月所获利润为 $w$ 元，按照利润 $=$ 销售量 $\\times$ (售价一成本)列出二次函数, 并根据二次函数的性质求得最值即可.\n\n【详解】解：设每月所获利润为 $w$ 元，\n\n$\\therefore w=y(x-50)=(-5 x+550)(x-50)$,\n\n整理得: $w=-5 x^{2}+800 x-27500=-5(x-80)^{2}+4500$,\n\n当 $x=80$ 时，每月所获利润最大.\n\n故选: B.\n\n【点睛】此题考查了二次函数在实际生活中的应用, 根据题意找到等量关系并掌握二次函数求最值的方法是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:158",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某种品牌的服装进价为每件 150 元, 当售价为每件 210 元时, 每天可卖出 20 件, 现需降价处理, 且经市场调查: 每件服装每降价 2 元, 每天可多卖出 1 件. 在确保盈利的前提下,若设每件服装降价 $x$ 元，每天售出服装的利润为 $y$ 元，则 $y$ 与 $x$ 的函数关系式为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=-\\frac{1}{2} x^{2}+10 x+1200(0<x<60)$"
+    },
+    {
+     "key": "B",
+     "text": "$y=-\\frac{1}{2} x^{2}-10 x+1250(0<x<60)$"
+    },
+    {
+     "key": "C",
+     "text": "$y=-\\frac{1}{2} x^{2}+10 x+1250(0<x<60)$"
+    },
+    {
+     "key": "D",
+     "text": "$y=-\\frac{1}{2} x^{2}+10 x+1250(x \\leq 60)$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设每件服装降价 $x$ 元, 每件的销售利润为 $(210-x-150)$ 元, 每天可卖出 $\\left(20+1 \\times \\frac{x}{2}\\right)$件,利用每天售出服装的利润 $=$ 每件的销售利润 $\\times$ 日销售量, 即可得出 $y$ 关于 $x$ 的函数关系式,再结合要确保盈利且日销售量为整数, 即可得出 $x$ 的取值范围.\n\n【详解】设每件服装降价 $x$ 元, 每件的销售利润为 $(210-x-150)$ 元, 每天可卖出 $\\left(20+1 \\times \\frac{x}{2}\\right)$件，每天售出服装的利润为 $y$ 元，由题意得:\n\n$y=(210-150-x)\\left(20+\\frac{x}{2}\\right)$,\n\n又 $\\because$ 要确保盈利, 且日销售量为整数,\n\n$\\therefore 0<x<60$, 且 $x$ 为偶数,\n\n$\\therefore y$ 关于 $x$ 的函数解析式为 $y=-\\frac{1}{2} x^{2}+10 x+1200$ ( $0<x<60 ， x$ 为偶数).\n\n故选: A.\n\n【点睛】本题考查了根据实际问题列二次函数关系式, 根据各数量之间的关系, 找出 $y$ 关于 $x$ 的函数关系式是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:353",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $2 a=3 b(b \\neq 0)$, 则下列比例式成立的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{a}{2}=\\frac{b}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{a}{b}=\\frac{2}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{a}{3}=\\frac{b}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{a}{2}=\\frac{3}{b}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据比例性质求解即可.\n\n【详解】解: A、由 $\\frac{a}{2}=\\frac{b}{3}$ 得 $3 a=2 b$, 故此选项不符合题意;\n\nB、由 $\\frac{a}{b}=\\frac{2}{3}$ 得 $3 a=2 b$, 故此选项不符合题意;\n\nC、由 $\\frac{a}{3}=\\frac{b}{2}$ 得 $2 a=3 b$ ，故此选项符合题意;\n\nD、由 $\\frac{a}{2}=\\frac{3}{b}$ 得 $a b=6$, 故此选项不符合题意,\n\n故选: C.\n\n【点睛】本题考查比例性质, 熟知两内项之积等于两外项之积是解答的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:364",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $\\frac{a}{b}=\\frac{3}{4}$, 则 $\\frac{a+b}{b}$ 的值是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{4}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{3}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{7}{4}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设 $a=3 k, b=4 k$, 代入即可得出答案.\n\n【详解】解：设 $a=3 k ， b=4 k$,\n\n$\\therefore \\frac{a+b}{b}=\\frac{3 k+4 k}{4 k}=\\frac{7}{4}$,\n\n故选: D.\n\n【点睛】本题考查比例的性质, 正确理解题意是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:425",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列各组线段中, 成比例线段的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "$1,2,4,8$"
+    },
+    {
+     "key": "B",
+     "text": "$2,6,4,8$"
+    },
+    {
+     "key": "C",
+     "text": "$1,2,3,4$"
+    },
+    {
+     "key": "D",
+     "text": "$3,4,5,6$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "计算线段的比值, 若比值相等则是成比例线段.\n\n【详解】解: A、 $1: 2=4: 8$, 故成比例线段;\n\nB、 $2: 6 \\neq 4: 8$, 故不成比例线段;\n\nC、 $1: 2 \\neq 3: 4$, 故不成比例线段;\n\nD、 $3: 4 \\neq 5: 6$, 故不成比例线段;\n\n故选: A.\n\n【点睛】本题考查了成比例线段,若在四条线段中，如果其中的两条线段的比等于另外两条线段的比, 那么这四条线段叫做成比例线段, 简称比例线段, 即一组线段 $a 、 b 、 c 、 d$, 若有 $a: b=c: d$, 这四条线段成比例线段, 这是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:441",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 已知 $A B / / C D / / E F, B C: C E=3: 4, A F=21$, 那么 $D F$ 的长为 ( )\n\n  \n\n  (第3 题)",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "12"
+    },
+    {
+     "key": "C",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "18"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据平行线分线段成比例求解即可.\n\n【详解】解: $\\because A B / / C D / / E F$,\n\n$\\therefore \\frac{B C}{C E}=\\frac{A D}{D F}$,\n\n$\\because B C: C E=3: 4, \\quad A F=21$,\n\n$\\therefore \\frac{3}{4}=\\frac{21-D F}{D F}$,\n\n解得 $D F=12$,\n\n故选: B.\n\n【点睛】本题考查平行线分线段成比例定理, 熟练掌握平行线分线段成比例定理中的对应线段是解答的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:787",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在 $\\triangle A B C$ 中, $D E / / B C, \\frac{A D}{A B}=\\frac{2}{3}$, 若 $E C=0.9$, 则 $A E$ 长为 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1.8"
+    },
+    {
+     "key": "B",
+     "text": "2.7"
+    },
+    {
+     "key": "C",
+     "text": "3.6"
+    },
+    {
+     "key": "D",
+     "text": "4.5"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $\\because D E / / B C$,\n\n$\\therefore \\frac{A E}{A C}=\\frac{A D}{A B}=\\frac{2}{3}$,\n\n又 $\\because E C=0.9$,\n\n$$\n\\begin{aligned}\n& \\therefore A C=A E+E C=A E+0.9 \\\\\n& \\therefore \\frac{A E}{A C}=\\frac{A E}{A E+0.9}=\\frac{2}{3}\n\\end{aligned}\n$$\n\n$\\therefore A E=1.8$,\n\n故选: $A$.\n\n根据平行线分线段成比例定理, 得到比例式, 把已知数据代入计算即可.\n\n本题考查平行线分线段成比例定理, 正确运用定理、找准对应关系是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:966",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某商品的进价为每件 20 元, 现在的售价为每件 40 元，每星期可卖出200件. 市场调查反映：如调整价格, 每涨价 1 元, 每星期要少卖出 5 件. 则每星期售出商品的利润 $y$ (单位: 元)与每件涨价 $x$ (单位:元)之间的函数关系式是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y=(200-5 x)(40-20+x)$"
+    },
+    {
+     "key": "B",
+     "text": "$y=(200+5 x)(40-20-x)$"
+    },
+    {
+     "key": "C",
+     "text": "$y=200(40-20-x)$"
+    },
+    {
+     "key": "D",
+     "text": "$y=200-5 x$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $\\because$ 每涨价 1 元, 每星期要少卖出 5 件, 每件涨价 $x$ 元,\n\n$\\therefore$.销售每件的利润为 $(40-20+x)$ 元, 每星期的销售量为 $(200-5 x)$ 件,\n\n$\\therefore$ 每星期售出商品的利润 $y=(200-5 x)(40-20+x)$.\n\n故选: $A$.\n\n由每件涨价 $x$ 元, 可得出销售每件的利润为 $(40-20+x)$ 元, 每星期的销售量为 $(200-5 x)$ 件, 再利用每星期售出商品的利润 $=$ 销售每件的利润 $\\times$ 每星期的销售量, 即可得出结论.\n\n本题考查了根据实际问题列二次函数关系式, 根据各数量之间的关系, 找出 $y$ 与 $x$ 之间的函数关系式.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:981",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某超市销售一种商品, 每件成本为 50 元, 销售人员经调查发现, 该商品每月的销售量 $y$ (件)与销售单价 $x$ (元)之间满足函数关系式 $y=-5 x+550$, 若要求销售单价不得低于成本. 为了每月所获利润最\n大, 该商品销售单价应定为多少元? 每月最大利润是多少?( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "90 元, 4500 元"
+    },
+    {
+     "key": "B",
+     "text": "80 元, 4500 元"
+    },
+    {
+     "key": "C",
+     "text": "90 元, 4000 元"
+    },
+    {
+     "key": "D",
+     "text": "80 元, 4000 元"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\n\n本题主要考查二次函数的应用, 解题的关键是根据月销售总利润 $=$ 单件利润 $\\times$ 月销售量列出函数解析式, 并配方成顶点式, 利用顶点式找到其最值情况.\n\n设销售该商品每月所获总利润为 $w$, 根据 “月销售总利润=单件利润 $\\times$ 月销售量” 列出函数解析式,配方成顶点式后即可得出其最值情况, 据此可得答案.\n\n## 【解答】\n\n解：设每月总利润为 $w$,\n\n依题意得 $w=y(x-50)=(-5 x+550)(x-50)=-5 x^{2}+800 x-27500=-5(x-80)^{2}+4500$,\n\n$\\because-5<0$,\n\n$\\therefore$ 图象开口向下,\n\n又 $\\because x \\geq 50$\n\n$\\therefore$ 当 $x=80$ 时, $w$ 有最大值, 最大值为 4500 元.\n\n即售价为 80 元/件时, 销售该商品所获利润最大, 最大利润为 4500 元.\n\n故选 B"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "算术",
+    "knowledge_points": [
+     "算术"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

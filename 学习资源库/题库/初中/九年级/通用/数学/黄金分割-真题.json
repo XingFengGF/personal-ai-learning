@@ -1,0 +1,244 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:70ea6a4d43bd4c5ba4955d775aff2324",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，点A坐标是(0，0)，点C坐标是(2，2)，现有E、F两点分别从点D(0，2)和点B(2，0)向下和向右以每秒一个单位速度移动，Q为EF中点．设运动时间为t．（1）在运动过程中始终与线段EC相等的线段是；​​​​​​​‌四边形CEAF面积＝．（2）当t＝1秒时，求线段CQ的长．（3）过点B作BP平行于CF交EC于点P．当t＝时，线段AP最短，此时作直线EP与x轴交于点K，试证明，点K是线段AB的黄金分割点．",
+   "options": [],
+   "answer": {
+    "value": "（1）FC，4；（2） $\\frac {\\sqrt {10}}{2}$ ；（3）t＝（ $\\sqrt {5}$ +1）s，见解析",
+    "values": [
+     "（1）FC，4；（2） $\\frac {\\sqrt {10}}{2}$ ；（3）t＝（ $\\sqrt {5}$ +1）s，见解析"
+    ],
+    "expected": "（1）FC，4；（2） $\\frac {\\sqrt {10}}{2}$ ；（3）t＝（ $\\sqrt {5}$ +1）s，见解析",
+    "reference": "（1）FC，4；（2） $\\frac {\\sqrt {10}}{2}$ ；（3）t＝（ $\\sqrt {5}$ +1）s，见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）连接CD、CB，如图1所示："
+    },
+    {
+     "step": 3,
+     "text": "∵A（0，0）、C（2，2）、D（0，2）、B（2，0），"
+    },
+    {
+     "step": 4,
+     "text": "∴CD＝CB＝AB=AD=2，"
+    },
+    {
+     "step": 5,
+     "text": "∴四边形DABC是菱形"
+    },
+    {
+     "step": 6,
+     "text": "又 $\\angle DAB=90{}^\\circ $"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形ABCD是正方形，"
+    },
+    {
+     "step": 8,
+     "text": "∵E、F两点分别从点D和点B向下和向右以每秒一个单位速度移动，"
+    },
+    {
+     "step": 9,
+     "text": "∴DE＝BF，"
+    },
+    {
+     "step": 10,
+     "text": "∵∠CDE＝∠CBF＝90°，"
+    },
+    {
+     "step": 11,
+     "text": "∴△CDE≌△CBF（SAS），"
+    },
+    {
+     "step": 12,
+     "text": "∴EC＝FC，"
+    },
+    {
+     "step": 13,
+     "text": "S_{四}_{边}_{形}CEAF＝S_{四}_{边}_{形}CEAB+S△CBF＝S_{四}_{边}_{形}CEAB+S△CDE＝S_{正方形}ABCD＝CB•CD＝2×2＝4，"
+    },
+    {
+     "step": 14,
+     "text": "故答案为：FC，4；"
+    },
+    {
+     "step": 15,
+     "text": "（2）∵△CDE≌△CBF，"
+    },
+    {
+     "step": 16,
+     "text": "∴EC＝FC，∠DCE＝∠BCF，"
+    },
+    {
+     "step": 17,
+     "text": "∵∠DCE+∠ECB＝90°，"
+    },
+    {
+     "step": 18,
+     "text": "∴∠BCF+∠ECB＝90°，即∠ECF＝90°，"
+    },
+    {
+     "step": 19,
+     "text": "∴△ECF是等腰直角三角形，"
+    },
+    {
+     "step": 20,
+     "text": "当t＝1时，DE＝1，"
+    },
+    {
+     "step": 21,
+     "text": "在Rt△CDE中，由勾股定理得：CE＝ $\\sqrt {DE{^{2}}+CD{^{2}}}$ ＝ $\\sqrt {1{^{2}}+2{^{2}}}$ ＝ $\\sqrt {5}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴EF＝ $\\sqrt {2}$CE＝ $\\sqrt {2}$ × $\\sqrt {5}$ ＝ $\\sqrt {10}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵Q为EF中点，"
+    },
+    {
+     "step": 24,
+     "text": "∴CQ＝ $\\frac {1}{2}$EF＝ $\\frac {1}{2}\\times \\sqrt {10}$ ＝ $\\frac {\\sqrt {10}}{2}$ ；"
+    },
+    {
+     "step": 25,
+     "text": "（3）∵BP∥CF，∠ECF＝90°，"
+    },
+    {
+     "step": 26,
+     "text": "∴∠BPC＝90°，"
+    },
+    {
+     "step": 27,
+     "text": "∴点P的轨迹在以BC为直径的圆弧上，"
+    },
+    {
+     "step": 28,
+     "text": "设BC的中点为G，连接AG，如图2所示："
+    },
+    {
+     "step": 30,
+     "text": "当点P在AG上时，AP最短，"
+    },
+    {
+     "step": 31,
+     "text": "此时，PG＝BG＝1，"
+    },
+    {
+     "step": 32,
+     "text": "在Rt△ABG中，由勾股定理得AG＝ $\\sqrt {AB{^{2}}+BG{^{2}}}$ ＝ $\\sqrt {2{^{2}}+1{^{2}}}$ ＝ $\\sqrt {5}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴AP＝AG﹣PG＝ $\\sqrt {5}$ ﹣1，"
+    },
+    {
+     "step": 34,
+     "text": "∵BC∥DE，"
+    },
+    {
+     "step": 35,
+     "text": "∴∠AEP＝∠GCP，"
+    },
+    {
+     "step": 36,
+     "text": "∵GC＝GP，"
+    },
+    {
+     "step": 37,
+     "text": "∴∠GCP＝∠GPC，"
+    },
+    {
+     "step": 38,
+     "text": "∵∠GPC＝∠APE，"
+    },
+    {
+     "step": 39,
+     "text": "∴∠AEP＝∠APE，"
+    },
+    {
+     "step": 40,
+     "text": "∴AP＝AE＝ $\\sqrt {5}$ ﹣1，"
+    },
+    {
+     "step": 41,
+     "text": "∴E（0，1﹣ $\\sqrt {5}$ ），"
+    },
+    {
+     "step": 42,
+     "text": "∴DE＝2﹣（1﹣ $\\sqrt {5}$ ）＝ $\\sqrt {5}$ +1，"
+    },
+    {
+     "step": 43,
+     "text": "∴t＝（ $\\sqrt {5}$ +1）s，"
+    },
+    {
+     "step": 44,
+     "text": "故答案为：（ $\\sqrt {5}$ +1）s；"
+    },
+    {
+     "step": 45,
+     "text": "设CE的解析式为：y＝kx+b（k≠0），"
+    },
+    {
+     "step": 46,
+     "text": "将C（2，2）、E（0，1﹣ $\\sqrt {5}$ ）代入解析式得： $\\begin{cases}2k+b=2\\\\b=1-\\sqrt {5}\\end{cases}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "解得： $\\begin{cases}k=\\frac {\\sqrt {5}+1}{2}\\\\b=1-\\sqrt {5}\\end{cases}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴CE的解析式为：y＝ $\\frac {\\sqrt {5}+1}{2}$x+1﹣ $\\sqrt {5}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "令y＝0，x＝3﹣ $\\sqrt {5}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴K（3﹣ $\\sqrt {5}$ ，0），"
+    },
+    {
+     "step": 51,
+     "text": "∴BK＝2﹣（3﹣ $\\sqrt {5}$ ）＝ $\\sqrt {5}$ ﹣1，"
+    },
+    {
+     "step": 52,
+     "text": "∴ $\\frac {BK}{AB}$ ＝ $\\frac {\\sqrt {5}-1}{2}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴点K是线段AB的黄金分割点．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "黄金分割",
+    "knowledge_points": [
+     "黄金分割"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

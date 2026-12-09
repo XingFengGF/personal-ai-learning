@@ -1,0 +1,198 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a3da135769c14522b970a54cdaddb30e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "解不等式组： $\\begin{cases}3\\left ({{\\rm{x}}-1}\\right )<2{\\rm{x}}\\\\\\frac {{\\rm{x}}}{3}-\\frac {1+{\\rm{x}}}{2}<1\\end{cases}$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "﹣9＜x＜3．",
+    "values": [
+     "﹣9＜x＜3．"
+    ],
+    "expected": "﹣9＜x＜3．",
+    "reference": "﹣9＜x＜3．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解不等式3（x﹣1）＜2x，得：x＜3，"
+    },
+    {
+     "step": 2,
+     "text": "解不等式﹣＜1，得：x＞﹣9，"
+    },
+    {
+     "step": 3,
+     "text": "则原不等式组的解集为﹣9＜x＜3．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "不等式的解集",
+    "knowledge_points": [
+     "不等式的解集"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a09fa9276ab6429889d2a6fea92a8954",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于一个函数，自变量x取a时，函数值y也等于a，我们称a为这个函数的不动点.​​​​​​​‌如果二次函数y＝x^{2}+2x+c有两个相异的不动点x_{1}、x_{2}，且x_{1}＜1＜x_{2}，则c的取值范围是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "c＜﹣3"
+    },
+    {
+     "key": "B",
+     "text": "c＜﹣2"
+    },
+    {
+     "key": "C",
+     "text": "c＜ $\\frac {1}{4}$"
+    },
+    {
+     "key": "D",
+     "text": "c＜1"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意知二次函数y＝x^{2}+2x+c有两个相异的不动点x_{1}、x_{2}，"
+    },
+    {
+     "step": 2,
+     "text": "所以x_{1}、x_{2}是方程x^{2}+2x+c＝x的两个不相等的实数根，"
+    },
+    {
+     "step": 3,
+     "text": "整理，得：x^{2}+x+c＝0，"
+    },
+    {
+     "step": 4,
+     "text": "所以△=1-4c>0，"
+    },
+    {
+     "step": 5,
+     "text": "又x^{2}+x+c＝0的两个不相等实数根为x_{1}、x_{2}，x_{1}＜1＜x_{2}，"
+    },
+    {
+     "step": 6,
+     "text": "所以函数y= x^{2}+x+c＝0在x=1时，函数值小于0，"
+    },
+    {
+     "step": 7,
+     "text": "即1+1+c<0，"
+    },
+    {
+     "step": 8,
+     "text": "综上则 $\\begin{cases}1-4c＞0\\\\1+1+c＜0\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得c＜﹣2，"
+    },
+    {
+     "step": 10,
+     "text": "故选B."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "不等式的解集",
+    "knowledge_points": [
+     "不等式的解集",
+     "求自变量的取值范围",
+     "二次函数与一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:495b2b1cad50414c84026450fe5fe82d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若关于x的不等式x＜a恰有2个正整数解，则a的取值范围为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "2＜a⩽3"
+    },
+    {
+     "key": "B",
+     "text": "2⩽a＜3"
+    },
+    {
+     "key": "C",
+     "text": "0＜a＜3"
+    },
+    {
+     "key": "D",
+     "text": "0＜a⩽2"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由于x<a恰有2个正整数解，即为1和2，故2 $<$ a $\\leqslant $ 3"
+    },
+    {
+     "step": 2,
+     "text": "故正确答案为A"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "不等式的解集",
+    "knowledge_points": [
+     "不等式的解集"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

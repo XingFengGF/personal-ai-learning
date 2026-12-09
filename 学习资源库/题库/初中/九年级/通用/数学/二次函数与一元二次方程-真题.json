@@ -1,0 +1,1457 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7829cf8ea2c44a54905e57c64dd72b30",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某公司将新建的大门设计为一个抛物线型门，并要求所设计的拱门的跨度与拱高之积为 $48{\\rm{m}}{^{2}}$ ，还要兼顾美观、大方，和谐、通畅等因素，设计部门按要求给出了两个设计方案．现把这两个方案中的拱门图形放入平面直角坐标系中，如图所示：方案一：如图1，抛物线型拱门的跨度 $OG=8{\\rm{m}}$ ，拱高 $EF=6{\\rm{m}}$ ．其中，点G在x轴上， $EF\\bot OG,OF=FG$ ．方案二：如图2，抛物线型拱门的跨度 $OG^{′}=12{\\rm{m}}$ ，拱高 $E^{′}F^{′}=4{\\rm{m}}$ ．其中，点 $G^{′}$ 在x轴上， $E^{′}F^{′}{\\bot }OG^{′},OF^{′}=F^{′}G^{′}$ ．要在拱门中设置高为3m的矩形框架，其面积越大越好（框架的粗细忽略不计）．方案一中，矩形框架 $ABCD$ 的面积记为 $S{{}_{1}}$ ，点A，D在抛物线上，边 $BC$ 在 $OG$ 上；​​​​​​​‌方案二中，矩形框架 $A^{′}B^{′}C^{′}D$ 的面积记为 $S{{}_{2}}$ ，点 $A^{′}$ ， $D^{′}$ 在抛物线上，边 $B^{′}C^{′}$ 在 $OG^{′}$ 上．现知，小明已正确求出方案二中，当 $A^{′}B^{′}=3$ 时， $S{{}_{2}}=18{\\rm{m}}{^{2}}$ ，请你根据以上提供的相关信息，解答下列问题：(1)求方案一中抛物线的函数表达式；(2)在方案一中，当 $AB=3{\\rm{m}}$ 时，①求矩形框架 $ABCD$ 的面积 $S{{}_{1}}$ ；②比较 $S{{}_{1}}$ ， $S{{}_{2}}$ 的大小，并给出公司最后确定用的是方案几．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-\\frac {3}{8}{\\left({x-4}\\right)^{2}}+6$(2)① $S{{}_{1}}=12\\sqrt {2}$ ；② $S{{}_{2}}>S{{}_{1}}$ ，用方案二",
+    "values": [
+     "(1) $y=-\\frac {3}{8}{\\left({x-4}\\right)^{2}}+6$(2)① $S{{}_{1}}=12\\sqrt {2}$ ；② $S{{}_{2}}>S{{}_{1}}$ ，用方案二"
+    ],
+    "expected": "(1) $y=-\\frac {3}{8}{\\left({x-4}\\right)^{2}}+6$(2)① $S{{}_{1}}=12\\sqrt {2}$ ；② $S{{}_{2}}>S{{}_{1}}$ ，用方案二",
+    "reference": "(1) $y=-\\frac {3}{8}{\\left({x-4}\\right)^{2}}+6$(2)① $S{{}_{1}}=12\\sqrt {2}$ ；② $S{{}_{2}}>S{{}_{1}}$ ，用方案二"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得， $G\\left ({8,0}\\right )$ ， $E\\left ({4,6}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "设解析式为： $y=a{\\left({x-4}\\right)^{2}}+6\\left ({a\\ne 0}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "代入 $G\\left ({8,0}\\right )$ 得： $16a+6=0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得： $a=-\\frac {3}{8}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴方案一抛物线的函数表达式为： $y=-\\frac {3}{8}{\\left({x-4}\\right)^{2}}+6$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：①把 $y=3$ 代入 $y=-\\frac {3}{8}{\\left({x-4}\\right)^{2}}+6$ 得： $-\\frac {3}{8}{\\left({x-4}\\right)^{2}}+6=3$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得： $x{{}_{1}}=4-2\\sqrt {2},x{{}_{2}}=4+2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $BC=4+2\\sqrt {2}-\\left ({4-2\\sqrt {2}}\\right )=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $S{{}_{1}}=4\\sqrt {2}\\times 3=12\\sqrt {2}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "②∵ $18>12\\sqrt {2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $S{{}_{2}}>S{{}_{1}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵兼顾美观、大方，和谐、通畅等因素，且 $S{{}_{2}}>S{{}_{1}}$ ， $AB=A^{′}B^{′}=3{\\rm{m}}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴用方案二．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "其他问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d98d259ef2b04f9ebfb016f663150a51",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，已知二次函数 $y=x{^{2}}+bx+c$ 过点 $A\\left ({1,0}\\right )，C\\left ({0,-3}\\right )$ ．(1)求此二次函数的解析式；​​​​​​​‌(2)点 $B$ 为抛物线与 $x$ 轴的另一个交点，在抛物线上是否存在点P，使 $\\vartriangle ABP$ 的面积为6，若存在，请求出点P的坐标；若不存在请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=x{^{2}}+2x-3$(2)存在，点P的坐标为 $\\left ({-1+\\sqrt {7},3}\\right )$ 或 $\\left ({-1-\\sqrt {7},3}\\right )$ 或 $\\left ({-2,-3}\\right )$ 或 $\\left ({0,-3}\\right )$",
+    "values": [
+     "(1) $y=x{^{2}}+2x-3$(2)存在，点P的坐标为 $\\left ({-1+\\sqrt {7},3}\\right )$ 或 $\\left ({-1-\\sqrt {7},3}\\right )$ 或 $\\left ({-2,-3}\\right )$ 或 $\\left ({0,-3}\\right )$"
+    ],
+    "expected": "(1) $y=x{^{2}}+2x-3$(2)存在，点P的坐标为 $\\left ({-1+\\sqrt {7},3}\\right )$ 或 $\\left ({-1-\\sqrt {7},3}\\right )$ 或 $\\left ({-2,-3}\\right )$ 或 $\\left ({0,-3}\\right )$",
+    "reference": "(1) $y=x{^{2}}+2x-3$(2)存在，点P的坐标为 $\\left ({-1+\\sqrt {7},3}\\right )$ 或 $\\left ({-1-\\sqrt {7},3}\\right )$ 或 $\\left ({-2,-3}\\right )$ 或 $\\left ({0,-3}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：将点 $A\\left ({1,0}\\right )，C\\left ({0,-3}\\right )$ 代入 $y=x{^{2}}+bx+c$ 得， $\\begin{cases}1+b+c=0\\\\c=-3\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得， $\\begin{cases}b=2\\\\c=-3\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴二次函数的解析式为 $y=x{^{2}}+2x-3$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：当 $y=0$ 时， $x{^{2}}+2x-3=0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得， $x{{}_{1}}=-3，x{{}_{2}}=1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $B\\left ({-3,0}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AB=4$ ，"
+    },
+    {
+     "step": 8,
+     "text": "设 $P\\left ({m,m{^{2}}+2m-3}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $S{{}_{\\vartriangle ABP}}=\\frac {1}{2}AB\\times \\left |{y{{}_{P}}}\\right |=\\frac {1}{2}\\times 4\\times \\left |{m{^{2}}+2m-3}\\right |=6$ ，"
+    },
+    {
+     "step": 10,
+     "text": "整理得， $\\left |{m{^{2}}+2m-3}\\right |=3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "当 $m{^{2}}+2m-3=3$ 时，解得， $m=-1+\\sqrt {7}$ 或 $m=-1-\\sqrt {7}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "∴ $P\\left ({-1+\\sqrt {7},3}\\right )$ 或 $\\left ({-1-\\sqrt {7},3}\\right )$ ；"
+    },
+    {
+     "step": 13,
+     "text": "当 $m{^{2}}+2m-3=-3$ 时，解得， $m=-2$ 或 $m=0$ ；"
+    },
+    {
+     "step": 14,
+     "text": "∴ $P\\left ({-2,-3}\\right )$ 或 $\\left ({0,-3}\\right )$"
+    },
+    {
+     "step": 15,
+     "text": "综上所述，存在，点P的坐标为 $\\left ({-1+\\sqrt {7},3}\\right )$ 或 $\\left ({-1-\\sqrt {7},3}\\right )$ 或 $\\left ({-2,-3}\\right )$ 或 $\\left ({0,-3}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:26751597b86e44d3a2c6d4e4a613813e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "二次函数 $y=-x{^{2}}+3x+4$ 的图象与一次函数 $y=2x-1$ 的图象相交吗？如果相交，请求出它们的交点坐标．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "相交，交点坐标为 $\\left ({\\frac {1+\\sqrt {21}}{2},\\sqrt {21}}\\right )$ 和 $\\left ({\\frac {1-\\sqrt {21}}{2},-\\sqrt {21}}\\right )$ ．",
+    "values": [
+     "相交，交点坐标为 $\\left ({\\frac {1+\\sqrt {21}}{2},\\sqrt {21}}\\right )$ 和 $\\left ({\\frac {1-\\sqrt {21}}{2},-\\sqrt {21}}\\right )$ ．"
+    ],
+    "expected": "相交，交点坐标为 $\\left ({\\frac {1+\\sqrt {21}}{2},\\sqrt {21}}\\right )$ 和 $\\left ({\\frac {1-\\sqrt {21}}{2},-\\sqrt {21}}\\right )$ ．",
+    "reference": "相交，交点坐标为 $\\left ({\\frac {1+\\sqrt {21}}{2},\\sqrt {21}}\\right )$ 和 $\\left ({\\frac {1-\\sqrt {21}}{2},-\\sqrt {21}}\\right )$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：相交；"
+    },
+    {
+     "step": 2,
+     "text": "由 $\\begin{cases}y=-x{^{2}}+3x+4\\\\y=2x-1\\end{cases}$ 消去 $y$ 得 $x{^{2}}-x-5=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 解 $x{^{2}}-x-5=0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$x=\\frac {1\\pm \\sqrt {21}}{2}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 当 $x=\\frac {1+\\sqrt {21}}{2}$ 时， $y=\\sqrt {21}$ ，当 $x=\\frac {1-\\sqrt {21}}{2}$ 时， $y=-\\sqrt {21}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $ 交点坐标为 $(\\frac {1+\\sqrt {21}}{2}$ ， $\\sqrt {21})$ 和 $(\\frac {1-\\sqrt {21}}{2}$ ， $-\\sqrt {21})$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e8b2eaac7b2b4f73b6c2d095bc5a7dfb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "定义：如果两个函数 $y{{}_{1}}$ ， $y{{}_{2}}$ 存在 $x$ 取同一个值，使得 $y{{}_{1}}=y{{}_{2}}$ ，那么称 $y{{}_{1}}$ ， $y{{}_{2}}$ 互为“等值函数”，对应的 $x$ 值为 $y{{}_{1}}$ ， $y{{}_{2}}$ 的“等值根”．（1）函数 $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}=\\frac {3}{x}$ 是否互为“等值函数”？如果是，求出当 $b=1$ 时，两函数的“等值根”；​​​​​​​‌如果不是，请说明理由．（2）如图所示的是 $y\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 的图象，它是由二次函数 $y=-x{^{2}}-2x$ 的图象 $x$ 轴上方的部分沿 $x$ 轴翻折到 $x$ 轴下方，图象的其余部分保持不变得到的．若 $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 互为“等值函数”，且有两个“等值根”，求 $b$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1）函数 $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}=\\frac {3}{x}$ 是互为“等值函数”， $x=-1\\mp \\sqrt {7}$ ；（2） $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 互为“等值函数”，且有两个“等值根”， $b$ 的取值范围是 $0<b<1$ 或 $b<-\\frac {9}{16}$ ．",
+    "values": [
+     "（1）函数 $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}=\\frac {3}{x}$ 是互为“等值函数”， $x=-1\\mp \\sqrt {7}$ ；（2） $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 互为“等值函数”，且有两个“等值根”， $b$ 的取值范围是 $0<b<1$ 或 $b<-\\frac {9}{16}$ ．"
+    ],
+    "expected": "（1）函数 $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}=\\frac {3}{x}$ 是互为“等值函数”， $x=-1\\mp \\sqrt {7}$ ；（2） $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 互为“等值函数”，且有两个“等值根”， $b$ 的取值范围是 $0<b<1$ 或 $b<-\\frac {9}{16}$ ．",
+    "reference": "（1）函数 $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}=\\frac {3}{x}$ 是互为“等值函数”， $x=-1\\mp \\sqrt {7}$ ；（2） $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 互为“等值函数”，且有两个“等值根”， $b$ 的取值范围是 $0<b<1$ 或 $b<-\\frac {9}{16}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\frac {1}{2}x+b$  $=\\frac {3}{x}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "方程两边都乘2x得 $x{^{2}}+2bx-6=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "△= ${\\left({2b}\\right)^{2}}{\\rm{+}}24=4b{^{2}}+24>0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "方程总有两个不等实根，"
+    },
+    {
+     "step": 5,
+     "text": "根据定义两个函数 $y{{}_{1}}$ ， $y{{}_{2}}$ 存在 $x$ 取同一个值，使得 $y{{}_{1}}=y{{}_{2}}$ ，那么称 $y{{}_{1}}$ ， $y{{}_{2}}$ 互为“等值函数”，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $  函数 $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}=\\frac {3}{x}$ 互为“等值函数”．"
+    },
+    {
+     "step": 7,
+     "text": "当 $b=1$ ，方程变为 $x{^{2}}+2x-6=0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵△= ${\\left({2b}\\right)^{2}}{\\rm{+}}24=4\\times 1+24{\\rm{=}}28$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $x=\\frac {-2\\pm 2\\sqrt {7}}{2}=-1\\pm \\sqrt {7}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）如图当直线在点A与点O之间运动时与绝对值函数有两个等值根，"
+    },
+    {
+     "step": 11,
+     "text": "当 $y\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ =0时，"
+    },
+    {
+     "step": 12,
+     "text": "解得x=-2，x=0，"
+    },
+    {
+     "step": 13,
+     "text": "∴点A（-2，0），点O（0，0），"
+    },
+    {
+     "step": 15,
+     "text": "$y{{}_{1}}=\\frac {1}{2}x+b$ 过点A时， $\\frac {1}{2}\\times \\left ({-2}\\right )+b=0$ ，"
+    },
+    {
+     "step": 16,
+     "text": "解得 $b{\\rm{=}}1$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$y{{}_{1}}=\\frac {1}{2}x+b$ 过点O时，  $\\frac {1}{2}\\times 0+b{\\rm{=}}0$ ，"
+    },
+    {
+     "step": 18,
+     "text": "解得 $b{\\rm{=}}0$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $0<b<1$ ， $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 互为“等值函数”，"
+    },
+    {
+     "step": 20,
+     "text": "当 $-2<x<0$ ，二次函数 $y=x{^{2}}{\\rm{+}}2x$ ，当 $y{{}_{1}}=\\frac {1}{2}x+b$ 与二次函数 $y=x{^{2}}{\\rm{+}}2x$ 由一个等值根时，即 $x{^{2}}{\\rm{+}}2x{\\rm{=}}\\frac {1}{2}x+b$ ，"
+    },
+    {
+     "step": 21,
+     "text": "整理得 $x{^{2}}{\\rm{+}}\\frac {3}{2}x-b{\\rm{=}}0$ ，"
+    },
+    {
+     "step": 22,
+     "text": "△= $b{^{2}}-4ac=\\frac {9}{4}+4b=0$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $b=-\\frac {9}{16}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴当 $b<-\\frac {9}{16}$ ， $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 互为“等值函数”，且有两个“等值根”，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $y{{}_{1}}=\\frac {1}{2}x+b$ 与 $y{{}_{2}}\\mathrm{=}-\\left |{x{^{2}}+2x}\\right |$ 互为“等值函数”，且有两个“等值根”， $b$ 的取值范围是 $0<b<1$ 或 $b<-\\frac {9}{16}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "公式法解一元二次方程",
+     "二次函数的综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:73a080b610864bc29e7464b63bd3835e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "已知点P是直线 $l:y=-2x-2$ 上的点，过点P的另一条直线m交抛物线 $y=x{^{2}}$ 于A，B两点（点A在点B的左侧）．(1)若点P的横坐标为 $-2$ ．①当直线 $m\\mathrm{/\\mskip-4mu/}x$ 轴，求A，B两点的坐标；​​​​​​​‌②当 $PA=AB$ 时，求A，B两点的坐标；(2)试证明：对于直线l上任意给定的一点P，在抛物线上都能找到点A，使得 $PA=AB$ 成立．",
+   "options": [],
+   "answer": {
+    "value": "(1)①点A的坐标为 $\\left ({-\\sqrt {2},2}\\right )$ ，点B的坐标为 $\\left ({\\sqrt {2},2}\\right )$②点A的坐标为 $\\left ({-1,1}\\right )$ ，点B的坐标为 $\\left ({0,0}\\right )$(2)详见解析",
+    "values": [
+     "(1)①点A的坐标为 $\\left ({-\\sqrt {2},2}\\right )$ ，点B的坐标为 $\\left ({\\sqrt {2},2}\\right )$②点A的坐标为 $\\left ({-1,1}\\right )$ ，点B的坐标为 $\\left ({0,0}\\right )$(2)详见解析"
+    ],
+    "expected": "(1)①点A的坐标为 $\\left ({-\\sqrt {2},2}\\right )$ ，点B的坐标为 $\\left ({\\sqrt {2},2}\\right )$②点A的坐标为 $\\left ({-1,1}\\right )$ ，点B的坐标为 $\\left ({0,0}\\right )$(2)详见解析",
+    "reference": "(1)①点A的坐标为 $\\left ({-\\sqrt {2},2}\\right )$ ，点B的坐标为 $\\left ({\\sqrt {2},2}\\right )$②点A的坐标为 $\\left ({-1,1}\\right )$ ，点B的坐标为 $\\left ({0,0}\\right )$(2)详见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $ 点 $P$ 是直线 $l:y=-2x-2$ 上的点，其横坐标为 $-2$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore y=-2\\times (-2)-2=2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore P(-2,2)$ ，"
+    },
+    {
+     "step": 4,
+     "text": "①当直线 $m\\mathrm{/\\mskip-4mu/}x$ 轴时，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $ 直线 $m$ 经过点 $P$ 交抛物线 $y=x{^{2}}$  于 $A$ ， $B$ 两点，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $ 点 $A$ ， $B$ 的纵坐标为2，"
+    },
+    {
+     "step": 7,
+     "text": "则 $2=x{^{2}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得： $x=\\pm \\sqrt {2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because $ 点 $A$ 在点 $B$ 的左侧，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ 点 $A$ 的坐标为 $(-\\sqrt {2},2)$ ，点 $B$ 的坐标为 $(\\sqrt {2},2)$ ；"
+    },
+    {
+     "step": 11,
+     "text": "②当 $PA=AB$ 时，"
+    },
+    {
+     "step": 12,
+     "text": "分别过点 $P$ ， $A$ ， $B$ 作 $x$ 轴的垂线，垂直分别为点 $Q$ ， $E$ ， $F$ ，"
+    },
+    {
+     "step": 14,
+     "text": "则 $BF\\mathrm{/\\mskip-4mu/}AE\\mathrm{/\\mskip-4mu/}PQ$ ，"
+    },
+    {
+     "step": 15,
+     "text": "则 $QE=EF$ ，"
+    },
+    {
+     "step": 16,
+     "text": "设点 $A(m,m{^{2}})$ 、 $B(p,p{^{2}})$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  $m=\\frac {-2+p}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "整理得 $p=2m+2$ ．"
+    },
+    {
+     "step": 19,
+     "text": "同理， $m{^{2}}=\\frac {2+p{^{2}}}{2}$ ，有 $p{^{2}}=2m{^{2}}-2$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore 2m{^{2}}-2=(2m+2){^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "即 $m{^{2}}+4m+3=0$ ，"
+    },
+    {
+     "step": 22,
+     "text": "解得 $m=-1$ 或 $-3$ （舍去），"
+    },
+    {
+     "step": 23,
+     "text": "则 $m=-1$ ， $p=2m+2=0$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $ 点 $A$ 的坐标为 $(-1,1)$ ，点 $B$ 的坐标为 $(0,0)$ ；"
+    },
+    {
+     "step": 25,
+     "text": "（2）证明：如图，分别过点 $P$ ， $A$ ， $B$ 作 $x$ 轴的垂线，垂直分别为点 $Q$ ， $E$ ， $F$ ，"
+    },
+    {
+     "step": 26,
+     "text": "则 $BF\\mathrm{/\\mskip-4mu/}AE\\mathrm{/\\mskip-4mu/}PQ$ ，"
+    },
+    {
+     "step": 28,
+     "text": "由 $PA=AB$ ，得 $QE=EF$ ．"
+    },
+    {
+     "step": 29,
+     "text": "设点 $P(a,-2a-2)$ ，点 $A(m,m{^{2}})$ ，点 $B(p,p{^{2}})$ ，"
+    },
+    {
+     "step": 30,
+     "text": "有 $m=\\frac {a+p}{2}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore p=2m-a$ ，"
+    },
+    {
+     "step": 32,
+     "text": "同理， $m{^{2}}=\\frac {-2a-2+p{^{2}}}{2}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore p{^{2}}=2m{^{2}}+2a+2$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore 2m{^{2}}+2a+2=(2m-a){^{2}}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "整理得关于 $m$ 的一元二次方程 $2m{^{2}}-4am+a{^{2}}-2a-2=0$ ，"
+    },
+    {
+     "step": 36,
+     "text": "其中 $\\Delta =16a{^{2}}-8(a{^{2}}-2a-2)=8a{^{2}}+16a+16=8(a+1){^{2}}+8>0$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore $ 无论 $a$ 为何值时，关于 $m$ 的方程总有两个不相等的实数解，"
+    },
+    {
+     "step": 38,
+     "text": "即对于直线 $l$ 上任意给定的一点 $P$ ，在抛物线上都存在点 $A$ ，使 $PA=AB$ 成立．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "二次函数的综合"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:48f70e90d9e646c19c8b592aabb46563",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "华盛公司有甲、乙两个销售团队，同时销售同种产品，12个月后统计得出如下信息：甲销售团队第x个月销售量y_{1}（万件）与x之间的函数关系为y_{1}＝a（x﹣4）^{2}+ $\\frac {1}{8}$ ；​​​​​​​‌乙销售团队第x个月销售量y_{2}（万件）与x之间的函数关系为y_{2}＝kx+1（1⩽x⩽12，x为整数）．甲、乙两个销售团队在第1个月的销售量相同，均为 $\\frac {5}{4}$ （万件）（1）分别求y_{1}、y_{2}的函数解析式；（2）探求有几个月乙销售团队比甲销售团队的销量高，并求当月最多高出多少万件？（3）直接写出共有多少个月甲、乙两个销售团队的销售量均不低于 $\\frac {17}{8}$ 万件．",
+   "options": [],
+   "answer": {
+    "value": "（1）y_{1}＝ $\\frac {1}{8}$ （x﹣4）^{2}+ $\\frac {1}{8}$ ，y_{2}＝ $\\frac {1}{4}$ x+1；（2）7，2；（3）5.",
+    "values": [
+     "（1）y_{1}＝ $\\frac {1}{8}$ （x﹣4）^{2}+ $\\frac {1}{8}$ ，y_{2}＝ $\\frac {1}{4}$ x+1；（2）7，2；（3）5."
+    ],
+    "expected": "（1）y_{1}＝ $\\frac {1}{8}$ （x﹣4）^{2}+ $\\frac {1}{8}$ ，y_{2}＝ $\\frac {1}{4}$ x+1；（2）7，2；（3）5.",
+    "reference": "（1）y_{1}＝ $\\frac {1}{8}$ （x﹣4）^{2}+ $\\frac {1}{8}$ ，y_{2}＝ $\\frac {1}{4}$ x+1；（2）7，2；（3）5."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵甲、乙两个销售团队在第1个月的销售量相同，均为 $\\frac {5}{4}$ （万件），"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\frac {5}{4}$ ＝9a+ $\\frac {1}{8}$ ， $\\frac {5}{4}$ ＝k+1，"
+    },
+    {
+     "step": 3,
+     "text": "解得：a＝ $\\frac {1}{8}$ ，k＝ $\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴y_{1}＝ $\\frac {1}{8}$ （x﹣4）^{2}+ $\\frac {1}{8}$ ，y_{2}＝ $\\frac {1}{4}$ x+1；"
+    },
+    {
+     "step": 5,
+     "text": "（2）y_{1}﹣y_{2}＝ $\\frac {1}{8}$ （x﹣4）^{2}+ $\\frac {1}{8}$ ﹣ $\\frac {1}{4}$ x+1＝﹣ $\\frac {1}{8}$ （x﹣5）^{2}+2，"
+    },
+    {
+     "step": 6,
+     "text": "令y_{1}﹣y_{2}＝0，解方程得：x_{1}＝1，x_{2}＝9，"
+    },
+    {
+     "step": 7,
+     "text": "结合函数的图象可知，当1＜x＜9时，y_{1}﹣y_{2}＞0，即y_{1}＞y_{2}"
+    },
+    {
+     "step": 8,
+     "text": "又x为整数，∴x＝2，3，4，5，6，7，8，共有7个月乙销售团队比甲销售团队的销量高，当x＝5时，当月最多高出2万件．"
+    },
+    {
+     "step": 9,
+     "text": "（3）∵甲、乙两个销售团队的销售量均不低于 $\\frac {17}{8}$ 万件．"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {1}{8}$ （x﹣4）^{2}+ $\\frac {1}{8}$ ⩾ $\\frac {17}{8}$ ①， $\\frac {1}{4}$ x+1⩾ $\\frac {17}{8}$ ②，"
+    },
+    {
+     "step": 11,
+     "text": "由①得，x⩽0或x⩾8，由②得，x⩾4.5"
+    },
+    {
+     "step": 12,
+     "text": "又∵x为整数，"
+    },
+    {
+     "step": 13,
+     "text": "∴x＝8，9，10，11，12，共5个月甲、乙两个销售团队的销售量均不低于 $\\frac {17}{8}$ 万件．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e63b311077b24696ae956f097578528d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知抛物线 $y=-x{^{2}}+bx+c$ （b，c为常数）与x轴相交于 $A\\left ({-1,0}\\right )$ ， $B\\left ({3,0}\\right )$ 两点，与y轴相交于点C．(1)求该抛物线的解析式；​​​​​​​‌(2)若P是该抛物线的对称轴上一点．①当点P在第一象限，且 $\\mathrm{△}PBC$ 是等腰三角形时，求点P的坐标；②当 $\\angle BPC=45{}\\degree $ 时，求点P的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-x{^{{{2}}}}{{+}}{{2}}x+{{3}}$ ；(2)① $\\left ({1,\\sqrt {14}}\\right )$ 或 $\\left ({1,3+\\sqrt {17}}\\right )$ 或 $\\left ({1,1}\\right )$ ；② $\\left ({1,\\sqrt {5}+3}\\right )$ 或 $\\left ({1,-2\\sqrt {2}}\\right )$ ．",
+    "values": [
+     "(1) $y=-x{^{{{2}}}}{{+}}{{2}}x+{{3}}$ ；(2)① $\\left ({1,\\sqrt {14}}\\right )$ 或 $\\left ({1,3+\\sqrt {17}}\\right )$ 或 $\\left ({1,1}\\right )$ ；② $\\left ({1,\\sqrt {5}+3}\\right )$ 或 $\\left ({1,-2\\sqrt {2}}\\right )$ ．"
+    ],
+    "expected": "(1) $y=-x{^{{{2}}}}{{+}}{{2}}x+{{3}}$ ；(2)① $\\left ({1,\\sqrt {14}}\\right )$ 或 $\\left ({1,3+\\sqrt {17}}\\right )$ 或 $\\left ({1,1}\\right )$ ；② $\\left ({1,\\sqrt {5}+3}\\right )$ 或 $\\left ({1,-2\\sqrt {2}}\\right )$ ．",
+    "reference": "(1) $y=-x{^{{{2}}}}{{+}}{{2}}x+{{3}}$ ；(2)① $\\left ({1,\\sqrt {14}}\\right )$ 或 $\\left ({1,3+\\sqrt {17}}\\right )$ 或 $\\left ({1,1}\\right )$ ；② $\\left ({1,\\sqrt {5}+3}\\right )$ 或 $\\left ({1,-2\\sqrt {2}}\\right )$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：把 $A\\left ({-1,0}\\right )$ ， $B\\left ({3,0}\\right )$ 代入 $y=-x{^{2}}+bx+c$ 得，"
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}-1-b+c=0\\\\-9+3b+c=0\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $\\begin{cases}b=2\\\\c=3\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴该抛物线的解析式为 $y=-x{^{{{2}}}}{{+}}{{2}}x+{{3}}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）①∵ $y=-x{^{{{2}}}}{{+}}{{2}}x+3=-{\\left({x-1}\\right)^{2}}+4$"
+    },
+    {
+     "step": 6,
+     "text": "∴抛物线的对称轴为直线 $x=1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "当 $x=0$ 时， $y=-x{^{{{2}}}}{{+}}{{2}}x+3=3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴点C的坐标为 $\\left ({0,3}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "设点P的坐标为 $\\left ({1,t}\\right )$ ， $t>0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$PB{^{2}}={\\left({1-3}\\right)^{2}}+{\\left({t-0}\\right)^{2}}=t{^{2}}+4$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$PC{^{2}}={\\left({1-0}\\right)^{2}}+{\\left({t-3}\\right)^{2}}=t{^{2}}-6t+10$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$BC{^{2}}={\\left({3-0}\\right)^{2}}+{\\left({0-3}\\right)^{2}}=18$ ，"
+    },
+    {
+     "step": 13,
+     "text": "当 $PB=BC$ 时， $PB{^{2}}=BC{^{2}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "则 $t{^{2}}+4=18$ ，"
+    },
+    {
+     "step": 15,
+     "text": "解得， $t=\\sqrt {14}$ 或 $t=-\\sqrt {14}$ （不合题意，舍去）；"
+    },
+    {
+     "step": 16,
+     "text": "当 $BC=PC$ 时， $BC{^{2}}=PC{^{2}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "则 $t{^{2}}-6t+10=18$ ，"
+    },
+    {
+     "step": 18,
+     "text": "解得， $t=3+\\sqrt {17}$ 或 $t=3-\\sqrt {17}$ （不合题意，舍去）；"
+    },
+    {
+     "step": 19,
+     "text": "当 $PB=PC$ 时， $PB{^{2}}=PC{^{2}}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "则 $t{^{2}}+4=t{^{2}}-6t+10$ ，解得 $t=1$ ，"
+    },
+    {
+     "step": 21,
+     "text": "综上可知，点P的坐标为 $\\left ({1,\\sqrt {14}}\\right )$ 或 $\\left ({1,3+\\sqrt {17}}\\right )$ 或 $\\left ({1,1}\\right )$ ；"
+    },
+    {
+     "step": 22,
+     "text": "②如图，以 $OC,OB$ 为邻边作正方形 $OBDC$ ，分别以点 $D,O$ 为圆心，以 $OB$ 的长为半径画圆分别交直线 $x=1$ 于点 $P{{}_{2}}$ 、 $P{{}_{1}}$ ，连接 $P{{}_{1}}C,P{{}_{1}}B,P{{}_{2}}B,P{{}_{2}}C$ ，根据圆周角定理可知，得到 $\\angle BP{{}_{1}}C=\\angle BP{{}_{2}}C=45{}\\degree $ ，即为所求的角，"
+    },
+    {
+     "step": 23,
+     "text": "如图，连接 $P{{}_{1}}O,P{{}_{2}}D,$"
+    },
+    {
+     "step": 25,
+     "text": "由题意可知， $P{{}_{2}}D=3,ND=3-1=2$ ，"
+    },
+    {
+     "step": 26,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle P{{}_{2}}ND$ 中， $P{{}_{2}}N=\\sqrt {3{^{2}}-2{^{2}}}=\\sqrt {5}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $P{{}_{2}}M=P{{}_{2}}N+MN=\\sqrt {5}+3$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $P{{}_{2}}\\left ({1,\\sqrt {5}+3}\\right )$ ，"
+    },
+    {
+     "step": 29,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle P{{}_{1}}MO$ 中， $P{{}_{1}}M=\\sqrt {3{^{2}}-1{^{2}}}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $P{{}_{1}}\\left ({1,-2\\sqrt {2}}\\right )$ ，"
+    },
+    {
+     "step": 31,
+     "text": "综上可知，点P的坐标为 $\\left ({1,\\sqrt {5}+3}\\right )$ 或 $\\left ({1,-2\\sqrt {2}}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "二次函数的综合",
+     "勾股定理",
+     "圆周角定理及推论"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:42234d5ab0db445e81e7e797c9a80ff5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，在平面直角坐标系中，一次函数 $y=-x+2$ 的图象与x轴，y轴分别交于A，B两点，抛物线 $y=-2x{^{2}}+bx+c$ 经过点A，B．(1)求抛物线的解析式；​​​​​​​‌(2)点P是第一象限内抛物线上的一个动点，求点P到直线 $AB$ 的最大距离；(3)如图2，将抛物线在直线 $AB$ 上方的部分沿 $AB$ 翻折得到“心形图”（包含A，B两点），若直线 $l:y=-x+m$ 与该图形有交点，求m的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-2x{^{2}}+3x+2$ ；(2) $\\sqrt {2}$ ；(3) $0\\leqslant m\\leqslant 4$ .",
+    "values": [
+     "(1) $y=-2x{^{2}}+3x+2$ ；(2) $\\sqrt {2}$ ；(3) $0\\leqslant m\\leqslant 4$ ."
+    ],
+    "expected": "(1) $y=-2x{^{2}}+3x+2$ ；(2) $\\sqrt {2}$ ；(3) $0\\leqslant m\\leqslant 4$ .",
+    "reference": "(1) $y=-2x{^{2}}+3x+2$ ；(2) $\\sqrt {2}$ ；(3) $0\\leqslant m\\leqslant 4$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：一次函数 $y=-x+2$ 与 $x$ 轴分别交于点 $A$ ， $B$ 两点，"
+    },
+    {
+     "step": 2,
+     "text": "当 $x=0$ 时， $y=2$ ，则 $B(0,2)$ ，"
+    },
+    {
+     "step": 3,
+     "text": "当 $y=0$ 时，可得 $0=-x+2$ ，解得 $x=2$ ，则 $A(2,0)$ ，"
+    },
+    {
+     "step": 4,
+     "text": "将 $B(0,2)$ ， $A(2,0)$ 代入抛物线，"
+    },
+    {
+     "step": 5,
+     "text": "可得 $\\begin{cases}-2\\times 4+2b+c=0\\\\c=2\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得 $\\begin{cases}b=3\\\\c=2\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 抛物线的解析式为 $y=-2x{^{2}}+3x+2$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：设 $P(n$ ， $-2n{^{2}}+3n+2)(0<n<2)$ ，"
+    },
+    {
+     "step": 9,
+     "text": "过点 $P$ 作 $PM\\bot AB$ 于点 $M$ ，过点 $P$ 作 $PN/\\mskip-4mu/y$ 轴交 $AB$ 于点 $N$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore N(n,-n+2)$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore PN=-2n{^{2}}+3n+2-(-n+2)=2n{^{2}}+4n$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because A(2,0)$ ， $B(0,2)$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore AO=BO=2$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle OAB=\\angle OBA=45{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle PNB=\\angle OBA=45{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because PM\\bot AB$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle PNB=\\angle NPM=45{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore PM=MN$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because PM{^{2}}+MN{^{2}}=PN{^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore PM{^{2}}+PM{^{2}}=PN{^{2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $  $PM{^{2}}=\\frac {1}{2}PN{^{2}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $  $PM=\\frac {\\sqrt {2}}{2}PN=\\frac {\\sqrt {2}}{2}(-2n{^{2}}+4n)(0<n<2)$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $ 当 $n=1$ 时， $PM$ 最大为 $\\sqrt {2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore $ 点 $P$ 到直线 $AB$ 的最大值为 $\\sqrt {2}$ ；"
+    },
+    {
+     "step": 26,
+     "text": "（3）解：当直线 $l$ 与抛物线只有一个交点时，"
+    },
+    {
+     "step": 27,
+     "text": "令 $-2x{^{2}}+3x+2=-x+m$ ，"
+    },
+    {
+     "step": 28,
+     "text": "则 $\\Delta =0$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore 4{^{2}}-4\\times (-2)(2-m)=0$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore m=4$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore $ 当 $m=4$ 时，直线 $l$ 与“心形图”右上方只有一个交点，此时 $C\\left ({0,4}\\right )$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\because $ 直线 $l$ 解析式的 $k$ 值与直线 $AB$ 解析式的 $k$ 值相同，为 $-1$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore $ 直线 $l$ 与直线 $AB$ 平行，"
+    },
+    {
+     "step": 34,
+     "text": "根据“心形图”关于直线 $AB$ 对称可知，"
+    },
+    {
+     "step": 35,
+     "text": "上方直线与下方直线关于直线 $AB$ 对称且平行于直线 $AB$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore $ 上方直线到直线 $AB$ 的距离与下方直线到直线 $AB$ 的距离相等，"
+    },
+    {
+     "step": 37,
+     "text": "根据平行线分线段成比例可得 $\\frac {CB}{BO}=1$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore CB=BO=2$ ，"
+    },
+    {
+     "step": 39,
+     "text": "故当 $m=0$ 时，直线 $l$ 与“心形图”左下方只有一个交点，"
+    },
+    {
+     "step": 40,
+     "text": "由图可知，当 $0\\leqslant m\\leqslant 4$ 时，直线 $l$ 与“心形图”有交点．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "二次函数的综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cb45ab8581a7495fb66841deb23c19fc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某班“数学兴趣小组”对函数 $y=x{^{2}}-2\\left |{x}\\right |-3$ 的图像和性质进行了探究，探究过程如下，请补充完整,(1)自变量 $x$ 的取值范围是全体实数， $x$ 与 $y$ 的几组对应值如下$x$…$-3$$-\\frac {5}{2}$$-2$$-1$012$\\frac {5}{2}$3…$y$…0$-\\frac {7}{4}$$m$$-4$$-3$$-4$$-3$$-\\frac {7}{4}$0…其中， $m=$；​​​​​​​‌(2)根据表中数据，在如图所示的平面直角坐标系中描点，并画出了函数图象的一部分，请画出该函数图象的另一部分；(3)观察函数图象，写出两条函数图象的性质；(4)进一步探究函数图象发现：①函数图象与 $x$ 轴有个交点，所以对应的方程 $x{^{2}}-2\\left |{x}\\right |-3=0$ 有个实数根；②函数图象与直线 $y{\\rm{=}}-{{3}}$ 轴有个交点，所以对应的方程 $x{^{2}}-2\\left |{x}\\right |-3=-3$ 有个实数根；③关于 $x$ 的方程 $x{^{2}}-2\\left |{x}\\right |-3=a$ 有4个实数根时， $a$ 的取值范围是；④不等式 $x{^{2}}-2\\left |{x}\\right |>3$ 的解集是．",
+   "options": [],
+   "answer": {
+    "value": "(1) $-3$(2)见解析(3)①函数图像关于 ${\\rm \\mathit{y}}$ 轴对称，②当 $x>1$ 时， ${\\rm \\mathit{y}}$ 随 ${\\rm \\mathit{x}}$ 的增大而增大．(4)①2；2；②3，3；③ $-43$",
+    "values": [
+     "(1) $-3$(2)见解析(3)①函数图像关于 ${\\rm \\mathit{y}}$ 轴对称，②当 $x>1$ 时， ${\\rm \\mathit{y}}$ 随 ${\\rm \\mathit{x}}$ 的增大而增大．(4)①2；2；②3，3；③ $-43$"
+    ],
+    "expected": "(1) $-3$(2)见解析(3)①函数图像关于 ${\\rm \\mathit{y}}$ 轴对称，②当 $x>1$ 时， ${\\rm \\mathit{y}}$ 随 ${\\rm \\mathit{x}}$ 的增大而增大．(4)①2；2；②3，3；③ $-43$",
+    "reference": "(1) $-3$(2)见解析(3)①函数图像关于 ${\\rm \\mathit{y}}$ 轴对称，②当 $x>1$ 时， ${\\rm \\mathit{y}}$ 随 ${\\rm \\mathit{x}}$ 的增大而增大．(4)①2；2；②3，3；③ $-43$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）当 $x=-2$ 时， $y={\\left({-2}\\right)^{2}}-2\\times \\left |{-2}\\right |-3=-3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $m=-3$"
+    },
+    {
+     "step": 3,
+     "text": "（2）根据给定的表格中数据描点画出图形，如图所示"
+    },
+    {
+     "step": 5,
+     "text": "（3）观察函数图像，可得出①函数图像关于 ${\\rm \\mathit{y}}$ 轴对称，②当 $x>1$ 时， ${\\rm \\mathit{y}}$ 随 ${\\rm \\mathit{x}}$ 的增大而增大．"
+    },
+    {
+     "step": 6,
+     "text": "（4）①观察函数图像可知,当 $x=-3，3$ 时， $y=0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴该函数图像与 ${\\rm \\mathit{x}}$ 轴有2个交点，"
+    },
+    {
+     "step": 8,
+     "text": "即对应的方程 $y=x{^{2}}-2\\left |{x}\\right |-3$ 有2个实数根．"
+    },
+    {
+     "step": 9,
+     "text": "②观察函数图像可知,函数 $y=x{^{2}}-2\\left |{x}\\right |-3$ 的图像与 $y{\\rm{=}}-{{3}}$ 只有3个交点，所以对应的方程 $x{^{2}}-2\\left |{x}\\right |-3=-3$ 有3个实数根;"
+    },
+    {
+     "step": 10,
+     "text": "③观察图像可知,关于 ${\\rm \\mathit{x}}$ 的方程 $x{^{2}}-2\\left |{x}\\right |-3=a$ 有4个实数根时， ${\\rm \\mathit{a}}$ 的取值范围是 $-4<a<-3$ ．"
+    },
+    {
+     "step": 11,
+     "text": "④由图象可知，当 $x3$ 时， $y>0$ ，则 $x{^{2}}-2\\left |{x}\\right |-3>0$ ，即 $x{^{2}}-2\\left |{x}\\right |>3$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴不等式 $x{^{2}}-2\\left |{x}\\right |>3$ 的解集是 $x3$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "用描点法画函数图象",
+     "二次函数与不等式（组）"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:53ca5e10e2644ee7a76832d418351f7e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "抛物线 $y=-\\frac {1}{2}x{^{2}}+bx+2$ 与x轴交于点A，B（A在B左边），与 $y$ 轴交于点C，且 $OB=2OC$ ．(1)求抛物线的解析式；​​​​​​​‌(2)若点P在第四象限的抛物线上，且 $\\angle PAB=\\angle CBO$ ，求点P的坐标；(3)若点D在x轴正半轴上且 $OD=\\frac {1}{5}AB$ ，经过点D的直线 $MN$ 交抛物线于点M，N（M在第一象限，N在第三象限），且满足 $BN{\\rm{/\\mskip-4mu/}}AM$ ，求 $MN$ 的解析式．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$(2) $\\left ({5,-3}\\right )$(3) $y=x-1$",
+    "values": [
+     "(1) $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$(2) $\\left ({5,-3}\\right )$(3) $y=x-1$"
+    ],
+    "expected": "(1) $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$(2) $\\left ({5,-3}\\right )$(3) $y=x-1$",
+    "reference": "(1) $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$(2) $\\left ({5,-3}\\right )$(3) $y=x-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵抛物线 $y=-\\frac {1}{2}x{^{2}}+bx+2$ 与y轴交于点C，"
+    },
+    {
+     "step": 2,
+     "text": "∴当 $x=0$ 时， $y=2$ ．即点 $C\\left ({0,2}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵抛物线 $y=-\\frac {1}{2}x{^{2}}+bx+2$ 与x轴交于点A，B（A在B左边），且 $OB=2OC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OB=2OC=4$ ，即 $B\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $0=-\\frac {1}{2}\\times 4{^{2}}+4b+2$ ，解得 $b=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）连接 $BC,AP$ ，过点P作 $PE\\bot AB$ 于点E，"
+    },
+    {
+     "step": 9,
+     "text": "∵抛物线 $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$ 与x轴交于点A，B（A在B左边），"
+    },
+    {
+     "step": 10,
+     "text": "∴当 $y=0$ 时， $-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2=0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得 $x{{}_{1}}=-1,x{{}_{2}}=4$ ，即点 $A\\left ({-1,0}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle BOC$ 中， ${\\tan}\\angle CBO=\\frac {OC}{OB}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $\\angle PAB=\\angle CBO$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ ${\\tan}\\angle PAB={\\tan}\\angle CBO=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "设 $P\\left ({t,-\\frac {1}{2}t{^{2}}+\\frac {3}{2}t+2}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $PE=\\frac {1}{2}t{^{2}}-\\frac {3}{2}t-2$ ， $AE=t+1$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {\\frac {1}{2}t{^{2}}-\\frac {3}{2}t-2}{t+1}=\\frac {1}{2}$ ，解得 $t{{}_{1}}=5,t{{}_{2}}=-1$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴当 $t{{}_{1}}=5$ 时， $-\\frac {1}{2}\\times 5{^{2}}+\\frac {3}{2}\\times 5+2=-3$ ，即点 $P\\left ({5,-3}\\right )$ ；"
+    },
+    {
+     "step": 19,
+     "text": "（3）过点M，N分别作x轴的垂线，垂足分别为S，T，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $A\\left ({-1,0}\\right )$ ， $B\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $AB=5$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $OD=\\frac {1}{5}AB$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $OD=1$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴点 $D\\left ({1,0}\\right )$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AD=2,BD=3$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $AM{\\rm{/\\mskip-4mu/}}BN$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle MAD=\\angle NBD$ ， $\\angle AMD=\\angle BND$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\mathrm{△}MAD∽\\mathrm{△}NBD$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\frac {MD}{ND}=\\frac {AD}{BD}=\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∵点M，N分别作x轴的垂线，垂足分别为S，T，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle MSD=\\angle NTD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $\\angle MDS=\\angle NDT$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\mathrm{△}MDS∽\\mathrm{△}NDT$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\frac {DS}{DT}=\\frac {MD}{ND}=\\frac {2}{3}$ ， $\\frac {x{{}_{M}}-x{{}_{D}}}{x{{}_{D}}-x{{}_{N}}}=\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∵ $A\\left ({-1,0}\\right )$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴可设直线 $AM$ 的表达式为 $y=k\\left ({x+1}\\right )$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴联立 $\\begin{cases}y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2\\\\y=k\\left ({x+1}\\right )\\end{cases}$ 得 $\\frac {1}{2}x{^{2}}+\\left ({k-\\frac {3}{2}}\\right )x+k-2=0$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $x{{}_{A}}+x{{}_{M}}=-2k+3$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $x{{}_{M}}=-2k+4$ ，"
+    },
+    {
+     "step": 41,
+     "text": "同理可得 $x{{}_{N}}=-2k-1$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\frac {-2k+4-1}{1-\\left ({-2k-1}\\right )}=\\frac {2}{3}$ ，解得 $k=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $x{{}_{M}}=-2\\times \\frac {1}{2}+4=3$ ，∴ $y{{}_{M}}=\\frac {1}{2}\\times \\left ({3-1}\\right )=2$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴点 $M\\left ({3,2}\\right )$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∵ $D\\left ({1,0}\\right )$ ，可设直线 $MN$ 的表达式为 $y=mx+n$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $\\begin{cases}2=3m+n\\\\0=m+n\\end{cases}$ ，解得 $\\begin{cases}m=1\\\\n=-1\\end{cases}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴直线 $MN$ 表达式为 $y=x-1$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "二次函数的综合",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e2c9d58a094b48e4b01fbfced789c2a3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "定义：形如 $y=|x|$ （ $\\left |{x}\\right |$ 为用自变量表示的代数式）的函数叫做“翻折函数”．“翻折函数”本质是分段函数．例如，函数 $y=|x-1|$ ， $y=\\left |{\\frac {2}{x}}\\right |$ ， $y=|x{^{2}}-x-2|$ 都是“翻折函数”．可以将“翻折函数” $y=|x|$ 写成分段函数的形式： $y=\\left |{x}\\right |=\\begin{cases}x(\\geqslant 0)\\\\-x(x<0)\\end{cases}$ ．探索并解决下列问题：(1)将“翻折函数” $y=|x-1|$ 写成分段函数的形式；​​​​​​​‌(2)若“翻折函数”函数 $y=|x{^{2}}-x-2|$ 的图象与直线 $y=x+m$ 恰有 $4$ 个公共点，求 $m$ 的取值范围；(3)已知函数 $y=\\left |{-x{^{2}}+2x+3}\\right |$ 的图象与 $y$ 轴交于 $F$ 点，与 $x$ 轴交于 $M$ ， $\\mathbf{N}$ 两点（点 $M$ 在点 $\\mathbf{N}$ 的左边），点 $P$ 在函数 $y=\\left |{-x{^{2}}+2x+3}\\right |$ 的图象上（点 $P$ 与点 $F$ 不重合）， $PH\\bot x$ 轴，垂足为 $H$ ．若 $\\vartriangle PMH$ 与 $\\vartriangle MOF$ 相似，请直接写出所有符合条件的点 $P$ 的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=\\begin{cases}x-1(x\\geqslant 1)\\\\-x+1(x<1)\\end{cases}$(2) $1<m<2$(3)点 $P\\left ({\\frac {8}{3},\\frac {11}{9}}\\right )$ ， $\\left ({6,21}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {13}{9}}\\right )$",
+    "values": [
+     "(1) $y=\\begin{cases}x-1(x\\geqslant 1)\\\\-x+1(x<1)\\end{cases}$(2) $1<m<2$(3)点 $P\\left ({\\frac {8}{3},\\frac {11}{9}}\\right )$ ， $\\left ({6,21}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {13}{9}}\\right )$"
+    ],
+    "expected": "(1) $y=\\begin{cases}x-1(x\\geqslant 1)\\\\-x+1(x<1)\\end{cases}$(2) $1<m<2$(3)点 $P\\left ({\\frac {8}{3},\\frac {11}{9}}\\right )$ ， $\\left ({6,21}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {13}{9}}\\right )$",
+    "reference": "(1) $y=\\begin{cases}x-1(x\\geqslant 1)\\\\-x+1(x<1)\\end{cases}$(2) $1<m<2$(3)点 $P\\left ({\\frac {8}{3},\\frac {11}{9}}\\right )$ ， $\\left ({6,21}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {13}{9}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据题意，令 $|x-1|=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $x=1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故 $y=\\left |{x-1}\\right |=\\begin{cases}x-1(x\\geqslant 1)\\\\-x+1(x<1)\\end{cases}$ ．"
+    },
+    {
+     "step": 4,
+     "text": "（2）令函数 $y=\\left |{x{^{2}}-x-2}\\right |=0$ ，解得 $x{{}_{1}}=-1$ ， $x{{}_{2}}=2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "根据题意得 $y=\\left |{x{^{2}}-x-2}\\right |=\\begin{cases}x{^{2}}-x-2(x2)\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "当函数 $y=|x{^{2}}-x-2|$ 的图象与直线 $y=x+m$ 恰有 $4$ 个公共点时，直线 $y=x+m$ 在直线 $y=x+2$ 与直线 $y=x+1$ 之间．"
+    },
+    {
+     "step": 7,
+     "text": "当直线 $y=x+m$ 与直线 $y=x+2$ 重合时，有三个交点，联立方程得 $-x{^{2}}+x+2=x+m$ ，整理得 $x{^{2}}+m-2=0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "有两个相等的实数根， $b{^{2}}-4ac=0-4\\left ({m-2}\\right )=0$ ，解得 $m=2$ ，故 $m<2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "当直线 $y=x+m$ 与直线 $y=x+1$ 重合时，有三个交点，则 $m=1$ ，故 $m\\mathrm{>}1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "综上所述， $m$ 的取值范围为 $1<m<2$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（3）当 $x=0$ 时， $y=\\left |{-x{^{2}}+2x+3}\\right |=3$ ，即 $F$ 点 $\\left ({0,3}\\right )$ ；"
+    },
+    {
+     "step": 12,
+     "text": "当 $y=0$ 时， $|-x{^{2}}+2x+3|=0$ ，解得 $x{{}_{1}}=-1$ ， $x{{}_{2}}=3$ ，即点 $M\\left ({-1,0}\\right )$ ，点 $N\\left ({3,0}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "根据题意得 $y=\\left |{-x{^{2}}+2x+3}\\right |=\\begin{cases}x{^{2}}-2x-3(x3)\\end{cases}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "设点 $P$ 的横坐标为 $x$ ，当 $x<-1$ 时，根据题意得 $P\\left ({x,x{^{2}}-2x-3}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "若 $\\vartriangle PMH∽\\vartriangle FMO$ ，则 $\\frac {PH}{MH}=\\frac {FO}{MO}=3$ ，即 $\\frac {x{^{2}}-2x-3}{-1-x}=3$ ，"
+    },
+    {
+     "step": 17,
+     "text": "解得 $x{{}_{1}}=-1$ ， $x{{}_{2}}=0$ ，均不符合题意舍去，"
+    },
+    {
+     "step": 18,
+     "text": "若 $\\vartriangle PMH∽\\vartriangle MFO$ ，则 $\\frac {PH}{MH}=\\frac {MO}{FO}=\\frac {1}{3}$ ，即 $\\frac {x{^{2}}-2x-3}{-1-x}=\\frac {1}{3}$ ，解得 $x{{}_{1}}=-1$ ， $x{{}_{2}}=\\frac {8}{3}$ ，均不符合题意舍去，"
+    },
+    {
+     "step": 19,
+     "text": "当 $-1<x<3$ 时，由题意得 $P\\left ({x,-x{^{2}}+2x+3}\\right )$ ，"
+    },
+    {
+     "step": 21,
+     "text": "若 $\\vartriangle PMH∽\\vartriangle MFO$ ，则 $\\frac {PH}{MH}=\\frac {MO}{FO}=\\frac {1}{3}$ ，即 $\\frac {-x{^{2}}+2x+3}{x+1}=\\frac {1}{3}$ ，解得 $x{{}_{1}}=-1$ （舍去）， $x{{}_{2}}=\\frac {8}{3}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 点 $P\\left ({\\frac {8}{3},\\frac {11}{9}}\\right )$ ，"
+    },
+    {
+     "step": 23,
+     "text": "若 $\\vartriangle PMH∽\\vartriangle FMO$ ，则 $\\frac {PH}{MH}=\\frac {FO}{MO}=3$ ，即 $\\frac {-x{^{2}}+2x+3}{x+1}=3$ ，解得 $x{{}_{1}}=-1$ （舍去）， $x{{}_{2}}=0$ （舍去），"
+    },
+    {
+     "step": 24,
+     "text": "当 $x>3$ 时，根据题意点 $P\\left ({x,x{^{2}}-2x-3}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "若 $\\vartriangle PMH∽\\vartriangle FMO$ ，则 $\\frac {PH}{MH}=\\frac {FO}{MO}=3$ ，即 $\\frac {x{^{2}}-2x-3}{x+1}=3$ ，解得 $x{{}_{1}}=-1$ （舍去）， $x{{}_{2}}=6$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $ 点 $P\\left ({6,21}\\right )$ ，"
+    },
+    {
+     "step": 28,
+     "text": "若 $\\vartriangle PMH∽\\vartriangle MFO$ ，则 $\\frac {PH}{MH}=\\frac {FO}{MO}=3$ ，即 $\\frac {x{^{2}}-2x-3}{x+1}=\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "解得 $x{{}_{1}}=-1$ （舍去）， $x{{}_{2}}=\\frac {10}{3}$ （舍去），"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore $ 点 $P\\left ({\\frac {10}{3},\\frac {13}{9}}\\right )$ ，"
+    },
+    {
+     "step": 31,
+     "text": "综上所述，点 $P\\left ({\\frac {8}{3},\\frac {11}{9}}\\right )$ ， $\\left ({6,21}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {13}{9}}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数与一元二次方程",
+    "knowledge_points": [
+     "二次函数与一元二次方程",
+     "二次函数的综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

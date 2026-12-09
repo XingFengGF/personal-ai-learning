@@ -1,0 +1,588 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fb60b791b54e415b99c609ab636edc96",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "已知电流表G的满偏电流（即电流表指针偏转到最大刻度时的电流）为1mA，内阻600Ω，现将其与一定值电阻R_{1}串联改装成量程为15V的电压表，如图a所示。​​​​​​​‌(1)求电流表G指针满偏时，它两端电压为多少？(2)求改装后的电压表电阻R_{V}的大小；(3)如图b所示，将改装后的电压表接入电路，电源电压15V不变，电阻R_{2}=6000Ω，改变接入的可变电阻大小，使电压表示数为5V，求此时可变电阻大小以及加在电压表内部表头G两端的电压。",
+   "options": [],
+   "answer": {
+    "value": "(1) 0.6V；(2) 1.5×10^{4}Ω；(3)3750Ω，0.2V",
+    "values": [
+     "(1) 0.6V；(2) 1.5×10^{4}Ω；(3)3750Ω，0.2V"
+    ],
+    "expected": "(1) 0.6V；(2) 1.5×10^{4}Ω；(3)3750Ω，0.2V",
+    "reference": "(1) 0.6V；(2) 1.5×10^{4}Ω；(3)3750Ω，0.2V"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 由 $I=\\frac {U}{R}$ 得，电流表的满偏电压为"
+    },
+    {
+     "step": 2,
+     "text": "$U{{}_{{\\rm{g}}}}=I{{}_{{\\rm{g}}}}R{{}_{{\\rm{g}}}}=0.001{\\rm{A}}\\times 600{\\rm{Ω}}{\\rm{=}}0.6{\\rm{V}}$"
+    },
+    {
+     "step": 3,
+     "text": "(2)改装后的电压表电阻R_{V}的大小为"
+    },
+    {
+     "step": 4,
+     "text": "$R{{}_{{\\rm{V}}}}=\\frac {U}{I{{}_{{\\rm{g}}}}}=\\frac {15{\\rm{V}}}{0.001{\\rm{A}}}=1.5\\times 10{^{4}}{\\rm{Ω}}$"
+    },
+    {
+     "step": 5,
+     "text": "(3)由如图b可知，R_{V}与R_{1}并联后再与R_{2}串联，此时电压表的示数U_{1}=5V，则电压表和R_{1}两端电压均为5V，此时通过电压表的电流"
+    },
+    {
+     "step": 6,
+     "text": "$I{{}_{{\\rm{V}}}}=\\frac {U{{}_{1}}}{R{{}_{{\\rm{V}}}}}=\\frac {5{\\rm{V}}}{1.5\\times 10{^{4}}{\\rm{Ω}}}=\\frac {1}{3000}{\\rm{A}}$"
+    },
+    {
+     "step": 7,
+     "text": "电阻R_{2}两端的电压"
+    },
+    {
+     "step": 8,
+     "text": "$U{{}_{2}}=U-U{{}_{1}}={\\rm{1}}{\\rm{5}}{\\rm{V}}{\\rm{-}}{\\rm{5}}{\\rm{V}}{\\rm{=}}{\\rm{1}}{\\rm{0}}{\\rm{V}}$"
+    },
+    {
+     "step": 9,
+     "text": "通过R_{2}的电流即干路电流为"
+    },
+    {
+     "step": 10,
+     "text": "$I=\\frac {U{{}_{2}}}{R{{}_{2}}}=\\frac {10{\\rm{V}}}{6000{\\rm{Ω}}}=\\frac {1}{600}{\\rm{A}}$"
+    },
+    {
+     "step": 11,
+     "text": "则通过可变电阻R_{1}的电流为"
+    },
+    {
+     "step": 12,
+     "text": "$I{{}_{1}}=I-I{{}_{{\\rm{V}}}}=\\frac {1}{600}{\\rm{A}}{\\rm{-}}\\frac {1}{3000}{\\rm{A}}=\\frac {1}{750}{\\rm{A}}$"
+    },
+    {
+     "step": 13,
+     "text": "此时可变电阻R_{1}的阻值为"
+    },
+    {
+     "step": 14,
+     "text": "$R{{}_{1}}=\\frac {U{{}_{1}}}{I{{}_{1}}}=\\frac {{\\rm{5}}{\\rm{V}}}{\\frac {1}{750}{\\rm{A}}}=3750{\\rm{Ω}}$"
+    },
+    {
+     "step": 15,
+     "text": "则原电流计G两端的电压"
+    },
+    {
+     "step": 16,
+     "text": "$U{{}_{{\\rm{g}}}^{^{′}}}=I{{}_{{\\rm{V}}}}R{{}_{{\\rm{g}}}}=\\frac {1}{3000}{\\rm{A}}\\times 600{\\rm{Ω}}=0.2{\\rm{V}}$"
+    },
+    {
+     "step": 17,
+     "text": "答：(1)求电流表G指针满偏时，它两端电压为0.6V；"
+    },
+    {
+     "step": 18,
+     "text": "(2)改装后的电压表电阻R_{V}的大小为1.5×10^{4}Ω；"
+    },
+    {
+     "step": 19,
+     "text": "(3)可变电阻大小为3750Ω，加在电压表内部表头G两端的电压0.2V。"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电压规律",
+    "knowledge_points": [
+     "串联电路的电压规律",
+     "并联电路的电流规律",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:232f8319919d4b10add36dfcea5f2f80",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图甲所示，电源电压恒为4.5V。​​​​​​​‌图乙是通过小灯泡L的电流I与其两端电压U的关系图像。闭合开关S后，电流表示数为0.2A，下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "通过小灯泡的电流与它两端的电压成正比"
+    },
+    {
+     "key": "B",
+     "text": "定值电阻R的阻值为15Ω"
+    },
+    {
+     "key": "C",
+     "text": "此时小灯泡L的电功率为0.9W"
+    },
+    {
+     "key": "D",
+     "text": "通电10s整个电路消耗的电能为90J"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由电路图可知，L与R串联，电流表测电路中的电流。"
+    },
+    {
+     "step": 2,
+     "text": "A．由图像可知，灯泡的电流与其两端电压的关系图线是一条曲线，所以通过小灯泡的电流与其两端的电压不成正比，故A错误；"
+    },
+    {
+     "step": 3,
+     "text": "B．由图像可知，电流表的示数为0.2A时，灯泡两端的电压 $U{{}_{{\\rm{L}}}}={{1}}{{.}}{{5}}{\\rm{V}}$ ，由串联电路的电压特点可知，电阻R两端的电压 $U{{}_{R}}=U﹣U{{}_{{\\rm{L}}}}={{4}}{{.}}{{5}}{\\rm{V}}﹣{{1}}{{.}}{{5}}{\\rm{V}}={{3}}{\\rm{V}}$ ，由欧姆定律得，电阻R的阻值"
+    },
+    {
+     "step": 4,
+     "text": "$R=\\frac {U{{}_{R}}}{I}=\\frac {{{3}}{\\rm{V}}}{{{0}}{{.}}{{2}}{\\rm{A}}}{\\rm{=}}{{1}}{{5}}{\\rm{Ω}}$ ，故B正确；"
+    },
+    {
+     "step": 5,
+     "text": "C．此时小灯泡L的电功率 $P{{}_{{\\rm{L}}}}=U{{}_{{\\rm{L}}}}I=1.5{\\rm{V}}\\times 0.2{\\rm{A}}={{0}}{{.}}{{3}}{\\rm{W}}$ ，故C错误；"
+    },
+    {
+     "step": 6,
+     "text": "D．通电10s整个电路消耗的电能 $W=UIt=4.{{5}}{\\rm{V}}\\times 0.2{\\rm{A}}\\times 10{\\rm{s}}={{9}}{\\rm{J}}$ ，故D错误。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电压规律",
+    "knowledge_points": [
+     "串联电路的电压规律",
+     "欧姆定律的应用",
+     "电功与电能的计算",
+     "电功率的计算及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6689c623011049ee9eb7f5ffe3cb9ec9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在如图所示的电路中，开关S闭合后下列所列的各种情况中正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "电路中甲表和乙表可以同时是电流表"
+    },
+    {
+     "key": "B",
+     "text": "如甲、乙、丙是电压表，当S_{1}闭合后U_{丙}=U_{甲}+U_{乙}"
+    },
+    {
+     "key": "C",
+     "text": "如甲是电压表，乙、丙是电流表，S_{1}断开形成串联电路"
+    },
+    {
+     "key": "D",
+     "text": "如果电路是并联电路，则乙表的示数大于丙表的示数"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．电路中甲表和乙表可以同时是电流表，电流表相当于导线，开关S闭合后，电源短路，A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．如甲、乙、丙是电压表，当S_{1}闭合后，该电路为串联电路，甲测量的是R_{2}两端的电压，乙测量的是R_{1}两端的电压，丙测量的是电源两端的电压，根据串联电路的电压关系可知U_{丙}=U_{甲}+U_{乙}，B正确；"
+    },
+    {
+     "step": 3,
+     "text": "C．如甲是电压表，乙、丙电流表，S_{1}断开后，电流的路径有两条，形成并联电路，C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．要使该电路为并联电路，则电流的路径有两条，甲是电压表，乙、丙电流表，乙测的是干路中的电流，丙测的是通过R_{1}的电流，根据并联电路电流特点可知，干路中的电流等于各支路电流之和，即乙表的示数大于丙表的示数，D正确。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电压规律",
+    "knowledge_points": [
+     "串联电路的电压规律",
+     "电流表的使用",
+     "并联电路的电流规律",
+     "电压表的使用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4e3e239edb8d4172a7ce26676ba76c31",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图甲电路，电源电压6V， ${\\rm{L}}{{}_{1}}$ 的电阻为10 $Ω$ ，当S闭合时，电压表的读数如图乙所示，则电流表示数为A， ${\\rm{L}}{{}_{2}}$ 两端的电压为V。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "0.15；4.5",
+    "expected": "0.15；4.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，两灯串联，电压表测L_{1}两端电压，电流表测电路中电流；电源电压为6V，故电压表示数为1.5V，电流表示数为 $I=I{{}_{1}}=\\frac {U{{}_{1}}}{R{{}_{1}}}=\\frac {{\\rm{1}}{\\rm{.}}{\\rm{5}}{\\rm{V}}}{{\\rm{1}}{\\rm{0}}{\\rm{Ω}}}{\\rm{=}}{\\rm{0}}{\\rm{.}}{\\rm{1}}{\\rm{5}}{\\rm{A}}$"
+    },
+    {
+     "step": 2,
+     "text": "根据串联电路电压规律可知，L_{2}两端电压为 $U{{}_{2}}=U-U{{}_{1}}=6{\\rm{V}}-1.5{\\rm{V}}=4.5{\\rm{V}}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电压规律",
+    "knowledge_points": [
+     "串联电路的电压规律",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f07c07396ab34d5998a49329e8500666",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，闭合开关S后，电压表 ${\\rm{V}}{{}_{1}}$ 和 ${\\rm{V}}{{}_{2}}$ 的示数分别为2.​​​​​​​‌7V和3V，则电压表V的示数是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0.3{\\rm{V}}$"
+    },
+    {
+     "key": "B",
+     "text": "$3{\\rm{V}}$"
+    },
+    {
+     "key": "C",
+     "text": "$2.7{\\rm{V}}$"
+    },
+    {
+     "key": "D",
+     "text": "$5.7{\\rm{V}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题图知，灯泡 ${\\rm{L}}{{}_{1}}$ 、灯泡 ${\\rm{L}}{{}_{2}}$ 、电源和开关组成串联电路，电压表 ${\\rm{V}}{{}_{1}}$ 测量灯泡 ${\\rm{L}}{{}_{2}}$ 两端的电压，电压表 ${\\rm{V}}{{}_{2}}$ 测量灯泡 ${\\rm{L}}{{}_{1}}$ 两端的电压，电压表 ${\\rm{V}}$ 测量灯泡 ${\\rm{L}}{{}_{1}}$ 、灯泡 ${\\rm{L}}{{}_{2}}$ 串联后的电压，由串联电路中电压特点可知电压表V的示数为电压表 ${\\rm{V}}{{}_{1}}$ 和 ${\\rm{V}}{{}_{2}}$ 的示数之和，即为5.7V，故D符合题意，ABC不符合题意。"
+    },
+    {
+     "step": 2,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电压规律",
+    "knowledge_points": [
+     "串联电路的电压规律",
+     "电压表的使用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f9929764938b48c6a9802991cd41f142",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "在创客比赛中，晓光设计了暖箱温度显示器，如图（a）所示，其原理是利用电压表的示数表示暖箱内的温度。​​​​​​​‌已知电源电压恒定为4V，R_{0}的阻值为150Ω，R_{t}是热敏电阻，图（b）是它的阻值一温度的关系图像。当暖箱内温度为60℃时，电压表的示数是V，电压表的量程为0~3V，则暖箱内的最高温度是℃。若将R_{0}换用阻值更大的电阻，则暖箱内能达到的最高温度将（选填“升高”、“降低”或“不变”）。",
+   "options": [],
+   "answer": {
+    "value": "2     ；100  ；   降低",
+    "expected": "2     ；100  ；   降低"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]如图所示，两电阻串联，电压表测R_{0}两端电压，当暖箱内温度为60℃时,  $R{{}_{{\\rm{t}}}}=150\\Omega $ ，则"
+    },
+    {
+     "step": 2,
+     "text": "$R{{}_{{\\rm{t}}}}=R{{}_{0}}=150\\Omega $"
+    },
+    {
+     "step": 3,
+     "text": "根据串联电路分压的规律，此时"
+    },
+    {
+     "step": 4,
+     "text": "$U{{}_{0}}=U{{}_{{\\rm{t}}}}=\\frac {1}{2}U=\\frac {1}{2}\\times 4{\\rm{V}}=2{\\rm{V}}$"
+    },
+    {
+     "step": 5,
+     "text": "则电压表的示数为2V。"
+    },
+    {
+     "step": 6,
+     "text": "[2][3]当电压表示数为3V时，R_{t}两端电压为"
+    },
+    {
+     "step": 7,
+     "text": "$U{{}_{{\\rm{t}}}^{^{′}}}=U-U{{}_{0}^{^{′}}}=4{\\rm{V}}-3{\\rm{V}}=1{\\rm{V}}$"
+    },
+    {
+     "step": 8,
+     "text": "则有"
+    },
+    {
+     "step": 9,
+     "text": "$\\frac {U{{}_{{\\rm{t}}}^{^{′}}}}{R{{}_{{\\rm{t}}}^{^{′}}}}=\\frac {U{{}_{0}^{^{′}}}}{R{{}_{0}}}$"
+    },
+    {
+     "step": 10,
+     "text": "则此时R_{t}的阻值为"
+    },
+    {
+     "step": 11,
+     "text": "$R{{}_{{\\rm{t}}}^{^{′}}}=\\frac {U{{}_{{\\rm{t}}}^{^{′}}}}{U{{}_{0}^{^{′}}}}R{{}_{0}}=\\frac {1{\\rm{V}}}{3{\\rm{V}}}\\times 150\\Omega =50\\Omega $"
+    },
+    {
+     "step": 12,
+     "text": "如图所示，此时最高温度为100℃。若将R_{0}换用阻值更大的电阻，则R_{t}的阻值更会更大，暖箱内能达到的最高温度将降低。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电压规律",
+    "knowledge_points": [
+     "串联电路的电压规律",
+     "欧姆定律的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:02ac6951f72b4b48813ab03e3d40f9ee",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，L_{1}标有“3V  0.9 W”，L_{2}标有“2V  1W”。​​​​​​​‌闭合开关，S在保证电路安全的前提下，调节滑动变阻器的滑片使其中一盏灯泡正常发光，则此时电压表的示数为V。（不考虑灯泡电阻的变化）",
+   "options": [],
+   "answer": {
+    "value": "4.2",
+    "expected": "4.2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由图知道，灯泡L_{1}和L_{2}与滑动变阻器串联，电压表测量两个灯泡的总电压，由P=UI计算两灯的额定电流分别为 $I{{}_{1}}=\\frac {P{{}_{1}}}{U{{}_{1}}}=\\frac {{\\rm{0}}{\\rm{.}}{\\rm{9}}{\\rm{W}}}{{\\rm{3}}{\\rm{V}}}{\\rm{=}}{\\rm{0}}{\\rm{.}}{\\rm{3}}{\\rm{A}}$ ， $I{{}_{2}}=\\frac {P{{}_{2}}}{U{{}_{2}}}=\\frac {{\\rm{1}}{\\rm{W}}}{{\\rm{2}}{\\rm{V}}}{\\rm{=}}{\\rm{0}}{\\rm{.}}{\\rm{5}}{\\rm{A}}$ ，根据串联电路中的电流处处相等，因而允许通过的最大电流为0.3A，此时L_{1}正常发光，其电压是3V；由 $P=\\frac {U{^{2}}}{R}$ 知道，灯泡L_{2}电阻 $R{{}_{2}}=\\frac {U{^{2}}}{P{{}_{2}}}＝\\frac {{\\left({{\\rm{2}}{\\rm{V}}}\\right)^{2}}}{{\\rm{1}}{\\rm{W}}}{\\rm{=}}{\\rm{4}}{\\rm{Ω}}$ ，灯泡L的电压U_{2}=IR_{2}=0.3A×4Ω=1.2V，根据串联电路的电压特点知道，电压表的示数U=U_{1}+U_{2}=3V+1.2V=4.2V。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电压规律",
+    "knowledge_points": [
+     "串联电路的电压规律",
+     "欧姆定律的应用",
+     "电功率的计算及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:222051177edb497c879f9709bb47a965",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电源电压不变，电阻 $R{{}_{{\\rm{1}}}}={\\rm{1}}{\\rm{5}}{\\rm{Ω}}$ ， $R{{}_{{\\rm{2}}}}={\\rm{1}}{\\rm{0}}{\\rm{Ω}}$ ，开关S、S_{1}闭合，S_{2}断开，电流表读数为0.​​​​​​​‌4A，则开关S、S_{2}闭合，S_{1}断开时，电流表读数可能为（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0.4{\\rm{A}}$"
+    },
+    {
+     "key": "B",
+     "text": "$0.5{\\rm{A}}$"
+    },
+    {
+     "key": "C",
+     "text": "$0.6{\\rm{A}}$"
+    },
+    {
+     "key": "D",
+     "text": "$0.7{\\rm{A}}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当开关S、S_{1}闭合，S_{2}断开时，电阻R_{0}与R_{1}的串联，电流表测电路中的电流，根据欧姆定律可得，R_{1}两端的电压是"
+    },
+    {
+     "step": 2,
+     "text": "$U{{}_{{\\rm{1}}}}=I{{}_{{\\rm{1}}}}R{{}_{{\\rm{1}}}}={\\rm{0}}{\\rm{.}}{\\rm{4}}{\\rm{A}}\\times {\\rm{1}}{\\rm{5}}{\\rm{Ω}}={\\rm{6}}{\\rm{V}}$"
+    },
+    {
+     "step": 3,
+     "text": "因为串联电路的总电阻等于各分电阻之和，所以"
+    },
+    {
+     "step": 4,
+     "text": "$R{{}_{总{\\rm{1}}}}=R{{}_{{\\rm{0}}}}+R{{}_{{\\rm{1}}}}$"
+    },
+    {
+     "step": 5,
+     "text": "当开关S、S_{2}闭合，S_{1}断开时，电阻R_{0}与R_{2}串联，同理"
+    },
+    {
+     "step": 6,
+     "text": "$R{{}_{总{\\rm{2}}}}=R{{}_{{\\rm{0}}}}+R{{}_{{\\rm{2}}}}$"
+    },
+    {
+     "step": 7,
+     "text": "因为 $R{{}_{{\\rm{1}}}}>R{{}_{2}}$ ，所以 $R{{}_{总{\\rm{1}}}}>R{{}_{总{\\rm{2}}}}$ ，因为电源电压不变，所以根据欧姆定律可得"
+    },
+    {
+     "step": 8,
+     "text": "$I{{}_{{\\rm{2}}}}>I{{}_{1}}={\\rm{0}}{\\rm{.}}{\\rm{4}}{\\rm{A}}$"
+    },
+    {
+     "step": 9,
+     "text": "因为开关S、S_{2}闭合，S_{1}断开时，电路中的电流变大，那么R_{0}的电压变大，由于电源电压不变，根据串联电路的电压规律可知，R_{2}两端的电压变小，即"
+    },
+    {
+     "step": 10,
+     "text": "$U{{}_{2}}<U{{}_{1}}={\\rm{6}}{\\rm{V}}$"
+    },
+    {
+     "step": 11,
+     "text": "所以"
+    },
+    {
+     "step": 12,
+     "text": "$I{{}_{2}}<\\frac {U{{}_{1}}}{R{{}_{2}}}=\\frac {{\\rm{6}}{\\rm{V}}}{{\\rm{1}}{\\rm{0}}{\\rm{Ω}}}={\\rm{0}}{\\rm{.}}{\\rm{6}}{\\rm{A}}$"
+    },
+    {
+     "step": 13,
+     "text": "则可知电流表的读数在0.4~0.6A之间。"
+    },
+    {
+     "step": 14,
+     "text": "故选B。"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串联电路的电压规律",
+    "knowledge_points": [
+     "串联电路的电压规律",
+     "欧姆定律的应用",
+     "电路的动态分析"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

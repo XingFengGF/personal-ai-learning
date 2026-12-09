@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo079",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在三角形ABC中，AB=√13，AC=3，D是BC的中点，中线AD=2。则BC的长为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "2√3"
+    },
+    {
+     "key": "B",
+     "text": "2√6"
+    },
+    {
+     "key": "C",
+     "text": "2√7"
+    },
+    {
+     "key": "D",
+     "text": "4√2"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "使用阿波罗尼奥斯定理（中线长公式）：m_a²=(2b²+2c²−a²)/4。\n其中a=BC（待求），b=AC=3，c=AB=√13，m_a=AD=2。\n代入：4=(2×9+2×13−BC²)/4 → 16=18+26−BC²=44−BC² → BC²=28 → BC=2√7。\n另证（倍长中线法）：延长AD至E使DE=AD=2，连接BE、CE。四边形ABEC对角线互相平分为平行四边形，由平行四边形对角线公式：AE²+BC²=2(AB²+AC²)，即16+BC²=2(13+9)=44。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中线与辅助线",
+    "knowledge_points": [
+     "中线与辅助线",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

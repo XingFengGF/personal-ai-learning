@@ -1,0 +1,191 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:35f060b8706f497ba4de854daa33e80a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "有甲，乙两个电子团队整理一批电脑数据，整理电脑的台数为 $y$ （台）与整理需要的时间 $x$ 之间关系如下图所示，请依据图象提供的信息解答下列问题：（1）乙队工作 $2$ 小时整理台电脑，工作 $6h$ 时两队一共整理了台；​​​​​​​‌（2）求甲、乙两队 $y$ 与 $x$ 的关系式．（3）甲、乙两队整理电脑台数相等时，直接写出 $x$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $30$ 台，110台；（2）y=10x(0⩽x⩽6) $\\begin{cases}y=15x(0\\leqslant x\\leqslant 2)\\\\y=5x+20(2\\leqslant x\\leqslant 6)\\end{cases}$ ；（3）当 $x$ 为 $4h$ 时，甲，乙两队整理电脑台数相等．",
+    "values": [
+     "（1） $30$ 台，110台；（2）y=10x(0⩽x⩽6) $\\begin{cases}y=15x(0\\leqslant x\\leqslant 2)\\\\y=5x+20(2\\leqslant x\\leqslant 6)\\end{cases}$ ；（3）当 $x$ 为 $4h$ 时，甲，乙两队整理电脑台数相等．"
+    ],
+    "expected": "（1） $30$ 台，110台；（2）y=10x(0⩽x⩽6) $\\begin{cases}y=15x(0\\leqslant x\\leqslant 2)\\\\y=5x+20(2\\leqslant x\\leqslant 6)\\end{cases}$ ；（3）当 $x$ 为 $4h$ 时，甲，乙两队整理电脑台数相等．",
+    "reference": "（1） $30$ 台，110台；（2）y=10x(0⩽x⩽6) $\\begin{cases}y=15x(0\\leqslant x\\leqslant 2)\\\\y=5x+20(2\\leqslant x\\leqslant 6)\\end{cases}$ ；（3）当 $x$ 为 $4h$ 时，甲，乙两队整理电脑台数相等．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）依题意得乙队整理 $30$ 台时，用了 $2h$ ；"
+    },
+    {
+     "step": 2,
+     "text": "工作 $6h$ 时，甲队和乙队一共整理： $60+50=110$ 台；"
+    },
+    {
+     "step": 3,
+     "text": "故答案为：30；110；"
+    },
+    {
+     "step": 4,
+     "text": "（2）设甲队在 $0\\leqslant x\\leqslant 6$ 的时段内 $y$ 与 $x$ 之间的函数关系式 $y=k{{}_{1}}x$ ，"
+    },
+    {
+     "step": 5,
+     "text": "由图可知，函数图象过点 $(6,60)$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $6k{{}_{1}}=60$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得： $k{{}_{1}}=10$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore y=10x$ ， $\\left ({0\\leqslant x\\leqslant 6}\\right )$ ；"
+    },
+    {
+     "step": 9,
+     "text": "设乙队在 $0\\leqslant x\\leqslant 2$ 的的时段内 $y$ 与 $x$ 之间的函数关系式 $y=k{{}_{2}}x$ ，函数图像经过 $\\left ({2,30}\\right )$"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore 2k{{}_{2}}=30$ ，解得： $k{{}_{2}}=15$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore y=15x$  $\\left ({0\\leqslant x\\leqslant 2}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "设乙队在的时段内 $y$ 与 $x$ 之间的函数关系式为 $y=k{{}_{3}}x+b$ ，由图可知，函数图象过点 $\\left ({2,30}\\right )$ ， $\\left ({6,50}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\begin{cases}2k{{}_{3}}+b=30\\\\6k{{}_{3}}+b=50\\end{cases}$ ，解得： $\\begin{cases}k{{}_{3}}=5\\\\b=20\\end{cases}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$y=5x+20$ ； $\\left ({2\\leqslant x\\leqslant 6}\\right )$"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 乙队的函数关系是为： $\\begin{cases}y=15x(0\\leqslant x\\leqslant 2)\\\\y=5x+20(2\\leqslant x\\leqslant 6)\\end{cases}$ ；"
+    },
+    {
+     "step": 16,
+     "text": "（3）由题意，得 $10x=5x+20$ ，"
+    },
+    {
+     "step": 17,
+     "text": "解得： $x=4(h)$ ．"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $ 当 $x$ 为 $4h$ 时，甲，乙两队整理电脑台数相等．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二元一次方程的解",
+    "knowledge_points": [
+     "二元一次方程的解",
+     "其他问题",
+     "从函数的图象获取信息"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a8351f1005c24526b63b987b550162af",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于任意的x值都有 $\\frac {2x+7}{x{^{2}}+x-2}=\\frac {M}{x+2}+\\frac {N}{x-1}$ ，则M，N值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "M＝1，N＝3"
+    },
+    {
+     "key": "B",
+     "text": "M＝﹣1，N＝3"
+    },
+    {
+     "key": "C",
+     "text": "M＝2，N＝4"
+    },
+    {
+     "key": "D",
+     "text": "M＝1，N＝4"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\frac {M}{x+2}+\\frac {N}{x-1}$"
+    },
+    {
+     "step": 2,
+     "text": "= $\\frac {M\\left ({x-1}\\right )+N\\left ({x+2}\\right )}{\\left ({x+2}\\right )\\left ({x-1}\\right )}$"
+    },
+    {
+     "step": 3,
+     "text": "= $\\frac {\\hspace{-0.5em}\\begin{array}{}\\left ({M+N}\\right )x+\\left ({-M+2N}\\right )\\end{array}\\hspace{-0.5em}}{x{^{2}}+x-2}$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\frac {2x+7}{x{^{2}}+x-2}$ = $\\frac {\\hspace{-0.5em}\\begin{array}{}\\left ({M+N}\\right )x+\\left ({-M+2N}\\right )\\end{array}\\hspace{-0.5em}}{x{^{2}}+x-2}$"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\begin{cases}M+N＝2\\\\-M+2N＝7\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $\\begin{cases}M＝-1\\\\N=3\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二元一次方程的解",
+    "knowledge_points": [
+     "二元一次方程的解",
+     "分式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

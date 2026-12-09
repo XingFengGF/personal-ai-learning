@@ -1,0 +1,484 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a62c91c454314bc99c987c8eb0fb8207",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在 $\\vartriangle ABC$ 中， $AB=AC$ ，将线段 $AC$ 绕点A逆时针旋转一定角度至线段 $AD$ ，连接 $BD$ 交线段 $AC$ 于点 $E$ ．(1)如图1，若 $\\angle CAD=α$ ，求 $\\angle EBC$ 的角度；​​​​​​​‌(2)将线段 $AC$ 绕点A逆时针旋转 $90{}\\degree $ 至线段 $AD$ ，过点A作 $AF\\bot BD$ 于点F，交 $BC$ 延长线于点G，连接 $CD$ ，交 $AG$ 于点H；①如图2，若 $BC=2\\sqrt {2}AF$ ，求证： $FH=GH$ ；②如图3，若 $\\angle BAC=60{}\\degree $ ， $AB=6$ ． $M{\\rm ，\\mathit{N}}$ 分别是线段 $BG$ ， $CD$ 上的动点，且满足 $HN=BM$ ，连接 $AM$ ， $AN$ ，当 $AM+AN$ 取得最小时，直接写出此时 $\\vartriangle ABM$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\angle EBC=\\frac {1}{2}α$ ；(2)①证明见解析；② $27\\sqrt {2}-18\\sqrt {3}$",
+    "values": [
+     "(1) $\\angle EBC=\\frac {1}{2}α$ ；(2)①证明见解析；② $27\\sqrt {2}-18\\sqrt {3}$"
+    ],
+    "expected": "(1) $\\angle EBC=\\frac {1}{2}α$ ；(2)①证明见解析；② $27\\sqrt {2}-18\\sqrt {3}$",
+    "reference": "(1) $\\angle EBC=\\frac {1}{2}α$ ；(2)①证明见解析；② $27\\sqrt {2}-18\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得， $AC=AD$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because AB=AC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore AB=AD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle ABD=\\angle ADB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because AB=AC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle ABC=\\angle ACB$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle ACB=\\angle ABD+\\angle EBC=\\angle ADB+\\angle EBC.$"
+    },
+    {
+     "step": 8,
+     "text": "$\\because \\angle EAD+\\angle ADB+\\angle AED=180{}\\degree $ ， $\\angle EBC+\\angle ACB+\\angle BEC=180{}\\degree $ ， $\\angle AED=\\angle BEC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle EAD+\\angle ADB=\\angle EBC+\\angle C$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore α+\\angle ADB=\\angle EBC+\\angle EBC+\\angle ADB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore 2\\angle EBC=α$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle EBC=\\frac {1}{2}α$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（2）①证明：过点C作 $CM\\bot BD$ 于点M，如图，"
+    },
+    {
+     "step": 15,
+     "text": "由题意得， $AD=AC$ ， $\\angle CAD=90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because AB=AC$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore AB=AC=AD$ ，"
+    },
+    {
+     "step": 18,
+     "text": "由（1）知： $\\angle EBC=\\frac {1}{2}\\angle DAC=45{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because CM\\bot BD$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore BM=CM=\\frac {\\sqrt {2}}{2}BC$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because BC=2\\sqrt {2}AF$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore BM=CM=2AF$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\because AF\\bot BD$ ， $CM\\bot BD$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore CM\\mathrm{/\\mskip-4mu/}AF$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\mathrm{△}AEF\\mathrm{∽}\\mathrm{△}CEM$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\frac {AE}{EC}=\\frac {FE}{EM}=\\frac {AF}{CM}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "设 $AE=k$ ，则 $EC=2k$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore AC=AE+EC=3k$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore AD=AC=3k$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\because \\angle CAD=90{}\\degree $ ， $AF\\bot BD$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore \\vartriangle AEF∽\\vartriangle DAF$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\frac {EF}{AF}=\\frac {AF}{DF}=\\frac {AE}{AD}=\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "设 $EF=m$ ，则 $AF=3m$ ， $DF=9m$ ， $EM=2EF=2m$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\because AD=AB$ ， $AF\\bot BD$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore BF=DF=9m$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore BM=BF-FM=6m$ ， $DM=DF+FM=12m$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore CM=BM=6m$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\because CM\\mathrm{/\\mskip-4mu/}AG$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore \\vartriangle DFH∽\\vartriangle DMC$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore \\frac {FH}{CM}=\\frac {DF}{DM}=\\frac {9m}{12m}=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore FH=\\frac {3}{4}CM=\\frac {9}{2}m$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\because \\angle DAC=45{}\\degree $ ， $AF\\bot BD$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore FG=BF=9m$ ，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore GH=FH=\\frac {1}{2}FG=\\frac {9}{2}m$ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\therefore FH=GH$ ；"
+    },
+    {
+     "step": 46,
+     "text": "②解：当 $AM+AN$ 取得最小时，此时 $\\vartriangle ABM$ 的面积为 $27\\sqrt {2}-18\\sqrt {3}$ ．"
+    },
+    {
+     "step": 47,
+     "text": "过点A作 $AK\\bot BC$ 于点K，如图，"
+    },
+    {
+     "step": 49,
+     "text": "$\\because AB=AC$ ， $\\angle BAC=60{}\\degree $ ， $AB=6$ ，"
+    },
+    {
+     "step": 50,
+     "text": "$\\therefore BK=KC=\\frac {1}{2}BC=3$ ，"
+    },
+    {
+     "step": 51,
+     "text": "$\\therefore AK=\\sqrt {AC{^{2}}-KC{^{2}}}=3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 52,
+     "text": "由题意： $\\angle BAD=\\angle BAC+\\angle CAD=60{}\\degree +90{}\\degree =150{}\\degree $ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\because AB=AD$ ， $AF\\bot BD$ ，"
+    },
+    {
+     "step": 54,
+     "text": "$\\therefore \\angle BAG=\\angle DAG=\\frac {1}{2}\\angle BAD=75{}\\degree $ ，"
+    },
+    {
+     "step": 55,
+     "text": "$\\therefore \\angle G=45{}\\degree $ ，"
+    },
+    {
+     "step": 56,
+     "text": "$\\therefore AK=KG=3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "$\\therefore AG=\\sqrt {2}AK=3\\sqrt {6}$ ，"
+    },
+    {
+     "step": 58,
+     "text": "$\\because \\angle CAH=\\angle GAC$ ， $\\angle ACD=\\angle G=45{}\\degree $ ，"
+    },
+    {
+     "step": 59,
+     "text": "$\\therefore \\vartriangle ACH∽\\vartriangle AGC$ ，"
+    },
+    {
+     "step": 60,
+     "text": "$\\therefore \\frac {AH}{AC}=\\frac {AC}{AG}$ ，"
+    },
+    {
+     "step": 61,
+     "text": "$\\therefore \\frac {AH}{6}=\\frac {6}{3\\sqrt {6}}$ ，"
+    },
+    {
+     "step": 62,
+     "text": "$\\therefore AH=2\\sqrt {6}$ ；"
+    },
+    {
+     "step": 63,
+     "text": "作 $∠MBQ=60{}\\degree $ ，使 $BQ=AH=2\\sqrt {6}$ ，连接 $MQ$ ， $AQ$ ，如图，"
+    },
+    {
+     "step": 65,
+     "text": "$\\because AB=AC$ ， $\\angle BAC=60{}\\degree $ ，"
+    },
+    {
+     "step": 66,
+     "text": "$\\therefore \\vartriangle ABC$ 为等边三角形，"
+    },
+    {
+     "step": 67,
+     "text": "$\\therefore \\angle ABC=\\angle ACB=60{}\\degree $ ；"
+    },
+    {
+     "step": 68,
+     "text": "由题意： $\\angle BAD=150{}\\degree $ ，"
+    },
+    {
+     "step": 69,
+     "text": "$\\because AB=AD$ ， $AF\\bot BD$ ，"
+    },
+    {
+     "step": 70,
+     "text": "$\\therefore \\angle BAG=\\angle DAG=\\frac {1}{2}\\angle BAD=75{}\\degree $ ，"
+    },
+    {
+     "step": 71,
+     "text": "$\\therefore \\angle G=45{}\\degree $ ，"
+    },
+    {
+     "step": 72,
+     "text": "$\\because \\angle ACD=45{}\\degree $ ，"
+    },
+    {
+     "step": 73,
+     "text": "$\\therefore \\angle DCG=180{}\\degree -\\angle ACD-\\angle ACB=75{}\\degree $ ，"
+    },
+    {
+     "step": 74,
+     "text": "$\\therefore \\angle CHG=180{}\\degree -\\angle G-\\angle DCG=60{}\\degree $ ，"
+    },
+    {
+     "step": 75,
+     "text": "$\\therefore \\angle AHN=\\angle CHG=60{}\\degree $ ，"
+    },
+    {
+     "step": 76,
+     "text": "$\\therefore \\angle MBQ=\\angle NHA$ ；"
+    },
+    {
+     "step": 77,
+     "text": "在 $\\vartriangle BMQ$ 和 $\\vartriangle HNA$ 中，"
+    },
+    {
+     "step": 78,
+     "text": "$\\begin{cases}BQ=AH\\\\\\angle MBA=\\angle HNA\\\\BM=HN\\end{cases}$ ，"
+    },
+    {
+     "step": 79,
+     "text": "$\\therefore \\vartriangle BMQ≌\\vartriangle HNA\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 80,
+     "text": "$\\therefore MQ=AN$ ，"
+    },
+    {
+     "step": 81,
+     "text": "$\\therefore AM+AN=AM+QM$ ，"
+    },
+    {
+     "step": 82,
+     "text": "$\\because AM+QM\\geqslant AQ$ ，"
+    },
+    {
+     "step": 83,
+     "text": "$\\therefore $ 当A，M，Q三点在一条直线上时， $AM+AN$ 取得最小值，最小值为线段 $AQ$ 的长度，如图，"
+    },
+    {
+     "step": 85,
+     "text": "过点M作 $MP\\bot AB$ 于点P，"
+    },
+    {
+     "step": 86,
+     "text": "$\\because \\angle MBQ=\\angle ACB=60{}\\degree $ ，"
+    },
+    {
+     "step": 87,
+     "text": "$\\therefore BQ\\mathrm{/\\mskip-4mu/}AC$ ，"
+    },
+    {
+     "step": 88,
+     "text": "$\\therefore \\vartriangle BMQ∽\\vartriangle CMA$ ，"
+    },
+    {
+     "step": 89,
+     "text": "$\\therefore \\frac {BM}{MC}=\\frac {BQ}{AC}$ ，"
+    },
+    {
+     "step": 90,
+     "text": "$\\therefore \\frac {BM}{6-BM}=\\frac {2\\sqrt {6}}{6}$ ，"
+    },
+    {
+     "step": 91,
+     "text": "$\\therefore BM=6\\sqrt {6}-12$ ；"
+    },
+    {
+     "step": 92,
+     "text": "$\\because \\angle ABC=60{}\\degree $ ，"
+    },
+    {
+     "step": 93,
+     "text": "$\\therefore MP=BM\\cdot {\\rm{s}}{\\rm{i}}{\\rm{n}}60{}\\degree =\\frac {\\sqrt {3}}{2}BM=9\\sqrt {2}-6\\sqrt {3}$ ，"
+    },
+    {
+     "step": 94,
+     "text": "$\\therefore \\vartriangle ABM$ 的面积 $=\\frac {1}{2}\\times AB\\cdot MP=27\\sqrt {2}-18\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4e3fba48d49a4357848b36367695a763",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在等腰 ${\\rm{R}}{\\rm{t}}\\mathrm{△}EAB$ 和等腰 ${\\rm{R}}{\\rm{t}}\\vartriangle EDC$ 中， $\\angle EAB=\\angle EDC=90{}^\\circ $ ， $AB=AE$ ， $DC=DE$ ， $AE<ED$ ．若 $AD=3$ ，则五边形 $ABCDE$ 的面积是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {9}{2}$",
+    "expected": "$\\frac {9}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图所示，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $△EAB,△EDC$ 是等腰直角三角形， $AB=AE$ ， $DC=DE$ ， $AE<ED$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ 设 $AB=AE=a$ ， $DE=DC=b$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle EAB=\\angle EDC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴将 $\\mathrm{△}AED$ 绕点 $A$ 顺时针旋转 $90{}^\\circ $ ， $AE$ 与 $AB$ 重合，点 $D$ 的对应点为 $F$ ，将 $\\vartriangle ADE$ 绕点 $D$ 逆时针旋转 $90{}^\\circ $ ， $DE$ 与 $DC$ 重合，点 $A$ 的对应点为点 $G$ ，连接 $FG$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AD=AF=DG=3$ ， $AD\\bot AF$ ， $AD\\bot DG$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴四边形 $ADGF$ 是正方形，且 $BF=ED=b$ ， $CG=EA=a$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴四边形 $ABCD$ 的面积等于四边形 $GCBF$ 的面积，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $S{{}_{△AED}}+S{{}_{四边形ABCD}}=S{{}_{△ABF}}+S{{}_{四边形ABCD}}=S{{}_{△DCG}}+S{{}_{四边形GCBF}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$S{{}_{△ABF}}+S{{}_{四边形ABCD}}+S{{}_{△DCG}}+S{{}_{四边形GCBF}}=S{{}_{正方形AFGD}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $S{{}_{△AED}}+S{{}_{四边形ABCD}}=S{{}_{五边形ABCDE}}=\\frac {1}{2}S{{}_{正方形AFGD}}=\\frac {1}{2}\\times 3\\times 3=\\frac {9}{2}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "故此题答案为： $\\frac {9}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "旋转的性质",
+    "knowledge_points": [
+     "旋转的性质",
+     "正方形的判定与性质综合",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

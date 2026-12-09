@@ -1,0 +1,192 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:23abb89217c94e6d8805b6d39b04e5f9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "某知名服装品牌在巴南共有A、B、C三个实体店，由于疫情的影响，今年第一季度A、B、C三店的营业额之比为3：4：5．随着疫情得到有效的控制和缓解，今年第二季度这三个店的营业额都增加了若干，其中B店增加的营业额是这三个店增加的营业额的和的 $\\frac {2}{7}$ ，第二季度B店的营业额是这三个店在第二季度的营业额的和的 $\\frac {4}{13}$ ．若A店与C店在第二季度的营业额之比为5：4，则第二季度A店增加的营业额与第二季度这三个店的营业额的和比值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {7}{26}$",
+    "expected": "$\\frac {7}{26}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设第一季度营业额为 $w$ ，第二季度营业额为 $v$ ，则总共增加的营业额为 $(v-w)$ ， $B$ 店增加的营业额为 $\\frac {2}{7}(v-w)$ ，第二季度 $B$ 店的营业额为 $\\frac {4}{13}v$ ，"
+    },
+    {
+     "step": 2,
+     "text": "则第一季度 $A$ 店的营业额为 $\\frac {3}{3+4+5}w=\\frac {3}{12}w=\\frac {1}{4}w$ ， $B$ 店的营业额为 $\\frac {4}{3+4+5}w=\\frac {4}{12}w=\\frac {1}{3}w$ ；"
+    },
+    {
+     "step": 3,
+     "text": "第二季度 $A$ 店与 $C$ 店的营业额之和为 $(1-\\frac {4}{13})v=\\frac {9}{13}v$ ，"
+    },
+    {
+     "step": 4,
+     "text": "若 $A$ 店与 $C$ 店在第二季度的营业额之比为 $5:4$ ，则第二季度 $A$ 店营业额为 $\\frac {9}{13}v\\times \\frac {5}{5+4}=\\frac {5}{13}v$ ， $B$ 店营业额为 $\\frac {9}{13}v\\times \\frac {4}{5+4}=\\frac {4}{13}v$ ；"
+    },
+    {
+     "step": 5,
+     "text": "第二季度 $A$ 店增加的营业额为 $(\\frac {5}{13}v-\\frac {1}{4}w)$ ， $B$ 店增加的营业额为 $(\\frac {4}{13}v-\\frac {1}{3}w)$ ，依题意有"
+    },
+    {
+     "step": 6,
+     "text": "$\\frac {4}{13}v-\\frac {1}{3}w=\\frac {2}{7}(v-w)$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $w=\\frac {6}{13}v$ ，"
+    },
+    {
+     "step": 8,
+     "text": "则第二季度 $A$ 店增加的营业额与第二季度总营业额的比值为 $\\frac {\\frac {5}{13}v-\\frac {1}{4}w}{v}=\\frac {\\frac {5}{13}v-\\frac {1}{4}\\cdot \\frac {6}{13}v}{v}=\\frac {\\frac {7}{26}v}{v}=\\frac {7}{26}$ ．"
+    },
+    {
+     "step": 9,
+     "text": "故答案为： $\\frac {7}{26}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的应用",
+    "knowledge_points": [
+     "三元一次方程组的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:222e561187d14d16a608184d6b94b579",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "某顾客到商场购买甲、乙、丙三种款式服装．若购买甲4件，乙7件，丙1件共需450元；​​​​​​​‌若购买甲5件，乙9件，丙1件共需520元，则该顾客购买甲、乙、丙各一件共需元．",
+   "options": [],
+   "answer": {
+    "value": "240",
+    "expected": "240"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设购买甲、乙、丙各1件分别需要x，y，z元，"
+    },
+    {
+     "step": 2,
+     "text": "依题意得， $\\begin{cases}4x+7y+z=450①\\\\5x+9y+z=520②\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "由①×4﹣②×3得，x+y+z＝240，"
+    },
+    {
+     "step": 4,
+     "text": "即现在购买甲、乙、丙各1件，共需240元．"
+    },
+    {
+     "step": 5,
+     "text": "故答案为：240．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的应用",
+    "knowledge_points": [
+     "三元一次方程组的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a24153a11585424a8ba0c1808ced5279",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某实验中学收到李老师捐赠的足球、篮球、排球共30个，总价值为440元；​​​​​​​‌这三种球的价格分别是：足球每个60元，篮球每个30元，排球每个10元，那么其中篮球有（      ）个．",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设有足球x个，篮球y个，排球z个，由题意得"
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}x+y+z=30①\\\\60x+30y+10z=440②\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "由②得，"
+    },
+    {
+     "step": 4,
+     "text": "∴6x+3y+z=44 ③"
+    },
+    {
+     "step": 5,
+     "text": "③-①得出，5x+2y=14"
+    },
+    {
+     "step": 6,
+     "text": "又∵x，y，z是正整数，"
+    },
+    {
+     "step": 7,
+     "text": "∴x=2，那么y=2，由此可推出z=26"
+    },
+    {
+     "step": 8,
+     "text": "所以，篮球有2个．故选A."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的应用",
+    "knowledge_points": [
+     "三元一次方程组的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:chemistry:train:106",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下哪个选项体现了正确的化学核心素养观点？",
+   "options": [
+    {
+     "key": "A",
+     "text": "模型与推理：因为原子不带电，所以原子核也不带电"
+    },
+    {
+     "key": "B",
+     "text": "探究与创新：探究红砖粉是否是过氧化氢分解的催化剂，只需设计实验以检测红砖粉是否能加速反应速度"
+    },
+    {
+     "key": "C",
+     "text": "宏观与微观：原子的化学性质主要依赖于最外层电子数量，钙原子和镁原子的化学性质相似，因为它们的最外层都有2个电子"
+    },
+    {
+     "key": "D",
+     "text": "变化与守恒：某物质R在氧气中燃烧后生成CO2和H2O，因此R中必定含有碳、氢、氧元素"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察对化学核心素养正确理解的能力。A选项错误，虽然原子整体不带电，但原子核内部由带正电的质子组成，因此原子核是带正电的。B选项错误，仅通过验证红砖粉能否改变反应速率是不够的，还需探究红砖粉在反应中的质量和化学性质是否发生变化，全面判定其是否为催化剂。C选项正确，原子的化学性质确实主要由最外层电子数决定，钙和镁的最外层都有2个电子，它们的化学性质相似，符合题目要求的化学核心素养观。D选项错误，根据质量守恒定律，R中确实含有碳和氢元素，但不一定含有氧元素，因为氧可能来自反应中的氧气。因此，只有C选项符合正确的化学核心素养观。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第3单元 物质构成的奥秘",
+    "unit": "物质的组成与结构",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "质量守恒定律的微观解释",
+     "原子结构",
+     "最外层电子在化学变化中的作用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:113",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在CCTV-2频道的《是真的吗？》节目中，下列哪个陈述是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "催化剂在化学反应中只能够提高反应速度"
+    },
+    {
+     "key": "B",
+     "text": "所有原子的核里都包含质子和中子"
+    },
+    {
+     "key": "C",
+     "text": "混合相同体积的水和酒精后，所得溶液的体积小于二者之和"
+    },
+    {
+     "key": "D",
+     "text": "二氧化碳能将被石蕊溶液染成紫色的干燥花朵变成红色"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考察的是化学知识的准确性。A选项错误，因为催化剂不仅能加速化学反应，还能在某些情况下减慢反应速度。B选项也不正确，氢原子的核里没有中子，只有质子。C选项正确，因为水和酒精混合后，分子可以更紧密地排列，导致体积减少。D选项错误，尽管二氧化碳能与水反应生成碳酸，使石蕊溶液变红，但干燥的花朵不会展示这种现象。正确答案是C，表示混合后体积小于原先的总量。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第3单元 物质构成的奥秘",
+    "unit": "物质的组成与结构",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "微粒的观点解释某些常见现象",
+     "原子结构",
+     "二氧化碳与水的反应及相关实验"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:718",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在以下粒子中选择填空：分子、原子、质子、中子、电子、原子核。\n(1) 能够保持物质的化学特性的是__；\n(2) 在化学反应中作为最小单位的粒子是__；\n(3) 直接构成物质的粒子是__；\n(4) 组成原子核的基本粒子是__；\n(5) 在同一原子中数量相等的是__。",
+   "options": [],
+   "answer": {
+    "value": "分子、原子；原子；分子和原子；质子和中子；质子和电子",
+    "values": [
+     "分子、原子",
+     "原子",
+     "分子和原子",
+     "质子和中子",
+     "质子和电子"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 分子和原子是决定物质化学性质的基本粒子，因为它们的种类和排列方式决定了物质的化学特性。\n(2) 原子是化学反应中的基本粒子，它们在反应中重新组合，但不会转变为其他种类的原子，因此是化学变化中的最小粒子。\n(3) 分子是由两个或多个原子通过化学键结合而成，而原子是分子的基本单元，因此分子和原子都是直接构成物质的粒子。\n(4) 原子核由质子和中子组成，质子带正电，中子不带电，它们共同组成了原子核的结构。\n(5) 在原子中，质子数和电子数相等，以保持原子的电中性，因此在同一个原子中，质子和电子的数量是相等的。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第3单元 物质构成的奥秘",
+    "unit": "物质的组成与结构",
+    "knowledge_points": [
+     "分子、原子的区别与联系",
+     "原子结构"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2027",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下哪项归纳和推理是正确的？(    )",
+   "options": [
+    {
+     "key": "A",
+     "text": "由同种元素组成的纯物质一定是单质"
+    },
+    {
+     "key": "B",
+     "text": "所有原子均由质子、中子和电子组成"
+    },
+    {
+     "key": "C",
+     "text": "含有氧元素的化合物都是氧化物"
+    },
+    {
+     "key": "D",
+     "text": "物质与氧气反应都属于氧化反应"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察对化学概念的理解和推理能力。A选项是正确的，因为单质由一个元素的原子组成的纯物质，所以含同种元素的纯净物必然是单质。B选项是不对的，因为有些原子（如氢的同位素^1H）没有中子。C选项是错误的，因为含氧元素的化合物不一定是氧化物，比如酸、碱、盐等。D选项是对的，因为任何与氧气发生的反应都属于氧化反应。所以正确答案是AD。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第3单元 物质构成的奥秘",
+    "unit": "物质的组成与结构",
+    "knowledge_points": [
+     "氧化反应概念及判断",
+     "单质和化合物的定义和区别",
+     "氧化物的定义",
+     "原子结构"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2046",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "逻辑推理是学习化学的重要思维方式。以下说法中正确的是（    ）选择: A. 因为氧气由氧元素构成，所以能通过化学反应得到氧气的物质一定含有氧元素 B. 水通过电解可以生成氢气和氧气，因此水是由氢元素和氧元素组成的 C. 只要物质中有氧元素，那该物质一定是氧化物 D. 质子和中子构成原子核，所以所有的原子核都由质子和中子构成",
+   "options": [],
+   "answer": {
+    "value": "AB",
+    "values": [
+     "AB"
+    ],
+    "expected": "AB",
+    "reference": "AB"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察的是关于化学元素和物质组成的逻辑推理能力。A选项，根据物质守恒定律，化学反应中元素种类不变，因此能生成氧气的反应物一定含有氧元素，故A项正确。B选项，水通过电解生成氢气和氧气，说明水是由氢元素和氧元素组成的，B项正确。C选项，尽管氧化物含氧元素，但并非所有含氧元素的物质都是氧化物，如NaOH就不是氧化物，因此C项错误。D选项，多数原子核是由质子和中子构成的，但不是所有，比如普通氢的原子核只有一个质子，因此D项错误。综上所述，正确答案是AB。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第3单元 物质构成的奥秘",
+    "unit": "物质的组成与结构",
+    "knowledge_points": [
+     "质量守恒定律的微观解释",
+     "氧化物的定义",
+     "原子结构"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2133",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列说法正确的是。",
+   "options": [
+    {
+     "key": "A",
+     "text": "所有化学反应都遵循质量守恒定律"
+    },
+    {
+     "key": "B",
+     "text": "任何原子核都由质子和中子组成"
+    },
+    {
+     "key": "C",
+     "text": "CO2和CO的不同性质主要由于它们的分子结构不同"
+    },
+    {
+     "key": "D",
+     "text": "等质量的O3和O2所含氧原子数目之比是1:1"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查学生对化学基本概念和定律的理解。A项中的质量守恒定律是化学反应的基本定律之一，指出在封闭系统中，化学反应前后的总质量保持不变，适用于所有化学变化，因此A选项正确。B项错误，因为氢的同位素氕的原子核仅由一个质子构成，没有中子。C项错误，因为CO2和CO性质的差异是由于分子中氧原子的数量和排列不同，而不是分子间的间隔。D项正确，因为在相同质量下，O3的分子量是O2的1.5倍，因此O3的氧原子数比O2少。综上，正确答案为AD。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第3单元 物质构成的奥秘",
+    "unit": "物质的组成与结构",
+    "knowledge_points": [
+     "质量守恒定律内容及适用范围",
+     "物质的微粒性",
+     "原子结构"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2239",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下推理中哪些是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "中性粒子一般是原子，因此所有中性粒子都是原子"
+    },
+    {
+     "key": "B",
+     "text": "化学反应常常伴随能量转移，因此缓慢氧化也会有能量变化"
+    },
+    {
+     "key": "C",
+     "text": "碱性溶液能使酚酞溶液变红，因此能使酚酞溶液变红的溶液一定是碱性"
+    },
+    {
+     "key": "D",
+     "text": "由同种元素组成的物质为单质，因此任何同种元素组成的物质都是单质"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题的关键是判断给出的推理是否合理。A项：虽然中性粒子一般是原子，但不是所有中性粒子都是原子，例如中子也是中性粒子，因此A项推理不成立。B项：化学反应常常伴随着能量变化，缓慢氧化过程如生锈也确实会有能量变化，只是变化较为缓慢、不易察觉，所以B项成立。C项：碱性溶液会使酚酞溶液变红，而能够使酚酞溶液变红的溶液一定有碱性，因此C项成立。D项：尽管单质由单一元素组成，但并非所有由同种元素组成的物质都是单质，例如同种元素形成的不同同素异形体，因此D项不成立。综上所述，正确选项是B和C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第3单元 物质构成的奥秘",
+    "unit": "物质的组成与结构",
+    "knowledge_points": [
+     "单质和化合物的定义和区别",
+     "原子结构",
+     "常见的酸碱指示剂及其变色情况",
+     "能量转化与化学变化的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

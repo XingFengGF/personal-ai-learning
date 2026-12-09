@@ -1,0 +1,230 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d097aaa04d5d42abbb1d1a641286456f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "【问题情境】如图，在平面直角坐标系中，点 $A\\left ({0,m}\\right ),B\\left ({n,0}\\right )$ ，且 ${\\left({m-n}\\right)^{2}}+n{^{2}}-4n+4=0$ ，连接 $AB$ ， $\\angle OAB=45{}\\degree $ ，点P，点Q是x轴上的动点，且 $OP=BQ$ ．连接 $AQ$ ，过O点作 $OD\\bot AQ$ 于点E，交直线 $AB$ 于点D，连接 $DP$ ，试问在运动过程中， $\\angle BPD$ 与 $\\angle AQO$ 是否存在某种特定的数量关系．(1)直接写出点A的坐标为，点B的坐标为；​​​​​​​‌(2)【深入探究】如图1，当点P，点Q在线段 $OB$ 上，且P点在Q点的左侧时．①求证： $\\angle DOB=\\angle QAO$ ；②试猜想 $\\angle BPD$ 与 $\\angle AQO$ 的数量关系，并说明理由．(3)【拓展应用】当点P在B点右侧，点Q在x轴负半轴上运动时，若 $\\angle AQO=α$ ，用 $α$ 表示 $\\angle BPD=$（不需证明）",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({0,2}\\right ),\\left ({2,0}\\right )$(2)①见解析；② $\\angle BPD=\\angle AQO$ ，理由见解析(3) $\\angle BPD=α$ 或 $180{}\\degree -α$",
+    "values": [
+     "(1) $\\left ({0,2}\\right ),\\left ({2,0}\\right )$(2)①见解析；② $\\angle BPD=\\angle AQO$ ，理由见解析(3) $\\angle BPD=α$ 或 $180{}\\degree -α$"
+    ],
+    "expected": "(1) $\\left ({0,2}\\right ),\\left ({2,0}\\right )$(2)①见解析；② $\\angle BPD=\\angle AQO$ ，理由见解析(3) $\\angle BPD=α$ 或 $180{}\\degree -α$",
+    "reference": "(1) $\\left ({0,2}\\right ),\\left ({2,0}\\right )$(2)①见解析；② $\\angle BPD=\\angle AQO$ ，理由见解析(3) $\\angle BPD=α$ 或 $180{}\\degree -α$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：已知 ${\\left({m-n}\\right)^{2}}+n{^{2}}-4n+4=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ ${\\left({m-n}\\right)^{2}}+{\\left({n-2}\\right)^{2}}=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ ${\\left({m-n}\\right)^{2}}\\geqslant 0,{\\left({n-2}\\right)^{2}}\\geqslant 0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $n=2,m=n=2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $A\\left ({0,2}\\right ),B\\left ({2,0}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：①∵ $\\angle AOB=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle AOE+\\angle DOB=90{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $OD\\bot AQ$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle QAO+\\angle AOE=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle DOB=\\angle QAO$ ；"
+    },
+    {
+     "step": 11,
+     "text": "② $\\angle BPD=\\angle AQO$ ，理由如下，"
+    },
+    {
+     "step": 12,
+     "text": "如图所示，过点 $B$ 作 $OB$ 的垂线交 $OD$ 延长线于点 $M$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle MBO=90{}\\degree =\\angle AOQ$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $A\\left ({0,2}\\right ),B\\left ({2,0}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $OA=OB,\\angle OAB=\\angle OBA=45{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle MOB=\\angle QAO$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\mathrm{△}AOQ≌\\mathrm{△}OBM\\left ({\\mathrm{A}\\mathrm{S}\\mathrm{A}}\\right )$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $BM=OQ$ ， $\\angle AQO=\\angle M$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $OP=BQ$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $OP+PQ=PQ+BQ$ ，即 $OQ=BP$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $BM=BP$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $\\angle OBM=90{}\\degree ,\\angle ABO=45{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle MBD=\\angle PBD=45{}\\degree $ ，且 $BD=BD$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\mathrm{△}PBD≌\\mathrm{△}MBD\\left ({\\mathrm{S}\\mathrm{A}\\mathrm{S}}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle M=\\angle BPD$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle BPD=\\angle AQO$ ；"
+    },
+    {
+     "step": 28,
+     "text": "（3）解： $α$ 或 $\\left ({180{}\\degree -α}\\right )$ ，理由如下，"
+    },
+    {
+     "step": 29,
+     "text": "第一种情况，如图所示，过点 $B$ 作 $OB$ 的垂线交 $OD$ 于点 $N$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $AO=OB,\\angle AOQ=\\angle OBN=90{}\\degree $ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle QOE=90{}\\degree -\\angle AOE=\\angle OAQ$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $\\angle BON=\\angle EOQ$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle BON=\\angle OAQ$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\mathrm{△}AOQ≌\\mathrm{△}OBN\\left ({\\mathrm{A}\\mathrm{S}\\mathrm{A}}\\right )$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle AQO=\\angle ONB=α$ ， $OQ=BN$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle BND=180{}\\degree -\\angle ONB=180{}\\degree -α$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∵ $OP=BQ$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $OP-OB=BQ-OB$ ，即 $ON=BP$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $BN=BP$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∵ $\\angle ABO=\\angle PBD=45{}\\degree ，\\angle NBP=90{}\\degree $ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\angle NBD=\\angle PBD=45{}\\degree $ ，且 $BD=BD$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $\\mathrm{△}BND≌\\mathrm{△}BPD\\left ({\\mathrm{S}\\mathrm{A}\\mathrm{S}}\\right )$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\angle BPD=\\angle BND$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\angle BPD=180{}\\degree -α$ ；"
+    },
+    {
+     "step": 46,
+     "text": "第二种情况，如图所示，过点 $B$ 作 $OB$ 的垂线交 $DO$ 延长线于点 $N$ ，"
+    },
+    {
+     "step": 48,
+     "text": "同理可证， $\\mathrm{△}BOM≌\\mathrm{△}AOQ$ ，得到 $\\angle AQO=\\angle N=α$ ，"
+    },
+    {
+     "step": 49,
+     "text": "同理可证， $\\mathrm{△}BDP≌\\mathrm{△}BDN$ ，得到 $\\angle N=\\angle BPD=α$ ；"
+    },
+    {
+     "step": 50,
+     "text": "综上所述， $\\angle BPD=α$ 或 $\\angle BPD=180{}\\degree -α$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "余角和补角",
+    "knowledge_points": [
+     "余角和补角",
+     "坐标与图形性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

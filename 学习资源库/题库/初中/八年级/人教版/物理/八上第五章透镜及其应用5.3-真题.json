@@ -1,0 +1,1023 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:valid:55",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小明在学习光学基础知识后，整理出了以下笔记，请选出正确的条目：",
+   "options": [
+    {
+     "key": "A",
+     "text": "凹透镜能使远视患者的眼睛矫正视力"
+    },
+    {
+     "key": "B",
+     "text": "小孔成像是由光的直线传播形成的，为实像"
+    },
+    {
+     "key": "C",
+     "text": "平面镜成像通过光的反射成像，为虚像"
+    },
+    {
+     "key": "D",
+     "text": "凸透镜成像由光的折射形成，既能成实像也能成虚像"
+    }
+   ],
+   "answer": {
+    "value": "BCD",
+    "values": [
+     "B",
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题目测试光学知识及其应用。A项错误，因为凹透镜用于近视眼矫正，而非远视。B项正确，小孔成像是通过光的直线传播形成的实像。C项说平面镜成像通过光的反射形成，这与光学理论一致，并且是虚像，因此正确。D项也正确，凸透镜可通过折射成像，可以形成实像和虚像。因此，BCD为正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "小孔成像",
+     "平面镜成像的特点和规律",
+     "凸透镜成像规律的应用",
+     "近视眼和远视眼的矫正方法及光路图"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:56",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "选择以下与物理原理对应关系正确的一项： A. 光的反射﹣手影 B. 凹凸镜成像﹣电影 C. 平面镜成像﹣倒影 D. 光的折射﹣摄影",
+   "options": [],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "BC"
+    ],
+    "expected": "BC",
+    "reference": "BC"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考核不同类别的'影'的形成机制。A项，手影是由于光线沿直线传播过程中被不透明物体阻挡后形成的，不涉及光的反射，因此A错误。B项，倒影是平静水面上光线反射形成的，与平面镜成像类似，B正确。C项，电影是利用凸透镜形成的放大实像，通过光的折射将画面投影到银幕上，因此C正确。D项，摄影是利用凸透镜成像，通过光的折射捕捉光线在相片上形成缩小的实像，而非反射，因此D错误。所以正确答案为B和C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "影子的形成原理",
+     "平面镜成像的特点和规律",
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:61",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "以下哪些说法是正确的？（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "凹透镜可以用来矫正近视眼"
+    },
+    {
+     "key": "B",
+     "text": "树荫下的圆形光斑是由光的直线传播造成的"
+    },
+    {
+     "key": "C",
+     "text": "照相机的设计基于凸透镜在物体距其两倍焦距外形成倒立缩小实像的原理"
+    },
+    {
+     "key": "D",
+     "text": "光在漫反射时不遵循反射定律"
+    }
+   ],
+   "answer": {
+    "value": "ABC",
+    "values": [
+     "A",
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考查的是光学的基础知识。A选项中，近视眼由于眼球过长或晶状体折光能力过强，使得物体成像在视网膜前方，佩戴凹透镜可以使光线分散，从而将成像位置移到视网膜上，因此A正确。B选项提到的现象是因为太阳光通过树叶间隙的类似小孔结构，并由于光的直线传播特性形成圆形光斑，所以B正确。C选项解释了照相机的成像原理：物体位于凸透镜两倍焦距以外时，会在镜头另一侧形成一个倒立、缩小的实像，这一原理被应用于照相机的设计中，因此C正确。D选项错误，因为即使在漫反射过程中，光线仍然遵循反射定律，入射角等于反射角。因此，正确答案是ABC。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "小孔成像",
+     "漫反射",
+     "凸透镜成像规律的应用",
+     "近视眼和远视眼的矫正方法及光路图"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:64",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在①平面镜成像②放大镜成像③小孔成像④照相机成像⑤投影成像中（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "成虚像的是①②"
+    },
+    {
+     "key": "B",
+     "text": "成实像的是③④⑤"
+    },
+    {
+     "key": "C",
+     "text": "属于折射成像的是②④"
+    },
+    {
+     "key": "D",
+     "text": "属于反射成像的是①"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查光学成像的类型和特点。首先分析各个成像过程：①平面镜成像依据光的反射定律，形成正立等大的虚像；②放大镜成像是依靠光的折射，形成放大的正立虚像；③小孔成像是利用光的直线传播原理形成倒立的实像；④照相机成像同样基于光的折射，形成缩小的倒立实像；⑤投影成像过程未提及，无法判断应归属于哪种成像类型。接下来逐个分析选项：A中①②都成虚像是正确的，故A选项正确；B中③④⑤都成实像是正确的，故B选项正确；C中②④属于折射成像是正确的，故C选项正确；D中①是反射成像是正确的，故D选项正确。因此，最终选的答案组合是BD。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "小孔成像",
+     "凸透镜成像规律的应用",
+     "照相机"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:70",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "湖水能反映出在空中飞翔的鸟儿。站在湖边的人可以看到水中的鱼和鸟儿一起嬉戏。看到水中的鱼是光的__现象；看到水中的鸟是光的__现象；找一个圆柱形的玻璃容器，装满水后，将一支铅笔水平放置在容器旁边，从侧面看，铅笔的形状将会__(选填“不变”或“改变”)；当铅笔从靠近容器的地方向远处移动时，通过容器观察到的铅笔尖会逐渐__(选填“变长”或“变短”)，在某个位置后，铅笔尖的方向会__(选填“不变”或“改变”)。",
+   "options": [],
+   "answer": {
+    "value": "折射；反射；改变；变长；改变",
+    "values": [
+     "折射",
+     "反射",
+     "改变",
+     "变长",
+     "改变"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "看到水中的鱼是因为光从水中传播到空气时发生了折射现象。由于光在水中和空气中传播速度不同，导致水中的鱼的位置看起来比实际位置高一些，这是折射的结果。看到空中飞翔的鸟则是因为湖面像一面镜子，把鸟的光线反射到观察者的眼中，这属于反射现象。当铅笔放在装满水的圆柱形玻璃容器旁时，由于光的折射，玻璃容器起到了凸透镜的作用，使得铅笔的形状看起来发生了变化。随着铅笔远离容器，看到的铅笔尖位置逐渐变化，导致铅笔尖看起来变长。当铅笔移动到一定距离外，超出了容器的焦距，看到的将是一个倒立的实像，因此铅笔尖的方向发生改变。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "用光的反射解释倒影",
+     "用光的折射规律解释自然现象",
+     "凸透镜成像规律的应用",
+     "放大镜的成像原理及特点"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:90",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小明在听一个重要讲座时，想用相机记录下现场的情况。由于会场光线较暗，他决定使用闪光灯。与不使用闪光灯的情况下拍摄的照片相比，这样拍出的照片会有什么不同？",
+   "options": [
+    {
+     "key": "A",
+     "text": "投影仪投影的彩色幻灯片显得更清晰"
+    },
+    {
+     "key": "B",
+     "text": "听众会被拍得更暗"
+    },
+    {
+     "key": "C",
+     "text": "演讲者看起来更明亮"
+    },
+    {
+     "key": "D",
+     "text": "投影仪投影的彩色幻灯片显得更大"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考察的是闪光灯对摄影效果的影响。选项C是正确答案，因为闪光灯可以增加被拍摄对象的亮度，使得演讲者看起来更明亮。选项A不正确，因为闪光灯不会提高投影画面的清晰度，反而可能因为反射光导致清晰度下降。选项B是错误的，因为闪光灯主要影响近处的主体，不会使听众显得更暗。选项D也不正确，因为闪光灯不会改变图像的大小。因此，正确答案是选项C。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "镜面反射与漫反射",
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:96",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "胡蝶同学设计了一个展示实验。在磨砂玻璃下放置一张投影片，然后放在投影仪上，无论如何调节，都无法看到投影片的清晰图像，这是因为光在磨砂玻璃上发生了__。当在磨砂玻璃上加些水后，磨砂玻璃变得透明，此时屏幕上可以看到一个__{{-}}像。随着水不断__，图像又逐渐变得模糊了，这个过程中水需要__热。这个实验将不可直接观察到的__现象变为可见。",
+   "options": [],
+   "answer": {
+    "value": "漫反射；倒立、放大的实；蒸发（或汽化）；吸；蒸发（或汽化）",
+    "values": [
+     "漫反射",
+     "倒立、放大的实",
+     "蒸发（或汽化）",
+     "吸",
+     "蒸发（或汽化）"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在展示实验中，由于磨砂玻璃表面粗糙，光线在其上发生了漫反射，导致无法形成清晰的图像。加入水后，磨砂玻璃的透明度增加，因为水填平了表面的细小不平，使光线能够顺利通过，表面变得光滑，能够形成一个倒立、放大的实像。随着时间推移，水逐渐蒸发，磨砂玻璃表面的微观不平再次显现，漫反射现象再次出现，图像变得模糊。水的蒸发是汽化过程，使水分子从液态变为气态，这是一个吸热过程。整个实验通过投影片的图像变化直观地展示了蒸发现象，使不可直接观察到的现象变为可见。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "漫反射",
+     "凸透镜成像规律的应用",
+     "投影仪"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:112",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "（来源）湖南省永州柳子中学2018届九年级下学期第一次月考理综物理试题\n关于光学现象，下列说法正确的是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "海市蜃楼是由于空气层密度不同造成光的折射形成的"
+    },
+    {
+     "key": "B",
+     "text": "物体通过平面镜能形成正立等大的虚像"
+    },
+    {
+     "key": "C",
+     "text": "漫反射同样遵守光的反射定律"
+    },
+    {
+     "key": "D",
+     "text": "放大镜只能形成放大的虚像"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查光学现象的相关知识。A选项指出海市蜃楼是由空气层密度不同导致的光折射，这一点是正确的，而不是海水折射，所以A选项错误。B选项中，平面镜确实能形成正立等大的像，但这是虚像，而不是实像，因此B选项错误。C选项中提到漫反射遵循光的反射定律，尽管漫反射表面不规则导致光线向多个方向反射，但每个小面反射光线时都遵循反射定律，所以C选项正确。D选项说放大镜只能成放大的像，但其实放大镜在不同条件下也能形成倒立的实像，如凸透镜在焦点之外的物体会形成倒立缩小的实像，因此D选项不全面。综上，正确答案是C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "漫反射",
+     "平面镜成像的特点和规律",
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:131",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在凸透镜前放置一个物体，通过凸透镜的折射后，物体在光屏上形成一个缩小的像。如果物体以速度v沿垂直于主光轴的方向增高，则（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "像以速度v增高"
+    },
+    {
+     "key": "B",
+     "text": "像以大于v的速度缩短"
+    },
+    {
+     "key": "C",
+     "text": "像以小于v的速度缩短"
+    },
+    {
+     "key": "D",
+     "text": "像以小于v的速度增高"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查光的折射和成像规律以及运动速度之间的关系。由于物体位于凸透镜2倍焦距之外，形成的像是缩小的。根据成倍焦距外物体的成像规律，物体AB和像A'B'的高度存在一定的比例关系，即物体越远，所成的像越小。如果物体沿垂直于主光轴的方向移动，物体增高量大于像的增高量。因此，物体的速度定义为$v=\\frac{AB'}{t}$，像的速度为$v'=\\frac{A'B'}{t}$，因为AB'>A'B'，所以v>v'。因此，像也会增高，但增高的速度小于物体的速度。选项A错误，因为速度不同；选项B错误，因为像是增高而非缩短；选项C错误，因为像是增高不是缩短。只有选项D正确表述了像以小于v的速度增高。综上所述，正确答案是D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:147",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "3D电影具有立体视觉效果。在拍摄过程中，两个摄像头按照人眼之间的距离放置，并同时进行拍摄，制作成胶片；在放映过程中，两个放映机在银幕上投射出略有不同的两个画面，观众佩戴特殊眼镜后，视觉效果与直接用双眼看到物体的效果相同。关于3D电影，下列说法不正确的是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "画面在人眼视网膜上形成的是倒立、缩小的实像"
+    },
+    {
+     "key": "B",
+     "text": "光在银幕上发生的是漫反射"
+    },
+    {
+     "key": "C",
+     "text": "拍摄时，两镜头中心间的距离约为7cm"
+    },
+    {
+     "key": "D",
+     "text": "放映时，胶片到放映机镜头的距离大于2倍的镜头焦距"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查3D电影的成像原理和特性。A选项正确，因为画面在人眼视网膜上形成的是倒立、缩小的实像，这与相机成像原理相同。B选项正确，银幕表面粗糙，确保了光的漫射，使得观众从各个角度都能看到画面。C选项正确，两镜头中心间的距离约为7cm，模仿人眼的视角，创造三维空间效果。D选项错误，放映时，胶片到放映机镜头的距离应大于1倍焦距但小于2倍焦距，以确保形成缩小的倒立实像。通过分析选项，最终判定D选项是不正确的说法。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "镜面反射与漫反射",
+     "探究凸透镜成像规律实验",
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:163",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "以下哪个说法是不正确的（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "平面镜成像的大小与物体的大小相同"
+    },
+    {
+     "key": "B",
+     "text": "凹透镜能使光线发散"
+    },
+    {
+     "key": "C",
+     "text": "无论是镜面反射还是漫反射，都遵循光的反射定律"
+    },
+    {
+     "key": "D",
+     "text": "当物距超过两倍焦距时，凸透镜会形成倒立、缩小的实像"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查光学知识及其应用。A选项关于平面镜成像大小与物体大小相同的描述是正确的。B选项指出凹透镜具有发散光线的特性，这是正确的。C选项涉及镜面反射和漫反射对光的反射定律的遵守情况，实际上，两者都遵循入射光线、法线和反射光线三者在同一平面内，且入射角等于反射角的反射定律，因此C项错误。D选项关于凸透镜形成倒立、缩小实像的描述是正确的。因此，正确答案是C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "镜面反射与漫反射",
+     "探究凹透镜对光的作用",
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:168",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "关于透镜的应用，下述哪种说法是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "投影仪可以将图像放大"
+    },
+    {
+     "key": "B",
+     "text": "通过望远镜可以看清血液中的细胞"
+    },
+    {
+     "key": "C",
+     "text": "照相机能够生成倒立、放大的虚像"
+    },
+    {
+     "key": "D",
+     "text": "使用放大镜可看到正立、放大的实像"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题旨在考核对透镜成像规律及其实际运用的理解。A项，通过透镜成像原理，当物体位于2倍焦距之外时 (u>2f)，投影仪可以形成倒立、缩小的实像，并能够通过调整投影仪的距离放大图像，因此A项是正确的。B项，观察血液中的细胞需要使用显微镜，而望远镜主要用于观察远处的物体，因此B项是错误的。C项，照相机中的凸透镜成像原理表明，当物体在2倍焦距之外时，会形成倒立、缩小的实像，因此不能形成放大的虚像，所以C项是错误的。D项，放大镜在物体位于焦点内 (u<f) 时，会形成正立、放大的虚像，而不是实像，因此D项是错误的。综上所述，正确答案为A项。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:223",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小明把一根蜡烛点燃后放在距离凸透镜40cm的位置，在光屏上得到了一个缩小的像；当蜡烛距离凸透镜20cm的位置时，在光屏上得到了一个放大的像，那么这个凸透镜的焦距范围可能是多少？",
+   "options": [],
+   "answer": {
+    "value": "10cm<f<20cm",
+    "values": [
+     "10cm<f<20cm"
+    ],
+    "expected": "10cm<f<20cm",
+    "reference": "10cm<f<20cm"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当蜡烛放在距凸透镜40cm处且在光屏上得到一个缩小的像时，这意味着物体位于透镜两倍焦距之外，因此40cm>2f。当蜡烛距离透镜20cm时得到一个放大的像，这表明物体此时位于透镜的焦点和两倍焦点之间，那么2f>20cm。同时由于物体没有位于焦点内，我们还知道20cm>f。结合这两个条件，我们解得凸透镜的焦距应该在10cm和20cm之间，这样当物体位于两倍焦距之外时会得到缩小的像，而在焦距和两倍焦距之间时会得到放大的像。因此，凸透镜的焦距可能的范围是10cm<f<20cm。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:226",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "王爷爷在看报纸时，不小心把放大镜弄碎了。请你利用身边可用的物品设计一个简单的放大镜以帮助爷爷阅读报纸。",
+   "options": [],
+   "answer": {
+    "value": "可以使用一个装满水的透明塑料袋来制作一个凸透镜。理由是凸透镜能形成放大的像，能够替代放大镜使用。",
+    "values": [
+     "可以使用一个装满水的透明塑料袋来制作一个凸透镜。理由是凸透镜能形成放大的像，能够替代放大镜使用。"
+    ],
+    "expected": "可以使用一个装满水的透明塑料袋来制作一个凸透镜。理由是凸透镜能形成放大的像，能够替代放大镜使用。",
+    "reference": "可以使用一个装满水的透明塑料袋来制作一个凸透镜。理由是凸透镜能形成放大的像，能够替代放大镜使用。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "制作简易放大镜的关键是利用凸透镜的成像原理，产生正立放大的虚像。凸透镜的特点是中间厚而边缘薄，使来自物体的光线聚焦在另一侧，从而形成放大的影像。因此，可以使用如塑料袋装水的方法，因水袋能模仿凸透镜的效果，从而制成一个临时的放大镜。利用该凸透镜在物距小于一倍焦距时，能够形成正立放大的虚像，帮助王爷爷阅读报纸。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "凸透镜成像规律的应用",
+     "放大镜的成像原理及特点"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:228",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "请在一张白纸上画一幅图画或写一个字，然后将其贴在一个装满水的圆柱形玻璃瓶内侧，通过玻璃瓶观察图画。\n观察前，你的预期是什么：__；\n你预期的理由是：__；\n观察结果：__。",
+   "options": [],
+   "answer": {
+    "value": "1. 图画被放大了；2. 装满水的圆柱形玻璃瓶类似一个放大镜，通过凸透镜原理确定，图画在焦点内，形成放大的正立虚像；3. 当物体在凸透镜焦点内部时，凸透镜类似于放大镜，结果是图画被放大",
+    "values": [
+     "1. 图画被放大了",
+     "2. 装满水的圆柱形玻璃瓶类似一个放大镜，通过凸透镜原理确定，图画在焦点内，形成放大的正立虚像",
+     "3. 当物体在凸透镜焦点内部时，凸透镜类似于放大镜，结果是图画被放大"
+    ],
+    "expected": "1. 图画被放大了；2. 装满水的圆柱形玻璃瓶类似一个放大镜，通过凸透镜原理确定，图画在焦点内，形成放大的正立虚像；3. 当物体在凸透镜焦点内部时，凸透镜类似于放大镜，结果是图画被放大",
+    "reference": "1. 图画被放大了；2. 装满水的圆柱形玻璃瓶类似一个放大镜，通过凸透镜原理确定，图画在焦点内，形成放大的正立虚像；3. 当物体在凸透镜焦点内部时，凸透镜类似于放大镜，结果是图画被放大"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在观察装满水的圆柱形玻璃瓶对图画的效果时，可以将该玻璃瓶看作一个凸透镜。根据凸透镜的成像特性，如果物体位于焦点内部，即物距小于焦距的情况下，凸透镜会形成放大的正立虚像。由于图画或文字紧贴在圆柱形玻璃瓶内侧，它的位置相当于在凸透镜的焦点之内，因此通过玻璃瓶观察到的图画应被放大。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "凸透镜成像规律的应用",
+     "放大镜的成像原理及特点"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:230",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "临近毕业典礼，承承的班级正在拍摄毕业合影。摄影师注意到部分同学没有出现在画面中，于是进行了调整并成功拍摄完毕。你能描述一下摄影师是如何调整的吗？",
+   "options": [],
+   "answer": {
+    "value": "摄影师需将镜头远离同学，同时缩短镜头到感光材料的距离。",
+    "values": [
+     "摄影师需将镜头远离同学，同时缩短镜头到感光材料的距离。"
+    ],
+    "expected": "摄影师需将镜头远离同学，同时缩短镜头到感光材料的距离。",
+    "reference": "摄影师需将镜头远离同学，同时缩短镜头到感光材料的距离。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当摄影师发现部分同学没有进入镜头视野范围时，表示成像区域不够大。根据凸透镜成像原理，若想让更多的同学进入视野，需要减少同学在影像中的尺寸大小，这要求增加物距（即摄影师需要后退，增加相机和同学之间的距离）。物距增加后，像距同时需要缩短。因此，为了获得清晰的影像，摄影师需移动镜头，使其更靠近感光材料，以缩短像距。理解了这些原理后，合理调整物距和像距，便能确保更多同学进入毕业合影。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "凸透镜成像规律的应用",
+     "照相机"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:231",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "毕业前夕，方明所在班级拍摄毕业照时，摄影师注意到两侧有部分同学没有进入镜头，他及时进行了调整，顺利完成了拍照，请描述摄影师是如何进行调整的？",
+   "options": [],
+   "answer": {
+    "value": "摄影师应将镜头远离同学，同时缩短暗箱的长度。",
+    "values": [
+     "摄影师应将镜头远离同学，同时缩短暗箱的长度。"
+    ],
+    "expected": "摄影师应将镜头远离同学，同时缩短暗箱的长度。",
+    "reference": "摄影师应将镜头远离同学，同时缩短暗箱的长度。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在毕业照拍摄过程中，摄影师注意到镜头未能覆盖所有同学。为了解决这个问题，首先需要调整相机的位置，增加镜头与同学之间的距离，从而增加物距。根据凸透镜成像原理，物体距离镜头越远，成像越小，这样可以容纳更多场景进入镜头。但随着物距的增加，像距会减小。为了保证成像的清晰度，摄影师需要通过调节镜头来缩短暗箱的长度，即将镜头向胶片方向移动。通过同时调整物距和像距，最终确保全体同学进入镜头且图像清晰。本题考查对凸透镜成像规律的理解和应用，特别是掌握物距、像距与成像大小和清晰度之间的关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "凸透镜成像规律的应用",
+     "照相机"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1173",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "题目背景: 2002年12月，中国成功发射“神舟”四号宇宙飞船，并进行了模拟载人实验。当飞船以轨道飞行时，它处在“失重”状态。在这种情况下，以下哪几项实验无法像在地面上一样正常进行？（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "使用刻度尺测量尺寸"
+    },
+    {
+     "key": "B",
+     "text": "使用放大镜观察物体"
+    },
+    {
+     "key": "C",
+     "text": "用天平测量物体质量"
+    },
+    {
+     "key": "D",
+     "text": "使用弹簧测力计测量重量"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察的是在失重环境下哪些实验无法正常进行。选项A中，使用刻度尺测量尺寸依赖于物体的固有长度，与重力无关，因此在失重状态下可以正常进行，不符合题意。选项B，利用放大镜观察物体基于光的折射原理，与重力无关，所以在失重环境中可以正常进行，不符合题意。选项C，天平根据等臂杠杆原理工作，失重状态下无法产生作用力，致使无法平衡，因此天平不能正常测量质量，符合题意。选项D，弹簧测力计依赖重力来测量重量，在失重环境中物体没有重量，故弹簧测力计无法正常使用，符合题意。因此，选项C和D是正确答案。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "刻度尺的使用",
+     "质量的测量",
+     "测量力的工具—弹簧测力计",
+     "凸透镜成像规律的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1810",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "'嫦娥一号'月球探测器成功发射，标志着中国人登月梦想的实现近在咫尺。请分析，下列哪个活动可以在月球上完成（  ）。 选择：A. 利用弹簧测力计测物体的重力 B. 利用天平测量物体的质量 C. 利用凸透镜进行成像实验 D. 使用录音装置记录自己的声音",
+   "options": [],
+   "answer": {
+    "value": "ABCD",
+    "values": [
+     "ABCD"
+    ],
+    "expected": "ABCD",
+    "reference": "ABCD"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察学生对在月球上物理现象是否能够实现的理解。A选项，利用弹簧测力计测物体的重力是基于弹簧的弹性原理，由于月球上仍然存在重力，因此可以实现，选择A正确。B选项，天平通过杠杆原理测量质量，这个原理在月球的重力条件下也有效，因此选B正确。C选项，凸透镜成像原理只依赖于光的折射，在月球上有光线的情况下可以实现成像实验，因此选C正确。D选项，声音传播需要介质，而月球表面没有大气介质，因此无法使用录音装置记录声音，选择D错误。综合分析，正确答案应为ABCD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "质量的测量",
+     "测量力的工具—弹簧测力计",
+     "探究凸透镜成像规律实验"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1884",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "下列关于研究方法的叙述中，正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "通过天平和刻度尺测量正方体物块的密度，运用了组合法"
+    },
+    {
+     "key": "B",
+     "text": "类比速度的概念得出密度的概念，运用了分类法"
+    },
+    {
+     "key": "C",
+     "text": "用玻璃板代替平面镜研究平面镜成像的特点，运用了等效法"
+    },
+    {
+     "key": "D",
+     "text": "凸透镜成像可分为实像和虚像，运用了比较法"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查物理学中的研究方法。A选项描述通过天平测质量、刻度尺测体积，然后联合使用这些数据计算出密度，这一过程融合了不同的测量手段，体现了综合性，故运用的是组合法，因此A选项正确。B选项提到根据速度概念类比得出密度的概念，类比是将两者相似处加以对比得出结果的方法，所以实际上此处运用的是类比法，因此B选项错误。C选项中运用玻璃板来替换平面镜进行成像特点研究的行为，实际上是用一种物品代替另一种相似的物品来展开实验，运用的是等效法，因此C选项正确。D选项谈到将凸透镜成像分为实像和虚像的过程，实际上是将成像分为两类，运用的是分类法，故D选项错误。综上，正确答案为A和C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第五章 透镜及其应用 5.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度的定义",
+     "实验:探究平面镜成像的特点",
+     "探究凸透镜成像规律实验",
+     "等效替代法"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

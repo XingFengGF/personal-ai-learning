@@ -1,0 +1,292 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f0dd6ddb1414460aa720d75edceae831",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知线段 $AB=4{\\rm ，\\mathit{C}}$ 是 $AB$ 的中点，D是线段 $AC$ 上一个动点(不与端点A，C重合)，以 $AD$ 为斜边作等腰 ${\\rm Rt}\\vartriangle ADE$ ，过点C作 $CF\\bot AB$ ，交 $ED$ 的延长线于点F，连接 $BF$ ，以 $EF$ ， $BF$ 为边作 $▱BFEG$ ，连接 $DG$ ．（1）如图1，求证： $DG=EF$ ；​​​​​​​‌（2）如图2，取 $EG$ 的中点P，连接 $AP$ ， $BP$ ．在点D从左向右运动过程中， $\\vartriangle ABP$ 的面积是否发生变化？若不发生变化，求出 $\\vartriangle ABP$ 的面积；若发生变化，请说明是怎样变化的．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2） $\\vartriangle ABP$ 的面积不发生变化， $S{{}_{\\mathrm{△}ABP}}=2$",
+    "values": [
+     "（1）见详解（2） $\\vartriangle ABP$ 的面积不发生变化， $S{{}_{\\mathrm{△}ABP}}=2$"
+    ],
+    "expected": "（1）见详解（2） $\\vartriangle ABP$ 的面积不发生变化， $S{{}_{\\mathrm{△}ABP}}=2$",
+    "reference": "（1）见详解（2） $\\vartriangle ABP$ 的面积不发生变化， $S{{}_{\\mathrm{△}ABP}}=2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）连接 $AF$ ．"
+    },
+    {
+     "step": 3,
+     "text": "∵C为 $AB$ 的中点， $CF\\bot AB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AF=BF$ ， $\\angle AFC=\\angle BFC$ ．"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AE=DE$ ， $\\angle AED=90{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle EAD=\\angle EDA=45{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle DFC=\\angle FDC=\\angle EDA=45{}\\degree $ ．"
+    },
+    {
+     "step": 8,
+     "text": "设 $\\angle AFE=α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle EAF=90{}\\degree -α$ ， $\\angle BFC=\\angle AFC=45{}\\degree +α$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle EFB=90{}\\degree +α$ ．"
+    },
+    {
+     "step": 11,
+     "text": "在 $▱BFEG$ 中，∵ $EG{\\rm{/\\mskip-4mu/}}BF$ ， $EG=BF=AF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle GEF=180{}\\degree -\\angle EFB=90{}\\degree -α=\\angle EAF$ ．"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $AE=DE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $△EDG\\mathrm{≌}△AEF({\\rm SAS})$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $DG=EF$ ．"
+    },
+    {
+     "step": 16,
+     "text": "（2）在点D从左向右运动过程中， $\\vartriangle ABP$ 的面积不发生变化．"
+    },
+    {
+     "step": 17,
+     "text": "理由：如图，延长 $AE$ ， $BG$ 相交于点H，连接 $DP$ ， $PH$ ．"
+    },
+    {
+     "step": 18,
+     "text": "∵ $BG{\\rm{/\\mskip-4mu/}}DE$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle EHG=\\angle AED=\\angle DEH=90{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "由（1）知 $△EDG\\mathrm{≌}△AEF$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle EDG=\\angle AED=90{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴四边形DEHG是矩形，"
+    },
+    {
+     "step": 23,
+     "text": "∵P为EG的中点，"
+    },
+    {
+     "step": 24,
+     "text": "∴点D，P，H共线，且 $DP=\\frac {1}{2}DH$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $S{{}_{△ADP}}=\\frac {1}{2}S{{}_{△ADH}}$ ， $S{{}_{△BDP}}=\\frac {1}{2}S{{}_{△BDH}}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $S{{}_{△ABP}}=\\frac {1}{2}S{{}_{△ABH}}$ ．"
+    },
+    {
+     "step": 27,
+     "text": "∵ $\\angle AHB=90{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle HAB=45{}\\degree =\\angle HBA$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $AH=BH=\\frac {\\sqrt {2}}{2}AB=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $S{{}_{△ABH}}=\\frac {1}{2}AH\\cdot BH=4$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $S{{}_{\\mathrm{△}ABP}}=2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的中线",
+    "knowledge_points": [
+     "三角形的中线",
+     "矩形的判定与性质综合",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:12069d379e44471396935ba1dd491b6e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "【问题提出】小慧同学遇到这样一道问题，如图①，在 $\\vartriangle ABC$ 中，点D为边 $AC$ 的中点．以点D为圆心， $AC$ 为直径作圆， $∠ACB$ 的平分线交此圆于点P，点P在 $\\vartriangle ABC$ 的内部，连结 $BP$ ．求证： $\\mathrm{△}BPC$ 的面积等于 $\\vartriangle ABC$ 面积的一半．【问题解决】小慧的做法是连结 $AP$ 并延长，交CB于点Q，利用 $\\vartriangle ACQ$ 形状的特殊性解决问题，请你利用小慧的做法完成【问题提出】中的证明．【问题拓展】如图②，在四边形 $ABCD$ 中， $AC$ 平分 $∠BAD$ ． $AC⊥BC$ ，若 $BD=8$ ． $AB-AD=3$ ，则 $\\mathrm{△}BCD$ 面积的最大值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "【问题解决】见解析；【问题拓展】6．",
+    "values": [
+     "【问题解决】见解析；【问题拓展】6．"
+    ],
+    "expected": "【问题解决】见解析；【问题拓展】6．",
+    "reference": "【问题解决】见解析；【问题拓展】6．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：问题解决：如图，连结 $AP$ 并延长，交边 $BC$ 于点Q．"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AC$ 为⊙O的直径，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle APC=90{}^\\circ $ ．"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle APC=\\angle QPC=90{}^\\circ $ ．"
+    },
+    {
+     "step": 6,
+     "text": "∵ $CP$ 平分 $∠ACB$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle ACP=\\angle QCP,$"
+    },
+    {
+     "step": 8,
+     "text": "∵ $CP=CP$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\vartriangle ACP≌\\vartriangle QCP$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∴ $AC=QC$ ．"
+    },
+    {
+     "step": 11,
+     "text": "∵ $\\angle APC=90{}^\\circ $ ．"
+    },
+    {
+     "step": 12,
+     "text": "∴点P为 $AQ$ 的中点．"
+    },
+    {
+     "step": 13,
+     "text": "∴ $S{{}_{\\mathrm{△}CPQ}}=\\frac {1}{2}S{{}_{\\mathrm{△}AQC}}$ ， $S{{}_{\\mathrm{△}BPQ}}=\\frac {1}{2}S{{}_{\\mathrm{△}AQB}}$"
+    },
+    {
+     "step": 14,
+     "text": "∴ $S{{}_{\\mathrm{△}BPC}}=S{{}_{\\mathrm{△}CPQ}}+S{{}_{\\mathrm{△}BPQ}}=\\frac {1}{2}S{{}_{\\mathrm{△}AQC}}+\\frac {1}{2}S{{}_{\\mathrm{△}AQB}}=\\frac {1}{2}S{{}_{\\mathrm{△}ABC}}$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\mathrm{△}BPC$ 的面积等于 $\\vartriangle ABC$ 面积的一半．"
+    },
+    {
+     "step": 16,
+     "text": "问题拓展：最大面积为6．理由如下："
+    },
+    {
+     "step": 17,
+     "text": "如图，以 $AB$ 为直径作 $\\odot O$ ，由 $AC⊥BC$ ，则 $C$ 在 $\\odot O$ 上，延长 $BC$ 交 $AD$ 的延长线于 $E,$"
+    },
+    {
+     "step": 18,
+     "text": "由（1）同理可得： $\\vartriangle ACB≌\\vartriangle ACE,$"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore AB=AE,BC=CE,$"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore AB-AD=AE-AD=DE=3,$   $S{{}_{\\vartriangle BCD}}=\\frac {1}{2}S{{}_{\\vartriangle BDE}},$"
+    },
+    {
+     "step": 22,
+     "text": "当 $AD⊥BD$ 时， $S{{}_{\\mathrm{△}BDE}}$ 最大，则 $S{{}_{△BCD}}$ 最大，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore S{{}_{\\vartriangle BDE}}=\\frac {1}{2}BD\\centerdot DE=\\frac {1}{2}\\times 8\\times 3=12,$"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore S{{}_{\\vartriangle BCD}}=\\frac {1}{2}\\times 12=6.$"
+    },
+    {
+     "step": 25,
+     "text": "即 $\\mathrm{△}BCD$ 的面积的最大值为： $6.$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的中线",
+    "knowledge_points": [
+     "三角形的中线",
+     "圆周角定理及推论",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

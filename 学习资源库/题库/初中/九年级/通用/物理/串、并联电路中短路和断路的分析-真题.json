@@ -1,0 +1,397 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7f4ec3fb238d447f8e44ff5227e3f300",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在下图所示的电路中，开关S_{1}，S_{3}闭合时，两灯泡都发光，当再闭合开关S_{2}时，则有（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "灯泡L_{2}由起初的发光变成不发光"
+    },
+    {
+     "key": "B",
+     "text": "灯泡L_{1}由起初的发光变成不发光"
+    },
+    {
+     "key": "C",
+     "text": "灯泡L_{1}会比原来变亮"
+    },
+    {
+     "key": "D",
+     "text": "灯泡L_{2}可能被烧坏"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意，开关S_{1}，S_{3}闭合时，两灯泡为串联。当再闭合开关S_{2}时，开关S_{2}将灯L_{2}短路，L_{2}由起初的发光变成不发光，灯泡L_{1}会比原来变亮。"
+    },
+    {
+     "step": 2,
+     "text": "故选AC。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串、并联电路中短路和断路的分析",
+    "knowledge_points": [
+     "串、并联电路中短路和断路的分析",
+     "通路、断路和短路"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b9b2a022a10e42f9be1b13e083d7d8b1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "探究“电流与电阻的关系”时，可供实验器材有：三节新的干电池（电压为4.5V）、电流表、电压表、滑动变阻器（标有“20Ω 2A”字样）、定值电阻5个（5Ω、10Ω、15Ω、20Ω、50Ω），开关一个，导线若干。​​​​​​​‌小静等同学设计了如图甲所示的电路图：（1）请用笔画线代替导线将图乙中的实物图连接完整，要求：滑片向右移动时电阻变大；（2）闭合开关，电流表无示数，电压表有示数，并接近电源电压，则故障原因是：；（3）排除故障后，将定值电阻由5Ω更换为10Ω时，应向（选填“左”或“右”）适当调节滑动变阻器的滑片，使电压表示数保持不变；（4）图丙是根据实验数据画出的定值电阻的I-R图像，其中阴影部分面积表示的物理量是，其数值为；（5）实验中，在接入50Ω的定值电阻后，小静同学无论怎样移动滑片，都不能使电压表示数达到原来的数值，为了能完成这次实验，小静采取的措施可行的是；",
+   "options": [],
+   "answer": {
+    "value": "；定值电阻断路  ；   右  ；   电阻两端的电压  ；   3V；     BC  ；   C",
+    "values": [
+     "；定值电阻断路  ；   右  ；   电阻两端的电压  ；   3V；     BC  ；   C"
+    ],
+    "expected": "；定值电阻断路  ；   右  ；   电阻两端的电压  ；   3V；     BC  ；   C",
+    "reference": "；定值电阻断路  ；   右  ；   电阻两端的电压  ；   3V；     BC  ；   C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]滑动变阻器接一个上接线柱和一个下接线柱串联在电路中，滑动变阻器滑片向右移动时电阻变大，所以滑动变阻器要接左下接线柱，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "（2）[2]若电流表没有示数，说明电路可能断路；电压表有示数，说明电压表、电流表、滑动变阻器、开关与电源相连，所以故障为与电压表并联的定值电阻断路。"
+    },
+    {
+     "step": 4,
+     "text": "（3）[3]根据串联分压原理可知，将定值电阻由5Ω改接成10Ω的电阻，电阻增大，其分得的电压增大；探究电流与电阻的实验中应控制电压不变，应保持电阻两端的电压不变，根据串联电路电压的规律可知应增大滑动变阻器两端的电压，由分压原理，应增大滑动变阻器连入电路中的电阻，所以滑片应向右端移动，使电压表示数恢复到原来的值。"
+    },
+    {
+     "step": 5,
+     "text": "（4）[4][5]根据画出I-R图像（如图乙）知，图中阴影面积为长方形，其面积等于IR，由欧姆定律得，U=IR，阴影面积表示的物理量是电阻两端的电压，其数值为"
+    },
+    {
+     "step": 6,
+     "text": "U_{电}=IR=0.6A×5Ω=3V"
+    },
+    {
+     "step": 7,
+     "text": "（5）[6]A．设电源电压为U，定值电阻两端的电压为U_{V}，当接入50Ω的定值电阻时，则"
+    },
+    {
+     "step": 8,
+     "text": "$\\frac {U{\\rm{-}}U{{}_{{\\rm{V}}}}}{R{{}_{滑}}}{\\rm{=}}\\frac {U{{}_{{\\rm{V}}}}}{R}$"
+    },
+    {
+     "step": 9,
+     "text": "代入数据得"
+    },
+    {
+     "step": 10,
+     "text": "$\\frac {U{\\rm{-}}3{\\rm{V}}}{20\\Omega }{\\rm{=}}\\frac {3{\\rm{V}}}{50\\Omega }$"
+    },
+    {
+     "step": 11,
+     "text": "解得电源电压为"
+    },
+    {
+     "step": 12,
+     "text": "U=4.2V"
+    },
+    {
+     "step": 13,
+     "text": "所以降低电源电压可以完成这次实验，故A不符合题意；"
+    },
+    {
+     "step": 14,
+     "text": "BC．为了能完成这次实验，滑动变阻器的最小电阻为"
+    },
+    {
+     "step": 15,
+     "text": "$\\frac {U^{′}{\\rm{-}}U{{}_{{\\rm{V}}}}}{R{{}_{滑}}}{\\rm{=}}\\frac {U{{}_{{\\rm{V}}}}}{R}$"
+    },
+    {
+     "step": 16,
+     "text": "代入数据得"
+    },
+    {
+     "step": 17,
+     "text": "$\\frac {4.5{\\rm{-}}3{\\rm{V}}}{R{{}_{滑最大}}}{\\rm{=}}\\frac {3{\\rm{V}}}{50\\Omega }$"
+    },
+    {
+     "step": 18,
+     "text": "解得滑动变阻器的最大电阻为R_{滑最大}=25Ω，所以更换一个最大阻值为30Ω的滑动变阻器可以完成这次实验，故B符合题意；"
+    },
+    {
+     "step": 19,
+     "text": "再串联一个10Ω的电阻，测滑动变阻器与串联的电阻的总阻值为"
+    },
+    {
+     "step": 20,
+     "text": "${\\rm{2}}{\\rm{0}}{\\rm{Ω}}{\\rm{+}}{\\rm{1}}{\\rm{0}}{\\rm{Ω}}{\\rm{=}}{\\rm{3}}{\\rm{0}}{\\rm{Ω}}{\\rm{>}}{\\rm{2}}{\\rm{5}}{\\rm{Ω}}$"
+    },
+    {
+     "step": 21,
+     "text": "故C符合题意；"
+    },
+    {
+     "step": 22,
+     "text": "D．将电压表改接到滑动变阻器两端，不能改变电阻的分压作用，无论怎样移动滑片，都不能使电压表示数达到原来的数值，所以不能完成这次实验，故D不符合题意。"
+    },
+    {
+     "step": 23,
+     "text": "故选BC。"
+    },
+    {
+     "step": 24,
+     "text": "（6）[7]A．因电压表示数不变，即电流与R乘积为一定值，故电流随R的变化关系为反比例函数，故A不符合题意；"
+    },
+    {
+     "step": 25,
+     "text": "B．换用不同的电阻时，电压表示数不变，故B不符合题意；"
+    },
+    {
+     "step": 26,
+     "text": "C．定值电阻的电压为2V，变阻器的电压为1V，由分压原理，变阻器与R的比值为1∶2，故变阻器连入电路的电阻与R的关系为一过原点的直线，故C符合题意；"
+    },
+    {
+     "step": 27,
+     "text": "D．根据"
+    },
+    {
+     "step": 28,
+     "text": "$P{\\rm{=}}UI{\\rm{=}}\\frac {U{^{2}}}{R}$"
+    },
+    {
+     "step": 29,
+     "text": "定值电阻的功率为"
+    },
+    {
+     "step": 30,
+     "text": "$P{{}_{{\\rm{R}}}}{\\rm{=}}\\frac {U{^{2}}}{R}{\\rm{=}}\\frac {(3{\\rm{V}}){^{2}}}{R}$"
+    },
+    {
+     "step": 31,
+     "text": "即电阻的电功率与R乘积为一定值，电阻的电功率随R变化关系为反比例函数，故D不符合题意。"
+    },
+    {
+     "step": 32,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串、并联电路中短路和断路的分析",
+    "knowledge_points": [
+     "串、并联电路中短路和断路的分析",
+     "连接电路实物图",
+     "串联电路的电压规律",
+     "电流与电阻关系的探究实验"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:44b3ffa19241485d9f8a807d59403d2c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，开关S闭合时，小灯泡 ${\\rm{L}}{{}_{{{1}}}}$ 、 ${\\rm{L}}{{}_{{{2}}}}$ 都不亮，用一段导线的两端接触a、b两点时两小灯泡都不亮；接触b、c两点时， ${\\rm{L}}{{}_{{{1}}}}$ 亮、 ${\\rm{L}}{{}_{{{2}}}}$ 不亮；接触c、d两点时，两小灯泡也不亮。​​​​​​​‌对此，下列判断中可能的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小灯泡 ${\\rm{L}}{{}_{{{1}}}}$ 断路"
+    },
+    {
+     "key": "B",
+     "text": "小灯泡 ${\\rm{L}}{{}_{{{2}}}}$ 断路"
+    },
+    {
+     "key": "C",
+     "text": "开关S断路"
+    },
+    {
+     "key": "D",
+     "text": "小灯泡 ${\\rm{L}}{{}_{{{2}}}}$ 短路"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．如果灯L_{1}断路，用一段导线的两端接触a、b两点时，L_{2}会发光，故A不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．如果灯L_{2}断路，导线接触b、c两点时，L_{1}会发光， ${\\rm{L}}{{}_{{{2}}}}$ 不亮，故B符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．如果开关断路，导线接触c、d两点时，电路是通路，两灯都发光，故C不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．如果灯L_{2}短路，闭合开关，L_{1}会发光，故D不符合题意。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串、并联电路中短路和断路的分析",
+    "knowledge_points": [
+     "串、并联电路中短路和断路的分析"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3f2a1e151cad49b09e9df8fd224f226f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "某实验小组的同学用图甲所示器材测量小灯泡电功率，待测小灯泡L的额定电压为3.8V，额定功率小于1W，电源电压恒为6V，滑动变阻器R的规格为“20Ω 1A”。​​​​​​​‌（1）正确连接完电路，闭合开关后，发现无论怎样移动滑片，小灯泡不亮，电流表无示数，电压表示数明显，仔细检查，连接无误，那么出现该状况的原因应该是；（2）排除故障后，通过正确操作，当灯泡正常发光时，电流表示数如图乙所示，据此计算出小灯泡的额定功率为W；（3）测出小灯泡的额定功率后，再测大于小灯泡额定功率的实际功率，应将滑动变阻器的滑片向（选填“左”或“右”）端滑动；（4）测量小灯泡的电功率（选填“需要”或“不需要”）多次测量求平均值，原因是；（5）图丙是该实验小组的同学测量小灯泡电功率的电路图，测量后他们对测量结果进行了误差分析，考虑电表本身对电路的影响，该电路主要是由于所测（选填“电压”或“电流”）值偏大引起小灯泡电功率偏大的。",
+   "options": [],
+   "answer": {
+    "value": "灯泡处断路；0.76；右；不需要；灯在不同电压下的功率不同；电流",
+    "values": [
+     "灯泡处断路；0.76；右；不需要；灯在不同电压下的功率不同；电流"
+    ],
+    "expected": "灯泡处断路；0.76；右；不需要；灯在不同电压下的功率不同；电流",
+    "reference": "灯泡处断路；0.76；右；不需要；灯在不同电压下的功率不同；电流"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）正确连接完电路，闭合开关后，发现无论怎样移动滑片，小灯泡不亮，电流表无示数，电路可能断路，电压表示数明显，则电压表与电源连通，仔细检查，连接无误，那么出现该状况的原因应该是灯泡处断路。"
+    },
+    {
+     "step": 2,
+     "text": "（2）排除故障后，通过正确操作，当灯泡正常发光时，电流表示数如图乙所示，电流表选用小量程，分度值为0.02A，其示数为0.2A，小灯泡的额定功率为"
+    },
+    {
+     "step": 3,
+     "text": "P_{L}=U_{L}I_{L}=3.8V×0.2A=0.76W"
+    },
+    {
+     "step": 4,
+     "text": "（3）测出小灯泡的额定功率后，再测大于小灯泡额定功率的实际功率，应增大灯的电压，由串联电路的规律，要减小变阻器的电压，由分压原理，将滑动变阻器的滑片向右端滑动。"
+    },
+    {
+     "step": 5,
+     "text": "（4）测量小灯泡的电功率不需要多次测量求平均值，原因是灯在不同电压下的功率不同。"
+    },
+    {
+     "step": 6,
+     "text": "（5）图丙中，电压表与灯并联，电压表测量的电压是准确的，电流表测灯与电压表并联的总电流，由并联电路电流的规律，电流表示数大于灯的实际电流，即该电路主要是由于所测电流值偏大，从而引起小灯泡电功率也会偏大。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串、并联电路中短路和断路的分析",
+    "knowledge_points": [
+     "串、并联电路中短路和断路的分析",
+     "并联电路的电流规律",
+     "串联电路的电压规律",
+     "电功率的计算及应用",
+     "额定电压与额定功率"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cf9a0a775e954c7bb99768ffa5909688",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，当同时闭合开关S_{1}和 S_{2}，可以发光的灯是；为了防止电源出现短路，不能同时闭合开关。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "L_{1}；S_{2}和S_{3}；",
+    "expected": "L_{1}；S_{2}和S_{3}；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]当同时闭合开关S_{1}和 S_{2}，灯泡L_{2}两端被短路，L_{1}可以发光。"
+    },
+    {
+     "step": 2,
+     "text": "[2]同时闭合开关S_{2}和S_{3}会导致电源的正负极直接相连，出现电源短路现象。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "串、并联电路中短路和断路的分析",
+    "knowledge_points": [
+     "串、并联电路中短路和断路的分析"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

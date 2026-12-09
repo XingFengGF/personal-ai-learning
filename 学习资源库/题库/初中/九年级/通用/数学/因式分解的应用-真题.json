@@ -1,0 +1,290 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:145be8374a3540059ef35e98f2e47fbe",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如果一个自然数 $M$ 的个位数字不为 $0$ ，且能分解成 $A\\times B$ ，其中 $A$ 与 $B$ 都是两位数， $A$ 与 $B$ 的十位数字相同，个位数字之和为 $10$ ，则称数 $M$ 为“合和数”，并把数 $M$ 分解成 $M=A\\times B$ 的过程，称为“合分解”．例如 $\\because 609=21\\times 29$ ， $21$ 和 $29$ 的十位数字相同，个位数字之和为 $10$ ，$\\therefore 609$ 是“合和数”．又如 $\\because 234=18\\times 13$ ， $18$ 和 $13$ 的十位数相同，但个位数字之和不等于 $10$ ，$\\therefore 234$ 不是“合和数”．（1）判断 $168$ ， $621$ 是否是“合和数”？并说明理由；​​​​​​​‌（2）把一个四位“合和数” $M$ 进行“合分解”，即 $M=A\\times B$ ． $A$ 的各个数位数字之和与 $B$ 的各个数位数字之和的和记为 $P\\left ({M}\\right )$ ； $A$ 的各个数位数字之和与 $B$ 的各个数位数字之和的差的绝对值记为 $Q\\left ({M}\\right )$ ．令 $G(M)=\\frac {P\\left ({M}\\right )}{Q\\left ({M}\\right )}$ ，当 $G(M)$ 能被 $4$ 整除时，求出所有满足条件的 $M$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $168$ 不是“合和数”， $621$ 是“合和数，理由见解析；（2） $M$ 有 $1224$ ， $1221$ ， $5624$ ， $5616$ ．",
+    "values": [
+     "（1） $168$ 不是“合和数”， $621$ 是“合和数，理由见解析；（2） $M$ 有 $1224$ ， $1221$ ， $5624$ ， $5616$ ．"
+    ],
+    "expected": "（1） $168$ 不是“合和数”， $621$ 是“合和数，理由见解析；（2） $M$ 有 $1224$ ， $1221$ ， $5624$ ， $5616$ ．",
+    "reference": "（1） $168$ 不是“合和数”， $621$ 是“合和数，理由见解析；（2） $M$ 有 $1224$ ， $1221$ ， $5624$ ， $5616$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）"
+    },
+    {
+     "step": 2,
+     "text": "$168$ 不是“合和数”， $621$ 是“合和数”．"
+    },
+    {
+     "step": 3,
+     "text": "$\\because 168=12\\times 14$ ， $2+4\\ne 10$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore 168$ 不是“合和数”，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because 621=23\\times 27$ ，十位数字相同，且个位数字 $3+7=10$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore 621$ 是“合和数”．"
+    },
+    {
+     "step": 7,
+     "text": "（2）设 $A$ 的十位数字为 $m$ ，个位数字为 $n$ （ $m$ ， $n$ 为自然数，且 $3\\leqslant m\\leqslant 9$ ， $1\\mathrm{\\leqslant }n\\mathrm{\\leqslant }9$ ），"
+    },
+    {
+     "step": 8,
+     "text": "则 $A=10m+n,B=10m+10-n$ ．"
+    },
+    {
+     "step": 9,
+     "text": "∴ $P(M)=m+n+m+10-n=2m+10,Q(M)=\\left |{(m+n)-(m+10-n)}\\right |=\\left |{2n-10}\\right |$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∴ $G\\left ({M}\\right )=\\frac {P(M)}{Q(M)}=\\frac {2m+10}{\\left |{2n-10}\\right |}=\\frac {m+5}{\\left |{n-5}\\right |}=4k$ （ $k$ 是整数）．"
+    },
+    {
+     "step": 11,
+     "text": "$\\because 3\\leqslant m\\leqslant 9$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore 8\\leqslant m+5\\leqslant 14$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because k$ 是整数，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore m+5=8$ 或 $m+5=12$ ，"
+    },
+    {
+     "step": 15,
+     "text": "①当 $m+5=8$ 时，"
+    },
+    {
+     "step": 16,
+     "text": "$\\left \\{\\hspace{-0.5em}\\begin{array}{l}m+5=8\\\\\\left |{n-5}\\right |=1\\end{array}\\hspace{-0.5em}\\right.$ 或 $\\left \\{\\hspace{-0.5em}\\begin{array}{l}m+5=8\\\\\\left |{n-5}\\right |=2\\end{array}\\hspace{-0.5em}\\right.$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore M=36\\times 34=1224$ 或 $M=37\\times 33{\\rm{=}}1221$ ．"
+    },
+    {
+     "step": 18,
+     "text": "②当 $m+5=12$ 时，"
+    },
+    {
+     "step": 19,
+     "text": "$\\left \\{\\hspace{-0.5em}\\begin{array}{l}m+5=12\\\\\\left |{n-5}\\right |=1\\end{array}\\hspace{-0.5em}\\right.$ 或 $\\left \\{\\hspace{-0.5em}\\begin{array}{l}m+5=12\\\\\\left |{n-5}\\right |=3\\end{array}\\hspace{-0.5em}\\right.$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore M=76\\times 74=5623$ 或 $M=78\\times 72=5616$ ．"
+    },
+    {
+     "step": 21,
+     "text": "综上，满足条件的 $M$ 有 $1224$ ， $1221$ ， $5624$ ， $5616$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解的应用",
+    "knowledge_points": [
+     "因式分解的应用",
+     "实数的运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:70ddb325d45542f391d9726bdc04f1be",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若一个四位数M的百位数字与千位数字的差恰好是个位数字与十位数字的差的2倍，则将这个四位数M称作“星耀重外数”．例如： $M=2456$ ，∵ $4-2=2\\times \\left ({6-5}\\right )$ ， $\\therefore 2456$ 是“星耀重外数”；​​​​​​​‌又如 $M=4325$ ，∵ $3-4\\ne 2\\times （5-2）$ ， $\\therefore 4325$ 不是“星耀重外数”．则 $2024$（是/不是）“星耀重外数”；一个“星耀重外数”M的千位数字为a，百位数字为b，十位数字为c，个位数字为d，且满足 $2\\leqslant a\\leqslant b＜c\\leqslant d\\leqslant 9$ ，记 $G(M)=\\frac {49ac-2a+2d+23b-6}{24}$ ，当 $G(M)$ 是整数时，则满足条件的M的最大值为．",
+   "options": [],
+   "answer": {
+    "value": "不是      $6699$",
+    "expected": "不是      $6699$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $0-2=-2\\ne 2\\times \\left ({4-2}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $2024$ 不是“星耀重外数”；"
+    },
+    {
+     "step": 3,
+     "text": "故此题答案为不是．"
+    },
+    {
+     "step": 4,
+     "text": "∵一个“星耀重外数” $M$ 的千位数字为 $a$ ，百位数字为 $b$ ，十位数字为 $c$ ，个位数字为 $d$ ， $2\\leqslant a\\leqslant b<c\\leqslant d\\leqslant 9$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $b-a=2\\left ({d-c}\\right )$ ，且 $a$ ， $b$ ， $c$ ， $d$ 均为正整数，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $b-a=2d-2c$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $2d=b-a+2c$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $G\\left ({M}\\right )=\\frac {49ac-2a+2d+23b-6}{24}$"
+    },
+    {
+     "step": 9,
+     "text": "$=\\frac {49ac-2a+b-a+2c+23b-6}{24}$"
+    },
+    {
+     "step": 10,
+     "text": "$=\\frac {48ac+24b+ac-3a+2c-6}{24}$"
+    },
+    {
+     "step": 11,
+     "text": "$=2ac+b+\\frac {ac-3a+2c-6}{24}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "由题意可得： $2ac+b$ 为整数，"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $G\\left ({M}\\right )$ 是整数，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $ac-3a+2c-6$ 是 $24$ 的整数倍，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $ac-3a+2c-6=a\\left ({c-3}\\right )+2\\left ({c-3}\\right )=\\left ({a+2}\\right )\\left ({c-3}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "又∵ $2\\leqslant a\\leqslant b<c\\leqslant d\\leqslant 9$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $a+2\\geqslant 4$ ， $c-3\\leqslant 6$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴有以下几种情况："
+    },
+    {
+     "step": 19,
+     "text": "当 $a+2=4$ ， $c-3=6$ 时，即 $a=2$ ， $c=9$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $d=c=9$ ， $b=2d-2c+a=18-18+2=2$ ，"
+    },
+    {
+     "step": 21,
+     "text": "此时 $M$ 为 $2299$ ；"
+    },
+    {
+     "step": 22,
+     "text": "当 $a+2=6$ ， $c-3=4$ 时，即 $a=4$ ， $c=7$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $b-4=2\\left ({d-7}\\right )$ ，"
+    },
+    {
+     "step": 24,
+     "text": "解得： $\\begin{cases}b{{}_{1}}=4\\\\d{{}_{1}}=7\\end{cases}$ ， $\\begin{cases}b{{}_{2}}=6\\\\d{{}_{2}}=8\\end{cases}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "此时 $M$ 为 $4477$ 或 $4678$ ；"
+    },
+    {
+     "step": 26,
+     "text": "当 $a+2=3$ ， $c-3=8$ 时，即 $a=1$ ， $c=11$ ，不符合题意；"
+    },
+    {
+     "step": 27,
+     "text": "当 $a+2=8$ ， $c-3=3$ 时，即 $a=6$ ， $c=6$ ，不符合题意；"
+    },
+    {
+     "step": 28,
+     "text": "当 $a+2=8$ ， $c-3=6$ 时，即 $a=6$ ， $c=9$ ，"
+    },
+    {
+     "step": 29,
+     "text": "此时 $M$ 为 $6699$"
+    },
+    {
+     "step": 30,
+     "text": "当 $c=3$ 时， $a=b=2$ ，则 $d=3$ ，即 $M=2233$"
+    },
+    {
+     "step": 31,
+     "text": "综上所述，满足条件的 $M$ 的值为 $2299$ 或 $4477$ 或 $4678$ 或 $2233$ 或 $6699$ ．"
+    },
+    {
+     "step": 32,
+     "text": "满足条件的M的最大值为 $6699$ ，"
+    },
+    {
+     "step": 33,
+     "text": "故此题答案为 $6699$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "因式分解的应用",
+    "knowledge_points": [
+     "因式分解的应用",
+     "数字问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

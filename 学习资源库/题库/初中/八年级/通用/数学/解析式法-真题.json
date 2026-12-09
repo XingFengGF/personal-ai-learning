@@ -1,0 +1,148 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:80367179190d4dd2b6ee9d64fb6837bc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $Rt\\vartriangle ABC$ 中， $\\angle ACB=90{}^\\circ $ ， $AC=8$ ， $BC=4$ ，动点D从点B出发，以每秒1个单位长度的速度沿 $BA$ 向点A运动，到达点A停止运动，过点D作 $ED\\bot AB$ 交射线 $BC$ 于点E，以 $BD$ 、 $BE$ 为邻边作平行四边形 $BDFE$ ．设点D运动时间为t秒，平行四边形 $BDFE$ 与 $Rt\\vartriangle ABC$ 的重叠部分面积为S．（1）当点F落在 $AC$ 边上时，求t的值；​​​​​​​‌（2）求S关于t的函数解析式，并直接写出自变量t的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {2\\sqrt {5}}{3}$ ；（2） $S=\\begin{cases}2t{^{2}}\\left ({0<t\\leqslant \\frac {2\\sqrt {5}}{3}}\\right )\\\\-\\frac {26}{5}t{^{2}}+\\frac {48\\sqrt {5}}{5}t-16\\left ({\\frac {2\\sqrt {5}}{3}\\leqslant t\\leqslant \\frac {4\\sqrt {5}}{5}}\\right )\\\\-\\frac {1}{5}t{^{2}}+\\frac {8\\sqrt {5}}{5}t\\left ({\\frac {4\\sqrt {5}}{5}<t\\leqslant 4\\sqrt {5}}\\right )\\end{cases}$ ．",
+    "values": [
+     "（1） $\\frac {2\\sqrt {5}}{3}$ ；（2） $S=\\begin{cases}2t{^{2}}\\left ({0<t\\leqslant \\frac {2\\sqrt {5}}{3}}\\right )\\\\-\\frac {26}{5}t{^{2}}+\\frac {48\\sqrt {5}}{5}t-16\\left ({\\frac {2\\sqrt {5}}{3}\\leqslant t\\leqslant \\frac {4\\sqrt {5}}{5}}\\right )\\\\-\\frac {1}{5}t{^{2}}+\\frac {8\\sqrt {5}}{5}t\\left ({\\frac {4\\sqrt {5}}{5}<t\\leqslant 4\\sqrt {5}}\\right )\\end{cases}$ ．"
+    ],
+    "expected": "（1） $\\frac {2\\sqrt {5}}{3}$ ；（2） $S=\\begin{cases}2t{^{2}}\\left ({0<t\\leqslant \\frac {2\\sqrt {5}}{3}}\\right )\\\\-\\frac {26}{5}t{^{2}}+\\frac {48\\sqrt {5}}{5}t-16\\left ({\\frac {2\\sqrt {5}}{3}\\leqslant t\\leqslant \\frac {4\\sqrt {5}}{5}}\\right )\\\\-\\frac {1}{5}t{^{2}}+\\frac {8\\sqrt {5}}{5}t\\left ({\\frac {4\\sqrt {5}}{5}<t\\leqslant 4\\sqrt {5}}\\right )\\end{cases}$ ．",
+    "reference": "（1） $\\frac {2\\sqrt {5}}{3}$ ；（2） $S=\\begin{cases}2t{^{2}}\\left ({0<t\\leqslant \\frac {2\\sqrt {5}}{3}}\\right )\\\\-\\frac {26}{5}t{^{2}}+\\frac {48\\sqrt {5}}{5}t-16\\left ({\\frac {2\\sqrt {5}}{3}\\leqslant t\\leqslant \\frac {4\\sqrt {5}}{5}}\\right )\\\\-\\frac {1}{5}t{^{2}}+\\frac {8\\sqrt {5}}{5}t\\left ({\\frac {4\\sqrt {5}}{5}<t\\leqslant 4\\sqrt {5}}\\right )\\end{cases}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）当点F落在 $AC$ 边上时，如图1"
+    },
+    {
+     "step": 2,
+     "text": "∵在 $Rt\\vartriangle ABC$ 中， $AC=8$ ， $BC=4$ ， $\\angle ACB=90{}^\\circ $ ，∴ $AB=4\\sqrt {5}$"
+    },
+    {
+     "step": 3,
+     "text": "∵ $ED\\bot AB$ 于D，∴ $\\angle EDB=\\angle ACB=90{}^\\circ $ ， $\\angle B=\\angle B$ ，∴ $\\mathrm{△}BED\\mathrm{∽}\\mathrm{△}BAC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\frac {BD}{BC}=\\frac {BE}{AB}$ ，∴ $\\frac {t}{4}=\\frac {BE}{4\\sqrt {5}}$ ，∴ $BE=\\sqrt {5}t$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵四边形 $BDFE$ 为平行四边形，∴ $DF{\\underline{{\\underline{/\\mskip-4mu/}}}}BE$ ，∴ $DF=\\sqrt {5}t$ ， $\\vartriangle ADF∽\\vartriangle ABC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\frac {DF}{BC}=\\frac {AD}{AB}$ ，即 $\\frac {\\sqrt {5}t}{4}=\\frac {4\\sqrt {5}-t}{4\\sqrt {5}}$ ，解得： $t=\\frac {2\\sqrt {5}}{3}$"
+    },
+    {
+     "step": 7,
+     "text": "∴当点F落在 $AC$ 边上时，t的值为 $\\frac {2\\sqrt {5}}{3}$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）当 $0<t\\leqslant \\frac {2\\sqrt {5}}{3}$ 时，如图2，∵ $\\vartriangle BDE∽\\vartriangle BCA$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {BD}{BC}=\\frac {DE}{CA}$ ，∴ $\\frac {t}{4}=\\frac {DE}{8}$ ，∴ $DE=2t$ ."
+    },
+    {
+     "step": 10,
+     "text": "∴ $S=S{{}_{▱BDFE}}=BD\\cdot DE=t\\cdot 2t=2t{^{2}}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "当点E与点C重合时，即 $\\sqrt {5}t=4$ ， $t=\\frac {4\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴当 $\\frac {2\\sqrt {5}}{3}<t\\leqslant \\frac {4\\sqrt {5}}{5}$ 时，如图3，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $DM/\\mskip-4mu/BC$ ，∴ $△ADM∽△ABC$ ，∴ $\\frac {DM}{BC}=\\frac {AD}{AB}$ ，∴ $\\frac {DM}{4}=\\frac {4\\sqrt {5}-t}{4\\sqrt {5}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $DM=4-\\frac {\\sqrt {5}}{5}t$ ."
+    },
+    {
+     "step": 15,
+     "text": "∵ $DF=BE=\\sqrt {5}t$ ，∴ $MF=\\sqrt {5}t-\\left ({4-\\frac {\\sqrt {5}}{5}t}\\right )=\\frac {6\\sqrt {5}}{5}t-4$"
+    },
+    {
+     "step": 16,
+     "text": "又∵ $△MNF∽△CAB$ ，∴ $\\frac {MN}{CA}=\\frac {MF}{CB}$ ，∴ $\\frac {MN}{8}=\\frac {MF}{4}$ ，∴ $MN=2MF$ ."
+    },
+    {
+     "step": 17,
+     "text": "∴ $S{{}_{△MNF}}=\\frac {1}{2}MN\\cdot MF=MF{^{2}}={\\left({\\frac {6\\sqrt {5}}{5}t-4}\\right)^{2}}=\\frac {36}{5}t{^{2}}-\\frac {48\\sqrt {5}}{5}t+16$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $S=S{{}_{▱BDFE}}-S{{}_{△MNF}}=2t{^{2}}-\\left ({\\frac {36}{5}t{^{2}}-\\frac {48\\sqrt {5}}{5}t+16}\\right )$"
+    },
+    {
+     "step": 19,
+     "text": "∴ $S=-\\frac {26}{5}t{^{2}}+\\frac {48\\sqrt {5}}{5}t-16$ ；"
+    },
+    {
+     "step": 20,
+     "text": "当 $\\frac {4\\sqrt {5}}{5}<t\\leqslant 4\\sqrt {5}$ 时，如图4."
+    },
+    {
+     "step": 21,
+     "text": "∵ $△ADM∽△ABC$ ，∴ $\\frac {AD}{AB}=\\frac {DM}{BC}=\\frac {AM}{AC}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\frac {4\\sqrt {5}-t}{4\\sqrt {5}}=\\frac {DM}{4}=\\frac {AM}{8}$ ，∴ $DM=4-\\frac {\\sqrt {5}}{5}t$ ， $AM=8-\\frac {2\\sqrt {5}}{5}t$ ."
+    },
+    {
+     "step": 23,
+     "text": "∴ $MC=8-\\left ({8-\\frac {2\\sqrt {5}}{5}t}\\right )=\\frac {2\\sqrt {5}}{5}t$ ."
+    },
+    {
+     "step": 24,
+     "text": "∵ $S=S{{}_{梯形BDMC}}$ ."
+    },
+    {
+     "step": 25,
+     "text": "∴ $S=\\frac {1}{2}\\cdot \\left ({4-\\frac {\\sqrt {5}}{5}t+4}\\right )\\times \\frac {2\\sqrt {5}}{5}t=-\\frac {1}{5}t{^{2}}+\\frac {8\\sqrt {5}}{5}t$ ."
+    },
+    {
+     "step": 26,
+     "text": "综上所述， $S=\\begin{cases}2t{^{2}}\\left ({0<t\\leqslant \\frac {2\\sqrt {5}}{3}}\\right )\\\\-\\frac {26}{5}t{^{2}}+\\frac {48\\sqrt {5}}{5}t-16\\left ({\\frac {2\\sqrt {5}}{3}\\leqslant t\\leqslant \\frac {4\\sqrt {5}}{5}}\\right )\\\\-\\frac {1}{5}t{^{2}}+\\frac {8\\sqrt {5}}{5}t\\left ({\\frac {4\\sqrt {5}}{5}<t\\leqslant 4\\sqrt {5}}\\right )\\end{cases}$"
+    },
+    {
+     "step": 27,
+     "text": "．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "解析式法",
+    "knowledge_points": [
+     "解析式法"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

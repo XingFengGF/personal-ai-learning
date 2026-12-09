@@ -1,0 +1,568 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a95079cd19644edd9ba5e916a6fc121c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $\\vartriangle ABC$ 是等边三角形， $\\mathrm{△}ABD$ 是等腰直角三角形，∠BAD=90°，AE⊥BD于点E．连CD分别交AE，AB于点F，G，过点A作AH⊥CD交BD于点H，则下列结论：① ${\\rm ∠\\mathit{ADC}=15°}$ ；②AF=AG；③AH=DF；④ ${\\rm △\\mathit{ADF}}$ ≌ ${\\rm △\\mathit{BAH}}$ ；⑤DF=2EH.​​​​​​​‌其中正确结论的个数为（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "5"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①正确：∵ $\\vartriangle ABC$ 是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle BAC=60\\degree $ ，∴ $CA=AB$ ．"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\mathrm{△}ABD$ 是等腰直角三角形，∴ $DA=AB$ ．"
+    },
+    {
+     "step": 4,
+     "text": "又∵ $\\angle BAD=90\\degree $ ，∴ $\\angle CAD=\\angle BAD+\\angle BAC=150\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $DA=CA$ ，∴ $\\angle ADC=\\angle ACD=\\frac {1}{2}\\left ({180\\degree -150\\degree }\\right )=15\\degree $ ；"
+    },
+    {
+     "step": 6,
+     "text": "②错误：∵ ${\\rm ∠\\mathit{EDF=∠ADB-∠ADC}=30°}$"
+    },
+    {
+     "step": 7,
+     "text": "∴ ${\\rm ∠\\mathit{DFE}=90°-∠EDF=90°-30°=60°=∠\\mathit{AFG}}$"
+    },
+    {
+     "step": 8,
+     "text": "∵ ${\\rm ∠\\mathit{AGD}=90°-∠\\mathit{ADG}=90°-15°=75°}$"
+    },
+    {
+     "step": 9,
+     "text": "${\\rm ∠\\mathit{AFG≠∠AGD}}$"
+    },
+    {
+     "step": 10,
+     "text": "∴AF≠AG"
+    },
+    {
+     "step": 11,
+     "text": "③，④正确，由题意可得 $\\angle DAF=\\angle ABH=45\\degree $ ， $DA=AB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $AE\\bot BD$ ， $AH\\bot CD$ ．∴ $\\angle EHG+\\angle EFG=180\\degree $ ．"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $\\angle DFA+\\angle EFG=180{\\rm{°}}$ ，∴ $\\angle EHG=\\angle DFA$ ，"
+    },
+    {
+     "step": 14,
+     "text": "在 $\\mathrm{△}DAF$ 和 $\\vartriangle ABH$ 中"
+    },
+    {
+     "step": 15,
+     "text": "$\\begin{cases}\\angle AFD=\\angle BHA\\\\\\angle DAF=\\angle ABH\\quad (AAS)\\\\DA=AB\\end{cases}$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\mathrm{△}DAF$ ≌ $\\vartriangle ABH$ ．∴ $DF=AH$ ．"
+    },
+    {
+     "step": 17,
+     "text": "⑤正确：∵ $\\angle CAD=150\\degree $ ， $AH\\bot CD$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle DAH=75\\degree $ ，又∵ $\\angle DAF=45\\degree $ ，∴ $\\angle EAH=75\\degree -45\\degree =30\\degree $"
+    },
+    {
+     "step": 19,
+     "text": "又∵ $AE\\bot DB$ ，∴ $AH=2EH$ ，又∵ $AH{\\rm{=}}DF$ ，∴ $DF=2EH$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的综合问题",
+    "knowledge_points": [
+     "全等三角形的综合问题",
+     "等腰三角形的判定与性质",
+     "等边三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:abf9a0b8346549c197c2047292972831",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【问题背景】如图1，在四边形 $ABCD$ 中， $AB=AD$ ， $\\angle B=\\angle ADC=90{}\\degree $ ，点 $E,F$ 分别是 $BC,CD$ 上的点，且 $EF=BE+DF$ ，试探究 $\\angle EAF,\\angle BAD$ 之间的数量关系．【初步探索】（1）小亮同学认为延长 $FD$ 到点 $G$ ，使 $DG=BE$ ，连接 $AG$ ，先说明 $\\mathrm{△}ABE≌\\mathrm{△}ADG$ ，再说明 $\\vartriangle AEF≌\\vartriangle AGF$ ，则可得到 $∠EAF$ ， $∠BAD$ 之间的数量关系是．【探索延伸】（2）如图2，在四边形 $ABCD$ 中， $AB=AD,\\angle B+\\angle D=180{}\\degree $ ，点 $E,F$ 分别是 $BC,CD$ 上的点，若 $EF=BE+DF$ ，那么上述结论是否仍然成立？请说明理由．【结论运用】（3）如图3，在某次军事演习中，舰艇甲在指挥中心（ $O$ 处）北偏西 $30{}\\degree $ 的 $A$ 处，舰艇乙在指挥中心南偏东 $70{}\\degree $ 的 $B$ 处，并且两舰艇到指挥中心的距离相等，接到行动指令后，舰艇甲向正东方向以 $60$ 海里/时的速度前进，舰艇乙沿北偏东 $50{}\\degree $ 方向以 $80$ 海里/时的速度前进， $1$ 小时后，指挥中心观测到甲、乙两舰艇分别到达 $E,F$ 处，且两舰艇之间的距离 $EF=140$ 海里，求此时 $\\angle EOF$ 的度数．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\angle BAD=2\\angle EAF$ ，理由见详解；（2）成立，理由见详解；（3） $\\angle EOF=70{}\\degree $",
+    "values": [
+     "（1） $\\angle BAD=2\\angle EAF$ ，理由见详解；（2）成立，理由见详解；（3） $\\angle EOF=70{}\\degree $"
+    ],
+    "expected": "（1） $\\angle BAD=2\\angle EAF$ ，理由见详解；（2）成立，理由见详解；（3） $\\angle EOF=70{}\\degree $",
+    "reference": "（1） $\\angle BAD=2\\angle EAF$ ，理由见详解；（2）成立，理由见详解；（3） $\\angle EOF=70{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\angle BAD=2\\angle EAF$ ，理由如下，"
+    },
+    {
+     "step": 2,
+     "text": "如图所示，延长 $CD$ 到点 $G$ ，使得 $DG=BE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ADG=90{}\\degree =\\angle B$ ，"
+    },
+    {
+     "step": 6,
+     "text": "在 $\\vartriangle ABE,\\vartriangle ADG$ 中，"
+    },
+    {
+     "step": 7,
+     "text": "$\\begin{cases}AB=AD\\\\\\angle B=\\angle ADG\\\\BE=DG\\end{cases}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle ABE≌\\vartriangle ADG\\left ({SAS}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle BAE=\\angle DAG$ ， $AE=AG$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $EF=BE+DF$ ， $FG=DF+DF$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $EF=GF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "在 $\\vartriangle AEF,\\vartriangle AGF$ 中，"
+    },
+    {
+     "step": 13,
+     "text": "$\\begin{cases}AE=AG\\\\AF=AF\\\\EF=GF\\end{cases}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\vartriangle AEF≌\\vartriangle AGF\\left ({SSS}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle EAF=\\angle GAF$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $\\angle GAF=\\angle GAD+\\angle DAF=\\angle BAE+\\angle DAF$ ， $\\angle BAD=\\angle BAE+\\angle DAF+\\angle EAF$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle BAD=2\\angle EAF$ ；"
+    },
+    {
+     "step": 18,
+     "text": "（2）成立，理由如下，"
+    },
+    {
+     "step": 19,
+     "text": "如图所示，延长延长 $CD$ 到点 $H$ ，使得 $DH=BE$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\angle ADC+\\angle ADH=180{}\\degree ,\\angle B+\\angle ADC=180{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle B=\\angle ADH$ ，"
+    },
+    {
+     "step": 23,
+     "text": "在 $\\vartriangle ABE,\\vartriangle ADH$ 中，"
+    },
+    {
+     "step": 24,
+     "text": "$\\begin{cases}AB=AD\\\\\\angle B=\\angle ADH\\\\BE=DH\\end{cases}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\vartriangle ABE≌\\vartriangle ADH\\left ({SAS}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $AE=AH,\\angle BAE=\\angle DAH$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $FH=DF+DH=BE+DF$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $EF=BE+DF$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $FH=FE$ ，"
+    },
+    {
+     "step": 30,
+     "text": "在 $\\vartriangle AEF,\\vartriangle AHF$ 中，"
+    },
+    {
+     "step": 31,
+     "text": "$\\begin{cases}AE=AH\\\\AF=AF\\\\FE=FH\\end{cases}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\vartriangle AEF≌\\vartriangle AHF\\left ({SSS}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $\\angle EAF=\\angle HAF=\\angle HAD+\\angle DAF=\\angle BAE+\\angle DAF$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle BAD=2\\angle EAF$ ；"
+    },
+    {
+     "step": 35,
+     "text": "（3）如图所示，过点 $B$ 作 $BQ\\bot x$ 轴于点 $Q$ ，延长 $FB$ 到点 $M$ ，使得 $BM=AE$ ，连接 $EF$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∵舰艇甲在指挥中心（ $O$ 处）北偏西 $30{}\\degree $ 的 $A$ 处，接到行动指令后，舰艇甲向正东方向以 $60$ 海里/时的速度前进，舰艇乙在指挥中心南偏东 $70{}\\degree $ 的 $B$ 处，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\angle AON=30{}\\degree ,\\angle POB=70{}\\degree $ ， $AN\\parallel x$ 轴，则 $\\angle BOQ=90{}\\degree -\\angle POB=20{}\\degree $ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\angle ANO=90{}\\degree $ ，则 $\\angle A=60{}\\degree $ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵舰艇乙沿北偏东 $50{}\\degree $ 方向以 $80$ 海里/时的速度前进，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\angle QBF=50{}\\degree $ ， $BF=80\\times 1=80$ （海里）， $AE=60\\times 1=60$ （海里），"
+    },
+    {
+     "step": 42,
+     "text": "∵ $BQ\\bot x$ 轴，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $OP\\parallel BQ$ ，则 $\\angle POB=\\angle OBQ=70{}\\degree $ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\angle OBF=\\angle BOQ+\\angle QBF=70{}\\degree +50{}\\degree =120{}\\degree $ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\angle OBM=180{}\\degree -\\angle OBF=60{}\\degree =\\angle A$ ，"
+    },
+    {
+     "step": 46,
+     "text": "在 $\\vartriangle AOE,\\vartriangle BOM$ 中，"
+    },
+    {
+     "step": 47,
+     "text": "$\\begin{cases}AO=BO\\\\\\angle AOE=\\angle BOM\\\\AE=BM\\end{cases}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $\\vartriangle AOE≌\\vartriangle BOM\\left ({SAS}\\right )$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $\\angle AOE=\\angle BOM$  $AE=BM=60$ （海里），"
+    },
+    {
+     "step": 50,
+     "text": "∴ $MF=60+80=140{}\\degree =EF$ ，"
+    },
+    {
+     "step": 51,
+     "text": "在 $\\vartriangle OEF,\\vartriangle OMF$ 中，"
+    },
+    {
+     "step": 52,
+     "text": "$\\begin{cases}OE=OM\\\\OF=OF\\\\EF=MF\\end{cases}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $\\vartriangle OEF≌\\vartriangle OMF\\left ({SSS}\\right )$ ，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $\\angle EOF=\\angle MOF=\\angle BOM+\\angle BOF=\\angle AOE+\\angle BOF$ ，"
+    },
+    {
+     "step": 55,
+     "text": "∴ $\\angle AOB=\\angle AOE+\\angle BOF+\\angle EOF=2\\angle EOF$ ，"
+    },
+    {
+     "step": 56,
+     "text": "∵ $\\angle AOB=\\angle AON+\\angle NOQ+\\angle BOQ=30{}\\degree +90{}\\degree +20{}\\degree =140{}\\degree $ ，"
+    },
+    {
+     "step": 57,
+     "text": "∴ $\\angle EOF=70{}\\degree $ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的综合问题",
+    "knowledge_points": [
+     "全等三角形的综合问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8ec8df507d9344359d82be0febfd7ff9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $\\angle ABC=45{}\\degree $ ， $\\angle BAC=75{}\\degree $ ， $AC=2$ ，点E与点D分别在射线 $BC$ 与射线 $AD$ 上，且 $AD=BE$ ，则 $AE+BD$ 的最小值为， $AE+ED$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$3\\sqrt {2}$       $\\sqrt {6}$",
+    "expected": "$3\\sqrt {2}$       $\\sqrt {6}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图所示，过 $\\mathrm{A}$ 作 $AF⊥BC$ 交 $BC$ 的于 $F$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle ABC=45{}\\degree $ ， $\\angle BAC=75{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ACB=180{}\\degree -45{}\\degree -75{}\\degree =60{}\\degree $"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle CAF=30{}\\degree $ ， $\\angle ABC=\\angle BAF=45{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $AC=2$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CF=\\frac {1}{2}AC=1$ ， $AF=BF=\\sqrt {AC{^{2}}-CF{^{2}}}=\\sqrt {3}$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AB=\\sqrt {AF{^{2}}+BF{^{2}}}=\\sqrt {6}$"
+    },
+    {
+     "step": 9,
+     "text": "如图所示，作 $\\angle MAD=45{}\\degree $ 且 $AM=AB$ ，连接 $DM$ ， $BM$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $AB=AM,\\angle ABE=\\angle MAD=45{}\\degree ,BE=AD$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\vartriangle ABE≌\\vartriangle MAD\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AE=DM$"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BD+AE$  $=$  $BD+DM\\geqslant BM$ ，"
+    },
+    {
+     "step": 15,
+     "text": "当 $D$ 在 $BM$ 上时， $BD+AE$ 取得最小值，如图所示，过点 $M$ 作 $MN⊥AB$ 交 $BA$ 的延长线于点 $N$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle BAD=75{}\\degree $ ， $\\angle DAM=45{}\\degree $"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle NAM=60{}\\degree $ ， $\\angle AMN=30{}\\degree $"
+    },
+    {
+     "step": 19,
+     "text": "∵ $AB=AM$"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle ABM=30{}\\degree $"
+    },
+    {
+     "step": 21,
+     "text": "∵ $AM=AB=\\sqrt {6}$"
+    },
+    {
+     "step": 22,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ANM$ 中， $AN=\\frac {1}{2}AM=\\frac {\\sqrt {6}}{2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $MN=\\sqrt {3}AN=\\frac {3\\sqrt {2}}{2}$"
+    },
+    {
+     "step": 24,
+     "text": "∴ $BM=2MN=3\\sqrt {2}$ ，即 $AE+BD$ 的最小值为 $3\\sqrt {2}$ ；"
+    },
+    {
+     "step": 25,
+     "text": "如图所示，作 $\\mathrm{A}$ 关于 $BM$ 的对称点 $J$ ，连接 $AJ,BJ,MJ$ ,则"
+    },
+    {
+     "step": 27,
+     "text": "∵ $AB=AM,\\angle BAM=120{}\\degree $  $AB=AM$ 则 $\\angle ABM=\\angle JBM=30{}\\degree $"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle ABJ=60{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵对称，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $BA=BJ$"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\vartriangle ABJ,\\vartriangle AMJ$ 都是等边三角形，"
+    },
+    {
+     "step": 32,
+     "text": "连接 $EJ,DJ$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $\\vartriangle ABE≌\\vartriangle MAD$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle BAE=\\angle AMD$ ，则 $\\angle EAJ=\\angle DMJ$ ，"
+    },
+    {
+     "step": 35,
+     "text": "又∵ $AJ=JM,AE=MD$"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\vartriangle EAJ≌\\vartriangle DMJ$"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle EJA=\\angle DJM$ ， $EJ=DJ$"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\angle EJD=\\angle AJM=60{}\\degree $"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\mathrm{△}EDJ$ 是等边三角形，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $AE+ED=AE+EJ$  $\\geqslant AJ$"
+    },
+    {
+     "step": 41,
+     "text": "∴当 $E$ 在 $AJ$ 上时， $AE+ED=AJ$ ， 如图所示"
+    },
+    {
+     "step": 43,
+     "text": "此时 $AE+ED$ 取得最小值，最小值 $AJ=AB=\\sqrt {6}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的综合问题",
+    "knowledge_points": [
+     "全等三角形的综合问题",
+     "等边三角形的判定与性质",
+     "勾股定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

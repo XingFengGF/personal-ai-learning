@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:c69c8cf026b14bc1af3e8042e3aa11e2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若函数$$y=\\frac{1}{2}({{x}^{2}}-100x+196+\\textbar{{x}^{2}}-100x+196\\textbar)$$，则当自变量$$x$$取$$1$$，$$2$$，$$3$$，$$\\ldots$$，$$100$$这$$100$$个自然数时，函数值的和是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$540$$"
+    },
+    {
+     "key": "B",
+     "text": "$$390$$"
+    },
+    {
+     "key": "C",
+     "text": "$$194$$"
+    },
+    {
+     "key": "D",
+     "text": "$$195$$"
+    },
+    {
+     "key": "E",
+     "text": "$$197$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$${{x}^{2}}-100x+196=(x-2)(x-98)$$，  ∴当$$2\\leqslant x\\leqslant 98$$时，$${{x}^{2}}-100x+196\\textless{}0$$，$$\\textbar{{x}^{2}}-100x+196\\textbar=-({{x}^{2}}-100x+196)$$．  ∴当自变量$$x$$取$$2$$，$$3$$，$$\\ldots$$，$$98$$时，函数值都为$$0$$．  而当$$x$$取$$1$$，$$99$$，$$100$$时，$$\\textbar{{x}^{2}}-100x+196\\textbar={{x}^{2}}-100x+196$$，  故所求的和为：$$y(1)+y(99)+y(100)=390$$，故选择$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "函数",
+    "knowledge_points": [
+     "函数"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

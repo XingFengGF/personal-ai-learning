@@ -1,0 +1,292 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:65fb72f1fa6c46e0a2ad048ec3176f9e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "新能源电动轿车越来越受现代家庭青睐．小明家买了一辆电动轿车，他连续10天记录了他家这辆轿车每天行驶的路程，以25km为标准，超过或不足部分分别用正数、负数表示，得到的数据如下（单位：km）：＋3，＋1，−4，＋1，−8，＋2，−6，＋2，−3，＋2．(1)请计算小明家这10天这辆轿车行驶的总路程；(2)若该轿车每行驶100km耗电15度，且轿车充电的价格为每度1.​​​​​​​‌5元，请估计小明家一个月（按30天算）电动轿车耗电费用．",
+   "options": [],
+   "answer": {
+    "value": "(1)小明家这10天轿车行驶的路程为 $240{\\rm{k}}{\\rm{m}}$(2)估计小明家一个月耗电费用为 $162$ 元",
+    "values": [
+     "(1)小明家这10天轿车行驶的路程为 $240{\\rm{k}}{\\rm{m}}$(2)估计小明家一个月耗电费用为 $162$ 元"
+    ],
+    "expected": "(1)小明家这10天轿车行驶的路程为 $240{\\rm{k}}{\\rm{m}}$(2)估计小明家一个月耗电费用为 $162$ 元",
+    "reference": "(1)小明家这10天轿车行驶的路程为 $240{\\rm{k}}{\\rm{m}}$(2)估计小明家一个月耗电费用为 $162$ 元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $3+1-4+1-8+2-6+2-3+2=-10\\left ({{\\rm{k}}{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$25\\times 10-10=240\\left ({{\\rm{k}}{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "答：小明家这10天轿车行驶的路程为 $240{\\rm{k}}{\\rm{m}}$ ．"
+    },
+    {
+     "step": 4,
+     "text": "（2） $240\\times 3\\div 100\\times 15\\times 1.5=162$ （元），"
+    },
+    {
+     "step": 5,
+     "text": "答：估计小明家一个月（按30天算）的电动轿车耗电费用为 $162$ 元．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数混合运算的应用",
+    "knowledge_points": [
+     "有理数混合运算的应用",
+     "正负数在实际生活中的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9b8bacda580b4a91a98141349685fd13",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某工艺厂计划一周生产工艺品2100个，平均每天生产300个，但实际每天生产量与计划相比有出入．下表是某周的生产情况（超产记为正、减产记为负）：星期一二三四五六日增减（个）$+5$$-2$$-5$$+15$$-10$$+16$$-9$(1)本周产量最多的一天比最少的一天多生产多少个工艺品？(2)求该工艺厂在本周实际生产工艺品的数量；​​​​​​​‌(3)已知该厂实行每周计件工资制，每生产一个工艺品可得60元，若超额完成任务，则超过部分每个另奖50元，少生产一个扣80元．试求该工艺厂在这一周应付出的工资总额．",
+   "options": [],
+   "answer": {
+    "value": "(1)26.(2)2110.(3)该工艺厂在这一周应付出的工资总额为 $127100$ 元．",
+    "values": [
+     "(1)26.(2)2110.(3)该工艺厂在这一周应付出的工资总额为 $127100$ 元．"
+    ],
+    "expected": "(1)26.(2)2110.(3)该工艺厂在这一周应付出的工资总额为 $127100$ 元．",
+    "reference": "(1)26.(2)2110.(3)该工艺厂在这一周应付出的工资总额为 $127100$ 元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $16-\\left ({-10}\\right )=26$ （个）,"
+    },
+    {
+     "step": 2,
+     "text": "答：本周产量中最多的一天比最少的一天多生产26个．"
+    },
+    {
+     "step": 3,
+     "text": "（2）解： $300\\times 7+5-2-5+15-10+16-9=2110$ （个）"
+    },
+    {
+     "step": 4,
+     "text": "答：该工艺厂在本周实际生产工艺品的数量是2110个．"
+    },
+    {
+     "step": 5,
+     "text": "（3）解：该工艺厂在这一周应付出的工资总额 $2110\\times 60+(2110-2100)\\times 50=127100$ （元）．"
+    },
+    {
+     "step": 6,
+     "text": "答：该工艺厂在这一周应付出的工资总额为 $127100$ 元．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数混合运算的应用",
+    "knowledge_points": [
+     "有理数混合运算的应用",
+     "有理数的减法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:df3fd1c8a55d4cec9107004e62823801",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【阅读】我们学习了有理数的加法法则与有理数的乘法法则，在学习此内容时，掌握了法则，同时也学会了分类思考，下面请探索思考．【探索】(1)若a+b=−5，则ab的值为：①负数②正数③0．你认为结果可能为（只填序号）(2)若a+b=−5，则a、b为整数，则ab的最大值为【拓展】(3)数轴上A、B两点分别对应有理数a、b，若a+b＞0，试比较ab与0的大小．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)①②③；(2)6；(3)见解析.",
+    "values": [
+     "(1)①②③；(2)6；(3)见解析."
+    ],
+    "expected": "(1)①②③；(2)6；(3)见解析.",
+    "reference": "(1)①②③；(2)6；(3)见解析."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)若a=−6，b=1，则ab=−6，则①成立；"
+    },
+    {
+     "step": 2,
+     "text": "若a=−2，b=−3，则ab=6，则②成立；"
+    },
+    {
+     "step": 3,
+     "text": "若a=−5，b=0，则ab=0，则③成立．"
+    },
+    {
+     "step": 4,
+     "text": "(2)∵a+b=−5，则a、b为整数，要使得ab的最大值，则a，b必须同为负号，"
+    },
+    {
+     "step": 5,
+     "text": "∵（−2）×（−3）＞（−1）（−4），"
+    },
+    {
+     "step": 6,
+     "text": "∴ab的最大值为  6．"
+    },
+    {
+     "step": 7,
+     "text": "(3)a、b至少有一个正数，"
+    },
+    {
+     "step": 8,
+     "text": "①当a、b都为正数时，ab为正，ab＞0"
+    },
+    {
+     "step": 9,
+     "text": "②当一个为正数、另一个为 0 时，ab=0"
+    },
+    {
+     "step": 10,
+     "text": "③当一个为正数、另一个为负数；且正数的绝对值大于负数的绝对值时，ab＜0．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数混合运算的应用",
+    "knowledge_points": [
+     "有理数混合运算的应用",
+     "相反意义的量"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4979ac2fe2954083978504f64620670d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在质量检测中，从每盒标准质量为125克的酸奶中，抽取6盒，结果如下超出的克数记为正数，不足的克数记为负数：编号123456质量/克126127124126123125差值/克$+1$(1)补全表格中相关数据；​​​​​​​‌(2)请计算这6盒酸奶的质量和．(3)平均每盒与标准质量相差多少克？",
+   "options": [],
+   "answer": {
+    "value": "(1) $+2,﹣1,+1,-2,0$ ；(2)751克；(3) $\\frac {1}{6}$ 克",
+    "values": [
+     "(1) $+2,﹣1,+1,-2,0$ ；(2)751克；(3) $\\frac {1}{6}$ 克"
+    ],
+    "expected": "(1) $+2,﹣1,+1,-2,0$ ；(2)751克；(3) $\\frac {1}{6}$ 克",
+    "reference": "(1) $+2,﹣1,+1,-2,0$ ；(2)751克；(3) $\\frac {1}{6}$ 克"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：127记作 $+2$ ；"
+    },
+    {
+     "step": 2,
+     "text": "124记作 $-1$ ；"
+    },
+    {
+     "step": 3,
+     "text": "126记作 $+1$ ；"
+    },
+    {
+     "step": 4,
+     "text": "123记作 $-2$ ；"
+    },
+    {
+     "step": 5,
+     "text": "125记作0；"
+    },
+    {
+     "step": 6,
+     "text": "故答案为： $+2,-1,+1,-2,0$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解： $125\\times 6+\\left ({1+2-1+1-2+0}\\right )$"
+    },
+    {
+     "step": 8,
+     "text": "$=750+1$"
+    },
+    {
+     "step": 9,
+     "text": "$=751$ （克），"
+    },
+    {
+     "step": 10,
+     "text": "即这6盒酸奶的质量和为751克；"
+    },
+    {
+     "step": 11,
+     "text": "（3） $\\left ({1+2-1+1-2+0}\\right )\\div 6$"
+    },
+    {
+     "step": 12,
+     "text": "$=1\\div 6$"
+    },
+    {
+     "step": 13,
+     "text": "$=\\frac {1}{6}$ （克），"
+    },
+    {
+     "step": 14,
+     "text": "即平均每盒与标准质量相差 $\\frac {1}{6}$ 克．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数混合运算的应用",
+    "knowledge_points": [
+     "有理数混合运算的应用",
+     "正数、负数的意义"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

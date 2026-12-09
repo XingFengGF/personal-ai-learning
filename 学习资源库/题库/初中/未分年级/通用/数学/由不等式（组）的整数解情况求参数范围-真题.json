@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:a1d7fa802d084da19f61d9047ecfada8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "不等式$$0\\leqslant ax+5\\leqslant 4$$的整数解是$$1$$，$$2$$，$$3$$，$$4$$，则$$a$$的取值范围是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\leqslant -\\frac{5}{4}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a\\textless{}-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-\\frac{5}{4}\\leqslant a ~\\textless{} ~-1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$a\\geqslant -\\frac{5}{4}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$0\\leqslant ax+5\\leqslant 4$$得$$-5\\leqslant ax\\leqslant -1$$．  若$$a\\textgreater0$$，则$$-\\frac{5}{a}\\leqslant x\\leqslant -\\frac{1}{a}$$，$$x$$不可能取到正整数解；  若$$a=0$$，不等式无解．  所以必有$$a\\textless{}0$$，此时$$-\\frac{1}{a}\\leqslant x\\leqslant -\\frac{5}{a}$$．  又因原不等式的整数解是$$1$$、$$2$$、$$3$$、$$4$$，  所以$$0\\textless{}-\\frac{1}{a}\\leqslant 1$$，且$$4\\leqslant -\\frac{5}{a}\\textless{}5$$，解得$$-\\frac{5}{4}\\leqslant a\\textless{}-1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "由不等式（组）的整数解情况求参数范围",
+    "knowledge_points": [
+     "由不等式（组）的整数解情况求参数范围"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

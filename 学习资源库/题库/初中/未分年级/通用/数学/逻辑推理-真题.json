@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:0fe4c094fff34652999c56637e3e5e4e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小明、小红、小华、小彬四人中的一人书包里有苹果，老师问：谁的书包里有苹果？四人回答如下：  小明：苹果不在我这里；  小红：苹果在小彬那里；  小华：苹果在小红那里；  小彬：苹果不在我这里．  若其中只有一人说了假话，则书包里有苹果的是（ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "小明"
+    },
+    {
+     "key": "B",
+     "text": "小红"
+    },
+    {
+     "key": "C",
+     "text": "小华"
+    },
+    {
+     "key": "D",
+     "text": "小彬"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用假设法：  （$$1$$）假设小明说了假话，那么苹果在小明那里，小红和小华就说的是假话，与题设冲突；  （$$2$$）假设小红说的是假话，其他人说的都是真话，那么苹果在小红那里；  （$$3$$）假设小华说了假话，则小红说``苹果在小彬那里''与小彬说``苹果不在我这里''都是真话，互相矛盾；  （$$4$$）假设小彬说的是假话，那么小华说的就是假话，这样小彬、小华都说假话，与``其中只有一人说的是假话''的题设不符．  因此苹果在小红那里．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "逻辑推理",
+    "knowledge_points": [
+     "逻辑推理"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

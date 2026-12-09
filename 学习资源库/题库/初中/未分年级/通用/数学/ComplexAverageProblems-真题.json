@@ -1,0 +1,114 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:c4716e53801348dfbd34be9f52c6d0db",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如下是 Tyler 去年夏天外出捕鱼九次的数量：$$2$$，$$0$$，$$1$$，$$3$$，$$0$$，$$3$$，$$3$$，$$1$$，$$2$$．下列关于平均值，中位数，众数的描述，哪个是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "中位数$$\\textless$$平均值$$\\textless$$众数"
+    },
+    {
+     "key": "B",
+     "text": "平均值$$\\textless$$众数$$\\textless$$中位数"
+    },
+    {
+     "key": "C",
+     "text": "平均值$$\\textless$$中位数$$\\textless$$众数"
+    },
+    {
+     "key": "D",
+     "text": "中位数$$\\textless$$众数$$\\textless$$平均值"
+    },
+    {
+     "key": "E",
+     "text": "众数$$\\textless$$中位数$$\\textless$$平均值"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如下是 Tyler 去年夏天外出捕鱼九次的数量：$$2$$，$$0$$，$$1$$，$$3$$，$$0$$，$$3$$，$$3$$，$$1$$，$$2$$．下列关于均值，中位数，众数的描述哪个正确？  A~ 中位数$$\\textless$$均值$$\\textless$$众数  B~ 均值$$\\textless$$众数$$\\textless$$中位数  C~ 均值数$$\\textless$$中位数$$\\textless$$众数  D~ 中位数$$\\textless$$众数$$\\textless$$均值  E~ 众数$$\\textless$$中位数$$\\textless$$均值  首先，把数字按增加的排列．  $$0$$，$$0$$，$$1$$，$$1$$，$$2$$，$$2$$，$$3$$，$$3$$，$$3$$  故$$\\frac{0+0+1+1+2+2+3+3+3}{9}=\\frac{15}{9}$$，中位数是$$2$$，众数是$$3$$．因为，$$\\frac{15}{9} ~\\textless{} ~2 ~\\textless{} ~3$$，所以答案是mean$$ ~\\textless{} ~$$median$$ ~\\textless{} ~$$mode，即平均数$$ ~\\textless{} ~$$中位数$$ ~\\textless{} ~$$众数．  故选$$\\text{C}$$．  First, put the numbers in increasing order.  $$0$$, $$0$$, $$1$$, $$1$$, $$2$$, $$2$$, $$3$$, $$3$$, $$3$$  The mean is $$\\frac{0+0+1+1+2+2+3+3+3}{9}= \\frac{15}{9}$$, the median is $$2$$, and the mode is $$3$$. Because, $$\\frac{15}{9}\\textless2\\textless3$$, the answer is mean $$\\textless{}$$ median $$\\textless{}$$ mode."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "Complex Average Problems",
+    "knowledge_points": [
+     "Complex Average Problems"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a167c87efdce4a5c9733275241ab6c73",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在集合 $ {3,6,9,10 }$ 中加入第五个数字$n$，使得这五个数字的平均值等于中位数$$.$$ 则 $n$ 有种可能的取值．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    },
+    {
+     "key": "E",
+     "text": "more than $$4$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "数列$$ {3,6,9,10 }$$中增加第五个数$$n$$，使得五个数的平均数等于其中位数．$$n$$可能值的个数是？  添加$$n$$后可能的中间值为$$6$$、$$n$$或$$9$$．现在我们举例分析．  例$$1$$：中位数是$$6$$，  在本例中，$$n\\textless{}6$$，$$\\frac{3+n+6+9+10}{5}=6\\Rightarrow n=2$$，因此本例贡献了$$1$$．  例$$2$$：中位数是$$n$$，  我们有$$6\\textless{}n\\textless{}9$$，$$\\frac{3+6+n+9+10}{5}=n\\Rightarrow n=7$$，所以本例也贡献了$$1$$．  例$$3$$：中位数是$$9$$，  我们有$$9\\textless{}n$$，$$\\frac{3+6+9+n+10}{5}=9\\Rightarrow 17$$，所以本例也贡献$$1$$．  总共有$$3$$个可能的$$n$$值．  故选$$\\text{C}$$．  The possible medians after $$n$$ is added are $$6$$, $$n$$, or $$9$$. Now we use casework  Case$$1$$: The median is $$6$$,  In this case, $$n\\textless{}6$$ and $$\\frac{3+n+6+9+10}{5}=6\\Rightarrow n=2$$, so this case contributes $$1$$.  Case$$2$$: The median is $$n$$,  We have $$6\\textless{}n\\textless{}9$$ and $$\\frac{3+6+n+9+10}{5}=n\\Rightarrow n=7$$, so this case also contributes$$1$$.  Case$$3$$: The median is $$9$$,  We have $$9\\textless{}n$$ and $$\\frac{3+6+9+n+10}{5}=9\\Rightarrow 17$$, so this case adds $$1$$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "Complex Average Problems",
+    "knowledge_points": [
+     "Complex Average Problems"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

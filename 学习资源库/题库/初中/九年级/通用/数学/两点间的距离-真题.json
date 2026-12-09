@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c5a39ac35fb64b0f9f1e648ae8b981a2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知 $m$ 为实数，则代数式 $\\sqrt {(m-3){^{2}}+81}+\\sqrt {(8-m){^{2}}+9}$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "13",
+    "expected": "13"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵ $\\sqrt {(m-3){^{2}}+81}+\\sqrt {(8-m){^{2}}+9}=\\sqrt {(m-3){^{2}}+9{^{2}}}+\\sqrt {(8-m){^{2}}+3{^{2}}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "如图所示，由代数式的结构构造点P（m，0），A（8，3），B（3，9），"
+    },
+    {
+     "step": 4,
+     "text": "则 $\\sqrt {(m-3){^{2}}+9{^{2}}}+\\sqrt {(8-m){^{2}}+3{^{2}}}=\\left |{BP}\\right |+\\left |{AP}\\right |$ ，"
+    },
+    {
+     "step": 5,
+     "text": "作点B关于x轴的对称点A'（3，-9），"
+    },
+    {
+     "step": 6,
+     "text": "则 $\\left |{BP}\\right |+\\left |{AP}\\right |\\geqslant \\left |{AB^{′}}\\right |=\\sqrt {(8-3){^{2}}+(9+3){^{2}}}=13$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴代数式的最小值为13."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两点间的距离",
+    "knowledge_points": [
+     "两点间的距离",
+     "线段的性质：两点之间线段最短"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

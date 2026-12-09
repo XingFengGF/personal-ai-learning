@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8a1b784b6f28450e98f6848b1afa8e96",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "满足不等式$$\\frac{2}{3}\\textless{}\\frac{5}{n}\\textless{}\\frac{3}{m}$$的有序整数对$$(m,n)$$的个数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$12$$"
+    },
+    {
+     "key": "B",
+     "text": "$$13$$"
+    },
+    {
+     "key": "C",
+     "text": "$$14$$"
+    },
+    {
+     "key": "D",
+     "text": "$$15$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$\\frac{2}{3}\\textless{}\\frac{5}{n}\\textless{}\\frac{3}{m}$$，得到$$\\frac{m}{3}\\textless{}\\frac{n}{5}\\textless{}\\frac{3}{2}$$，即$$\\frac{5}{3}m\\textless{}n\\textless{}\\frac{15}{2}$$，因此$$n\\leqslant 7$$．  $$n=7\\Rightarrow m\\textless{}\\frac{3}{5}n=\\frac{21}{5}$$，$$m=1,2,3,4$$，  $$n=6\\Rightarrow m\\textless{}\\frac{3}{5}n=\\frac{18}{5}$$，$$m=1,2,3$$，  $$n=5\\Rightarrow m\\textless{}\\frac{3}{5}n=3$$，$$m=1,2$$，  $$n=4\\Rightarrow m\\textless{}\\frac{3}{5}n=\\frac{12}{5}$$，$$m=1,2$$，  $$n=3\\Rightarrow m\\textless{}\\frac{3}{5}n=\\frac{9}{5}$$，$$m=1$$，  $$n=2\\Rightarrow m\\textless{}\\frac{3}{5}n=\\frac{6}{5}$$，$$m=1$$，  ∴满足不等式的$$(m,n)$$一共有$$4+3+2+2+1+1=13$$对．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的整数解",
+    "knowledge_points": [
+     "一元一次不等式组的整数解"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:88d776d4e351433594aa13d0c8c74ba6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "不等式组$$\\begin{cases}x-4\\leqslant 8-2x    x\\textgreater-\\dfrac{2}{3} \\end{cases}$$的最小整数解是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解$$x-4\\leqslant 8-2x$$，得$$x\\leqslant 4$$，  故原不等式的解为$$-\\frac{2}{3}\\textless{}x\\leqslant 4$$，  所以，原不等式组的最小整数解是$$x=0$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的整数解",
+    "knowledge_points": [
+     "一元一次不等式组的整数解"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:0f8dd69cfd9a4c8f89b222f12697ce7a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$n$$为正整数，关于$$x$$的不等式组$$\\begin{cases}\\dfrac{5x+5}{6}-x\\geqslant -\\dfrac{5}{2}    \\dfrac{2x+5}{3}\\textless{}nx    \\end{cases}$$的整数解的个数不可能为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$15$$"
+    },
+    {
+     "key": "B",
+     "text": "$$17$$"
+    },
+    {
+     "key": "C",
+     "text": "$$19$$"
+    },
+    {
+     "key": "D",
+     "text": "$$20$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解不等式组$$\\begin{cases}\\dfrac{5x+5}{6}-x\\geqslant -\\dfrac{5}{2}①    \\dfrac{2x+5}{3}\\textless{}nx②    \\end{cases}$$，  由①得，$$5x+5-6x\\geqslant -15$$，  $$5x-6x\\geqslant -15-5$$，  $$-x\\geqslant -20$$，  $$x\\leqslant 20$$，  由②得$$2x+5\\textless{}3nx$$，  $$2x-3nx\\textless{}-5$$，  $$\\left( 2-3n \\right)x\\textless{}-5$$，  ∵$$n$$为正整数，  ∴$$n\\geqslant 1$$，  ∴$$2-3n\\leqslant -1$$，  ∴解②，得$$x\\textgreater\\frac{5}{3n-2}$$，  ∴原不等式组的解集为$$\\frac{5}{3n-2}\\textless{}x\\leqslant 20$$，  ∴当$$n=1$$时，$$5\\textless{}x\\leqslant 20$$，有$$15$$个整数解，  当$$n=2$$时，$$\\frac{5}{4}\\textless{}x\\leqslant 20$$，有$$19$$个整数解，  当$$n=3$$时，$$\\frac{5}{7}\\textless{}x\\leqslant 20$$，有$$20$$个整数解，  ∴原不等式组不可能有$$17$$个整数解．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的整数解",
+    "knowledge_points": [
+     "一元一次不等式组的整数解"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

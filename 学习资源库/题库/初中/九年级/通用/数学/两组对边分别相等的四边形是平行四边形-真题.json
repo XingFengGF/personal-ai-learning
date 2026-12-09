@@ -1,0 +1,310 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c5fc8780351f46338105b2f1990728f6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图在平面直角坐标系中， $▱OABC$ 的顶点 $A$ 在 $x$ 轴的正半轴上， $C$ 是第一象限内一点，对角线 $AC$ ， $OB$ 相交于点 $D$ ，反比例函数 $y=\\frac {n}{x}$ 且的图象经过点 $C$ 和 $AB$ 边的中点 $E$ ，设 $\\vartriangle ADE$ 的面积为 $m$ ，则 $n$ 关于 $m$ 的函数表达式为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$n=\\frac {16}{3}m$",
+    "expected": "$n=\\frac {16}{3}m$"
+   },
+   "solution_steps": [
+    {
+     "step": 2,
+     "text": "如图所示，作 $EF\\bot x$ 轴于F，延长BC交y轴于M，延长ED交OC于G，交y轴于H"
+    },
+    {
+     "step": 3,
+     "text": "∵D为 $▱OABC$ 对角线交点"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AD=CD,OD=BD$"
+    },
+    {
+     "step": 5,
+     "text": "∵E为AB中点"
+    },
+    {
+     "step": 6,
+     "text": "∴DE为 $\\vartriangle ABC$ 的中位线"
+    },
+    {
+     "step": 7,
+     "text": "∴ $DE{\\rm{/}}{\\rm{/}}BC{\\rm{/}}{\\rm{/}}OA$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $EH\\bot y$  轴于H， $BM\\bot y$  轴于M"
+    },
+    {
+     "step": 9,
+     "text": "∴同理可得：GD为 $\\vartriangle COA$ 的中位线，HG为 $\\vartriangle OMC$ 的中位线"
+    },
+    {
+     "step": 10,
+     "text": "∴ $HG=\\frac {1}{2}CM$"
+    },
+    {
+     "step": 11,
+     "text": "∵四边形HOFE为矩形，四边形OAEG为平行四边形"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AF=OF-OA=HE-GE=HG=\\frac {1}{2}CM$"
+    },
+    {
+     "step": 13,
+     "text": "设A坐标为 $\\left ({x{{}_{a}},y{{}_{a}}}\\right )$  ，C坐标为 $\\left ({x{{}_{c}},y{{}_{c}}}\\right )$  ，则E点为 $\\left ({2x{{}_{c}},\\frac {1}{2}y{{}_{c}}}\\right )$"
+    },
+    {
+     "step": 14,
+     "text": "∵ $OF=OA+AF$"
+    },
+    {
+     "step": 15,
+     "text": "∴ $2x{{}_{c}}=x{{}_{a}}+\\frac {1}{2}x{{}_{c}}$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $x{{}_{a}}=\\frac {3}{2}x{{}_{c}}$"
+    },
+    {
+     "step": 17,
+     "text": "∵ $S{{}_{\\mathrm{△}ADE}}=m$"
+    },
+    {
+     "step": 18,
+     "text": "即 $S{{}_{\\mathrm{△}ADE}}=\\frac {1}{2}DE\\times EF=\\frac {1}{2}\\times \\frac {1}{2}OA\\times EF=\\frac {1}{2}\\times \\frac {1}{2}\\times \\frac {3}{2}x{{}_{c}}\\times \\frac {1}{2}y{{}_{c}}=m$"
+    },
+    {
+     "step": 19,
+     "text": "∴ $n=x{{}_{c}}\\times y{{}_{c}}=\\frac {16}{3}m$"
+    },
+    {
+     "step": 20,
+     "text": "故答案为： $n=\\frac {16}{3}m$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两组对边分别相等的四边形是平行四边形",
+    "knowledge_points": [
+     "两组对边分别相等的四边形是平行四边形",
+     "反比例函数综合",
+     "矩形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4d648b53358f4ae599d44311b79cac51",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在正方形 $ABCD$ 中， $E$ 为正方形内部的一点， $AE=AB$ ，连接 $BE$ ．(1)如图1，若 $\\angle EAB=30{}\\degree $ ，连接 $CE，DE$ ，求证： $BE=CE$ ．(2)将 $\\vartriangle ABE$ 绕点 $E$ 逆时针旋转至 $\\vartriangle GFE$ ，连接 $BG$ ，如图2，连接 $CE，CF$ ，若 $\\angle EAB=30{}\\degree ，\\angle CEF=60{}\\degree $ ，试判断四边形 $CBGF$ 的形状，并说明理由；​​​​​​​‌(3)如图3，若点 $B$ 在 $\\mathrm{△}AEG$ 内部且 $\\angle GEB=\\angle GAB$ ，求 $\\angle BGA$ 的度数．",
+   "options": [],
+   "answer": {
+    "value": "(1)证明过程见详解；(2)平行四边形，理由见解析；(3) $30{}\\degree $",
+    "values": [
+     "(1)证明过程见详解；(2)平行四边形，理由见解析；(3) $30{}\\degree $"
+    ],
+    "expected": "(1)证明过程见详解；(2)平行四边形，理由见解析；(3) $30{}\\degree $",
+    "reference": "(1)证明过程见详解；(2)平行四边形，理由见解析；(3) $30{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=BC=CD=AD，\\angle BAD=90{}\\degree $ ，∵ $\\angle EAB=30{}\\degree $ ，∴ $\\angle EAD=60{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\vartriangle ADE$ 是等边三角形，∴ $AE=AD=DE，\\angle ADE=60{}\\degree $ ，∴ $DE=CD，\\angle CDE=30{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "又∵ $AE=CD$ ，∴ $△ABE≌△DCE$ ，∴ $BE=CE$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：四边形 $CBGF$ 是平行四边形，理由如下："
+    },
+    {
+     "step": 6,
+     "text": "由旋转可知， $AB=GF，AE=EG，BE=EF，\\angle EAB=\\angle EGF=30{}\\degree $ ，又∵ $BE=CE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CE=EF$ ，又∵ $\\angle CEF=60{}\\degree $ ，∴ $△CEF$ 是等边三角形，又∵ $AB=BC，AB=GF$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $BC=GF=GE$ ，在 $\\vartriangle ABE$ 中， $AB=AE，\\angle EAB=30{}\\degree $ ，∴ $\\angle ABE=\\angle AEB=75{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle GEF=75{}\\degree ，\\angle CBE=15{}\\degree $ ，∵ $BE=CE$ ，∴ $\\angle CBE=\\angle BCE=15{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle CEB=150{}\\degree $ ，∴ $\\angle GEB=\\angle BEC-\\angle CEF-\\angle GEF=150{}\\degree -60{}\\degree -75{}\\degree =15{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "在 $\\vartriangle BCE$ 与 $\\vartriangle EGB$ 中， $\\begin{cases}BE=EB\\\\\\angle CBE=\\angle GEB\\\\BC=EG\\end{cases}$ ，∴ $\\vartriangle BCE≌\\vartriangle EGB\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，∴ $CE=BG$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $CF=BG$ ，在四边形 $CBGF$ 中， $CF=BG，BC=GF$ ，∴四边形 $CBGF$ 为平行四边形；"
+    },
+    {
+     "step": 13,
+     "text": "（3）解：在 $\\vartriangle ABE$ 与 $\\mathrm{△}AEG$ 中， $\\angle EAB+\\angle AEB+\\angle ABE=180{}\\degree ，\\angle EAB+\\angle AEB+\\angle GEB+\\angle GAB+\\angle AGE=180{}\\degree ，$"
+    },
+    {
+     "step": 14,
+     "text": "又∵ $\\angle GEB=\\angle GAB$ ，∴ $2\\angle GAB+\\angle AGE=\\angle ABE=75{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $AE=EG$ ，∴ $\\angle EAG=\\angle AGE$ ，即 $\\angle GAB+30{}\\degree =\\angle AGE$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $3\\angle GAB+30{}\\degree =75{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle GAB=\\angle GEB=15{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $△BCE≌△EGB，△EGB$ 为等腰三角形，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle BGE=15{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle BGA=\\angle AGE-\\angle BGE=30{}\\degree $ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两组对边分别相等的四边形是平行四边形",
+    "knowledge_points": [
+     "两组对边分别相等的四边形是平行四边形",
+     "正方形的性质",
+     "几何变换——旋转综合题",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3e48648243dd43feace2dea72b961646",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在《类比探究菱形的有关问题》这节网课中，老师给出了如下画菱形的步骤，请问这么画的依据是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "四条边都相等的四边形是菱形"
+    },
+    {
+     "key": "B",
+     "text": "两组对边分别相等的四边形是平行四边形，有一组邻边相等的平行四边形是菱形"
+    },
+    {
+     "key": "C",
+     "text": "两组对边分别平行的四边形是平行四边形，有一组邻边相等的平行四边形是菱形"
+    },
+    {
+     "key": "D",
+     "text": "两组对边分别平行的四边形是平行四边形，两条对角线互相垂直的平行四边形是菱形"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由作图的第一步可知AD＝AB，"
+    },
+    {
+     "step": 2,
+     "text": "由作图的第二步可知CD∥AB，"
+    },
+    {
+     "step": 3,
+     "text": "由作图的第三步可知AD∥BC，"
+    },
+    {
+     "step": 4,
+     "text": "∴四边形ABCD是平行四边形，"
+    },
+    {
+     "step": 5,
+     "text": "∵AD＝AB，"
+    },
+    {
+     "step": 6,
+     "text": "∴四边形ABCD是菱形（邻边相等的平行四边形是菱形），"
+    },
+    {
+     "step": 7,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两组对边分别相等的四边形是平行四边形",
+    "knowledge_points": [
+     "两组对边分别相等的四边形是平行四边形",
+     "菱形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

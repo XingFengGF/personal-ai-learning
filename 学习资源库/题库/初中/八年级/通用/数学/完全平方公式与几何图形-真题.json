@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4dde618fac6242e699f2eab577e8be6d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读材料图形是一种重要的数学语言，对于一个图形，可以通过不同的方法计算图形的面积，得到一个数学等式．已知下列等式成立：${\\left({a+b}\\right)^{2}}=a{^{2}}+2ab+b{^{2}}$ ①${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2ac+2bc$ ②如图1，通过不同的方法计算边长为 $a+b$ 的正方形面积，可以说明等式①的合理性．问题解决如图2，将边长为 $a+b+c$ 的正方形 $ABCD$ ，分割成几个小正方形与小长方形．（1）请你根据图2的面积说明等式②的合理性；​​​​​​​‌（2）若a，b，c满足 $a+b+c=12$ ， $ab+bc+ac=33$ ，求 $a{^{2}}+b{^{2}}+c{^{2}}$ 的值．拓展探究如图3，有三种规格的纸片： $a\\times a$ ， $a\\times b$ ， $b\\times b$ （其中 $a<b$ ）若干张．（3）请你利用上述纸片拼接一个大长方形，并能利用它的面积可以说明等式 $\\left ({2a+b}\\right )\\left ({a+2b}\\right )=2a{^{2}}+5ab+2b{^{2}}$ 成立．请画出你的设计示意图．（画出一种即可，不需说明成立的理由）",
+   "options": [],
+   "answer": {
+    "value": "（1）详见解析；（2）78；（3）图见解析",
+    "values": [
+     "（1）详见解析；（2）78；（3）图见解析"
+    ],
+    "expected": "（1）详见解析；（2）78；（3）图见解析",
+    "reference": "（1）详见解析；（2）78；（3）图见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵ $S{{}_{正方形ABCD}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2bc+2ac$  ,"
+    },
+    {
+     "step": 2,
+     "text": "又∵ $S{{}_{正方形ABCD}}={\\left({a+b+c}\\right)^{2}}$ ,"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2bc+2ac$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：∵ ${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2ac+2bc$ ,"
+    },
+    {
+     "step": 5,
+     "text": "∴ ${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2\\left ({ab+bc+ac}\\right )$ ,"
+    },
+    {
+     "step": 6,
+     "text": "∵ $a+b+c=12$ ， $ab+bc+ac=33$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $12{^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2\\times 33$  ,"
+    },
+    {
+     "step": 8,
+     "text": "∴ $a{^{2}}+b{^{2}}+c{^{2}}=144-66=78$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（3）如图所示，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $S{{}_{大四边形}}=2a{^{2}}+5ab+2b{^{2}}$"
+    },
+    {
+     "step": 12,
+     "text": "又∵ $S{{}_{大四边形}}=\\left ({2a+b}\\right )\\left ({a+2b}\\right )$"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\left ({2a+b}\\right )\\left ({a+2b}\\right )=2a{^{2}}+5ab+2b{^{2}}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "完全平方公式与几何图形",
+    "knowledge_points": [
+     "完全平方公式与几何图形",
+     "整式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

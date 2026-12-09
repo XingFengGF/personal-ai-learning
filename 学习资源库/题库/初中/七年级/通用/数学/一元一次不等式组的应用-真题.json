@@ -1,0 +1,318 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b26291d03f0044ea90cebca2d17c343e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某公交公司计划购买A型和B型新能源公交车共10辆，若购买A型公交车1辆，B型公交车2辆，共需300万元；​​​​​​​‌若购买A型公交车2辆，B型公交车1辆，共需270万元．(1)求购买A型和B型公交车每辆各需多少万元？(2)预计在该条线路上A型和B型公交车每辆年均载客量分别为80万人次和100万人次．若该公司购买A型和B型公交车的总费用不超过1000万元，且确保这10辆公交车在该线路的年均载客量总和不少于900万人次，则该公司有哪几种购车方案？哪种购车方案总费用最少？最少总费用是多少？",
+   "options": [],
+   "answer": {
+    "value": "(1)购买 $A$ 型新能源公交车每辆需80万元，购买 $B$ 型新能源公交车每辆需110万元(2)则共有两种购买方案：①购买 $A$ 型公交车4辆，则 $B$ 型公交车6辆： $80\\times 4+110\\times 6=980$ 万元；②购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆： $80\\times 5+110\\times 5=950$ 万元；购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆费用最少，最少总费用为950万元．",
+    "values": [
+     "(1)购买 $A$ 型新能源公交车每辆需80万元，购买 $B$ 型新能源公交车每辆需110万元(2)则共有两种购买方案：①购买 $A$ 型公交车4辆，则 $B$ 型公交车6辆： $80\\times 4+110\\times 6=980$ 万元；②购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆： $80\\times 5+110\\times 5=950$ 万元；购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆费用最少，最少总费用为950万元．"
+    ],
+    "expected": "(1)购买 $A$ 型新能源公交车每辆需80万元，购买 $B$ 型新能源公交车每辆需110万元(2)则共有两种购买方案：①购买 $A$ 型公交车4辆，则 $B$ 型公交车6辆： $80\\times 4+110\\times 6=980$ 万元；②购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆： $80\\times 5+110\\times 5=950$ 万元；购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆费用最少，最少总费用为950万元．",
+    "reference": "(1)购买 $A$ 型新能源公交车每辆需80万元，购买 $B$ 型新能源公交车每辆需110万元(2)则共有两种购买方案：①购买 $A$ 型公交车4辆，则 $B$ 型公交车6辆： $80\\times 4+110\\times 6=980$ 万元；②购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆： $80\\times 5+110\\times 5=950$ 万元；购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆费用最少，最少总费用为950万元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设购买 $A$ 型新能源公交车每辆需 $x$ 万元，购买 $B$ 型新能源公交车每辆需 $y$ 万元，"
+    },
+    {
+     "step": 2,
+     "text": "由题意得： $\\begin{cases}x+2y=300\\\\2x+y=270\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $\\begin{cases}x=80\\\\y=110\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "答：购买 $A$ 型新能源公交车每辆需80万元，购买 $B$ 型新能源公交车每辆需110万元．"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：设购买 $A$ 型公交车 $a$ 辆，则 $B$ 型公交车 $(10-a)$ 辆，"
+    },
+    {
+     "step": 6,
+     "text": "由题意得 $\\begin{cases}80a+110(10-a)\\leqslant 1000\\\\80a+100(10-a)\\geqslant 900\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得： $\\frac {10}{3}\\leqslant a\\leqslant 5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "因为 $a$ 是整数，"
+    },
+    {
+     "step": 9,
+     "text": "所以 $a=4$ ，5；"
+    },
+    {
+     "step": 10,
+     "text": "则共有两种购买方案："
+    },
+    {
+     "step": 11,
+     "text": "①购买 $A$ 型公交车4辆，则 $B$ 型公交车6辆： $80\\times 4+110\\times 6=980$ 万元；"
+    },
+    {
+     "step": 12,
+     "text": "②购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆： $80\\times 5+110\\times 5=950$ 万元；"
+    },
+    {
+     "step": 13,
+     "text": "购买 $A$ 型公交车5辆，则 $B$ 型公交车5辆费用最少，最少总费用为950万元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的应用",
+    "knowledge_points": [
+     "一元一次不等式组的应用",
+     "方案问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3438dea208ae4bfc93aa06ce2fcd8da8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "请阅读以下材料，并解决问题：材料一：我们知道，解不等式组求解集有一口诀：大小小大取中间。​​​​​​​‌对于解集取中间的不等式组（比如： $p3x\\\\2x-2\\leqslant 0\\end{cases}$ 的“青一距离”$L=$ _；“求真点”为_；（2）若不等式组 $\\begin{cases}2x-2\\geqslant 4-x\\\\4\\left ({x-1}\\right )\\geqslant 5x-9\\\\mx-3\\leqslant x+2\\end{cases}$ 的“青一距离” $L=3$ ，求m的取值范围；（3）若不等式组 $0.5a-1n\\\\ay-1\\leqslant 2n\\end{cases}$ 恰有2个“求真点”，若存在，求出n的取值范围；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $3$ ； $-1$ ， $0$ ， $1$（2） $m\\leqslant 2$（3） $-\\frac {1}{2}\\leqslant n<-\\frac {1}{8}$ 或 $0\\leqslant n<\\frac {1}{4}$",
+    "values": [
+     "（1） $3$ ； $-1$ ， $0$ ， $1$（2） $m\\leqslant 2$（3） $-\\frac {1}{2}\\leqslant n<-\\frac {1}{8}$ 或 $0\\leqslant n<\\frac {1}{4}$"
+    ],
+    "expected": "（1） $3$ ； $-1$ ， $0$ ， $1$（2） $m\\leqslant 2$（3） $-\\frac {1}{2}\\leqslant n<-\\frac {1}{8}$ 或 $0\\leqslant n<\\frac {1}{4}$",
+    "reference": "（1） $3$ ； $-1$ ， $0$ ， $1$（2） $m\\leqslant 2$（3） $-\\frac {1}{2}\\leqslant n<-\\frac {1}{8}$ 或 $0\\leqslant n<\\frac {1}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\begin{cases}5x+4>3x①\\\\2x-2\\leqslant 0②\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解不等式①得： $x>-2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解不等式②得： $x\\leqslant 1$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴不等式组的解集为 $-2<x\\leqslant 1$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴不等式组 $\\begin{cases}5x+4>3x\\\\2x-2\\leqslant 0\\end{cases}$ 的“青一距离” $L=1-\\left ({-2}\\right )=1+2=3$ ；“求真点”为 $-1$ ， $0$ ， $1$ ."
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $\\begin{cases}2x-2\\geqslant 4-x①\\\\4\\left ({x-1}\\right )\\geqslant 5x-9②\\\\mx-3\\leqslant x+2③\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "由①得： $3x\\geqslant 6$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得： $x\\geqslant 2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "由②得： $4x-4\\geqslant 5x-9$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $-x\\geqslant -5$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得： $x\\leqslant 5$ ，"
+    },
+    {
+     "step": 12,
+     "text": "由③得： $\\left ({m-1}\\right )x\\leqslant 5$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵不等式组 $\\begin{cases}2x-2\\geqslant 4-x\\\\4\\left ({x-1}\\right )\\geqslant 5x-9\\\\mx-3\\leqslant x+2\\end{cases}$ 的“青一距离” $L=3$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴不等式组的解集为： $2\\leqslant x\\leqslant 5$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴当 $m-1>0$ ，即 $m>1$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴不等式 $\\left ({m-1}\\right )x\\leqslant 5$ 的解集为 $x\\leqslant \\frac {5}{m-1}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {5}{m-1}\\geqslant 5$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $5\\left ({m-1}\\right )\\leqslant 5$ ，"
+    },
+    {
+     "step": 19,
+     "text": "解得： $m\\leqslant 2$ ，"
+    },
+    {
+     "step": 20,
+     "text": "此时 $1<m\\leqslant 2$ ，"
+    },
+    {
+     "step": 21,
+     "text": "当 $m-1=0$ 时，即 $m=1$ 时，不等式③ $-3\\leqslant 2$ 成立，"
+    },
+    {
+     "step": 22,
+     "text": "当 $m-1<0$ 时，即 $m<1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴不等式 $\\left ({m-1}\\right )x\\leqslant 5$ 的解集为 $x\\geqslant \\frac {5}{m-1}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\frac {5}{m-1}\\leqslant 2$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $2\\left ({m-1}\\right )\\leqslant 5$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $m\\leqslant \\frac {7}{2}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "此时： $m<1$ ，"
+    },
+    {
+     "step": 28,
+     "text": "综上： $m\\leqslant 2$ ."
+    },
+    {
+     "step": 29,
+     "text": "（3）解：∵不等式组 $0.5a-1<x<2.5a+2$ 的“青一距离”  $L=4.5$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $2.5a+2-0.5a+1=4.5$ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得： $a=0.75$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\begin{cases}y+1>n\\\\ay-1\\leqslant 2n\\end{cases}$ 化为 $\\begin{cases}y+1>n①\\\\0.75y-1\\leqslant 2n②\\end{cases}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "由①得： $y>n-1$ ，"
+    },
+    {
+     "step": 34,
+     "text": "由②得： $y\\leqslant \\frac {8n+4}{3}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵关于y的不等式组 $\\begin{cases}y+1>n\\\\ay-1\\leqslant 2n\\end{cases}$ 恰有2个“求真点”，"
+    },
+    {
+     "step": 36,
+     "text": "∴不等式组的解集为： $n-1<y\\leqslant \\frac {8n+4}{3}$ ，且有2个整数解，"
+    },
+    {
+     "step": 37,
+     "text": "则存在这样的整数 $k$ 满足："
+    },
+    {
+     "step": 38,
+     "text": "$\\begin{cases}k-1<n-1\\leqslant k③\\\\k+1\\leqslant \\frac {8n+4}{3}<k+2④\\end{cases}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "由③得： $k<n\\leqslant k+1$ ，"
+    },
+    {
+     "step": 40,
+     "text": "由④得： $\\frac {3k-1}{8}\\leqslant n<\\frac {3k+2}{8}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "当 $k=-1$ 时，可得： $\\begin{cases}-1<n\\leqslant 0\\\\-\\frac {1}{2}\\leqslant n<-\\frac {1}{8}\\end{cases}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "此时 $-\\frac {1}{2}\\leqslant n<-\\frac {1}{8}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "当 $k=0$ 时，可得： $\\begin{cases}0<n\\leqslant 1\\\\-\\frac {1}{8}\\leqslant n<\\frac {1}{4}\\end{cases}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "此时 $0<n<\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "当 $n=0$ 时，符合题意，"
+    },
+    {
+     "step": 46,
+     "text": "当 $k$ 为另外的整数时，不等式组无解；"
+    },
+    {
+     "step": 47,
+     "text": "综上： $-\\frac {1}{2}\\leqslant n<-\\frac {1}{8}$ 或 $0\\leqslant n<\\frac {1}{4}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的应用",
+    "knowledge_points": [
+     "一元一次不等式组的应用",
+     "解一元一次不等式组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

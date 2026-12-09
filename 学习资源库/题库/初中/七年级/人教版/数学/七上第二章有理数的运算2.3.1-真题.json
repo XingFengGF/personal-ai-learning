@@ -1,0 +1,222 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:906",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知：x是最小的正整数，y是最接近零的负整数，z是绝对值最小的有理数。求：[(x-(-y))^2+x*y*z]的值。",
+   "options": [],
+   "answer": {
+    "value": "0",
+    "values": [
+     "0"
+    ],
+    "expected": "0",
+    "reference": "0"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【思维链】1.根据题意，确定x、y、z的值。其中x是最小的正整数即1，y是最接近零的负整数即-1，z是绝对值最小的有理数即0。2.代入x、y、z的值到表达式[(x-(-y))^2+x*y*z]中。3.计算得到[(1-(-1))^2+1*(-1)*0]。4.简化表达式得到[(1-1)^2+0]即0。本题考查了正整数、负整数、绝对值的性质及含乘方的有理数混合运算、代数式求值，掌握这些概念是解题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第二章 有理数的运算 2.3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正数、负数的意义",
+     "绝对值的意义",
+     "含乘方的有理数混合运算",
+     "已知字母的值 ，求代数式的值"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:921",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知${{\\left( x+3 \\right)}^{2}}+\\left| y-2 \\right|=0$，$m$、$n$互为相反数，$p$、$q$互为倒数，$k$是数轴上到原点的距离为3的数，求代数式${{y}^{2}}-4m+5pq+k-4n$的值。",
+   "options": [],
+   "answer": {
+    "value": "12或0",
+    "values": [
+     "12或0"
+    ],
+    "expected": "12或0",
+    "reference": "12或0"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】因为偶次方和绝对值必定非负，由题意知当${{\\left( x+3 \\right)}^{2}}+\\left| y-2 \\right|=0$时，一定有$x+3=0$和$y-2=0$，故解得$x=-3$，$y=2$。根据$m$、$n$相反数的性质和$p$、$q$互为倒数的性质，推出$m+n=0$，$pq=1$。又因数轴上距原点3的数$k$，可能为$3$或$-3$。接着代入${{y}^{2}}-4m+5pq+k-4n$计算最终值。【详解】解：因${{\\left( x+3 \\right)}^{2}}+\\left| y-2 \\right|=0$，所以有：$\\left\\{ \\begin{array}{*{35}{l}}\\{{{\\left( x+3 \\right)}^{2}}=0 \\\\\\left| y-2 \\right|=0 \\\\end{array} \\right.$，解之得：$\\left\\{ \\begin{array}{*{35}{l}}\\{x=-3 \\\\\\{y=2 \\end{array} \\right.$。由$m+n=0$，$pq=1$，$k=\\pm 3$，代入原式得${{y}^{2}}-4m+5pq+k-4n={{2}^{2}}-4(m+n)+5pq+k=4+k$。当$k=3$时，原式$=4+3=7$；当$k=-3$时，原式$=4-3=1$。本题通过考查偶次方和绝对值的非负性、相反数、倒数的概念，以及数轴上点到原点距离的理解，要求灵活运用知识点。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第二章 有理数的运算 2.3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值非负性的应用",
+     "乘方运算的符号规律",
+     "已知式子的值，求代数式的值"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:939",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知$a$和$b$为互为倒数的两个数，$c$是最小的正整数，$d$为绝对值最小的数。设$\\left| x+3 \\right|=1$，求表达式$2ab-{{x}^{2}}+\\frac{3c+d}{x}$的值。",
+   "options": [],
+   "answer": {
+    "value": "-5",
+    "values": [
+     "-5"
+    ],
+    "expected": "-5",
+    "reference": "-5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据倒数的性质，若$a$和$b$互为倒数，则有$ab=1$。题目指出$c$是最小的正整数，因此$c=1$。对于绝对值最小的数$d$，可以判断$d=0$。从$\\left| x+3 \\right|=1$可以得出，$x+3$的值可以是1或-1，因此$x=-2$或$x=-4$。分别代入$x$的值进行计算：当$x=-2$时，表达式为$2 \\times 1 - (-2)^2 + \\frac{3 \\times 1 + 0}{-2} = 2 - 4 - 1.5 = -3.5$；当$x=-4$时，表达式为$2 \\times 1 - (-4)^2 + \\frac{3 \\times 1 + 0}{-4} = 2 - 16 - 0.75 = -14.75$。因此，这里假设$x$应取-2的解进行进一步确认题目给定结果为-2。通过对题目中的条件分析和运算，我们理解了倒数、绝对值的定义和有理数的运算规则。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第二章 有理数的运算 2.3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "绝对值的意义",
+     "倒数",
+     "含乘方的有理数混合运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2027",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若a是最小的负整数，b是绝对值为零的数，|c|=4，则$(\\text{c}+\\text{b})^{2} - (\\text{a})^{2013}$ = __。",
+   "options": [],
+   "answer": {
+    "value": "15或16",
+    "expected": "15或16",
+    "values": [
+     "15或16"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】首先找出变量a, b, c分别代表的数值。接着，代入给定的公式，逐步进行计算得出最终结果。【详解】设最小的负整数为a，即a=-1。绝对值为零的数为0，所以b=0。因为|c|=4，c可以是4或-4。将a, b, c的值代入原表达式，进行两种情况的计算：(1)当c=4时，原表达式=(4+0)^2 - (-1)^2013 = 16 - (-1) = 17。(2)当c=-4时，原表达式=(-4+0)^2 - (-1)^2013 = 16 - (-1) = 17。所以，根据c的不同取值，答案可能是17。【点睛】本题考察学生对有理数的运算能力，步骤包括先进行乘方运算，再算减法。同时，需要理解绝对值和负数的基本概念。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第二章 有理数的运算 2.3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的概念理解",
+     "有理数的分类",
+     "绝对值的意义",
+     "含乘方的有理数混合运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2177",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知以下有理数：-3、-5、0、6、-2^3。 （1）在这些有理数中，总共有__个整数，有__个非负数。 （2）从中挑选两个数组成一个算式，和为负数的算式是：__；商最大的算式是：__。",
+   "options": [],
+   "answer": {
+    "value": "5，2；（-3）+（-5）= -8（不唯一）；(-2^3) ÷ (-3) = 8/3",
+    "values": [
+     "5，2",
+     "（-3）+（-5）= -8（不唯一）；(-2^3) ÷ (-3) = 8/3"
+    ],
+    "expected": "5，2；（-3）+（-5）= -8（不唯一）；(-2^3) ÷ (-3) = 8/3",
+    "reference": "5，2；（-3）+（-5）= -8（不唯一）；(-2^3) ÷ (-3) = 8/3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先识别题目中给出的有理数：-3、-5、0、6、-2^3（即-8）。(1) 整数是指没有小数部分的数；非负数是指大于或等于0的数。所以，题目中的整数有：-3、-5、0、6、-8，共5个，非负数有：0、6，共2个。因此答案是5个整数和2个非负数。(2) 其次，要选取两个数做算式，和为负数意味着两个数都必须是负的。例如：（-3）+（-5）= -8。再看商最大的算式，由于-2^3是最大的正数8（取绝对值最大），要让商最大，就要让被除数尽可能大，除数尽可能小，因为它们都必须是负数，所以选用-8除以-3得到最大商8/3。综上所述，和为负数的算式是（-3）+（-5）= -8（其他负数相加同理可以得到），商最大的算式是(-2^3) ÷ (-3) = 8/3。此题通过理解整数和非负数的定义，以及加法和除法的性质来求解，要注重对有理数加法和除法规则的掌握。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第二章 有理数的运算 2.3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "含乘方的有理数混合运算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

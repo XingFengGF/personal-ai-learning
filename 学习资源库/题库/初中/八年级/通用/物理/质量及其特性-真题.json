@@ -1,0 +1,85 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4bb0a66495f84fdfa4e3744b5ce60450",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小明从科技杂志上看到一种能在火星上飞行的直升机——机智号，如图所示。​​​​​​​‌杂志上介绍：机智号的质量为1.8kg，每只支脚与地面的接触面积是 $2{\\rm{c}}{\\rm{m}}{^{2}}$ ，火星对表面附近的物体也有类似地球上“重力”的作用，其g值约为3.7N/kg。机智号在地球上旋翼的转速是每分钟300转，到了火星上可达每分钟2400转。通过文中信息，小明对火星和机智号有以下认识，其中认识错误的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "火星表面有气体存在"
+    },
+    {
+     "key": "B",
+     "text": "机智号无论是在地球上还是火星上，质量是不变的"
+    },
+    {
+     "key": "C",
+     "text": "机智号在火星上受到“重力”要比在地球上受到的重力小"
+    },
+    {
+     "key": "D",
+     "text": "静止在火星表面的机智号对水平地面的压强约为 $3.33\\times 10{^{4}}{\\rm{P}}{\\rm{a}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．机智号能在火星上飞行，在地球上旋翼的转速是每分钟300转，到了火星上可达每分钟2400转，机智号靠旋翼上下方气体流速差获得升力，因此火星表面有气体存在，故A正确，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．机智号的质量为 1.8 kg，物体的质量不随位置、物态，形状、温度而改变，因此机智号无论是在地球上还是火星上，质量是不变的，故B正确，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．机智号在地球上所受重力为 $G=mg=1.8{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}=18{\\rm{N}}$"
+    },
+    {
+     "step": 4,
+     "text": "机智号在火星上所受重力为 $G^{′}=mg^{′}=1.8{\\rm{k}}{\\rm{g}}\\times 3.7{\\rm{N}}/{\\rm{k}}{\\rm{g}}=6.66{\\rm{N}}$"
+    },
+    {
+     "step": 5,
+     "text": "机智号在火星上受到“重力”要比在地球上受到的重力小，故C正确，不符合题意；"
+    },
+    {
+     "step": 6,
+     "text": "D．每只支脚与地面的接触面积为 2 cm^{2}，共 4 只支脚，总接触面积 $S=4\\times 2{\\rm{c}}{\\rm{m}}{^{{{2}}}}=8{\\rm{c}}{\\rm{m}}{^{2}}=8\\times 10{^{-4}}{\\rm{m}}{^{{{2}}}}$"
+    },
+    {
+     "step": 7,
+     "text": "静止在火星表面的机智号对地面产生的压强为 $p=\\frac {F}{S}=\\frac {G^{′}}{S}{\\rm{=}}\\frac {6.66{\\rm{N}}}{8\\times 10{^{-4}}{\\rm{m}}{^{{{2}}}}}\\approx 8.3\\times 10{^{3}}{\\rm{P}}{\\rm{a}}$"
+    },
+    {
+     "step": 8,
+     "text": "故 D 错误，符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "质量及其特性",
+    "knowledge_points": [
+     "质量及其特性",
+     "重力的概念"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

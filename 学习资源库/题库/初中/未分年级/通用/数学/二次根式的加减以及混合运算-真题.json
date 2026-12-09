@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:26ad98dcef294cf9b741c7d789f2af0a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知实数$$x$$满足条件$$x\\textgreater\\sqrt{2}x+1$$，那么$$\\sqrt{{{(x+2)}^{2}}}+\\sqrt[3]{{{(x-3)}^{3}}}$$的值等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2x-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-2x+1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-5$$"
+    },
+    {
+     "key": "D",
+     "text": "$$1$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$x\\textgreater\\sqrt{2}x+1$$所以$$(\\sqrt{2}-1)x\\textless{}-1$$，  所以$$x\\textless{}-\\frac{1}{\\sqrt{2}-1}=-(\\sqrt{2}+1)\\textless{}-2$$，  所以$$x\\textless{}-2$$，$$x+2\\textless{}0$$，  所以原式$$=-(x+2)+(x-3)=-5$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的加减以及混合运算",
+    "knowledge_points": [
+     "二次根式的加减以及混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

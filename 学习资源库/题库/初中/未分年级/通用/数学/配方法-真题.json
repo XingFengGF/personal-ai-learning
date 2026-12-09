@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:9798a701e9f147faa7bdfae663281355",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a+{{x}^{2}}=2011$$，$$b+{{x}^{2}}=2012$$，$$c+{{x}^{2}}=2013$$，且$$abc=24$$，则$$\\frac{a}{bc}+\\frac{c}{ab}+\\frac{b}{ac}-\\frac{1}{a}-\\frac{1}{b}-\\frac{1}{c}=$$~\\uline{~~~~~~~~~~}~．",
+   "options": [
+    {
+     "key": "A",
+     "text": "frac{1}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "frac{1}{4}$$"
+    },
+    {
+     "key": "C",
+     "text": "frac{1}{8}$$"
+    },
+    {
+     "key": "D",
+     "text": "frac{1}{16}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$a+{{x}^{2}}=2011$$，$$b+{{x}^{2}}=2012$$，$$c+{{x}^{2}}=2013$$，  得$$b-a=1$$，$$c-b=1$$，$$c-a=2$$．  $$\\frac{a}{bc}+\\frac{c}{ab}+\\frac{b}{ac}-\\frac{1}{a}-\\frac{1}{b}-\\frac{1}{c}$$  $$=\\frac{{{a}^{2}}+{{b}^{2}}+{{c}^{2}}-ab-bc-ac}{abc}$$  $$=\\frac{{{(a-b)}^{2}}+{{(b-c)}^{2}}+{{(a-c)}^{2}}}{2abc}$$  $$=\\frac{1+1+4}{2\\times 24}$$  $$=\\frac{1}{8}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "配方法",
+    "knowledge_points": [
+     "配方法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

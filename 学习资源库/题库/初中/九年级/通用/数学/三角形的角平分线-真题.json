@@ -1,0 +1,154 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:56e72e28bef841c7bcba0a7cde9c7468",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，在 $\\vartriangle ABC$ 中， $BD$ 平分 $\\angle ABC，BD=CD，AB=4，AC=6$ ．(1)求 $CD$ 的长；​​​​​​​‌(2)如图2，在（1）的条件下，E为 $BC$ 上的点，作 $\\angle AEF=\\angle ABC$ 交 $AC$ 于点 $F，AE、BD$ 相交于点G．①求证： $\\mathrm{△}ABG\\mathrm{∽}\\mathrm{△}ECF$ ；②若 $BG=2CF$ ，求 $\\frac {BG}{DG}$ ．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {10}{3}$(2)①见解析；② $\\frac {27}{8}$",
+    "values": [
+     "(1) $\\frac {10}{3}$(2)①见解析；② $\\frac {27}{8}$"
+    ],
+    "expected": "(1) $\\frac {10}{3}$(2)①见解析；② $\\frac {27}{8}$",
+    "reference": "(1) $\\frac {10}{3}$(2)①见解析；② $\\frac {27}{8}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $BD$ 平分 $\\angle ABC,$"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ABD=\\angle CBD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $BD=CD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle C=\\angle CBD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ABD=\\angle C$ ,"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\angle A=\\angle A$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\mathrm{△}ABD∽\\mathrm{△}ACB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\frac {AD}{AB}=\\frac {AB}{AC}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AD=\\frac {AB{^{2}}}{AC}=\\frac {4{^{2}}}{6}=\\frac {8}{3}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $CD=AC-AD=6-\\frac {8}{3}=\\frac {10}{3}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（2）①证明：∵ $\\angle AEF=\\angle ABC$ ， $\\angle AEF+\\angle CEF=\\angle AEC=\\angle ABC+\\angle BAG$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle CEF=\\angle BAG$ ，"
+    },
+    {
+     "step": 13,
+     "text": "由（1）可知，  $\\angle ABD=\\angle C$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\mathrm{△}ABG\\mathrm{∽}\\mathrm{△}ECF$ ；"
+    },
+    {
+     "step": 15,
+     "text": "②∵ $\\mathrm{△}ABG\\mathrm{∽}\\mathrm{△}ECF$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\frac {AB}{EC}=\\frac {BG}{FC}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $BG=2CF$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $EC=\\frac {1}{2}AB=2$ ，"
+    },
+    {
+     "step": 19,
+     "text": "由已知及（1）可知， $BD=CD=\\frac {10}{3}$ ， $\\mathrm{△}ABD∽\\mathrm{△}ACB$"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\frac {BD}{CB}=\\frac {AB}{AC}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $BC=\\frac {AC\\cdot BD}{AB}=\\frac {6\\times \\frac {10}{3}}{4}=5$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $BE=BC-CE=3$ ，"
+    },
+    {
+     "step": 23,
+     "text": "过点D作 $DM/\\mskip-4mu/BC$ 交 $AE$ 于点M，如图，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle ADM=\\angle ACE，\\angle AMD=\\angle AEC$ ， $\\angle BEG=\\angle DMG，\\angle GBE=\\angle MDG$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\vartriangle ADM∽\\vartriangle ACE，\\vartriangle BEG∽\\vartriangle DMG$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\frac {DM}{CE}=\\frac {AD}{AC}，\\frac {BG}{DG}=\\frac {BE}{DM}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $DM=\\frac {AD\\cdot CE}{AC}=\\frac {\\frac {8}{3}\\times 2}{6}=\\frac {8}{9}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\frac {BG}{DG}=\\frac {BE}{DM}=\\frac {3}{\\frac {8}{9}}=\\frac {27}{8}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的角平分线",
+    "knowledge_points": [
+     "三角形的角平分线",
+     "两直线平行内错角相等",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1f14605c8c204ccab368f34e06984967",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在Rt△ABC中，AB＝12，AC＝5，∠BAC＝90°，D、E分别为AB、AC的中点，P为DE上一点，且满足 ${\\rm ∠\\mathit{EAP}＝∠\\mathit{ABP}}$ ，则PE＝．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "0.5/ $\\frac {1}{2}$",
+    "expected": "0.5/ $\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据勾股定理求出BC，根据三角形中位线定理求出DE，根据直角三角形的性质求出PD，计算即可．"
+    },
+    {
+     "step": 2,
+     "text": "【解答】解：在Rt△ABC中，AB＝12，AC＝5，"
+    },
+    {
+     "step": 3,
+     "text": "由勾股定理得： ${\\rm \\mathit{BC}＝}\\sqrt {AB{^{2}}+AC{^{2}}}=\\sqrt {12{^{2}}+5{^{2}}}=13$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵D，E分别为AB，AC的中点，"
+    },
+    {
+     "step": 5,
+     "text": "∴ ${\\rm \\mathit{DE}＝}\\frac {1}{2}{\\rm \\mathit{BC}＝}$  $\\frac {13}{2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ ${\\rm ∠\\mathit{BAC}＝90°}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ ${\\rm ∠\\mathit{BAP}+∠\\mathit{EAP}＝90°}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ ${\\rm ∠\\mathit{EAP}＝∠\\mathit{ABP}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ ${\\rm ∠\\mathit{BAP}+∠\\mathit{ABP}＝90°}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ ${\\rm ∠\\mathit{APB}＝90°}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵D为AB的中点，"
+    },
+    {
+     "step": 12,
+     "text": "∴ ${\\rm \\mathit{PD}＝}\\frac {1}{2}{\\rm \\mathit{AB}＝6}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴PE＝DE﹣DP＝0.5．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线",
+     "勾股定理",
+     "直角三角形斜边上的中线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cc2798bbde07465198c77e395cdc50e1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，点 $D，E$ 分别是 $\\vartriangle ABC$ 的边 $AB，AC$ 的中点，连接 $DE$ 并延长到点 $F$ ，使 $EF=DE$ ，连接 $FC$ ．(1)求证：四边形 $BCFD$ 是平行四边形；​​​​​​​‌(2)若 $AD=5$ ， $DE=4$ ， $\\angle B=30{}\\degree $ ，求四边形 $BCFD$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "(1)证明见详解；(2) $20$",
+    "values": [
+     "(1)证明见详解；(2) $20$"
+    ],
+    "expected": "(1)证明见详解；(2) $20$",
+    "reference": "(1)证明见详解；(2) $20$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵点 $D，E$ 分别是 $\\vartriangle ABC$ 的边 $AB，AC$ 的中点，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $DE{\\rm{/\\mskip-4mu/}}BC$ ， $DE=\\frac {1}{2}BC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $EF=DE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $EF=\\frac {1}{2}BC$ ， $EF{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $DE+EF=DF=BC$ ， $DF/\\mskip-4mu/BC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴四边形 $BCFD$ 是平行四边形．"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：过点 $C$ 作 $CM\\bot DF$ 于 $M$ ，如图，"
+    },
+    {
+     "step": 9,
+     "text": "∵四边形 $BCFD$ 平行四边形， $AD=5$ ， $DE=4$ ， $EF=DE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $AD=CF=BD=5$ ， $BC=DF=2DE=2\\times 4=8$ ， $\\angle B=\\angle F=30{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $\\angle CMF=90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $MC=\\frac {1}{2}CF=\\frac {1}{2}\\times 5=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴平行四边形 $BCFD$ 的面积为 $BC\\centerdot MC=8\\times \\frac {5}{2}=20$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线",
+     "含30度角的直角三角形",
+     "平行四边形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f2a5c9d6a4464ce49814edb7b4b19449",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "我校七年级组织一次篮球赛，各班均组队参赛，赛制为单循环形式（每两班之间都赛一场），共需安排45场比赛，求七年级有多少个班级．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "10",
+    "values": [
+     "10"
+    ],
+    "expected": "10",
+    "reference": "10"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设七年级有x班，"
+    },
+    {
+     "step": 2,
+     "text": "$\\frac {1}{2}x\\left ({x-1}\\right )=45$"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x=10$ 或 $x=-9$ （舍），"
+    },
+    {
+     "step": 4,
+     "text": "答：七年级有10个班级．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "传播问题",
+    "knowledge_points": [
+     "传播问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

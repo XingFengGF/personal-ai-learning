@@ -1,0 +1,103 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b1daa0e842cb455896e48b9c8af17d4b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "2019年10月1日，中国自主研制的新一代隐身战斗机歼﹣20在天安门广场上方翱翔，接受全国人民和习近平主席的检阅，它具备超音速巡航、电磁隐身、超机动性、超视距攻击等优异性能，歼﹣20的发动机是一种热机，通过航空煤油在气室中燃烧，从喷口向后高速喷出发机获得向前的推力。​​​​​​​‌若歼﹣20在高空中飞行时在恒定的水平推力F作用下，以720km/h的速度沿水平方向匀速航行1h，需要燃烧航空煤油6000kg。已知飞机发动提供的机械功率是3.2×10^{7}W，航空煤油的热值为4×10^{7}J/kg，试求在这1h内：（1）航空煤油完全燃烧放出的热量；（2）发动机获得水平推力F；（3）该飞机发动机的热机效率。",
+   "options": [],
+   "answer": {
+    "value": "（1）2.4×10^{11}J；（2）1.6×10^{5}N；（3）48%",
+    "values": [
+     "（1）2.4×10^{11}J；（2）1.6×10^{5}N；（3）48%"
+    ],
+    "expected": "（1）2.4×10^{11}J；（2）1.6×10^{5}N；（3）48%",
+    "reference": "（1）2.4×10^{11}J；（2）1.6×10^{5}N；（3）48%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）煤油完全燃烧放出的热量为"
+    },
+    {
+     "step": 2,
+     "text": "Q_{放}＝qm＝4×10^{7}J/kg×6000kg＝2.4×10^{11}J"
+    },
+    {
+     "step": 3,
+     "text": "（2）该飞机水平匀速飞行的速度"
+    },
+    {
+     "step": 4,
+     "text": "v＝720km/h＝200m/s"
+    },
+    {
+     "step": 5,
+     "text": "由"
+    },
+    {
+     "step": 6,
+     "text": "P＝${\\rm \\frac {W}{t}=\\frac {Fs}{t}}$ =Fv"
+    },
+    {
+     "step": 7,
+     "text": "得，发动机获得的水平推力为"
+    },
+    {
+     "step": 8,
+     "text": "F＝ ${\\rm \\frac {P}{v}=\\frac {3.2\\times 10{^{7}}{\\rm{W}}}{200{\\rm{m}}{\\rm{/}}{\\rm{s}}}}$ ＝1.6×10^{5}N"
+    },
+    {
+     "step": 9,
+     "text": "（3）该飞机沿水平方向匀速航行1h，则发动机做的功为"
+    },
+    {
+     "step": 10,
+     "text": "W＝Pt＝3.2×10^{7}W×3600s＝1.152×10^{11}J"
+    },
+    {
+     "step": 11,
+     "text": "发动机的热机效率为"
+    },
+    {
+     "step": 12,
+     "text": "η＝ ${\\rm \\frac {W}{Q{{}_{放}}}{\\rm{=}}\\frac {1.152\\times 10{^{11}}{\\rm{J}}}{2.4\\times 10{^{11}}{\\rm{J}}}}$ ×100%＝48%"
+    },
+    {
+     "step": 13,
+     "text": "答：（1）航空煤油完全燃烧放出的热量是2.4×10^{11}J；"
+    },
+    {
+     "step": 14,
+     "text": "（2）发动机获得水平推力F是1.6×10^{5}N；"
+    },
+    {
+     "step": 15,
+     "text": "（3）该飞机发动机的热机效率是48%。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功和功率的区别与联系",
+    "knowledge_points": [
+     "功和功率的区别与联系",
+     "功的计算和估算",
+     "燃料的热值",
+     "有关热机效率的计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

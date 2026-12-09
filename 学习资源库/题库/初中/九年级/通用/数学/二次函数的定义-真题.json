@@ -1,0 +1,242 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:84c7cd7f38954d0c89467f66b4621acd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在矩形ABCD中，AB＝9，BC＝8，⊙O过点A且与BC相切于点E．设BE＝m．（1）当⊙O与CD相切时，求m的值；​​​​​​​‌（2）点E从B向C运动，⊙O与CD边公共点的个数随m的变化而变化．直接写出公共点的个数及其对应的m的取值范围；（3）在点E从B向C运动的过程中，画出点O的运动路径，这个路径是．（填写序号）①线段；②弧；③双曲线的一部分；④抛物线的一部分",
+   "options": [],
+   "answer": {
+    "value": "（1）3；（2）0⩽m＜3时，⊙O与CD边公共点有0个；m＝3或4＜m⩽8时，⊙O与CD边公共点有1个；3＜m⩽4时，⊙O与CD边公共点有2个；（3）④",
+    "values": [
+     "（1）3；（2）0⩽m＜3时，⊙O与CD边公共点有0个；m＝3或4＜m⩽8时，⊙O与CD边公共点有1个；3＜m⩽4时，⊙O与CD边公共点有2个；（3）④"
+    ],
+    "expected": "（1）3；（2）0⩽m＜3时，⊙O与CD边公共点有0个；m＝3或4＜m⩽8时，⊙O与CD边公共点有1个；3＜m⩽4时，⊙O与CD边公共点有2个；（3）④",
+    "reference": "（1）3；（2）0⩽m＜3时，⊙O与CD边公共点有0个；m＝3或4＜m⩽8时，⊙O与CD边公共点有1个；3＜m⩽4时，⊙O与CD边公共点有2个；（3）④"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图①，设⊙O与CD相切于点F，连接OF、OA，连接OE并延长交AD于G．"
+    },
+    {
+     "step": 3,
+     "text": "∵⊙O与CD相切于点F、与BC相切于点E．"
+    },
+    {
+     "step": 4,
+     "text": "∴OE⊥BC，OF⊥CD"
+    },
+    {
+     "step": 5,
+     "text": "∴∠BEO＝∠OFC＝90°．"
+    },
+    {
+     "step": 6,
+     "text": "∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠BAD＝∠B＝∠C＝∠D＝90°．"
+    },
+    {
+     "step": 8,
+     "text": "AD＝BC＝8，AB＝CD＝9，AD∥CB．"
+    },
+    {
+     "step": 9,
+     "text": "∴∠BEO＋∠AGE＝180°．"
+    },
+    {
+     "step": 10,
+     "text": "∴∠AGE＝90°．"
+    },
+    {
+     "step": 11,
+     "text": "∴四边形ABEG和四边形OECF都是矩形．"
+    },
+    {
+     "step": 12,
+     "text": "∵OE＝OF，"
+    },
+    {
+     "step": 13,
+     "text": "∴四边形OECF是正方形．"
+    },
+    {
+     "step": 14,
+     "text": "∵BE＝m，"
+    },
+    {
+     "step": 15,
+     "text": "∴AG＝m，AO＝OE＝OF＝EC＝8－m，"
+    },
+    {
+     "step": 16,
+     "text": "∴GO＝9－（8－m）＝1＋m"
+    },
+    {
+     "step": 17,
+     "text": "在Rt△AGO中，由勾股定理得："
+    },
+    {
+     "step": 18,
+     "text": "AO^{2}＝AG^{2}＋GO^{2}."
+    },
+    {
+     "step": 19,
+     "text": "即（8－m）^{2}＝m^{2}＋（1＋m）^{2}"
+    },
+    {
+     "step": 20,
+     "text": "∴解得：m_{1}＝3，m_{2}＝－21（舍去）；"
+    },
+    {
+     "step": 21,
+     "text": "所以，当⊙O与CD相切时，m＝3；"
+    },
+    {
+     "step": 22,
+     "text": "（2）①由（1）知，m=3时，⊙O与CD只有一个交点，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $0\\leqslant m<3$ 时， $\\odot O$ 与CD有0个公共点，如下图："
+    },
+    {
+     "step": 25,
+     "text": "②由（1）知，m=3时， $\\odot O$ 与CD只有1个公共点，"
+    },
+    {
+     "step": 26,
+     "text": "当 $OA>OD$ 时， $\\odot O$ 与CD也只有1个公共点，如下图："
+    },
+    {
+     "step": 28,
+     "text": "点D在圆上时，如下图，再根据（1）的方法，OA=OD时，m=4，"
+    },
+    {
+     "step": 30,
+     "text": "所以当 $m=3$ 或 $4<m\\leqslant 8$ 时， $\\odot O$ 与CD有1个公共点；"
+    },
+    {
+     "step": 31,
+     "text": "③由（1）可知，m=3时， $\\odot O$ 与CD有1个公共点，"
+    },
+    {
+     "step": 32,
+     "text": "当 $m>4$ 时， $\\odot O$ 与CD也有1个公共点，"
+    },
+    {
+     "step": 33,
+     "text": "∴当 $3<m\\leqslant 4$  时， $\\odot O$ 与CD有2个公共点，如下图："
+    },
+    {
+     "step": 35,
+     "text": "综上所述："
+    },
+    {
+     "step": 36,
+     "text": "图形"
+    },
+    {
+     "step": 37,
+     "text": "公共点个数"
+    },
+    {
+     "step": 38,
+     "text": "m的范围"
+    },
+    {
+     "step": 40,
+     "text": "0"
+    },
+    {
+     "step": 41,
+     "text": "0⩽m＜3"
+    },
+    {
+     "step": 43,
+     "text": "1"
+    },
+    {
+     "step": 44,
+     "text": "m＝3"
+    },
+    {
+     "step": 46,
+     "text": "2"
+    },
+    {
+     "step": 47,
+     "text": "3＜m<4"
+    },
+    {
+     "step": 49,
+     "text": "2"
+    },
+    {
+     "step": 50,
+     "text": "$m=4$"
+    },
+    {
+     "step": 52,
+     "text": "1"
+    },
+    {
+     "step": 53,
+     "text": "4＜m⩽8"
+    },
+    {
+     "step": 54,
+     "text": "（3）如下图，即为点O的运动路径，"
+    },
+    {
+     "step": 56,
+     "text": "理由："
+    },
+    {
+     "step": 57,
+     "text": "如下图，设OE＝y，则AO＝y，GO＝9－y，"
+    },
+    {
+     "step": 59,
+     "text": "在Rt△AGO中，由勾股定理得："
+    },
+    {
+     "step": 60,
+     "text": "AO^{2}＝AG^{2}＋GO^{2}，"
+    },
+    {
+     "step": 61,
+     "text": "即y^{2}＝m^{2}＋（9－y）^{2}，整理得： $y=\\frac {1}{18}m{^{2}}+\\frac {9}{2}$ （0⩽m⩽8），"
+    },
+    {
+     "step": 62,
+     "text": "所以，⊙O的圆心的运动路径是抛物线．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的定义",
+    "knowledge_points": [
+     "二次函数的定义",
+     "四边形综合",
+     "切线的性质和判定的综合应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

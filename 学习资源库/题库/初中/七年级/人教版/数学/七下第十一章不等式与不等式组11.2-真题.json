@@ -1,0 +1,919 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:test:85",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "求解以下方程组和不等式：(1)$\\left \\{ \\begin{array}{l} 3x+2y=4 \\\\ 4x-y=5 \\end{array} \\right.$(2)解不等式：$\\frac{3x+2}{3}-\\frac{x-1}{4}>2$",
+   "options": [],
+   "answer": {
+    "value": "x=2，y=-1；x>1",
+    "values": [
+     "x=2，y=-1",
+     "x>1"
+    ],
+    "expected": "x=2，y=-1；x>1",
+    "reference": "x=2，y=-1；x>1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【详解】（1）先解方程组。我们可以使用加减消元法。将第二个方程乘以2后与第一个方程相加，以消去y：$3x+2y + 2*(4x-y) = 4 + 2*5$，即$11x = 14$，解得$x=2$。接着，将$x=2$代入任意一个方程（这里选择第一个方程$3x+2y=4$），得到$3*2 + 2y = 4$，即$2y = -2$，解得$y=-1$。因此，方程组的解为$\\left \\{ \\begin{array}{l} x=2 \\\\ y=-1 \\end{array} \\right.$。（2）接下来解不等式。两边同时乘以12（分母的最小公倍数），得到$4(3x+2)-3(x-1)>24$。展开并合并同类项，得到$12x+8-3x+3>24$，即$9x+11>24$，即$9x>13$，两边同时除以9，得到$x>\\frac{13}{9}$。题目要求$x>1$，所以$x>1$。考点：1.求解二元一次方程组；2.求解一元一次不等式"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "加减消元法解二元一次方程组",
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:test:105",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在庆祝“10周年购物狂欢节”活动期间，某商家准备了编号为1号到60号的奖券，对应于60份奖品。这些奖券被不均匀分布在$A$、$B$、$C$三个抽奖盒中。如果将$B$盒内的26号奖券移到$A$盒，并将$C$盒内的44号奖券移到$B$盒，会使$A$、$C$两盒奖券编号的平均数分别增加0.6，$B$盒奖券编号的平均数增加0.9。另外发现，调换前$B$盒中编号的平均数低于36，而调换后高于36。那么，调换前$A$盒中的奖券数量为__。",
+   "options": [],
+   "answer": {
+    "value": "24",
+    "expected": "24",
+    "values": [
+     "24"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设调换前A盒中有x张奖券，编号平均数为a；B盒中有y张奖券，编号平均数为b；C盒中有z张奖券，编号平均数为c。根据题目总共有60张奖券，其编号和为1830（1至60的等差数列和公式$\\frac{1+60}{2}\\times 60$）。由于B盒平均数增加了0.9，设出B盒调换前后的方程$\\frac{by+44-26}{y}-b=0.9$，解得y=20。根据平均数变化可得不等式$702<20b<720$。然后利用A和C盒平均数增加的条件，设立其它方程，求解出a和c与x的关系。最终，通过联立总编号和的方程解得$23\\frac{25}{33}<x<24\\frac{1}{33}$。因为x为正整数，所以x=24张奖券。此题涉及到等差数列求和、平均数计算以及不等式组的应用，关键是准确建模并解方程。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "一元一次不等式组应用",
+     "已知一组数据的平均数，求未知数据的值"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:test:113",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在植树节期间，市团委安排一些中学的团员到东海湿地公园进行植树活动。三亚市第二中学七（3）班团支部领取了一批树苗，如果每个团员植4棵树，最后余下37棵；如果每个团员种6棵树，则最后一个人植树未满3棵。这批树苗总共有___棵。",
+   "options": [],
+   "answer": {
+    "value": "121",
+    "expected": "121",
+    "values": [
+     "121"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设市团委安排了一部分中学团员共x人，则树苗总数为(4x+37)棵。首先，根据条件：'每人植4棵树，最后余下37棵'，可以明确树苗总数的公式。其次，根据条件：'每人植6棵树，最后一个人植树未满3棵'，可以知道最后一人得到的树苗数为1或2。所以可以根据此条件列出不等式，即 1 ≤ (4x+37) - 6(x-1) < 3。解开不等式得到 -42 ≤ -2x < -40，进而得到 20 < x ≤ 21。由于x是整数，因此x等于21。代入树苗总数的公式有 4x+37 = 4×21+37 = 121。故答案为：121棵。本题考查的是一元一次不等式组的应用，通过将实际生活问题转化为数学模型，并通过解不等式找出答案。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "一元一次不等式组应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:test:115",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知x的平方是一个非负值，请用不等式表示__; 已知x的五倍减三大于10并且不超过20，请用不等式组表示__。",
+   "options": [],
+   "answer": {
+    "value": "1. x^2≥0；2. {5x-3>10, 5x-3≤20}",
+    "values": [
+     "1. x^2≥0",
+     "2. {5x-3>10, 5x-3≤20}"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）因为非负数包括正数和零，所以x的平方x^2也是非负的，即x^2≥0。这意味着所有实数平方的结果都不会小于0。\\\\n（2）针对x的五倍减去三这个表达式，首先根据'大于10'的条件，可以得到第一个不等式5x-3>10；然后，根据'不超过20'的条件，可以得到第二个不等式5x-3≤20。将这两个不等式结合起来，形成了不等式组：5x-3>10且5x-3≤20。这描述了x的取值范围。\\\\n"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "一元一次不等式组应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:test:116",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知非负数x, y, z满足条件3x + 2y + z = 4 和 2x + y + 3z = 5。设p = 5x + 4y + 7z的最大值为M，最小值为N。则N - M的值为__。",
+   "options": [],
+   "answer": {
+    "value": "-2",
+    "expected": "-2",
+    "values": [
+     "-2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将第二个方程2x + y + 3z = 5乘以2得到4x + 2y + 6z = 10，用这个结果减去第一个方程3x + 2y + z = 4得到x + 5z = 6，从中解出x = 6 - 5z。（得到x的表达式）\\n接着，将第一个方程3x + 2y + z = 4乘以2得到6x + 4y + 2z = 8，用这个结果减去3倍的第二个方程2x + y + 3z = 5得到y - 7z = -7，从中解出y = 7z - 7。（得到y的表达式）\\n由于x、y、z是非负数，根据x = 6 - 5z，可以得出6 - 5z ≥ 0；根据y = 7z - 7，可以得出7z - 7 ≥ 0。对这两个不等式求解，可以得到z的取值范围是1 ≤ z ≤ 6/5。\\n现在用x和y的表达式表示p = 5x + 4y + 7z，代入x = 6 - 5z和y = 7z - 7得到p = 5(6 - 5z) + 4(7z - 7) + 7z = 30 - 25z + 28z - 28 + 7z = 10z + 2。\\n由于z的取值范围是1 ≤ z ≤ 6/5，将范围的极值代入p = 10z + 2，可以得到p的最大值M = 14，最小值N = 12。\\n最后，N - M的值即是最小值N减去最大值M的结果，即12 - 14 = -2。\\n点睛：通过等式变换和代入法，我们先找出了x和y的表达式，然后根据非负数的条件得到了z的取值范围，最后确定了p的取值范围，并求出了N - M的值。这个问题考查的是解代数方程以及运用不等式的技巧。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "一元一次不等式组应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "请将以下不等式转换为“x>a”或“x 8x - 9",
+   "options": [],
+   "answer": {
+    "value": "x < 3；x < 3",
+    "values": [
+     "x < 3",
+     "x < 3"
+    ],
+    "expected": "x < 3；x < 3",
+    "reference": "x < 3；x < 3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解答这类问题时，我们需要遵循解一元一次不等式的基本步骤：\\n（1）对于不等式3x + 2  8x - 9，我们首先将含x的项移到一边，常数项移到另一边。移项后得到5x - 8x > -9，简化后是-3x > -9。由于x的系数是负数，在除以-3时不等号的方向要改变，得到x < -9 / (-3)，即x < 3。\\n掌握一元一次不等式的基本解法及其性质对解题非常重要。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "求解不等式：12 - 5(x - 3) ≤ 3(x - 2)。",
+   "options": [],
+   "answer": {
+    "value": "x ≥ 3",
+    "values": [
+     "x ≥ 3"
+    ],
+    "expected": "x ≥ 3",
+    "reference": "x ≥ 3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】本问题通过不等式的基本变形进行求解，包括去括号、移项、合并同类项和解求不等式。以下是具体步骤。\\n【详解】首先，对不等式左边和右边去括号：12 - 5x + 15 ≤ 3(x - 2)。\\n然后将所有含有x的项移至不等不等式一边，常数移至另一边：-5x - 3x ≤ -6 - 12 - 15。\\n接下来，合并同类项：\\n-8x ≤ -33。\\n最后，将x的系数化为1，需对双方乘以-1，同时不等号方向改变：x ≥ 3。\\n因此，我们可以得出解：x ≥ 3。\\n【点睛】核心在于掌握一元一次不等式的基本解法步骤：去分母（如有的话）、去括号、移项并合并同类项，直至将x的系数化为1 。完成这些步骤，最终求得解集。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知不等式 $\\frac{3 - x}{4} \\leq 1 + 2x$。（1）求解不等式的解集；（2）如果实数 b 满足 b > 3，判断 b 是否属于该不等式的解。",
+   "options": [],
+   "answer": {
+    "value": "x ≥ -0.6；b 是不等式的解",
+    "values": [
+     "x ≥ -0.6",
+     "b 是不等式的解"
+    ],
+    "expected": "x ≥ -0.6；b 是不等式的解",
+    "reference": "x ≥ -0.6；b 是不等式的解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在解答此题时，我们采取以下步骤：\n（1）首先，按照解不等式的基本步骤进行运算，这包括消去分母、去括号、移项和化简系数。操作如下：\n- 乘以4以去除分母，不等式变为 3 - x ≤ 4(1 + 2x)。\n- 拆括号，得 3 - x ≤ 4 + 8x。\n- 将所有含 x 的项移到左边，常数项移到右边，得 -x - 8x ≤ 4 - 3。\n- 合并同类项，得 -9x ≤ 1。\n- 系数化1，得 x ≥ -\\frac{1}{9} = -0.6，解集为 x ≥ -0.6。\n（2）对于题目的第二部分，我们知道不等式的解集为 x ≥ -0.6，而实数 b 满足 b > 3，因为 3 本身就大于 -0.6，所以任何大于 3 的 b 自然也满足 x ≥ -0.6，因此实数 b 确实是原不等式的解。\n综上所述，关键在于正确掌握解一元一次不等式的步骤。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "解下列不等式(组) (1) 5(x + 3) > 2(x - 4); (2) \\left \\{ \\begin{align} & 4(x - 2) - 2x \\le 2 \\\\ & \\frac{3x - 2}{5} \\ge x - 2 \\\\ \\end{align} \\right.",
+   "options": [],
+   "answer": {
+    "value": "x < 14/3；2 ≤ x < 2.5",
+    "values": [
+     "x < 14/3",
+     "2 ≤ x < 2.5"
+    ],
+    "expected": "x < 14/3；2 ≤ x < 2.5",
+    "reference": "x < 14/3；2 ≤ x < 2.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】\\n（1）解一元一次不等式的基本步骤是首先去括号，然后移项，接着合并同类项，最后将系数化为1。\\n（2）为了找出不等式组的解集，我们需要分别求解组成不等式组的每个不等式，最后根据不同不等式解集的交集确定最终的解集范围。\\n【详解】\\n（1）首先解5(x + 3) > 2(x - 4)：\\n5x + 15 > 2x - 8 (展开)\\n5x - 2x > -8 - 15 (移项)\\n3x > -23 (合并同类项)\\nx < 14/3 (系数化为1且因为乘以-1，不等号方向变化)\\n（2）接着解不等式组：\\n第一个不等式 4(x - 2) - 2x \\le 2：\\n4x - 8 - 2x \\le 2 (展开)\\n2x \\le 10 (移项并系数化为1)\\nx \\le 5 (系数化为1)\\n第二个不等式 (3x - 2)/5 \\ge x - 2：\\n3x/5 - 2/5 \\ge x - 2 (分子分母化简)\\n3x - 2 \\ge 5x - 10 (移项)\\n-2 \\ge 2x - 10\\n2x \\le 8\\nx \\ge 2 (整理)\\n最后，求两个不等式解集的交集：\\n2 ≤ x < 2.5\\n【点睛】本题考查解一元一次不等式及不等式组的基本能力。遵守解不等式的步骤是解题的关键，特别是当不等式两边涉及乘除负数时注意不等号方向的变化。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集",
+     "求不等式组的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解决以下不等式：（1）4x﹣3≥x+2 （2）$\\left \\{ \\begin{align}\n & 2x+8\\geq 4x-5 \\\\ \n & 3-5x \\succ x+1 \\\\ \n\\end{align} \\right .",
+   "options": [],
+   "answer": {
+    "value": "x≥5；-6.5≤x<0.4",
+    "values": [
+     "x≥5",
+     "-6.5≤x<0.4"
+    ],
+    "expected": "x≥5；-6.5≤x<0.4",
+    "reference": "x≥5；-6.5≤x<0.4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】求解不等式解集需要通过移项和合并同类项来完成。在处理不等式组的解集时，我们要特别注意各个不等式解集的交集。\\n【详解】（1）对于不等式4x-3≥x+2，移项并合并同类项得：4x-x≥2+3，即3x≥5，从而得出x≥5。\\n（2）对于不等式组：\\n首先解第一个不等式2x+8≥4x-5，移项合并同类项得：2x-4x≥-5-8，即-2x≥-13，解得x≤-6.5。\\n接着解第二个不等式3-5x> x+1，移项并合并同类项得：-5x-x>1-3，即-6x>-2，解得x<0.4。\\n结合这两个不等式的解集，我们有：-6.5≤x<0.4，这是不等式组的最终解集。\\n【点睛】解一元一次不等式组的关键在于熟练掌握不同不等式解集的交集原则，即'同大取大'、'同小取小'、'大小小大中间找'、'大大小小找不到'。通过这些原则，我们可以正确合并各个不等式的解集，从而确定不等式组的最终解集。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集",
+     "求不等式组的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:10",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解不等式：3x + 7 ≥ 2 - x．",
+   "options": [],
+   "answer": {
+    "value": "x ≥ -1",
+    "values": [
+     "x ≥ -1"
+    ],
+    "expected": "x ≥ -1",
+    "reference": "x ≥ -1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先观察不等式 3x + 7 ≥ 2 - x，以求解 x 的值。第一步是移项，将含 x 的项移到不等式的一侧，常数项移到另一侧，得到 3x + x ≥ 2 - 7。第二步是合并同类项，即将 x 的系数相加，常数项相减，得到 4x ≥ -5。最后一步是化系数为1，即将不等式两边同时除以 x 的系数，得到 x ≥ -1。这一系列变换保证不等式的方向不变。注意，在解题时要确保每一步操作都不会改变不等式的真假。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:15",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解决不等式：3x-5≥2x",
+   "options": [],
+   "answer": {
+    "value": "x≥5",
+    "values": [
+     "x≥5"
+    ],
+    "expected": "x≥5",
+    "reference": "x≥5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解题步骤清晰：首先是移项，然后合并同类项。对于不等式3x-5≥2x，先将2x移动到不等式的另一边，得到3x-2x≥5。接下来，合并同类项就得到x≥5。所以，不等式的解集为x≥5。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:17",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "求解不等式：6x - 1 ≤ 5。",
+   "options": [],
+   "answer": {
+    "value": "x ≤ 1",
+    "values": [
+     "x ≤ 1"
+    ],
+    "expected": "x ≤ 1",
+    "reference": "x ≤ 1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解答不等式的一般步骤如下：\n1. 移动项：将常数项移到不等式的另一边，得到6x ≤ 6。\n2. 合并同类项：右边合并得到的结果。\n3. 化简系数：将两边同时除以6，得到x ≤ 1。\n综上，不等式的解是x ≤ 1。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:18",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "求解下列不等式。（1）5(x-2) + 4 ≥ 4x；（2）\\frac{3x-2}{4} - \\frac{7x+3}{5} \\le 2",
+   "options": [],
+   "answer": {
+    "value": "x≥2；x≥-3",
+    "values": [
+     "x≥2",
+     "x≥-3"
+    ],
+    "expected": "x≥2；x≥-3",
+    "reference": "x≥2；x≥-3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1) 首先解不等式 5(x-2) + 4 ≥ 4x：\\n    展开括号得 5x - 10 + 4 ≥ 4x\\n    移项得 5x - 4x ≥ 10 - 4\\n    合并同类项后化简得 x ≥ 2。\\n    (2) 接着解不等式 \\frac{3x-2}{4} - \\frac{7x+3}{5} \\le 2：\\n    首先统一分母，得 \\frac{15x - 10}{20} - \\frac{28x + 12}{20} \\le 2\\n    通分后得 \\frac{15x - 28x - 10 - 12}{20} \\le 2\\n    合并同类项后得 \\frac{-13x - 22}{20} \\le 2\\n    移项并化简得 -13x ≤ 44 + 22\\n    两边同时乘以 -1（不等号反向）得 x ≥ -3。\\n结束。注意练习更多类似的解不等式问题，可以巩固对移项、合并同类项、去括号等操作的掌握，这些是解决一元一次不等问题的基本步骤。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:22",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "求解不等式 $2(2x-3) < 5(x-1)$ 的解集。",
+   "options": [],
+   "answer": {
+    "value": "x > -1",
+    "values": [
+     "x > -1"
+    ],
+    "expected": "x > -1",
+    "reference": "x > -1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先展开括号并应用分配律：$2(2x-3)$ 展开为 $4x-6$，$5(x-1)$ 展开为 $5x-5$，因此不等式可以化简为 $4x-6  -1$。解不等式时，严格按照以下基本步骤：去括号、移项、合并同类项、化简系数是解题的关键。特别需要注意，当不等式两边同时乘或除以负数时，不等号的方向必须改变。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:23",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "请解以下不等式：3x-7≤3(x+1)。",
+   "options": [],
+   "answer": {
+    "value": "x≤-4",
+    "values": [
+     "x≤-4"
+    ],
+    "expected": "x≤-4",
+    "reference": "x≤-4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先展开括号，得到不等式的形式为3x - 7 ≤ 3x + 3。接着将未知数移到同一边，和常数项移到另一边，得到3x - 3x ≤ 3 + 7。经过简化后，最终结果是0 ≤ 10，这是恒成立的，因此我们得出x ≤ -4。这种解答顺序依次为：去括号、移项、合并同类项、简化不等式。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:25",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "-x(4x-5)-3x(x+8)≥80-6x(x-6).",
+   "options": [],
+   "answer": {
+    "value": "x≤-2",
+    "values": [
+     "x≤-2"
+    ],
+    "expected": "x≤-2",
+    "reference": "x≤-2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要解不等式 `-x(4x-5)-3x(x+8)≥80-6x(x-6)` ，首先展开并合并同类项：\\n\\\n- 先去掉括号得到 `-4x^2 + 5x - 3x^2 - 24x ≥ 80 - 6x^2 + 36x` 。\\n\\\n- 接着合并同类项得到 `-4x^2 + 5x - 3x^2 - 24x + 6x^2 - 36x ≥ 80` ，简化得到 `-55x ≥ 80` 。\\n\\\n- 最后求解不等式 `-55x ≥ 80` ，即得 `x ≤ -2` 。\\n\\\n此题考查了代数式的展开合并与不等式的求解，特别是需要注意合并同类项以及处理不等式方向的转换。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:36",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解决以下不等式：$3x - 5$ ≤ $4x + 2$.",
+   "options": [],
+   "answer": {
+    "value": "x ≥ -7",
+    "values": [
+     "x ≥ -7"
+    ],
+    "expected": "x ≥ -7",
+    "reference": "x ≥ -7"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解决步骤：\n1. 将所有含有x的项移动到不等式的一边，将常数项移动到另一边。\n2. 两边同时减去3x，得到：-5 ≤ x + 2。\n3. 减去3x是为了使右边仅含有x，这样左边只是常数项。\n4. 将2移到左边，两边同时减去2，得到：-7 ≤ x。\n5. 因为x的系数是正的，不等式符号方向不变。\n6. 隔离出变量x，得x ≥ -7。\n在移项和合并像项时，注意保持不等式的方向。在涉及负系数的情况下，需要改变不等式的符号方向，确保解出的x值满足原始不等式。考点：不等式的求解。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:50",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "（1）求解不等式：3（x+1）-4 < 2 + 5（x-3） （2）若（1）中的不等式的最大整数解是方程4x - bx = 6的解，求b的值。",
+   "options": [],
+   "answer": {
+    "value": "x < 17/8；b = 2",
+    "values": [
+     "x < 17/8",
+     "b = 2"
+    ],
+    "expected": "x < 17/8；b = 2",
+    "reference": "x < 17/8；b = 2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）首先展开括号，得到 3x + 3 - 4 < 2 + 5x - 15，然后移项合并同类项得到 -2x < -16，最后系数化为1得到 x < 17/8。这是不等式的解。 （2）根据不等式x < 17/8的最大整数解是2，将x = 2代入方程4x - bx = 6中得到 8 - 2b = 6，解得 b = 2。因此，我们解决了两个问题：解出了给定的不等式并确定了其最大整数解，然后利用这个解确定了方程中未知数b的值。涉及的考点有：1. 一元一次不等式的解法；2. 一元一次方程的解法；3. 不等式的整数解。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:54",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知${{\\left( x+2 \\right)}^{2}}+\\left| 2x+y+k \\right|=0$，y是负数，求k的取值范围。",
+   "options": [],
+   "answer": {
+    "value": "k>4",
+    "values": [
+     "k>4"
+    ],
+    "expected": "k>4",
+    "reference": "k>4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由于$|任何数|=0$的唯一解是0，所以当非负数的平方与绝对值的和为0时，该非负数和绝对值必然都为0。根据${{左(x+2右)}^2}+左|2x+y+k右|=0$的定义，可以得出：\n1. ${{左(x+2右)}^2}=0$，由此可以解得 x=-2。\n2. 左|2x+y+k右|=0，从中可以得出 2x+y+k=0。\n将x=-2代入该方程，可得y=-4-k。由于题目要求y是负数，根据不等式y4。因此，该题对k的取值范围进行了清晰的分析，主要是利用了不等式的基本性质和解法。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1740",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若关于x的方程$\frac{1}{3}$mx - $\frac{7}{4}$ = $\frac{1}{3}$ (x - $\frac{5}{4}$) 存在负整数解，求整数m的值。",
+   "options": [],
+   "answer": {
+    "value": "0；-1",
+    "values": [
+     "0",
+     "-1"
+    ],
+    "expected": "0；-1",
+    "reference": "0；-1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】首先解决关于x的线性方程，表达式得出x的值；然后根据x为负整数的条件，设置m的范围；最后解不等式得到m的具体整数值。【详解】右移项得到$\frac{1}{3}mx - \frac{1}{3}(x - \frac{5}{4}) = \frac{7}{4}$；化简得到方程$\frac{1}{3}mx - \frac{1}{3}x + \frac{5}{12} = \frac{7}{4}$；整理合并同类项，可得$x = \frac{3}{m - 1}$；题目要求x为负整数，故$\frac{3}{m - 1} < 0$；由此可知，m - 1必须小于0，即m < 1；由于m为整数，那么整数m的可能值为0或更小的整数；结合上述不等式，m的值可以是0或-1。【点评】本题核心在于解线性方程和利用不等式解题，重点在于精确运用方程和不等式的性质进行推理。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "解一元一次方程（三）——去分母",
+     "求一元一次不等式的解集"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2132",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：在数轴上，原点为O，点A和点B分别表示的数为-2和4，点P是数轴上的任意一点。如果PA≥PB，则点P是线段AB的关联点。\n（1）点C、点D、点E分别表示-5、-1、9。在这三个点中，线段AB的关联点是 __ 。\n（2）点F和点G分别表示数a和b（a __ 。（用含a、b的代数式表示）\n（3）点M从A点出发，以每秒3个单位长度沿数轴向右运动，同时点N从点B出发，以每秒2个单位长度沿数轴向右运动。设运动时间为t，当点M和点N都是线段AB的关联点，且ON=2OM时，请直接写出t的值。",
+   "options": [],
+   "answer": {
+    "value": "E点；$(a+b)/2$；2",
+    "values": [
+     "E点",
+     "$(a+b)/2$",
+     "2"
+    ],
+    "expected": "E点；$(a+b)/2$；2",
+    "reference": "E点；$(a+b)/2$；2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）要判断点C、D、E哪些是线段AB的关联点，需要比较点A和点B到这些点的距离。因为关联点到线段两端点的距离是离远的端点更远，离近的端点更近。\n①对于点C（-5）：CA=|-5-(-2)|=3，CB=|4-(-5)|=9。CAEB，所以E点是线段AB的关联点。\n结论：点E是线段AB的关联点。\n（2）如果点P是线段FG的关联点，P点到F和G两点的距离满足PA≥PB。设点P表示的数为x，有：x-a≥b-x。解这个不等式得到线段FG关联点P的可能位置，即x≥(a+b)/2。因此，点P的最小值为(a+b)/2。\n（3）已知点M、N的移动速度分别为每秒3个单位长度和每秒2个单位长度，时间为t秒。所以M表示的数为-2+3t，N表示的数为4+2t。关联点定义要求：3t≥(4+2)-3t，简化得t≥1。点N与点M的关系为ON=2OM，代入数值得4+2t=2|2-3t|。解这个方程得t=2。综上，点P线段AB的关联点是E，点P最小值为(a+b)/2，时间t的值为2。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "一元一次不等式组应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

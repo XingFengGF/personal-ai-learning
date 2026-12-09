@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:6f35b6fd46374be4a8591eee27daace2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在无理数$$\\sqrt{5}$$，$$\\sqrt{6}$$，$$\\sqrt{7}$$，$$\\sqrt{8}$$中，介于$$\\frac{\\sqrt{8}+1}{2}$$与$$\\frac{\\sqrt{26}+1}{2}$$之间的数有（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$个"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$\\sqrt{8}\\textless{}\\sqrt{9}=3$$，  所以$$\\frac{\\sqrt{8}+1}{2}\\textless{}\\frac{3+1}{2}=2$$．  因为$$\\sqrt{26}\\textgreater\\sqrt{25}=5$$，  所以$$\\frac{\\sqrt{26}+1}{2}\\textgreater\\frac{5+1}{2}=3$$．  因为无理数$$\\sqrt{5}$$，$$\\sqrt{6}$$，$$\\sqrt{7}$$，$$\\sqrt{8}$$都介于$$2$$与$$3$$之间，  所以在无理数$$\\sqrt{5}$$，$$\\sqrt{6}$$，$$\\sqrt{7}$$，$$\\sqrt{8}$$中，介于$$\\frac{\\sqrt{8}+1}{2}$$与$$\\frac{\\sqrt{26}+1}{2}$$之间的数有$$4$$个．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "无理数大小的比较",
+    "knowledge_points": [
+     "无理数大小的比较"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:c46ecf0a3cbf4fad9d667cd7b189a900",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$x=\\frac{4}{\\sqrt{5}+3}$$，$$y=\\sqrt{5}-3$$，则$$x$$，$$y$$的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$x\\textgreater y$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x\\geqslant y$$"
+    },
+    {
+     "key": "C",
+     "text": "$$x\\textless{}y$$"
+    },
+    {
+     "key": "D",
+     "text": "$$x=y$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$x=\\frac{4}{\\sqrt{5}+3}=\\frac{4(\\sqrt{5}-3)}{(\\sqrt{5}+3)(\\sqrt{5}-3)}=-(\\sqrt{5}-3)=3-\\sqrt{5}\\textgreater0$$，  $$y=\\sqrt{5}-3\\textless{}0$$，  ∴$$x\\textgreater y$$，  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "无理数大小的比较",
+    "knowledge_points": [
+     "无理数大小的比较"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

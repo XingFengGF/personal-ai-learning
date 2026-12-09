@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:258acd0ce78d4125ab22c0739b27d907",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$y=a{{x}^{7}}+b{{x}^{5}}+c{{x}^{3}}+dx+e$$，其中$$a,b,c,d,e$$为常数，当$$x=2$$时，$$y=23$$；当$$x=-2$$时，$$y=-35$$，那么$$e$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$6$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-6$$"
+    },
+    {
+     "key": "C",
+     "text": "$$12$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-12$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题设知，当$$x=2$$时，  $$23={{2}^{7}}a+{{2}^{5}}b+{{2}^{3}}c+2d+e$$  当$$x=-2$$时，  $$-35={{\\left( -2 \\right)}^{7}}a+{{\\left( -2 \\right)}^{5}}b+{{\\left( -2 \\right)}^{3}}c+\\left( -2 \\right)d+e$$  由①+②，则得$$2e=-12$$，所以$$e=-6$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "根据解的等量关系解含参的二元一次方程组",
+    "knowledge_points": [
+     "根据解的等量关系解含参的二元一次方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

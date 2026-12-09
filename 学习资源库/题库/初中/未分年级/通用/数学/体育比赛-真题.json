@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:c041b9458f174cf68b3ce824d348d249",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "羽毛球单打比赛一共有$$6$$名选手参赛．每名选手只和其他选手比赛一次，没有平局．如果$$A$$选手赢了$$4$$场，$$B$$选手赢了$$3$$场，$$C$$选手赢了$$3$$场，$$D$$选手赢了$$2$$场，$$E$$选手赢了$$2$$场，那么第六位选手赢了场．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$3$$"
+    },
+    {
+     "key": "E",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由于有$$6$$名选手，总共有$$\\frac{6(6-1)}{2}=15$$场比赛．到目前为止，已经有$$4+3+3+2+2=14$$场比赛结束了（每场比赛一个人赢），所以第六位选手需要赢$$15-14=1$$场．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "体育比赛",
+    "knowledge_points": [
+     "体育比赛"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

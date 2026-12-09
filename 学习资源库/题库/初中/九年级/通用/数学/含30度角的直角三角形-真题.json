@@ -1,0 +1,788 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b1756eb5e8f840a2b81e6e955a6cbb89",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在正方形ABCD中，以BC为边作等边 $\\vartriangle BPC$ ，延长BP，CP分别交AD于点E，F，连接BD，DP，BD与CF相较于点H，给出下列结论： $①AE=\\frac {1}{2}CF$ ；​​​​​​​‌ $②ED{^{2}}=EP\\cdot EB$ ； $③\\vartriangle PFD$ ∽ $\\vartriangle PDB$ ； $④\\angle BPD=135{^{\\circ }}$ ，其中正确的是 $($ 　　 $)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$①②③④$"
+    },
+    {
+     "key": "B",
+     "text": "$②③$"
+    },
+    {
+     "key": "C",
+     "text": "$①②④$"
+    },
+    {
+     "key": "D",
+     "text": "$①③④$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because \\vartriangle BPC$ 是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore BP=PC=BC$ ， $\\angle PBC=\\angle PCB=\\angle BPC=60{^{\\circ }}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "在正方形ABCD中，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because AB=BC=CD$ ， $\\angle A=\\angle ADC=\\angle BCD=90{^{\\circ }}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle ABE=\\angle DCF=30{^{\\circ }}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AE=\\frac {1}{2}BE=\\frac {1}{2}CF$ ；故 $①$ 正确；"
+    },
+    {
+     "step": 7,
+     "text": "$\\because PC=CD$ ， $\\angle PCD=30{^{\\circ }}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle PDC=75{^{\\circ }}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle FDP=15{^{\\circ }}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because \\angle DBA=45{^{\\circ }}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle PBD=15{^{\\circ }}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle EDP=\\angle EBD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because \\angle DEP=\\angle DEP$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\vartriangle DEP$ ∽ $\\vartriangle BED$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\frac {EP}{ED}=\\frac {ED}{EB}$ ，即 $ED{^{2}}=EP\\cdot EB$ ，故 $②$ 正确；"
+    },
+    {
+     "step": 16,
+     "text": "$\\because \\angle FDP=\\angle PBD=15{^{\\circ }}$ ， $\\angle ADB=45{^{\\circ }}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\angle PDB=30{^{\\circ }}$ ，而 $\\angle DFP=60{^{\\circ }}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle PFD\\ne \\angle PDB$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\vartriangle PFD$ 与 $\\vartriangle PDB$ 不会相似；故 $③$ 错误；"
+    },
+    {
+     "step": 20,
+     "text": "$\\because \\angle PBD=15{^{\\circ }}$ ， $\\angle PBD=30{^{\\circ }}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\angle BPD=135{^{\\circ }}$ ，故 $④$ 正确；"
+    },
+    {
+     "step": 22,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "等边三角形的性质",
+     "正方形的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:45453861f3ce4558bf8f4a6e6d282f31",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图1， $\\angle DAB$ 是 $▱ABCD$ 的内角， $\\angle DAB=60{}^\\circ $ ，（1） $BF$ 平分 $\\angle ABC$ ，交 $AD$ 于点 $F$ ，过点 $A$ 作 $AG{\\rm{/}}{\\rm{/}}BF$ ，过点 $F$ 作 $FG{\\rm{/}}{\\rm{/}}AB$ ，判断四边形 $ABFG$ 的形状：；​​​​​​​‌（2）旋转 $\\angle DAB$ 到 $\\angle FAE$ ，如图2，边 $AE$ 交 $BC$ 于点 $E$ ，连接 $EF$ ，AE=AF．过点 $A$ 作 $AG{\\rm{/}}{\\rm{/}}EF$ ，过点 $F$ 作 $FG{\\rm{/}}{\\rm{/}}AE$ ．问： $BF$ 是否平分 $\\angle ABC$ ．若是请证明，若不是请说明理由．（3）四边形 $AEFG$ 在（2）的条件下，若恰好 $EG{\\rm{/}}{\\rm{/}}AB$ ，如图3．连接 $DG$ 并延长，交 $BA$ 的延长线于点 $H$ ．求证： $BC=3AB$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1）菱形；（2） $BF$ 平分 $\\angle ABC$ ；理由见解析；（3）证明见解析",
+    "values": [
+     "（1）菱形；（2） $BF$ 平分 $\\angle ABC$ ；理由见解析；（3）证明见解析"
+    ],
+    "expected": "（1）菱形；（2） $BF$ 平分 $\\angle ABC$ ；理由见解析；（3）证明见解析",
+    "reference": "（1）菱形；（2） $BF$ 平分 $\\angle ABC$ ；理由见解析；（3）证明见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵ $AG{\\rm{/}}{\\rm{/}}BF$ ， $FG{\\rm{/}}{\\rm{/}}AB$"
+    },
+    {
+     "step": 2,
+     "text": "∴四边形ABFG为平行四边形"
+    },
+    {
+     "step": 3,
+     "text": "∵ $▱ABCD$ 中， $\\angle DAB=60{}^\\circ $"
+    },
+    {
+     "step": 4,
+     "text": "∴∠ABC=180°－∠DAB=120°"
+    },
+    {
+     "step": 5,
+     "text": "∵ $BF$ 平分 $\\angle ABC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠ABF= $\\frac {1}{2}\\angle ABC$ =60°"
+    },
+    {
+     "step": 7,
+     "text": "∴∠AFB=180°－∠ABF－∠FAB=60°"
+    },
+    {
+     "step": 8,
+     "text": "∴△FAB为等边三角形"
+    },
+    {
+     "step": 9,
+     "text": "∴BF=BA"
+    },
+    {
+     "step": 10,
+     "text": "∴四边形ABFG为菱形"
+    },
+    {
+     "step": 11,
+     "text": "故答案为：菱形；"
+    },
+    {
+     "step": 12,
+     "text": "（2）答： $BF$ 平分 $\\angle ABC$"
+    },
+    {
+     "step": 13,
+     "text": "理由：过点 $F$ 作 $FN\\bot AB$ 于N，作 $FM\\bot BC$ 于M"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle FNA=\\angle FME=90{}^\\circ $"
+    },
+    {
+     "step": 16,
+     "text": "∵由题意得： $\\angle FAE=\\angle DAB=60{}^\\circ $ ， AE=AF"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\Delta FAE$ 是等边三角形"
+    },
+    {
+     "step": 18,
+     "text": "∴ $AE=EF=AF$"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle FAN=\\angle FAE+\\angle EAB=60{}^\\circ +\\angle EAB$"
+    },
+    {
+     "step": 20,
+     "text": "∵ $\\angle AEM=\\angle EAB+\\angle ABC$"
+    },
+    {
+     "step": 21,
+     "text": "即： $\\angle AEF+\\angle FEM=\\angle EAB+\\angle ABC$"
+    },
+    {
+     "step": 22,
+     "text": "∵在 $▱ABCD$ 中， $\\angle DAB=60{}^\\circ $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle ABC=120{}^\\circ $"
+    },
+    {
+     "step": 24,
+     "text": "∴ $60{}^\\circ +\\angle FEM=\\angle EAB+120{}^\\circ $"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle FEM=\\angle EAB+120{}^\\circ -60{}^\\circ =\\angle EAB+60{}^\\circ $"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle FAN=\\angle FEM$"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\Delta FAN\\cong \\Delta FEM$"
+    },
+    {
+     "step": 28,
+     "text": "∴ $FN=FM$"
+    },
+    {
+     "step": 29,
+     "text": "又∵ $FN\\bot AB$ ，作 $FM\\bot BC$"
+    },
+    {
+     "step": 30,
+     "text": "∴ $BF$ 平分 $\\angle ABC$"
+    },
+    {
+     "step": 31,
+     "text": "（3）∵ $AG{\\rm{/}}{\\rm{/}}EF$ ， $FG{\\rm{/}}{\\rm{/}}AE$"
+    },
+    {
+     "step": 32,
+     "text": "∴四边形 $AEFG$ 是平行四边形"
+    },
+    {
+     "step": 33,
+     "text": "∵由（2）知 $AE=EF$"
+    },
+    {
+     "step": 34,
+     "text": "∴平行四边形 $AEFG$ 是菱形"
+    },
+    {
+     "step": 35,
+     "text": "∴ $EG\\bot FA$"
+    },
+    {
+     "step": 36,
+     "text": "∵ $EG{\\rm{/}}{\\rm{/}}AB$"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle FAB=90{}^\\circ $"
+    },
+    {
+     "step": 38,
+     "text": "∵ $\\angle FAE=\\angle FEA=\\angle DAB=\\angle GFA=\\angle FGA=\\angle GAF=60{}^\\circ $"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\angle FAD=\\angle AGE=\\angle EAB=\\angle OEA=30{}^\\circ $ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle GAD=90{}^\\circ $ ， $\\angle DAE=30{}^\\circ $"
+    },
+    {
+     "step": 41,
+     "text": "设 $AD$ 、 $EG$ 交于点 $O$"
+    },
+    {
+     "step": 43,
+     "text": "在 $Rt\\Delta GAO$ 中， $GO=2OA$"
+    },
+    {
+     "step": 44,
+     "text": "∵ $EG{\\rm{/}}{\\rm{/}}AB$ ， $DH{\\rm{/}}{\\rm{/}}AE$"
+    },
+    {
+     "step": 45,
+     "text": "∴四边形 $AHGE$ 为平行四边形"
+    },
+    {
+     "step": 46,
+     "text": "∴ $AH=GE$"
+    },
+    {
+     "step": 47,
+     "text": "∵ $EG{\\rm{/}}{\\rm{/}}AB$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∵四边形 $ABCD$ 为平行四边形"
+    },
+    {
+     "step": 49,
+     "text": "∴ $AD{\\rm{/}}{\\rm{/}}BC$ ， $AD=BC$"
+    },
+    {
+     "step": 50,
+     "text": "∴四边形 $OABE$ 为平行四边形，"
+    },
+    {
+     "step": 51,
+     "text": "又∵ $\\angle DAE=\\angle OEA=30{}^\\circ $"
+    },
+    {
+     "step": 52,
+     "text": "∴ $OE=OA=AB=BE$"
+    },
+    {
+     "step": 53,
+     "text": "∴ $AH=EG=OG+OE=2OA+AB=2AB+AB=3AB$"
+    },
+    {
+     "step": 54,
+     "text": "∵ $EG\\bot FA$ ， $\\angle GFA=60{}^\\circ $"
+    },
+    {
+     "step": 55,
+     "text": "∴ $\\angle H=30{}^\\circ $ ，"
+    },
+    {
+     "step": 56,
+     "text": "∵ $\\angle DAB=\\angle H+\\angle HDA=60{}^\\circ $"
+    },
+    {
+     "step": 57,
+     "text": "∴ $\\angle HDA=30{}^\\circ $"
+    },
+    {
+     "step": 58,
+     "text": "∴ $AH=AD$"
+    },
+    {
+     "step": 59,
+     "text": "∴ $BC=AD=AH=3AB$"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "等边三角形的判定与性质",
+     "平行四边形的判定与性质",
+     "菱形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:12c4ff18e952489aae3bc91ff7f7d4b4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一艘轮船在小岛 $A$ 的北偏东 $60{}^\\circ $ 方向距小岛 $60$ 海里的 $B$ 处，沿正西方向航行 $3$ 小时后到达小岛的北偏西 $45{}^\\circ $ 的 $C$ 处，则该船行驶的速度为海里/小时．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({10+10\\sqrt {3}}\\right )$",
+    "expected": "$\\left ({10+10\\sqrt {3}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，过点A作 $AD\\bot BC$ 于点D，"
+    },
+    {
+     "step": 2,
+     "text": "由题意得： $\\angle BAD=60{}^\\circ ,\\angle CAD=45{}^\\circ $ ， $AB=60$ 海里，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 在 $\\mathrm{R}\\mathrm{t}△ABD$ 中， $\\angle B=90{}^\\circ -\\angle BAD=30{}^\\circ $ ， $AB=60$ 海里，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AD=\\frac {1}{2}AB=30$ 海里， $BD=\\sqrt {AB{^{2}}-AD{^{2}}}=30\\sqrt {3}$ 海里，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $ 在 $Rt△ACD$ 中， $\\angle CAD=45{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore Rt\\mathrm{△}ACD$ 是等腰直角三角形，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore CD=AD=30$ 海里，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore BC=CD+BD=(30+30\\sqrt {3})$ 海里，"
+    },
+    {
+     "step": 9,
+     "text": "则该船行驶的速度为 $\\frac {BC}{3}=\\left ({10+10\\sqrt {3}}\\right )$ 海里/小时，"
+    },
+    {
+     "step": 10,
+     "text": "故答案为： $\\left ({10+10\\sqrt {3}}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "方位角",
+     "等腰三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7cbc7e2a7a004939b973c65b9fbd70ab",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle C=90{}^\\circ $ ， $\\angle A=30{}^\\circ $ ， $BC=1$ ，以点B为圆心，以BC长度为半径作弧，交BA于点D，以点C为圆心，以大于 $\\frac {1}{2}CD$ 为半径作弧，接着再以点D为圆心，以相同长度为半径作弧，两弧交于点E，作射线BE交CA于点F，以点B为圆心，以BF为长度作弧，交BA于点G，则阴影部分的面积为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {\\sqrt {3}}{3}-\\frac {{\\rm{π}}}{9}$",
+    "expected": "$\\frac {\\sqrt {3}}{3}-\\frac {{\\rm{π}}}{9}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由作图可知，BE平分 $∠ABC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because \\angle C=90{}^\\circ $ ， $\\angle A=30{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle CBA=90{}^\\circ -30{}^\\circ =60{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle CBF=\\angle FBA=30{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because BC=1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore CF=BC\\cdot {\\tan}30{}^\\circ =\\frac {\\sqrt {3}}{3}$ ， $AC=BC\\cdot {\\tan}60{}^\\circ =\\sqrt {3}$ ， $BF=2CF=\\frac {2\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $S{{}_{阴}}=S{{}_{△ABF}}$ -S_{扇形}BGF"
+    },
+    {
+     "step": 8,
+     "text": "${\\rm =}\\frac {1}{2}\\times \\frac {2\\sqrt {3}}{3}\\times 1-\\frac {30{\\rm{π}}\\cdot {\\left({\\frac {2\\sqrt {3}}{3}}\\right)^{2}}}{360}=\\frac {\\sqrt {3}}{3}-\\frac {{\\rm{π}}}{9}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "扇形面积的计算",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b7b2dde6d03144b6a3bc3cd8b2e8155a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知 ${\\rm{R}}{\\rm{t}}Δ{\\rm{O}}{\\rm{A}}{\\rm{B}}$ ， $\\angle OAB=90{}^\\circ $ ， $\\angle ABO=30{}^\\circ $ ，斜边 $OB=4$ ，将 ${\\rm{R}}{\\rm{t}}Δ{\\rm{O}}{\\rm{A}}{\\rm{B}}$ 绕点 $O$ 顺时针旋转 $60{}^\\circ $ ，如图1，连接 $BC$ ．（1）填空： $\\angle OBC=$${}^\\circ $ ；（2）如图1，连接 $AC$ ，作 $OP\\bot AC$ ，垂足为 $P$ ，求 $OP$ 的长度；（3）如图2，点 $M$ ， $N$ 同时从点 $O$ 出发，在 $ΔOCB$ 边上运动， $M$ 沿 $O\\to C\\to B$ 路径匀速运动， $N$ 沿 $O\\to B\\to C$ 路径匀速运动，当两点相遇时运动停止，已知点 $M$ 的运动速度为1.​​​​​​​‌5单位 $/$ 秒，点 $N$ 的运动速度为1单位 $/$ 秒，设运动时间为 $x$ 秒， $\\Delta OMN$ 的面积为 $y$ ，求当 $x$ 为何值时 $y$ 取得最大值？最大值为多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）60；（2） $\\frac {2\\sqrt {21}}{7}$ ；（3）x$=\\frac {8}{3}$ 时，y有最大值，最大值 $=\\frac {8\\sqrt {3}}{3}$ ．",
+    "values": [
+     "（1）60；（2） $\\frac {2\\sqrt {21}}{7}$ ；（3）x$=\\frac {8}{3}$ 时，y有最大值，最大值 $=\\frac {8\\sqrt {3}}{3}$ ．"
+    ],
+    "expected": "（1）60；（2） $\\frac {2\\sqrt {21}}{7}$ ；（3）x$=\\frac {8}{3}$ 时，y有最大值，最大值 $=\\frac {8\\sqrt {3}}{3}$ ．",
+    "reference": "（1）60；（2） $\\frac {2\\sqrt {21}}{7}$ ；（3）x$=\\frac {8}{3}$ 时，y有最大值，最大值 $=\\frac {8\\sqrt {3}}{3}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由旋转性质可知：OB＝OC，∠BOC＝60°，"
+    },
+    {
+     "step": 2,
+     "text": "∴△OBC是等边三角形，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠OBC＝60°．"
+    },
+    {
+     "step": 4,
+     "text": "故答案为60．"
+    },
+    {
+     "step": 5,
+     "text": "（2）如图1中．"
+    },
+    {
+     "step": 7,
+     "text": "∵OB＝4，∠ABO＝30°，"
+    },
+    {
+     "step": 8,
+     "text": "∴OA$=\\frac {1}{2}$OB＝2，AB$=\\sqrt {3}$OA＝2 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴S_{△}_{AOC}$=\\frac {1}{2}$ •OA•AB$=\\frac {1}{2}\\times $ 2×2 $\\sqrt {3}=2\\sqrt {3}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∵△BOC是等边三角形，"
+    },
+    {
+     "step": 11,
+     "text": "∴∠OBC＝60°，∠ABC＝∠ABO+∠OBC＝90°，"
+    },
+    {
+     "step": 12,
+     "text": "∴AC$=\\sqrt {AB{^{2}}+BC{^{2}}}=2\\sqrt {7}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴OP$=\\frac {2S{{}_{\\vartriangle AOC}}}{AC}=\\frac {4\\sqrt {3}}{2\\sqrt {7}}=\\frac {2\\sqrt {21}}{7}$ ．"
+    },
+    {
+     "step": 14,
+     "text": "（3）①当0＜x$\\leqslant \\frac {8}{3}$ 时，M在OC上运动，N在OB上运动，此时过点N作NE⊥OC且交OC于点E．"
+    },
+    {
+     "step": 16,
+     "text": "则NE＝ON•sin60° $=\\frac {\\sqrt {3}}{2}$x，"
+    },
+    {
+     "step": 17,
+     "text": "∴S_{△}_{OMN}$=\\frac {1}{2}$ •OM•NE$=\\frac {1}{2}\\times $ 1.5x$\\times \\frac {\\sqrt {3}}{2}$x，"
+    },
+    {
+     "step": 18,
+     "text": "∴y$=\\frac {3\\sqrt {3}}{8}$x^{2}，"
+    },
+    {
+     "step": 19,
+     "text": "∴x$=\\frac {8}{3}$ 时，y有最大值，最大值 $=\\frac {8\\sqrt {3}}{3}$ ．"
+    },
+    {
+     "step": 20,
+     "text": "②当 $\\frac {8}{3}＜$x⩽4时，M在BC上运动，N在OB上运动．"
+    },
+    {
+     "step": 22,
+     "text": "作MH⊥OB于H．"
+    },
+    {
+     "step": 23,
+     "text": "则BM＝8﹣1.5x，MH＝BM•sin60° $=\\frac {\\sqrt {3}}{2}$ （8﹣1.5x），"
+    },
+    {
+     "step": 24,
+     "text": "∴y$=\\frac {1}{2}\\times $ON×MH$=-\\frac {3\\sqrt {3}}{8}$x^{2}+2 $\\sqrt {3}$x．"
+    },
+    {
+     "step": 25,
+     "text": "当x$=\\frac {8}{3}$ 时，y取最大值，y$＜\\frac {8\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "③当4＜x⩽4.8时，M、N都在BC上运动，"
+    },
+    {
+     "step": 28,
+     "text": "作OG⊥BC于G．MN＝12﹣2.5x，OG＝AB＝2 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴y$=\\frac {1}{2}$ •MN•OG＝12 $\\sqrt {3}-\\frac {5\\sqrt {3}}{2}$x，"
+    },
+    {
+     "step": 30,
+     "text": "当x＝4时，y有最大值，最大值＝2 $\\sqrt {3}$ ．"
+    },
+    {
+     "step": 31,
+     "text": "综上所述：y有最大值，最大值为 $\\frac {8\\sqrt {3}}{3}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "平面图形",
+     "等边三角形的判定与性质",
+     "四边形综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f500b30ed75a4777bca39e47fae13bbd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB\\mathrm{=}90{}\\degree $ ．阅读以下作图步骤：①分别以点 $A，C$ 为圆心，大于 $\\frac {1}{2}AC$ 的长为半径作弧，两弧相交于点 $M，N$ ；​​​​​​​‌②作直线 $MN$ ，交 $AB$ 于点 $D$ ，交 $AC$ 于点 $E$ ，连接 $CD$ ．根据以上作图，下列结论不一定正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$AD=CD$"
+    },
+    {
+     "key": "B",
+     "text": "$AB=2CD$"
+    },
+    {
+     "key": "C",
+     "text": "$AB=2BC$"
+    },
+    {
+     "key": "D",
+     "text": "$S{{}_{\\mathrm{△}ABC}}=4S{{}_{\\mathrm{△}ADE}}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由作图可得： $MN$ 垂直平分 $AC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AD=CD$ ， $AE=CE=\\frac {1}{2}AC$ ， $DE⊥AC$ ，故A正确，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\angle ACB=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore DE\\mathrm{/\\mskip-4mu/}BC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\frac {AD}{BD}=\\frac {AE}{EC}=1$ ， $\\vartriangle ADE∽\\vartriangle ABC$"
+    },
+    {
+     "step": 6,
+     "text": "$∴D$ 为 $AB$ 的中点，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore AD=BD=CD$ ， $\\frac {S{{}_{\\vartriangle ADE}}}{S{{}_{\\vartriangle ABC}}}={\\left({\\frac {AE}{AC}}\\right)^{2}}=\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $AB=2CD$ ， $S{{}_{\\mathrm{△}ABC}}=4S{{}_{\\mathrm{△}ADE}}$ ，故B、D正确，不符合题意；"
+    },
+    {
+     "step": 9,
+     "text": "当 $\\angle A=30{}\\degree $ 时， $AB=2BC$ ，故C不一定正确，符合题意；"
+    },
+    {
+     "step": 10,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "含30度角的直角三角形",
+    "knowledge_points": [
+     "含30度角的直角三角形",
+     "相似三角形的判定与性质综合",
+     "线段垂直平分线的性质",
+     "尺规作图——作线段垂直平分线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

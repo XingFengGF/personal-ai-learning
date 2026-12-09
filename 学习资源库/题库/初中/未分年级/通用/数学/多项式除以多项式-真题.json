@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ba51df32a06a4d0fb8b1685e2cf0d7c1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$\\frac{x}{3y}=\\frac{y}{2x-5y}=\\frac{6x-15y}{x}$$，则$$\\frac{4{{x}^{2}}-5xy+6{{y}^{2}}}{{{x}^{2}}-2xy+3{{y}^{2}}}$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{9}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{9}{4}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$5$$"
+    },
+    {
+     "key": "D",
+     "text": "$$6$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，我们可以利用已知的三个相等的分式，求出$$x$$，$$y$$之间的关系：  由$$\\frac{x}{3y}=\\frac{y}{2x-5y}$$，得到$$2{{x}^{2}}-5xy-3{{y}^{2}}=0$$，将$$2{{x}^{2}}-5xy-3{{y}^{2}}$$进行因式分解得到：  $$2{{x}^{2}}-5xy-3{{y}^{2}}=\\left( x-3y \\right)\\left( 2x+y \\right)=0$$，  $$\\therefore $$$$x=3y$$或$$y=-2x$$．  若$$y=-2x$$，$$\\frac{6x-15y}{x}=36$$，而$$\\frac{x}{3y}=\\frac{1}{6}$$，  $$\\therefore $$$$\\frac{y}{2x-5y}\\ne \\frac{6x-15y}{x}$$．  若$$x=3y$$，则$$\\frac{x}{3y}=\\frac{y}{2x-5y}=\\frac{6x-15y}{x}=1$$，  $$\\therefore $$$$x=3y$$．  将$$x=3y$$代入分式中得：$$\\frac{4{{x}^{2}}-5xy+6{{y}^{2}}}{{{x}^{2}}-2xy+3{{y}^{2}}}=\\frac{36{{y}^{2}}-15{{y}^{2}}+6{{y}^{2}}}{9{{y}^{2}}-6{{y}^{2}}+3{{y}^{2}}}=\\frac{9}{2}$$．\n由已知条件知$$x\\ne 0$$，$$y\\ne 0$$，\n把已知等式变形并利用等比消去$$y$$，\n得$$\\frac{25x}{75y}=\\frac{15y}{30x-75y}=\\frac{6x-15y}{x}$$\n$$=\\frac{25x+15y+\\left( 6x-15y \\right)}{75y+\\left( 30x-75y \\right)+x}$$\n$$=\\frac{31x}{31x}$$\n$$=1$$，\n则$$x=3y$$，\n故$$\\frac{4{{x}^{2}}-5xy+6{{y}^{2}}}{{{x}^{2}}-2xy+3{{y}^{2}}}$$\n$$=\\frac{36{{y}^{2}}-15{{y}^{2}}+6{{y}^{2}}}{9{{y}^{2}}-6{{y}^{2}}+3{{y}^{2}}}$$\n$$=\\frac{27{{y}^{2}}}{6{{y}^{2}}}$$\n$$=\\frac{9}{2}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "多项式除以多项式",
+    "knowledge_points": [
+     "多项式除以多项式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

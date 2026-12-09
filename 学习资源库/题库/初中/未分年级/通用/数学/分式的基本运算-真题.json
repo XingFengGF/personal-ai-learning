@@ -1,0 +1,310 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:89716494f9cc4cfdb2146796b3d85fe6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若代数式$$\\frac{\\sqrt{2010-x}}{\\textbar x\\textbar-2009}$$有意义，则$$x$$的取值范围是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$x\\leqslant 2010$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x\\leqslant 2010$$，且$$x\\ne \\pm 2009$$"
+    },
+    {
+     "key": "C",
+     "text": "$$x\\leqslant 2010$$，且$$x\\ne 2009$$"
+    },
+    {
+     "key": "D",
+     "text": "$$x\\leqslant 2010$$，且$$x\\ne -2009$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意，得$$\\begin{cases}2010-x\\geqslant 0    \\textbar x\\textbar-2009\\ne 0    \\end{cases}$$，  解得$$x\\leqslant 2010$$，且$$x\\ne \\pm 2009$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式的基本运算",
+    "knowledge_points": [
+     "分式的基本运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:832be9de6c9c402ebd43bc3a29babebf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a$$，$$b$$是不相等的任意正数，又$$x=\\frac{{{b}^{2}}+1}{a}$$，$$y=\\frac{{{a}^{2}}+1}{b}$$，则$$x$$，$$y$$这两个数一定（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "都不大于$$2$$"
+    },
+    {
+     "key": "B",
+     "text": "都不小于$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "至少有一个大于$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "至少有一个小于$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "令$$a=4$$，$$b=5$$，得到$$x=\\frac{13}{2}$$，$$y=\\frac{17}{5}$$，可排除$$\\text{A}$$，$$\\text{D}$$；  令$$a=1$$，$$b=2$$，得到$$x=5$$，$$y=1$$，可排除$$\\text{B}$$．  故只能选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式的基本运算",
+    "knowledge_points": [
+     "分式的基本运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:5bde5e2a120d40599cbf8d0881a1cac0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若分式$$\\frac{\\textbar x\\textbar-2}{3x-2}$$的值是负数，则$$x$$的取值范围是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{2}{3}\\textless{}x\\textless{}2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x\\textgreater\\frac{2}{3}$$或$$x\\textless{}-2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-2\\textless{}x\\textless{}2$$且$$x\\ne \\frac{2}{3}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{2}{3}\\textless{}x\\textless{}2$$或$$x\\textless{}-2$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为分式$$\\frac{\\textbar x\\textbar-2}{3x-2}$$的值为负，所以$$\\textbar x\\textbar-2$$和$$3x-2$$异号．  当$$3x-2\\textgreater0$$，即$$x\\textgreater\\frac{2}{3}$$时，应当有  $$\\left\\textbar{} x \\right\\textbar-2\\textless{}0$$，$$\\left\\textbar{} x \\right\\textbar\\textless{}2$$，解得$$-2\\textless{}x\\textless{} 2$$，  所以$$\\frac{2}{3}\\textless{}x\\textless{}2$$ ．  当$$3x-2\\textless{}0$$，即$$x\\textless{}\\frac{2}{3}$$时，应当有  $$\\left\\textbar{} x \\right\\textbar-2\\textgreater0$$，$$\\left\\textbar{} x \\right\\textbar\\textgreater2$$，解得$$x\\textgreater2$$或$$x\\textless{}-2$$，  所以$$x\\textless{}-2$$．  综上可知，$$x$$的取值范围是$$\\frac{2}{3}\\textless{}x\\textless{}2$$或$$x\\textless{}-2$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式的基本运算",
+    "knowledge_points": [
+     "分式的基本运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:e5b2e4bbeffa4f329086fd36df93a8c8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "化简分式$$\\left( x-y+\\frac{4xy}{x-y} \\right)\\left( x+y-\\frac{4xy}{x+y} \\right)$$的结果是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$${{y}^{2}}-{{x}^{2}}$$"
+    },
+    {
+     "key": "B",
+     "text": "$${{x}^{2}}-{{y}^{2}}$$"
+    },
+    {
+     "key": "C",
+     "text": "$${{x}^{2}}-4{{y}^{2}}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4{{x}^{2}}-{{y}^{2}}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式$$=\\left( x-y+\\frac{4xy}{x-y} \\right)\\left( x+y-\\frac{4xy}{x+y} \\right)$$  $$=\\frac{{{x}^{2}}-2xy+{{y}^{2}}+4xy}{x-y}\\cdot \\frac{{{x}^{2}}+2xy+{{y}^{2}}-4xy}{x+y}$$  $$=\\frac{{{(x+y)}^{2}}}{x-y}\\cdot \\frac{{{(x-y)}^{2}}}{x+y}$$  $$=(x+y)(x-y)$$  $$={{x}^{2}}-{{y}^{2}}$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式的基本运算",
+    "knowledge_points": [
+     "分式的基本运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:1cd76f8884a449519b1362fab3506651",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "要使分式$$\\frac{1}{\\frac{1-\\left\\textbar{} x \\right\\textbar}{\\left\\textbar{} x \\right\\textbar}}$$有意义，则$$x$$的取值范围是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$x\\ne 0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x\\ne 1$$且$$x\\ne 0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$x\\ne 0$$或$$x\\ne \\pm 1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$x\\ne 0$$且$$x\\ne \\pm 1$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要使分式$$\\frac{1}{\\frac{1-\\left\\textbar{} x \\right\\textbar}{\\left\\textbar{} x \\right\\textbar}}$$有意义，  必须使$$\\left\\textbar{} x \\right\\textbar\\ne 0$$， 且$$\\frac{1-\\left\\textbar{} x \\right\\textbar}{\\left\\textbar{} x \\right\\textbar}\\ne 0$$，  即$$x\\ne 0$$且$$1-\\left\\textbar{} x \\right\\textbar\\ne 0$$，  所以$$x$$的取值范围是$$x\\ne 0$$且$$x\\ne \\pm 1$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式的基本运算",
+    "knowledge_points": [
+     "分式的基本运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:3ac0af4ca727410c99b2a5444b83cf25",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设实数$$a$$，$$b$$，$$c$$满足：$$a+b+c=6$$，$${{a}^{2}}+{{b}^{2}}+{{c}^{2}}=4$$，则$$\\frac{{{a}^{2}}+{{b}^{2}}}{2-c}+\\frac{{{b}^{2}}+{{c}^{2}}}{2-a}+\\frac{{{c}^{2}}+{{a}^{2}}}{2-b}=$$．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$12$$"
+    },
+    {
+     "key": "B",
+     "text": "$$9$$"
+    },
+    {
+     "key": "C",
+     "text": "$$6$$"
+    },
+    {
+     "key": "D",
+     "text": "$$3$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$a+b+c=6$$，$${{a}^{2}}+{{b}^{2}}+{{c}^{2}}=4$$，  ∴$$\\frac{{{a}^{2}}+{{b}^{2}}}{2-c}+\\frac{{{b}^{2}}+{{c}^{2}}}{2-a}+\\frac{{{c}^{2}}+{{a}^{2}}}{2-b}$$  $$=\\frac{4-{{c}^{2}}}{2-c}+\\frac{4-{{a}^{2}}}{2-a}+\\frac{4-{{b}^{2}}}{2-b}$$  $$=2+c+2+a+2+b$$  $$=a+b+c+6$$  $$=6+6$$  $$=12$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式的基本运算",
+    "knowledge_points": [
+     "分式的基本运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

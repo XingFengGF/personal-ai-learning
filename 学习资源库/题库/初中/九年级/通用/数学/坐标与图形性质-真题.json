@@ -1,0 +1,701 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:38c8f6d42fb14ef7a40f5bc2e55c0529",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，正方形ABOC的两直角边分别在坐标轴的正半轴上，分别过OB，OC的中点D，E作AE，AD的平行线，相交于点F， 已知OB=8．（1）求证：四边形AEFD为菱形．（2）求四边形AEFD的面积．（3）若点P在x轴正半轴上(异于点D)，点Q在y轴上，平面内是否存在点G，使得以点A，P，Q，G为顶点的四边形与四边形AEFD相似？若存在，求点P的坐标；​​​​​​​‌若不存在，试说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2）48；（3）点P的坐标为(12，0)，(24，0)，( $\\frac {56}{9}$ ，0)，( $\\frac {8}{9}$ ，0)，(16，0)",
+    "values": [
+     "（1）证明见解析；（2）48；（3）点P的坐标为(12，0)，(24，0)，( $\\frac {56}{9}$ ，0)，( $\\frac {8}{9}$ ，0)，(16，0)"
+    ],
+    "expected": "（1）证明见解析；（2）48；（3）点P的坐标为(12，0)，(24，0)，( $\\frac {56}{9}$ ，0)，( $\\frac {8}{9}$ ，0)，(16，0)",
+    "reference": "（1）证明见解析；（2）48；（3）点P的坐标为(12，0)，(24，0)，( $\\frac {56}{9}$ ，0)，( $\\frac {8}{9}$ ，0)，(16，0)"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵DF∥AE，EF∥AD，"
+    },
+    {
+     "step": 2,
+     "text": "∴四边形AEFD是平行四边形."
+    },
+    {
+     "step": 3,
+     "text": "∵四边形ABOC是正方形，"
+    },
+    {
+     "step": 4,
+     "text": "∴OB＝OC＝AB＝AC，∠ACE＝∠ABD＝90°."
+    },
+    {
+     "step": 5,
+     "text": "∵点D，E是OB，OC的中点，"
+    },
+    {
+     "step": 6,
+     "text": "∴CE＝BD，"
+    },
+    {
+     "step": 7,
+     "text": "∴△ACE≌△ABD(SAS)，"
+    },
+    {
+     "step": 8,
+     "text": "∴AE＝AD，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $▱AEFD$ 是菱形"
+    },
+    {
+     "step": 10,
+     "text": "（2）如图1，连结DE"
+    },
+    {
+     "step": 11,
+     "text": "∵S_{△A}_{BD}＝ $\\frac {1}{2}$ AB·BD＝ $\\frac {1}{2}\\times 8\\times 4{\\rm{=}}{\\rm{1}}{\\rm{6}}$ ， S_{△ODE}＝ $\\frac {1}{2}$ OD·OE＝ $\\frac {1}{2}\\times 4\\times 4{\\rm{=}}8$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴S_{△AED}＝S_{正方形}_{ABOC}－2 S_{△ABD}－ S_{△ODE}＝64－2 $\\times 16$ －8＝24，"
+    },
+    {
+     "step": 13,
+     "text": "∴S_{菱形}_{AEFD}＝2S_{△AED}＝48"
+    },
+    {
+     "step": 14,
+     "text": "（3）由图1，连结AF与DE相交于点K，易得△ADK的两直角边之比为1:3"
+    },
+    {
+     "step": 16,
+     "text": "1）当AP为菱形一边时，点Q在x轴上方，有图2、图3两种情况："
+    },
+    {
+     "step": 17,
+     "text": "如图2，AG与PQ交于点H，"
+    },
+    {
+     "step": 19,
+     "text": "∵菱形PAQG∽菱形ADFE，"
+    },
+    {
+     "step": 20,
+     "text": "∴△APH的两直角边之比为1:3"
+    },
+    {
+     "step": 21,
+     "text": "过点H作HN⊥x轴于点N，交AC于点M，设AM=t"
+    },
+    {
+     "step": 22,
+     "text": "∵HN∥OQ，点H是PQ的中点，"
+    },
+    {
+     "step": 23,
+     "text": "∴点N是OP中点，"
+    },
+    {
+     "step": 24,
+     "text": "∴HN是△OPQ的中位线，"
+    },
+    {
+     "step": 25,
+     "text": "∴ON＝PN＝8－t"
+    },
+    {
+     "step": 26,
+     "text": "又∵∠1＝∠3＝90°－∠2，∠PNH＝∠AMH＝90°，"
+    },
+    {
+     "step": 27,
+     "text": "∴△HMA∽△PNH，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\frac {AM}{HN}$ ＝ $\\frac {MH}{PN}$ ＝ $\\frac {1}{3}$  ，"
+    },
+    {
+     "step": 29,
+     "text": "∴HN＝3AM＝3t，"
+    },
+    {
+     "step": 30,
+     "text": "∴MH＝MN－NH＝8－3t."
+    },
+    {
+     "step": 31,
+     "text": "∵PN＝3MH，"
+    },
+    {
+     "step": 32,
+     "text": "∴8－t =3(8－3t)，解得t＝2"
+    },
+    {
+     "step": 33,
+     "text": "∴OP＝2ON＝2(8－t)＝12"
+    },
+    {
+     "step": 34,
+     "text": "∴点P的坐标为(12，0)"
+    },
+    {
+     "step": 35,
+     "text": "如图3，△APH的两直角边之比为1:3"
+    },
+    {
+     "step": 36,
+     "text": "过点H作HI⊥y轴于点I，过点P作PN⊥x轴交IH于点N，延长BA交IN于点M"
+    },
+    {
+     "step": 38,
+     "text": "∵∠1＝∠3＝90°－∠2，∠AMH＝∠PNH，"
+    },
+    {
+     "step": 39,
+     "text": "∴△AMH∽△HNP，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\frac {AM}{HN}$ ＝ $\\frac {MH}{PN}$ ＝ $\\frac {1}{3}$ ，设MH＝t，"
+    },
+    {
+     "step": 41,
+     "text": "∴PN＝3MH＝3t，"
+    },
+    {
+     "step": 42,
+     "text": "∴AM＝BM－AB＝3t－8，"
+    },
+    {
+     "step": 43,
+     "text": "∴HN＝3AM＝3(3t－8) ＝9t－24"
+    },
+    {
+     "step": 44,
+     "text": "又∵HI是△OPQ的中位线，"
+    },
+    {
+     "step": 45,
+     "text": "∴OP＝2IH，"
+    },
+    {
+     "step": 46,
+     "text": "∴HI＝HN，"
+    },
+    {
+     "step": 47,
+     "text": "∴8＋t＝9t－24，解得 t＝4"
+    },
+    {
+     "step": 48,
+     "text": "∴OP＝2HI＝2(8＋t)＝24，"
+    },
+    {
+     "step": 49,
+     "text": "∴点P的坐标为(24，0)"
+    },
+    {
+     "step": 50,
+     "text": "2）当AP为菱形一边时，点Q在x轴下方，有图4、图5两种情况："
+    },
+    {
+     "step": 51,
+     "text": "如图4，△PQH的两直角边之比为1:3"
+    },
+    {
+     "step": 52,
+     "text": "过点H作HM⊥y轴于点M，过点P作PN⊥HM于点N"
+    },
+    {
+     "step": 54,
+     "text": "∵MH是△QAC的中位线，"
+    },
+    {
+     "step": 55,
+     "text": "∴HM＝ $\\frac {AC}{2}$ ＝4"
+    },
+    {
+     "step": 56,
+     "text": "又∵∠1＝∠3＝90°－∠2，∠HMQ＝∠N，"
+    },
+    {
+     "step": 57,
+     "text": "∴△HPN∽△QHM，"
+    },
+    {
+     "step": 58,
+     "text": "∴ $\\frac {NP}{HM}$ ＝ $\\frac {HN}{MQ}$ ＝ $\\frac {1}{3}$ ，则PN＝ $\\frac {1}{3}HM$ ＝ $\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 59,
+     "text": "∴OM＝ $\\frac {4}{3}$"
+    },
+    {
+     "step": 60,
+     "text": "设HN＝t，则MQ＝3t"
+    },
+    {
+     "step": 61,
+     "text": "∵MQ＝MC，"
+    },
+    {
+     "step": 62,
+     "text": "∴3t＝8－ $\\frac {4}{3}$ ，解得t＝ $\\frac {{\\rm{2}}{\\rm{0}}}{9}$"
+    },
+    {
+     "step": 63,
+     "text": "∴OP＝MN＝4＋t＝ $\\frac {56}{9}$ ，"
+    },
+    {
+     "step": 64,
+     "text": "∴点P的坐标为( $\\frac {56}{9}$ ，0)"
+    },
+    {
+     "step": 65,
+     "text": "如图5，△PQH的两直角边之比为1:3"
+    },
+    {
+     "step": 66,
+     "text": "过点H作HM⊥x轴于点M，交AC于点I，过点Q作NQ⊥HM于点N"
+    },
+    {
+     "step": 68,
+     "text": "∵IH是△ACQ的中位线，"
+    },
+    {
+     "step": 69,
+     "text": "∴CQ＝2HI，NQ＝CI＝4"
+    },
+    {
+     "step": 70,
+     "text": "∵∠1＝∠3＝90°－∠2，∠PMH＝∠QNH，"
+    },
+    {
+     "step": 71,
+     "text": "∴△PMH∽△HNQ，"
+    },
+    {
+     "step": 72,
+     "text": "∴ $\\frac {MH}{NQ}$ ＝ $\\frac {PM}{HN}$ ＝ $\\frac {PH}{HQ}$ ＝ $\\frac {1}{3}$ ，则MH＝ $\\frac {1}{3}$ NQ＝ $\\frac {4}{3}$"
+    },
+    {
+     "step": 73,
+     "text": "设PM＝t，则HN＝3t，"
+    },
+    {
+     "step": 74,
+     "text": "∵HN＝HI，"
+    },
+    {
+     "step": 75,
+     "text": "∴3t＝8+ $\\frac {4}{3}$ ，解得 t＝ $\\frac {28}{9}$"
+    },
+    {
+     "step": 76,
+     "text": "∴OP＝OM－PM＝QN－PM＝4－t＝ $\\frac {8}{9}$ ，"
+    },
+    {
+     "step": 77,
+     "text": "∴点P的坐标为( $\\frac {8}{9}$ ，0)"
+    },
+    {
+     "step": 78,
+     "text": "3）当AP为菱形对角线时，有图6一种情况："
+    },
+    {
+     "step": 79,
+     "text": "如图6，△PQH的两直角边之比为1:3"
+    },
+    {
+     "step": 80,
+     "text": "过点H作HM⊥y轴于点M，交AB于点I，过点P作PN⊥HM于点N"
+    },
+    {
+     "step": 82,
+     "text": "∵HI∥x轴，点H为AP的中点，"
+    },
+    {
+     "step": 83,
+     "text": "∴AI＝IB＝4，"
+    },
+    {
+     "step": 84,
+     "text": "∴PN＝4"
+    },
+    {
+     "step": 85,
+     "text": "∵∠1＝∠3＝90°－∠2，∠PNH＝∠QMH＝90°，"
+    },
+    {
+     "step": 86,
+     "text": "∴△PNH∽△HMQ，"
+    },
+    {
+     "step": 87,
+     "text": "∴ $\\frac {PN}{MH}$ ＝ $\\frac {PM}{HN}$ ＝ $\\frac {PM}{HN}$ ＝ $\\frac {1}{3}$ ，则MH＝3PN＝12，HI＝MH－MI＝4"
+    },
+    {
+     "step": 88,
+     "text": "∵HI是△ABP的中位线，"
+    },
+    {
+     "step": 89,
+     "text": "∴BP＝2HI＝8，即OP＝16，"
+    },
+    {
+     "step": 90,
+     "text": "∴点P的坐标为(16，0)"
+    },
+    {
+     "step": 91,
+     "text": "综上所述，点P的坐标为(12，0)，(24，0)，( $\\frac {56}{9}$ ，0)，( $\\frac {8}{9}$ ，0)，(16，0)．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "坐标与图形性质",
+    "knowledge_points": [
+     "坐标与图形性质",
+     "菱形的判定与性质综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0b00e6608e734aa48ae341fb372b6d56",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $▱ABCD$ 的顶点A在平面直角坐标系的y轴上，且BC边在x轴上， $AB=2$ ，小丽尺规作图保留作图痕迹后，射线BG与直线HI恰交于AD边上中点K，则点J的坐标为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(\\frac {9}{2},\\frac {\\sqrt {3}}{2})$"
+    },
+    {
+     "key": "B",
+     "text": "$(\\frac {7}{2},\\frac {\\sqrt {3}}{2})$"
+    },
+    {
+     "key": "C",
+     "text": "$(\\frac {9}{2},\\sqrt {3})$"
+    },
+    {
+     "key": "D",
+     "text": "$(\\frac {7}{2},\\sqrt {3})$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图所示，过J作JM⊥x轴，由尺规作图可知，BK平分∠ABC，HI是CD的垂直平分线，则∠ABK=∠CBK= $\\frac {1}{2}\\angle ABC$ ，KC=KD，K是AD的中点，"
+    },
+    {
+     "step": 3,
+     "text": "∴AK=DK= $\\frac {1}{2}AD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵四边形ABCD为平行四边形，"
+    },
+    {
+     "step": 5,
+     "text": "∴AB=DC，AB$/\\mskip-4mu/$CD，AD=BC，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠AKB=∠CBK，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠AKB=∠ABK，"
+    },
+    {
+     "step": 8,
+     "text": "∴AB=AK，"
+    },
+    {
+     "step": 9,
+     "text": "∴AB=AK=DK=KC=DC，"
+    },
+    {
+     "step": 10,
+     "text": "∴∆CDK是等边三角形，"
+    },
+    {
+     "step": 11,
+     "text": "∴∠CKD=∠CDK=∠DCK=60°，"
+    },
+    {
+     "step": 12,
+     "text": "∵AD$/\\mskip-4mu/$CB，"
+    },
+    {
+     "step": 13,
+     "text": "∴∠DCM=∠CDK=60°，"
+    },
+    {
+     "step": 14,
+     "text": "∵AB$/\\mskip-4mu/$DC，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠DCM=∠ABC=60°，"
+    },
+    {
+     "step": 16,
+     "text": "在Rt∆OAB中，∠ABO=60°，AB=2，"
+    },
+    {
+     "step": 17,
+     "text": "∴OB=AB∙ ${\\cos}∠ABO=2\\times \\frac {1}{2}=1$ ，"
+    },
+    {
+     "step": 18,
+     "text": "OA=AB∙ ${\\sin}∠ABO=2\\times \\frac {\\sqrt {3}}{2}=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵JM⊥x轴于点M，"
+    },
+    {
+     "step": 20,
+     "text": "∴∠JMC=∠AOB=90°，"
+    },
+    {
+     "step": 21,
+     "text": "∵∠JMC=∠ABO，"
+    },
+    {
+     "step": 22,
+     "text": "∴∆CMJ~∆BOA，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {CM}{BO}=\\frac {CO}{BA}=\\frac {MJ}{OA}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵HI是CD的垂直平分线交CD于点J，"
+    },
+    {
+     "step": 25,
+     "text": "∴CJ=DJ= $\\frac {1}{2}CD=\\frac {1}{2}AB=1$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\frac {CM}{1}=\\frac {1}{2}=\\frac {MJ}{\\sqrt {3}}$ ，AD=2AK=2AB=4，"
+    },
+    {
+     "step": 27,
+     "text": "∴BC=AD=4，MJ= $\\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴OC=BC-OB=4-1=3，OM=OC+CM=3+ $\\frac {1}{2}=\\frac {7}{2}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴J( $\\frac {7}{2},\\frac {\\sqrt {3}}{2}$ )，"
+    },
+    {
+     "step": 30,
+     "text": "故选：B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "坐标与图形性质",
+    "knowledge_points": [
+     "坐标与图形性质",
+     "平行四边形的对边平行且相等",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2d98afa5e8784772a243fcd02f7524dd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，A是正比例函数y= $\\frac {3}{2}$ x图象上的点，且在第一象限，过点A作AB⊥y轴于点B，以AB为斜边向上作等腰直角三角形ABC，若AB=2，则点C的坐标为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1，4）．",
+    "expected": "（1，4）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵A是正比例函数 $y=\\frac {3}{2}x$ 图象上的点，且在第一象限， $AB=2，$"
+    },
+    {
+     "step": 2,
+     "text": "∴点A的横坐标是2，"
+    },
+    {
+     "step": 3,
+     "text": "当x=2时，y=3，"
+    },
+    {
+     "step": 4,
+     "text": "∴点A的坐标为（2，3），"
+    },
+    {
+     "step": 5,
+     "text": "∵过点A作AB⊥y轴于点B，以AB为斜边向上作等腰直角三角形ABC，"
+    },
+    {
+     "step": 6,
+     "text": "∴点C到AB的距离为1，AB的一半是1，"
+    },
+    {
+     "step": 7,
+     "text": "∴点C的坐标是（1，4）"
+    },
+    {
+     "step": 8,
+     "text": "故答案为（1，4）．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "坐标与图形性质",
+    "knowledge_points": [
+     "坐标与图形性质",
+     "正比例函数图象和性质",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d47d70d48ee44266952338981388932f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平面直角坐标系 $xOy$ 中，矩形 $ABCD$ 的顶点 $A$ 在 $x$ 轴的正半轴上，矩形的另一个顶点 $D$ 在 $y$ 轴的正半轴上，矩形的边 $AB=a,BC=b,\\angle DAO=α$ ，则点 $C$ 到 $x$ 轴的距离等于．（用含 $a$ ， $b$ ， $α$ 的式子表示）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$a{\\cos}α+b\\sin α$",
+    "expected": "$a{\\cos}α+b\\sin α$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点C作 $CH\\bot y$ 轴于点H，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $DC=AB=a,AD=BC=b,\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle O=90{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle 2=\\angle DAO=90{}\\degree -\\angle 1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ ${\\cos}α={\\cos}\\angle 2=\\frac {DH}{DC}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $DH=a{\\cos}α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "而 $\\sin \\angle DAO=\\sin α=\\frac {OD}{AD}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $OD=b\\sin α$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $HO=DH+DO=a{\\cos}α+b\\sin α$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $CH\\bot y$ 轴， $\\angle O=90{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $CH/\\mskip-4mu/x$ 轴，"
+    },
+    {
+     "step": 14,
+     "text": "∴点 $C$ 到 $x$ 轴的距离即为 $HO=a{\\cos}α+b\\sin α$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "坐标与图形性质",
+    "knowledge_points": [
+     "坐标与图形性质",
+     "矩形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac50a751148307015114dce1e903c7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$y=(k-\\frac{1}{k})x+\\frac{1}{k}(0\\textless{}k\\textless{}1)$$是关于$$x$$的一次函数，当$$1\\leqslant x\\leqslant 2$$时，$$y$$的最大值是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$k$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2k-\\frac{1}{k}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$0\\textless{}k\\textless{}1$$时，$$k-\\frac{1}{k}\\textless{}0$$，$$y$$随$$x$$的增大而减小，故在$$1\\leqslant x\\leqslant 2$$时，$$y$$在$$x=1$$时最大，为$$k$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次函数的增减性",
+    "knowledge_points": [
+     "一次函数的增减性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:7a28358b3f534fa3bb91fd0eacb390ad",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "直线$$y=kx+b$$经过点$$(m ,1)$$和点$$(-1,m)$$ ，其中$$0 \\textless{} m \\textless{} 1$$ ， 则$$k$$ ，$$b$$ 应满足的条件是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$k\\textgreater0$$且$$b\\textgreater0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$k\\textless0$$且$$b\\textgreater0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$k\\textgreater0$$且$$b\\textless0$$"
+    },
+    {
+     "key": "D",
+     "text": "$$k\\textless0$$且$$b\\textless0$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$m\\textgreater1\\textgreater-1$$，$$1 ~\\textless{} ~m$$，即自变量的值越大函数值越小，即函数值随着自变量的增大而减小，∴$$k ~\\textless{} ~0$$．  过第一象限内的点$$(1,m)$$和第四象限内的点$$(m,-1)$$画直线，知此直线与$$y$$轴正半轴相交，所以，$$b\\textgreater0$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次函数的增减性",
+    "knowledge_points": [
+     "一次函数的增减性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

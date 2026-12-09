@@ -1,0 +1,701 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:338",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知关于$x$的方程$2x + \\frac {3-ax}{4} = 1 - \\frac{x}{2}$的解是负整数，则符合条件的所有整数$a$的和是（）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-10$"
+    },
+    {
+     "key": "B",
+     "text": "$-3$"
+    },
+    {
+     "key": "C",
+     "text": "$-5$"
+    },
+    {
+     "key": "D",
+     "text": "$-7$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考查了一元一次方程的求解及其应用。首先，我们通过整理原方程$2x + \\frac {3-ax}{4} = 1 - \\frac{x}{2}$可以得到$8x + (3 - ax) = 4 - 2x$。将方程两边的同类项合并，化简为$(8 + a)x = 1$。因此，可以得出$x = \\frac{1}{8 + a}$。根据题设条件，解$x$是负整数，意味着分母$8 + a$应该为负的整数。若$8 + a = -1$，则$x = -1$；若$8 + a = -2$，则$x = -1$（重复解不计入）。因此，所有满足条件的$a$的整数为$-9$。故它们的和为$-5$。综上所述，正确答案是选项C。本题涉及负数、整数和一元一次方程的性质与求解，关键在于掌握这些数的特性和解方程的技巧。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "正数、负数的意义",
+     "解一元一次方程（三）——去分母"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:537",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一辆出租车从A地出发，沿着一条东西方向的道路往返行驶，记录每次行驶的距离（向东为正，单位：km）如下（x>5且x<14）：\n\n| 行驶次数 | 第一次 | 第二次 | 第三次 | 第四次 |\n| -------- | ------ | ------ | ------ | ------ |\n| 行驶情况 | x | -0.5x | x-3 | 2(5-x) |\n\n行驶方向________\n\n（1）请将表格补完整。\n（2）求经过连续4次行驶后，这辆出租车的位置（用代数式表示）。\n（3）若出租车总共行驶了41 km，求第四次行驶了多少km？",
+   "options": [],
+   "answer": {
+    "value": "东，西，东，西；(7-0.5x) km；14 km",
+    "values": [
+     "东，西，东，西",
+     "(7-0.5x) km",
+     "14 km"
+    ],
+    "expected": "东，西，东，西；(7-0.5x) km；14 km",
+    "reference": "东，西，东，西；(7-0.5x) km；14 km"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【思维链】1. 判断行驶方向：由于x>5,所有项正负性易得，将x=6代入，得到行驶方向依次为东、西、东、西。\n2. 计算总行驶距离：计算x - 0.5x + (x-3) + 2(5-x) = 7 - 0.5x后，由x>5知距离为正，故在东边且相距(7-0.5x)km。\n3. 解第四次行驶距离：设置绝对值方程|x| + |-0.5x| + |x-3| + |2(5-x)| = 41，结合x>5化简求解得x=12，故第四次行驶路程为|2(5-x)| = 14km。\n【考点】正负数的意义，有理数的大小比较，整式的加减，绝对值的含义，绝对值方程的应用，一元一次方程的解法。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "正负数在实际生活中的应用",
+     "绝对值方程",
+     "整式的加减运算",
+     "解一元一次方程（二）——去括号"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:791",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "数轴上表示-3的点向右移动5个单位后到达M点，若M点与数轴上N点关于原点对称，则N点表示的有理数是__。",
+   "options": [],
+   "answer": {
+    "value": "-2",
+    "expected": "-2",
+    "values": [
+     "-2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意，-3的点向右移动5个单位，即在数轴上从-3加上5个单位，计算得到M点的坐标为2。由于M点与N点关于原点对称，所以N点的坐标应为M点坐标的相反数，即-2。由此可得，N点表示的有理数为-2。本题考查了数轴、相反数及一元一次方程的应用，正确理解题意并运用数轴上点的关系进行解答是解题的关键。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "一元一次方程的应用——行程问题"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:806",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在数轴上定位点$X$和点$Y$，已知点$Y$在点$X$的右侧并且点$X$的数值是$2$，点$Y$的数值则为$b$。(1) 若$b=7$，求线段$XY$的长度__；(直接写出结果)(2) 若点$Z$位于$XY$的中间，且$XZ - YZ=3$，求点$Z$的数值；(用含$b$的式子表示)(3) 在（2）条件下，若点$W$位于数轴上，且$W$在$Z$点的左侧，并且满足$XZ=3XW$且$YW=5YZ$，求$b$的值。",
+   "options": [],
+   "answer": {
+    "value": "5；b/2 + 5/2；11/5 或者 -14",
+    "values": [
+     "5",
+     "b/2 + 5/2",
+     "11/5 或者 -14"
+    ],
+    "expected": "5；b/2 + 5/2；11/5 或者 -14",
+    "reference": "5；b/2 + 5/2；11/5 或者 -14"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 由于已知点$X$和点$Y$的数值分别是2和7，XY的长是这两个数的差值的绝对值，即XY = |7 - 2| = 5。(2) 设点Z的数值为y，则根据题意可以建立方程：y - 2 - (b - y) = 3。简化方程后得：2y - b = 5，解得 y = b/2 + 5/2，因此 Z点的数值为 b/2 + 5/2；(3) 根据条件XZ = 3XW且YW=5YZ分析，可以确定点W的位置。设未知数W的值为w：首先从 X到Z的距离XZ=b/2+5/2-2=b/2-3/2; 再考虑XW的距离为(XW=1/3XZ)=2/3*(b/2-3/2); 在进行BD=5BC: 知道YW=YZ=w-(b/2+5/2)=x; TZ的值=w-(x＝YZ)得-3/2分之值等于b=-14; 综上，b有两个可能值11/5 或者 -14."
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上的动点问题",
+     "解一元一次方程（三）——去分母"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:969",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在数轴上，A点对应的数是$-5$，B点位于A点的右侧。电子蚂蚁甲和乙分别在B点以每秒2个单位和1个单位的速度向左移动，而电子蚂蚁丙则在A点以每秒3个单位的速度向右移动。（1）若电子蚂蚁丙经过5秒钟移动到C点，求C点对应的数值；（2）若B点对应的数是15，它们同时出发，问丙遇到甲后多长时间再遇到乙；（3）在（2）的条件下，假设它们同时出发的时间为t秒，是否存在一个t的值，使丙到乙的距离是丙到甲距离的两倍？如果存在，求出t的值；如果不存在，说明理由。",
+   "options": [],
+   "answer": {
+    "value": "10；1s；t=10/3s或t=30/7s",
+    "values": [
+     "10",
+     "1s",
+     "t=10/3s或t=30/7s"
+    ],
+    "expected": "10；1s；t=10/3s或t=30/7s",
+    "reference": "10；1s；t=10/3s或t=30/7s"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题包含三个独立的问题：（1）求C点的坐标；（2）计算丙遇到甲后再遇到乙的时间；（3）分析是否存在一个t值，使丙到乙的距离是丙到甲距离的两倍，并求出这个t值。\n\n对于第（1）个问题，由于丙以每秒3个单位的速度向右移动了5秒，从-5出发，因此C点的坐标为：$C = -5 + 3 \\times 5 = 10$。\n\n对于第（2）个问题，A点和B点之间的距离是20个单位（由$|15 - (-5)|$计算得出）。丙以每秒3个单位的速度向右移动，甲以每秒2个单位的速度向左移动，因此它们相遇的时间为：$\\frac{20}{3+2} = 4$秒。在这4秒内，乙也以每秒1个单位的速度向左移动，因此B点到乙的距离减少了4个单位。当丙遇到甲时，丙和乙之间的距离为4个单位。接下来丙遇到乙所需的时间是：$\\frac{4}{3+1} = 1$秒。\n\n对于第（3）个问题，我们需要考虑甲与丙相遇前后两种情况：在相遇前（$t < 4$秒），如果丙到乙的距离是丙到甲距离的两倍，则有：$2 \\times (20 - 5t) = 20 - 4t$，解得：$t = \\frac{10}{3}$秒。而在相遇后，我们假定$t$秒后，丙与乙的距离是丙与甲距离的两倍，则有：$2 \\times (2 + 3) \\times (t - 4) = 20 - 4t$，解得：$t = \\frac{30}{7}$秒。因此，当$t = \\frac{10}{3}$秒或$t = \\frac{30}{7}$秒时，丙到乙的距离是丙到甲距离的两倍。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上的动点问题",
+     "一元一次方程的应用——行程问题"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1044",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在数轴上对点P执行以下操作：先将点P所代表的数值乘以k（k≠0），然后将得到的数在数轴上向左移动t（t>0）个单位，得到新的点P'。我们称这样的操作为点P的“倍移”。对于数轴上的点X，Y，Z进行“倍移”后分别得到点X'，Y'，Z'。（1）当$k=\\frac{1}{2}$，t=3时，①若点X所表示的数为-6，则其对应点X'所表示的数为___。②若Y'所表示的数为4，则点Y所表示的数为___。③数轴上点W所表示的数为2，如果点W到点Z和点Z'的距离相等，求点Z所表示的数。（2）已知点X'到点Y'的距离是点X到点Y距离的4倍，求k的值。",
+   "options": [],
+   "answer": {
+    "value": "-6；14；-6或7；±4",
+    "values": [
+     "-6",
+     "14",
+     "-6或7",
+     "±4"
+    ],
+    "expected": "-6；14；-6或7；±4",
+    "reference": "-6；14；-6或7；±4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题涉及的内容包括新概念“倍移”、数轴上的点的表示和位移、两点间的距离公式以及一元一次方程的求解。首先需要准确理解“倍移”的定义，即点P的坐标先乘以k，再向左平移t个单位。\n（1）①当点X所表示的数为-6，根据倍移操作，X的坐标先乘以$\\frac{1}{2}$得到-3，再向左移动3个单位，得到-6。因此，点X'表示的数是-6。\n②设点Y所表示的数为y，根据倍移操作，Y的坐标先乘以$\\frac{1}{2}$再向左移动3个单位，得到的Y'坐标是4，即$\\frac{1}{2}y-3=4$。解得y=14，所以点Y表示的数是14。\n③设点Z表示的数为z，那么点Z'表示的数为$\\frac{z}{2}-3$。根据题意，点W到点Z和点Z'的距离相等，即$|z-2|=|\\frac{z}{2}-3-2|$。解此方程得z=-6或z=7，因此点Z表示的数为-6或7。\n（2）设点X表示的数为x，点Y表示的数为y，根据倍移操作，点X'和点Y'的坐标分别为$kx-t$和$ky-t$。已知点X'到点Y'的距离是点X到点Y距离的4倍，即$|kx-t-(ky-t)|=4|x-y|$，这可以化简为$|k(y-x)|=4|y-x|$。由此方程可求得k的值为±4。本题主要考查学生对数轴上两点间距离以及绝对值表示的理解和掌握。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上的动点问题",
+     "解一元一次方程（三）——去分母"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1180",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某服装商贩以每套336元的价格出售了两套服装，其中一套盈利20%，另一套亏损20%。问该商贩此次销售的总体结果是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "没有盈亏"
+    },
+    {
+     "key": "B",
+     "text": "亏损28元"
+    },
+    {
+     "key": "C",
+     "text": "盈利28元"
+    },
+    {
+     "key": "D",
+     "text": "无法计算"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题主要考查方程的实际应用。首先，设盈利的服装原价为x元，盈利20%后的售价为x(1+20%)=336元，解得x=280元。其次，设亏损的服装原价为y元，亏损20%后的售价为y(1-20%)=336元，解得y=420元。然后计算总的盈亏情况，即总收入减去总成本：336元+336元-(280元+420元)=－28元。由此可知商贩亏损了28元，因此选择B选项。注意盈利和亏损都是相对于成本而言的。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "相反意义的量",
+     "一元一次方程的应用——销售盈亏"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1655",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在数轴上，点P表示-2，点Q表示4，如果点P是线段MR的中点，那么点M表示的数是__。",
+   "options": [],
+   "answer": {
+    "value": "-8",
+    "expected": "-8",
+    "values": [
+     "-8"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】可以将线段MR的中点P视为线段两端点M和R的坐标平均值。由于P是中点，M和R的坐标平均值为点P的坐标。【详解】令点M表示的数为x，因点P是线段MR的中点，所以 (x + 4) / 2 = -2。 解这个方程找出x值： 2*(-2) = x + 4; x = -4 - 4; x = -8。 所以点M表示的数是-8。【点睛】重点考查的是坐标系中点的坐标与两端点坐标的关系。了解线段中点的定义和求线段两端点坐标的平均值来求中点坐标的方法，是解决此类题目的关键。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "解一元一次方程（二）——去括号",
+     "线段之间的数量关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1765",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知在数轴上，点A和点B所表示的有理数分别为a和b，并且(a-1)2 + |b+2| = 0。（1）A和B分别代表哪个有理数？（2）假设点C在数轴上表示的数值为c，且与A和B的距离之和为11，求多项式a(bc+4)-|c2-2(a-\\frac{1}{8}c2)|的值；（3）小蚂蚁甲以每秒1个单位长度的速度从点B出发向左爬行6个单位长度去找食物。3秒后，位于点A的小蚂蚁乙接收到信号，以每秒2个单位长度的速度爬向食物。小蚂蚁甲找到食物后立即返回，与小蚂蚁乙在数轴上相遇的点为D。此时D表示的有理数是多少？从出发到点D，小蚂蚁甲总共用去了多少时间？",
+   "options": [],
+   "answer": {
+    "value": "（1）A表示的数是1，B表示的数是-2；（2）-\\frac{101}{4}；（3）D点表示的有理数是-7，小蚂蚁甲一共用了7秒。",
+    "values": [
+     "（1）A表示的数是1，B表示的数是-2；（2）-\\frac{101}{4}；（3）D点表示的有理数是-7，小蚂蚁甲一共用了7秒。"
+    ],
+    "expected": "（1）A表示的数是1，B表示的数是-2；（2）-\\frac{101}{4}；（3）D点表示的有理数是-7，小蚂蚁甲一共用了7秒。",
+    "reference": "（1）A表示的数是1，B表示的数是-2；（2）-\\frac{101}{4}；（3）D点表示的有理数是-7，小蚂蚁甲一共用了7秒。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 因为(a-1)^2是非负数，|b+2|也是非负数，两个非负数相加得到0，则必须有a-1=0且b+2=0。由此得出a=1，b=-2。因此，点A表示的有理数为1，点B表示的有理数为-2。\\n（2）假设点C在点B的左边，则A与C的距离为1-c，B与C的距离为-2-c，两者之和为11，即1-c-2-c=11，解得c=-6。假设点C在点A的右边，则A与C的距离为c-1，B与C的距离为c+2，两者之和为11，即c-1+c+2=11，解得c=5。将这些数值代入多项式：当c=-6时，多项式值为a(bc+4)-|c^2-2(a-1/8c^2)| = 1*(-2*-6+4)-|(-6)^2-2*(1-1/8*(-6)^2)| = 12+4-44=-28。当c=5时，多项式值为a(bc+4)-|c^2-2(a-1/8c^2)| = 1*(-2*5+4)-|5^2-2*(1-1/8*5^2)| = -101/4。\\n（3）根据小蚂蚁甲和乙的速度及总时间计算，甲先走了3秒，然后乙从A到达相遇点D需要的时间为t秒。以相遇点距离方程式表示，有1t+2t=(6+3)秒，解出t=3秒，甲于是到达D，D的位置应为1-2t=-7。因此，甲总共行走了3(t+1)=7秒。综上可以得出数轴上的各点对应的有理数及蚂蚁的行进时间和相遇位置，这些计算分析展示了数轴性质、解简单一元一次方程以及绝对值等知识点的应用。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "数轴上的动点问题",
+     "绝对值非负性的应用",
+     "一元一次方程的应用——行程问题"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1958",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在数学坐标系中，点A、B分别代表有理数a、b，点A和点B之间的距离记作AB，AB的计算公式为|a-b|。请回答以下问题：（1）在坐标轴上，表示数字2和6的点之间的距离是多少？表示数字1和-4的点之间的距离是多少？（2）如果点A代表的数是x，点B代表的数是-3，那么A和B之间的距离是多少？若AB=3，求x的值。（3）当x满足什么条件时，方程$|x+3|+|x-2|=6$成立？（4）若点A的坐标是-2，点B与点A的距离为11，并且点B位于点A的右侧，点P、Q同时从A、B出发沿正方向运动，点P的速度是每秒4个单位长度，点Q的速度是每秒2个单位长度，经过多长时间后PQ之间的距离为2？",
+   "options": [],
+   "answer": {
+    "value": "4, 5；|x+3|, 0或-6；-3或3；6秒或5秒",
+    "values": [
+     "4, 5",
+     "|x+3|, 0或-6",
+     "-3或3",
+     "6秒或5秒"
+    ],
+    "expected": "4, 5；|x+3|, 0或-6；-3或3；6秒或5秒",
+    "reference": "4, 5；|x+3|, 0或-6；-3或3；6秒或5秒"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】本题考察的是数轴上的点的距离及一元一次方程的应用。（1）通过计算两个数之间的差值来得到点之间的距离；（2）使用绝对值计算距离并解方程；（3）根据绝对值的性质进行分类讨论解方程；（4）根据两点的运动速度和距离设立方程并求解时间。【详解】（1）点2和点6之间的距离是|2-6|=4，点1和点-4之间的距离是|1-(-4)|=5。（2）若点A表示的数是x，点B表示的数是-3，则A和B之间的距离为|x+3|；若AB=3，解方程|x+3|=3，得到x=0或x=-6。（3）根据|x+3|+|x-2|=6，展开绝对值并分类讨论解得x=3或x=-3。（4）设x秒后，P和Q的距离为2。若P在Q前面，有4x-2x=11+2，解得x=6；若P在Q后面，有4x-2x=11-2，解得x=5。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "数轴上的动点问题",
+     "一元一次方程的应用——行程问题"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1990",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某市交通警察队的一辆警车每天在一条东西向的公路上进行巡逻执法。一天上午从A点出发，中午到达B点，规定向东行驶的路程记作正数，向西行驶的路程记作负数。当天行驶的路程记录如下（单位：km）：-20, +12, +18, -11, +15, -16, +13, -22。（1）请问B点位于A点的东侧还是西侧？A、B两点相距多少千米？（2）如果该警车每公里消耗0.2升燃油，并且在出发时油箱中有10升油，请问途中是否需要加油？若需要，最少加多少升油？请说明理由。",
+   "options": [],
+   "answer": {
+    "value": "B地在A地的西面，A，B两地相距19公里；中途有给警车加过油，最少加的油为15升",
+    "values": [
+     "B地在A地的西面，A，B两地相距19公里",
+     "中途有给警车加过油，最少加的油为15升"
+    ],
+    "expected": "B地在A地的西面，A，B两地相距19公里；中途有给警车加过油，最少加的油为15升",
+    "reference": "B地在A地的西面，A，B两地相距19公里；中途有给警车加过油，最少加的油为15升"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先计算当天行驶的总路程，先将正负路程合并计算，得到最终的净值为-19，表示警车最终向西行驶了19公里，即B地位于A地的西面，两地相距19公里。接着计算警车的总耗油量，首先求出所有行驶路程的绝对值总和，得到警车共行驶了117公里，乘以每公里耗油量，得到总耗油量即为23.4升。由于出发时油箱有10升油，因此中途至少需要加油13.4升。此问题考查了正负数在实际情境中的应用，通过分析行驶的总路程以及耗油情况来求解。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "正负数在实际生活中的应用",
+     "一元一次方程的应用——行程问题"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2019",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "根据结论完成下列问题：\n结论：数轴上两点之间的距离等于相应两数差的绝对值。\n问题：\n（1）数轴上表示5和9的两点之间的距离是__；数轴上表示-4和-10的两点之间的距离是__；数轴上表示4和-9的两点之间的距离是__。\n（2）数轴上表示x和-4的两点A和B之间的距离是__；如果|AB|=6，那么x为__。\n（3）当代数式|x+3|+|x-2|取最小值时，相应的整数x的值是__。\n（4）数轴上如果A点和B点表示的数分别是12和-25，在数轴上求一点C，使得|AC|+|BC|=55，则C表示的数是多少？",
+   "options": [],
+   "answer": {
+    "value": "4；6；13；|x+4|；2或-10；-3，-2，-1，0，1；-33.5或22.5",
+    "values": [
+     "4",
+     "6",
+     "13",
+     "|x+4|",
+     "2或-10",
+     "-3，-2，-1，0，1",
+     "-33.5或22.5"
+    ],
+    "expected": "4；6；13；|x+4|；2或-10；-3，-2，-1，0，1；-33.5或22.5",
+    "reference": "4；6；13；|x+4|；2或-10；-3，-2，-1，0，1；-33.5或22.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据结论，用绝对值表示两点之间的距离：|5-9|=4；|-4-(-10)|=|(-4)+10|=6；|4-(-9)|=|4+9|=13。因此距离分别为4、6和13。\n（2）A和B两点之间的距离使用绝对值表达式：|AB|=|x-(-4)|=|x+4|。若已知|AB|=6，则有|x+4|=6。因此，可以得到两个解：x+4=6或x+4=-6，所以x=2或x=-10。\n（3）考察表达式|x+3|+|x-2|的最小值。当x在-3和2之间即−3≤x≤2时，该表达式能取得最小值。所以x的整数值可以是−3，-2，-1，0或1。\n（4）点C的位置问题可以转化为求解|AC|+|BC|=55的值。设点C表示的数为x，根据不同情况分类讨论：\n当x12时，|x−12|=x−12，|x+25|=x+25，所以|AC|+|BC|=(x−12)+(x+25)=55，解得x=22.5。\n综上，C点对应的数是-33.5或22.5。本题考查了绝对值与数轴的知识，数轴上两点之间的距离，理解结论并掌握求距离的方法是解题关键。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值的其他应用",
+     "解一元一次方程（一）——合并同类项与移项",
+     "解一元一次方程（二）——去括号"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2081",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在数轴上，点D代表的数是-3，点E代表的数是-1，点F代表的数是4。（1）请用DF表示端点为D和F的线段的长度（如下所示相同），求DF=__（2）点X、Y、Z同时从数轴上的不同位置开始运动，点X从D出发以每秒1个单位长度的速度向左移动，点Y从E出发以每秒4个单位长度的速度向右移动，点Z从F出发以每秒2个单位长度的速度向右移动，设运动的时间为t秒。①用含t的代数式表示：点X表示的数是__，点Y表示的数是__，点Z表示的数是__②计算在运动过程中，t为何值时，XY=12（单位长度）③计算在运动过程中，t为何值时，XZ=2YZ",
+   "options": [],
+   "answer": {
+    "value": "7；-3-t；4t-1；2t+4；2；17或3/7",
+    "values": [
+     "7",
+     "-3-t",
+     "4t-1",
+     "2t+4",
+     "2",
+     "17或3/7"
+    ],
+    "expected": "7；-3-t；4t-1；2t+4；2；17或3/7",
+    "reference": "7；-3-t；4t-1；2t+4；2；17或3/7"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解析步骤】\n（1）要计算DF，可以使用数轴上任意两点之间距离的计算方法，即取两点数字的绝对差，DF=|D-F|=|(-3)-4|=|-3-4|=7。\n（2）①点X从D点出发，以每秒1个单位向左移动，所以代数表达式为-3-t。点Y从E点出发，以每秒4个单位向右移动，代数表达式是-1+4t。点Z从F点出发，以每秒2个单位向右移动，因此代数表达式是4+2t。\n②由于XY长度为12，所以我们列出方程：4t-1-(-3-t)=12。解这个方程得到t=2。\n③根据XZ和YZ的关系，即XZ=2YZ，将之前的表达式代入等式，简化得到3t+7=2|2t-5|。再分两种情况考虑绝对值符号内表示正负，解两个方程：当3t+7=2(2t-5)，解得t=17；当3t+7=-2(2t-5)，解得t=3/7。\n【点睛】本题旨在考察数轴上两点间距离和一元一次方程的解法。解题关键在于准确理解题意，精确表示每个点的代数表达式，正确运用方程解决相关问题。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "数轴上的动点问题",
+     "绝对值方程",
+     "解一元一次方程（二）——去括号"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2181",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在数轴上，点A和点B分别表示数值$a$和$b$，两点之间的距离记为$\\left | AB \\right |$。因此，我们有$\\left | AB \\right |=\\left | a-b \\right |$：（1）数轴上2与5之间的距离是多少？数轴上-2与-5之间的距离是多少？数轴上1与$a$之间的距离是多少？（2）若点A和点B分别表示数-1和5，一只电子蚂蚁从数轴的左侧向右移动，假设电子蚂蚁当前位置为点C，对应的数值为$c$。①求当电子蚂蚁在点A左侧移动时，$\\left | AC \\right |+\\left | BC \\right |$的值，用含$c$的代数式表示；②求电子蚂蚁在移动过程中，满足$\\left | c+1 \\right |+\\left | c-5 \\right |=11$时，$c$的数值是多少？③在电子蚂蚁的移动过程中，探索$\\left | c+1 \\right |+\\left | c-5 \\right |$的最小值是__。",
+   "options": [],
+   "answer": {
+    "value": "3；3；$|a-1|$；4-2c；-\\frac{7}{2}；\\frac{15}{2}；6",
+    "values": [
+     "3",
+     "3",
+     "$|a-1|$",
+     "4-2c",
+     "-\\frac{7}{2}",
+     "\\frac{15}{2}",
+     "6"
+    ],
+    "expected": "3；3；$|a-1|$；4-2c；-\\frac{7}{2}；\\frac{15}{2}；6",
+    "reference": "3；3；$|a-1|$；4-2c；-\\frac{7}{2}；\\frac{15}{2}；6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）两点之间的距离可以用绝对值表示，因此两个数之间的距离为它们差的绝对值。2和5之间的距离是$|5-2|=3$；-2和-5之间的距离是$|(-2)-(-5)|=3$；1和$a$之间的距离是$|a-1|$。所以答案分别为3、3、$|a-1|$。\\n（2）①当电子蚂蚁在点A左侧移动时，与A和B两点的距离总和为$|AC|+|BC|$。因为$c5$，两个绝对值都为正，即$(c+1)+(c-5)$，解方程得$c=\\frac{15}{2}$。综上，$c$的值为$-\\frac{7}{2}$或$\\frac{15}{2}$。\\n③探索$|c+1|+|c-5|$的最小值。根据绝对值性质，当$c$在-1和5之间时，$c+1$和$5-c$均为正数，故绝对值不变，即最小值为$|5-(-1)|=6$。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "化简绝对值",
+     "解一元一次方程（二）——去括号"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:2188",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知点C在数轴上对应的数是$c$，点D在数轴上对应的数是$d$，且$\\left | c+3 \\right |+{{(d-2)}^{2}}=0$，现将C，D之间的距离记作DC，定义$CD=\\left | c-d \\right |$．（1）求$c,d$的值；（2）求CD的值；（3）设点Q在数轴上对应的数是$y$，当$QC-QD=2$时，求$y$的值",
+   "options": [],
+   "answer": {
+    "value": "-3，2；5；$y=-\\frac{1}{2}$",
+    "values": [
+     "-3，2",
+     "5",
+     "$y=-\\frac{1}{2}$"
+    ],
+    "expected": "-3，2；5；$y=-\\frac{1}{2}$",
+    "reference": "-3，2；5；$y=-\\frac{1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】此题涉及绝对值、一元二次方程、分类讨论等知识点。\n（1）对于$\\left | c+3 \\right |+{(d-2)}^{2}=0$，由于和为0，知道各自项也必为0。求解c和d。\n（2）利用得到的c、d值，使用距离公式$CD=\\left | c-d \\right |$得出CD的值。\n（3）QC-QD=2的情况下，分别讨论Q点位置，使用分类讨论法，结合已知的C、D坐标求解y。\n【详解】\n（1）由于$\\left | c+3 \\right |+{(d-2)}^{2}=0$，且绝对值和平方都不小于0，得到：\n$c+3=0$ 和 $d-2=0$。\n解得：$c=-3$ 和 $d=2$。\n（2）根据解得的c、d值，有：\n$CD=\\left | c-d \\right |=\\left | -3-2 \\right |=\\left | -5 \\right |=5$。\n（3）分类讨论Q的位置：\n- 当Q在C左侧时：$|QC|-|QD|=-5\\neq 2$，此情况下Q不存在。\n- 当Q在D右侧时：$|QC|-|QD|=5\\neq 2$，此情况下Q也不存在。\n- 当Q在C、D之间时：\n$|QC|=|y-(-3)|=y+3$，$|QD|=|y-2|=2-y$。\n因为$|QC|-|QD|=2$，我们得到：\n$y+3-(2-y)=2$。\n解得：$y=-\\frac{1}{2}$，即y的值为$-\\frac{1}{2}$。\n【点睛】本题考查了绝对值问题、有理数的乘方的意义和一元一次方程的解法，还体现了严密的逻辑思维在解决问题时的重要性。注意，在解题过程中，分类讨论是关键步骤，防止出现漏解情况。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "一元一次方程",
+    "unit": "一元一次方程",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值非负性的应用",
+     "乘方运算的符号规律",
+     "解一元一次方程（二）——去括号"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:147b270734ec4a629835a8e591538cc2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "正方形内有一点$$A$$，到各边的距离从小到大依次是$$1$$，$$2$$，$$5$$，$$6$$，则正方形的面积是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$33$$"
+    },
+    {
+     "key": "B",
+     "text": "$$36$$"
+    },
+    {
+     "key": "C",
+     "text": "$$48$$"
+    },
+    {
+     "key": "D",
+     "text": "$$49$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由于$$A$$在正方形内，  所以$$A$$到两组对边的距离之和相等，  由于只有$$1+6=2+5$$，  于是，正方形的边长只能为$$7$$，  故面积是$${{7}^{2}}=49$$，  故选：$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "特殊平行四边形",
+    "knowledge_points": [
+     "特殊平行四边形"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:678f7cf6db0048f4841d7959bf4603fc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$P$$是线段$$AB$$上的一点，$$AB=1$$，以$$AP$$和$$BP$$为边分别作两个正方形，当这两个正方形的面积的差的绝对值为$$\\frac{1}{2}$$时，$$AP$$的长是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1}{4}$$或$$\\frac{3}{4}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{1}{3}$$或$$\\frac{2}{3}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{1}{5}$$或$$\\frac{4}{5}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{2}{7}$$或$$\\frac{5}{7}$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "两正方形的面积差$$=A{{P}^{2}}-{{\\left( 1-AP \\right)}^{2}}=2AP-1$$，  由题意$$\\left\\textbar{} 2AP-1 \\right\\textbar=\\frac{1}{2}$$，则有  $$\\begin{cases}2AP-1=\\frac{1}{2},\\Rightarrow AP=\\frac{3}{4}    2AP-1=-\\frac{1}{2},\\Rightarrow AP=\\frac{1}{4}    \\end{cases}$$．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "特殊平行四边形",
+    "knowledge_points": [
+     "特殊平行四边形"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1a19ed36158541d5a669b392ac16a591",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，一艘船由A港沿北偏东 $65{}^\\circ $ 方向航行 $60\\sqrt {2}{\\rm{k}}{\\rm{m}}$ 至 $B$ 港，然后再沿北偏西 $40{}^\\circ $ 方向航行至 $C$ 港， $C$ 港在A港北偏东 $20{}^\\circ $ 方向，则 $A，C$ 两港之间的距离为${\\rm{k}}{\\rm{m}}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({60+20\\sqrt {3}}\\right )$",
+    "expected": "$\\left ({60+20\\sqrt {3}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，设过A点正北方向直线为 $AD$ ，过 $B$ 点正北方向直线为 $BG$ ，过 $B$ 作 $BE\\bot AC$ 于 $E$ ，过 $C$ 作 $\\mathrm{C}\\mathrm{F}\\mathrm{/\\mskip-4mu/}\\mathrm{A}\\mathrm{D}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "由题意得： $\\angle DAB=65{}^\\circ $ ， $\\angle ADC=20{}^\\circ $ ， $\\angle CBG=40{}^\\circ $ ， $AB=60\\sqrt {2}{\\rm{k}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle CAB=\\angle DAB-\\angle DAC=65{}^\\circ -20{}^\\circ =45{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because BE\\bot AC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle AEB=\\angle CEB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\vartriangle AEB$ 是等腰直角三角形，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore AE=BE=\\frac {\\sqrt {2}}{2}AB=60{\\rm{k}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because CF\\mathrm{/\\mskip-4mu/}AD\\mathrm{/\\mskip-4mu/}BG$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle ACF=\\angle DAC=20{}^\\circ $ ， $\\angle BCF=\\angle CBG=40{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle BCE=\\angle BCF+\\angle ACF=40{}^\\circ +20{}^\\circ =60{}^\\circ $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 在 ${\\rm{R}}{\\rm{t}}\\vartriangle BCE$ 中， ${\\tan}\\angle BCE={\\tan}60{}^\\circ =\\frac {BE}{CE}=\\frac {60}{CE}=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore CE=20\\sqrt {3}{\\rm{k}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore AC=AE+CE=\\left ({60+20\\sqrt {3}}\\right ){\\rm{k}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "故此题答案为： $\\left ({60+20\\sqrt {3}}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "方位角",
+    "knowledge_points": [
+     "方位角",
+     "解直角三角形",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3a2978b48f2c485a8078bbf0c711e5ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，某海域中有A，B，C三个小岛，其中A在B的南偏西40°方向，C在B的南偏东35°方向，且B，C到A的距离相等，则小岛C相对于小岛A的方向是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "北偏东70°"
+    },
+    {
+     "key": "B",
+     "text": "北偏东75°"
+    },
+    {
+     "key": "C",
+     "text": "南偏西70°"
+    },
+    {
+     "key": "D",
+     "text": "南偏西20°"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图：由题意得："
+    },
+    {
+     "step": 2,
+     "text": "∠ABC＝∠ABE+∠CBE＝40°+35°＝75°，AD∥BE，AB＝AC，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠ABC＝∠C＝75°，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠BAC＝180°﹣∠ABC﹣∠C＝30°，"
+    },
+    {
+     "step": 5,
+     "text": "∵AD∥BE，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠DAB＝∠ABE＝40°，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠DAC＝∠DAB+∠BAC＝40°+30°＝70°，"
+    },
+    {
+     "step": 8,
+     "text": "∴小岛C相对于小岛A的方向是北偏东70°，"
+    },
+    {
+     "step": 9,
+     "text": "故选：A．"
+    },
+    {
+     "step": 10,
+     "text": "．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "方位角",
+    "knowledge_points": [
+     "方位角",
+     "等腰三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:22c7a6025e004d1293c9652ef78a8b89",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "一台起重机将重2000N的货物在10s内匀速提高5m，如果额外功是10000J，则下列说法错误的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "起重机做的总功是20000J"
+    },
+    {
+     "key": "B",
+     "text": "起重机的功率是 $1000{\\rm{W}}$"
+    },
+    {
+     "key": "C",
+     "text": "起重机的机械效率为50%"
+    },
+    {
+     "key": "D",
+     "text": "增大货物的质量，可以提高起重机的机械效率"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．有用功W_{有}=Gh=2000N×5m=10000J"
+    },
+    {
+     "step": 2,
+     "text": "总功W_{总}=W_{有}+W_{额}=10000J+10000J=20000J"
+    },
+    {
+     "step": 3,
+     "text": "故A正确，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "B．起重机的功率 $P=\\frac {W{{}_{总}}}{t}=\\frac {20000{\\rm{J}}}{10{\\rm{s}}}=2000{\\rm{W}}$"
+    },
+    {
+     "step": 5,
+     "text": "故B错误，符合题意；"
+    },
+    {
+     "step": 6,
+     "text": "C．起重机的机械效率 $η=\\frac {W{{}_{有}}}{W{{}_{总}}}\\times 100\\%=\\frac {10000{\\rm{J}}}{20000{\\rm{J}}}\\times 100\\%=50\\%$"
+    },
+    {
+     "step": 7,
+     "text": "故C正确，不符合题意；"
+    },
+    {
+     "step": 8,
+     "text": "D．增大货物的质量，可以增大有用功，额外功不变，由 $η=\\frac {W{{}_{有}}}{W{{}_{总}}}=\\frac {W{{}_{有}}}{W{{}_{有}}+W{{}_{额}}}$"
+    },
+    {
+     "step": 9,
+     "text": "可知起重机的机械效率增大，故D正确，不符合题意。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "杠杆",
+    "knowledge_points": [
+     "杠杆"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

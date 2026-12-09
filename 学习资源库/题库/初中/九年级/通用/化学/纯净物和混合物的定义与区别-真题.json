@@ -1,0 +1,211 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6c88d2519119463892d71bb01f388b27",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "日常生活中接触到的下列各组物质中，均为混合物的是​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "葡萄酒　陈醋"
+    },
+    {
+     "key": "B",
+     "text": "氮气　柠檬饮料"
+    },
+    {
+     "key": "C",
+     "text": "冰红茶　红磷"
+    },
+    {
+     "key": "D",
+     "text": "二氧化碳　氧气"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、葡萄酒和陈醋都是混合物，故A符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、氮气是纯净物，柠檬饮料是混合物，故B不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、冰红茶属于混合物，红磷是纯净物，故C不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、二氧化碳和氧气都属于纯净物，故D不符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "故应选A。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "纯净物和混合物的定义与区别",
+    "knowledge_points": [
+     "纯净物和混合物的定义与区别"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ea9d21caedff44b3a921aa4f26484b3d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "硫酸铜在电镀、印染、颜料、农药等方面有广泛的用途，同时也被列入食品工业工助剂，可用来代替氧化铅加工皮蛋。​​​​​​​‌某工厂以黄铜矿制取硫酸铜，已知黄铜矿主要成分为CuFeS_{2}，还含有SiO_{2}等杂质，杂质不溶于水也不参与反应，其生产工艺流程如图所示。请回答下列问题：（1）黄铜矿属于（填“纯净物”或“混合物”）。（2）“焙烧1”中体现了氧气的性。（3）滤液1加废铁时发生反应的化学方程式为（任写一个）。（4）已知“浸出”中加入的工业硫酸稍过量，则“滤液1”中含有的阳离子为。（5）下列有关说法正确的是_(填标号)。",
+   "options": [],
+   "answer": {
+    "value": "（1）混合物（2）氧化（3） ${\\rm{F}}{\\rm{e}}{{+}}{\\rm{C}}{\\rm{u}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}={\\rm{F}}{\\rm{e}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}{{+}}{\\rm{C}}{\\rm{u}}$ (合理即可）（4）Cu^{2+}、Fe^{3+}、H^{+}（5）B",
+    "values": [
+     "（1）混合物（2）氧化（3） ${\\rm{F}}{\\rm{e}}{{+}}{\\rm{C}}{\\rm{u}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}={\\rm{F}}{\\rm{e}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}{{+}}{\\rm{C}}{\\rm{u}}$ (合理即可）（4）Cu^{2+}、Fe^{3+}、H^{+}（5）B"
+    ],
+    "expected": "（1）混合物（2）氧化（3） ${\\rm{F}}{\\rm{e}}{{+}}{\\rm{C}}{\\rm{u}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}={\\rm{F}}{\\rm{e}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}{{+}}{\\rm{C}}{\\rm{u}}$ (合理即可）（4）Cu^{2+}、Fe^{3+}、H^{+}（5）B",
+    "reference": "（1）混合物（2）氧化（3） ${\\rm{F}}{\\rm{e}}{{+}}{\\rm{C}}{\\rm{u}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}={\\rm{F}}{\\rm{e}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}{{+}}{\\rm{C}}{\\rm{u}}$ (合理即可）（4）Cu^{2+}、Fe^{3+}、H^{+}（5）B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）黄铜矿主要成分为CuFeS_{2}，还含有SiO_{2}等杂质，故黄铜矿属于混合物；"
+    },
+    {
+     "step": 2,
+     "text": "（2）由流程图可知，“焙烧1”的过程中生成了氧化铜、氧化铁等，根据质量守恒定律，说明氧气参加了反应，物质与氧气的反应属于氧化反应，故体现了氧气的氧化性；"
+    },
+    {
+     "step": 3,
+     "text": "（3）滤液1中含氧化铜与硫酸反应生成硫酸铜，故滤液1加废铁时铁与硫酸铜反应生成铜和硫酸亚铁，发生反应的化学方程式为 ${\\rm{F}}{\\rm{e}}{{+}}{\\rm{C}}{\\rm{u}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}={\\rm{F}}{\\rm{e}}{\\rm{S}}{\\rm{O}}{{}_{{{4}}}}{{+}}{\\rm{C}}{\\rm{u}}$ 。"
+    },
+    {
+     "step": 4,
+     "text": "（4）“滤液1”中含有氧化铜与硫酸反应生成硫酸铜、氧化铁与硫酸反应生成的硫酸铁、过量的硫酸，故“滤液1”中含有的阳离子为Cu^{2+}、Fe^{3+}、H^{+}；"
+    },
+    {
+     "step": 5,
+     "text": "（5）A、“母液”不能再溶解硫酸铜，为硫酸铜的饱和溶液，故错误；"
+    },
+    {
+     "step": 6,
+     "text": "B、加入废铁时，铁与硫酸铜反应生成铜和硫酸亚铁，铁与过量的硫酸反应生成硫酸亚铁和氢气，均属于一种单质与一种化合物反应生成另一种单质与一种化合物的反应，属于置换反应，故正确；"
+    },
+    {
+     "step": 7,
+     "text": "C、根据质量守恒定律，“焙烧1”的过程中生成的气体是有毒的二氧化硫，故错误；"
+    },
+    {
+     "step": 8,
+     "text": "D、蒸发结晶时蒸发皿中有较多固体析出时应应停止加热为，利用余热使水蒸发干，故错误。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "纯净物和混合物的定义与区别",
+    "knowledge_points": [
+     "纯净物和混合物的定义与区别",
+     "置换反应",
+     "金属与酸反应",
+     "金属与盐溶液反应"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a727e145b8484d6498cd36c5bb398643",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "家庭日常生活经常用到的下列物质中，属于纯净物的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "降温用的冰水共存物"
+    },
+    {
+     "key": "B",
+     "text": "餐饮用的可口可乐"
+    },
+    {
+     "key": "C",
+     "text": "调味用的加碘食盐"
+    },
+    {
+     "key": "D",
+     "text": "炒菜用的不锈钢锅"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、冰水共存物中只含有水，属于纯净物，该选项符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、可口可乐中含有多种物质，属于混合物，该选项不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、加碘食盐中含有多种物质，属于混合物，该选项不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、不锈钢属于合金，属于混合物，该选项不符合题意。"
+    },
+    {
+     "step": 5,
+     "text": "故选：A。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "纯净物和混合物的定义与区别",
+    "knowledge_points": [
+     "纯净物和混合物的定义与区别"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

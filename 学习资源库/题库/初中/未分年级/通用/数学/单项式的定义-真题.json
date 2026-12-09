@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d7978b9014d865320cd23ac",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下面的说法中正确的是（~ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "单项式与单项式的和是单项式"
+    },
+    {
+     "key": "B",
+     "text": "单项式与单项式的和是多项式"
+    },
+    {
+     "key": "C",
+     "text": "多项式与多项式的和是多项式"
+    },
+    {
+     "key": "D",
+     "text": "整式与整式的和是整式"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$${{x}^{2}}$$，$$2{{x}^{2}}$$，$${{x}^{3}}$$都是单项式．  两个单项式$${{x}^{3}}$$，$${{x}^{2}}$$之和为$${{x}^{3}}+{{x}^{2}}$$是多项式，排除$$\\text{A}$$．  两个单项式$${{x}^{2}}$$，$$2{{x}^{2}}$$之和为$$3{{x}^{2}}$$是单项式，排除$$\\text{B}$$．  两个多项式$${{x}^{3}}+{{x}^{2}}$$与$${{x}^{3}}-{{x}^{2}}$$之和为$$2{{x}^{3}}$$是个单项式，排除$$\\text{C}$$，因此选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "单项式的定义",
+    "knowledge_points": [
+     "单项式的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

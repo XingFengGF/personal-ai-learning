@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:71d7e14d7b404b548f7d9da3a587a498",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果正比例函数$$y=ax\\left( a\\ne 0 \\right)$$与反比例函数$$y=\\frac{b}{x}(b\\ne 0)$$的图象有两个交点，其中一个交点的坐标为$$(-3,-2)$$，那么另一个交点的坐标为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\left( 2,3 \\right)$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\left( 3,-2 \\right)$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\left( -2,3 \\right)$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\left( 3,2 \\right)$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题设知，$$-2=a\\cdot (-3)$$，$$(-3)\\cdot (-2)=b$$，  所以$$a=\\frac{2}{3}$$，$$b=6$$，  解方程组$$\\begin{cases}y=\\dfrac{2}{3}x    y=\\dfrac{6}{x}   \\end{cases}$$， 得$$\\begin{cases}x=-3    y=-2   \\end{cases}$$， 或$$\\begin{cases}x=3    y=2   \\end{cases}$$，  所以另一个交点的坐标为$$(3,2)$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "反比例函数与一次函数综合",
+    "knowledge_points": [
+     "反比例函数与一次函数综合"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

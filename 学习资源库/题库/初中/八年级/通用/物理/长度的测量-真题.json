@@ -1,0 +1,161 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3538f117c10e423dbb7b8d7f4c6e5bdf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小聪五次测量同一物体的长度，结果分别为18.52cm、18.52cm、18.10cm、18.50cm、18.51cm。​​​​​​​‌下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小聪多次测量的目的是消除测量误差"
+    },
+    {
+     "key": "B",
+     "text": "小聪所用刻度尺的分度值为1mm"
+    },
+    {
+     "key": "C",
+     "text": "数据“18.50cm”中最后一位“0”无意义，应删去"
+    },
+    {
+     "key": "D",
+     "text": "最终的测量结果为18.51cm"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．小聪多次测量的目的是为了减小误差，提高测量的准确性，而不是消除测量误差。误差是不可避免的，只能尽量减小，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．观察测量结果，18.52cm、18.52cm、18.50cm、18.51cm倒数第二位对应的单位是mm，所以所用刻度尺的分度值为1mm，故B正确；"
+    },
+    {
+     "step": 3,
+     "text": "C．数据“18.50cm”中最后一位“0”是估读值，虽然它表示的是长度中的最小分度值以下的部分，但它并不是无意义的，它代表了测量结果的精确程度，故C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．五个测量结果中，18.10cm与其它测量值相差较大，此测量数据是错误，应去掉，最终的测量结果应为剩余四次测量值的平均值，即 $L=\\frac {18.52{\\rm{c}}{\\rm{m}}+18.52{\\rm{c}}{\\rm{m}}+18.50{\\rm{c}}{\\rm{m}}+18.51{\\rm{c}}{\\rm{m}}}{4}\\approx 18.51{\\rm{c}}{\\rm{m}}$ ，故D正确。"
+    },
+    {
+     "step": 5,
+     "text": "故选BD。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "长度的测量",
+    "knowledge_points": [
+     "长度的测量"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b51c50216cca47379c223bcc62ec8604",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "用如图所示的刻度尺测量物体的长度，这把刻度尺的分度值是，所测物体的长度是cm。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "1mm；2.64",
+    "expected": "1mm；2.64"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "图示刻度尺1 cm分为10个小刻度，故最小刻度值为1mm。"
+    },
+    {
+     "step": 2,
+     "text": "始端刻度值为3.00 cm，末端刻度值为5.64 cm，物体长度为"
+    },
+    {
+     "step": 3,
+     "text": "${{5}}{{.}}{{6}}{{4}}{\\rm{\\;}}{\\rm{c}}{\\rm{m}}-{{3}}{{.}}{{0}}{{0}}{\\rm{\\;}}{\\rm{c}}{\\rm{m}}=2.64{\\rm{c}}{\\rm{m}}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "长度的测量",
+    "knowledge_points": [
+     "长度的测量"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8cd32f7945b34680a2bbda9154c9af4a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，物体的长度为cm。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "1.40",
+    "expected": "1.40"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "刻度尺的分度值为0.1cm，读数时要估读到分度值的下一位。物体左端与3.00cm对齐，物体的右端与4.40对齐，则长度为"
+    },
+    {
+     "step": 2,
+     "text": "$l=4.40cm-3.00cm=1.40cm$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "长度的测量",
+    "knowledge_points": [
+     "长度的测量"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

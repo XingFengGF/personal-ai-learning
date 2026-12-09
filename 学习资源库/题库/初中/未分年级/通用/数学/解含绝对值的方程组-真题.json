@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:f3cc0ff8e43b4c94ba07125fb88e6b5d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知整数$$x$$，$$y$$，$$z$$满足$$x\\leqslant y\\textless{} z$$，且$$\\begin{cases}\\left\\textbar{} x+y \\right\\textbar+\\left\\textbar{} y+z \\right\\textbar+\\left\\textbar{} z+x \\right\\textbar=4 ①   \\left\\textbar{} x-y \\right\\textbar+\\left\\textbar{} y-z \\right\\textbar+\\left\\textbar{} z-x \\right\\textbar=2 ②\\end{cases}$$，那么$${{x}^{2}}+{{y}^{2}}+{{z}^{2}}$$的值等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$14$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$或$$14$$"
+    },
+    {
+     "key": "D",
+     "text": "$$14$$或$$17$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由②可知$$\\left\\textbar{} x-y \\right\\textbar$$、$$\\left\\textbar{} y-z \\right\\textbar$$、$$\\left\\textbar{} z-x \\right\\textbar$$中必须有一个为$$0$$，只有$$x-y=0$$，$$x=y$$，代入②中得$$\\left\\textbar{} z-x \\right\\textbar=1$$  $$z=x+1$$将$$x=y$$，$$z=x+1$$代入①中，得$$\\left\\textbar{} x \\right\\textbar+\\left\\textbar{} 2x+1 \\right\\textbar=2$$，$$\\left\\textbar{} x \\right\\textbar=0$$，$$1$$，$$2$$．经检验$$\\left\\textbar{} x \\right\\textbar=1$$，依据题意得．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "解含绝对值的方程组",
+    "knowledge_points": [
+     "解含绝对值的方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

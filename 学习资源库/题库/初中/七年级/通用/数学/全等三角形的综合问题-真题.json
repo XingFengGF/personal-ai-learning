@@ -1,0 +1,201 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7028c517518b4c429e61256e9240bda8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "定义：三角形中，连接一个顶点和它所对的边上一点，如果所得线段把三角形的周长分成相等的两部分，则称这条线段为三角形的“周长平分线”．(1)如图1，在四边形 $ABCD$ 中， $\\angle B=∠C=45{}\\degree {\\rm ，\\mathit{P}}$ 为 $BC$ 的中点， $\\angle APD=90{}\\degree $ ．取 $AD$ 中点Q，连接 $PQ$ ．①如图2，已知点G在 $CD$ 边上， $CG=AB$ ，连接 $PG$ ，求证 $AP=PG$ ；​​​​​​​‌②求证： $PQ$ 是 $\\mathrm{△}APD$ 的“周长平分线”．(2)在（1）的基础上，且已知 $AQ=PQ$ ，分别取 $AP，DP$ 的中点M，N，如图3．请在线段 $BC$ 上找点E，F，使 $EM$ 为 $\\vartriangle APE$ 的“周长平分线”， $FN$ 为 $\\vartriangle DPF$ 的“周长平分线”．①用无刻度直尺确定点E，F的位置（保留画图痕迹）；②若 $AB=2\\sqrt {2}$ ， $CD=4\\sqrt {2}$ ，直接写出 $EF$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)①见解析；②见解析(2)①见解析；② $\\frac {15}{2}$",
+    "values": [
+     "(1)①见解析；②见解析(2)①见解析；② $\\frac {15}{2}$"
+    ],
+    "expected": "(1)①见解析；②见解析(2)①见解析；② $\\frac {15}{2}$",
+    "reference": "(1)①见解析；②见解析(2)①见解析；② $\\frac {15}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①证明： $\\because BP=CP,\\angle B=\\angle C=45{}\\degree ,CG=AB$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\vartriangle ABP≌\\vartriangle GCP\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $AP=PG$ ．"
+    },
+    {
+     "step": 4,
+     "text": "②由①得 $\\vartriangle ABP≌\\vartriangle GCP$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle APB=\\angle GPC$ ．"
+    },
+    {
+     "step": 6,
+     "text": "设 $\\angle APB=\\angle GPC=α$ ，"
+    },
+    {
+     "step": 7,
+     "text": "则 $\\angle DGP=\\angle GPC+\\angle C=45{}\\degree +α$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\angle DPG=180{}\\degree -\\angle APB-\\angle GPC-\\angle APD=90{}\\degree -2α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle PDG=180{}\\degree -\\angle DPG-\\angle DGP=45{}\\degree +α=\\angle DGP$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $PD=PG$ ．"
+    },
+    {
+     "step": 11,
+     "text": "由①得 $AP=PG$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AP=PD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵点Q是 $AD$ 的中点，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $AQ=DQ$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $AQ+AP=PD+DQ$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $PQ$ 是 $\\mathrm{△}APD$ 的“周长平分线”；"
+    },
+    {
+     "step": 17,
+     "text": "（2）解：①如下图，连接 $QM$ 并延长交 $BC$ 于点E，连接 $QN$ 并延长交 $BC$ 于点F，则点E，点F为所求；"
+    },
+    {
+     "step": 19,
+     "text": "②如下图，过点A作 $AH\\bot BC$ 于H，过点D作 $DG\\bot BC$ 于G，连接 $AE，DF$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\angle B=∠C=45{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle BAH=\\angle B=45{}\\degree ，\\angle C=\\angle CDG=45{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $AH=BH，DG=CG$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵ $AB=2\\sqrt {2}$ ， $CD=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AH=BH=2，DG=CG=4$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $\\angle APD=90{}\\degree $ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle APH+\\angle DPG=90{}\\degree =\\angle APH+\\angle PAH$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle PAH=\\angle DPG$ ，"
+    },
+    {
+     "step": 29,
+     "text": "又∵ $AP=DP，\\angle AHP=\\angle DGP=90{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\vartriangle APH≌\\vartriangle PDG\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $AH=PG=2，PH=DG=4$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $AQ=PQ，\\angle APD=90{}\\degree $ ，"
+    },
+    {
+     "step": 33,
+     "text": "设 $\\angle QAP=\\angle QPA=β$ ，则 $\\angle QDP=\\angle QPD=90{}\\degree -β$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $DQ=PQ=AQ$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵点M，点N分别是 $AP，DP$ 的中点，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $QE$ 是 $AP$ 的中垂线， $QF$ 是 $DP$ 的中垂线，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $AE=PE，DF=PF$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∵ $AE{^{2}}=AH{^{2}}+HE{^{2}}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $PE{^{2}}=2+{\\left({4-PE}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $PE=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "同理可求 $PF=5$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $EF=PE+PF=5+\\frac {5}{2}=\\frac {15}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "全等三角形的综合问题",
+    "knowledge_points": [
+     "全等三角形的综合问题",
+     "勾股定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

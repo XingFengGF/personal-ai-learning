@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4aa750b11e3e4dbdaae68ed605aebb74",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读与思考【阅读理解】我们把四个数a，b，c，d排成两行两列，记为 $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}$ ，称为二阶行列式，规定它的运算法则为 $\\begin{vmatrix}a&b\\\\c&d\\end{vmatrix}=ad-bc$ ．小李同学在学习二元一次方程组的解法时，发现可以利用二阶行列式求解．例如：求二元一次方程组 $\\begin{cases}3x+2y=5，\\\\4x+6y=7\\end{cases}$ 的解．解：记 $D=\\begin{vmatrix}3&2\\\\4&6\\end{vmatrix}=3\\times 6-2\\times 4=10$ ， $D{{}_{x}}=\\begin{vmatrix}5&2\\\\7&6\\end{vmatrix}=5\\times 6-2\\times 7=16$ ，$D{{}_{y}}=\\begin{vmatrix}3&5\\\\4&7\\end{vmatrix}=3\\times 7-5\\times 4=1$ ，则原方程组的解为 $\\begin{cases}x=\\frac {D{{}_{x}}}{D}=\\frac {16}{10}=\\frac {8}{5}，\\\\y=\\frac {D{{}_{y}}}{D}=\\frac {1}{10}.​​​​​​​‌\\end{cases}$【类比应用】(1)若二阶行列式 $\\begin{vmatrix}x&x+1\\\\2&1\\end{vmatrix}=1$ ，求x的值；(2)已知方程组 $\\begin{cases}3x+4y=2，\\\\2x-y=5\\end{cases}$ 利用二阶行列式求得 $D=-11$ ，请求 $D{{}_{x}}$ ， $D{{}_{y}}$ ，并写出该方程组的解．",
+   "options": [],
+   "answer": {
+    "value": "(1) $-3$ ；(2) $D{{}_{x}}=-22$ ， $D{{}_{y}}=11$ ， $\\begin{cases}x=2，\\\\y=-1\\end{cases}$",
+    "values": [
+     "(1) $-3$ ；(2) $D{{}_{x}}=-22$ ， $D{{}_{y}}=11$ ， $\\begin{cases}x=2，\\\\y=-1\\end{cases}$"
+    ],
+    "expected": "(1) $-3$ ；(2) $D{{}_{x}}=-22$ ， $D{{}_{y}}=11$ ， $\\begin{cases}x=2，\\\\y=-1\\end{cases}$",
+    "reference": "(1) $-3$ ；(2) $D{{}_{x}}=-22$ ， $D{{}_{y}}=11$ ， $\\begin{cases}x=2，\\\\y=-1\\end{cases}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得 $x\\times 1-\\left ({x+1}\\right )\\times 2=1$ ,"
+    },
+    {
+     "step": 2,
+     "text": "解得， $x=-3$ ．"
+    },
+    {
+     "step": 3,
+     "text": "（2）解： $D{{}_{x}}=\\begin{vmatrix}2&4\\\\5&-1\\end{vmatrix}=2\\times \\left ({-1}\\right )-4\\times 5=-22$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$D{{}_{y}}=\\begin{vmatrix}3&2\\\\2&5\\end{vmatrix}=3\\times 5-2\\times 2=11$ ，"
+    },
+    {
+     "step": 5,
+     "text": "则原方程组的解为 $\\begin{cases}x=\\frac {D{{}_{x}}}{D}=\\frac {-22}{-11}=2，\\\\y=\\frac {D{{}_{y}}}{D}=\\frac {11}{-11}=-1.\\end{cases}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "与二元一次方程组有关的求参数问题",
+    "knowledge_points": [
+     "与二元一次方程组有关的求参数问题",
+     "解一元一次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

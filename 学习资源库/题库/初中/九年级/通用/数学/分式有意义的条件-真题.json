@@ -1,0 +1,98 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c3a269f63bd34921b66dd98481bd7dff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某班“数学兴趣小组”对函数y= $\\frac {x}{x-1}$ ，的图象和性质进行了探究探究过程如下，请补充完成：（1）函数y= $\\frac {x}{x-1}$ 的自变量x的取值范围是；​​​​​​​‌（2）下表是y与x的几组对应值．请直接写出m，n的值：m=；n=．x…﹣2﹣10$\\frac {1}{2}$$\\frac {3}{4}$$\\frac {5}{4}$n234…y…$\\frac {2}{3}$m0﹣1﹣3532$\\frac {3}{2}$$\\frac {4}{3}$…（3）如图，在平面直角坐标系xOy中，描出了以上表中各对对应值为坐标的点，根据描出的点，画出该函数的图象；（4）通过观察函数的图象，小明发现该函数图象与反比例函数y= $\\frac {k}{x}$ （k＞0）的图象形状相同，是中心对称图形，且点（﹣1，m）和（3， $\\frac {3}{2}$ ）是一组对称点，则其对称中心的坐标为．（5）当2⩽x⩽4时，关于x的方程kx+ $\\frac {1}{2}$ = $\\frac {x}{x-1}$ 有实数解，求k的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1）x≠1；（2） $\\frac {1}{2}$ ； $\\frac {3}{2}$ ；（3）见解析；（4）（1，1）；（5） $\\frac {5}{24}$ ⩽k⩽ $\\frac {3}{4}$ ．",
+    "values": [
+     "（1）x≠1；（2） $\\frac {1}{2}$ ； $\\frac {3}{2}$ ；（3）见解析；（4）（1，1）；（5） $\\frac {5}{24}$ ⩽k⩽ $\\frac {3}{4}$ ．"
+    ],
+    "expected": "（1）x≠1；（2） $\\frac {1}{2}$ ； $\\frac {3}{2}$ ；（3）见解析；（4）（1，1）；（5） $\\frac {5}{24}$ ⩽k⩽ $\\frac {3}{4}$ ．",
+    "reference": "（1）x≠1；（2） $\\frac {1}{2}$ ； $\\frac {3}{2}$ ；（3）见解析；（4）（1，1）；（5） $\\frac {5}{24}$ ⩽k⩽ $\\frac {3}{4}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）函数y= $\\frac {x}{x-1}$ 的自变量x的取值范围是x≠1．"
+    },
+    {
+     "step": 2,
+     "text": "故答案为x≠1．"
+    },
+    {
+     "step": 3,
+     "text": "（2）x=﹣1时，y= $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴m= $\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 5,
+     "text": "当y=3时，则3= $\\frac {x}{x-1}$ ，解得x= $\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴n= $\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故答案为 $\\frac {1}{2}$ ， $\\frac {3}{2}$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（3）函数图像如图所示："
+    },
+    {
+     "step": 10,
+     "text": "（4）该函数的图象关于点（1，1）成中心对称，"
+    },
+    {
+     "step": 11,
+     "text": "故答案为（1，1）；"
+    },
+    {
+     "step": 12,
+     "text": "（5）当2⩽x⩽4时，函数y= $\\frac {x}{x-1}$ 中， $\\frac {4}{3}$ ⩽y⩽2，"
+    },
+    {
+     "step": 13,
+     "text": "把x=4，y= $\\frac {4}{3}$ 代入函数y=kx+ $\\frac {1}{2}$ 得， $\\frac {4}{3}$ =4k+ $\\frac {1}{2}$ ，解得k= $\\frac {5}{24}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "把x=2，y=2代入函数y=kx+ $\\frac {1}{2}$ 得2=2k+ $\\frac {1}{2}$ ，解得k= $\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴关于x的方程kx+ $\\frac {1}{2}$ = $\\frac {x}{x-1}$ 有实数解，k的取值范围是 $\\frac {5}{24}$ ⩽k⩽ $\\frac {3}{4}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式有意义的条件",
+    "knowledge_points": [
+     "分式有意义的条件",
+     "反比例函数的图象",
+     "反比例函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ddb72402fedc42cbb864a6ef6b6df448",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设完全平方数$$A$$是$$11$$个连续整数的平方和，则$$A$$的最小值是~\\uline{~~~~~~~~~~}~．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$81$$"
+    },
+    {
+     "key": "B",
+     "text": "$$100$$"
+    },
+    {
+     "key": "C",
+     "text": "$$121$$"
+    },
+    {
+     "key": "D",
+     "text": "$$144$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$11$$个连续整数中，中间的数为$$x$$，  则这$$11$$个数的平方和可以写成  $${{(x-5)}^{2}}+{{(x-4)}^{2}}+\\cdots +{{x}^{2}}+\\cdots +{{(x+4)}^{2}}+{{(x+5)}^{2}}$$  $$=11{{x}^{2}}+2({{5}^{2}}+{{4}^{2}}+{{3}^{2}}+{{2}^{2}}+{{1}^{2}})$$  $$=11({{x}^{2}}+10)$$，  则$$A=11({{x}^{2}}+10)$$，  当$$x=\\pm 1$$时，$$A$$取最小值$$121$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "抽象概括能力",
+    "knowledge_points": [
+     "抽象概括能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:7ec1cea38fea4928af04e0616d5d1bc4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有如下命题：  ①负数没有立方根  ②一个实数的立方根不是正数就是负数  ③一个正数或负数的立方根和这个数同号，$$0$$的立方根是0  ④如果一个数的立方根是这个数本身，那么这个数必是$$1$$或0  其中错误的是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "①②③"
+    },
+    {
+     "key": "B",
+     "text": "①②④"
+    },
+    {
+     "key": "C",
+     "text": "②③④"
+    },
+    {
+     "key": "D",
+     "text": "①③④"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "负数有立方根，$$0$$的立方根是$$0$$，又$$-1$$的立方根也是$$-1$$，所以错误命题是①②④．  应选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "抽象概括能力",
+    "knowledge_points": [
+     "抽象概括能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:032d9d9f8fca43409ee8fd5655876c6a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图为家庭电路中的供电箱，其中的漏电保护开关在线路漏电时自动断开，空气开关在电路超负荷运行或短路时，自动断开开关。​​​​​​​‌这两个开关（串联/并联）在干路上，以保证用电安全；进户线干路较其它导线特别粗，是为了（增大/减小）电阻，防止进户线干路上通过大电流时发热引起安全事故；带有金属外壳的电水壶用三脚插头，是为了使用时让金属外壳与相连；某同学使用电能表参数为3200imp/（kW•h）的电子式电能表来测量电水壶的功率，他将其余所有用电器关闭，只让电水壶工作，数出电能表指示灯在3min内闪烁了128次，该水壶的实际功率是W，测量结束后，发现电水壶的把手上标注的铭牌为“220V     1000W”请你写出一种造成两个功率存在差异的可能原因：。",
+   "options": [],
+   "answer": {
+    "value": "串联； 减小； 大地； 800； 家中实际电压小于220V",
+    "expected": "串联； 减小； 大地； 800； 家中实际电压小于220V"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]漏电保护开关和空气开关都是串联在干路上，这样在出现电路故障时可以及时断开整个家庭电路。"
+    },
+    {
+     "step": 2,
+     "text": "[2]导线越粗，其横截面积越大，同等条件下其电阻就越小，所以进户线干路较其它导线特别粗，是为了减小电阻，以防止进户线干路上通过大电流时发热引起安全事故。"
+    },
+    {
+     "step": 3,
+     "text": "[3]带有金属外壳的电水壶用三脚插头，是为了使用时让金属外壳与大地相连，以防止金属外壳的意外带电而造成触电事故的发生。"
+    },
+    {
+     "step": 4,
+     "text": "[4]由题意可知，该电水壶工作3min所消耗的电能"
+    },
+    {
+     "step": 5,
+     "text": "$W=\\frac {1}{3200}{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}\\times 128=0.04{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}$"
+    },
+    {
+     "step": 6,
+     "text": "该水壶的实际功率"
+    },
+    {
+     "step": 7,
+     "text": "$P=\\frac {W}{t}=\\frac {0.04{\\rm{k}}{\\rm{W}}\\cdot {\\rm{h}}}{\\frac {1}{20}{\\rm{h}}}=0.8{\\rm{k}}{\\rm{W}}={\\rm{8}}{\\rm{0}}{\\rm{0}}{\\rm{W}}$"
+    },
+    {
+     "step": 8,
+     "text": "[5]该电水壶的额定功率为 ${\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{0}}{\\rm{W}}$ ，但实际功率只有 ${\\rm{8}}{\\rm{0}}{\\rm{0}}{\\rm{W}}$ ，有可能是它的实际工作电压不到220V。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "影响电阻大小的因素",
+    "knowledge_points": [
+     "影响电阻大小的因素",
+     "电能表的读数及电能的求解",
+     "电功率的计算及应用",
+     "熔断器的作用及保险丝的选择"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d5f16e43c2d04f24b53c8b9a33971313",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "有A、B、C、D四根导线,其中A、B、C是铝线,D是镍铬合金线．A、B粗细相同,A比B短;B、C长度相同,B比C粗;D、C长短和粗细都一样,则四根导线按其电阻大小排列正确的是（）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "RA>RB>RC>RD"
+    },
+    {
+     "key": "B",
+     "text": "RD>RC>RB>RA"
+    },
+    {
+     "key": "C",
+     "text": "RD>RA>RB>RC"
+    },
+    {
+     "key": "D",
+     "text": "RC>RB>RA>RD"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A. B的材料、粗细相同,A比B短,则R_{A}R_{C}>R_{B}>R_{A}.故选B."
+    },
+    {
+     "step": 2,
+     "text": "【点睛】电阻大小的影响因素：材料、长度和横截面积．铝线的电阻率小于镍铬合金线的电阻率；同种材料制成的导线，长度越长、横截面积越小，导体的电阻越大．注意控制变量法的应用．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "影响电阻大小的因素",
+    "knowledge_points": [
+     "影响电阻大小的因素"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a3240589288a4be7a83be14a0f786a2b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "中国高铁运营里程突破4万公里，稳居世界第一，关于高速铁路输电线的相关问题如下：（1）电能属于（选填“一次”或“二次”）能源，输电线上的能量损耗主要是由于电流的效应引起的。​​​​​​​‌如图甲是四根高压输电线上的一个装置，利用这个装置将四根导线并联起来，相当于增大了导线的，从而减小了导线的，以达到减少输电线上电能损失的目的；（2）如图乙，绷直的输电线采用坠砣牵引确保列车电极与输电线的良好接触，图丙为输电线的牵引装置工作原理图，不计滑轮和钢绳自重、摩擦。①该装置A滑轮是滑轮（选填“定”或“动”）；②要使输电线P端受到的拉力大小为 $1\\times 10{^{4}}{\\rm{N}}$ ，则坠砣的总重力为N；③若某段时间内坠砣串下降了30cm，则输电线P端向左移动了cm。",
+   "options": [],
+   "answer": {
+    "value": "（1）二次；热；横截面积；电阻　（2）定； $5000$ ；15",
+    "expected": "（1）二次；热；横截面积；电阻　（2）定； $5000$ ；15"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） 电能不能从自然界直接获取，属于二次能源。"
+    },
+    {
+     "step": 2,
+     "text": "输电线上的能量损耗主要是由于电流的热效应引起的。"
+    },
+    {
+     "step": 3,
+     "text": "导体的横截面积越大，电阻越小。如图甲是四根高压输电线上的一个装置，利用这个装置将四根导线并联起来，相当于增大了导线的横截面积，从而减小了导线的电阻，以达到减少输电线上电能损失的目的。"
+    },
+    {
+     "step": 4,
+     "text": "（2） 由图知道，滑轮A固定不动，为定滑轮，可以改变力的方向。 有效绳子段数 $n=2$ ，所以坠砣的总重力为 $G=\\frac {1}{2}F=\\frac {1}{2}\\times 1\\times 10{^{4}}{\\rm{N}}=5000{\\rm{N}}$ ，输电线P端向左移动距离为 $l=\\frac {1}{2}s=\\frac {1}{2}\\times 30{\\rm{c}}{\\rm{m}}=15{\\rm{c}}{\\rm{m}}$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "影响电阻大小的因素",
+    "knowledge_points": [
+     "影响电阻大小的因素",
+     "滑轮组及其工作特点",
+     "滑轮组绳子拉力的计算",
+     "能源的分类",
+     "节约用电"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c32ab5df51be424fa86f692f95235dda",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "从欧姆定律可导出 $R=\\frac {U}{I}$ ，下列说法正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "当电压为0时，电阻为0"
+    },
+    {
+     "key": "B",
+     "text": "当电流增大为原来的2倍时，电阻减小为原来的 $\\frac {1}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "当电压增大为原来的2倍时，电阻增大为原来的2倍"
+    },
+    {
+     "key": "D",
+     "text": "不管电压或电流如何变化，电阻不变"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "电阻是导体本身的一种性质，只与导体的材料、长度、横截面积和温度有关，与导体两端的电压和通过的电流无关；所以，当电压为0时、电流增大2倍时或电压增大2倍时，电阻的阻值不变，故ABC错误，D正确。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "影响电阻大小的因素",
+    "knowledge_points": [
+     "影响电阻大小的因素"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0ad40725b472455a8518a9dc3d94af7a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "长度相同的镍铬合金丝A比镍铬合金丝B粗一些。​​​​​​​‌如果A的电阻和B的电阻分别为R_{A}和R_{B}， 则R_{A}R_{B}；将合金丝A两端的电压减小后，它的电阻为R_{A}'， 那么，R_{A}'R_{A}；将合金丝A拉长后，它的电阻为R_{A}''， 那么，R_{A}R_{A}''。（均填“＞”“＝”或“＜”）",
+   "options": [],
+   "answer": {
+    "value": "＜    ＝    ＜",
+    "expected": "＜    ＝    ＜"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "导体的电阻与导体的材料、长度、横截面积有关；镍铬合金丝A与镍铬合金丝B相比，材料和长度相同，但A比B粗一下，所以R_{A}＜R_{B}；导体的电阻与导体两端的电压无关，所以将合金丝A两端的电压减小后，它的电阻不变，所以R_{A}'＝R_{A}；将合金丝A拉长后，它的长度变长，横截面积变小，所以电阻是变大的，所以R_{A}＜R_{A}''。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "影响电阻大小的因素",
+    "knowledge_points": [
+     "影响电阻大小的因素"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a30c6ed8f76a4547add92982f9b5a7b5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "下列关于电流、电压和电阻的说法中，正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "金属导体中电流方向跟自由电子定向移动方向相反"
+    },
+    {
+     "key": "B",
+     "text": "导体容易导电，是因为导体中有大量的自由电子"
+    },
+    {
+     "key": "C",
+     "text": "电路中有电压，不一定有电流"
+    },
+    {
+     "key": "D",
+     "text": "电阻是导体对电流的阻碍作用。没有电流通过导体时，导体的电阻为零"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．物理学中，规定正电荷定向移动的方向为电流方向；金属导体中导电的是自由电子，电子带负电，所以，金属导体中电流方向跟自由电子定向移动方向相反，故A正确；"
+    },
+    {
+     "step": 2,
+     "text": "B．导体容易导电，是因为导体中有大量的自由电荷，可能是电子，也可能是离子，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．电路中有电压，而且电路闭合，才有电流，故C正确；"
+    },
+    {
+     "step": 4,
+     "text": "D．电阻是导体的一种属性，没有电流流过，导体也有电阻，故D错误。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "影响电阻大小的因素",
+    "knowledge_points": [
+     "影响电阻大小的因素",
+     "金属导电的实质",
+     "电流的形成"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c6b3aa0e65654d0d8d0b2d1bf008b975",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "国产手机超级快速充电功能受到消费者的青睐。​​​​​​​‌超级快速充电线与普通充电线相比更（选填“粗”或“细”），原因是。",
+   "options": [],
+   "answer": {
+    "value": "粗；见解析",
+    "expected": "粗；见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "导体的电阻与材料、长度、横截面积和温度有关，在其他条件相同时，导体的横截面积越大，电阻越小。“超级快充”的充电线比普通的充电线粗，电阻小，根据Q=I^{2}Rt可知，在电流和时间一定时，导线上产生的热量少，更安全。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "影响电阻大小的因素",
+    "knowledge_points": [
+     "影响电阻大小的因素",
+     "焦耳定律的计算公式及其应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:52c8742510804c0384e88cdb5f539593",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小敏同学利用电阻的知识来判断电阻的大小。​​​​​​​‌她观察家里的两只灯泡甲和乙，它们都是用钨丝制成的，并且长度、温度相同，其中甲灯泡的灯丝较细，乙灯泡的灯丝较粗，则（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲的电阻较大"
+    },
+    {
+     "key": "C",
+     "text": "甲、乙的电阻一样大"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "导体的电阻由导体的材料、长度、横截面积决定，在材料、长度相同时，导体横截面积越大，电阻越小；甲和乙两只灯泡都是钨丝制成的，并且长度相同，其中甲灯泡的灯丝较细，乙灯泡的灯丝较粗，所以甲的电阻较大，乙灯泡的电阻较小，故A符合题意，BCD不符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "影响电阻大小的因素",
+    "knowledge_points": [
+     "影响电阻大小的因素"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:39062f9cadb6496ab67eca061b3b209e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，木板长为s，工人师傅用力F将质量为m的货箱沿木板从地面匀速拉到高为h的车上。​​​​​​​‌下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "拉力F做的功为mgh"
+    },
+    {
+     "key": "B",
+     "text": "货箱受到的摩擦力为  $F-\\frac {mgh}{s}$"
+    },
+    {
+     "key": "C",
+     "text": "只增加模板的长度，则克服货箱重力做的功减少"
+    },
+    {
+     "key": "D",
+     "text": "以更快地速度匀速拉货箱，斜面的机械效率增加"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．拉力F做的功为W_{总}=Fs，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．拉力F做的有用功为W_{有}=Gh=mgh，额外功为W_{额}=W_{总}-W_{有}=Fs-mgh，则货箱受到的摩擦力为 $f=\\frac {W{{}_{额}}}{s}=\\frac {Fs-mgh}{S}=F-\\frac {mgh}{s}$ ，故B正确；"
+    },
+    {
+     "step": 3,
+     "text": "C．只增加木板的长度，斜面的高度不变，根据W_{有}=Gh=mgh，可知，克服货箱重力做的功不变，故C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．根据 $η=\\frac {W{{}_{有}}}{W{{}_{总}}}=\\frac {mgh}{Fs}$ ，可知，斜面的机械效率与匀速拉动物体的速度无关，以更快地速度匀速拉货箱，斜面的机械效率不变，故D错误。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "斜面的机械效率及其计算",
+    "knowledge_points": [
+     "斜面的机械效率及其计算",
+     "有用功、额外功和总功的计算",
+     "机械效率的大小比较"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d33b1d75fb4d4f018084970873091447",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，斜面长s＝10m，高h＝4m。​​​​​​​‌现用沿斜面方向的推力F，将一个重为150N的木块由斜面底端A匀速推到顶端B，斜面的机械效率为75%，物体受到支持力是由于发生了弹性形变产生的，推力F大小为N。",
+   "options": [],
+   "answer": {
+    "value": "斜面；80；",
+    "expected": "斜面；80；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "物体放在斜面上，其受到的支持力属于弹力，施力物体是斜面，是由于斜面发生弹性形变而产生的。"
+    },
+    {
+     "step": 2,
+     "text": "此过程所做有用功为"
+    },
+    {
+     "step": 3,
+     "text": "W_{有}＝Gh＝150N×4m＝600J"
+    },
+    {
+     "step": 4,
+     "text": "由η＝ $\\frac {W{{}_{有}}}{W{{}_{总}}}$ 得，总功为"
+    },
+    {
+     "step": 5,
+     "text": "W_{总}＝ $\\frac {W{{}_{有}}}{η}$ ＝ $\\frac {600{\\rm{J}}}{75\\%}$ ＝800J"
+    },
+    {
+     "step": 6,
+     "text": "由W_{总}＝Fs得，拉力为"
+    },
+    {
+     "step": 7,
+     "text": "F＝ $\\frac {W{{}_{总}}}{s}$ ＝ $\\frac {800{\\rm{J}}}{10m}$ ＝80N"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "斜面的机械效率及其计算",
+    "knowledge_points": [
+     "斜面的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

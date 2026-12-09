@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:c76596654af749dfbae0743c97e5b2de",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若方程$$\\sqrt{x-p}=x$$有两个不相等的实根，则实数$$p$$的取值范围是（ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$p\\leqslant 0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$p\\textless{}\\frac{1}{4}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$0\\leqslant p\\textless{}\\frac{1}{4}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$p\\geqslant \\frac{1}{4}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题可以用特殊值法，排除不合理的选项：  取$$p=-1$$，代入原方程得$$\\sqrt{x+1}=x$$，即$${{x}^{2}}-x-1=0$$，此时，方程有一个负根，于是可排除$$\\text{A}$$，$$\\text{B}$$，  取$$p=1$$，代入原方程得$${{x}^{2}}-x+1=0$$，无解，故排除$$\\text{D}$$，  因此，应选$$\\text{C}$$．\n原方程可化为：$${{x}^{2}}+x+p=0$$，$$x\\geqslant 0$$，\n∵方程有两个不相等的实根，\n∴$$\\Delta =1-4p>0$$，\n解得$$p  \n设方程两根为$${{x}_{1}}$$，$${{x}_{2}}$$，则必有$${{x}_{1}}\\geqslant 0$$，$${{x}_{2}}\\geqslant 0$$，于是得$$0\\leqslant p  \n故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根的判别式",
+    "knowledge_points": [
+     "一元二次方程根的判别式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:17fd018ccac64bb8b1c5a3052e926fc7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程$${{x}^{2}}+\\textbar x\\textbar+1=0$$的实数根的个数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$0$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为不论$$x$$为何实数，$${{x}^{2}}+\\textbar x\\textbar+1$$总是大于零的．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根的判别式",
+    "knowledge_points": [
+     "一元二次方程根的判别式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

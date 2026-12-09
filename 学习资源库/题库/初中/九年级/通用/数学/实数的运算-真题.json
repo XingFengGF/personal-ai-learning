@@ -1,0 +1,488 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d90d6b673f1d4cb18d9783ac51dff33f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）计算： $\\left |{-1}\\right |-\\frac {1}{2}\\sqrt {8}-(5-π){^{0}}+4{\\cos}45{}^\\circ $ ；​​​​​​​‌（2）分解因式： $9x{^{3}}-6x{^{2}}+x$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\sqrt {2}$ ；（2） $x{\\left({3x-1}\\right)^{2}}$",
+    "values": [
+     "（1） $\\sqrt {2}$ ；（2） $x{\\left({3x-1}\\right)^{2}}$"
+    ],
+    "expected": "（1） $\\sqrt {2}$ ；（2） $x{\\left({3x-1}\\right)^{2}}$",
+    "reference": "（1） $\\sqrt {2}$ ；（2） $x{\\left({3x-1}\\right)^{2}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $\\left |{-1}\\right |-\\frac {1}{2}\\sqrt {8}-(5-π){^{0}}+4{\\cos}45{}^\\circ $"
+    },
+    {
+     "step": 2,
+     "text": "$=1-\\frac {1}{2}\\times 2\\sqrt {2}-1+4\\times \\frac {\\sqrt {2}}{2}$"
+    },
+    {
+     "step": 3,
+     "text": "$=1-\\sqrt {2}-1+2\\sqrt {2}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\sqrt {2}$"
+    },
+    {
+     "step": 5,
+     "text": "（2） $9x{^{3}}-6x{^{2}}+x=x\\left ({9x{^{2}}-6x+1}\\right )$"
+    },
+    {
+     "step": 6,
+     "text": "$=x{\\left({3x-1}\\right)^{2}}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实数的运算",
+    "knowledge_points": [
+     "实数的运算",
+     "提公因式法与公式法的综合运用",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b8c8131d41d64e8fa93570ad66b4ad09",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "计算： $\\left |{-1}\\right |-2{^{2}}+\\sqrt {9}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "0",
+    "values": [
+     "0"
+    ],
+    "expected": "0",
+    "reference": "0"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\left |{-1}\\right |-2{^{2}}+\\sqrt {9}$"
+    },
+    {
+     "step": 2,
+     "text": "=1-4+3"
+    },
+    {
+     "step": 3,
+     "text": "=0"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实数的运算",
+    "knowledge_points": [
+     "实数的运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0f30bed75e11488a8dcd834ad2ce6ee5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "$\\sqrt {9}-1=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\sqrt {9}-1=3-1=2$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实数的运算",
+    "knowledge_points": [
+     "实数的运算",
+     "算术平方根"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3689def758e8486b8d6850a16589d15e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "任意一个个位数字不为0的四位数x，都可以看作由前面三位数和最后一位数组成，交换这个数的前面三位数和最后一位数的位置，将得到一个新的四位数y，记f（x）＝ $\\frac {x-y}{9}$ ，例如：x＝2356，则y＝6235，f（2356）＝ $\\frac {2356-6235}{9}$ ＝﹣431．（1）计算：f（5234）＝，f（3215）＝．（2）若x的前三位所表示的数与最后一位数之差能被11整除，求证：f（x）能被11整除．（3）若s＝1100+20a+b，t＝1000b+100a+23（1⩽a⩽4，1⩽b⩽5，a、b均为整数），若f（s）+f（t）被7除余2，求满足条件的f（t）的最小值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）79，-234；（2）证明见详解；（3）-211．",
+    "values": [
+     "（1）79，-234；（2）证明见详解；（3）-211．"
+    ],
+    "expected": "（1）79，-234；（2）证明见详解；（3）-211．",
+    "reference": "（1）79，-234；（2）证明见详解；（3）-211．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $f\\left ({5234}\\right )=\\frac {5234-4523}{9}=79$ ， $f\\left ({3215}\\right )=\\frac {3215-5321}{9}=-234,$"
+    },
+    {
+     "step": 2,
+     "text": "故答案为：79，-234；"
+    },
+    {
+     "step": 3,
+     "text": "（2）设x的最后一位为a，前三位为b，则b-a=11k，∴b=11k+a，"
+    },
+    {
+     "step": 4,
+     "text": "由题意得x=10b+a，y=1000a+b，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $f\\left ({x}\\right )=\\frac {x-y}{9}$"
+    },
+    {
+     "step": 6,
+     "text": "$=\\frac {\\left ({10b+a}\\right )-\\left ({1000a+b}\\right )}{9}$"
+    },
+    {
+     "step": 7,
+     "text": "$=\\frac {9b-999a}{9}$"
+    },
+    {
+     "step": 8,
+     "text": "$=\\frac {9\\left ({11k+a}\\right )-999a}{9}$"
+    },
+    {
+     "step": 9,
+     "text": "$=\\frac {99k-990a}{9}$"
+    },
+    {
+     "step": 10,
+     "text": "$=11\\left ({k-10a}\\right )$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵k、a都是整数，"
+    },
+    {
+     "step": 12,
+     "text": "∴f（x）能被11整除；"
+    },
+    {
+     "step": 13,
+     "text": "（3）由s＝1100+20a+b，t＝1000b+100a+23（1⩽a⩽4，1⩽b⩽5，a、b均为整数），得s的个位数字为b，t的个位数字为3，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $f\\left ({s}\\right )=\\frac {\\left ({1100+20a+b}\\right )-\\left ({1000b+\\frac {1100+20a}{10}}\\right )}{9}=110+2a-111b$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$f\\left ({t}\\right )=\\frac {\\left ({1000b+100a+23}\\right )-\\left ({3000+\\frac {1000b+100a+20}{10}}\\right )}{9}=100b+10a-331$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $f\\left ({s}\\right )+f\\left ({t}\\right )=\\left ({110+2a-11b}\\right )+\\left ({100b+10a-331}\\right )=12a-11b-221$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $f\\left ({s}\\right )+f\\left ({t}\\right )$ 被7除余2，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $f\\left ({s}\\right )+f\\left ({t}\\right )=12a-11b-221=7k+2$ （k为整数），"
+    },
+    {
+     "step": 19,
+     "text": "∵1⩽a⩽4，1⩽b⩽5，a、b均为整数，"
+    },
+    {
+     "step": 20,
+     "text": "∴在a、b的几组值中试算，当a=2，b=1时，k为整数，且f（t）最小，"
+    },
+    {
+     "step": 21,
+     "text": "此时 $f\\left ({t}\\right )=100b+10a-331=-211$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实数的运算",
+    "knowledge_points": [
+     "实数的运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6f9878d5dec146a793ac7448552a8376",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "计算： $\\left |{-{\\rm{1}}}\\right |+\\sqrt {{\\rm{4}}}-{\\rm{(}}\\sqrt {{\\rm{2}}}-1){^{0}}-6{\\sin}30{}^\\circ $​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "-1",
+    "values": [
+     "-1"
+    ],
+    "expected": "-1",
+    "reference": "-1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\left |{-{\\rm{1}}}\\right |+\\sqrt {{\\rm{4}}}-{\\rm{(}}\\sqrt {{\\rm{2}}}-1){^{0}}-6{\\sin}30{}^\\circ $"
+    },
+    {
+     "step": 2,
+     "text": "= $1{\\rm{+}}2-1-6\\times \\frac {1}{2}$"
+    },
+    {
+     "step": 3,
+     "text": "=2-3"
+    },
+    {
+     "step": 4,
+     "text": "=-1."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实数的运算",
+    "knowledge_points": [
+     "实数的运算",
+     "零指数幂",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3fc1e40b226644eaa8ab7b00775ed813",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "观察以下等式：第1个等式： $\\frac {1}{1}+\\frac {1}{1}+\\frac {1}{1}\\times \\frac {1}{1}=\\frac {3}{1}$第2个等式： $\\frac {1}{2}+\\frac {1}{3}+\\frac {1}{2}\\times \\frac {1}{3}=\\frac {3}{3}$第3个等式： $\\frac {1}{3}+\\frac {1}{5}+\\frac {1}{3}\\times \\frac {1}{5}=\\frac {3}{5}$第4个等式： $\\frac {1}{4}+\\frac {1}{7}+\\frac {1}{4}\\times \\frac {1}{7}=\\frac {3}{7}$……按照以上规律，解决下列问题：（1）写出第5个等式：；​​​​​​​‌（2）写出你猜想的第 $n$ 个等式：（用含 $n$ 的等式表示），并证明．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{5}+\\frac {1}{9}+\\frac {1}{5}\\times \\frac {1}{9}=\\frac {3}{9}$ ；（2） $\\frac {1}{n}+\\frac {1}{2n-1}+\\frac {1}{n}\\times \\frac {1}{2n-1}=\\frac {3}{2n-1}$ ，见解析",
+    "values": [
+     "（1） $\\frac {1}{5}+\\frac {1}{9}+\\frac {1}{5}\\times \\frac {1}{9}=\\frac {3}{9}$ ；（2） $\\frac {1}{n}+\\frac {1}{2n-1}+\\frac {1}{n}\\times \\frac {1}{2n-1}=\\frac {3}{2n-1}$ ，见解析"
+    ],
+    "expected": "（1） $\\frac {1}{5}+\\frac {1}{9}+\\frac {1}{5}\\times \\frac {1}{9}=\\frac {3}{9}$ ；（2） $\\frac {1}{n}+\\frac {1}{2n-1}+\\frac {1}{n}\\times \\frac {1}{2n-1}=\\frac {3}{2n-1}$ ，见解析",
+    "reference": "（1） $\\frac {1}{5}+\\frac {1}{9}+\\frac {1}{5}\\times \\frac {1}{9}=\\frac {3}{9}$ ；（2） $\\frac {1}{n}+\\frac {1}{2n-1}+\\frac {1}{n}\\times \\frac {1}{2n-1}=\\frac {3}{2n-1}$ ，见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\frac {1}{5}+\\frac {1}{9}+\\frac {1}{5}\\times \\frac {1}{9}=\\frac {3}{9}$"
+    },
+    {
+     "step": 2,
+     "text": "（2） $\\frac {1}{n}+\\frac {1}{2n-1}+\\frac {1}{n}\\times \\frac {1}{2n-1}=\\frac {3}{2n-1}$"
+    },
+    {
+     "step": 3,
+     "text": "证明：左边 $=\\frac {1}{n}+\\frac {1}{2n-1}+\\frac {1}{n}\\times \\frac {1}{2n-1}=\\frac {2n-1+n+1}{n(2n-1)}=\\frac {3n}{n(2n-1)}=\\frac {3}{2n-1}=$ 右边"
+    },
+    {
+     "step": 4,
+     "text": "∴猜想成立，即 $\\frac {1}{n}+\\frac {1}{2n-1}+\\frac {1}{n}\\times \\frac {1}{2n-1}=\\frac {3}{2n-1}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实数的运算",
+    "knowledge_points": [
+     "实数的运算",
+     "规律型：数与式的变化类",
+     "观察与实验"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b19168aec60a43b3afae368e29e7ee56",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）解不等式组： $\\begin{cases}-2x-1\\leqslant 3\\\\\\frac {3x-1}{5}<1\\end{cases}$ ；​​​​​​​‌（2）计算： $2{\\rm{c}}{\\rm{o}}{\\rm{s}}30{}^\\circ +{\\left({\\frac {1}{2}}\\right)^{-2}}-\\sqrt {12}$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $-2\\leqslant x<2$ ；（2） $4-\\sqrt {3}$",
+    "values": [
+     "（1） $-2\\leqslant x<2$ ；（2） $4-\\sqrt {3}$"
+    ],
+    "expected": "（1） $-2\\leqslant x<2$ ；（2） $4-\\sqrt {3}$",
+    "reference": "（1） $-2\\leqslant x<2$ ；（2） $4-\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\begin{cases}-2x-1\\leqslant 3①\\\\\\frac {3x-1}{5}<1②\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解不等式①得 $x\\geqslant -2$ ；"
+    },
+    {
+     "step": 3,
+     "text": "解不等式②得 $x<2$ ；"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 原不等式组的解集为 $-2\\leqslant x<2$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2） $2{\\cos}30{}^\\circ +(\\frac {1}{2}){^{-2}}-\\sqrt {12}$"
+    },
+    {
+     "step": 6,
+     "text": "$=2\\times \\frac {\\sqrt {3}}{2}+4-2\\sqrt {3}$"
+    },
+    {
+     "step": 7,
+     "text": "$=4-\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实数的运算",
+    "knowledge_points": [
+     "实数的运算",
+     "负整数指数幂",
+     "解一元一次不等式组",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fd7590645a534d7fbf8f085ed082bd68",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "计算： $(\\sqrt {3}-1){^{0}}+\\left |{-3}\\right |-\\sqrt {4}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "values": [
+     "2"
+    ],
+    "expected": "2",
+    "reference": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：原式=1+3-2=2."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "实数的运算",
+    "knowledge_points": [
+     "实数的运算",
+     "算术平方根",
+     "零指数幂"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

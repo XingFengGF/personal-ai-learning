@@ -1,0 +1,202 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:11e8a3145cf944b0b1bce0e10a310328",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "某工人用如图1所示的滑轮组运送货物上楼，滑轮组的机械效率随货物重力变化的图像如图2所示。​​​​​​​‌若工人在t_{0}时间内将重为G_{0}的货物匀速向上提升h_{0}高度。下列说法正确的是（不计绳重和摩擦）（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "此时工人所用的拉力为 $\\frac {G{{}_{0}}}{3η{{}_{0}}}$"
+    },
+    {
+     "key": "B",
+     "text": "工人所用拉力做功的功率为 $\\frac {G{{}_{0}}h{{}_{0}}}{t{{}_{0}}}$"
+    },
+    {
+     "key": "C",
+     "text": "动滑轮的重力为 $\\frac {1-η{{}_{0}}}{η{{}_{0}}}G{{}_{0}}$"
+    },
+    {
+     "key": "D",
+     "text": "若工人将2G_{0}的货物匀速提升h_{0}高度，则滑轮组的机械效率为 $\\frac {2η{{}_{0}}}{1+η{{}_{0}}}$"
+    }
+   ],
+   "answer": {
+    "value": "ACD",
+    "values": [
+     "A",
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由图可知，绳子承重段数为3，根据机械效率 $η=\\frac {W{{}_{有}}}{W{{}_{总}}}=\\frac {Gh}{Fs}=\\frac {Gh}{Fnh}=\\frac {G}{nF}$ 可得，此时工人所用的拉力为 $F=\\frac {G{{}_{0}}}{n\\times η{{}_{0}}}=\\frac {G{{}_{0}}}{3η{{}_{0}}}$ ，故A正确；"
+    },
+    {
+     "step": 2,
+     "text": "B．工人在t_{0}时间内将重为G_{0}的货物匀速向上提升h_{0}高度，可得绳末端移动的速度为 $v=\\frac {s}{t}=\\frac {3h{{}_{0}}}{t{{}_{0}}}$"
+    },
+    {
+     "step": 3,
+     "text": "工人所用拉力做功的功率为 $P=Fv=\\frac {G{{}_{0}}}{3η{{}_{0}}}\\times \\frac {3h{{}_{0}}}{t{{}_{0}}}=\\frac {G{{}_{0}}h{{}_{0}}}{η{{}_{0}}t{{}_{0}}}$ ，故B错误；"
+    },
+    {
+     "step": 4,
+     "text": "C．不计绳重和摩擦，根据 $F=\\frac {1}{n}\\left ({G+G{{}_{动}}}\\right )$ ，可得动滑轮的重力为 $G{{}_{动}}=3F-G{{}_{0}}=3\\times \\frac {G{{}_{0}}}{3η{{}_{0}}}-G{{}_{0}}=\\frac {\\left ({1-η{{}_{0}}}\\right )}{η{{}_{0}}}\\times G{{}_{0}}$"
+    },
+    {
+     "step": 5,
+     "text": "故C正确；"
+    },
+    {
+     "step": 6,
+     "text": "D．若工人将2G_{0}的货物匀速提升h_{0}高度，绳末端的拉力为 $F^{′}=\\frac {1}{3}\\left ({G^{′}+G{{}_{动}}}\\right )=\\frac {1}{3}\\times \\left ({2G{{}_{0}}+\\frac {\\left ({1-η{{}_{0}}}\\right )}{η{{}_{0}}}\\times G{{}_{0}}}\\right )=\\frac {G{{}_{0}}η{{}_{0}}+G{{}_{0}}}{3η{{}_{0}}}$"
+    },
+    {
+     "step": 7,
+     "text": "则滑轮组的机械效率为 $η^{′}=\\frac {G^{′}}{nF^{′}}=\\frac {2G{{}_{0}}}{3\\times \\frac {G{{}_{0}}η{{}_{0}}+G{{}_{0}}}{3η{{}_{0}}}}=\\frac {2G{{}_{0}}η{{}_{0}}}{G{{}_{0}}η{{}_{0}}+G{{}_{0}}}=\\frac {2η{{}_{0}}}{η{{}_{0}}+1}$"
+    },
+    {
+     "step": 8,
+     "text": "故D正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "滑轮（组）",
+    "knowledge_points": [
+     "滑轮（组）"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5a1aacda73f247349b39f8d4f4acefea",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "图甲是某起重船的示意图，A处为卷扬机，吊臂前端滑轮组如图乙所示．在一次吊装施工中，当起重船从运输船上吊起重物时，起重船浸入海水中的体积增加了18m^{3}，重物在空中匀速竖直上升了3m，所用时间为30s．已知动滑轮总重为2×10^{4}N，不计钢丝绳重及摩擦．（ρ_{海水}＝1.​​​​​​​‌0×10^{3}kg/m^{3}）（1）求该重物的重力是多少？（2）求钢丝绳拉力F做功的功率是多少？（3）求该重物在空中匀速上升过程中滑轮组的机械效率．",
+   "options": [],
+   "answer": {
+    "value": "（1）1.8×10^{5}N（2）2×10^{4}W（3）90%",
+    "values": [
+     "（1）1.8×10^{5}N（2）2×10^{4}W（3）90%"
+    ],
+    "expected": "（1）1.8×10^{5}N（2）2×10^{4}W（3）90%",
+    "reference": "（1）1.8×10^{5}N（2）2×10^{4}W（3）90%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）．起重船增大的浮力："
+    },
+    {
+     "step": 2,
+     "text": "△F_{浮}＝ρ_{水}g△V_{排}＝1×10^{3}kg/m^{3}×10N/kg×18m^{3}＝1.8×10^{5}N，"
+    },
+    {
+     "step": 3,
+     "text": "因为起重船始终漂浮，所以该重物的重力与增大的浮力相等："
+    },
+    {
+     "step": 4,
+     "text": "G＝△F_{浮}＝1.8×10^{5}N；"
+    },
+    {
+     "step": 5,
+     "text": "（2）．由图知，n＝4，不计钢丝绳重及摩擦，钢丝绳的拉力："
+    },
+    {
+     "step": 6,
+     "text": "${\\rm \\mathit{F}＝}\\frac {1}{4}$ （G+G_{动}）＝ $\\frac {1}{4}{\\rm ×（1.8×10^{5}N+2×10^{4}N）＝5×10^{4}N}$ ；"
+    },
+    {
+     "step": 7,
+     "text": "拉力端移动距离："
+    },
+    {
+     "step": 8,
+     "text": "s＝4h＝4×3m＝12m，"
+    },
+    {
+     "step": 9,
+     "text": "拉力做的总功："
+    },
+    {
+     "step": 10,
+     "text": "W_{总}＝Fs＝5×10^{4}N×12m＝6×10^{5}J，"
+    },
+    {
+     "step": 11,
+     "text": "拉力做功的功率："
+    },
+    {
+     "step": 12,
+     "text": "$P=\\frac {W{{}_{总}}}{t}=\\frac {6\\times 10{^{5}}{\\rm{J}}}{30{\\rm{s}}}=2\\times 10{^{4}}{\\rm{W}}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（3）．拉力做的有用功："
+    },
+    {
+     "step": 14,
+     "text": "W_{有用}＝Gh＝1.8×10^{5}N×3m＝5.4×10^{5}J，"
+    },
+    {
+     "step": 15,
+     "text": "滑轮组的机械效率："
+    },
+    {
+     "step": 16,
+     "text": "$η=\\frac {W{{}_{有用}}}{W{{}_{总}}}=\\frac {5.4\\times 10{^{5}}{\\rm{J}}}{6\\times 10{^{5}}{\\rm{J}}}\\times 100{\\rm{\\%}}=90{\\rm{\\%}}$"
+    },
+    {
+     "step": 17,
+     "text": "答：（1）．该重物的重力是1.8×10^{5}N；"
+    },
+    {
+     "step": 18,
+     "text": "（2）．钢丝绳拉力F做功的功率是2×10^{4}W；"
+    },
+    {
+     "step": 19,
+     "text": "（3）．该重物在空中匀速上升过程中滑轮组的机械效率为90%．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "滑轮（组）",
+    "knowledge_points": [
+     "滑轮（组）"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a4ae844194114490af53bcbdf0ff8701",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一组数据5，1，x，6，4的众数是4，这组数据的方差是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt {2}$"
+    },
+    {
+     "key": "B",
+     "text": "2.8"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt {10}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵这组数据5，1，x，6，4的众数是4，"
+    },
+    {
+     "step": 2,
+     "text": "∴x=4，"
+    },
+    {
+     "step": 3,
+     "text": "∴这组数据的平均数是：（5+1+4+6+4）÷5=4，"
+    },
+    {
+     "step": 4,
+     "text": "∴这组数据的方差是： $\\frac {1}{5}$  [（5-4）^{2}+（1-4）^{2}+（4-4）^{2}+（6-4）^{2}+（4-4）^{2}]=2.8；"
+    },
+    {
+     "step": 5,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "方差",
+    "knowledge_points": [
+     "方差"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

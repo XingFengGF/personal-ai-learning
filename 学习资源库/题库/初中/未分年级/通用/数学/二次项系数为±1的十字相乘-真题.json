@@ -1,0 +1,161 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:fc712cf520584ea3b6401b1c79cb2584",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$m={{2006}^{2}}+{{2006}^{2}}\\times {{2007}^{2}}+{{2007}^{2}}$$，则$$m$$．",
+   "options": [
+    {
+     "key": "A",
+     "text": "是完全平方数，还是奇数"
+    },
+    {
+     "key": "B",
+     "text": "是完全平方数，还是偶数"
+    },
+    {
+     "key": "C",
+     "text": "不是完全平方数，但是奇数"
+    },
+    {
+     "key": "D",
+     "text": "不是完全平方数，但是偶数"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$m={{2006}^{2}}+{{2006}^{2}}\\times {{2007}^{2}}+{{2007}^{2}}$$  $$={{2006}^{2}}+{{2006}^{2}}{{\\left( 2006+1 \\right)}^{2}}+{{\\left( 2006+1 \\right)}^{2}}$$  $$={{2006}^{4}}+2\\times {{2006}^{3}}+3\\times {{2006}^{2}}+2\\times 2006+1$$  $$={{\\left( {{2006}^{2}}+2006+1 \\right)}^{2}}$$  ∴$$m$$是奇数．  所以选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次项系数为±1的十字相乘",
+    "knowledge_points": [
+     "二次项系数为±1的十字相乘"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:bcb585d78f0343d2a4fafeb820ca1ce7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "\\textbf{2011 Think Cup G5}  艾尔、比和卡尔以恒定的速度刷墙，他们正在一起刷一所房子．艾尔和比一起可以在$$12$$小时内完成这项工作；艾尔和卡尔可以在$$15$$分钟内完成，比和卡尔可以在$$20$$分钟内完成．三个人一起粉刷房子要花多少小时？．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$8.5$$"
+    },
+    {
+     "key": "B",
+     "text": "$$9$$"
+    },
+    {
+     "key": "C",
+     "text": "$$10$$"
+    },
+    {
+     "key": "D",
+     "text": "$$10.5$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$a$$、$$b$$、$$c$$是每个人$$1$$小时内可以粉刷的房子的比例，则$$a+b=\\frac{1}{12}$$，$$a+c=\\frac{1}{15}$$，$$b+c=\\frac{1}{20}$$．把$$3$$个等式加起来我们得到$$2a+2b+2c=\\frac{1}{5}$$，相等地，$$a+b+c=\\frac{1}{10}$$．因此，他们在$$1$$小时内刷完$$\\frac{1}{10}$$的房子，$$10$$小时内刷完整个房子．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次项系数为±1的十字相乘",
+    "knowledge_points": [
+     "二次项系数为±1的十字相乘"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:456c005c61ec467595ce123d18f888b2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "数字$$N$$是个两位数．  $$N$$除以$$9$$，余数为$$1$$．  $$N$$除以$$10$$，余数为$$3$$．  则$$N$$除以$$11$$时，余数为几？",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$"
+    },
+    {
+     "key": "E",
+     "text": "$$7$$"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "数字$$N$$是个两位数．  $$N$$除以$$9$$，余数为$$1$$．  $$N$$除以$$10$$，余数为$$3$$．  则$$N$$除以$$11$$时，余数为几？  从第二个子弹开始，我们知道第二个数字必须是$$3$$，因为除以$$9$$还有一个余数$$1$$，$$9$$的倍数必须以$$2$$结束，我们找到：  $$9\\left( 1 \\right)=9$$  $$9\\left( 2 \\right)=18$$  $$9\\left( 3 \\right)=27$$  $$9\\left( 4 \\right)=36$$  $$9\\left( 5 \\right)=45$$  $$9\\left( 6 \\right)=54$$  $$9\\left( 7 \\right)=63$$  $$9\\left( 8 \\right)=72$$  这个上数字$$71+1=73$$都满足条件，我们减去$$11$$的小于$$73$$的最大倍数得到剩余的，也就是$$73-11\\left( 6 \\right)=73-66=7$$．  故选$$\\text{E}$$．  From the second bullet point, we know that the second digit must be $$3$$. Because there is a remainder of $$1$$ when it is divided by $$9$$ the multiple of $$9$$ must end in a $$2$$. We now look for this one:  $$9(1) = 9$$  $$9(2) =18$$  $$9(3) = 27$$  $$9(4) = 36$$  $$9(5) = 45$$  $$9(6) =54$$  $$9(8) = 72$$  The number $$72 +1= 73$$ satisfies both conditions. We subtract the biggest multiple of $$11$$ less than $$73$$ to get the remainder. Thus, $$73- 11(6) = 73 - 66 =\\boxed{(\\rm E) 7 }$$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次项系数为±1的十字相乘",
+    "knowledge_points": [
+     "二次项系数为±1的十字相乘"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

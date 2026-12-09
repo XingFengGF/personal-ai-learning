@@ -1,0 +1,502 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:8852379c61404d8f8e0190f7be46330f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "宏观和微观相结合是认识物质结构的有效方法之一。​​​​​​​‌已知：X、Y、Z、W四种粒子的核电荷数及核外各电子层电子排布情况如下表。请回答下列问题：①若X表示原子，a=。单质X_{2}与单质Z的反应中，X原子（填“得到”或“失去”）电子。②Y、W形成的化合物化学式为（用元素符号表示）。",
+   "options": [],
+   "answer": {
+    "value": "6；得到；MgCl_{2}；",
+    "expected": "6；得到；MgCl_{2}；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①若X表示原子，质子数=核外电子数，a= 6。单质X_{2}与单质Z的反应中，X原子的最外层电子数大于4，容易得到电子；"
+    },
+    {
+     "step": 2,
+     "text": "②由质子数=核外电子数，可知Y（镁）的最外层电子数为2，易失去2个电子，显+2价、W带一个单位负电荷，显-1价，二者形成的化合物化学式为MgCl_{2}。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法",
+     "原子结构示意图",
+     "核外电子排布规律",
+     "最外层电子在化学变化中的作用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3b850639ff3f430f900d0be5076b2584",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "根据下列给定化含价的元素，写出所要求的化学用语。​​​​​​​‌${\\rm {\\mathop {H}\\limits_{}^{+1}}}$       ${\\rm {\\mathop {O}\\limits_{}^{-2}}}$     ${\\rm {\\mathop {Cl}\\limits_{}^{-1}}}$      ${\\rm {\\mathop {Cu}\\limits_{}^{+2}}}$     ${\\rm {\\mathop {Na}\\limits_{}^{0}}}$（1）写出一种单质的化学式：。（2）写出一个能发生的化学反应方程式：。",
+   "options": [],
+   "answer": {
+    "value": "（1） ${\\rm Na}$（2） ${\\rm Cu(OH){{}_{2}}+2HCl=CuCl{{}_{2}}+2H{{}_{2}}O}$",
+    "expected": "（1） ${\\rm Na}$（2） ${\\rm Cu(OH){{}_{2}}+2HCl=CuCl{{}_{2}}+2H{{}_{2}}O}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）单质中元素化合价为0，则单质的化学式为；（2）根据提供的元素和化合价可知，铜元素和氢氧根结合形成氢氧化铜，属于碱；氢离子和氯离子结合形成盐酸，两者能发生中和反应，方程式为。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法",
+     "化学方程式的书写与配平"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5db7945672904ab3839c16027ae48d0f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "空气是宝贵的自然资源。​​​​​​​‌如图是以空气等为原料合成尿素 $[$ 化学式 ${\\rm{C}}{\\rm{O}}（{\\rm{N}}{\\rm{H}}_{2}）_{2}$ 的流程。请回答下列问题：（1）物质X的化学式为；（2）甲烷燃烧除了生成二氧化碳外，还会生成（填化学式）；（3）“合成”中发生反应的文字表达式为：。",
+   "options": [],
+   "answer": {
+    "value": "N_{2}；H_{2}O；氨气+二氧化碳 $\\begin{array}{}\\underset\\longrightarrow {低温高压}\\\\\\;\\end{array}$ 尿素+水；",
+    "values": [
+     "N_{2}；H_{2}O；氨气+二氧化碳 $\\begin{array}{}\\underset\\longrightarrow {低温高压}\\\\\\;\\end{array}$ 尿素+水；"
+    ],
+    "expected": "N_{2}；H_{2}O；氨气+二氧化碳 $\\begin{array}{}\\underset\\longrightarrow {低温高压}\\\\\\;\\end{array}$ 尿素+水；",
+    "reference": "N_{2}；H_{2}O；氨气+二氧化碳 $\\begin{array}{}\\underset\\longrightarrow {低温高压}\\\\\\;\\end{array}$ 尿素+水；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）空气的主要成分是氮气和氧气，分离出物质X能与氢气合成氨气，所以物质X的化学式为N_{2}；故填：N_{2}；"
+    },
+    {
+     "step": 2,
+     "text": "（2）甲烷燃烧除了生成二氧化碳外，还会生成H_{2}O；故填：H_{2}O；"
+    },
+    {
+     "step": 3,
+     "text": "（3）由物质的转化可知，“合成”中发生的反应是氨气和二氧化碳在低温高压条件下生成了尿素和水，文字表达式为：氨气 $+$ 二氧化碳 $\\begin{array}{}\\underset\\longrightarrow {低温高压}\\\\\\;\\end{array}$ 尿素 $+$ 水。故填：氨气 $+$ 二氧化碳 $\\begin{array}{}\\underset\\longrightarrow {低温高压}\\\\\\;\\end{array}$ 尿素 $+$ 水。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法",
+     "质量守恒定律的内容与应用",
+     "化学方程式的书写与配平",
+     "空气的各组分和含量",
+     "空气中各组分的性质与用途",
+     "甲烷"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0f4a9b81d98d453aacd3fb4770f4036b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "如图是铁元素和氧元素常见化合价的坐标图，试判断b点上形成化合物的化学式为​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "Fe"
+    },
+    {
+     "key": "B",
+     "text": "FeO"
+    },
+    {
+     "key": "C",
+     "text": "Fe_{2}O_{3}"
+    },
+    {
+     "key": "D",
+     "text": "Fe_{3}O_{4}"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "b点上物质铁元素的化合价为+3价，氧元素显-2价，则b点上形成化合物的化学式为Fe_{2}O_{3}。故选：C。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f1ee2d13da5a4043be1ef29625d2f91a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "相关问题的探讨与研究成就了热门话题。​​​​​​​‌常见的消毒剂有：84消毒液、过氧乙酸溶液、双氧水溶液、醋酸溶液。（1）醋酸的化学式为。（2）84消毒液和洁厕灵混合使用时会发生化学反应：2HCl+NaClO═NaCl+H_{2}O+X↑，X气体有毒，因此二者不能混合使用。那么X的化学式为。（3）小明想配制2%的双氧水溶液，现有4%的双氧水溶液100g。所需水的质量为g，现有量程为20mL，50mL，100mL三种规格的量筒，选用mL的量筒来量取水。",
+   "options": [],
+   "answer": {
+    "value": "（1）CH_{3}COOH；（2）Cl_{2}；（3）100；100",
+    "values": [
+     "（1）CH_{3}COOH；（2）Cl_{2}；（3）100；100"
+    ],
+    "expected": "（1）CH_{3}COOH；（2）Cl_{2}；（3）100；100",
+    "reference": "（1）CH_{3}COOH；（2）Cl_{2}；（3）100；100"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）醋酸的化学式为CH_{3}COOH；"
+    },
+    {
+     "step": 2,
+     "text": "（2）由反应的化学方程式2HCl+NaClO═NaCl+H_{2}O+X↑可知，反应前氢、氯、钠原子个数分别为2、3、1，反应后的生成物中氢、氯、钠原子个数分别为2、1、1，根据反应前后原子种类、数目不变，则X分子中含有2个氯原子，则物质X的化学式为Cl_{2}；"
+    },
+    {
+     "step": 3,
+     "text": "（3）设所需水的质量为x，根据溶液稀释前后溶质质量不变，可得：100g×4%＝（100g+x）×2%，则x＝100g，水的密度是1g/cm^{3}，需水体积为100mL，应选100mL量筒。"
+    },
+    {
+     "step": 4,
+     "text": "故答案为：（1）CH_{3}COOH；"
+    },
+    {
+     "step": 5,
+     "text": "（2）Cl_{2}；"
+    },
+    {
+     "step": 6,
+     "text": "（3）100；100。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法",
+     "质量守恒定律的内容与应用",
+     "溶液的浓缩与稀释",
+     "基本实验仪器"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7a83c9a8d31c41e6a0712828e258e7d5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列学习中熟悉的物质其化学式书写正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "氨气： ${\\rm{H}}{\\rm{N}}{{}_{3}}$"
+    },
+    {
+     "key": "B",
+     "text": "氯化铁： ${\\rm{F}}{\\rm{e}}{\\rm{C}}{\\rm{l}}{{}_{2}}$"
+    },
+    {
+     "key": "C",
+     "text": "高锰酸钾： ${\\rm{K}}{{}_{2}}{\\rm{M}}{\\rm{n}}{\\rm{O}}{{}_{4}}$"
+    },
+    {
+     "key": "D",
+     "text": "氧化铝： ${\\rm{A}}{\\rm{l}}{{}_{2}}{\\rm{O}}{{}_{3}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A. 氨气是由氮元素和氢元素组成的化合物。氮的化合价通常为-3，氢为+1，根据化合价代数和为零的原则，化学式应为 ${\\rm{N}}{\\rm{H}}{{}_{{{3}}}}$ ，化学式书写错误，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B. 氯化铁是铁元素和氯元素组成的化合物。铁在氯化铁中显+3价（三价铁），氯显-1价，化合价代数和为零的原则，化学式应为 ${\\rm{F}}{\\rm{e}}{\\rm{C}}{\\rm{l}}{{}_{{{3}}}}$ ，化学式书写错误，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C. 高锰酸钾是钾、锰、氧元素组成的化合物。钾显+1价，锰在高锰酸钾中显+7价，氧显-2价，根据化合价代数和为零的原则，化学式应为 ${\\rm{K}}{\\rm{M}}{\\rm{n}}{\\rm{O}}{{}_{{{4}}}}$ ，化学式书写错误，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D. 氧化铝是铝元素和氧元素组成的化合物。铝显+3价，氧显-2价，根据化合价代数和为零，化学式正确为 ${\\rm{A}}{\\rm{l}}{{}_{{{2}}}}{\\rm{O}}{{}_{{{3}}}}$ ，化学式书写正确，符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7e41c3c7b2f4495db6767f99830da75b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "用符合要求的化学符号表示：地壳中含量最多的元素是，CaCl_{2}和AlCl_{3}中都含有的离子是；可用于人工降雨的干冰是。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "O     Cl^{-}CO_{2}",
+    "values": [
+     "O     Cl^{-}CO_{2}"
+    ],
+    "expected": "O     Cl^{-}CO_{2}",
+    "reference": "O     Cl^{-}CO_{2}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "地壳中含量最多的元素是氧元素，元素符号为O；"
+    },
+    {
+     "step": 2,
+     "text": "氯化钙和氯化铝中都含有氯离子，氯离子带一个单位的负电荷，根据离子符号的书写，将数字和正负号标在元素符号的右上角，先写数字，后标正负号，数值为1，省略不写，故氯离子符号表示为：Cl^{-}；"
+    },
+    {
+     "step": 3,
+     "text": "干冰是二氧化碳固体，二氧化碳化学式为：CO_{2}。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法",
+     "自然界中元素的含量"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a427a7112d8a48408aa19a62b46c47b7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列化学用语书写错误的是​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "硫酸根离子： ${\\rm{S}}{\\rm{O}}_{{\\rm{4}}}^{{\\rm{2}}{\\rm{-}}}$"
+    },
+    {
+     "key": "B",
+     "text": "铁的元素符号：Fe^{3+}"
+    },
+    {
+     "key": "C",
+     "text": "碳酸钠的化学式：Na_{2}CO_{3}"
+    },
+    {
+     "key": "D",
+     "text": "3个二氧化硫分子：3SO_{2}"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、由离子的表示方法，在表示该离子的元素符号右上角，标出该离子所带的正负电荷数，数字在前，正负符号在后，带1个电荷时，1要省略，若表示多个该离子，就在其离子符号前加上相应的数字，则硫酸根离子可表示为 ${\\rm{S}}{\\rm{O}}_{{\\rm{4}}}^{{\\rm{2}}{\\rm{-}}}$ ，故选项说法正确；"
+    },
+    {
+     "step": 2,
+     "text": "B、根据元素符号的书写方法，第一个字母要大写，第二个字母要小写，则铁元素符号为Fe，故选项说法不正确；"
+    },
+    {
+     "step": 3,
+     "text": "C、碳酸钠中钠元素化合价为+1价，碳酸根的化合价为-2价，其化学式为Na_{2}CO_{3}，故选项说法正确；"
+    },
+    {
+     "step": 4,
+     "text": "D、由分子的表示方法，正确书写物质的化学式，表示多个该分子，就在其分子符号前加上相应的数字，则3个二氧化硫分子可表示为3SO_{2}，故选项说法正确。"
+    },
+    {
+     "step": 5,
+     "text": "故选B。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法",
+     "离子符号的书写与含义"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8c8e4b5e5a514fe4972fd1ee610b389f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列选项中符合四位同学对化学式意义的描述，恰当的是​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "NO_{2}"
+    },
+    {
+     "key": "B",
+     "text": "O_{3}"
+    },
+    {
+     "key": "C",
+     "text": "CO"
+    },
+    {
+     "key": "D",
+     "text": "H_{2}O_{2}"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、NO_{2}由不同种元素组成，1个分子由3个原子构成，符合四位同学的描述；故符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、O_{3}由同种元素组成，不符合四位同学的描述；故不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、CO由不同种元素组成，且1个分子由2个原子构成，不符合四位同学的描述；故不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、该物质的每个分子是由4个原子构成的，不符合四位同学的描述；故不符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "故选A"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "化学式的定义、书写和读法",
+    "knowledge_points": [
+     "化学式的定义、书写和读法"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

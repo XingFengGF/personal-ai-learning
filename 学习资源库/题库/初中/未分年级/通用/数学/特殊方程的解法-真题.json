@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:58bd599fad474e1aa76ef736a98cb1b6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程$${{x}^{3}}+6{{x}^{2}}+5x={{y}^{3}}-y+2$$的整数解$$\\left( x,y \\right)$$的个数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "无穷多"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原方程可化为$$x\\left( x+1 \\right)\\left( x+2 \\right)+3\\left( {{x}^{2}}+x \\right)=y\\left( y-1 \\right)\\left( y+1 \\right)+2$$，因为三个连续整数的乘积是$$3$$的倍数，所以上式左边是$$3$$的倍数，而右边除以$$3$$余$$2$$，这是不可能的，所以，原方程无整数解．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "特殊方程的解法",
+    "knowledge_points": [
+     "特殊方程的解法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

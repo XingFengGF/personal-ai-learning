@@ -1,0 +1,85 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4a2e71f2bddb42a188815f5c827a6665",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小明划着一条小船在平直的河流中逆水前行，经过桥下时，他的草帽落于水中顺流而下，0.5h后小明发现草帽落水，他立即调转船头追赶，结果在桥下游距桥6km处追上草帽，不考虑小明调转船头的时间，且水流速度及划船速度大小恒定，则水流速度的大小为km/h。​​​​​​​‌（假设船与草帽的运动均在同一直线上）",
+   "options": [],
+   "answer": {
+    "value": "6",
+    "expected": "6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "以河岸为参照物，设船的速度为v_{1}，水流速度为v_{2}，则小船在河中逆水划行的速度为v_{1}-v_{2}，小船在水中顺流而下的速度为v_{1}+v_{2}，小船逆水划行所走的路程为"
+    },
+    {
+     "step": 2,
+     "text": "s_{1}=(v_{1}-v_{2})t_{1}=(v_{1}-v_{2})× $\\frac {1}{2}$ h"
+    },
+    {
+     "step": 3,
+     "text": "小船顺流而下所走的路程为"
+    },
+    {
+     "step": 4,
+     "text": "s_{2}=s_{1}+6km"
+    },
+    {
+     "step": 5,
+     "text": "小船在水中顺流而下所需的时间为"
+    },
+    {
+     "step": 6,
+     "text": "$t{{}_{2}}=\\frac {s{{}_{2}}}{v{{}_{1}}+v{{}_{2}}}=\\frac {s{{}_{1}}+6{\\rm{k}}{\\rm{m}}}{v{{}_{1}}+v{{}_{2}}}=\\frac {(ν{{}_{1}}-v{{}_{2}})\\times \\frac {1}{2}{\\rm{h}}+6{\\rm{k}}{\\rm{m}}}{v{{}_{1}}+v{{}_{2}}}$"
+    },
+    {
+     "step": 7,
+     "text": "草帽落于水中顺流而下所走的路程为6km，所需时间为"
+    },
+    {
+     "step": 8,
+     "text": "$t{{}_{0}}=\\frac {s{{}_{0}}}{v{{}_{2}}}=\\frac {6{\\rm{k}}{\\rm{m}}}{v{{}_{2}}}$"
+    },
+    {
+     "step": 9,
+     "text": "由题意可知小船所用的全部时间和草帽顺流而下所用时间相等，即"
+    },
+    {
+     "step": 10,
+     "text": "t_{0}=t_{1}+t_{2}"
+    },
+    {
+     "step": 11,
+     "text": "$\\frac {6{\\rm{k}}{\\rm{m}}}{v{{}_{2}}}=\\frac {1}{2}{\\rm{h}}+\\frac {(v{{}_{1}}-v{{}_{2}})\\times \\frac {1}{2}{\\rm{h}}+6{\\rm{k}}{\\rm{m}}}{v{{}_{1}}+v{{}_{2}}}$"
+    },
+    {
+     "step": 12,
+     "text": "解得v_{2}=6km/h。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "运动和静止的相对性",
+    "knowledge_points": [
+     "运动和静止的相对性",
+     "速度公式及其应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

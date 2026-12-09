@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:0cc87f7059f840e99a8c431814252ad1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若不等式组$$\\begin{cases}-x+4m\\textless{}x+10    x+1\\textgreater m    \\end{cases}$$的解集是$$x\\textgreater4$$，则．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$m\\leqslant \\frac{9}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$m\\leqslant 5$$"
+    },
+    {
+     "key": "C",
+     "text": "$$m=\\frac{9}{2}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$m=5$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$-x+4m\\textless{}x+10$$，得$$x\\textgreater2m-5$$，  $$x+1\\textgreater m$$，得$$x\\textgreater m-1$$，  因为不等式组的解集是$$x\\textgreater4$$，所以必须是$$\\begin{cases}2m-5\\leqslant 4    m-1\\leqslant 4    \\end{cases}$$成立，且其中至少有一个等式成立，  若$$2m-5=4$$，则$$m=\\frac{9}{2}$$，且$$m=\\frac{9}{2}$$，使得$$m-1\\leqslant 4$$成立；  若$$m-1=4$$，则$$m=5$$，当$$m=5$$时，$$2m-5\\leqslant 4$$不成立，所以$$m=5$$不符合原不等式组．  综上得，当$$m=\\frac{9}{2}$$时，原不等式组的解集是$$x\\textgreater4$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次含参不等式",
+    "knowledge_points": [
+     "一次含参不等式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

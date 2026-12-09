@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:1a26b825e0a84b25a3df7c409a6bdd79",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$${{x}^{2}}-x-1=0$$，则$$\\frac{{{x}^{3}}+x+1}{{{x}^{4}}}$$的值为 ．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由条件得$${{x}^{2}}=x+1$$，原式$$=\\frac{{{x}^{3}}+{{x}^{2}}}{{{x}^{4}}}=\\frac{{{x}^{2}}\\left( x+1 \\right)}{{{x}^{4}}}=\\frac{x+1}{{{x}^{2}}}=1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式加减、乘除、乘方混合运算",
+    "knowledge_points": [
+     "分式加减、乘除、乘方混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac50a7519fa10a0151b8248cd34eeb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$\\frac{x}{2}-\\frac{y}{3}=1$$，则代数式$$\\frac{9x+y-18}{9x-y-18}$$的值．",
+   "options": [
+    {
+     "key": "A",
+     "text": "等于$$\\frac{7}{5}$$"
+    },
+    {
+     "key": "B",
+     "text": "等于$$\\frac{5}{7}$$"
+    },
+    {
+     "key": "C",
+     "text": "等于$$\\frac{5}{7}$$或不存在"
+    },
+    {
+     "key": "D",
+     "text": "等于$$\\frac{7}{5}$$或不存在"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$\\frac{x}{2}-\\frac{y}{3}=1$$，∴$$y=\\frac{3}{2}x-3$$，  将其代入代数式，得$$\\frac{9x+y-18}{9x-y-18}=\\frac{9x+\\frac{3}{2}x-3-18}{9x-\\frac{3}{2}x+3-18}=\\frac{21x-42}{15x-30}=\\frac{7\\left( x-2 \\right)}{5\\left( x-2 \\right)}$$，  当$$x\\ne 2$$时，原式$$=\\frac{7}{5}$$；当$$x=2$$时，原式的值不存在．\n由$$\\frac{x}{2}-\\frac{y}{3}=1$$得$$3x-2y=6$$，\n∴$$9x=6y+18$$．\n于是$$\\frac{9x+y-18}{9x-y-18}=\\frac{\\left( 6y+18 \\right)+y-18}{\\left( 6y+18 \\right)-y-18}=\\frac{7y}{5y}$$．\n当$$y\\ne 0$$（即$$x\\ne 2$$）时，原式$$=\\frac{7}{5}$$；\n当$$y=0$$（即$$x=2$$）时，原式无意义．\n故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式加减、乘除、乘方混合运算",
+    "knowledge_points": [
+     "分式加减、乘除、乘方混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:9a498d26d1df418a9210f5e31a1b9db9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有理数$$a$$，$$b$$，$$c$$满足下列条件：$$a+b+c=0$$且$$abc ~\\textless{} ~0$$，那么$$\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}$$的值．",
+   "options": [
+    {
+     "key": "A",
+     "text": "是正数"
+    },
+    {
+     "key": "B",
+     "text": "是零"
+    },
+    {
+     "key": "C",
+     "text": "是负数"
+    },
+    {
+     "key": "D",
+     "text": "不能确定是正数、负数或$$0$$．"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$abc ~\\textless{} ~0$$知$$a$$、$$b$$、$$c$$均不为$$0$$．  $$\\therefore $$ $${{\\left( a+b+c \\right)}^{2}}={{a}^{2}}+{{b}^{2}}+{{c}^{2}}+2\\left( ab+bc+ac \\right)=0$$，  $$\\therefore ab+bc+ca=-\\frac{1}{2}\\left( {{a}^{2}}+{{b}^{2}}+{{c}^{2}} \\right) ~\\textless{} ~0$$，  $$\\therefore $$$$\\frac{1}{a}+\\frac{1}{b}+\\frac{1}{c}=\\frac{bc+ac+ab}{abc}\\textgreater0$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式加减、乘除、乘方混合运算",
+    "knowledge_points": [
+     "分式加减、乘除、乘方混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

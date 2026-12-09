@@ -1,0 +1,799 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:db6ae88c713040df87494af558adc681",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【教材再现】如图1，扇形纸扇完全打开后，外侧两竹条 $AB,AC$ 的夹角为 $120{}\\degree ,AB$ 的长为 $30{\\rm{c}}{\\rm{m}}$ ，扇面 $BD$ 的长为 $20{\\rm{c}}{\\rm{m}}$ ，求扇面的面积．解答过程： $S{{}_{扇面DECB}}=S{{}_{扇形ABC}}-S{{}_{扇形ADE}}=\\frac {120\\mathrm{π}\\cdot AB{^{2}}}{360}-\\frac {120\\mathrm{π}\\cdot AD{^{2}}}{360}$  $=\\frac {120\\mathrm{π}\\cdot 30{^{2}}}{360}-\\frac {120\\mathrm{π}\\cdot 10{^{2}}}{360}=\\frac {120\\mathrm{π}\\cdot \\left ({30{^{2}}-10{^{2}}}\\right )}{360}=\\frac {800}{3}\\mathrm{π}\\left ({{\\rm{c}}{\\rm{m}}{^{2}}}\\right ).​​​​​​​‌$问题分析：纸扇是由圆心角相同，半径不同的两个扇形组成的，本题已知的三个条件分别是扇形的圆心角和两个扇形的半径．(1)新编问题：如图1，扇形纸扇完全打开后，外侧两竹条 $AB$ ， $AC$ 的夹角为 $120\\mathrm{°}$ ， $AB$ 的长为30cm，扇面 $BD$ 的长为 $20{\\rm{c}}{\\rm{m}}$ ，求扇面 $BDEC$ （阴影部分）的周长．(2)问题延伸：如图2，若要从矩形 $OPQR$ 中剪出符合“教材再现”中要求的扇面 $BDEC$ ，求矩形 $OPQR$ 的长与宽的最小值．(3)探究规律：如图1．扇形纸扇完全打开后，外侧两竹条 $AB$ ， $AC$ 的夹角为 $n{}\\degree $ ， $BD=h{\\rm{c}}{\\rm{m}}$ ， $\\overset{\\frown}{{BC}}$ 的长度 $=a{\\rm{c}}{\\rm{m}}$ ， $\\overset{\\frown}{{DE}}$ 的长度 $=b{\\rm{c}}{\\rm{m}}$ ，则扇面 $BDEC$ 的面积 $S=$．（用含字母 $a,b,h$ 的式子表示）",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({\\frac {80\\mathrm{π}}{3}+40}\\right ){\\rm{c}}{\\rm{m}}$ ；(2)矩形 $OPQR$ 的两边长度的最小值为 $30\\sqrt {3}{\\rm{c}}{\\rm{m}}$ 和 $25{\\rm{c}}{\\rm{m}}$ ；(3)  $\\frac {1}{2}\\left ({a+b}\\right )h$ .",
+    "values": [
+     "(1) $\\left ({\\frac {80\\mathrm{π}}{3}+40}\\right ){\\rm{c}}{\\rm{m}}$ ；(2)矩形 $OPQR$ 的两边长度的最小值为 $30\\sqrt {3}{\\rm{c}}{\\rm{m}}$ 和 $25{\\rm{c}}{\\rm{m}}$ ；(3)  $\\frac {1}{2}\\left ({a+b}\\right )h$ ."
+    ],
+    "expected": "(1) $\\left ({\\frac {80\\mathrm{π}}{3}+40}\\right ){\\rm{c}}{\\rm{m}}$ ；(2)矩形 $OPQR$ 的两边长度的最小值为 $30\\sqrt {3}{\\rm{c}}{\\rm{m}}$ 和 $25{\\rm{c}}{\\rm{m}}$ ；(3)  $\\frac {1}{2}\\left ({a+b}\\right )h$ .",
+    "reference": "(1) $\\left ({\\frac {80\\mathrm{π}}{3}+40}\\right ){\\rm{c}}{\\rm{m}}$ ；(2)矩形 $OPQR$ 的两边长度的最小值为 $30\\sqrt {3}{\\rm{c}}{\\rm{m}}$ 和 $25{\\rm{c}}{\\rm{m}}$ ；(3)  $\\frac {1}{2}\\left ({a+b}\\right )h$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $AB=30{\\rm{c}}{\\rm{m}}$ ， $BD=20{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AD=AB-BD=30-20=10{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴扇面 $BDEC$ （阴影部分）的周长为 $\\frac {120\\mathrm{π}\\times 30}{180}+\\frac {120\\mathrm{π}\\times 10}{180}+2\\times 20=\\left ({\\frac {80\\mathrm{π}}{3}+40}\\right ){\\rm{c}}{\\rm{m}}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：当扇面 $BDEC$ 的弧 $\\overset{\\frown}{{BC}}$ 的端点 $B$ ， $C$ 分别在 $OP$ ， $RQ$ 上且与 $OR$ 边相切于点 $H$ ，  $\\overset{\\frown}{{DE}}$ 的端点在 $PQ$ 边上时，矩形 $OPQR$ 的两边长度取得最小值，"
+    },
+    {
+     "step": 5,
+     "text": "连接 $AH$ ，设 $AH$ 与 $PQ$ 交于点 $G$ ，与 $\\overset{\\frown}{{DE}}$ 交于点 $K$ ，如图："
+    },
+    {
+     "step": 7,
+     "text": "则 $AH\\bot OR,AH=AB=30{\\rm{c}}{\\rm{m}},$   $BD=CE=20{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore AD=AE=AK=20{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵四边形 $OPQR$ 为矩形，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore OR=PQ$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore AG\\bot PQ$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle DAG=\\frac {1}{2}\\angle DAE=60\\mathrm{°}$ ， $DG=EG=\\frac {1}{2}DE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle ADE=\\angle AED=30\\mathrm{°}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore AG=\\frac {1}{2}AD=5{\\rm{c}}{\\rm{m}}$ ， $DG=2AD=5\\sqrt {3}{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore DE=10\\sqrt {3}\\mathrm{c}\\mathrm{m}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because \\angle BDP=\\angle ADE=30\\mathrm{°},\\angle P=90\\mathrm{°}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore PD=BD\\cdot {\\rm{c}}{\\rm{o}}{\\rm{s}}30\\mathrm{°}=10\\sqrt {3}{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "同理 $EQ=10\\sqrt {3}{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $PQ$ 的最小值为 $PD+DE+QE=30\\sqrt {3}\\left ({{\\rm{c}}{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because \\angle O=\\angle P=90\\mathrm{°},AH\\bot OR$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴四边形 $OPHG$ 为矩形，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore OP=GH=AH-AG=30-5=25\\left ({{\\rm{c}}{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $OP$ 的最小值为 $25{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴矩形 $OPQR$ 的两边长度的最小值为 $30\\sqrt {3}{\\rm{c}}{\\rm{m}}$ 和 $25{\\rm{c}}{\\rm{m}}$ ；"
+    },
+    {
+     "step": 25,
+     "text": "（3）解： $S{{}_{扇形ABC}}{\\rm{=}}$  $\\frac {1}{2}l{{}_{\\overset{\\frown}{{BC}}}}\\cdot AB$ ， $S{{}_{扇形ADE}}{\\rm{=}}$  $\\frac {1}{2}l{{}_{\\overset{\\frown}{{DE}}}}\\cdot AD$ ， $l{{}_{\\overset{\\frown}{{BC}}}}{\\rm{=}}a\\mathrm{c}\\mathrm{m}$ ， $l{{}_{\\overset{\\frown}{{DE}}}}{\\rm{=}}b\\mathrm{c}\\mathrm{m}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore S{{}_{扇形ABC}}=\\frac {1}{2}a\\cdot AB,S{{}_{扇形ADE}}=\\frac {1}{2}b\\cdot AD$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴扇面的面积 $S=S{{}_{扇形ABC}}-S{{}_{扇形ADE}}$"
+    },
+    {
+     "step": 28,
+     "text": "$=\\frac {1}{2}a\\cdot AB-\\frac {1}{2}b\\cdot AD$"
+    },
+    {
+     "step": 29,
+     "text": "$=\\frac {1}{2}a\\left ({AD+BD}\\right )-\\frac {1}{2}b\\cdot AD$"
+    },
+    {
+     "step": 30,
+     "text": "$=\\frac {1}{2}a\\cdot BD+\\frac {1}{2}\\left ({a-b}\\right )\\cdot AD$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵外侧两竹条 $AB$ ， $AC$ 的夹角为 $n\\mathrm{°}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\begin{cases}\\frac {n\\mathrm{π}\\cdot AB}{180}=a\\\\\\frac {n\\mathrm{π}\\cdot AD}{180}=b\\end{cases}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore a-b=\\frac {a\\mathrm{π}\\left ({AB-AD}\\right )}{180}=\\frac {a\\mathrm{π}\\cdot BD}{180}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴S_{扇面的面积}$=\\frac {1}{2}a\\cdot BD+\\frac {1}{2}\\cdot \\frac {n\\mathrm{π}\\cdot BD}{180}\\cdot AD$   $=\\frac {1}{2}a\\cdot BD+\\frac {1}{2}\\cdot \\frac {n\\mathrm{π}\\cdot AD}{180}\\cdot BD$"
+    },
+    {
+     "step": 35,
+     "text": "$=\\frac {1}{2}a\\cdot BD+\\frac {1}{2}b\\cdot BD$"
+    },
+    {
+     "step": 36,
+     "text": "$=\\frac {1}{2}\\left ({a+b}\\right )BD$"
+    },
+    {
+     "step": 37,
+     "text": "$=\\frac {1}{2}\\left ({a+b}\\right )h$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d21c2988000a411f8710252b6c8ddffb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在Rt△ABC中，∠ACB＝90°，∠A＝50°，AB＝8，D是AB的中点，以点C为圆心，CD长为半径画弧，交BC于点E，则图中阴影部分的面积是．（结果保留π）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {16}{9}$ π",
+    "expected": "$\\frac {16}{9}$ π"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵∠ACB＝90°，D是AB的中点，"
+    },
+    {
+     "step": 2,
+     "text": "∴DA＝DC＝DB＝ $\\frac {1}{2}$AB＝4，"
+    },
+    {
+     "step": 3,
+     "text": "∵∠B＝90°﹣∠A＝90°﹣50°＝40°，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠DCB＝∠B＝40°，"
+    },
+    {
+     "step": 5,
+     "text": "∴图中阴影部分的面积＝ $\\frac {40π\\cdot 4{^{2}}}{360}$ ＝ $\\frac {16}{9}$ π．"
+    },
+    {
+     "step": 6,
+     "text": "故答案为 $\\frac {16}{9}$ π．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算",
+     "直角三角形斜边上的中线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1e4f2f7050bb40d4aac75ccfd7b701d7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，将边长为2的正方形铁丝框ABCD，变形为以A为圆心，AB为半径的扇形（忽略铁丝的粗细），则所得的扇形ADB的面积为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "6"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵正方形的边长为2，"
+    },
+    {
+     "step": 2,
+     "text": "∴弧BD的弧长=4，"
+    },
+    {
+     "step": 3,
+     "text": "∴S_{扇形}_{DAB}= $\\frac {1}{2}$ lr= $\\frac {1}{2}$ ×4×2=4，"
+    },
+    {
+     "step": 4,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:324c32bdf78f44218d490dc687341aec",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，等边三角形 $ABC$ 的边长为2，以 $A$ 为圆心，1为半径作圆分别交 $AB$ ， $AC$ 边于 $D$ ， $E$ ，再以点 $C$ 为圆心， $CD$ 长为半径作圆交 $BC$ 边于 $F$ ，连接 $E$ ， $F$ ，那么图中阴影部分的面积为.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {π}{12}+\\frac {\\sqrt {3}}{2}-\\frac {3}{4}$     .",
+    "expected": "$\\frac {π}{12}+\\frac {\\sqrt {3}}{2}-\\frac {3}{4}$     ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "过 $A$ 作 $AM\\bot BC$ 于 $M$ ， $EN\\bot BC$ 于 $N$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 等边三角形 $ABC$ 的边长为2， $\\angle BAC=\\angle B=\\angle ACB=60\\mathrm{°}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AM=\\frac {\\sqrt {3}}{2}BC=\\frac {\\sqrt {3}}{2}\\times 2=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because AO=AE=1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AD=BD,AE=CE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore EN=\\frac {1}{2}AM=\\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $ 图中阴影部分的面积 $＝S{{}_{\\mathrm{Δ}ABC}}-S{{}_{扇形ADE}}-S{{}_{\\mathrm{Δ}CEF}}-(S{{}_{\\mathrm{Δ}BCD}}-S{{}_{扇形DCF}})$"
+    },
+    {
+     "step": 9,
+     "text": "$=\\frac {1}{2}\\times 2\\times \\sqrt {3}-$  $\\frac {60\\mathrm{•}π\\times 1}{360}$  $-\\frac {1}{2}\\times $  $\\sqrt {3}\\times \\frac {\\sqrt {3}}{2}-\\left ({\\frac {1}{2}\\times \\frac {1}{2}\\times 2\\times \\sqrt {3}-\\frac {30\\mathrm{•}π\\times 3}{360}}\\right )$"
+    },
+    {
+     "step": 10,
+     "text": "$=\\frac {π}{12}+\\frac {\\sqrt {3}}{2}-\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "故答案为 $\\frac {π}{12}+\\frac {\\sqrt {3}}{2}-\\frac {3}{4}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算",
+     "等边三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:18545858092b411fbfda6b144796d532",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，正六边形 $ABCDEF$ 为 $\\odot O$ 的内接正六边形，过点D作 $\\odot O$ 的切线，交 $AF$ 的延长线于点P， $\\odot O$ 的半径为6，连接 $OD$ ， $OF$ ．(1)求 $S{{}_{阴影}}$ ；​​​​​​​‌(2)连接 $DF$ ，试判断 $DF$ 和 $AP$ 有什么特殊位置关系，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $12{\\rm{π}}$(2) $DF\\bot AP$ ，理由见解析",
+    "values": [
+     "(1) $12{\\rm{π}}$(2) $DF\\bot AP$ ，理由见解析"
+    ],
+    "expected": "(1) $12{\\rm{π}}$(2) $DF\\bot AP$ ，理由见解析",
+    "reference": "(1) $12{\\rm{π}}$(2) $DF\\bot AP$ ，理由见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：连接 $OE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵正六边形 $ABCDEF$ 为 $\\odot O$ 的内接正六边形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle EOF=\\angle DOE=60{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle DOF=120{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $S{{}_{阴影}}=\\frac {120{\\rm{π}}\\times 6{^{2}}}{360}=12{\\rm{π}}$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2） $DF\\bot AP$ ，理由如下，连接 $OA$ ，"
+    },
+    {
+     "step": 9,
+     "text": "由题意可得，点A，O，D共线，即 $AD$ 为 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle DFA=90{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $DF\\bot AP$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算",
+     "正多边形和圆"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2de5228f913b4deda3b2718de70991a9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，等边三角形ABC内接于⊙O，若⊙O的半径为3，则图中阴影部分的面积等于（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3π$"
+    },
+    {
+     "key": "B",
+     "text": "$4π$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {3π}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "2π"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：如图，连接OC，易证 $\\Delta AOC\\cong \\Delta AOB$ ，则阴影部分的面积等于扇形AOC的面积 $\\frac {120}{360}\\cdot π\\cdot 3{^{2}}=3π$ ，故答案选A．"
+    },
+    {
+     "step": 2,
+     "text": "考点：等边三角形，扇形的面积．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算",
+     "等边三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2c4848f79c0c46f5b7d464d29e5b54f6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 ${\\rm △\\mathit{AOB}}$ 中，∠AOB＝90°，∠A＝30°，OB＝4，以点O为圆心，OB为半径画弧，分别交OA，AB于点C，D，则图中阴影部分的面积是（结果保留π）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$4\\sqrt {3}-\\frac {4}{3}\\mathrm{π}$",
+    "expected": "$4\\sqrt {3}-\\frac {4}{3}\\mathrm{π}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because \\angle AOB=90{}\\degree ，\\angle A=30{}\\degree ,$OB＝4，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle B=60{}\\degree ，$   $AB=2OB，AO=\\sqrt {3}OB=4\\sqrt {3},$"
+    },
+    {
+     "step": 3,
+     "text": "$\\because OB=OD$  ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\rm △\\mathit{OBD}}$ 是等边三角形"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle BOD=60{}\\degree ，\\angle COD=30{}\\degree ，OB=BD，$"
+    },
+    {
+     "step": 6,
+     "text": "$\\because AB=2OB，OB=BD，$"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore BD=AD，$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore S{{}_{阴}}=S{{}_{\\mathrm{△}}}{{}_{ADO}}-S{{}_{扇形}}{{}_{OCD}}=\\frac {1}{2}S{{}_{\\mathrm{△}}}{{}_{ABO}}-S{{}_{扇形}}{{}_{OCD}}=\\frac {1}{2}\\times \\frac {1}{2}\\times 4\\times 4\\sqrt {3}-\\frac {30\\times \\mathrm{π}\\times 4{^{2}}}{360}=4\\sqrt {3}-\\frac {4}{3}\\mathrm{π}．$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算",
+     "等边三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:da817ce3dc874eddb9a90b39694092c8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在等腰 $\\vartriangle ABC$ 中， $\\angle BAC=120{}^\\circ $ ，AD是 $\\angle BAC$ 的角平分线，且 $AD=6$ ，以点A为圆心，AD长为半径画弧EF，交AB于点E，交AC于点F，（1）求由弧EF及线段FC、CB、BE围成图形（图中阴影部分）的面积；​​​​​​​‌（2）将阴影部分剪掉，余下扇形AEF，将扇形AEF围成一个圆锥的侧面，AE与AF正好重合，圆锥侧面无重叠，求这个圆锥的高h．",
+   "options": [],
+   "answer": {
+    "value": "（1） $36\\sqrt {3}-12π$ ；（2） $h=4\\sqrt {2}$ .",
+    "values": [
+     "（1） $36\\sqrt {3}-12π$ ；（2） $h=4\\sqrt {2}$ ."
+    ],
+    "expected": "（1） $36\\sqrt {3}-12π$ ；（2） $h=4\\sqrt {2}$ .",
+    "reference": "（1） $36\\sqrt {3}-12π$ ；（2） $h=4\\sqrt {2}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵在等腰 $\\vartriangle {\\rm{A}}{\\rm{B}}{\\rm{C}}$ 中， $∠{\\rm{B}}{\\rm{A}}{\\rm{C}}=120{}^\\circ $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $∠{\\rm{B}}=30{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵AD是 $∠{\\rm{B}}{\\rm{A}}{\\rm{C}}$ 的角平分线，"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\rm{A}}{\\rm{D}}\\bot {\\rm{B}}{\\rm{C}}$ ， ${\\rm{B}}{\\rm{D}}={\\rm{C}}{\\rm{D}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ ${\\rm{B}}{\\rm{D}}=\\sqrt {3}{\\rm{A}}{\\rm{D}}=6\\sqrt {3}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm{B}}{\\rm{C}}=2{\\rm{B}}{\\rm{D}}=12\\sqrt {3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴由弧EF及线段FC、CB、BE围成图形（图中阴影部分）的面积 ${\\rm{=}}{\\rm{S}}{{}_{\\vartriangle {\\rm{A}}{\\rm{B}}{\\rm{C}}}}-{\\rm{S}}{{}_{扇形{\\rm{E}}{\\rm{A}}{\\rm{F}}}}=\\frac {1}{2}\\times 6\\times 12\\sqrt {3}-\\frac {120\\cdot {\\rm{π}}\\cdot 6{^{2}}}{360}=36\\sqrt {3}-12{\\rm{π}}$ ."
+    },
+    {
+     "step": 8,
+     "text": "（2）设圆锥的底面圆的半径为r，"
+    },
+    {
+     "step": 9,
+     "text": "根据题意得 $2{\\rm{π}}{\\rm{r}}=\\frac {120\\cdot {\\rm{π}}\\cdot 6}{180}$ ，解得 ${\\rm{r}}=2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "这个圆锥的高 ${\\rm{h}}=\\sqrt {6{^{2}}-2{^{2}}}=4\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b1ca8e7619d24fb2b4f41b1c07ad7188",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，四边形 $ABCD$ 是菱形， $\\angle A=60{}\\degree $ ， $AB=4$ ，扇形 $BEF$ 的半径为4，圆心角为 $60{}\\degree $ ，则图中阴影部分的面积是．（结果保留 $π$ ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {8}{3}π-4\\sqrt {3}$",
+    "expected": "$\\frac {8}{3}π-4\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：连接 $BD$ ，将扇形 $BDE$ 补到扇形 $BCF$ 的位置，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because AB=4$ ， 四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AD=4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "过D作 $DH\\bot AB$ 于点H，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because $  $\\angle A=60{}\\degree $"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore DH=\\frac {\\sqrt {3}}{2}\\times 4=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $   $S{{}_{\\mathrm{△}BCD}}=\\frac {1}{2}S{{}_{菱形ABCD}}=\\frac {1}{2}AB\\times DH=\\frac {1}{2}\\times 4\\times 2\\sqrt {3}=4\\sqrt {3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵扇形的圆心角为 $60{}\\degree $ ， $∠CBD=\\frac {1}{2}∠ABC=60{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore S{{}_{扇形BDE}}{\\rm{=}}S{{}_{扇形BCF}}$"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore S{{}_{扇形BCD}}{\\rm{=}}S{{}_{扇形BEF}}$"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $  $S{{}_{阴影}}{\\rm{=}}{\\rm{S}}{{}_{扇形BCD}}-{\\rm{S}}{{}_{\\mathrm{△}BCD}}=\\frac {60\\times π\\times 4{^{2}}}{360}-4\\sqrt {3}=\\frac {8}{3}π-4\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算",
+     "菱形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c8aeeb247a4f42d1819be22b33aeec64",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，等腰Rt△AOD的直角边OA长为2，扇形BOD的圆心角为90°，点P是线段OB的中点，PQ⊥AB，且PQ交弧DB于点Q．则图中阴影部分的面积是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2+\\frac {\\sqrt {3}}{2}+\\frac {1}{3}π$",
+    "expected": "$2+\\frac {\\sqrt {3}}{2}+\\frac {1}{3}π$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，连接 $OQ$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 点P是线段OB的中点，等腰Rt△AOD的直角边OA长为2，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore OP=\\frac {1}{2}OB=\\frac {1}{2}OQ=\\frac {1}{2}OD=1$"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $PQ⊥AB，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore {\\cos}\\angle QOP=\\frac {OP}{OQ}=\\frac {1}{2}$"
+    },
+    {
+     "step": 7,
+     "text": "$\\because $ 扇形BOD的圆心角为90°，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle QOP=60{}^\\circ ,\\angle DOQ=30{}^\\circ $"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore PQ=\\sqrt {OQ{^{2}}-OP{^{2}}}=\\sqrt {3}$"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ 图中阴影部分的面积是 $S{{}_{\\vartriangle AOD}}+S{{}_{\\vartriangle OPQ}}+S{{}_{扇形OPQ}}=\\frac {1}{2}\\times 2\\times 2+\\frac {1}{2}\\times 1\\times \\sqrt {3}+\\frac {30}{360}π\\times 2{^{2}}=2+\\frac {\\sqrt {3}}{2}+\\frac {1}{3}π$"
+    },
+    {
+     "step": 11,
+     "text": "故答案为： $2+\\frac {\\sqrt {3}}{2}+\\frac {1}{3}π$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "扇形面积的计算",
+    "knowledge_points": [
+     "扇形面积的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

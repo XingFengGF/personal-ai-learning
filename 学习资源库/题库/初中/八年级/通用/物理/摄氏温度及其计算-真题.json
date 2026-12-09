@@ -1,0 +1,124 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:83bcf1a190644eabb665a9c1e669b677",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "创新实验小组的同学在老师的指导下，自制了一支量程较大的水银温度计。​​​​​​​‌同学们在给自制温度计标刻度时，先在玻璃管上画了100格均匀的刻度线，然后将温度计的玻璃泡浸没在冰水混合物中时，观察到水银柱液面在第25格处，再将温度计的玻璃泡浸没在沸水中，水银柱液面在第75格处。则这支自制温度计的测温范围是。（已知水银的凝固点是-39℃，水银的沸点是357℃，当时的气压为一个标准大气压。）",
+   "options": [],
+   "answer": {
+    "value": "－39 ~ 150℃",
+    "expected": "－39 ~ 150℃"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将温度计的玻璃泡放在冰水混合物中，此时温度为0℃，此时液柱在25格；当温度计的玻璃泡放在沸水的温度中时，为100℃，此时在75格，一共50格，100℃，故分度值为"
+    },
+    {
+     "step": 2,
+     "text": "$\\frac {100℃}{75格{\\rm{-}}25格}{\\rm{=}}\\frac {100℃}{50格}{\\rm{=}}2℃$"
+    },
+    {
+     "step": 3,
+     "text": "若不考虑水银的凝固点，则按刻度最小的温度为"
+    },
+    {
+     "step": 4,
+     "text": "${\\rm{-}}25\\times 2℃{\\rm{=}}50℃$"
+    },
+    {
+     "step": 5,
+     "text": "但是由于水银的凝故点决定最低能测量的温度为-39℃，该温度即能测的最高温度为"
+    },
+    {
+     "step": 6,
+     "text": "$\\left ({{\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{-}}75}\\right )\\times 2℃{\\rm{=}}50℃$"
+    },
+    {
+     "step": 7,
+     "text": "$50℃{\\rm{+}}100℃{\\rm{=}}150℃$"
+    },
+    {
+     "step": 8,
+     "text": "故温度计测量的范围为－39 ~ 150℃。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "摄氏温度及其计算",
+    "knowledge_points": [
+     "摄氏温度及其计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cce5c61e52fe4db78abab5d281a0172f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "有一支刻度均匀但读数不准的温度计甲，把它放在纯净的冰水混合物中时示数为-6℃，放入一标准大气压下的沸腾的纯水中时示数为84℃，若放在教室内时示数为21℃，则教室的实际温度为，如果一杯热水的实际温度为60℃，则显示温度为。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "30℃；48℃；",
+    "expected": "30℃；48℃；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]温度计甲，把它放在纯净的冰水混合物中时示数为-6℃，放入一标准大气压下的沸腾的纯水中时示数为84℃，温度计甲温度升高90℃时，实际温度升高100℃，若放在教室内时示数为21℃，则温度计上升了27℃，假设实际升高为 $Δt$ ，则"
+    },
+    {
+     "step": 2,
+     "text": "$\\frac {90℃}{100℃}{\\rm{=}}\\frac {27℃}{Δt}$"
+    },
+    {
+     "step": 3,
+     "text": "可得 $Δt{\\rm{=}}30℃$ ，标准大气压下冰水混合物的实际温度升高了30℃，所以教室的实际温度为30℃。"
+    },
+    {
+     "step": 4,
+     "text": "[2]如果一杯热水的实际温度为60℃，假设温度计的示数上升了 $\\Delta t{^{^{′}}}$ ，则"
+    },
+    {
+     "step": 5,
+     "text": "$\\frac {90℃}{100℃}{\\rm{=}}\\frac {Δt{^{^{′}}}}{60℃}$"
+    },
+    {
+     "step": 6,
+     "text": "可得温度计的示数上升的温度 $Δt{^{^{′}}}{\\rm{=}}54℃$ ，它放在纯净的冰水混合物中时示数为-6℃，则显示温度为48℃。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "摄氏温度及其计算",
+    "knowledge_points": [
+     "摄氏温度及其计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

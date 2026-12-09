@@ -1,0 +1,172 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cnmath:cnm_315_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "设计一个转盘游戏使两人获胜的概率相等，并说明如何用试验检验。",
+   "options": [],
+   "answer": {
+    "value": "转盘 8 等分，4 份甲得分、4 份乙得分，双方概率均为 1/2；转 100 次，若两人获胜频率都接近 0.5 则基本公平",
+    "values": [
+     "转盘 8 等分，4 份甲得分、4 份乙得分，双方概率均为 1/2；转 100 次，若两人获胜频率都接近 0.5 则基本公平"
+    ],
+    "expected": "转盘 8 等分，4 份甲得分、4 份乙得分，双方概率均为 1/2；转 100 次，若两人获胜频率都接近 0.5 则基本公平",
+    "reference": "转盘 8 等分，4 份甲得分、4 份乙得分，双方概率均为 1/2；转 100 次，若两人获胜频率都接近 0.5 则基本公平"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将转盘等分后，让甲、乙各占一半的份数，则双方获胜概率都是 1/2；再做大量重复试验，比较两人获胜的频率是否接近 0.5。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "九下 第三十四章 随机事件的概率 综合应用（补充课题，非已核实的教材栏目）",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：用随机试验检验游戏的公平性（补充课题）"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_315_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "转盘被等分为 8 份，把其中 k 份涂红色，指针落在红色区域时甲胜，落在其余区域时乙胜。要使游戏公平，k 应等于多少？",
+   "options": [],
+   "answer": {
+    "value": "4",
+    "expected": "4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "公平要求甲、乙获胜概率相等，即 k/8=(8-k)/8=1/2，所以 k=4。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "九下 第三十四章 随机事件的概率 综合应用（补充课题，非已核实的教材栏目）",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：用随机试验检验游戏的公平性（补充课题）"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_315_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "两个转盘各被等分成 3 份，分别标有数字 1、2、3。同时转动两个转盘，两个指针所指数字之和为偶数时甲胜，为奇数时乙胜。甲获胜的概率是多少？（结果写成最简分数）",
+   "options": [],
+   "answer": {
+    "value": "5/9",
+    "expected": "5/9"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "列表得共 9 种等可能结果，和为偶数的有 (1,1)、(1,3)、(2,2)、(3,1)、(3,3) 共 5 种，甲获胜概率为 5/9，大于 1/2，游戏不公平。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "九下 第三十四章 随机事件的概率 综合应用（补充课题，非已核实的教材栏目）",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：用随机试验检验游戏的公平性（补充课题）"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_315_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某游戏理论上双方获胜的概率均为 1/2。小组做了 100 次试验，甲胜 46 次、乙胜 54 次，下列说法合理的是哪一个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "游戏一定不公平，因为两个频率不相等"
+    },
+    {
+     "key": "B",
+     "text": "试验结果无效，必须重新设计游戏"
+    },
+    {
+     "key": "C",
+     "text": "频率与理论概率有小偏差属于正常的随机波动，不能据此断定游戏不公平，增加试验次数频率会更接近 1/2"
+    },
+    {
+     "key": "D",
+     "text": "应该修改规则让甲多获胜"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试验频率会围绕概率波动，100 次试验中 46:54 的偏差不大；试验次数越多，频率越接近理论概率。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "九年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "九下 第三十四章 随机事件的概率 综合应用（补充课题，非已核实的教材栏目）",
+    "unit": "综合与实践",
+    "knowledge_points": [
+     "综合与实践：用随机试验检验游戏的公平性（补充课题）"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  }
+ ]
+}

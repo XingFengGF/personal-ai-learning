@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac50a74e023208014e3f487f4a18de",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有理数$$-\\frac{95}{a-19}$$的值一定不是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$19$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-19$$"
+    },
+    {
+     "key": "C",
+     "text": "$$0$$"
+    },
+    {
+     "key": "D",
+     "text": "$$1$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$a=14$$时，$$-\\frac{95}{a-19}=19$$，排除$$\\text{A}$$；  当$$a=24$$时，$$-\\frac{95}{a-19}=-19$$，排除$$\\text{B}$$；  当$$a=-76$$时，$$-\\frac{95}{a-19}=1$$，排除$$\\text{D}$$；  因此，选$$\\text{C}$$．事实上，对任意$$a\\ne 19$$，$$-\\frac{95}{a-19}$$一定不是$$0$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "代数式的定义",
+    "knowledge_points": [
+     "代数式的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:train:1766",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "以下哪些陈述是正确的？（　　）选择: A. 人推静止的汽车没有动，因为推力小于汽车的阻力 B. 静止在地上的汽车对地面的压力和地面对汽车的支持力是一对平衡力 C. 中学生在做引体向上静止时，单杠对人的拉力和他的重力构成一对平衡力 D. 垂直向上投掷的篮球在达到最高点速度为零时，所受的合力不为零",
+   "options": [],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "CD"
+    ],
+    "expected": "CD",
+    "reference": "CD"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题是考察学生对力的平衡和相互作用的理解。分析每个选项如下：\nA选项：如果汽车没有移动，则说明人的推力等于汽车受到的静摩擦力，两者大小相等，方向相反，达到了平衡状态，因此选项A是错误的。\nB选项：汽车对地面的压力和地面对汽车的支持力作用在不同的物体上，虽然它们大小相等、方向相反，但构成的是相互作用力，而不是平衡力，因此选项B是错误的。\nC选项：中学生在做引体向上时静止不动，表示单杠对他的拉力与他的重力大小相等、方向相反、作用在同一物体上，形成一对平衡力，因此选项C是正确的。\nD选项：在篮球达到最高点，速度为零的瞬间，它只受到重力的作用，因此合力等于重力，不为零，因此选项D也是正确的。\n综上所述，正确答案是选项C和D。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第八章 运动和力 8.4",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "同一直线上二力的合成",
+     "二力或多力平衡问题"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:2250",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一质量为5千克的物体，在竖直方向上自由上升和下降时，受到的空气阻力均为3牛。问：当该物体被竖直向上抛出时，它在上升和下降过程中的合力分别是多少？",
+   "options": [],
+   "answer": {
+    "value": "53N；47N",
+    "values": [
+     "53N",
+     "47N"
+    ],
+    "expected": "53N；47N",
+    "reference": "53N；47N"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先计算物体的重力，使用公式 $G = mg$，其中 $m$ 是物体的质量，$g$ 是重力加速度。对于地球表面附近的物体，重力加速度通常取 $10 \\text{N/kg}$。所以对于质量为 $5 \\text{kg}$ 的物体，其重力 $G = 5 \\text{kg} \\times 10 \\text{N/kg} = 50 \\text{N}$。\\n其次考虑空气阻力，题目中已给出空气阻力为 $3 \\text{N}$，且在上升和下降过程中都相等。\\n在物体上升过程中，阻力方向与重力方向一致，均向下。所以合力 $F_{\\text{合}} = G + f = 50 \\text{N} + 3 \\text{N} = 53 \\text{N}$，方向竖直向下。\\n而在物体下降过程中，阻力方向与重力方向相反，即阻力向上，重力依然向下。所以合力 $F_{\\text{合}} = G - f = 50 \\text{N} - 3 \\text{N} = 47 \\text{N}$，方向也是竖直向下。\\n综上所述，在上升过程中物体所受的合力为 $53 \\text{N}$，方向竖直向下；在下降过程中物体所受的合力为 $47 \\text{N}$，方向竖直向下。这里的考点在于合理运用牛顿第二定律计算合力以及分析力的方向。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第八章 运动和力 8.4",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "同一直线上二力的合成"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

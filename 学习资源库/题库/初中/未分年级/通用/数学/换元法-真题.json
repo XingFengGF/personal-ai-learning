@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:017c542597aa4c02bcb3d316c00c560b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知实数$$x$$，$$y$$满足关系式$${{x}^{2}}+xy+{{y}^{2}}=3$$，则$${{(x-y)}^{2}}$$的最大值为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3$$"
+    },
+    {
+     "key": "B",
+     "text": "$$6$$"
+    },
+    {
+     "key": "C",
+     "text": "$$9$$"
+    },
+    {
+     "key": "D",
+     "text": "$$12$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$x-y=t$$，则$$x=y+t$$，  代入$${{x}^{2}}+xy+{{y}^{2}}=3$$，  得$${{(y+t)}^{2}}+(y+t)y+{{y}^{2}}=3$$，  整理，得$$3{{y}^{2}}+3ty+{{t}^{2}}-3=0$$．  由判别式$$\\Delta ={{(3t)}^{2}}-12({{t}^{2}}-3)\\geqslant 0$$，  得$$-2\\sqrt{3}\\leqslant t\\leqslant 2\\sqrt{3}$$，  ∴$${{(x-y)}^{2}}={{t}^{2}}\\leqslant 12$$，  即$${{(x-y)}^{2}}$$的最大值为$$12$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "换元法",
+    "knowledge_points": [
+     "换元法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

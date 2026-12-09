@@ -1,0 +1,87 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ae437c0927014bb3acc607368571b1ea",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某校学生会向全校3000名学生发起了“爱心捐助”捐款活动，为了解捐款情况，学生会随机调查了部分学生的捐款金额，并用得到的数据绘制了如图所示的统计图：请根据相关信息，解答下列问题：（1）本次接受随机调查的学生人数为；​​​​​​​‌（2）图1中m的值是，并补全条形统计图；（3）本次调查获取的样本数据的众数是；中位数是；（4）根据样本数据，估计该校本次活动一共捐款多少元？",
+   "options": [],
+   "answer": {
+    "value": "（1）50；（2）32，图形见解析；（3）10，15；（4）48000元.",
+    "values": [
+     "（1）50；（2）32，图形见解析；（3）10，15；（4）48000元."
+    ],
+    "expected": "（1）50；（2）32，图形见解析；（3）10，15；（4）48000元.",
+    "reference": "（1）50；（2）32，图形见解析；（3）10，15；（4）48000元."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）本次接受随机调查的学生人数= $\\frac {10}{20\\%}$ =50；"
+    },
+    {
+     "step": 2,
+     "text": "（2）∵50-12-10-8-4=16，∴ $\\frac {16}{50}{\\rm{=}}32\\%$ ；"
+    },
+    {
+     "step": 3,
+     "text": "补图如下"
+    },
+    {
+     "step": 5,
+     "text": "（3）∵10元的频数为16，最大，∴众数为10；"
+    },
+    {
+     "step": 6,
+     "text": "将数据排列如下 5,10,15,20,30，"
+    },
+    {
+     "step": 7,
+     "text": "∴中位数应是第25，第26个数据的平均数，"
+    },
+    {
+     "step": 8,
+     "text": "即 $\\frac {15{\\rm{+}}15}{2}{\\rm{=}}15$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（4）根据题意，得"
+    },
+    {
+     "step": 10,
+     "text": "$\\frac {5\\times 4+10\\times 16+12\\times 15+20\\times 10+30\\times 5}{50}\\times 3000$"
+    },
+    {
+     "step": 11,
+     "text": "$=16\\times 3000=48000$ 元"
+    },
+    {
+     "step": 12,
+     "text": "答：估计该校本次活动一共捐款48000元."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "中位数",
+    "knowledge_points": [
+     "中位数",
+     "用样本估计总体",
+     "条形统计图",
+     "扇形统计图"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:d264bb5b0aa94776b8817c95f8b89575",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$A$$和$$B$$都是$$6$$次多项式，则（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$A-B$$一定是多项式"
+    },
+    {
+     "key": "B",
+     "text": "$$A-B$$是次数不低于$$6$$的整式"
+    },
+    {
+     "key": "C",
+     "text": "$$A+B$$一定是单项式"
+    },
+    {
+     "key": "D",
+     "text": "$$A+B$$是次数不高于$$6$$的整式"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "若$$A=B$$，则$$A-B=0$$，为单项式，不是多项式，次数为$$0$$；  若$$A=2{{a}^{6}}+{{a}^{5}}$$，$$B=3{{a}^{6}}$$，则$$A+B=5{{a}^{6}}+{{a}^{5}}$$，为多项式．  由上可知，$$\\text{D}$$选项正确．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整式的定义",
+    "knowledge_points": [
+     "整式的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

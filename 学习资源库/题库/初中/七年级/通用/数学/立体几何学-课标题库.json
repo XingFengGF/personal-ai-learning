@@ -1,0 +1,565 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:1436",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将尺寸如图的 4 块完全相同的长方形薄木块（厚度忽略不计）进行拼摆, 恰好可以不重叠地摆放在如图的甲、乙两个方框内. 已知小木块的宽为 2 , 图甲中阴影部分面积为 19 , 则图乙中 $\\mathrm{AD}$ 的长为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2 \\sqrt{19}+2$"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt{19}+4$"
+    },
+    {
+     "key": "C",
+     "text": "$2 \\sqrt{19}+4$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt{19}+2$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "块的长为 $\\mathrm{x}$,\n\n根据题意, 知: $(x-2)^{2}=19$,\n\n则 $x-2= \\pm \\sqrt{19}$,\n\n$\\therefore x=2+\\sqrt{19}$ 或 $x=2-\\sqrt{19}<2$ (舍去)\n\n则 $B C=2 x=2 \\sqrt{19}+4$ ，\n\n故选: C."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1667",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 该平面展开图按虚线折叠成正方体后, 相对面上两个数之和为 8 , 则 $\\mathrm{x}+\\mathrm{y}$ 的值是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "7"
+    },
+    {
+     "key": "B",
+     "text": "8"
+    },
+    {
+     "key": "C",
+     "text": "9"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because$ 与 $\\mathrm{x}$ 相对的面是 2 , 与 $\\mathrm{y}$ 相对的面是 4 ,\n\n$\\therefore \\mathrm{x}+2=8, \\mathrm{y}+4=8$,\n\n$\\therefore \\mathrm{x}=6, \\mathrm{y}=4$,\n\n$\\therefore \\mathrm{x}+\\mathrm{y}=10$.\n\n故答案为: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1717",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 点 $\\mathrm{C}$ 在线段 $\\mathrm{AB}$ 上, $\\mathrm{AB}=10, \\mathrm{AC}=4$, 点 $\\mathrm{D}$ 是 $\\mathrm{BC}$ 的中点, 则 $\\mathrm{BD}$ 的长为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because \\mathrm{AB}=10, \\mathrm{AC}=4$,\n\n$\\therefore \\mathrm{BC}=\\mathrm{AB}-\\mathrm{AC}=6$,\n\n$\\because$ 点 $\\mathrm{D}$ 是 $\\mathrm{BC}$ 的中点,\n$\\therefore \\mathrm{BD}=\\frac{1}{2} \\mathrm{BC}=3$.\n\n故答案为: B"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1838",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知甲、乙两个正方体, 甲的体积是乙的 8 倍, 则甲的棱长是乙的 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "8 倍"
+    },
+    {
+     "key": "B",
+     "text": "2 倍"
+    },
+    {
+     "key": "C",
+     "text": "512 倍"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{2}$\n\n\nA. 4 的算术平方根\nB. 4 的立方根\nC. 8的算术平方根\nD. 9 的立方根"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】\n\n## 【分析】\n\n本题考查了立方根，开方运算是解题关键.\n\n根据开立方, 可得答案.\n\n## 【解答】\n\n解：甲、乙两个立方体，甲的体积是乙的 8 倍,\n\n则甲的棱长是乙的 2 倍,\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23663",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $a, b, c$ 为 $\\triangle A B C$ 的三边长, 且 $a^{4}-b^{4}+b^{2} c^{2}-a^{2} c^{2}=0$, 则 $\\triangle A B C$ 的形状是",
+   "options": [
+    {
+     "key": "A",
+     "text": "等腰三角形"
+    },
+    {
+     "key": "B",
+     "text": "直角三角形"
+    },
+    {
+     "key": "C",
+     "text": "等腰直角三角形"
+    },
+    {
+     "key": "D",
+     "text": "等腰三角形或直角三角形"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】\n\n【分析】\n\n本题考查因式分解的应用以及勾股定理的逆定理. 将题中所给的等式移项并进行因式分解, 化简, 再根据勾股定理的逆定理, 判断三条边 $a 、 b 、 c$ 之间的关系, 即可得出本题答案.掌握因式分解以及勾股定理是本题的关键, 对题中式子进行因式分解, 化简, 利用勾股定理逆定理即可.\n\n【解答】\n\n解: $\\because a 4-b 4+a^{2} c^{2}-b^{2} c^{2}=0$,\n\n$\\therefore\\left(a^{2} c^{2}-b^{2} c^{2}\\right)-\\left(a^{4}-b^{4}\\right)=0$,\n\n$\\therefore c^{2}(a+b)(a-b)-(a+b)(a-b)\\left(a^{2}+b^{2}\\right)=0$,\n\n$\\therefore(a+b)(a-b)\\left(c^{2}-a^{2}-b^{2}\\right)=0$,\n\n$\\because a+b \\neq 0$,\n\n$\\therefore a-b=0$ 或 $c^{2}-a^{2}-b^{2}=0$, 所以 $a=b$ 或 $c^{2}=a^{2}+b^{2}$ 即它是等腰三角形或直角三角形.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23850",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 两根铁棒直立于桶底水平的木桶中, 在桶中加入水后, 一根露出水面的长度是它的 $\\frac{1}{3}$, 另一根露出水面的长度是它的 $\\frac{1}{5}$.两根铁棒长度之和为 $110 \\mathrm{~cm}$, 此时木桶中水的深度是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$60 \\mathrm{~cm}$"
+    },
+    {
+     "key": "B",
+     "text": "$50 \\mathrm{~cm}$"
+    },
+    {
+     "key": "C",
+     "text": "$40 \\mathrm{~cm}$"
+    },
+    {
+     "key": "D",
+     "text": "$30 \\mathrm{~cm}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】C\n\n【解析】解: 设较长的铁棒长度为 $x \\mathrm{~cm}$, 较短的铁棒长度为 $y \\mathrm{~cm}$,\n\n依题意, 得: $\\left\\{\\begin{array}{l}x+y=110 \\\\ \\left(1-\\frac{1}{3}\\right) x=\\left(1-\\frac{1}{5}\\right) y\\end{array}\\right.$,\n\n解得: $\\left\\{\\begin{array}{l}x=60 \\\\ y=50\\end{array}\\right.$,\n\n$\\therefore\\left(1-\\frac{1}{3}\\right) x=40$.\n\n故选: $C$.\n\n设较长的铁棒长度为 $x \\mathrm{~cm}$, 较短的铁棒长度为 $y \\mathrm{~cm}$, 根据两根铁棒长度之和为 $110 \\mathrm{~cm}$ 且两根铁棒水下长度相等, 即可得出关于 $x, y$ 的二元一次方程组, 解之即可得出 $x, y$ 的值, 再将 $x$ 的值代入 $\\left(1-\\frac{1}{3}\\right) x$ 中即可求出结论.\n\n本题考查了二元一次方程组的应用, 找准等量关系, 正确列出二元一次方程组是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2047",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是一个常见的道路警示反光锥实物图, 与它类似的几何图形是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "长方体"
+    },
+    {
+     "key": "B",
+     "text": "正方体"
+    },
+    {
+     "key": "C",
+     "text": "球"
+    },
+    {
+     "key": "D",
+     "text": "圆锥"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】解: 与常见的道路警示反光锥实物图类似的几何图形是圆锥,故选: $D$.\n\n根据实物的形状, 可得立体图形.\n\n本题考查了认识立体图形, 由实物图形得出立体图形是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2069",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图所示, 每个小立方体的棱长为 1 , 按如图所示的视线方向看, 图 1 中共有 1 个 1 立方体,其中 1 个看得见, 0 个看不见; 图 2 中共有 8 个立方体, 其中 7 个看得见, 1 个看不见; 图 3 中共有 27 个小立方体, 其中 19 个看得见, 8 个看不见; ... 则第 11 个图形中, 其中看得见的小立方体个数是 $(\\quad)$\n\n\n\n图1\n\n\n\n图27视线方向 图3",
+   "options": [
+    {
+     "key": "A",
+     "text": "271"
+    },
+    {
+     "key": "B",
+     "text": "272"
+    },
+    {
+     "key": "C",
+     "text": "331"
+    },
+    {
+     "key": "D",
+     "text": "332"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题考查的是立体图形，分别根据排成的立方体的高为 1 个立方体、 2 个立方体、 3 个立方体、 4 个立方体时看见的正方体与看不见的正方体的个数, 找出规律即可进行解答, 属于较难题.\n\n由图可知: 图1中, 共有 1 个小立方体, 其中 1 个看得见, $0=(1-1)^{3}$ 个看不见; 图2中, 共有 8 个小立方体, 其中 7 个看得见, $1=(2-1)^{3}$ 个看不见; 图 3 中, 共有 27 个小立方体, 其中 19 个看得见, $8=(3-1)^{3}$ 个看不见; ... 第 $n$ 个图中, 一切看不见的棱长为 1 的小立方体的个数为 $(n-1)^{3}$,看见立方体的个数为 $n^{3}-(n-1)^{3}$, 由此代入求得答案即可.\n\n## 【解答】\n\n图1中, 共有 1 个小立方体, 其中 1 个看得见, $0=(1-1)^{3}$ 个看不见;\n\n图2中，共有8个小立方体，其中7个看得见， $1=(2-1)^{3}$ 个看不见;\n\n图3中, 共有27个小立方体, 其中 19 个看得见, $8=(3-1)^{3}$ 个看不见;\n\n第 $n$ 个图中, 看不见的棱长为 1 的小立方体的个数为 $(n-1)^{3}$,\n\n看见立方体的个数为 $n^{3}-(n-1)^{3}$,\n所以第 11 个图形中, 其中看得见的小立方体有 $11^{3}-10^{3}=331$ 个.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2093",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在 $R t \\triangle A B C$ 中, $A C=5 \\mathrm{~cm}, B C=12 \\mathrm{~cm}, \\angle A C B=90^{\\circ}$, 把 $R t \\triangle A B C$ 所在的直线旋转一周得到一个几何体, 则这个几何体的侧面积为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$60 \\pi \\mathrm{cm}^{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$65 \\pi \\mathrm{cm}^{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$120 \\pi \\mathrm{cm}^{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$130 \\pi \\mathrm{cm}^{2}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】解: :在 $R t \\triangle A B C$ 中, $A C=5 \\mathrm{~cm}, B C=12 \\mathrm{~cm}, \\angle A C B=90^{\\circ}$, $\\therefore$ 由勾股定理得 $A B=13 \\mathrm{~cm}$,\n\n$\\therefore$ 圆锥的底面周长 $=10 \\pi \\mathrm{cm}$,\n\n$\\therefore$ 旋转体的侧面积 $=\\frac{1}{2} \\times 10 \\pi \\times 13=65 \\pi \\mathrm{cm}^{2}$,\n\n故选 $B$.\n\n易利用勾股定理求得母线长, 那么圆锥的侧面积 $=$ 底面周长 $\\times$ 母线长 $\\div 2$.本题利用了勾股定理, 圆的周长公式和扇形面积公式求解."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2233",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 一个大长方形恰好分成 6 个小正方形, 其中最小的正方形面积是 1 平方厘米, 则这个大长方形的面积为 $(\\quad)$\n\n|  |  | $C$ |\n| :---: | :---: | :---: |\n|  | $\\sqrt{A}$ |  |\n| $F$ | $E$ | $D$ |",
+   "options": [
+    {
+     "key": "A",
+     "text": "154 平方厘米"
+    },
+    {
+     "key": "B",
+     "text": "143 平方厘米"
+    },
+    {
+     "key": "C",
+     "text": "132 平方厘米"
+    },
+    {
+     "key": "D",
+     "text": "120 平方厘米\n\n## 第 II 卷（非选择题）"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题考查一元一次方程的应用.解决此题关键是理解图, 找出正方形边长之间的关系, 求出长方形的长和宽, 进一步用长乘宽求得面积.由中间小正方形面积为 1 平方厘米, 可求出小正方形的边长为 1 厘米, 设这 6 个正方形中最大的一个边长为 $x$ 厘米, 其余几个边长分别是 $x-1 、 x-2 、 x-3$ 、 $x-3$ (单位厘米), 根据长方形中几个正方形的排列情况, 列方程求出最大正方形的边长, 从而求得长方形长和宽, 进而求出长方形的面积.\n\n## 【解答】\n\n解: 因为小正方形面积为 1 平方厘米, 所以小正方形的边长为 1 厘米,\n\n设这6个正方形中最大的一个边长为 $x$ 厘米,\n\n因为图中最小正方形边长是 1 厘米,\n\n所以其余的正方形边长分别为 $x-1, x-2, x-3, x-3$,\n\n则 $x+x-1=2(x-3)+(x-2)$,\n\n解这个方程得： $x=7$.\n\n所以长方形的长为 $x+x-1=13$, 宽为 $x+x-3=11$,\n\n长方形的面积为 $13 \\times 11=143$ (平方厘米).\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2853",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列说法正确的有 ( )\n\n(1)两点的所有连线中, 线段最短;\n\n(2)相等的角是对顶角;\n\n(3)过直线外一点有且仅有一条直线与已知直线平行;\n\n(4)两点之间的距离是两点间的线段;",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 个"
+    },
+    {
+     "key": "B",
+     "text": "2 个"
+    },
+    {
+     "key": "C",
+     "text": "3 个"
+    },
+    {
+     "key": "D",
+     "text": "4 个"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": ")两点之间的所有连线中, 线段最短, 说法正确;\n\n(2)相等的角是对顶角, 说法错误;\n\n(3)过直线外一点有且仅有一条直线与已知直线平行, 说法正确;\n\n(4)两点之间的距离是两点间的线段, 说法错误.\n\n正确的说法有 2 个,\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "立体几何学",
+    "knowledge_points": [
+     "立体几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

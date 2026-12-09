@@ -1,0 +1,152 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:893d35388c0941fe81d6c0f19d75c16d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某社区超市用520元钱从批发商处购进了甲、乙两种商品共100千克，已知甲、乙商品的批发价与零售价如下表所示：商品名甲乙批发价（元/千克）46零售价（元/千克）1012(1)该社区超市这天批发甲商品和乙商品各多少千克；​​​​​​​‌(2)甲商品和乙商品按零售价售出相同的重量后，剩下的商品都按零售价打八折售出，最终当天甲乙商品全部卖完，共获得464元利润，求打折后卖出的甲、乙商品的重量分别为多少？",
+   "options": [],
+   "answer": {
+    "value": "(1)批发甲商品40千克，乙商品60千克(2)打折后卖出的甲商品20千克，乙商品40千克",
+    "values": [
+     "(1)批发甲商品40千克，乙商品60千克(2)打折后卖出的甲商品20千克，乙商品40千克"
+    ],
+    "expected": "(1)批发甲商品40千克，乙商品60千克(2)打折后卖出的甲商品20千克，乙商品40千克",
+    "reference": "(1)批发甲商品40千克，乙商品60千克(2)打折后卖出的甲商品20千克，乙商品40千克"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设批发甲商品 $x$ 千克，则批发乙商品 $\\left ({100-x}\\right )$ 千克，"
+    },
+    {
+     "step": 2,
+     "text": "依题意，得 $4x+6\\left ({100-x}\\right )=520$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x=40$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $100-40=60$ （千克），"
+    },
+    {
+     "step": 5,
+     "text": "∴批发甲商品40千克，乙商品60千克；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：设打折前售出相同的重量为 $m$ 千克，由题意可得："
+    },
+    {
+     "step": 7,
+     "text": "$\\left ({10-4}\\right )m+\\left ({12-6}\\right )m+\\left ({10\\times 0.8-4}\\right )\\left ({40-m}\\right )+\\left ({12\\times 0.8-6}\\right )\\left ({60-m}\\right )=464$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $m=20$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴甲商品： $40-20=20$ （千克）；乙商品： $60-20=40$ （千克）；"
+    },
+    {
+     "step": 10,
+     "text": "∴打折后卖出的甲商品20千克，乙商品40千克．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "销售盈亏问题",
+    "knowledge_points": [
+     "销售盈亏问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:df277a5417d6406c8c37398426c103a0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某中学为了表彰在书法比赛中成绩突出的学生，购买了钢笔30支，毛笔45支，共用了1755元，其中每支毛笔比钢笔贵4元．（1）求钢笔和毛笔的单价各为多少元？（2）学校仍需要购买上面的两种笔共105支（每种笔的单价不变）．陈老师做完预算后，向财务处王老师说：“我这次买这两种笔需支领2447元．”王老师算了一下，说：“如果你用这些钱只买这两种笔，那么帐肯定算错了．”请你用学过的方程知识解释王老师为什么说他用这些钱只买这两种笔的帐算错了．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）钢笔的单价为21元，毛笔的单价为25元；（2）王老师肯定搞错了．",
+    "values": [
+     "（1）钢笔的单价为21元，毛笔的单价为25元；（2）王老师肯定搞错了．"
+    ],
+    "expected": "（1）钢笔的单价为21元，毛笔的单价为25元；（2）王老师肯定搞错了．",
+    "reference": "（1）钢笔的单价为21元，毛笔的单价为25元；（2）王老师肯定搞错了．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设钢笔的单价为x元，则毛笔的单价为 ${\\rm （\\mathit{x}+4）}$ 元．"
+    },
+    {
+     "step": 2,
+     "text": "由题意得：30x+45（x+4）＝1755"
+    },
+    {
+     "step": 3,
+     "text": "解得：x＝21"
+    },
+    {
+     "step": 4,
+     "text": "则x+4＝25．"
+    },
+    {
+     "step": 5,
+     "text": "答：钢笔的单价为21元，毛笔的单价为25元．"
+    },
+    {
+     "step": 6,
+     "text": "（2）设单价为21元的钢笔为y支，所以单价为25元的毛笔则为（105﹣y）支．"
+    },
+    {
+     "step": 7,
+     "text": "根据题意，得21y+25（105﹣y）＝2447．"
+    },
+    {
+     "step": 8,
+     "text": "解得：y＝44.5 （不符合题意）．"
+    },
+    {
+     "step": 9,
+     "text": "所以王老师肯定搞错了．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "销售盈亏问题",
+    "knowledge_points": [
+     "销售盈亏问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

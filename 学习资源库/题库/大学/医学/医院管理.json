@@ -1,0 +1,3156 @@
+{
+ "items": [
+  {
+   "idempotency_key": "medical:医院管理:10_卫生统计学（1）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "实验设计的基本原则(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "随机化、重复、设置对照"
+    },
+    {
+     "key": "B",
+     "text": "随机化、盲法、配对"
+    },
+    {
+     "key": "C",
+     "text": "重复、随机化、配对"
+    },
+    {
+     "key": "D",
+     "text": "齐同、均衡、随机化"
+    },
+    {
+     "key": "E",
+     "text": "随机化、盲法、设置对照"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "医学统计学中实验设计的基本原则包括随机、重复、对照。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "10_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:10_卫生统计学（1）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "关于基于秩次的非参数检验，下列说法错误的是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "符号秩和检验中，差值为零不参加编秩"
+    },
+    {
+     "key": "B",
+     "text": "两样本比较的秩和检验方法中的正态近似法为参数检验"
+    },
+    {
+     "key": "C",
+     "text": "当符合正态假定时，非参数检验犯Ⅱ类错误的概率较参数检验大"
+    },
+    {
+     "key": "D",
+     "text": "当样本足够大时，秩和分布近似正态"
+    },
+    {
+     "key": "E",
+     "text": "秩和检验适用于检验等级资料、可排序资料和分布不明资料的差异"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A选项正确，符号秩和检验（Wilcoxon signed-rank test）中，差值为零的数据不提供排序信息，故不参与编秩。B选项错误，两样本比较的秩和检验中的正态近似法是在样本量较大时，利用正态分布近似计算P值的一种方法，但其本质仍属于非参数检验，而参数检验需基于特定的总体分布假设（如t检验要求正态分布），因此“正态近似法为参数检验”的说法不正确。C选项正确，当数据符合正态假定时，参数检验（如t检验）的效能（power）高于非参数检验，因此非参数检验犯Ⅱ类错误（即假阴性）的概率更大。D选项正确，根据中心极限定理，当样本量足够大时，秩和统计量的分布近似正态分布。E选项正确，秩和检验不依赖数据的分布形式，适用于等级资料、可排序资料以及分布未知或不满足参数检验条件的资料。综上，错误的是B选项。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "10_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:10_卫生统计学（1）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "描述偏态分布资料的离散趋势宜选用的方法是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "极差"
+    },
+    {
+     "key": "B",
+     "text": "标准差"
+    },
+    {
+     "key": "C",
+     "text": "变异系数"
+    },
+    {
+     "key": "D",
+     "text": "四分位数间距"
+    },
+    {
+     "key": "E",
+     "text": "方差"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "偏态分布资料通常不服从正态分布，存在不对称性，可能包含异常值或极端值。描述此类资料的离散趋势时，宜选用稳健的统计量，避免受异常值或分布形状的过度影响。四分位数间距（IQR）是上四分位数与下四分位数之差，反映了中间50%数据的离散程度，对异常值不敏感，适用于偏态分布资料。其他选项中，极差（A）受极端值影响大，稳定性差；标准差（B）和方差（E）均基于均值计算，适用于正态分布或对称分布资料，对偏态分布敏感；变异系数（C）是标准差与均值的比值，可用于比较不同单位或均数的资料，但也假设数据分布相对对称。因此，描述偏态分布资料的离散趋势宜选用四分位数间距。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "10_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:10_卫生统计学（1）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在成组设计两样本比较的秩和检验中，如编秩次时遇实测值相同，但分属于两组，则应(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "依顺序编秩"
+    },
+    {
+     "key": "B",
+     "text": "弃去不计"
+    },
+    {
+     "key": "C",
+     "text": "以实测值作为秩次"
+    },
+    {
+     "key": "D",
+     "text": "与邻近数值合并，再重新编秩"
+    },
+    {
+     "key": "E",
+     "text": "取其平均秩次"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "秩和检验是一种非参数检验方法，用于比较两个独立样本的分布是否相同。编秩时，需将两组数据混合后从小到大排序，并赋予秩次。当出现相同实测值（即“结”）时，无论这些相同值是否属于同一组，都应取这些相同值所占位置序号的平均数作为它们的秩次（称为“平均秩次”）。例如，两个相同值分别位于第3和第4位，则两者的秩次均为(3+4)/2=3.5。这种做法能避免因随意编秩引入的偏差，确保检验结果的准确性。其他选项均不符合秩和检验的编秩规则：A（依顺序编秩）会人为夸大差异；B（弃去不计）会损失信息；C（以实测值作为秩次）混淆了原始值与秩次；D（与邻近数值合并）非标准统计方法。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "10_卫生统计学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:11_卫生统计学（2）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "卫健委颁布的《临床住院医师规范化培训试行办法》中，将住院医师培训分为几个阶段(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "三"
+    },
+    {
+     "key": "B",
+     "text": "五"
+    },
+    {
+     "key": "C",
+     "text": "二"
+    },
+    {
+     "key": "D",
+     "text": "四"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原卫生部（现卫健委）于1993年颁布的《临床住院医师规范化培训试行办法》明确规定，住院医师规范化培训分为两个阶段：第一阶段为前3年，主要在二级学科范围内进行轮转，旨在打好临床工作基础；第二阶段为后2年，在三级学科进行专科定向培训，使住院医师初步具备专科独立工作能力。因此，培训阶段数为二。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "11_卫生统计学（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:11_卫生统计学（2）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "某医院一年内收治202例腰椎间盘突出病人，其年龄的频数分布如下，为了形象表达该资料，适合选用(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "线图"
+    },
+    {
+     "key": "B",
+     "text": "条图"
+    },
+    {
+     "key": "C",
+     "text": "直方图"
+    },
+    {
+     "key": "D",
+     "text": "圆图"
+    },
+    {
+     "key": "E",
+     "text": "散点图"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该资料描述的是202例腰椎间盘突出病人的年龄频数分布。年龄为连续型数值变量，频数分布宜采用直方图表示，因为直方图用矩形的面积表示各组段的频数，能够直观展示连续变量的分布形态。 其他选项分析： A. 线图：适用于描述某指标随时间或另一连续变量的变化趋势。 B. 条图：适用于比较相互独立的各类别之间的数量大小。 D. 圆图：适用于表示构成比或百分比结构。 E. 散点图：适用于表示两个连续变量之间的相关关系。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "11_卫生统计学（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:11_卫生统计学（2）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "下面的变量中哪个是数值变量(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "每个病人就诊的医院"
+    },
+    {
+     "key": "B",
+     "text": "每个病人就诊的疾病"
+    },
+    {
+     "key": "C",
+     "text": "每个病人就诊的次数"
+    },
+    {
+     "key": "D",
+     "text": "每个病人就诊的科室"
+    },
+    {
+     "key": "E",
+     "text": "以上选项都不正确"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "数值变量（定量变量）是指能够用数值表示，并可以进行数学运算的变量，通常分为连续型和离散型。选项C“每个病人就诊的次数”是离散型数值变量，因为就诊次数为整数，可以计算总和、平均值等统计量。其他选项均为分类变量（定性变量）：A“每个病人就诊的医院”是名义变量，表示类别而无顺序；B“每个病人就诊的疾病”是名义变量；D“每个病人就诊的科室”也是名义变量。这些选项无法进行数值运算，因此不属于数值变量。E选项“以上选项都不正确”不符合题意，故正确答案为C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "11_卫生统计学（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:12_卫生统计学（3）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "不受年龄构成的影响，可以进行不同地区、不同时间比较的指标是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "粗死亡率"
+    },
+    {
+     "key": "B",
+     "text": "某病死亡率"
+    },
+    {
+     "key": "C",
+     "text": "婴儿死亡率"
+    },
+    {
+     "key": "D",
+     "text": "某病患病率"
+    },
+    {
+     "key": "E",
+     "text": "某病发病率"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "婴儿死亡率是指每千名活产婴儿中在一岁内的死亡数。该指标专门针对婴儿群体，不依赖于总体人口的年龄分布，因此不受年龄构成的影响，可以直接用于不同地区、不同时间的比较。其他选项均受年龄构成的影响：A粗死亡率受人口年龄结构影响，年龄结构不同会导致死亡率差异；B某病死亡率通常未经过年龄标准化，受年龄构成影响；D某病患病率和E某病发病率也与年龄分布相关，需进行年龄标准化才能进行公平比较。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "12_卫生统计学（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:12_卫生统计学（3）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "一般来讲，样本含量(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "越大越好"
+    },
+    {
+     "key": "B",
+     "text": "因为不存在抽样误差，普查最好"
+    },
+    {
+     "key": "C",
+     "text": "时间、财力、人力等条件允许情况下的最大例数"
+    },
+    {
+     "key": "D",
+     "text": "在保证一定的精度和检验效能的前提下的最小例数"
+    },
+    {
+     "key": "E",
+     "text": "根据试验目的确定的最小例数"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "样本含量是指研究中所需要的样本数量。确定样本含量时应综合考虑研究目的、设计类型、效应大小、统计检验的显著性水平和检验效能等因素。 - A选项“越大越好”不正确，因为过大的样本量会浪费资源，增加研究难度，且可能引入更多混杂因素。 - B选项错误，普查虽然无抽样误差，但成本高、实施困难，并非所有研究都适用。 - C选项片面强调资源允许下的最大例数，未考虑实际需要的统计效能。 - D选项正确，样本含量应在满足一定精度和检验效能的前提下尽可能小，以提高研究效率并减少不必要的负担。 - E选项不完整，仅提及“根据试验目的确定的最小例数”，未强调保证统计效能和精度的前提。 因此，正确答案为D。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "12_卫生统计学（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:12_卫生统计学（3）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在定性资料的统计描述中，为说明事物随时间发展的变化趋势时，宜采用动态相对数指标中的(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "率"
+    },
+    {
+     "key": "B",
+     "text": "构成比"
+    },
+    {
+     "key": "C",
+     "text": "相对比"
+    },
+    {
+     "key": "D",
+     "text": "定基比"
+    },
+    {
+     "key": "E",
+     "text": "以上选项都不正确"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1. **动态相对数的概念：动态相对数用于描述某现象随时间变化的趋势，主要包括定基比和环比两种。 2. **定基比的作用：定基比以某一固定时期作为基期（通常为最初时期），将各期数据与基期数据比较，计算相对比。它能清晰反映事物在较长时间内的总变化趋势，适用于展示长期发展方向和累积变化。 3. **其他选项辨析： A.率：表示某现象发生的频率或强度（如发病率），属于强度相对数，不专门描述时间趋势。 B.构成比：表示事物内部各组成部分所占的比重，属于结构相对数，反映静态结构而非动态变化。 C.相对比：指两个有关指标的比值（如性别比），可以任意比较，但不特指时间序列上的比较。 E.以上选项都不正确：因D选项正确，故E错误。 4. **结论：在需要说明事物随时间发展的变化趋势时，应选用动态相对数中的定基比，它通过固定基期便于观察长期趋势。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "12_卫生统计学（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:13_卫生统计学（4）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "某市欲了解居民高血压患病率，分别在城市和农村居民中随机抽取1/10的人做调查，此种抽样方法属于(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "单纯随机抽样"
+    },
+    {
+     "key": "B",
+     "text": "系统抽样"
+    },
+    {
+     "key": "C",
+     "text": "整群抽样"
+    },
+    {
+     "key": "D",
+     "text": "分层抽样"
+    },
+    {
+     "key": "E",
+     "text": "机械抽样"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分层抽样是指先将总体按照某种特征（如城乡、年龄、性别等）划分为若干层（子总体），然后在每一层内独立进行随机抽样，最后组合成样本。本题中，将居民分为城市和农村两层，每层随机抽取1/10的人，属于典型的分层抽样。这种抽样方法能保证各层在样本中的比例，提高总体参数估计的精度，适用于层间差异较大、层内差异较小的情形。其他选项：单纯随机抽样是从总体中直接随机抽取；系统抽样是按固定间隔抽取；整群抽样是随机抽取若干群并对群内全部个体调查；机械抽样通常等同于系统抽样。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "13_卫生统计学（4）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:13_卫生统计学（4）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "用某药治疗高血压患者后，得到治疗前后舒张压的下降数，若要说明某药的效果所选用的统计分析方法是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "单侧t检验"
+    },
+    {
+     "key": "B",
+     "text": "双侧t检验"
+    },
+    {
+     "key": "C",
+     "text": "μ检验"
+    },
+    {
+     "key": "D",
+     "text": "F检验"
+    },
+    {
+     "key": "E",
+     "text": "q检验"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察假设检验方法的选择。根据题意，对高血压患者治疗前后舒张压的下降数进行分析，属于配对设计或差值单样本情况。研究目的是说明某药是否有效，即检验舒张压是否显著下降，方向已知（下降数大于0），应使用单侧检验。由于总体标准差未知，且样本量通常不大，故使用t检验而非μ检验。选项A单侧t检验适用于此类单方向假设；选项B双侧t检验用于检验差异是否存在但不指定方向；选项C μ检验（Z检验）适用于总体标准差已知或大样本；选项D F检验主要用于方差分析或方差齐性检验；选项E q检验常用于多重比较。因此，A为正确答案。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "13_卫生统计学（4）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:13_卫生统计学（4）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "对某地200名16岁中学生进行视力检查，发现近视者的人数为54人，该资料属于(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "等级资料"
+    },
+    {
+     "key": "B",
+     "text": "计量资料"
+    },
+    {
+     "key": "C",
+     "text": "计数资料"
+    },
+    {
+     "key": "D",
+     "text": "经变量转换也可作为计量资料"
+    },
+    {
+     "key": "E",
+     "text": "以上选项都不正确"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该资料中，研究者对200名16岁中学生进行视力检查，并将观察单位（学生）按是否近视分为“近视”和“非近视”两类，清点近视者的人数为54人。这种将观察单位按某种属性或类别分组，然后清点各组观察单位数所得的资料，称为计数资料（也称为定性资料或分类资料）。计量资料通常指有度量衡单位的数值变量资料；等级资料则是有顺序的类别资料（如轻度、中度、重度）。本题中，近视人数是计数数据，直接属于计数资料，因此正确答案为C。选项D“经变量转换也可作为计量资料”描述的是资料转换后的可能性，并非资料本身的直接类型，故不选。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "13_卫生统计学（4）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:14_卫生统计学（5）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "制作统计表时，下列哪个说法不符合统计表的制表原则和要求(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "线条不宜过多，采用三线表，不应有竖线和斜线"
+    },
+    {
+     "key": "B",
+     "text": "横标目必须位于表头的右侧，纵标目必须位于表头左侧"
+    },
+    {
+     "key": "C",
+     "text": "标题置于表的上方"
+    },
+    {
+     "key": "D",
+     "text": "表中没有数字的格子用“-”表示，缺失数字用“…”表示"
+    },
+    {
+     "key": "E",
+     "text": "表中不列备注项，需说明时在相应位置注“*”号，在表的下方注明"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "统计表的制表原则和要求包括：①标题应置于表的上方；②表格线条宜简洁，常用三线表，避免竖线和斜线；③横标目（主语）一般位于表的左侧，纵标目（谓语）位于表头；④表中无数据的格子用“-”表示，缺失数据用“…”表示；⑤表中通常不列备注项，需说明时可在相应位置标注“*”号，并在表的下方注释。选项B的描述与原则不符，因此不符合制表要求。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "14_卫生统计学（5）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:14_卫生统计学（5）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在样本量相同时，各种抽样方法、抽样误差大小的正确排序是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "整群抽样≥系统抽样≥单纯随机抽样≥分层抽样"
+    },
+    {
+     "key": "B",
+     "text": "系统抽样≥单纯随机抽样≥整群抽样≥分层抽样"
+    },
+    {
+     "key": "C",
+     "text": "分层抽样≥系统抽样≥单纯随机抽样≥整群抽样"
+    },
+    {
+     "key": "D",
+     "text": "整群抽样≥单纯随机抽样≥系统抽样≥分层抽样"
+    },
+    {
+     "key": "E",
+     "text": "单纯随机抽样≥整群抽样≥系统抽样≥分层抽样"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "整群抽样：概率抽样，但群内同质性强、群间差异大时效率低，需更大样本量，误差较高。单纯随机抽样（SRS）：概率抽样的基础形式，误差来源于随机波动，标准误差可通过公式计算。系统抽样：概率抽样，若数据无周期性或趋势，可能更均匀覆盖总体，误差略低于简单随机抽样。分层抽样：概率抽样中误差最小，通过分层减少层内变异，尤其当分层变量与目标变量相关时。因此在样本量相同时，各种抽样方法、抽样误差大小的正确排序是：整群抽样≥单纯随机抽样≥系统抽样≥分层抽样。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "14_卫生统计学（5）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:15_卫生统计学（6）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在统计分析中，为同时减小假设检验的两类错误，可采取的措施是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "增加人员和设备"
+    },
+    {
+     "key": "B",
+     "text": "降低实验误差"
+    },
+    {
+     "key": "C",
+     "text": "增加样本含量"
+    },
+    {
+     "key": "D",
+     "text": "提高显著性水平"
+    },
+    {
+     "key": "E",
+     "text": "降低系统误差"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在假设检验中，第一类错误（α错误）是指拒绝了实际上成立的原假设（假阳性），第二类错误（β错误）是指没有拒绝实际上不成立的原假设（假阴性）。两类错误存在此消彼长的关系。增加样本含量是同时减小两类错误的根本方法，因为它通过提供更多的信息，降低了抽样误差，使得统计检验的把握度（1-β）提高，能够在更精确的水平上进行推断，从而在控制α的同时减小β。 其他选项分析： A. 增加人员和设备：可能间接影响，但不是直接、可量化的统计措施。 B. 降低实验误差：有助于提高数据质量，但主要影响的是测量精度和系统误差，并非专门用于同时减小假设检验的两类错误。 D. 提高显著性水平（即增大α值）：会降低第一类错误的门槛，导致第一类错误概率增加，与“减小”两类错误的目地相悖。 E. 降低系统误差：有助于提高数据的准确性，但主要针对偏倚问题，而非直接降低假设检验中的随机误差所导致的两类错误。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "15_卫生统计学（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:15_卫生统计学（6）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "下面关于均数的正确的说法是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "当样本含量增大时，均数也增大"
+    },
+    {
+     "key": "B",
+     "text": "均数总大于中位数"
+    },
+    {
+     "key": "C",
+     "text": "均数总大于标准差"
+    },
+    {
+     "key": "D",
+     "text": "均数是所有观察值的平均值"
+    },
+    {
+     "key": "E",
+     "text": "均数是最大和最小值的平均值"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "均数（算术平均数）的定义是所有观察值的总和除以观察值的个数，因此选项D正确。选项A错误：样本均数随着样本含量增大可能趋近于总体均数，但并非必然增大，可能减小或波动。选项B错误：均数与中位数的大小关系取决于数据分布，在右偏分布中均数大于中位数，左偏分布中均数小于中位数，对称分布中两者相等。选项C错误：均数与标准差是不同量纲的统计量，数值上无必然大小关系，标准差可能大于或小于均数。选项E错误：最大和最小值的平均值称为中程数或范围中点，不是均数。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "15_卫生统计学（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:15_卫生统计学（6）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "配对四格表中，为比较两样本率的差别，下列哪种说法正确(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "当n＜40时，需作连续性校正"
+    },
+    {
+     "key": "D",
+     "text": "可以用配对设计的t检验"
+    },
+    {
+     "key": "E",
+     "text": "以上都不对"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "配对四格表常用于配对设计的两样本率比较，例如同一受试对象接受两种处理或配对病例对照研究。正确的统计方法是McNemar检验，其基本思想是仅分析不一致对子（b和c）。检验统计量为χ²=(|b-c|-1)²/(b+c)（当b+c<40时需连续性校正）或χ²=(b-c)²/(b+c)（当b+c足够大时）。选项A中“n＜40”指代不明，易误解为总样本量，实际应为不一致对子数；选项B和C无法具体判断，但根据常见错误推断为不正确；选项D中配对t检验适用于连续数据，不适用于率。故以上说法均错误，正确答案为E。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "15_卫生统计学（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:16_卫生统计学（7）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "为研究镉的生殖毒性，将24只雄性小鼠随机分为3组，分别经口灌胃给予蒸馏水、氯化镉0.70mg/kg、氯化镉2.70mg/kg3种处理，观察每只小鼠的精子畸形率，则该资料属于何种类型资料，应用何种统计方法(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "定量资料随机区组设计方差分析"
+    },
+    {
+     "key": "B",
+     "text": "定量资料完全随机设计方差分析"
+    },
+    {
+     "key": "C",
+     "text": "定量资料两两t检验"
+    },
+    {
+     "key": "D",
+     "text": "分类资料检验"
+    },
+    {
+     "key": "E",
+     "text": "分类资料配对检验"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该研究中观察指标为每只小鼠的精子畸形率（百分比或连续数值），属于定量资料。实验设计将24只小鼠完全随机分为3组（蒸馏水、0.70 mg/kg氯化镉、2.70 mg/kg氯化镉），不涉及配对或区组因素，因此属于完全随机设计。对于完全随机设计下多组（三组及以上）定量资料的比较，应首先选用完全随机设计方差分析。若方差分析结果显示差异有统计学意义，可进一步进行两两比较（如SNK法、LSD法等），但不宜直接使用两两t检验（选项C），否则会增加Ⅰ类错误风险。选项A（随机区组设计方差分析）适用于有区组因素的设计，本题无相关设计；选项D、E适用于分类资料，而本题资料为定量资料，故不适用。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "16_卫生统计学（7）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:18_卫生统计学（9）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "一个城市1958年的白喉病死率下降到1948年的18.2％，这个百分数属于(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "频率指标"
+    },
+    {
+     "key": "B",
+     "text": "构成指标"
+    },
+    {
+     "key": "C",
+     "text": "对比指标"
+    },
+    {
+     "key": "D",
+     "text": "标准化率"
+    },
+    {
+     "key": "E",
+     "text": "以上均不对"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题目中的百分数“18.2%”表示1958年白喉病死率下降到1948年的18.2%，即1958年病死率与1948年病死率的比值。在医学统计学中，这种两个有关指标之比称为相对比或对比指标，用于描述两者之间的比较关系。频率指标（如发病率、死亡率）反映事件发生的频率；构成指标（如百分比构成）反映内部各部分的比重；标准化率是为消除年龄等构成影响而调整的率。因此，本题的百分数属于对比指标。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "18_卫生统计学（9）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:18_卫生统计学（9）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "欲比较两地20年来心脏病和恶性肿瘤死亡率的上升速度，宜选用(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "普通线图"
+    },
+    {
+     "key": "B",
+     "text": "半对数线图"
+    },
+    {
+     "key": "C",
+     "text": "条图"
+    },
+    {
+     "key": "D",
+     "text": "直方图"
+    },
+    {
+     "key": "E",
+     "text": "圆图"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "比较两地20年来心脏病和恶性肿瘤死亡率的上升速度，本质上是比较其随时间变化的相对速度（变化率）。半对数线图（纵轴为对数尺度，横轴为算术尺度）能将指数增长或下降的趋势转化为直线，直线的斜率反映变化速度，便于直观比较不同指标或组别的相对变化快慢。普通线图（A）纵轴为算术尺度，主要显示绝对变化趋势，但无法准确比较变化速度；条图（C）适用于分类数据的比较，不适用于时间趋势分析；直方图（D）用于描述连续变量的频数分布；圆图（E）用于表示构成比。因此，选用半对数线图最为合适。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "18_卫生统计学（9）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:18_卫生统计学（9）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "关于假设检验，下列说法正确的是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "一定要计算检验统计量"
+    },
+    {
+     "key": "B",
+     "text": "检验水准的符号为β"
+    },
+    {
+     "key": "C",
+     "text": "P可以事先确定"
+    },
+    {
+     "key": "E",
+     "text": "假设检验是针对总体的特征进行"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "- A选项错误：假设检验中并非所有情况都必须显式计算检验统计量，例如某些非参数检验（如符号检验）可能直接通过查表或计算P值进行推断，但通常仍会基于某个统计量（如符号数），不过“一定要”的说法过于绝对，因此不准确。 - B选项错误：检验水准（显著性水平）的符号通常为α，表示犯第一类错误的概率；β表示犯第二类错误的概率，因此B错误。 - C选项错误：P值是在原假设成立的条件下，根据样本数据计算得到的观测结果或更极端结果的概率，不能事先确定；事先确定的是检验水准α。 - D选项错误：根据图片编号“zzys-yfyx-gpkd-0049.jpg”推断，该图片可能展示了关于假设检验的错误概念或公式，因此不正确。 - E选项正确：假设检验的本质是通过样本数据对总体参数或分布特征进行统计推断，因此是针对总体的特征进行的。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "18_卫生统计学（9）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:21_管理学（3）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在沟通网络中，组织的集中化程度及主管人员的控制程度均很低的形态是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "链式沟通"
+    },
+    {
+     "key": "B",
+     "text": "轮式沟通"
+    },
+    {
+     "key": "C",
+     "text": "Y式沟通"
+    },
+    {
+     "key": "D",
+     "text": "全通道式沟通"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "全通道式沟通是一个开放式的网络系统，其中每个成员之间都有一定的联系，彼此了解。此网络中组织的集中化程度及主管人的控制程度均很低。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "21_管理学（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:21_管理学（3）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "能提高士气的沟通方式是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "Y式"
+    },
+    {
+     "key": "B",
+     "text": "轮式"
+    },
+    {
+     "key": "C",
+     "text": "圆周式"
+    },
+    {
+     "key": "D",
+     "text": "全通道式"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "圆周式沟通(环式沟通)是指不同成员之间依次联络沟通。这种模式结构可能产生于一个多层次的组织系统之中。第一级管理人员对第二级建立纵向联系。第二级主管人员与底层建立联系.基层工作人员与基层主管人员之间建立横向的沟通联系。该种沟通模式能提高团队成员的士气，使大家都感到满意。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "21_管理学（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:4_流行病学（1）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "人工被动免疫制剂是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "抗毒血清"
+    },
+    {
+     "key": "B",
+     "text": "活菌苗"
+    },
+    {
+     "key": "C",
+     "text": "死菌苗"
+    },
+    {
+     "key": "D",
+     "text": "活疫苗"
+    },
+    {
+     "key": "E",
+     "text": "死疫苗"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "人工被动免疫是指通过输入外源性免疫效应物质（如抗体）使机体立即获得特异性免疫力，主要用于治疗或紧急预防。抗毒血清（如破伤风抗毒素、白喉抗毒素）含有特异性抗体，可直接中和毒素，属于人工被动免疫制剂。而活菌苗、死菌苗、活疫苗和死疫苗均为人工主动免疫制剂，它们通过刺激机体免疫系统产生主动免疫应答，从而获得长期免疫力。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "4_流行病学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:4_流行病学（1）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "疫源地存在传染源时如何进行消毒(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "随时消毒"
+    },
+    {
+     "key": "B",
+     "text": "病家消毒"
+    },
+    {
+     "key": "C",
+     "text": "疫源地消毒"
+    },
+    {
+     "key": "D",
+     "text": "预防消毒"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "消毒分为预防性消毒和疫源地消毒。疫源地消毒指对存在或曾经存在传染源的场所进行的消毒，分为随时消毒和终末消毒。随时消毒是指在传染源存在时，随时对其排泄物、分泌物及被污染的物品和场所进行的消毒，目的是及时杀灭病原体；终末消毒是指传染源离开后对疫源地进行的彻底消毒。本题强调“存在传染源时”，因此应选择随时消毒。选项B“病家消毒”是疫源地消毒的具体应用，但不准确；C“疫源地消毒”是总称，不够具体；D“预防消毒”是在未发现传染源时采取的预防性措施。故正确答案为A。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "4_流行病学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:4_流行病学（1）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "临床医生进行社区诊断时最常使用的流行病学调查方法是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "个案调查"
+    },
+    {
+     "key": "B",
+     "text": "生态学研究"
+    },
+    {
+     "key": "C",
+     "text": "暴发调查"
+    },
+    {
+     "key": "D",
+     "text": "典型调查"
+    },
+    {
+     "key": "E",
+     "text": "现况研究"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "临床医生进行社区诊断时，最常使用的流行病学调查方法是现况研究（横断面研究）。现况研究是在特定时间点或短时期内，对特定人群的健康状况及相关因素进行调查，描述疾病或健康状况的分布，计算患病率等指标，从而全面了解社区健康问题和需求，为制定卫生策略提供依据。其他方法中，个案调查主要用于病例的深入追踪；生态学研究以群体为单位分析暴露与疾病关系，但易产生生态学谬误；暴发调查针对疾病暴发事件；典型调查选择典型代表，但代表性有限。现况研究因其操作相对简便、能快速反映社区整体健康状况，成为社区诊断中最常用的方法。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "4_流行病学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:4_流行病学（1）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "以下关于必要病因的正确陈述是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "如果要预防疾病，一定需要去除必要病因"
+    },
+    {
+     "key": "B",
+     "text": "吸烟是肺癌的必要病因"
+    },
+    {
+     "key": "C",
+     "text": "所谓的必要病因一定同相应疾病的分类依据有关"
+    },
+    {
+     "key": "D",
+     "text": "传染病有必要病因(病原体)，而非传染病没有必要病因"
+    },
+    {
+     "key": "E",
+     "text": "必要病因是病因研究中的重要部分"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "必要病因是指某疾病发生必须存在的因素，缺乏该因素疾病就不会发生。A选项错误，因为预防疾病不一定需要去除必要病因，例如通过阻断其他辅助因素也可预防疾病；B选项错误，吸烟是肺癌的重要危险因素，但不是必要病因，因为存在不吸烟的肺癌患者；C选项正确，必要病因通常与疾病的病因学分类依据密切相关，例如结核病的必要病因是结核分枝杆菌，其分类即依据病原体类型；D选项错误，非传染病也可能有必要病因，如维生素C缺乏是坏血病的必要病因；E选项表述宽泛，虽无原则错误，但并非关于必要病因特征的准确陈述。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "4_流行病学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:4_流行病学（1）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在流行病学研究中，使用较多的一类方法是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "观察法"
+    },
+    {
+     "key": "B",
+     "text": "临床试验法"
+    },
+    {
+     "key": "C",
+     "text": "病例询问法"
+    },
+    {
+     "key": "D",
+     "text": "流行病数学模型"
+    },
+    {
+     "key": "E",
+     "text": "干预实验法"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "流行病学研究方法主要分为观察法、实验法和理论法。观察法是在自然状态下，对疾病和健康状况进行观察，收集和分析数据，包括描述性研究和分析性研究（如病例对照研究、队列研究）。观察法不施加干预，是流行病学研究中最基本、使用最广泛的方法。临床试验法和干预实验法属于实验法，需要人为施加干预措施，受伦理和可行性限制，使用相对较少。病例询问法通常包含在观察法的病例调查中，不是独立的一类方法。流行病数学模型属于理论流行病学，应用有一定局限性。因此，在流行病学研究中，使用较多的一类方法是观察法。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "4_流行病学（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:50_基础知识通关特训（2）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "需要层次理论认为人的需要分为五个层次，它们从低到高的顺序是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "生理的、安全的、社交的、自尊的和自我实现的需要"
+    },
+    {
+     "key": "B",
+     "text": "安全的、生理的、社交的、自尊的和自我实现的需要"
+    },
+    {
+     "key": "C",
+     "text": "自我实现的、自尊的、社交的、安全的和生理的需要"
+    },
+    {
+     "key": "D",
+     "text": "生理的、自尊的、安全的、社交的和自我实现的需要"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "需要层次理论由美国心理学家亚伯拉罕·马斯洛提出。他认为人的需要像阶梯一样，从低到高按层次分为五类，分别是： 1. **生理需要：指维持生存及延续种族的需要，如对食物、水、空气、睡眠等的需要。这是最基本、最优先的需要。 2. **安全需要：指希望受到保护与免于遭受威胁，从而获得安全感的需要，如人身安全、健康保障、财产所有等。 3. **社交需要（归属与爱的需要）：指被人接纳、爱护、关注、鼓励及支持等的需要，如友情、爱情、归属感等。 4. **尊重需要：指获取并维护个人自尊心的一切需要，包括自我尊重（如信心、成就）和他人尊重（如地位、名誉）。 5. **自我实现需要：指个人潜能得到充分发挥，实现个人理想和抱负，成为所期望的人物的需要。这是最高层次的需要。 这五种需要由低到高逐级递进，只有较低层次的需要得到基本满足后，高层次的需要才会出现并成为行为的推动力。因此，选项A的顺序完全符合该理论的经典表述。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "50_基础知识通关特训（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:50_基础知识通关特训（2）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "疗效是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "观察单位"
+    },
+    {
+     "key": "B",
+     "text": "数值变量"
+    },
+    {
+     "key": "C",
+     "text": "名义变量"
+    },
+    {
+     "key": "D",
+     "text": "等级变量"
+    },
+    {
+     "key": "E",
+     "text": "研究个体"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "疗效是评价治疗效果的指标，在医学研究中常被划分为有序的类别，如无效、有效、显效、治愈等。这些类别之间存在顺序或等级关系，但类别之间的差异并不均匀，无法用精确数值衡量，因此属于等级变量（有序分类变量）。选项A“观察单位”和E“研究个体”是指研究中的基本单位，并非变量类型；选项B“数值变量”指可以用数值表示且具有数学意义的变量；选项C“名义变量”指无序分类变量，类别间无顺序关系。故本题正确答案为D。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "50_基础知识通关特训（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:50_基础知识通关特训（2）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "实行参与式管理的计划形成方法是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "从上往下形成的方法"
+    },
+    {
+     "key": "B",
+     "text": "从下往上的形成方法"
+    },
+    {
+     "key": "C",
+     "text": "由专门计划人员制定计划"
+    },
+    {
+     "key": "D",
+     "text": "由各层领导共同制定计划"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "参与式管理是一种民主化的管理方式，其核心是让下属和基层员工参与决策和计划制定过程。在计划形成中，采用从下往上的方法，先征求基层意见，逐级汇总，使计划更贴近实际，提高员工的认同感和执行积极性。选项B符合这一特点。选项A“从上往下形成的方法”是传统权威式管理的典型方式；选项C“由专门计划人员制定计划”属于专业计划模式，员工参与度低；选项D“由各层领导共同制定计划”虽有一定参与性，但未涵盖基层员工，不属于完全的参与式管理。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "50_基础知识通关特训（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:50_基础知识通关特训（2）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "根据物力资源管理原则判断，下列哪种论述是错误的(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "物力资源管理应建立一套监督机制"
+    },
+    {
+     "key": "B",
+     "text": "物力资源管理应把好采购、验收入库、保管、发放四关"
+    },
+    {
+     "key": "C",
+     "text": "购和库房应隶属一个人统一严格管理"
+    },
+    {
+     "key": "D",
+     "text": "要定期盘库，一定要做到一级账和二级账相符，二级账和实物相符"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据物力资源管理的基本原则，应建立监督机制（A正确），严格把控采购、验收、保管、发放等关键环节（B正确），并定期盘库确保账账相符、账实相符（D正确）。C选项中“购和库房应隶属一个人统一严格管理”违背了内部控制中的职责分离原则，容易导致监管缺失和舞弊风险，因此该论述是错误的。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "50_基础知识通关特训（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:5_流行病学（2）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "抽样方法不包括(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "随意抽样"
+    },
+    {
+     "key": "B",
+     "text": "系统抽样"
+    },
+    {
+     "key": "C",
+     "text": "分层抽样"
+    },
+    {
+     "key": "D",
+     "text": "整群抽样"
+    },
+    {
+     "key": "E",
+     "text": "单纯随机抽样"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "科学的抽样方法通常指概率抽样，即每个个体被抽中的概率已知且非零。 A.随意抽样：也称方便抽样，依据方便原则抽取样本，无随机性，属于非概率抽样，一般不作为科学研究的抽样方法。 B.系统抽样：按固定间隔从总体中抽取样本，属于概率抽样。 C.分层抽样：将总体按特征分层后，在各层内随机抽样，属于概率抽样。 D.整群抽样：将总体分成若干群，随机抽取群并对群内所有个体调查，属于概率抽样。 E.单纯随机抽样：每个个体有同等机会被抽中，是最基本的概率抽样。 因此，抽样方法不包括随意抽样。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "5_流行病学（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:60_基础知识历年考点（1）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "直线职能制组织形式一般适用于(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "中小企业"
+    },
+    {
+     "key": "B",
+     "text": "大企业"
+    },
+    {
+     "key": "C",
+     "text": "所有企业"
+    },
+    {
+     "key": "D",
+     "text": "不能判断"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "直线职能制是一种常见的组织结构形式，它结合了直线制和职能制的特点，在各级行政负责人之下设置相应的职能部门，分别从事专业管理。这种组织形式保持了直线制的集中统一指挥优点，又吸收了职能制的专业化管理长处，职责清晰、稳定性高。但由于职能部门之间协调困难，且权力集中于高层，对市场变化反应较慢，因此更适用于规模较小、产品品种单一、生产技术稳定、外部环境变化不大的中小企业。大型企业往往业务复杂、部门众多，直线职能制容易导致信息传递缓慢、决策效率低下，因此大型企业多采用事业部制、矩阵制等更分权灵活的组织形式。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "60_基础知识历年考点（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:60_基础知识历年考点（1）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "表示均数的抽样误差大小的统计指标是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "标准差"
+    },
+    {
+     "key": "B",
+     "text": "方差"
+    },
+    {
+     "key": "C",
+     "text": "均数标准误"
+    },
+    {
+     "key": "D",
+     "text": "变异系数"
+    },
+    {
+     "key": "E",
+     "text": "极差"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "抽样误差是指由于抽样的随机性引起的样本统计量与总体参数之间的差异。对于均数而言，其抽样误差的大小通常用均数的标准误（Standard Error of the Mean, SEM）来表示。均数的标准误是样本均数的标准差，它描述了从同一总体中重复抽样得到的样本均数的变异程度，反映了样本均数估计总体均数的精确度。其他选项中：A.标准差是描述个体观测值变异程度的指标；B.方差是标准差的平方，同样反映个体变异；D.变异系数是标准差与均数的比值，用于比较不同单位或均数水平的资料的变异程度；E.极差是最大值与最小值的差值，只能粗略反映数据的离散范围。这些指标均不能直接衡量均数的抽样误差大小。因此，本题正确答案为C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "60_基础知识历年考点（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:60_基础知识历年考点（1）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "比较马斯洛的“需要层次论”和赫茨伯格的“双因素理论”，属于激励因素的是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "自我实现与自尊需要"
+    },
+    {
+     "key": "B",
+     "text": "社交需要与安全需要"
+    },
+    {
+     "key": "C",
+     "text": "生理需要与安全需要"
+    },
+    {
+     "key": "D",
+     "text": "自尊与社交需要"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "马斯洛的需要层次理论将人的需要从低到高分为生理需要、安全需要、社交需要、尊重需要和自我实现需要。赫茨伯格的双因素理论则分为保健因素和激励因素：保健因素（如工资、工作条件、公司政策等）对应马斯洛的低层次需要（生理、安全、社交），其缺失会导致不满，但满足后并不能激励员工；激励因素（如成就、认可、工作本身、责任、晋升等）对应马斯洛的高层次需要（尊重和自我实现），其满足能有效激励员工提升绩效。因此，比较两者，属于激励因素的是自我实现需要和尊重需要，选项A正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "60_基础知识历年考点（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:60_基础知识历年考点（1）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "下列不是课题题目三要素的是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "受试对象"
+    },
+    {
+     "key": "B",
+     "text": "处理因素"
+    },
+    {
+     "key": "C",
+     "text": "效应结果"
+    },
+    {
+     "key": "D",
+     "text": "实验方法"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "课题命名三要素是指：课题研究对象、课题研究内容、课题研究方法。课题研究内容：就是指课题研究过程中，为了解决研究问题，达成研究目标，所设定的具体研究事项。课题研究方法是指在研究中发现新现象、新事物，或提出新理论、新观点，揭示事物内在规律的工具和手段。比如常用的课题研究方法：实验法、调查法、文献研究方法、个案研究方法等等。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "60_基础知识历年考点（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:61_基础知识历年考点（2）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "两样本均数的t检验中，检验假设(H0)是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "μ1≠μ2"
+    },
+    {
+     "key": "B",
+     "text": "μ1=μ2"
+    },
+    {
+     "key": "C",
+     "text": "X1≠X2"
+    },
+    {
+     "key": "D",
+     "text": "X1=X2"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在两样本均数的t检验中，原假设（H0）设定为两个总体均数相等，即μ1=μ2。t检验通过比较两个样本均数的差异，推断其代表的总体均数是否存在统计学差异。选项A（μ1≠μ2）是备择假设（H1）的常见形式；选项C和D涉及样本均数（X1和X2），但假设检验针对的是总体参数（如μ），而非样本统计量（如X），因此不正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "61_基础知识历年考点（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:61_基础知识历年考点（2）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "要明确企业计划的外部条件，关键是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "定量预测"
+    },
+    {
+     "key": "B",
+     "text": "定性预测"
+    },
+    {
+     "key": "C",
+     "text": "环境预测"
+    },
+    {
+     "key": "D",
+     "text": "销售预测"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "企业计划的外部条件是指影响企业运营的外部环境因素，包括宏观环境（如政策、经济形势、社会文化、技术发展）和行业环境等。要明确这些外部条件，关键是进行环境预测，即对外部环境的变化趋势进行分析和判断，从而为企业计划提供依据。选项A定量预测和B定性预测是预测的具体方法，侧重于技术手段；选项D销售预测是针对市场需求的具体预测，属于内部或功能预测。因此，最直接且全面对应外部条件的是环境预测。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "61_基础知识历年考点（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:61_基础知识历年考点（2）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "相对数使用时应注意以下各点，除了(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "分母不宜过小"
+    },
+    {
+     "key": "B",
+     "text": "不要把构成比当率分析"
+    },
+    {
+     "key": "C",
+     "text": "可比性"
+    },
+    {
+     "key": "D",
+     "text": "比较时应作假设检验"
+    },
+    {
+     "key": "E",
+     "text": "平均水平与变异程度"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "相对数是两个有联系指标的比值，常用于医学统计中。使用相对数时需注意：①分母不宜过小，否则计算结果不稳定，可靠性差；②要正确区分构成比和率，构成比反映事物内部各组成部分的比重，率反映某现象发生的频率，两者意义不同，不能混淆；③保证可比性，即相比较的各组在研究对象、研究方法、观察时间、地区、民族等影响因素上应尽可能一致；④比较相对数时应进行假设检验，以判断差异是否具有统计学意义。而“平均水平与变异程度”涉及的是描述数据集中趋势和离散程度的指标，如均数、标准差等，与相对数的使用无直接关系，故不属于相对数使用时应注意的事项。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "61_基础知识历年考点（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:61_基础知识历年考点（2）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "原卫生部《关于加速卫生科学技术进步的意见》要求各省市和医疗单位从国家下达的卫生事业费中划出最少(  )％用于科学研究",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原卫生部（现国家卫生健康委员会）在《关于加速卫生科学技术进步的意见》中明确规定：各省、自治区、直辖市应从国家下达的卫生事业费中划出不少于3%的经费，用于科学研究和技术开发。这一政策旨在保障和促进卫生科技工作的稳定投入，推动卫生科技进步。因此，本题正确答案为B（3%）。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "61_基础知识历年考点（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:61_基础知识历年考点（2）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "我国实行医院分级与分等管理，将医院共分为几等(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "九"
+    },
+    {
+     "key": "B",
+     "text": "十"
+    },
+    {
+     "key": "C",
+     "text": "十一"
+    },
+    {
+     "key": "D",
+     "text": "十二"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "我国医院分级管理始于1989年，按照医院功能、任务、设施条件、技术水平等进行分级与分等。具体分为三级：一级医院（基层医院）、二级医院（地区性医院）、三级医院（跨地区、省、市提供高水平服务的医院）。每级医院进一步划分等次：一级分甲、乙、丙三等；二级分甲、乙、丙三等；三级分特、甲、乙、丙四等，其中“特等”为三级医院中最高等次。因此，医院共分为三级十等。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "61_基础知识历年考点（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:6_流行病学（3）:1",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在流行病学现场调查中，为组织方便和节约费用，选择哪一种抽样方法更合适(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "多级抽样"
+    },
+    {
+     "key": "B",
+     "text": "分层抽样"
+    },
+    {
+     "key": "C",
+     "text": "系统抽样"
+    },
+    {
+     "key": "D",
+     "text": "整群抽样"
+    },
+    {
+     "key": "E",
+     "text": "单纯随机抽样"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在流行病学现场调查中，整群抽样（D）通常被认为是最适合组织方便和节约费用的抽样方法。这是因为整群抽样将总体划分为若干个群（如村庄、学校、社区等），然后随机抽取一部分群，并对抽中群内的所有个体进行调查。这种方法减少了调查员在不同分散单元之间的奔波，降低了交通和时间成本，同时便于现场组织和协调。相比之下，单纯随机抽样（E）需要完整的抽样框且实施复杂；系统抽样（C）虽简单但可能隐含周期性偏差；分层抽样（B）需先分层，可能增加前期工作量；多级抽样（A）设计复杂，费用相对较高。因此，从实用性和经济性考虑，整群抽样是更优选择。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "6_流行病学（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:6_流行病学（3）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "某广告说某药治疗了100例某病病人，其中95例痊愈，治愈率达95%。此治愈率不可信的原因是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "病例数太少"
+    },
+    {
+     "key": "B",
+     "text": "缺少对照组"
+    },
+    {
+     "key": "C",
+     "text": "治愈率太高"
+    },
+    {
+     "key": "D",
+     "text": "没有经过统计学检验"
+    },
+    {
+     "key": "E",
+     "text": "没有关于偏倚控制的说明"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该广告仅基于100例病人的治疗结果计算治愈率，但缺乏对照组比较，无法判断治愈效果是否真正由药物引起。在医学研究中，设立对照组是评估干预措施效果的关键，可排除时间效应、自愈、安慰剂效应等混杂因素。选项A（病例数太少）并非主要原因，100例在描述性研究中具有一定意义；选项C（治愈率太高）本身不构成不可信的理由；选项D（没有经过统计学检验）和E（没有关于偏倚控制的说明）虽涉及研究严谨性，但核心问题在于研究设计缺少对照，导致结果无法有效解释。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "6_流行病学（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:71_基础知识考前冲刺（1）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "对于配对比较的秩和检验，其检验假设为(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "样本的差数应来自均数为0的正态总体"
+    },
+    {
+     "key": "B",
+     "text": "样本的差数应来自均数为0的非正态总体"
+    },
+    {
+     "key": "C",
+     "text": "样本的差数来自中位数为0的总体"
+    },
+    {
+     "key": "D",
+     "text": "样本的差数来自方差齐性和正态分布的总体"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "配对比较的秩和检验是一种非参数检验方法，常用于配对样本数据的比较，其原假设为配对差值的总体中位数等于0。这是因为秩和检验不依赖于总体分布的具体形式，而是基于差值的秩次进行推断，因此不要求差值来自正态总体或具有特定均数。选项A和B错误，因为它们假设差值的均数为0，这适用于参数检验如配对t检验，但秩和检验关注中位数而非均数。选项D错误，因为方差齐性和正态分布是参数检验的前提，而非秩和检验的假设。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "71_基础知识考前冲刺（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:71_基础知识考前冲刺（1）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "四格表资料在哪种情况下作χ2检验不必校正(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "T＞1且n＞40"
+    },
+    {
+     "key": "B",
+     "text": "T＞5或n＞40"
+    },
+    {
+     "key": "C",
+     "text": "T＞5且n＞40"
+    },
+    {
+     "key": "D",
+     "text": "1＜T＜5"
+    },
+    {
+     "key": "E",
+     "text": "T＞5且n＜40"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "四格表资料的χ²检验是否需要校正取决于理论频数（T）和总例数（n）。根据统计学原则： - 当所有理论频数T≥5且总例数n≥40时，采用未校正的χ²检验（即不必校正）。 - 当任一理论频数1≤T＜5且n≥40时，需使用连续性校正的χ²检验。 - 当有T＜1或n＜40时，应使用Fisher确切概率法。 因此，不必校正的条件为T＞5且n＞40，对应选项C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "71_基础知识考前冲刺（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:71_基础知识考前冲刺（1）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "以下哪一项不是医院统计指标中的工作质量分析指标(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "病人入院到确诊的平均时间"
+    },
+    {
+     "key": "B",
+     "text": "治愈率"
+    },
+    {
+     "key": "C",
+     "text": "抢救危重病人成功率"
+    },
+    {
+     "key": "D",
+     "text": "平均住院日"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "医院统计指标中工作质量分析指标包括治愈率、病人入院到确诊的平均时间、治疗有效率、出院者平均住院日、病床周转次数、平均病床工作效率、实际病床使用率等。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "71_基础知识考前冲刺（1）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:72_基础知识考前冲刺（2）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "若X2≥X20.05则(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "P≤0.05"
+    },
+    {
+     "key": "B",
+     "text": "P≥0.05"
+    },
+    {
+     "key": "C",
+     "text": "P＜0.05"
+    },
+    {
+     "key": "D",
+     "text": "P＝0.05"
+    },
+    {
+     "key": "E",
+     "text": "P＞0.05"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "题目中的“X2”指卡方检验统计量（通常记为χ²），“X20.05”指在给定自由度下、右侧尾部概率为0.05的卡方临界值（记为χ²₀.₀₅）。根据假设检验原理，若检验统计量大于等于临界值（即χ² ≥ χ²₀.₀₅），则表明观察到的结果或更极端情况在零假设下发生的概率（P值）小于等于0.05。因此，当χ² ≥ χ²₀.₀₅时，P ≤ 0.05，选项A正确。选项C（P < 0.05）未涵盖统计量等于临界值时P值恰好为0.05的情况，因此不全面。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "72_基础知识考前冲刺（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:72_基础知识考前冲刺（2）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "伦理委员会指导原则为(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "《人权宣言》"
+    },
+    {
+     "key": "B",
+     "text": "各国法律法规"
+    },
+    {
+     "key": "C",
+     "text": "《赫尔辛基宣言》"
+    },
+    {
+     "key": "D",
+     "text": "医院制定的伦理委员会章程"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "伦理委员会的指导原则主要是《赫尔辛基宣言》。该宣言由世界医学协会制定，首次发布于1964年，并多次修订，为涉及人类受试者的医学研究确立了基本的伦理原则，如知情同意、风险评估和受益最大化等。选项A《人权宣言》是联合国颁布的普遍人权文件，并非专门针对医学伦理；选项B各国法律法规是伦理委员会必须遵守的法律框架，但并非国际通用的伦理指导原则；选项D医院制定的伦理委员会章程是具体机构的实施细则，缺乏普遍性。因此，最符合题目“指导原则”的选项是C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "72_基础知识考前冲刺（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:72_基础知识考前冲刺（2）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "筛选ALT正常、HBV全阴性的5～9岁小学生180名作为研究对象，用随机数字表分成两组。在研究对象和研究者都不了解分组情况条件下，一组接种国产疫苗，一组注射安慰剂，接种9年后检测，发现疫苗组HBV人年感染率为1.72％，安慰剂组为9.25％。本实验采用的方法是(  )。",
+   "options": [
+    {
+     "key": "A",
+     "text": "单盲"
+    },
+    {
+     "key": "B",
+     "text": "双盲"
+    },
+    {
+     "key": "C",
+     "text": "三盲"
+    },
+    {
+     "key": "D",
+     "text": "开放实验"
+    },
+    {
+     "key": "E",
+     "text": "非盲法"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察临床试验中盲法的应用。盲法是为了减少偏倚，提高研究结果的真实性。单盲指研究对象不知道分组情况，但研究者知道；双盲指研究对象和研究者（或干预实施者、结果评估者）均不知道分组情况；三盲则在此基础上还包括数据分析者不知道分组情况。开放实验（非盲法）是指研究各方均知道分组情况。题目中明确描述“研究对象和研究者都不了解分组情况”，因此属于双盲实验。故正确答案为B。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "72_基础知识考前冲刺（2）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:73_基础知识考前冲刺（3）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "某研究所的一位管理人员告诉自己的好朋友，说他在单位的主要职责是给软件开发人员分派具体的工作任务，并指挥和监督各项具体工作任务的完成。由此可推断，这位管理人员是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "高层管理人员"
+    },
+    {
+     "key": "B",
+     "text": "中层管理人员"
+    },
+    {
+     "key": "C",
+     "text": "基层管理人员"
+    },
+    {
+     "key": "D",
+     "text": "无法推断"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在组织管理中，管理人员一般分为三个层次：高层、中层和基层。高层管理人员主要负责制定组织战略和重大决策；中层管理人员主要负责执行高层决策，协调各部门工作；基层管理人员则直接面向一线员工，负责日常工作的分配、指挥和监督。本题中，该管理人员在研究所的主要职责是给软件开发人员分派具体的工作任务，并指挥和监督这些任务的完成，这体现了其直接管理操作层员工、确保具体任务落实的特点，因此应属于基层管理人员。故选项C正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "73_基础知识考前冲刺（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:73_基础知识考前冲刺（3）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "使用麻醉药品的医务人员必须具有--以上专业技术职务，并经考核能正确使用麻醉药品。(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "医师"
+    },
+    {
+     "key": "B",
+     "text": "主治医师"
+    },
+    {
+     "key": "C",
+     "text": "副主任医师"
+    },
+    {
+     "key": "D",
+     "text": "主任医师"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据我国《麻醉药品和精神药品管理条例》第三十八条及《处方管理办法》等相关规定，医疗机构中负责开具麻醉药品处方的医务人员应当具有“医师”及以上专业技术职务任职资格，并经过相关培训与考核，掌握麻醉药品的临床使用原则和规范，经考核合格后方可获得麻醉药品处方权。因此，本题答案为A（医师）。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "73_基础知识考前冲刺（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:73_基础知识考前冲刺（3）:5",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在死因统计分析中，死因顺位是按照(  )的大小由高到低排列的位次",
+   "options": [
+    {
+     "key": "A",
+     "text": "患病率"
+    },
+    {
+     "key": "B",
+     "text": "死因别病死率"
+    },
+    {
+     "key": "C",
+     "text": "发病率"
+    },
+    {
+     "key": "D",
+     "text": "死因构成比"
+    },
+    {
+     "key": "E",
+     "text": "某病病死率"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在死因统计分析中，死因顺位是指各类死因在总死亡中所占比重大小的顺序排列。死因构成比（proportion of death from a specific cause）是指某类死因的死亡人数占总死亡人数的百分比，计算方式为：（某类死因死亡人数 / 总死亡人数）× 100%。将各类死因按其构成比由高到低排序，即得到死因顺位。其他选项中：A患病率是指某时间内某病新旧病例在总人口中的比例；B死因别病死率指某病死亡人数占该病患病人数的比例；C发病率指一定时期内某病新发病例在暴露人口中的比例；E某病病死率与B类似，通常指某病患者中死于该病的比例。这些指标均不用于死因顺位的排序。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "73_基础知识考前冲刺（3）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:7_流行病学（4）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "在500名病例与500名对照的匹配病例对照研究中，有400名病例与100名对照具有暴露史。据此资料，计算OR值为(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "16"
+    },
+    {
+     "key": "B",
+     "text": "18"
+    },
+    {
+     "key": "C",
+     "text": "20"
+    },
+    {
+     "key": "D",
+     "text": "10"
+    },
+    {
+     "key": "E",
+     "text": "无法计算"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题为病例对照研究，病例组500人，对照组500人。其中病例组暴露400人、未暴露100人，对照组暴露100人、未暴露400人。可整理四格表如下： | | 病例组 | 对照组 | |----------|--------|--------| | 暴露 | 400 | 100 | | 未暴露 | 100 | 400 | 比值比（OR）的计算公式为： OR = (病例暴露数/病例未暴露数) ÷ (对照暴露数/对照未暴露数) 代入数据： OR = (400/100) ÷ (100/400) = 4 ÷ 0.25 = 16 因此，OR值为16，选项A正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "7_流行病学（4）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:7_流行病学（4）:3",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "流行病学实验研究的人群来自(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "同一总体的干预人群和非干预人群"
+    },
+    {
+     "key": "B",
+     "text": "同一总体的健康人"
+    },
+    {
+     "key": "C",
+     "text": "同一总体的暴露人群和非暴露人群"
+    },
+    {
+     "key": "D",
+     "text": "同一总体的患病病人"
+    },
+    {
+     "key": "E",
+     "text": "同一总体的病例人群和非病例人群"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "流行病学实验研究（如临床试验、现场试验）的基本原理是将来自同一总体的研究对象随机分为干预组和对照组，干预组接受特定的干预措施，对照组不接受或接受安慰剂，然后通过随访比较两组的结局差异。这种设计要求研究对象来自同一总体，以确保基线特征的可比性，减少偏倚。选项A准确描述了实验研究的人群来源；选项B（同一总体的健康人）过于局限，实验研究也可包括患者；选项C（同一总体的暴露人群和非暴露人群）是观察性研究中队列研究的特点；选项D（同一总体的患病病人）只涉及病人群体，不全面；选项E（同一总体的病例人群和非病例人群）是病例对照研究的特点，属于观察性研究。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "7_流行病学（4）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:7_流行病学（4）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "下列各项中哪一项属于分析流行病学(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "现况调查"
+    },
+    {
+     "key": "B",
+     "text": "病例对照研究"
+    },
+    {
+     "key": "C",
+     "text": "观察某种药物治疗的疗效"
+    },
+    {
+     "key": "D",
+     "text": "基础实验室检查"
+    },
+    {
+     "key": "E",
+     "text": "将调查数据建立流行病学数学模型"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分析流行病学的主要方法是观察性研究中的病例对照研究和队列研究，其核心特征是通过设立比较组（如病例组与对照组），分析暴露因素与疾病之间是否存在关联，从而检验病因假设。 A. 现况调查：属于描述性流行病学，旨在描述疾病或健康状态在特定时间点或时期内的分布情况，不涉及设立比较组来分析因果关系。 B. 病例对照研究：是经典的分析性流行病学研究方法。通过回顾性比较病例组（患病人群）与对照组（未患病人群）过去的暴露史，分析暴露因素与疾病之间的关联。 C. 观察某种药物治疗的疗效：通常属于实验流行病学（如临床试验）或描述性研究中的疗效观察，不属于分析性研究的核心设计。 D. 基础实验室检查：属于基础医学或实验室研究手段，并非流行病学研究设计类型。 E. 将调查数据建立流行病学数学模型：属于理论流行病学或方法学范畴，是利用数学工具模拟疾病流行过程，不属于分析流行病学的具体研究设计。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "7_流行病学（4）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:8_流行病学（5）:2",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "普查的优点是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "适合于患病率低的疾病调查"
+    },
+    {
+     "key": "B",
+     "text": "最不容易出现漏查"
+    },
+    {
+     "key": "C",
+     "text": "确定调查对象简单"
+    },
+    {
+     "key": "D",
+     "text": "能较快得到发病率"
+    },
+    {
+     "key": "E",
+     "text": "统一的调查技术和检查方法保证调查质量"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "普查（全面调查）是指在特定时点或时期对特定范围内的全部观察单位（人群）进行调查。其主要优点包括：①调查对象为整个目标人群，无需抽样，确定调查对象相对简单；②可以全面描述疾病的分布特征，理论上能发现所有病例；③通过统一的调查技术和检查方法，有助于保证调查质量的一致性。但普查也存在明显缺点：①不适用于患病率低的疾病，因为需要调查大量人群才能发现少量病例，效率低下；②工作量大、成本高、组织复杂，容易出现漏查；③调查周期较长，不能快速获得发病率等数据。本题中，选项A错误，普查不适合患病率低的疾病；选项B错误，普查在实际操作中容易因组织不力等原因出现漏查；选项C正确；选项D错误，普查耗时较长，不能较快得到发病率；选项E是普查实施中的质量控制要求，但并非普查独有的优点，且其保证调查质量的前提是严格执行，因此不是普查的核心优点。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "8_流行病学（5）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:8_流行病学（5）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "糖尿病的三级预防措施是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "医院治疗、社区管理、个人预防"
+    },
+    {
+     "key": "B",
+     "text": "健康教育、高危筛查、病人管理"
+    },
+    {
+     "key": "C",
+     "text": "积极锻炼、定期检查、注意休息"
+    },
+    {
+     "key": "D",
+     "text": "定期检查、平衡膳食、健康教育"
+    },
+    {
+     "key": "E",
+     "text": "平衡膳食、积极锻炼、心理调适"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "糖尿病的三级预防体系是一个综合性的公共卫生策略。 * **一级预防：针对普通人群和糖尿病高危人群，通过**健康教育**等手段，普及糖尿病知识，倡导健康生活方式，目标是预防糖尿病的发生。 * **二级预防：针对高危人群进行早期筛查（即**高危筛查**），以期早发现、早诊断、早治疗（IGT或IFG阶段的干预），目标是预防或推迟糖尿病并发症的发生。 * **三级预防：针对已确诊的糖尿病患者，通过规范化的**病人管理**（包括综合治疗、血糖监测、并发症筛查等），目标是延缓已出现的并发症的进展，降低致残率和死亡率。 选项B准确地概括了这三个层次的核心措施。其他选项中，A选项“医院治疗、社区管理、个人预防”层次不清且不准确；C、D、E选项均只涉及部分预防措施或生活方式调整，未能完整、准确地体现三级预防的体系化策略。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "8_流行病学（5）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  },
+  {
+   "idempotency_key": "medical:医院管理:9_流行病学（6）:4",
+   "scope": "public",
+   "stage_tag": "college",
+   "subject": "medical_医院管理",
+   "question_type": "choice",
+   "stem": "以下关于充分病因的正确陈述是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "寻找充分病因有利于彻底预防或根除疾病"
+    },
+    {
+     "key": "B",
+     "text": "外围的远因不是充分的，但很接近疾病结局的近因是充分的"
+    },
+    {
+     "key": "C",
+     "text": "单个的充分病因不存在，而多个病因可以组合成充分病因"
+    },
+    {
+     "key": "D",
+     "text": "毒物是中毒死亡的充分病因"
+    },
+    {
+     "key": "E",
+     "text": "充分病因正是概率因果观要抛弃的观念"
+    }
+   ],
+   "answer": {
+    "value": "E"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1. **充分病因**是指在流行病学中，如果该病因存在，则疾病必然发生。但现实中大多数疾病由多因素共同作用，单一充分病因较少见。 2. **选项A：寻找充分病因理论上有助于预防，但实践中往往难以找到，疾病预防更依赖于控制危险因素而非充分病因，故该说法不严谨。 3. **选项B：无论远因或近因，单独均可能不构成充分病因；即使近因（如直接致病因子）也常需其他条件配合才能导致疾病，故错误。 4. **选项C：单个充分病因在某些情况下可能存在（如某些单基因遗传病），但多数疾病需多因素组合；该选项表述过于绝对，并非普遍正确。 5. **选项D：毒物接触不一定导致死亡（如剂量不足、及时救治等），故毒物本身并非中毒死亡的充分病因。 6. **选项E：概率因果观强调疾病发生是概率性的，关注危险因素与疾病关联的强度，而非确定性因果关系，因此摒弃了充分病因这一确定性概念，故正确。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "medical-exam-question-bank",
+    "source_type": "real_exam",
+    "grade": "大学",
+    "edition": "通用",
+    "chapter": "医院管理",
+    "subject_key": "医院管理",
+    "file": "9_流行病学（6）",
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/SHPDRG/medical-exam-question-bank-json"
+   }
+  }
+ ]
+}

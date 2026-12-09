@@ -1,0 +1,172 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cnmath:cnm_030_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "数列 3，5，7，9，… 的第 n 项是多少？",
+   "options": [],
+   "answer": {
+    "value": "2n+1",
+    "values": [
+     "2n+1"
+    ],
+    "expected": "2n+1",
+    "reference": "2n+1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "相邻两项都相差 2，首项为 3，所以第 n 项为 3+2(n-1)=2n+1。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1/3.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "用代数式表示规律"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_030_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "数列 3，5，7，9，… 的第 n 项是 2n+1，则第 20 项是多少？",
+   "options": [],
+   "answer": {
+    "value": "41",
+    "expected": "41"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "令 n=20，得 2×20+1=41。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1/3.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "用代数式表示规律"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_030_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "数列 2，5，10，17，26，… 的第 n 项是哪一个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2n"
+    },
+    {
+     "key": "B",
+     "text": "3n-1"
+    },
+    {
+     "key": "C",
+     "text": "n^2+n"
+    },
+    {
+     "key": "D",
+     "text": "n^2+1"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "各项依次为 1²+1，2²+1，3²+1，4²+1，5²+1，所以第 n 项是 n²+1。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1/3.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "用代数式表示规律"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_030_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "用火柴棒在一行中连续摆正方形：摆 1 个正方形用 4 根，摆 2 个用 7 根，摆 3 个用 10 根。按此规律摆 25 个正方形需要多少根火柴棒？",
+   "options": [],
+   "answer": {
+    "value": "76",
+    "expected": "76"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "每多摆一个正方形增加 3 根，所以摆 n 个需要 4+3(n-1)=3n+1 根，n=25 时为 76 根。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "上",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1/3.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "用代数式表示规律"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  }
+ ]
+}

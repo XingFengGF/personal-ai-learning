@@ -1,0 +1,1300 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:9596dcab0d3a433983143330cd6a40cd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图是用8块 $A$ 型瓷砖（白色四边形）和8块 $B$ 型瓷砖（黑色三角形）不重叠、无空隙拼接而成的一个正方形图案，图案中 $A$ 型瓷砖的总面积与 $B$ 型瓷砖的总面积之比为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt {2}:1$"
+    },
+    {
+     "key": "B",
+     "text": "$3:2$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt {3}:1$"
+    },
+    {
+     "key": "D",
+     "text": "$\\sqrt {2}:2$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，作 $DC\\bot EF$ 于 $C$ ， $DK\\bot FH$ 于 $K$ ，连接 $DF$ ．"
+    },
+    {
+     "step": 2,
+     "text": "由题意：四边形 $DCFK$ 是正方形， $\\angle CDM=\\angle MDF=\\angle FDN=\\angle NDK$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle CDK=\\angle DKF=90{}^\\circ $ ， $DK=FK$ ， $DF=\\sqrt {2}DK$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵DN平分∠FDK，"
+    },
+    {
+     "step": 5,
+     "text": "∴△DFN与△DNK的高相等，底分别为DF与DK."
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\frac {S{{}_{ΔDFN}}}{S{{}_{ΔDNK}}}=\\frac {FN}{NK}=\\frac {DF}{DK}=\\sqrt {2}$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {S{{}_{A型}}}{S{{}_{B型}}}=\\frac {2S{{}_{ΔDFN}}}{2S{{}_{ΔDNK}}}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴图案中 $A$ 型瓷砖的总面积与 $B$ 型瓷砖的总面积之比为 $\\sqrt {2}:1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "故选：A．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0327ca0b77974ca4a458db9bd0f6e640",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "【教材呈现】下图是华师版九年级上册数学教材102﹣103页的部分内容．性质：直角三角形的斜边中线等于斜边的一半给出上述性质证明中的部分演绎推理的过程如下：已知：如图1，在△ABC中，∠ACB＝90°，CD为斜边AB上的中线．求证：CD＝AB证明：如图2，延长CD至点E，使DE＝CD，连接AE，BE．【问题解决】请结合图3将证明过程补充完整．【应用探究】（1）如图4，在△ABC中，AD是高，CE是中线，点F是CE的中点，DF⊥CE，点F为垂足，∠AEC＝78°，则∠BCE为度．（2）如图5，在线段AC上有一点B，AB＝4，AC＝11，分别以AB和BC为边作正方形ABED和正方形BCFG，点E落在边BG上，连接DF，点H为DF的中点，连接GH，则GH的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "问题解决：见解析；应用探究：（1） $26{}^\\circ $ ；（2） $\\frac {3\\sqrt {2}}{2}$",
+    "values": [
+     "问题解决：见解析；应用探究：（1） $26{}^\\circ $ ；（2） $\\frac {3\\sqrt {2}}{2}$"
+    ],
+    "expected": "问题解决：见解析；应用探究：（1） $26{}^\\circ $ ；（2） $\\frac {3\\sqrt {2}}{2}$",
+    "reference": "问题解决：见解析；应用探究：（1） $26{}^\\circ $ ；（2） $\\frac {3\\sqrt {2}}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "问题解决：如图3，延长CD至点E，使DE＝CD，连接AE，BE"
+    },
+    {
+     "step": 2,
+     "text": "$\\because $CD为斜边AB上的中线，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore AD=BD$ ,"
+    },
+    {
+     "step": 4,
+     "text": "$\\because DE=CD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 四边形 $ACBE$ 是平行四边形"
+    },
+    {
+     "step": 6,
+     "text": "又 $\\because \\angle ACB=90{}^\\circ $"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 四边形 $ACBE$ 是矩形，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $CE=AB$"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore CD=\\frac {1}{2}CE=\\frac {1}{2}AB$"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ 直角三角形的斜边中线等于斜边的一半"
+    },
+    {
+     "step": 11,
+     "text": "应用探究：（1）连接 $ED$ ，如图，"
+    },
+    {
+     "step": 13,
+     "text": "设 $\\angle BCE{\\rm{=}}α$"
+    },
+    {
+     "step": 14,
+     "text": "$\\because AD$ 是 $\\vartriangle ABC$ 的高"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore AD\\bot BC$"
+    },
+    {
+     "step": 16,
+     "text": "$\\because CE$ 是中线"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore AE=EB$"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $Rt\\vartriangle ABD$ 中， $DE=\\frac {1}{2}AB=AE=BE$"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\angle EDB=\\angle EBD$"
+    },
+    {
+     "step": 20,
+     "text": "$\\because $ 点F是CE的中点，DF⊥CE，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore DE=DC$"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle DEC=\\angle DCE=α$"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle EDB=\\angle DEC+\\angle DCE=2α$"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore \\angle EBD=\\angle EDB=2α$"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\angle AEC=\\angle B+\\angle ECB=3α$"
+    },
+    {
+     "step": 26,
+     "text": "$\\because \\angle AEC=78{}^\\circ $"
+    },
+    {
+     "step": 27,
+     "text": "$3α=78{}^\\circ $"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore α=26{}^\\circ $"
+    },
+    {
+     "step": 29,
+     "text": "即 $\\angle BCE=26{}^\\circ $"
+    },
+    {
+     "step": 30,
+     "text": "故答案为： $26$"
+    },
+    {
+     "step": 31,
+     "text": "（2）如图，延长 $FG$ 至 $M$ ，使得 $GM=GF$ ，过点 $D$ 作 $DN\\bot MG$ 于点 $N$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because $ 四边形 $ABED,BCFG$ 是正方形，AB＝4，AC＝11，则四边形 $DNGE$ 是矩形"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore FG=BC=AC-AB=11-4=7$"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore MN=MG-NG=7-4=3$ ， $DN=EG=BG-BE=7-4=3$"
+    },
+    {
+     "step": 36,
+     "text": "$Rt△MND$ 中 $DM=\\sqrt {3{{}^{2}}+3{{}^{2}}}=3\\sqrt {2}$"
+    },
+    {
+     "step": 37,
+     "text": "$\\because MG=GF$ ， $H$H为DF的中点，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore HG=\\frac {1}{2}DM=\\frac {3\\sqrt {2}}{2}$"
+    },
+    {
+     "step": 39,
+     "text": "故答案为： $\\frac {3\\sqrt {2}}{2}$"
+    },
+    {
+     "step": 40,
+     "text": "【点睛】本题考查了正方形的性质，矩形的性质与判定，平行四边形的性质，直角三角形斜边上的中线等于斜边的一半，掌握直角三角形斜边上的中线等于斜边的一半是解题的关键．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合",
+     "直角三角形斜边上的中线",
+     "矩形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7fc2f517212f4c5c835c620630809080",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在正方形ABCD中，O是对角线AC与BD的交点，M是BC边上的动点（点M不与B，C重合），CN⊥DM，CN与AB交于点N，连接OM，ON，MN．下列四个结论：①△CNB≌△DMC；​​​​​​​‌②△CON≌△DOM；③△OMN≌△OAD；④AN^{2}+CM^{2}＝MN^{2}；其中正确的结论是．（填写所有正确结论的序号）",
+   "options": [],
+   "answer": {
+    "value": "①②④",
+    "expected": "①②④"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵正方形ABCD中，CD＝BC，∠BCD＝90°，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠BCN+∠DCN＝90°，"
+    },
+    {
+     "step": 3,
+     "text": "又∵CN⊥DM，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠CDM+∠DCN＝90°，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠BCN＝∠CDM，"
+    },
+    {
+     "step": 6,
+     "text": "在△CNB和△DMC中， ${\\rm\\hspace{-0.5em}\\begin{array}{l}\\rm \\begin{cases}∠BCN=∠CDM\\\\BC=CD\\\\∠CBN=∠DCM=90{^{\\circ }}\\end{cases}\\end{array}\\hspace{-0.5em}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴△CNB≌△DMC（ASA），①正确；"
+    },
+    {
+     "step": 8,
+     "text": "∴CM＝BN，"
+    },
+    {
+     "step": 9,
+     "text": "∵四边形ABCD是正方形，"
+    },
+    {
+     "step": 10,
+     "text": "∴∠OCM＝∠OBN＝45°，OC＝OB＝OD，"
+    },
+    {
+     "step": 11,
+     "text": "在△OCM和△OBN中， ${\\rm\\hspace{-0.5em}\\begin{array}{l}\\rm \\begin{cases}OC=OB\\\\∠OCM=∠OBN\\\\CM=BN\\end{cases}\\end{array}\\hspace{-0.5em}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴△OCM≌△OBN（SAS），"
+    },
+    {
+     "step": 13,
+     "text": "∴OM＝ON，∠COM＝∠BON，"
+    },
+    {
+     "step": 14,
+     "text": "∴∠DOC+∠COM＝∠COB+∠BPN，即∠DOM＝∠CON，"
+    },
+    {
+     "step": 15,
+     "text": "在△CON和△DOM中， ${\\rm\\hspace{-0.5em}\\begin{array}{l}\\rm \\begin{cases}OC=OD\\\\∠OCN=∠DOM\\\\ON=OM\\end{cases}\\end{array}\\hspace{-0.5em}}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴△CON≌△DOM（SAS），②正确；"
+    },
+    {
+     "step": 17,
+     "text": "∵∠BON+∠BOM＝∠COM+∠BOM＝90°，"
+    },
+    {
+     "step": 18,
+     "text": "∴∠MON＝90°，即△MON是等腰直角三角形，"
+    },
+    {
+     "step": 19,
+     "text": "又∵△AOD是等腰直角三角形，"
+    },
+    {
+     "step": 20,
+     "text": "∴△OMN∽△OAD，③不正确；"
+    },
+    {
+     "step": 21,
+     "text": "∵AB＝BC，CM＝BN，"
+    },
+    {
+     "step": 22,
+     "text": "∴BM＝AN，"
+    },
+    {
+     "step": 23,
+     "text": "${\\rm 又\\because Rt\\vartriangle BMN中，BM{^{2}}+BN{^{2}}＝MN{^{2}}，}$"
+    },
+    {
+     "step": 24,
+     "text": "${\\rm \\therefore AN{^{2}}+CM{^{2}}＝MN{^{2}}}$ ,④正确；"
+    },
+    {
+     "step": 25,
+     "text": "故答案为①②④．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8b9bd0b1e1cb4979af6c67852691f823",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "实践操作：第一步：如图1，将矩形纸片ABCD沿过点D的直线折叠，使点A落在CD上的点 $A^{′}$ 处，得到折痕DE，然后把纸片展平．第二步：如图2，将图1中的矩形纸片ABCD沿过点E的直线折叠，点C恰好落在AD上的点 $C^{′}$ 处，点B落在点 $B^{′}$ 处，得到折痕EF， $B{^{\\prime }}C{^{\\prime }}$ 交AB于点M， $C^{′}$F交DE于点N，再把纸片展平．问题解决：若 $AC^{′}=2,DC^{′}=4$ ，则 $\\frac {DN}{EN}$ 的值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {2}{5}$",
+    "values": [
+     "$\\frac {2}{5}$"
+    ],
+    "expected": "$\\frac {2}{5}$",
+    "reference": "$\\frac {2}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图1，连接C′E，"
+    },
+    {
+     "step": 2,
+     "text": "由折叠的性质可知，AD=AE，"
+    },
+    {
+     "step": 4,
+     "text": "∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 5,
+     "text": "∴AD=BC，∠EAC′=∠B=90°，"
+    },
+    {
+     "step": 6,
+     "text": "由折叠知，B′C′=BC，∠B=∠B′，"
+    },
+    {
+     "step": 7,
+     "text": "∴AE=B′C′，∠EAC′=∠B′，"
+    },
+    {
+     "step": 8,
+     "text": "又EC′=C′E，"
+    },
+    {
+     "step": 9,
+     "text": "∴Rt△EC′A≌Rt△C′EB′（HL），"
+    },
+    {
+     "step": 10,
+     "text": "∴AC′=B′E，"
+    },
+    {
+     "step": 11,
+     "text": "由折叠知，B′E=BE，"
+    },
+    {
+     "step": 12,
+     "text": "∴AC′=BE，"
+    },
+    {
+     "step": 13,
+     "text": "∵AC′=2，DC′=4，"
+    },
+    {
+     "step": 14,
+     "text": "∴AB=CD=2+4+2=8，"
+    },
+    {
+     "step": 15,
+     "text": "设DF=x，则FC′=FC=8-x，"
+    },
+    {
+     "step": 16,
+     "text": "∵DC′^{2}+DF^{2}=FC′^{2}，"
+    },
+    {
+     "step": 17,
+     "text": "∴4^{2}+x^{2}=（8-x）^{2}，"
+    },
+    {
+     "step": 18,
+     "text": "解得，x=3，"
+    },
+    {
+     "step": 19,
+     "text": "即DF=3，"
+    },
+    {
+     "step": 20,
+     "text": "如图2，延长BA、FC′交于点G，则∠AC′G=∠DC′F，"
+    },
+    {
+     "step": 22,
+     "text": "∴tan∠AC′G=tan∠DC′F= $\\frac {AG}{AC^{′}}=\\frac {DF}{DC^{′}}=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴AG＝ $\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴EG＝ $\\frac {3}{2}+6=\\frac {15}{2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵DF∥EG，"
+    },
+    {
+     "step": 26,
+     "text": "∴△DNF∽△ENG，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\frac {DN}{EN}=\\frac {DF}{EG}=\\frac {3}{\\frac {15}{2}}=\\frac {2}{5}$ ．"
+    },
+    {
+     "step": 28,
+     "text": "故答案为： $\\frac {2}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合",
+     "等腰三角形的判定",
+     "矩形的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7c3a971521fb4125ad1fb2c629e6e459",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图（1），已知点G在正方形ABCD的对角线AC上，GE⊥BC，垂足为点E，GF⊥CD，垂足为点F．（1）证明与推断：①求证：四边形CEGF是正方形；​​​​​​​‌②推断： $\\frac {AG}{BE}$ 的值为：（2）探究与证明：将正方形CEGF绕点C顺时针方向旋转α角（0°＜α＜45°），如图（2）所示，试探究线段AG与BE之间的数量关系，并说明理由：（3）拓展与运用：正方形CEGF在旋转过程中，当B，E，F三点在一条直线上时，如图（3）所示，延长CG交AD于点H．若AG=6，GH=2 $\\sqrt {2}$ ，则BC=．",
+   "options": [],
+   "answer": {
+    "value": "（1）①四边形CEGF是正方形；② $\\sqrt {2}$ ；（2）线段AG与BE之间的数量关系为AG= $\\sqrt {2}$ BE；（3）3 $\\sqrt {5}$",
+    "values": [
+     "（1）①四边形CEGF是正方形；② $\\sqrt {2}$ ；（2）线段AG与BE之间的数量关系为AG= $\\sqrt {2}$ BE；（3）3 $\\sqrt {5}$"
+    ],
+    "expected": "（1）①四边形CEGF是正方形；② $\\sqrt {2}$ ；（2）线段AG与BE之间的数量关系为AG= $\\sqrt {2}$ BE；（3）3 $\\sqrt {5}$",
+    "reference": "（1）①四边形CEGF是正方形；② $\\sqrt {2}$ ；（2）线段AG与BE之间的数量关系为AG= $\\sqrt {2}$ BE；（3）3 $\\sqrt {5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①∵四边形ABCD是正方形，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠BCD=90°，∠BCA=45°，"
+    },
+    {
+     "step": 3,
+     "text": "∵GE⊥BC、GF⊥CD，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠CEG=∠CFG=∠ECF=90°，"
+    },
+    {
+     "step": 5,
+     "text": "∴四边形CEGF是矩形，∠CGE=∠ECG=45°，"
+    },
+    {
+     "step": 6,
+     "text": "∴EG=EC，"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形CEGF是正方形；"
+    },
+    {
+     "step": 8,
+     "text": "②由①知四边形CEGF是正方形，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠CEG=∠B=90°，∠ECG=45°，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {CG}{CE}=\\sqrt {2}$ ，GE∥AB，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {AG}{BE}=\\frac {CG}{CE}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "故答案为 $\\sqrt {2}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（2）连接CG，"
+    },
+    {
+     "step": 15,
+     "text": "由旋转性质知∠BCE=∠ACG=α，"
+    },
+    {
+     "step": 16,
+     "text": "在Rt△CEG和Rt△CBA中，"
+    },
+    {
+     "step": 17,
+     "text": "$\\frac {CE}{CG}$ = $\\frac {\\sqrt {2}}{2}$ 、 $\\frac {CB}{CA}$ = $\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\frac {CG}{CE}$ = $\\frac {CA}{CB}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴△ACG∽△BCE，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\frac {AG}{BE}=\\frac {CA}{CB}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴线段AG与BE之间的数量关系为AG= $\\sqrt {2}$ BE；"
+    },
+    {
+     "step": 22,
+     "text": "（3）∵∠CEF=45°，点B、E、F三点共线，"
+    },
+    {
+     "step": 23,
+     "text": "∴∠BEC=135°，"
+    },
+    {
+     "step": 24,
+     "text": "∵△ACG∽△BCE，"
+    },
+    {
+     "step": 25,
+     "text": "∴∠AGC=∠BEC=135°，"
+    },
+    {
+     "step": 26,
+     "text": "∴∠AGH=∠CAH=45°，"
+    },
+    {
+     "step": 27,
+     "text": "∵∠CHA=∠AHG，"
+    },
+    {
+     "step": 28,
+     "text": "∴△AHG∽△CHA，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\frac {AG}{AC}=\\frac {GH}{AH}=\\frac {AH}{CH}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "设BC=CD=AD=a，则AC= $\\sqrt {2}$ a，"
+    },
+    {
+     "step": 31,
+     "text": "则由 $\\frac {AG}{AC}=\\frac {GH}{AH}$ 得 $\\frac {6}{\\sqrt {2}a}=\\frac {2\\sqrt {2}}{AH}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴AH= $\\frac {2}{3}$ a，"
+    },
+    {
+     "step": 33,
+     "text": "则DH=AD﹣AH= $\\frac {1}{3}$ a，CH= $\\sqrt {CD{^{2}}+DH{^{2}}}$ = $\\frac {\\sqrt {10}}{3}$ a，"
+    },
+    {
+     "step": 34,
+     "text": "∴由 $\\frac {AG}{AC}=\\frac {AH}{CH}$ 得 $\\frac {6}{\\sqrt {2}a}=\\frac {\\frac {2}{3}a}{\\frac {\\sqrt {10}}{3}a}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "解得：a=3 $\\sqrt {5}$ ，即BC=3 $\\sqrt {5}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "故答案为3 $\\sqrt {5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2664e5f926da4972983b721330d5159b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系 $xOy$ 中， $\\odot O$ 的半径为 $\\sqrt {2}$ ．对于 $\\odot O$ 的弦 $AB$ 和不在直线 $AB$ 上的点C，给出如下规定：若 $\\odot O$ 外存在一点C，使得 $\\angle ACB=45{}\\degree $ ，则称点C是弦 $AB$ 的“ $45{}\\degree $ 外联点”．(1)已知，点 $A\\left ({0{\\rm{,}}\\sqrt {2}}\\right )$ ， $B\\left ({\\sqrt {2}{\\rm{,}}0}\\right )$ ．①在点 $C{{}_{1}}\\left ({-\\sqrt {2}{\\rm{,}}0}\\right )$ ， $C{{}_{2}}\\left ({\\sqrt {2}{\\rm{,}}2\\sqrt {2}}\\right )$ ， $C{{}_{3}}\\left ({\\frac {1}{2}{\\rm{,}}0}\\right )$ ， $C{{}_{4}}\\left ({2\\sqrt {2}{\\rm{,}}\\sqrt {2}}\\right )$ 中，点是弦 $AB$ 的“ $45{}\\degree $ 外联点”；​​​​​​​‌②已知点P是直线 $y=x$ 上一点，若P是弦 $AB$ 的“ $45{}\\degree $ 外联点”，则点P的横坐标是；(2)已知M，N是 $\\odot O$ 上任意两点，若直线 $y=\\frac {\\sqrt {3}}{3}x+b$ 上存在一点Q，使得点Q是弦 $MN$ 的“ $45{}\\degree $ 外联点”，直接写出b的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1)① $C{{}_{2}}$ ， $C{{}_{4}}$ ② $\\sqrt {2}+1$(2) $-\\frac {4\\sqrt {3}+2\\sqrt {6}}{3}\\leqslant b\\leqslant \\frac {4\\sqrt {3}+2\\sqrt {6}}{3}$",
+    "values": [
+     "(1)① $C{{}_{2}}$ ， $C{{}_{4}}$ ② $\\sqrt {2}+1$(2) $-\\frac {4\\sqrt {3}+2\\sqrt {6}}{3}\\leqslant b\\leqslant \\frac {4\\sqrt {3}+2\\sqrt {6}}{3}$"
+    ],
+    "expected": "(1)① $C{{}_{2}}$ ， $C{{}_{4}}$ ② $\\sqrt {2}+1$(2) $-\\frac {4\\sqrt {3}+2\\sqrt {6}}{3}\\leqslant b\\leqslant \\frac {4\\sqrt {3}+2\\sqrt {6}}{3}$",
+    "reference": "(1)① $C{{}_{2}}$ ， $C{{}_{4}}$ ② $\\sqrt {2}+1$(2) $-\\frac {4\\sqrt {3}+2\\sqrt {6}}{3}\\leqslant b\\leqslant \\frac {4\\sqrt {3}+2\\sqrt {6}}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①∵ $\\odot O$ 的半径为 $\\sqrt {2}$ ，点 $A\\left ({0{\\rm{,}}\\sqrt {2}}\\right )$ ， $B\\left ({\\sqrt {2}{\\rm{,}}0}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $OA=OB=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴点 $A,B$ 都是 $\\odot O$ 上的点，弦 $AB$ 是 $\\odot O$ 的弦，"
+    },
+    {
+     "step": 4,
+     "text": "过点A作 $AD\\bot y$ 轴，过点B作 $BD\\bot x$ 轴，两线交于点D，"
+    },
+    {
+     "step": 5,
+     "text": "则四边形 $OADB$ 是正方形，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $OA=OB=DA=DB=\\sqrt {2}$ ， $D\\left ({\\sqrt {2}{\\rm{,}}\\sqrt {2}}\\right )$ ， $\\angle ADB=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "以点D为圆心，以 $\\sqrt {2}$ 为半径作 $\\odot D$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $\\angle ACB=45{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴点C一定在 $\\odot O$ 外的 $\\odot D$ 的优弧 $AB$ 上，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $CD=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵点 $C{{}_{1}}\\left ({-\\sqrt {2}{\\rm{,}}0}\\right )$ ， $C{{}_{2}}\\left ({\\sqrt {2}{\\rm{,}}2\\sqrt {2}}\\right )$ ， $C{{}_{3}}\\left ({\\frac {1}{2}{\\rm{,}}0}\\right )$ ， $C{{}_{4}}\\left ({2\\sqrt {2}{\\rm{,}}\\sqrt {2}}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $C{{}_{1}}D=\\sqrt {{\\left({-\\sqrt {2}-\\sqrt {2}}\\right)^{2}}+{\\left({0-\\sqrt {2}}\\right)^{2}}}=\\sqrt {10}\\ne \\sqrt {2}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$C{{}_{2}}D=\\sqrt {{\\left({\\sqrt {2}-\\sqrt {2}}\\right)^{2}}+{\\left({2\\sqrt {2}-\\sqrt {2}}\\right)^{2}}}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$C{{}_{3}}D=\\sqrt {{\\left({\\frac {1}{2}-\\sqrt {2}}\\right)^{2}}+{\\left({0-\\sqrt {2}}\\right)^{2}}}\\ne \\sqrt {2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$C{{}_{4}}D=\\sqrt {{\\left({2\\sqrt {2}-\\sqrt {2}}\\right)^{2}}+{\\left({\\sqrt {2}-\\sqrt {2}}\\right)^{2}}}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $C{{}_{2}}\\left ({\\sqrt {2}{\\rm{,}}2\\sqrt {2}}\\right )$ ， $C{{}_{4}}\\left ({2\\sqrt {2}{\\rm{,}}\\sqrt {2}}\\right )$ 是弦 $AB$ 的“ $45{}\\degree $ 外联点”"
+    },
+    {
+     "step": 18,
+     "text": "故答案为： $C{{}_{2}}$ ， $C{{}_{4}}$ ．"
+    },
+    {
+     "step": 19,
+     "text": "②作直线 $y=x$ ，交 $\\odot D$ 于点P，则点P为所求弦 $AB$ 的“ $45{}\\degree $ 外联点”，过点P作 $PF\\bot x$ 轴于点F，"
+    },
+    {
+     "step": 20,
+     "text": "则 $PF=OF$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle POF=45{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $OP=OD+DP=\\sqrt {OB{^{2}}+BD{^{2}}}+\\sqrt {2}=2+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $OF=OP\\sin 45{}\\degree =1+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "故点P的横坐标是 $\\sqrt {2}+1$ ，"
+    },
+    {
+     "step": 26,
+     "text": "故答案为： $\\sqrt {2}+1$ ．"
+    },
+    {
+     "step": 27,
+     "text": "（2）解：根据前面的解答，不难发现，弦 $MN$ 的“ $45{}\\degree $ 外联点”都在以点O为圆心，以 $2+\\sqrt {2}$ 为半径的圆上，"
+    },
+    {
+     "step": 28,
+     "text": "作出函数 $y=\\frac {\\sqrt {3}}{3}x$ 的图象 $EF$ ，由 ${\\tan}30\\mathrm{°}=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "得到直线与x轴的正半轴的夹角为 $30{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "当 $MN\\bot EF$ 于点O时，弦 $MN$ 的“ $45{}\\degree $ 外联点”到直线 $EF$ 的距离最大，"
+    },
+    {
+     "step": 31,
+     "text": "作直线 $MN$ ，分别与最外层圆交于点 ${\\rm \\mathit{Q}，}Q{{}_{1}}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "过点 ${\\rm \\mathit{Q}，}Q{{}_{1}}$ ，分别作 $QP\\parallel EF$ ， $Q{{}_{1}}G\\parallel EF$ ，分别交y轴于点P，点G，"
+    },
+    {
+     "step": 33,
+     "text": "过点Q作 $QR\\bot x$ 轴于点R，"
+    },
+    {
+     "step": 34,
+     "text": "根据题意，得 $\\angle QOR=60{}\\degree $ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $QR=OQ\\sin 60{}\\degree =\\frac {2\\sqrt {3}+\\sqrt {6}}{2}$ ， $OR=OQ{\\cos}60{}\\degree =\\frac {2+\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $Q\\left ({-\\frac {2+\\sqrt {2}}{2},\\frac {2\\sqrt {3}+\\sqrt {6}}{2}}\\right )$ ，"
+    },
+    {
+     "step": 37,
+     "text": "把点 $Q\\left ({-\\frac {2+\\sqrt {2}}{2},\\frac {2\\sqrt {3}+\\sqrt {6}}{2}}\\right )$ 代入解析式 $y=\\frac {\\sqrt {3}}{3}x+b$ ，得 $\\frac {\\sqrt {3}}{3}\\times \\left ({-\\frac {2+\\sqrt {2}}{2}}\\right )+b=\\frac {2\\sqrt {3}+\\sqrt {6}}{2}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "解得 $b=\\frac {4\\sqrt {3}+2\\sqrt {6}}{3}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "根据中心对称性质，得 $Q{{}_{1}}\\left ({\\frac {2+\\sqrt {2}}{2},-\\frac {2\\sqrt {3}+\\sqrt {6}}{2}}\\right )$ ，"
+    },
+    {
+     "step": 40,
+     "text": "把点 $Q{{}_{1}}\\left ({\\frac {2+\\sqrt {2}}{2},-\\frac {2\\sqrt {3}+\\sqrt {6}}{2}}\\right )$ 代入解析式 $y=\\frac {\\sqrt {3}}{3}x+b$ ，得 $\\frac {\\sqrt {3}}{3}\\times \\left ({\\frac {2+\\sqrt {2}}{2}}\\right )+b=-\\frac {2\\sqrt {3}+\\sqrt {6}}{2}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "解得 $b=-\\frac {4\\sqrt {3}+2\\sqrt {6}}{3}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "综上所述，点b的取值范围是 $-\\frac {4\\sqrt {3}+2\\sqrt {6}}{3}\\leqslant b\\leqslant \\frac {4\\sqrt {3}+2\\sqrt {6}}{3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合",
+     "直线和圆的位置关系",
+     "解直角三角形"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3e9c11f133ea489e93d6d09231067185",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，点 $P$ 的坐标为 $(x{{}_{1}}$ ， $y{{}_{1}})$ ，点 $Q$ 的坐标为 $(x{{}_{2}}$ ， $y{{}_{2}})$ ，且 $x{{}_{1}}\\ne x{{}_{2}}$ ， $y{{}_{1}}\\ne y{{}_{2}}$ ．若 $P$ 、 $Q$ 为某个矩形的两个顶点，且该矩形的边均与某条坐标轴垂直，则称该矩形为点 $P$ 、 $Q$ 的“相关矩形”，如图①为点 $P$ 、 $Q$ 的“相关矩形”示意图．若点 $P(1,0)$ ，点 $Q(m,5)$ ．(1)当 $m=3$ 时，在图②中画出点 $P$ 、 $Q$ 的“相关矩形”并求它的周长．(2)若点P、Q的“相关矩形”为正方形，求m的值．(3)已知一次函数 $y=-2x+4$ 的图象交x轴于点A，交y轴于点B，若在线段AB上存在一点C，使得点C、Q的“相关矩形”是正方形．①点A的坐标为，点B的坐标为．②直接写出m的取值范围．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析，14(2)6或 $-4$(3)① $\\left ({2,0}\\right )$ ， $\\left ({0,4}\\right )$ ；② $-3\\leqslant x\\leqslant -1$ 或 $1\\leqslant x\\leqslant 7$",
+    "values": [
+     "(1)见解析，14(2)6或 $-4$(3)① $\\left ({2,0}\\right )$ ， $\\left ({0,4}\\right )$ ；② $-3\\leqslant x\\leqslant -1$ 或 $1\\leqslant x\\leqslant 7$"
+    ],
+    "expected": "(1)见解析，14(2)6或 $-4$(3)① $\\left ({2,0}\\right )$ ， $\\left ({0,4}\\right )$ ；② $-3\\leqslant x\\leqslant -1$ 或 $1\\leqslant x\\leqslant 7$",
+    "reference": "(1)见解析，14(2)6或 $-4$(3)① $\\left ({2,0}\\right )$ ， $\\left ({0,4}\\right )$ ；② $-3\\leqslant x\\leqslant -1$ 或 $1\\leqslant x\\leqslant 7$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）当 $m=3$ 时， $Q(3,5)$ ，点 $P$ 、 $Q$ 的“相关矩形”  $PDQE$ 如图所示："
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 四边形 $PDQE$ 是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore PE=DQ=5$ ， $PD=EQ=2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 矩形 $PDQE$ 的周长 $=2\\times (5+2)=14$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（2） $\\because P(1,0)$ ， $Q(m,5)$ ， $DQ\\bot x$ 轴， $PE\\bot x$ 轴， $EQ\\bot y$ 轴， $PD\\bot y$ 轴，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore D(m,0)$ ， $E(1,5)$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore PD=\\left |{m-1}\\right |$ ， $PE=5$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because $ 四边形 $PDQE$ 是正方形，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore PD=PE$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\left |{m-1}\\right |=5$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore m=6$  或 $-4$ ．"
+    },
+    {
+     "step": 13,
+     "text": "（3）①在一次函数 $y=-2x+4$ 中，令 $x=0$ ，得 $y=4$ ，令 $y=0$ ，得 $x=2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore A(2,0)$ ， $B(0,4)$"
+    },
+    {
+     "step": 15,
+     "text": "②如图，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because $ 点 $C$ 线段 $AB$ 上，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $ 设 $C(n,-2n+4)$ ，且 $0\\leqslant n\\leqslant 2$ ，"
+    },
+    {
+     "step": 19,
+     "text": "则 $D(m,-2n+4)$ ， $E(n,5)$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore CD=\\left |{m-n}\\right |$ ， $CE=5-(-2n+4)=2n+1$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because $ 点 $C$ 、 $Q$ 的“相关矩形”是正方形，即四边形 $CDQE$ 是正方形，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore CD=CE$ ，即 $\\left |{m-n}\\right |=2n+1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore m=3n+1$ 或 $m=-n-1$ ，"
+    },
+    {
+     "step": 24,
+     "text": "当 $m=3n+1$ 时，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because 0\\leqslant n\\leqslant 2$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore 1\\leqslant 3n+1\\leqslant 7$ ，"
+    },
+    {
+     "step": 27,
+     "text": "即 $1\\leqslant m\\leqslant 7$ ；"
+    },
+    {
+     "step": 28,
+     "text": "当 $m=-n-1$ 时，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because 0\\leqslant n\\leqslant 2$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore -3\\leqslant -n-1\\leqslant -1$ ，"
+    },
+    {
+     "step": 31,
+     "text": "即 $-3\\leqslant m\\leqslant -1$ ；"
+    },
+    {
+     "step": 32,
+     "text": "综上所述， $m$ 的取值范围为 $-3\\leqslant m\\leqslant -1$ 或 $1\\leqslant m\\leqslant 7$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合",
+     "矩形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:629bb578eb29424eaeb51b7260d8b188",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，ABCD为正方形，∠CAB的角平分线交BC于点E，过点C作CF⊥AE交AE的延长线于点G，CF与AB的延长线交于点F，连接BG、DG、与AC相交于点H，则下列结论：① $Δ$ ABE $\\cong $  $Δ$ CBF；​​​​​​​‌②GF=CG；③BG⊥DG；④ $DH=(\\sqrt {2}-1)AE$ ，其中正确的是．",
+   "options": [],
+   "answer": {
+    "value": "①②③",
+    "expected": "①②③"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵四边形ABCD为正方形，∴AB=BC，∠ABC=∠CBF=90°"
+    },
+    {
+     "step": 2,
+     "text": "∴∠BAE+∠AEB=90°"
+    },
+    {
+     "step": 3,
+     "text": "∵AG⊥CF"
+    },
+    {
+     "step": 4,
+     "text": "∴∠BCF+∠CEG=90°"
+    },
+    {
+     "step": 5,
+     "text": "∵∠BEA=∠CEG"
+    },
+    {
+     "step": 6,
+     "text": "∴∠BAE=∠BCF"
+    },
+    {
+     "step": 7,
+     "text": "∴ $Δ$ ABE $\\cong $  $Δ$ CBF，故①正确；"
+    },
+    {
+     "step": 8,
+     "text": "∵AG平分∠FAC，AE⊥CF"
+    },
+    {
+     "step": 9,
+     "text": "∴∠CAG=∠FAG，∠AGC=∠AGF=90°"
+    },
+    {
+     "step": 10,
+     "text": "又∵AG=AG，∴ $Δ$ ACG $\\cong $  $Δ$ AFG."
+    },
+    {
+     "step": 11,
+     "text": "∴CG=FG，故②正确；"
+    },
+    {
+     "step": 12,
+     "text": "延长DG，AB交于点M，在 $Δ$ DCG和 $Δ$ MFG中，∠DCG=∠MFG，FG=CG，∠MGF=∠DGC"
+    },
+    {
+     "step": 13,
+     "text": "$Δ$ DCG $\\cong $  $Δ$ MFG"
+    },
+    {
+     "step": 14,
+     "text": "∴DG=MG，FM=DC=AB"
+    },
+    {
+     "step": 15,
+     "text": "∴AF=BM．"
+    },
+    {
+     "step": 16,
+     "text": "∵AF=AC，∴BM=AC=BD"
+    },
+    {
+     "step": 17,
+     "text": "∴BG⊥DG，故③正确；"
+    },
+    {
+     "step": 18,
+     "text": "∵∠CDH=∠CAE，∠DCH=∠ACE"
+    },
+    {
+     "step": 19,
+     "text": "∴ $�$ DCH $\\sim �$ ACE"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\frac {DH}{AE}$ = $\\frac {DC}{AC}$ = $\\frac {1}{\\sqrt {2}}$ ."
+    },
+    {
+     "step": 21,
+     "text": "∴AE= $\\sqrt {2}$ DH，故④不正确."
+    },
+    {
+     "step": 22,
+     "text": "故答案为：①②③"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a2e6e684aad94826a1c4198058f3c473",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知正方形 $ABCD$ 的边长为4，点 $E$ 、 $F$ 分别在 $AD$ 、 $DC$ 上， $AE=DF=1$ ， $BE$ 与 $AF$ 相交于点 $G$ ，点 $H$ 为 $BF$ 的中点，连接 $GH$ ，则 $GH$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {5}{2}$",
+    "expected": "$\\frac {5}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵四边形ABCD为正方形，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠BAE=∠D=90°，AB=AD，"
+    },
+    {
+     "step": 3,
+     "text": "在△ABE和△DAF中，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\begin{cases}AB＝AD\\\\\\angle BAE＝\\angle D\\\\AE＝DF\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴△ABE≌△DAF（SAS），"
+    },
+    {
+     "step": 6,
+     "text": "∴∠ABE=∠DAF，"
+    },
+    {
+     "step": 7,
+     "text": "∵∠ABE+∠BEA=90°，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠DAF+∠BEA=90°，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠AGE=∠BGF=90°，"
+    },
+    {
+     "step": 10,
+     "text": "∵点H为BF的中点，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $GH=\\frac {1}{2}BF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵BC=4，CF=CD-DF=4-1=3，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $BF=\\sqrt {BC{^{2}}+CF{^{2}}}=5$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $GH=\\frac {1}{2}BF=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "故答案为： $\\frac {5}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "正方形的判定与性质综合",
+    "knowledge_points": [
+     "正方形的判定与性质综合",
+     "边角边(SAS)"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

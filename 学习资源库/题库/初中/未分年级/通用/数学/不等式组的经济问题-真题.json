@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:3d43a2bb7db74678a093ac78a63a733a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某种商品的进价为$$1200$$元，标价为$$1575$$元，后来由于该商品积压，商店准备打折出售，但要保持利润不低于$$5 \\%$$，则至多可打．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$6$$折"
+    },
+    {
+     "key": "B",
+     "text": "$$7$$折"
+    },
+    {
+     "key": "C",
+     "text": "$$8$$折"
+    },
+    {
+     "key": "D",
+     "text": "$$9$$折"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要保持利润率不低于$$5 \\%$$，设可打$$x$$折．  则$$1575\\times \\frac{x}{10}-1200\\geqslant 1200\\times 5 \\%$$，  解得$$x\\geqslant 8$$，  即要保持利润率不低于$$5 \\%$$，最多可打$$8$$折．  故选：$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式组的经济问题",
+    "knowledge_points": [
+     "不等式组的经济问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

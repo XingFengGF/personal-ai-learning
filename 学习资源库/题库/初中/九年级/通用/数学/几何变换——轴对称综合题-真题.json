@@ -1,0 +1,918 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b7794dbc7e5947cba13bad63368b1097",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，四边形ABCD中，∠D=∠B=90°，AB=BC，CD=4，AC=8，设Q、R分别是AB、AD上的动点，则△CQR 的周长的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$4\\left ({\\sqrt {6}+\\sqrt {2}}\\right )$",
+    "expected": "$4\\left ({\\sqrt {6}+\\sqrt {2}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：作C关于AB的对称点G，关于AD的对称点F，则三角形CQR的周长＝CQ＋QR＋CR＝GQ＋QR＋RF＝GF，"
+    },
+    {
+     "step": 3,
+     "text": "在Rt△ADC中，∵sin∠DAC＝ $\\frac {CD}{AC}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠DAC＝30°，"
+    },
+    {
+     "step": 5,
+     "text": "∵BA＝BC，∠ABC＝90°，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠BAC＝∠BCA＝45°，"
+    },
+    {
+     "step": 7,
+     "text": "∵∠ADC＝∠ABC＝90°，"
+    },
+    {
+     "step": 8,
+     "text": "∴A，B，C，D四点共圆，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠CDB＝∠CAB＝45°，∠CBD＝∠CAD＝30°"
+    },
+    {
+     "step": 10,
+     "text": "在三角形CBD中，作CH⊥BD于H，"
+    },
+    {
+     "step": 11,
+     "text": "BD＝DH＋BH＝4×cos45°＋ $4\\sqrt {2}$ ×cos30°＝ $2\\sqrt {2}+2\\sqrt {6}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵CD＝DF，CB＝BG，"
+    },
+    {
+     "step": 13,
+     "text": "∴GF＝2BD＝ $4\\sqrt {2}+4\\sqrt {6}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "△CQR的周长的最小值为 $4\\left ({\\sqrt {2}+\\sqrt {6}}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——轴对称综合题",
+    "knowledge_points": [
+     "几何变换——轴对称综合题",
+     "线段的性质：两点之间线段最短",
+     "四边形综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6ee848184953469da86746e394a36234",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB=90{}^\\circ $ ， $AC=3$ ， $BC=4$ ．动点 $P$ 从点A出发，沿线段 $AB$ 以每秒5个单位的速度向终点 $B$ 运动，连接 $PC$ ，作点A关于 $PC$ 的对称点 $D$ ，连结 $CD$ 、 $DP$ ，设点 $P$ 的运动时间为 $t$ （秒）．(1)线段 $AB$ 的长是．(2)连结 $BD$ ，则线段 $BD$ 的最小值是，最大值是(3)当点 $D$ 落在 $\\vartriangle ABC$ 的内部时，求 $t$ 的取值范围．(4)当直线 $PD$ 与 $\\vartriangle ABC$ 的一边垂直时，求出 $t$ 的值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)5(2)1，5(3) $\\frac {9}{25}<t<\\frac {3}{7}$(4)满足条件的t的值为 $\\frac {1}{5}$ 或 $\\frac {3}{5}$ 或 $\\frac {21}{25}$",
+    "values": [
+     "(1)5(2)1，5(3) $\\frac {9}{25}<t<\\frac {3}{7}$(4)满足条件的t的值为 $\\frac {1}{5}$ 或 $\\frac {3}{5}$ 或 $\\frac {21}{25}$"
+    ],
+    "expected": "(1)5(2)1，5(3) $\\frac {9}{25}<t<\\frac {3}{7}$(4)满足条件的t的值为 $\\frac {1}{5}$ 或 $\\frac {3}{5}$ 或 $\\frac {21}{25}$",
+    "reference": "(1)5(2)1，5(3) $\\frac {9}{25}<t<\\frac {3}{7}$(4)满足条件的t的值为 $\\frac {1}{5}$ 或 $\\frac {3}{5}$ 或 $\\frac {21}{25}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $AB=\\sqrt {AC{^{2}}+BC{^{2}}}=\\sqrt {4{^{2}}+3{^{2}}}=5$ ，"
+    },
+    {
+     "step": 2,
+     "text": "故此题答案为：5；"
+    },
+    {
+     "step": 3,
+     "text": "（2）∵作点A关于 $PC$ 的对称点 $D$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $CA=CD=3$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴D点运动轨迹是以C为圆心， $AC$ 长为半径的半圆，"
+    },
+    {
+     "step": 6,
+     "text": "∴当D在线段 $BC$ 上时， $BD$ 的最小，此时 $BD=BC-CD=4-3=1$ ；"
+    },
+    {
+     "step": 7,
+     "text": "当P与B重合时， $BD$ 的最大，此时点A关于 $BC$ 的对称点 $D$ ， $BD=AB=5$ ；"
+    },
+    {
+     "step": 8,
+     "text": "故此题答案为：1，5；"
+    },
+    {
+     "step": 9,
+     "text": "（3）由题意得， $AP=5t$"
+    },
+    {
+     "step": 10,
+     "text": "当点D落在 $AB$ 上时， $CP\\bot AB$ ．"
+    },
+    {
+     "step": 12,
+     "text": "∵ $\\angle A=\\angle A{\\rm{，}}\\angle CPA=\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\vartriangle APC\\sim \\vartriangle ACB$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\frac {AP}{AC}=\\frac {AC}{AB}$ ，∴ $\\frac {5t}{3}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $t=\\frac {9}{25}$"
+    },
+    {
+     "step": 16,
+     "text": "如图1-2中，当点D落在 $BC$ 上时， $\\angle ACP=\\angle PCB=45{}^\\circ $ ．"
+    },
+    {
+     "step": 18,
+     "text": "过点P作 $PT\\bot AC$ 于点T．则 $CT=PT$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $PT{\\rm{/\\mskip-4mu/}}CB$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\frac {AP}{AB}=\\frac {PT}{BC}=\\frac {AT}{AC}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\frac {5t}{5}=\\frac {PT}{4}=\\frac {AT}{3}$"
+    },
+    {
+     "step": 22,
+     "text": "∴ $PT=4t,AT=3t$"
+    },
+    {
+     "step": 23,
+     "text": "∴ $CT=AC-AT=3-3t$"
+    },
+    {
+     "step": 24,
+     "text": "∴ $CT=3-3t=PT=4t$ ，"
+    },
+    {
+     "step": 25,
+     "text": "解得 $t=\\frac {3}{7}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "观察图象可知，满足条件的t的值为： $\\frac {9}{25}<t<\\frac {3}{7}$ ；"
+    },
+    {
+     "step": 27,
+     "text": "（4）当 $PD\\bot AC$ 时，延长 $DP$ 交 $AC$ 于点R．"
+    },
+    {
+     "step": 29,
+     "text": "则 $CJ\\bot AB$ ， $CR=CJ$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∵ $S{{}_{\\vartriangle ABC}}=\\frac {1}{2}CJ\\cdot AB=\\frac {1}{2}BC\\cdot AC$"
+    },
+    {
+     "step": 31,
+     "text": "∴ $CR=CJ=\\frac {3\\times 4}{5}=\\frac {12}{5}$"
+    },
+    {
+     "step": 32,
+     "text": "∴ $AR=AC-CR=3-\\frac {12}{5}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $PR{\\rm{/\\mskip-4mu/}}CB$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\frac {AP}{AB}=\\frac {AR}{AC}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\frac {5t}{5}=\\frac {\\frac {3}{5}}{3}$ ．"
+    },
+    {
+     "step": 36,
+     "text": "解得 $t=\\frac {1}{5}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "如图3-2中，当 $DP\\bot BC$ 时，四边形 $ACDP$ 是菱形，此时 $AP=AC=3=5t$ ， $t=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "如图3-3中，当 $PD\\bot AB$ 时，过点作 $CH\\bot AB$ 于点H．"
+    },
+    {
+     "step": 41,
+     "text": "∵ $\\angle CPH=\\angle CPD=45{}^\\circ $ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $CH=PH$"
+    },
+    {
+     "step": 43,
+     "text": "∵ $S{{}_{\\vartriangle ABC}}=\\frac {1}{2}CH\\cdot AB=\\frac {1}{2}BC\\cdot AC$"
+    },
+    {
+     "step": 44,
+     "text": "∴ $PH=CH=\\frac {3\\times 4}{5}=\\frac {12}{5}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $AH=AP-PH=5t-\\frac {12}{5}$"
+    },
+    {
+     "step": 46,
+     "text": "∵ $\\angle A=\\angle A{\\rm{，}}\\angle CHA=\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\vartriangle AHC\\sim \\vartriangle ACB$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $\\frac {AH}{AC}=\\frac {AC}{AB}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $\\frac {5t-\\frac {12}{5}}{3}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "解得 $t=\\frac {21}{25}$ ．"
+    },
+    {
+     "step": 51,
+     "text": "综上所述，满足条件的t的值为 $\\frac {1}{5}$ 或 $\\frac {3}{5}$ 或 $\\frac {21}{25}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——轴对称综合题",
+    "knowledge_points": [
+     "几何变换——轴对称综合题",
+     "角平分线的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a0934121dfb1457abb252a5ba8fc8651",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在菱形ABCD中，AC与BD相交于点O，AB＝4，BD＝4 $\\sqrt {3}$ ，E为AB的中点，点P为线段AC上的动点，则EP+BP的最小值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "4"
+    },
+    {
+     "key": "B",
+     "text": "2 $\\sqrt {5}$"
+    },
+    {
+     "key": "C",
+     "text": "2 $\\sqrt {7}$"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，设AC，BD相交于O，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形ABCD是菱形，"
+    },
+    {
+     "step": 4,
+     "text": "∴AC⊥BD，AO＝ $\\frac {1}{2}$ AC，BO＝ $\\frac {1}{2}$ BD＝2 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵AB＝4，"
+    },
+    {
+     "step": 6,
+     "text": "∴AO＝2，"
+    },
+    {
+     "step": 7,
+     "text": "连结DE交AC于点P，连结BP，作EM⊥BD于点M，"
+    },
+    {
+     "step": 8,
+     "text": "∵四边形ABCD是菱形，"
+    },
+    {
+     "step": 9,
+     "text": "∴AC⊥BD，且DO＝BO，即AO是BD的垂直平分线，"
+    },
+    {
+     "step": 10,
+     "text": "∴PD＝PB，"
+    },
+    {
+     "step": 11,
+     "text": "∴PE+PB＝PE+PD＝DE且值最小，"
+    },
+    {
+     "step": 12,
+     "text": "∵E是AB的中点，EM⊥BD，"
+    },
+    {
+     "step": 13,
+     "text": "∴EM＝ $\\frac {1}{2}$ AO＝1，BM＝ $\\frac {1}{2}$ BO＝ $\\sqrt {2}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴DM＝DO+OM＝ $\\frac {3}{2}$ BO＝3 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴DE＝ $\\sqrt {{\\rm{E}}M{^{2}}+{\\rm{D}}{\\rm{M}}{^{2}}}=\\sqrt {1{^{2}}+(3\\sqrt {3}){^{2}}}=2\\sqrt {7}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——轴对称综合题",
+    "knowledge_points": [
+     "几何变换——轴对称综合题",
+     "菱形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a0ac91d92b684c1983ea40be3f14e356",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图是由边长为 $1$ 的小正方形构成的网格，每个小正方形的顶点叫做格点．四边形 $ABCD$ 的顶点在格点上，点 $E$ 是边 $DC$ 边上的一点．请选择适当的格点，用无刻度的直尺在网格中完成下列画图，保留连线的痕迹，不要求说明理由．（1）①过 $E$ 作 $EF\\bot AC$ 交 $AB$ 边于 $F$ ；​​​​​​​‌②过 $F$ 作 $FH\\bot CD$ 于 $H$ 点；③在 $AB$ 上作线段 $AM=EH$（2）在（1）的条件下，连 $AE,FC$ ，若 $E$ 为 $CD$ 边上的动点，在网格中求作一条线段 $MN$ 等于 $AE+FC$ 的最小值．",
+   "options": [],
+   "answer": {
+    "value": "（1）①见解析；②见解析；③见解析（2）见解析．",
+    "values": [
+     "（1）①见解析；②见解析；③见解析（2）见解析．"
+    ],
+    "expected": "（1）①见解析；②见解析；③见解析（2）见解析．",
+    "reference": "（1）①见解析；②见解析；③见解析（2）见解析．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）①如图所示，EF即为所求；"
+    },
+    {
+     "step": 2,
+     "text": "②如图所示，FH即为所求；"
+    },
+    {
+     "step": 3,
+     "text": "③如图所示，AM即为所求；"
+    },
+    {
+     "step": 4,
+     "text": "（2）如图所示，MN即为所求．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——轴对称综合题",
+    "knowledge_points": [
+     "几何变换——轴对称综合题",
+     "矩形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fa3f3a95313541868798b4d2c4e8bc1d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在边长为4的菱形ABCD中，∠ABC＝60°，将△ABD沿射线BD方向平移，得到△EFG，连接EC、GC．则EC+GC的最小值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 $\\sqrt {3}$"
+    },
+    {
+     "key": "B",
+     "text": "4 $\\sqrt {3}$"
+    },
+    {
+     "key": "C",
+     "text": "2 $\\sqrt {6}$"
+    },
+    {
+     "key": "D",
+     "text": "4 $\\sqrt {6}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，连接AE，作点D关于直线AE的对称点H，连接DE，DH，EH，AH，CH．"
+    },
+    {
+     "step": 3,
+     "text": "由平移的性质可知 $AB=EG$ ， $AB\\parallel EG$ ．"
+    },
+    {
+     "step": 4,
+     "text": "∵四边形ABCD为菱形，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $AB=CD$ ， $AB\\parallel CD$ ， $\\angle ADB=\\angle ABD=\\frac {1}{2}\\angle ABC=30{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $CD=EG$ ， $EG/\\mskip-4mu/CD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形CDEG为平行四边形，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $GC=DE$ ．"
+    },
+    {
+     "step": 9,
+     "text": "由轴对称的性质可知 $HE=DE$ ， $\\angle DAE=\\angle HAE$ ， $AH=AD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $HE=CG$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $EC+GC=EC+HE\\geqslant CH$ ，即CH的长为 $EC+GC$ 的最小值．"
+    },
+    {
+     "step": 12,
+     "text": "∵ $AB=EG$ ， $AB\\parallel EG$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴四边形 $ABGE$ 为平行四边形，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $AE\\mathrm{/\\mskip-4mu/}BG$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle EAD=\\angle ADB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle HAD=2\\angle EAD=60{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\vartriangle ADH$ 为等边三角形，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $DH=AD=CD=4$ ， $\\angle ADH=60{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle CDH=2\\angle ADH=120{}^\\circ $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle HCD=30{}^\\circ $ ，"
+    },
+    {
+     "step": 21,
+     "text": "即 $△CDH$ 为顶角是120°，底角为30°的等腰三角形，"
+    },
+    {
+     "step": 22,
+     "text": "结合含30°角的直角三角形和勾股定理即可求 $CH=2\\times \\frac {\\sqrt {3}}{2}CD=2\\times \\frac {\\sqrt {3}}{2}\\times 4=4\\sqrt {3}$ ．"
+    },
+    {
+     "step": 23,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——轴对称综合题",
+    "knowledge_points": [
+     "几何变换——轴对称综合题",
+     "勾股定理的应用",
+     "平行四边形的判定与性质",
+     "菱形的性质",
+     "平移的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4973c7ba5ea64cdb81d62db53a82b90a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，折叠矩形纸片 $ABCD$ ，使点 $D$ 落在 $AB$ 边的点 $M$ 处，点 $C$ 落在点 $\\mathbf{N}$ 处， $EF$ 为折痕， $AB=1$ ， $AD=2$ ，设 $AM=t$ ，四边形 $CDEF$ 的面积为 $S$ ，则 $S$ 关于 $t$ 的函数表达式为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$S=\\frac {1}{4}t{^{2}}-\\frac {1}{4}t+1$",
+    "expected": "$S=\\frac {1}{4}t{^{2}}-\\frac {1}{4}t+1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵ $AB=1$ ， $AM=t$"
+    },
+    {
+     "step": 2,
+     "text": "∴ $BM=1-t$"
+    },
+    {
+     "step": 3,
+     "text": "设 $AE=x$ ， $CF=y$"
+    },
+    {
+     "step": 4,
+     "text": "根据题意，得 $DE=EM$ ， $CF=FN=y$"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AD=2$"
+    },
+    {
+     "step": 6,
+     "text": "∴ $DE=EM=2-x$"
+    },
+    {
+     "step": 7,
+     "text": "∵矩形纸片 $ABCD$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle A=\\angle B=\\angle EMN=90{}^\\circ $"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AE{^{2}}+AM{^{2}}=EM{^{2}}$ ，即 $x{^{2}}+t{^{2}}={\\left({2-x}\\right)^{2}}$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $x=\\frac {4-t{^{2}}}{4}$"
+    },
+    {
+     "step": 11,
+     "text": "∴ $EM=2-x=\\frac {t{^{2}}+4}{4}$"
+    },
+    {
+     "step": 12,
+     "text": "∵ $\\angle AME+\\angle BMG=90{}^\\circ $ ， $\\angle AME+\\angle AEM=90{}^\\circ $"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle BMG=\\angle AEM$"
+    },
+    {
+     "step": 14,
+     "text": "∴ $△AEM∽△BMG$"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\frac {GM}{EM}=\\frac {BM}{AE}$ ，即 $\\frac {GM}{\\frac {t{^{2}}+4}{4}}=\\frac {1-t}{\\frac {4-t{^{2}}}{4}}$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $GM=\\frac {\\left ({t{^{2}}-4}\\right )\\left ({1-t}\\right )}{4-t{^{2}}}$"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle NGF=\\angle BGM$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle NGF{\\rm{+}}\\angle BMG=90{}^\\circ $"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle NGF=\\angle AME$"
+    },
+    {
+     "step": 20,
+     "text": "∴ $△AEM∽△NFG$"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\frac {NG}{AM}=\\frac {FN}{AE}$ ，即 $\\frac {NG}{t}=\\frac {y}{\\frac {4-t{^{2}}}{4}}$"
+    },
+    {
+     "step": 22,
+     "text": "∴ $NG=\\frac {4yt}{4-t{^{2}}}$"
+    },
+    {
+     "step": 23,
+     "text": "∵ $GM+NG=MN=CD=1$"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\frac {\\left ({t{^{2}}-4}\\right )\\left ({1-t}\\right )}{4-t{^{2}}}{\\rm{+}}\\frac {4yt}{4-t{^{2}}}=1$"
+    },
+    {
+     "step": 25,
+     "text": "∴ $y=\\frac {t{^{2}}-2t+4}{4}$"
+    },
+    {
+     "step": 26,
+     "text": "∴ $S=\\frac {1}{2}\\left ({CF+DE}\\right )\\times CD=\\frac {1}{2}\\left ({\\frac {t{^{2}}-2t+4}{4}+\\frac {t{^{2}}+4}{4}}\\right )=\\frac {1}{4}t{^{2}}-\\frac {1}{4}t+1$"
+    },
+    {
+     "step": 27,
+     "text": "故答案为： $S=\\frac {1}{4}t{^{2}}-\\frac {1}{4}t+1$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——轴对称综合题",
+    "knowledge_points": [
+     "几何变换——轴对称综合题",
+     "矩形的性质",
+     "相似三角形的判定与性质综合",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9c1d108239f54d1fbc526a6532e1002c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图①，要在一条笔直的路边 $l$ 上建一个燃气站，向 $l$ 同侧的A、B两个城镇分别发铺设管道输送燃气，试确定燃气站的位置，使铺设管道的路线最短．（1）如图②，作出点A关于 $l$ 的对称点 $A^{′}$ ，线 $A^{′}B$ 与直线 $l$ 的交点C的位置即为所求， 即在点C处建气站， 所得路线ACB是最短的，为了让明点C的位置即为所求，不妨在 $l$ 直线上另外任取一点 $C^{′}$ ，连接 $AC^{′}$ ， $BC^{′}$ ， 证明 $AC+CB<AC^{′}+C^{′}B$ ， 请完成这个证明．（2）如果在A、B两个城镇之间规划一个生态保护区，燃气管道不能穿过该区域请分别始出下列两种情形的铺设管道的方案（不需说明理由），①生市保护区是正方形区城，位置如图③所示②生态保护区是圆形区域，位置如图④所示．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2）①见解析，②见解析",
+    "values": [
+     "（1）证明见解析；（2）①见解析，②见解析"
+    ],
+    "expected": "（1）证明见解析；（2）①见解析，②见解析",
+    "reference": "（1）证明见解析；（2）①见解析，②见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：如图，连接 $A^{′}C$"
+    },
+    {
+     "step": 3,
+     "text": "∵点A、 $A^{′}$ 关于l对称，点C在l上"
+    },
+    {
+     "step": 4,
+     "text": "∴ $A^{′}C=CA$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $CA+CB=A^{′}C+CB=A^{′}B$ ，"
+    },
+    {
+     "step": 6,
+     "text": "同理 $AC^{′}+C^{′}B=A^{′}C^{′}+C^{′}B$ ，"
+    },
+    {
+     "step": 7,
+     "text": "在 $\\Delta A^{′}C^{′}B$ 中，有 $A^{′}B<A^{′}C^{′}+C^{′}B$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AC+CB<AC^{′}+C^{′}B$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：①在点C处建燃气站，铺设管道的最短路线是AC+CD+DB（如图，其中D是正方形的顶点）．"
+    },
+    {
+     "step": 11,
+     "text": "②在点C处建燃气站，铺设管道的最短路线是 $AC+CD+\\overset ⌢{{DE}}+EB$ （如图，其中CD、BE都与圆相切）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——轴对称综合题",
+    "knowledge_points": [
+     "几何变换——轴对称综合题",
+     "最短路径问题",
+     "切线的性质定理",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3d57be1226a7411eb630f750491bccc3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，边长为6的菱形ABCD中，AC是其对角线，∠B=60°，点P在CD上，CP=2，点M在AD上，点N在AC上，则△PMN的周长的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2 $\\sqrt {21}$",
+    "expected": "2 $\\sqrt {21}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "过P作关于AC和AD的对称点，连接 $P{{}_{1}}$ 和 $P{{}_{2}}$ ，过P作 $P{{}_{2}}C\\bot BC$ ,"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 四边形ABCD是菱形，AD是对角线，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle B=\\angle BAC=\\angle BCA=\\angle DCA=\\angle DAC=\\angle D=60^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle BCD+\\angle DCF=180{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle DCF=180{}^\\circ -120{}^\\circ =60{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because \\frac {CF}{CP}={\\cos}{\\rm{6}}{\\rm{0}}{}^\\circ ，\\frac {PF}{CP}={\\sin}60{}^\\circ $"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore CF=1,PF=\\sqrt {3}$"
+    },
+    {
+     "step": 9,
+     "text": "$\\because PD=CD-CP=4$ , $\\frac {PE}{PD}={\\sin}60{}^\\circ $"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore PE=2\\sqrt {3}$"
+    },
+    {
+     "step": 11,
+     "text": "又由题意得 $PE=P{{}_{2}}E,P{{}_{2}}P=PE+P{{}_{2}}E=4\\sqrt {3}$"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore FP{{}_{2}}=FP+PP{{}_{2}}=5\\sqrt {3}$"
+    },
+    {
+     "step": 13,
+     "text": "$\\because P{{}_{1}}F=P{{}_{1}}C+CF=3$"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore P{{}_{1}}P{{}_{2}}=\\sqrt {{\\left({FP{{}_{1}}}\\right)^{2}}+{\\left({FP{{}_{2}}}\\right)^{2}}}=2\\sqrt {21}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——轴对称综合题",
+    "knowledge_points": [
+     "几何变换——轴对称综合题",
+     "菱形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

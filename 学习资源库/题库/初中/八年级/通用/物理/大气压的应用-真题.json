@@ -1,0 +1,241 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f96a815800d04963aee47ed5345dff44",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "负压病房在抗击新型冠状病毒肺炎疫情中起到了重要的作用。​​​​​​​‌所谓“负压”，是指气压低于正常气压，由于病房内的气压低于病房外的气压，外面的新鲜空气可以流进病房，病房内被污染过的空气就不会泄露出去。下列处于“负压”状态的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "正在煮饭的高压锅内"
+    },
+    {
+     "key": "B",
+     "text": "充足气的自行车的轮胎内"
+    },
+    {
+     "key": "C",
+     "text": "喷射液体的喷雾器内"
+    },
+    {
+     "key": "D",
+     "text": "抽去空气的马德堡半球内"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．正在煮饭的高压锅内，其内部的气压大于大气压，不是处于“负压”状态。故A不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．充足气的自行车的轮胎内，其内部的气压大于大气压，不是处于“负压”状态。故B不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．喷射液体的喷雾器内，其内部的气压大于大气压，不是处于“负压”状态。故C不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．抽去空气的马德堡半球内，其内部的气压小于外部气压，处于“负压”状态。故D符合题意。"
+    },
+    {
+     "step": 5,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "大气压的应用",
+    "knowledge_points": [
+     "大气压的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8790216666aa4aeaa29de1d29dc3db0d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，小杰同学用弹簧测力计、烧杯、水、吸盘、滑轮、细线来测量木块（不吸水）的密度。​​​​​​​‌(1)如图甲所示，木块所受的重力为N；(2)如图乙所示，将滑轮的轴固定在吸盘的挂钩上，挤出吸盘内部的空气，吸盘在的作用下被紧紧压在烧杯底部。在烧杯中倒入适量的水，水的深度为30cm，用弹簧测力计将木块全部拉入水中，木块下表面距杯底20cm，如图丙所示，此时弹簧测力计示数为0.4N，不计摩擦和绳重。求：①木块下表面受到压的强是多少？（      ）②木块受浮力是多少N？（      ）③木块的密度为多少kg/m^{3}？（      ）",
+   "options": [],
+   "answer": {
+    "value": "（1） 0.6    （2） 大气压     1000Pa     1N     0.6×10^{3}kg/m^{3}",
+    "values": [
+     "（1） 0.6    （2） 大气压     1000Pa     1N     0.6×10^{3}kg/m^{3}"
+    ],
+    "expected": "（1） 0.6    （2） 大气压     1000Pa     1N     0.6×10^{3}kg/m^{3}",
+    "reference": "（1） 0.6    （2） 大气压     1000Pa     1N     0.6×10^{3}kg/m^{3}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)如图甲所示，弹簧测力计的示数为0.6N，木块所受的重力为0.6N。"
+    },
+    {
+     "step": 2,
+     "text": "(2)吸盘内部的空气被挤出，在大气压的作用下吸盘被紧紧压在烧杯底部。"
+    },
+    {
+     "step": 3,
+     "text": "(3)水的深度为30cm，木块下表面距杯底20cm，木块下表面的深度为h=30cm-20cm=10cm=0.1m，木块下表面受到压的强是p=ρgh=1.0×10^{3}kg/m^{3}×10N/kg×0.1m=1000Pa，木块受浮力是F_{浮}=G+F_{拉}=0.6N+0.4N=1N，由 $F{{}_{浮}}=ρ{{}_{水}}gV{{}_{排}}$ 可得木块的体积为 $V{{}_{木}}=V{{}_{排}}=\\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=\\frac {1{\\rm{N}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=1\\times 10{^{-4}}{\\rm{m}}{^{{{3}}}}$ ，木块的密度为 $ρ{{}_{木}}=\\frac {m{{}_{木}}}{V{{}_{木}}}=\\frac {G{{}_{木}}}{V{{}_{木}}g}=\\frac {0.6{\\rm{N}}}{1\\times 10{^{-4}}{\\rm{m}}{^{{{3}}}}\\times {{1}}{{0}}{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=0.6\\times {{1}}{{0}}{^{{{3}}}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "大气压的应用",
+    "knowledge_points": [
+     "大气压的应用",
+     "密度公式的应用",
+     "弹簧测力计原理及其使用",
+     "液体压强计算公式的应用",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f84ed0fbfff540749a9e64297d138b05",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "水平桌面上有两个装有液体的容器，左、右两边液体的密度分别为ρ_{1}、ρ_{2.}将一个带有阀门的三通U形管倒置在两个容器中，用抽气机将管内气体抽出一些，再关闭阀门K，液面静止时，左、右两边液面高度差分别为h_{1}、h_{2}，如图所示。​​​​​​​‌将U形管稍微上提一些后（管口还在液体中），下列说法不正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "ρ_{1}>ρ_{2}"
+    },
+    {
+     "key": "B",
+     "text": "管内气体压强变小"
+    },
+    {
+     "key": "C",
+     "text": "桌面受到的压强变大"
+    },
+    {
+     "key": "D",
+     "text": "h_{1}、h_{2}均变大，h_{1}变大的量小于h_{2}变大的量"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由平衡条件可得：左侧液柱"
+    },
+    {
+     "step": 2,
+     "text": "$p{{}_{0}}=ρ{{}_{1}}gh{{}_{1}}+p{{}_{气}}$"
+    },
+    {
+     "step": 3,
+     "text": "右侧液柱"
+    },
+    {
+     "step": 4,
+     "text": "$p{{}_{0}}=ρ{{}_{2}}gh{{}_{2}}+p{{}_{气}}$"
+    },
+    {
+     "step": 5,
+     "text": "由图知"
+    },
+    {
+     "step": 6,
+     "text": "$h{{}_{1}}<h{{}_{2}}$"
+    },
+    {
+     "step": 7,
+     "text": "可得"
+    },
+    {
+     "step": 8,
+     "text": "$ρ{{}_{1}}>ρ{{}_{2}}$"
+    },
+    {
+     "step": 9,
+     "text": "故A正确，A不符合题意；"
+    },
+    {
+     "step": 10,
+     "text": "B．管内气体质量、温度不变，体积变大，气体压强减小，故B正确，B不符合题意；"
+    },
+    {
+     "step": 11,
+     "text": "C．桌面受到的压强等于压力除以受力面积，在水平面上，压力等于容器的重力加上液体的重力，将U形管稍微上提一些后，容器中液体会进入管中，容器中液体重力减小，由于容器的重力和容器的液体的重力变小，即压力变小，所以压强变小，故C错误，C符合题意；"
+    },
+    {
+     "step": 12,
+     "text": "D．左侧液柱"
+    },
+    {
+     "step": 13,
+     "text": "$p{{}_{0}}=ρ{{}_{1}}gh{{}_{1}}+p{{}_{气}}$"
+    },
+    {
+     "step": 14,
+     "text": "右侧液柱"
+    },
+    {
+     "step": 15,
+     "text": "$p{{}_{0}}=ρ{{}_{2}}gh{{}_{2}}+p{{}_{气}}$"
+    },
+    {
+     "step": 16,
+     "text": "当p气减小，p_{0}不变，ρ_{1}gh_{1}变大，ρ_{2}gh_{2}变大， $ρ{{}_{1}}>ρ{{}_{2}}$ ，h_{1}、h_{2}都变大，且 $h{{}_{2}}>h{{}_{1}}$ ，故D正确，D不符合题意。"
+    },
+    {
+     "step": 17,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "大气压的应用",
+    "knowledge_points": [
+     "大气压的应用",
+     "液体压强的判断与计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

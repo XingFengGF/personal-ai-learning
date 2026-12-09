@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:38c6675b8e324f4bbae15b43a0b3d036",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个长方体的棱长都是正整数，体积是$$2002$$，若对应棱长相等的长方体算作同一种长方体，那么这样的长方体．",
+   "options": [
+    {
+     "key": "A",
+     "text": "有$$6$$种"
+    },
+    {
+     "key": "B",
+     "text": "有$$12$$种"
+    },
+    {
+     "key": "C",
+     "text": "有$$14$$种"
+    },
+    {
+     "key": "D",
+     "text": "多于$$16$$种"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "不失一般性，可设长方体在同一顶点处的三条棱长分别为$$a\\leqslant b\\leqslant c$$，  又$$2002=1\\times 2\\times 7\\times 11\\times 13$$．  ①$$a=b=1$$时，$$c=2002$$，这样的长方体只有$$1$$种；  ②当$$a=1$$，$$b$$是质数$$2$$，$$7$$，$$11$$，$$13$$中的一个时，这样的长方体共有$$4$$种；  ③当$$a=1$$，$$b$$是$$2$$，$$7$$，$$11$$，$$13$$中的两个数的乘积时，则有$$b=2\\times 7$$，$$b=2\\times 11$$，$$b=2\\times 13$$共$$3$$种可能（b不能是$$7\\times 11$$或$$7\\times 13$$或$$11\\times 13$$）；  ④当$$a=2$$时，$$b$$是$$7$$，$$11$$，$$13$$中的一个时，这样的长方体有$$3$$种；  ⑤当$$a=7$$时，$$b$$是$$11$$或$$13$$中的一个时，这样的长方体有$$2$$种；  ⑥当$$a=11$$时，$$b$$只能取$$13$$，这样的长方体只有$$1$$种．  综上所述，符合条件的长方体有$$14$$种．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "点线面体",
+    "knowledge_points": [
+     "点线面体"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

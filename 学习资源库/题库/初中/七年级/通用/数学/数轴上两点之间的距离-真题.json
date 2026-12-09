@@ -1,0 +1,906 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5c37e1bd57b74ca99b2aada07e5e8e22",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一般地，数轴上数a和数b两点之间的距离用 $\\left |{a-b}\\right |$ 来表示．如果 $\\left |{a-2}\\right |=4$ ，那么 $a=$．请你结合数轴与绝对值的知识求得 $\\left |{a+4}\\right |+\\left |{a-2}\\right |$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$6$ 或 $-2$       $6$",
+    "expected": "$6$ 或 $-2$       $6$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\left |{a-2}\\right |=4$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a-2=\\pm 4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $a=6$ 或 $a=-2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\left |{a+4}\\right |+\\left |{a-2}\\right |$ 表示 $a$ 到 $-4$ 的距离与 $a$ 到 $2$ 的距离的和，"
+    },
+    {
+     "step": 5,
+     "text": "∴当 $-4<a<2$ ，距离之和最小，最小值为 $4+2=6$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数轴上两点之间的距离",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值的几何意义"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fe9e086c142a47f2b1eab3f8cff2751c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【背景知识】数轴是初中数学的一个重要工具，利用数轴可以将数与形完美结合．研究数轴时，我们发现有许多重要的规律：若数轴上点A，B表示的数分别为a，b，则A，B两点之间的距离 $AB=\\left |{a-b}\\right |$ ，线段 $AB$ 的中点表示的数为 $\\frac {a+b}{2}$ ．【知识应用】如图，在数轴上，点A表示的数为5，点B表示的数为3，点C表示的数为 $-2$ ，点P从点C出发，以每秒2个单位沿数轴向右匀速运动．设运动时间为t秒（ $t>0$ ），根据以上信息，回答下列问题：(1)填空：①A，C两点之间的距离 $AC=$，线段 $BC$ 的中点表示的数为．②用含t的代数式表示：t秒后点P表示的数为．(2)若点M为 $PA$ 的中点，当t为何值时， $MB=\\frac {1}{2}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)① $7$ ， $0.5$ ．② $2t-2$ ．(2) $t=2$ 或 $t=1$",
+    "values": [
+     "(1)① $7$ ， $0.5$ ．② $2t-2$ ．(2) $t=2$ 或 $t=1$"
+    ],
+    "expected": "(1)① $7$ ， $0.5$ ．② $2t-2$ ．(2) $t=2$ 或 $t=1$",
+    "reference": "(1)① $7$ ， $0.5$ ．② $2t-2$ ．(2) $t=2$ 或 $t=1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①由题知， $AC=\\left |{5-\\left ({-2}\\right )}\\right |=7$ ，线段 $BC$ 的中点表示的数为 $\\frac {3+\\left ({-2}\\right )}{2}=0.5$ ，"
+    },
+    {
+     "step": 2,
+     "text": "故此题答案为： $7$ ， $0.5$ ．"
+    },
+    {
+     "step": 3,
+     "text": "② $\\because $ 点P从点C出发，以每秒2个单位沿数轴向右匀速运动．"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore PC=2t$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $ 点C到原点的距离为 $\\left |{-2}\\right |=2$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $t秒后点P表示的数为 $2t-2$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故此题答案为： $2t-2$ ．"
+    },
+    {
+     "step": 8,
+     "text": "（2）解： $\\because $ 点M为 $PA$ 的中点，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore M$ 表示的数为 $\\frac {2t-2+5}{2}=\\frac {2t+3}{2}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because $  $MB=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\left |{\\frac {2t+3}{2}-3}\\right |=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "有 $\\frac {2t+3}{2}-3=\\frac {1}{2}$ 或 $\\frac {2t+3}{2}-3=-\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得 $t=2$ 或 $t=1$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore $ 当 $t=2$ 或 $t=1$ 时， $MB=\\frac {1}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数轴上两点之间的距离",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值方程",
+     "线段的中点"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fd1d152815304cb7affd86bcb16f7d1b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，数轴上A、B两点对应的数分别是a、b，其中 $\\left |{a}\\right |=3{\\rm ，\\mathit{b}}$ 为最大的负整数，且 $b>a$ ．将数轴折叠，点B与表示数3的点重合，点A与点C重合，点C对应的数是c．（1） $a=$ _， $b=$ _， $c=$ _；​​​​​​​‌（2）点A在数轴上以每秒3个单位长度的速度向右运动，求运动多少秒时点A与点B的距离为5？（3）若点B以每秒1个单位长度向左运动，同时，点A、C分别以每秒2个单位长度的速度和3个单位长度的速度向右运动，设运动时间为t秒．在运动过程中， $3BC-4AB$ 的值是否随着时间t的变化而改变？若变化，请说明理由；若不变，请求其值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $-3$ ， $-1$ ， 5（2）运动 $\\frac {7}{3}$ 秒时点A与点B的距离为5（3）当 $3t-2\\geqslant 0$ 时， $3BC-4AB$ 的值不变，为26；当 $3t-2＜0$ 时， $3BC-4AB$ 的值随时间t的变化而变化 ，见详解",
+    "values": [
+     "（1） $-3$ ， $-1$ ， 5（2）运动 $\\frac {7}{3}$ 秒时点A与点B的距离为5（3）当 $3t-2\\geqslant 0$ 时， $3BC-4AB$ 的值不变，为26；当 $3t-2＜0$ 时， $3BC-4AB$ 的值随时间t的变化而变化 ，见详解"
+    ],
+    "expected": "（1） $-3$ ， $-1$ ， 5（2）运动 $\\frac {7}{3}$ 秒时点A与点B的距离为5（3）当 $3t-2\\geqslant 0$ 时， $3BC-4AB$ 的值不变，为26；当 $3t-2＜0$ 时， $3BC-4AB$ 的值随时间t的变化而变化 ，见详解",
+    "reference": "（1） $-3$ ， $-1$ ， 5（2）运动 $\\frac {7}{3}$ 秒时点A与点B的距离为5（3）当 $3t-2\\geqslant 0$ 时， $3BC-4AB$ 的值不变，为26；当 $3t-2＜0$ 时， $3BC-4AB$ 的值随时间t的变化而变化 ，见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $\\left |{a}\\right |=3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a=3$ 或 $a=-3$ ；"
+    },
+    {
+     "step": 3,
+     "text": "∵b为最大的负整数，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $b=-1$ ；"
+    },
+    {
+     "step": 5,
+     "text": "∵ $b>a$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $a=-3$ ；"
+    },
+    {
+     "step": 7,
+     "text": "∵点B与表示数3的点重合，"
+    },
+    {
+     "step": 8,
+     "text": "∴对称点为 $\\frac {-1+3}{2}=1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵点A与点C重合， $a=-3$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴点C对应的数是 $-3+2\\times \\left ({1+3}\\right )=5$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $c=5$ ；"
+    },
+    {
+     "step": 12,
+     "text": "故答案为： $-3$ ， $-1{\\rm ，5}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（2）解：设运动 $x$ 秒时点A与点B的距离为5，由题意可得："
+    },
+    {
+     "step": 14,
+     "text": "$\\left |{-3+3x-\\left ({-1}\\right )}\\right |=5$ ，"
+    },
+    {
+     "step": 15,
+     "text": "解得： $x=\\frac {7}{3}$ 或 $-1$ ，"
+    },
+    {
+     "step": 16,
+     "text": "由实际意义知 $x\\geqslant 0$ ，"
+    },
+    {
+     "step": 17,
+     "text": "所以 $x=\\frac {7}{3}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "答：运动 $\\frac {7}{3}$ 秒时点A与点B的距离为5；"
+    },
+    {
+     "step": 19,
+     "text": "（3）解：由题意得：点A、B、C运动后表示的数分别为： $-3+2t，-1-t，5+3t$ ，"
+    },
+    {
+     "step": 20,
+     "text": "则 $BC=5+3t-\\left ({-1-t}\\right )=6+4t$ ； $AB=\\left |{-3+2t-\\left ({-1-t}\\right )}\\right |=\\left |{3t-2}\\right |$ ；"
+    },
+    {
+     "step": 21,
+     "text": "所以 $3BC-4AB=3\\left ({6+4t}\\right )-4\\left |{3t-2}\\right |=18+12t-4\\left |{3t-2}\\right |$ ，"
+    },
+    {
+     "step": 22,
+     "text": "①当 $3t-2\\geqslant 0$ 时， $3BC-4AB=18+12t-4\\left |{3t-2}\\right |{\\rm{=}}18+12t-12t{{+}}8{\\rm{=}}26$ ，"
+    },
+    {
+     "step": 23,
+     "text": "此时 $3BC-4AB$ 的值不变；"
+    },
+    {
+     "step": 24,
+     "text": "②当 $3t-2＜0$ 时， $3BC-4AB=18+12t+4\\left ({3t-2}\\right )=24t+10$ ，"
+    },
+    {
+     "step": 25,
+     "text": "此时 $3BC-4AB$ 的值随时间t的变化而变化；"
+    },
+    {
+     "step": 26,
+     "text": "综上，当 $3t-2\\geqslant 0$ 时， $3BC-4AB$ 的值不变，为26；当 $3t-2＜0$ 时， $3BC-4AB$ 的值随时间t的变化而变化．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数轴上两点之间的距离",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "用数轴上的点表示有理数",
+     "数轴上的动点问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:40e9c503d82e4828bc1639c679100df1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一条数轴上有点A、 $B$ 、 $C$ ，其中点A、 $B$ 表示的数分别是 $-17$ 、8，现以点 $C$ 为折点，将数轴向右对折，若点A对应的点 $A^{′}$ 落在点 $B$ 的右边， $A^{′}B=3$ ，则 $C$ 点表示的数是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-3$",
+    "expected": "$-3$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵点 $B$ 表示的数是8，点 $A^{′}$ 落在点 $B$ 的右边， $A^{′}B=3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴点 $A^{′}$ 表示的数是： $8+3=11$"
+    },
+    {
+     "step": 3,
+     "text": "由折叠可知：点 $C$ 为 $AA^{′}$ 的中点，"
+    },
+    {
+     "step": 4,
+     "text": "∵点A表示的数是 $-17$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $C$ 点表示的数是： $\\frac {-17+11}{2}=-3$"
+    },
+    {
+     "step": 6,
+     "text": "故此题答案为： $-3$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数轴上两点之间的距离",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "用数轴上的点表示有理数"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:246a0751078f4e4dbf112616e7fd3a12",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "对于数轴上的三个点A，B，C，给出如下定义：若点C到点A的距离是点C到点B的距离的k倍（k为正整数），则称C点是A，B两个点的“整k距点”，记为： $C\\to \\left [A,B\\right ]=k$ ．已知点A在数轴上对应的数是 $-5$ ，点B在数轴上对应的数是10．（1）若 $C\\to \\left [A,B\\right ]=k$ ，且点C在数轴上对应的数是7，则 $k=$；​​​​​​​‌（2）点M从 $-2$ 出发，以每秒3个单位的速度沿数轴正方向运动，同时点N从2出发，以每秒1个单位的速度沿数轴正方向运动，设运动时间为t秒，若 $M\\to \\left [A,N\\right ]=3$ ，求出t的值；（3）点P从 $-2$ 出发，以每秒1个单位的速度沿数轴正方向运动，同时点A从 $-5$ 出发，以每秒2个单位的速度沿数轴正方向运动，设运动的时间为t秒，在运动的过程中，若存在数轴上的点Q满足 $PQ=PA+PB$ ，且 $Q\\to \\left [A,B\\right ]=2$ ，直接写出所有符合条件的t的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）4（2）1或5（3）6或12",
+    "values": [
+     "（1）4（2）1或5（3）6或12"
+    ],
+    "expected": "（1）4（2）1或5（3）6或12",
+    "reference": "（1）4（2）1或5（3）6或12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵点C对应的数是7，点A在数轴上对应的数是 $-5$ ，点B在数轴上对应的数是10，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\left |{CA}\\right |=\\left |{7-\\left ({-5}\\right )}\\right |=12，\\left |{CB}\\right |=\\left |{7-10}\\right |=3$ ．"
+    },
+    {
+     "step": 3,
+     "text": "∵ $C\\to \\left [A,B\\right ]=k$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\left |{CA}\\right |=k\\left |{CB}\\right |$ ，即 $12=k\\cdot 3$ ，解得： $k=4$ ．"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：由题意可得：点M的位置 $-2+3t$ ，点N的位置： $2+t$ ，点A对应的数是 $-5$ ．"
+    },
+    {
+     "step": 6,
+     "text": "$\\left |{MA}\\right |=\\left |{\\left ({-2+3t}\\right )-\\left ({-5}\\right )}\\right |=\\left |{3t+3}\\right |，\\left |{MN}\\right |=\\left |{\\left ({-2+3t}\\right )-\\left ({2+t}\\right )}\\right |=\\left |{2t-4}\\right |$ ．"
+    },
+    {
+     "step": 7,
+     "text": "∵ $M\\to \\left [A,N\\right ]=3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\left |{MA}\\right |=3\\cdot \\left |{MN}\\right |$ ，即 $\\left |{3t+3}\\right |=3\\cdot \\left |{2t-4}\\right |$ ，化简得： $\\left |{t+1}\\right |=\\left |{2t-4}\\right |$ ．"
+    },
+    {
+     "step": 9,
+     "text": "∴ $t+1=2t-4$ 或 $t+1=4-2t$ ．解得： $t=5$ 或 $t=1$ ．"
+    },
+    {
+     "step": 10,
+     "text": "（3）解：设点Q点对应的数为x，"
+    },
+    {
+     "step": 11,
+     "text": "由题意可得：点P的位置 $-2+t$ ，点A的位置 $-5+2t$ ，点B对应的数是10．"
+    },
+    {
+     "step": 12,
+     "text": "∴ $PA=\\left |{\\left ({-2+t}\\right )-\\left ({-5+2t}\\right )}\\right |=\\left |{3-t}\\right |，PB=\\left |{t-12}\\right |$ ．"
+    },
+    {
+     "step": 13,
+     "text": "∴ $PQ=PA+PB=\\left |{3-t}\\right |+\\left |{t-12}\\right |$ ．"
+    },
+    {
+     "step": 14,
+     "text": "点Q满足 $Q\\to \\left [A,B\\right ]=2$ ，即 $\\left |{x-\\left ({-5+2t}\\right )}\\right |=2\\cdot \\left |{x-10}\\right |$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\left |{x+5-2t}\\right |=2\\cdot \\left |{x-10}\\right |$ ，解得 $x=25-2t$ 或 $x=5+\\frac {2}{3}t$ ．"
+    },
+    {
+     "step": 16,
+     "text": "又∵ $PQ=PA+PB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\left |{-2+t-x}\\right |=\\left |{3-t}\\right |+\\left |{t-12}\\right |$ ．"
+    },
+    {
+     "step": 18,
+     "text": "当 $x=25-2t$ 时， $\\left |{\\left ({-2+t}\\right )-\\left ({25-2t}\\right )}\\right |=\\left |{3t-27}\\right |=3\\left |{t-9}\\right |$ ．"
+    },
+    {
+     "step": 19,
+     "text": "∴ $3\\left |{t-9}\\right |=\\left |{3-t}\\right |+\\left |{t-12}\\right |$ ．"
+    },
+    {
+     "step": 20,
+     "text": "当 $0\\leqslant t\\leqslant 3$ 时， $3\\left ({9-t}\\right )=\\left ({3-t}\\right )+\\left ({12-t}\\right )$ ，解得： $t=12$ （不符合题意）；"
+    },
+    {
+     "step": 21,
+     "text": "当 $3<t\\leqslant 9$ 时， $3\\left ({9-t}\\right )=\\left ({t-3}\\right )+\\left ({12-t}\\right )$ ，解得： $t=6$ （符合题意）；"
+    },
+    {
+     "step": 22,
+     "text": "当 $9<t\\leqslant 12$ 时， $3\\left ({t-9}\\right )=\\left ({t-3}\\right )+\\left ({12-t}\\right )$ ，解得： $t=12$ （符合题意）；"
+    },
+    {
+     "step": 23,
+     "text": "当 $t>12$ 时 $，3\\left ({t-9}\\right )=\\left ({t-3}\\right )+\\left ({t-12}\\right )$ ，解得： $t=12$ （不符合题意）．"
+    },
+    {
+     "step": 24,
+     "text": "∴ $t=6$ 或 $t=12$ ．"
+    },
+    {
+     "step": 25,
+     "text": "当 $x=5+\\frac {2}{3}t$ 时， $\\left |{\\left ({-2+t}\\right )-\\left ({5+\\frac {2}{3}t}\\right )}\\right |=\\left |{-7+\\frac {1}{3}t}\\right |=\\frac {1}{3}\\left |{t-21}\\right |$ ．"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\frac {1}{3}\\left |{t-21}\\right |=\\left |{3-t}\\right |+\\left |{t-12}\\right |$ ，即 $\\left |{t-21}\\right |=3\\left |{t-3}\\right |+3\\left |{t-12}\\right |$ ，此绝对值方程无解．"
+    },
+    {
+     "step": 27,
+     "text": "综上， $t=6$ 或 $t=12$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数轴上两点之间的距离",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "用数轴上的点表示有理数",
+     "数轴上的动点问题",
+     "绝对值方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6f7fcf65388248499d20e6383b3f2ecf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知数轴上 $A，B$ 两点表示的数分别为0和6．点 $P$ 从点 $A$ 出发沿数轴向某个方向以每秒3个单位长度匀速运动，点 $Q$ 从点 $B$ 出发沿数轴向某个方向以每秒1个单位长度匀速运动．点 $ P，Q$ 同时开始运动，运动方向可能相同，也可能不同．设运动时间为 $t$ ，请回答下列问题：（1）如果点 $ P，Q$ 都沿数轴正方向运动，当 $t=1$ 时，则 $PQ=$  _；​​​​​​​‌（2）若 $t=2，PQ=mAB$ ， 求 $m$ 的值；（3）在运动过程中，已知 $PQ=\\frac {1}{2}AB$ ，则 $t$ 的值是_．",
+   "options": [],
+   "answer": {
+    "value": "（1） $4$（2） $m$ 的值为 $\\frac {1}{3}$ 或 $\\frac {5}{3}$ 或 $\\frac {7}{3}$（3） $\\frac {3}{2}$ 或 $\\frac {9}{2}$ 或 $\\frac {3}{4}$ 或 $\\frac {9}{4}$",
+    "values": [
+     "（1） $4$（2） $m$ 的值为 $\\frac {1}{3}$ 或 $\\frac {5}{3}$ 或 $\\frac {7}{3}$（3） $\\frac {3}{2}$ 或 $\\frac {9}{2}$ 或 $\\frac {3}{4}$ 或 $\\frac {9}{4}$"
+    ],
+    "expected": "（1） $4$（2） $m$ 的值为 $\\frac {1}{3}$ 或 $\\frac {5}{3}$ 或 $\\frac {7}{3}$（3） $\\frac {3}{2}$ 或 $\\frac {9}{2}$ 或 $\\frac {3}{4}$ 或 $\\frac {9}{4}$",
+    "reference": "（1） $4$（2） $m$ 的值为 $\\frac {1}{3}$ 或 $\\frac {5}{3}$ 或 $\\frac {7}{3}$（3） $\\frac {3}{2}$ 或 $\\frac {9}{2}$ 或 $\\frac {3}{4}$ 或 $\\frac {9}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意可得，当 $t=1$ 时， $P$ 表示的数为3、 $Q$ 表示的数为7，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore PQ=7-3=4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故答案为： $4$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：由于 $P，Q$ 运动方向不确定，分类讨论："
+    },
+    {
+     "step": 5,
+     "text": "当点 $P，Q$ 都沿数轴正方向运动，当 $t=2$ 时， $P$ 表示的数为6、 $Q$ 表示的数为8，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore PQ=8-6=2$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because AB=6$ ，"
+    },
+    {
+     "step": 8,
+     "text": "当 $PQ=mAB$ 时， $2=6m$ ，解得 $m=\\frac {1}{3}$ ；"
+    },
+    {
+     "step": 9,
+     "text": "当点 $P，Q$ 都沿数轴负方向运动，当 $t=2$ 时， $P$ 表示的数为 $-6$ 、 $Q$ 表示的数为4，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore PQ=4-\\left ({-6}\\right )=10$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because AB=6$ ，"
+    },
+    {
+     "step": 12,
+     "text": "当 $PQ=mAB$ 时， $10=6m$ ，解得 $m=\\frac {5}{3}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "当点 $P，Q$ 都沿数轴相向运动，当 $t=2$ 时， $P$ 表示的数为6、 $Q$ 表示的数为4，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore PQ=6-4=2$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because AB=6$ ，"
+    },
+    {
+     "step": 16,
+     "text": "当 $PQ=mAB$ 时， $2=6m$ ，解得 $m=\\frac {1}{3}$ ；"
+    },
+    {
+     "step": 17,
+     "text": "当点 $P，Q$ 都沿数轴反向运动，当 $t=2$ 时， $P$ 表示的数为 $-6$ 、 $Q$ 表示的数为8，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore PQ=8-\\left ({-6}\\right )=14$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because AB=6$ ，"
+    },
+    {
+     "step": 20,
+     "text": "当 $PQ=mAB$ 时， $14=6m$ ，解得 $m=\\frac {7}{3}$ ；"
+    },
+    {
+     "step": 21,
+     "text": "综上所述， $m$ 的值为 $\\frac {1}{3}$ 或 $\\frac {5}{3}$ 或 $\\frac {7}{3}$ ；"
+    },
+    {
+     "step": 22,
+     "text": "（3）解：由于 $P，Q$ 运动方向不确定，分类讨论："
+    },
+    {
+     "step": 23,
+     "text": "当点 $P，Q$ 都沿数轴正方向运动， $P$ 表示的数为 $3t$ 、 $Q$ 表示的数为 $6+t$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore PQ=\\left |{6+t-3t}\\right |=\\left |{6-2t}\\right |$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because AB=6$ ，"
+    },
+    {
+     "step": 26,
+     "text": "当 $PQ=\\frac {1}{2}AB$ 时， $\\left |{6-2t}\\right |=\\frac {1}{2}\\times 6$ ，解得 $t=\\frac {3}{2}$ 或 $t=\\frac {9}{2}$ ；"
+    },
+    {
+     "step": 27,
+     "text": "当点 $P，Q$ 都沿数轴负方向运动， $P$ 表示的数为 $-3t$ 、 $Q$ 表示的数为 $6-t$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore PQ=\\left |{6-t+3t}\\right |=\\left |{6+2t}\\right |$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because AB=6$ ，"
+    },
+    {
+     "step": 30,
+     "text": "当 $PQ=\\frac {1}{2}AB$ 时， $\\left |{6+2t}\\right |=\\frac {1}{2}\\times 6$ ，解得 $t=-\\frac {3}{2}$ （负值，舍去）或 $t=-\\frac {9}{2}$ （负值，舍去）；"
+    },
+    {
+     "step": 31,
+     "text": "当点 $P，Q$ 都沿数轴相向运动， $P$ 表示的数为 $3t$ 、 $Q$ 表示的数为 $6-t$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore PQ=\\left |{6-t-3t}\\right |=\\left |{6-4t}\\right |$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because AB=6$ ，"
+    },
+    {
+     "step": 34,
+     "text": "当 $PQ=\\frac {1}{2}AB$ 时， $\\left |{6-4t}\\right |=\\frac {1}{2}\\times 6$ ，解得 $\\mathrm{t}=\\frac {3}{4}$ 或 $t=\\frac {9}{4}$ ；"
+    },
+    {
+     "step": 35,
+     "text": "当点 $P，Q$ 都沿数轴反向运动， $P$ 表示的数为 $-3t$ 、 $Q$ 表示的数为 $6+t$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore PQ=\\left |{6+t+3t}\\right |=\\left |{6+4t}\\right |$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\because AB=6$ ，"
+    },
+    {
+     "step": 38,
+     "text": "当 $PQ=\\frac {1}{2}AB$ 时， $\\left |{6+4t}\\right |=\\frac {1}{2}\\times 6$ ，解得 $t=-\\frac {3}{4}$ （负值，舍去）或 $t=-\\frac {9}{4}$ （负值，舍去）；"
+    },
+    {
+     "step": 39,
+     "text": "综上所述，在运动过程中，若 $PQ=\\frac {1}{2}AB$ ，当点 $P，Q$ 都沿数轴正方向运动， $t=\\frac {3}{2}$ 或 $t=\\frac {9}{2}$ ；当点 $P，Q$ 都沿数轴相向运动， $\\mathrm{t}=\\frac {3}{4}$ 或 $t=\\frac {9}{4}$ ；"
+    },
+    {
+     "step": 40,
+     "text": "故答案为： $\\frac {3}{2}$ 或 $\\frac {9}{2}$ 或 $\\frac {3}{4}$ 或 $\\frac {9}{4}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数轴上两点之间的距离",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "数轴上的动点问题",
+     "绝对值方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9167c6c4e37042668bca7fff9c146f83",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，已知数轴上点 $A$ 表示的数为 $-2$ ， $B$ 是数轴上在 $A$ 右侧的一点，且 $A$ ， $B$ 两点间的距离为10．动点 $P$ 从点 $A$ 出发，以每秒3个单位长度的速度沿数轴向右匀速运动，设运动时间为 $t\\left ({t>0}\\right )$ 秒．（1）求数轴上点 $B$ 表示的数，并直接写出点 $P$ 表示的数（用含 $t$ 的代数式表示）；​​​​​​​‌（2）动点 $Q$ 从点 $B$ 出发，以每秒2个单位长度的速度沿数轴匀速运动，若点 $P$ 、 $Q$ 同时出发．求：①若点 $Q$ 沿数轴向左匀速运动，当点 $P$ 与点 $Q$ 相遇时，此时点 $P$ 表示的数；②当点 $P$ 运动多少秒时，点 $P$ 与点 $Q$ 间的距离为6个单位长度？",
+   "options": [],
+   "answer": {
+    "value": "（1） $B$ 所表示的数为 ${\\rm 8，}P$ 所表示的数为： $-2+3t$（2）①4；② $\\frac {4}{5}$ 秒或 $\\frac {16}{5}$ 秒或4秒或16秒",
+    "values": [
+     "（1） $B$ 所表示的数为 ${\\rm 8，}P$ 所表示的数为： $-2+3t$（2）①4；② $\\frac {4}{5}$ 秒或 $\\frac {16}{5}$ 秒或4秒或16秒"
+    ],
+    "expected": "（1） $B$ 所表示的数为 ${\\rm 8，}P$ 所表示的数为： $-2+3t$（2）①4；② $\\frac {4}{5}$ 秒或 $\\frac {16}{5}$ 秒或4秒或16秒",
+    "reference": "（1） $B$ 所表示的数为 ${\\rm 8，}P$ 所表示的数为： $-2+3t$（2）①4；② $\\frac {4}{5}$ 秒或 $\\frac {16}{5}$ 秒或4秒或16秒"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵点 $A$ 表示的数为 $-2$ ， $B$ 是数轴上在 $A$ 右侧的一点，且 $A$ ， $B$ 两点间的距离为10，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $-2+10=8$ ，即数轴上点 $B$ 所表示的数为8，"
+    },
+    {
+     "step": 3,
+     "text": "∵动点 $P$ 从点 $A$ 出发，以每秒3个单位长度的速度沿数轴向右匀速运动，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $P$ 所表示的数为： $-2+3t$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：①根据题意得 $10\\div \\left ({2+3}\\right )=2$ 秒， $-2+3\\times 2=4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "答：点 $P$ 表示的数是4；"
+    },
+    {
+     "step": 7,
+     "text": "②当点 $Q$ 向左运动时，"
+    },
+    {
+     "step": 8,
+     "text": "点 $P$ 不超过 $Q$ ，则 $\\left ({10-6}\\right )\\div \\left ({2+3}\\right )=\\frac {4}{5}$ 秒，"
+    },
+    {
+     "step": 9,
+     "text": "点 $P$ 超过 $Q$ ，则 $\\left ({10+6}\\right )\\div \\left ({2+3}\\right )=\\frac {16}{5}$ 秒，"
+    },
+    {
+     "step": 10,
+     "text": "当点 $Q$ 向右运动时，"
+    },
+    {
+     "step": 11,
+     "text": "点 $P$ 不超过 $Q$ ，则 $\\left ({10-6}\\right )\\div \\left ({3-2}\\right )=4$ 秒，"
+    },
+    {
+     "step": 12,
+     "text": "点 $P$ 超过 $Q$ ，则 $\\left ({10+6}\\right )\\div \\left ({3-2}\\right )=16$ 秒，"
+    },
+    {
+     "step": 13,
+     "text": "答：当点 $P$ 与点 $Q$ 间的距离为6个单位长度时，点 $P$ 的运动时间为 $\\frac {4}{5}$ 秒或 $\\frac {16}{5}$ 秒或4秒或16秒．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数轴上两点之间的距离",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "用数轴上的点表示有理数",
+     "数轴上的动点问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a2fcf24e0b4342588f451cb64fbe4e9a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "结合数轴与绝对值的知识，回答下列问题：(1)数轴上表示4和1的两点之间的距离是；​​​​​​​‌表示 $-3$ 和2的两点之间的距离是；一般地，数轴上表示数 $m$ 和 $n$ 的两点之间的距离等于 $\\left |{m-n}\\right |$ ，数轴上表示 $x$ 和 $-1$ 的两点之间的距离是；如果表示数 $a$ 和 $-2$ 的两点之间的距离是3，那么 $a=$．(2)若数轴上表示 $a$ 的点位于 $-5$ 和3之间，求 $\\left |{a+5}\\right |+\\left |{a-3}\\right |$ 的值．(3)当 $a$ 为时， $\\left |{a+4}\\right |+\\left |{a+1}\\right |+\\left |{a-3}\\right |$ 最小，最小值为．(4)若 $\\left |{x+1}\\right |+\\left |{x-2}\\right |=7$ ，请直接写出 $x$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $3$ ， $5$ ， $\\left |{x+1}\\right |$ ， $1$ 或 $-5$ ；(2)8(3) $-1$ ， $7$ ；(4) $-3$ 或 $4$ ．",
+    "values": [
+     "(1) $3$ ， $5$ ， $\\left |{x+1}\\right |$ ， $1$ 或 $-5$ ；(2)8(3) $-1$ ， $7$ ；(4) $-3$ 或 $4$ ．"
+    ],
+    "expected": "(1) $3$ ， $5$ ， $\\left |{x+1}\\right |$ ， $1$ 或 $-5$ ；(2)8(3) $-1$ ， $7$ ；(4) $-3$ 或 $4$ ．",
+    "reference": "(1) $3$ ， $5$ ， $\\left |{x+1}\\right |$ ， $1$ 或 $-5$ ；(2)8(3) $-1$ ， $7$ ；(4) $-3$ 或 $4$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：数轴上表示4和1的两点之间的距离是 $4-1=3$ ；"
+    },
+    {
+     "step": 2,
+     "text": "表示 $-3$ 和2的两点之间的距离是 $\\left |{-3-2}\\right |=5$ ；"
+    },
+    {
+     "step": 3,
+     "text": "数轴上表示 $x$ 和 $-1$ 的两点之间的距离是 $\\left |{x-\\left ({-1}\\right )}\\right |=\\left |{x+1}\\right |$ ，"
+    },
+    {
+     "step": 4,
+     "text": "如果表示数 $a$ 和 $-2$ 的两点之间的距离是3，则 $\\left |{a-\\left ({-2}\\right )}\\right |=\\left |{a+2}\\right |=3$ ，"
+    },
+    {
+     "step": 5,
+     "text": "那么 $a=1$ 或 $-5$"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $\\because $ 数轴上表示 $a$ 的点位于 $-5$ 和3之间，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore -5<x<3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore a+5>0$ ， $a-3<0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\left |{a+5}\\right |+\\left |{a-3}\\right |=a+5-a+3=8$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（3）解：当 $a\\leqslant -4$ 时， $\\left |{a+4}\\right |+\\left |{a+1}\\right |+\\left |{a-3}\\right |=-a-4-a-1-a+3=-3a-2\\geqslant 10$ ；"
+    },
+    {
+     "step": 11,
+     "text": "当 $-47$ ；"
+    },
+    {
+     "step": 12,
+     "text": "当 $a=-1$ 时， $\\left |{a+4}\\right |+\\left |{a+1}\\right |+\\left |{a-3}\\right |=a+4+a+1-a+3=a+8=7$ ；"
+    },
+    {
+     "step": 13,
+     "text": "当 $-17$ ；"
+    },
+    {
+     "step": 14,
+     "text": "当 $a\\geqslant 3$ 时， $\\left |{a+4}\\right |+\\left |{a+1}\\right |+\\left |{a-3}\\right |=a+4+a+1+a-3=3a+2\\geqslant 11$ ，"
+    },
+    {
+     "step": 15,
+     "text": "即当 $a$ 为 $-1$ 时， $\\left |{a+4}\\right |+\\left |{a+1}\\right |+\\left |{a-3}\\right |$ 最小，最小值为 $7$"
+    },
+    {
+     "step": 16,
+     "text": "（4）解：当 $x<-1$ 时， $\\left |{x+1}\\right |+\\left |{x-2}\\right |=-x-1-x+2=-2x+1=7$ ，"
+    },
+    {
+     "step": 17,
+     "text": "解得： $x=-3$ ；"
+    },
+    {
+     "step": 18,
+     "text": "当 $-1\\leqslant x\\leqslant 2$ 时， $\\left |{x+1}\\right |+\\left |{x-2}\\right |=x+1-x+2=3\\ne 7$ ，不符合题意；"
+    },
+    {
+     "step": 19,
+     "text": "当 $x>2$ 时， $\\left |{x+1}\\right |+\\left |{x-2}\\right |=x+1+x-2=2x-1=7$ ，"
+    },
+    {
+     "step": 20,
+     "text": "解得： $x=4$ ，"
+    },
+    {
+     "step": 21,
+     "text": "综上可知， $x$ 的值为 $-3$ 或 $4$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "数轴上两点之间的距离",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "绝对值的几何意义"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

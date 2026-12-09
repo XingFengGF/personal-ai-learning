@@ -1,0 +1,148 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1d41a69499b84229ab78d0ff249ef382",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "某同学在学习中构建了如图的“氮及其化合物的价、类二维关系图”，下列叙述正确的是​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "最常见的单质a是由原子构成的"
+    },
+    {
+     "key": "B",
+     "text": "物质b为空气中的主要成分"
+    },
+    {
+     "key": "C",
+     "text": "物质c可能遇酚酞溶液变红"
+    },
+    {
+     "key": "D",
+     "text": "物质d的化学式可以是NaNO_{3}"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、从元素化合价和物质类别分析，最常见的单质a为氮气，由分子构成，A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B、物质b为氧化物N_{2}O，不是空气中的主要成分，B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C、物质c中氮元素化合价为-3价，可能为NH_{3}，使酚酞变红，C正确；"
+    },
+    {
+     "step": 4,
+     "text": "D、物质d为盐，氮元素化合价为+3价，NaNO_{3}中，氮元素的化合价为+5价，D错误。"
+    },
+    {
+     "step": 5,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "常见元素的化合价",
+    "knowledge_points": [
+     "常见元素的化合价",
+     "物质化学式的推断"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0a232b702faa4a17b66374c9c16b9d17",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "二氧化铈（CeO_{2}）是一种重要的稀土氧化物。​​​​​​​‌平板电视显示屏生产过程中产生大量的废玻璃粉末（含SiO_{2}、Fe_{2}O_{3}、CeO_{2}、FeO等物质）。某学习组以此粉末为原料，设计以下工艺流程对资源进行回收，得到纯净的CeO_{2}和硫酸铁铵晶体[NH_{4}Fe（SO_{4}）_{2}·xH_{2}O]。已知：①CeO_{2}不溶于稀硫酸，也不溶于NaOH溶液；②SiO_{2}不溶于酸（氢氟酸除外）。回答下列问题：(1)稀酸A是；(2)操作①的名称为；(3)滤渣2是（填化学式）；(4)滤液2中发生反应的化学方程式为：2Ce_{2}（SO_{4}）_{3}+12NaOH+O_{2}+2甲=4Ce（OH）_{4}↓+6Na_{2}SO_{4}，甲的化学式是；(5)硫酸铁铵[NH_{4}Fe（SO_{4}）_{2}]中Fe元素的化合价为价。",
+   "options": [],
+   "answer": {
+    "value": "(1)稀硫酸(2)过滤(3)SiO_{2}(4)H_{2}O(5)+3",
+    "expected": "(1)稀硫酸(2)过滤(3)SiO_{2}(4)H_{2}O(5)+3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)"
+    },
+    {
+     "step": 2,
+     "text": "Fe_{2}O_{3}、FeO能和硫酸反应；CeO_{2}不溶于稀硫酸，SiO_{2}也不溶于酸，加入稀硫酸可将CeO_{2}和SiO_{2}与Fe_{2}O_{3}、FeO分离，且最终要得到纯净硫酸铁铵晶体，含有硫酸根，为了不引入新的杂质离子，则稀酸A是稀硫酸，故填：稀硫酸；"
+    },
+    {
+     "step": 3,
+     "text": "(2)"
+    },
+    {
+     "step": 4,
+     "text": "操作①后得到了滤渣和滤液，固液分离开，则是过滤操作；"
+    },
+    {
+     "step": 5,
+     "text": "(3)"
+    },
+    {
+     "step": 6,
+     "text": "根据上述分析，滤渣1中是CeO_{2}和SiO_{2}，滤渣1中加入稀硫酸和H_{2}O_{2}，CeO_{2}转化为Ce^{3+}存在于滤液2中，则滤渣2为SiO_{2}；"
+    },
+    {
+     "step": 7,
+     "text": "(4)"
+    },
+    {
+     "step": 8,
+     "text": "根据质量守恒定律，反应前：4个Ce、6个S、38个O、12个Na、12个H，反应后：4个Ce、6个S、40个O、12个Na、16个H，则2甲中含有4个H、2个O，则甲是H_{2}O；"
+    },
+    {
+     "step": 9,
+     "text": "(5)"
+    },
+    {
+     "step": 10,
+     "text": "硫酸铁铵中，铵根是+1价，硫酸根是-2价，设铁的化合价是x，则 $（+1）+x+（-2）\\times 2=0$ ，则x=+3。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "常见元素的化合价",
+    "knowledge_points": [
+     "常见元素的化合价",
+     "过滤操作",
+     "酸的化学性质",
+     "物质化学式的推断"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1125 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:392cff29d6c64ebb9facbf76d51a4a06",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在四边形 $ABCD$ 中，连接对角线 $AC$ ， $BD$ ，已知 $AB=AC$ ， $\\angle BAC=\\angle ADC=90{^{\\circ }}$ ，若 $BD=10$ ， $AD=6$ ，则 $AB$ 的长是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2\\sqrt {10}$",
+    "expected": "$2\\sqrt {10}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，过B作 $BE\\bot AD$ ，交 $DA$ 延长线于点E，则 $\\angle E=\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle BAC=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BAE=\\angle ACD=90{}\\degree -\\angle CAD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△ABE$ 和 ${\\rm{R}}{\\rm{t}}\\mathrm{△}CAD$ 中，"
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}\\angle E=\\angle ADC\\\\\\angle BAE=\\angle ACD\\\\AB=AC\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\vartriangle ABE≌\\vartriangle CAD\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $BE=AD=6，AE=CD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $BD=10$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}BDE$ 中， $DE=\\sqrt {BD{^{2}}-BE{^{2}}}=8$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $AE=DE-AD=2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "在Rt△ABE中， $AB=\\sqrt {AE{^{2}}+BE{^{2}}}=2\\sqrt {10}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "勾股定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:955770b6cd1e4bf7834f64ca5069df09",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\vartriangle ABC$ 中， $AD$ 平分 $∠BAC$ ，点 $D$ 是 $BC$ 的中点， $DE⊥AB$ 于点 $E$ ， $DF⊥AC$ 于点 $F$ ．求证： $\\angle B=\\angle C$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "见详解",
+    "values": [
+     "见详解"
+    ],
+    "expected": "见详解",
+    "reference": "见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明： $\\because AD$ 平分 $∠BAC$ ， $DE⊥AB$ ， $DF⊥AC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore DE=DF$ ， $\\angle BED=\\angle CFD=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because D$ 是 $BC$ 的中点，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore BD=CD．$"
+    },
+    {
+     "step": 5,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}BDE$ 和 ${\\rm{R}}{\\rm{t}}\\mathrm{△}CDF$ 中，"
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}BD=CD\\\\DE=DF\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ ${\\rm{R}}{\\rm{t}}\\mathrm{△}BDE≌{\\rm{R}}{\\rm{t}}\\mathrm{△}CDF\\left ({{\\rm{H}}{\\rm{L}}}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle B=\\angle C$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "角平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ede6421c75934fa5af3f3466fd8c61eb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，点O是等边 $\\vartriangle ABC$ 内一点， $\\angle AOB=110{}\\degree ，\\angle BOC=α$ ， $\\vartriangle ADC≌\\vartriangle BOC$ ，连接 $OD$ ．(1)求证： $△COD$ 是等边三角形；​​​​​​​‌(2)当 $AO=AD$ 时，α为多少度？",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $125{}\\degree $",
+    "values": [
+     "(1)见解析(2) $125{}\\degree $"
+    ],
+    "expected": "(1)见解析(2) $125{}\\degree $",
+    "reference": "(1)见解析(2) $125{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $\\vartriangle ABC$ 是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ACB=60{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\vartriangle ADC≌\\vartriangle BOC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $CO=CD，\\angle DCA=\\angle OCB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle DCO=\\angle ACB=60{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $△COD$ 是等边三角形．"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：∵ $\\vartriangle ADC≌\\vartriangle BOC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle ADC=\\angle BOC=α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $△COD$ 是等边三角形，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle COD=\\angle CDO=60{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle AOD=360{}\\degree -\\angle AOB-α-\\angle COD=360{}\\degree -110{}\\degree -α-60{}\\degree =190{}\\degree -α$ ， $\\angle ADO=\\angle ADC-\\angle CDO=α-60{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $AO=AD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle ADO=\\angle AOD$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $α-60{}\\degree =190{}\\degree -α$ ，"
+    },
+    {
+     "step": 15,
+     "text": "解得： $α=125{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "等腰三角形的性质",
+     "等边三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:312a23998e724772ae30f01b84a0c55c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中，若  $\\angle C=90{}\\degree $ ， $\\angle A=30{}\\degree $ ，则  $AB=2BC$ ， $AC=\\sqrt {3}BC$ ．对于 $\\vartriangle AOB$ 所在平面内的点 $P$ ，若 $\\vartriangle AOB$ 边上存在不同的两点 $M$ ， $N$ ，使点 $P$ 关于直线 $MN$ 的对称点在 $\\vartriangle AOB$ 上或其内部，则称点  $P$ 是 $\\vartriangle AOB$ 的“ $MN-$ 关联点”．在平面直角坐标系 $xOy$ 中， $A\\left ({4,0}\\right )$ ， $\\vartriangle AOB$ 是等边三角形，点 $C$  是 $OB$ 的中点，点 $D$ 是 $AB$ 边上任意一点．(1)如图 $1$ ，当点 $D$ 是边 $AB$ 的中点时，在点 $E\\left ({1,0}\\right )$ ， $F\\left ({3,3}\\right )$ ， $G\\left ({4,2}\\right )$ 中，点_是 $\\vartriangle AOB$ 的“ $CD-$ 关联点”；​​​​​​​‌(2)如图 $2$ ，当点 $D$ 在边 $AB$ 上运动时，若点  $P$ 是 $\\vartriangle AOB$ 的“ $CD-$ 关联点”，$①$ 则所有点  $P$ 的纵坐标 $t$ 的取值范围是_；$②$ 则所有点 $P$ 构成图形的周长是_；(3)当点 $D$ 在边 $AB$ 上运动时，若 $P$ 是 $\\vartriangle AOB$ 的“ $CD-$ 关联点”，且 $\\mathrm{△}PCD$ 是等边三角形，点 $P$  的坐标为 $\\left ({m,n}\\right )$ ，则 $m$ 和 $n$ 的取值范围是_．",
+   "options": [],
+   "answer": {
+    "value": "(1) $F$(2)① $\\sqrt {3}-2\\leqslant t\\leqslant 3\\sqrt {3}$ ；② $\\left ({\\frac {4}{3}+2\\sqrt {3}}\\right ){\\rm{π}}+4$(3) $0\\leqslant m\\leqslant 4$ ， $0\\leqslant n\\leqslant \\sqrt {3}$ 或 $n=2\\sqrt {3}$",
+    "values": [
+     "(1) $F$(2)① $\\sqrt {3}-2\\leqslant t\\leqslant 3\\sqrt {3}$ ；② $\\left ({\\frac {4}{3}+2\\sqrt {3}}\\right ){\\rm{π}}+4$(3) $0\\leqslant m\\leqslant 4$ ， $0\\leqslant n\\leqslant \\sqrt {3}$ 或 $n=2\\sqrt {3}$"
+    ],
+    "expected": "(1) $F$(2)① $\\sqrt {3}-2\\leqslant t\\leqslant 3\\sqrt {3}$ ；② $\\left ({\\frac {4}{3}+2\\sqrt {3}}\\right ){\\rm{π}}+4$(3) $0\\leqslant m\\leqslant 4$ ， $0\\leqslant n\\leqslant \\sqrt {3}$ 或 $n=2\\sqrt {3}$",
+    "reference": "(1) $F$(2)① $\\sqrt {3}-2\\leqslant t\\leqslant 3\\sqrt {3}$ ；② $\\left ({\\frac {4}{3}+2\\sqrt {3}}\\right ){\\rm{π}}+4$(3) $0\\leqslant m\\leqslant 4$ ， $0\\leqslant n\\leqslant \\sqrt {3}$ 或 $n=2\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $A\\left ({4,0}\\right )$ ， $\\vartriangle AOB$ 是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $OA=OB=AB=4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "过点 $B$ 作 $OA$ 的高 $BM$ ，如图所示，"
+    },
+    {
+     "step": 5,
+     "text": "依题意， $OM=2,BM=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $B\\left ({2,2\\sqrt {3}}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵点 $C$  是 $OB$ 的中点，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $C\\left ({1,\\sqrt {3}}\\right )$ ；"
+    },
+    {
+     "step": 9,
+     "text": "当点 $D$ 是边 $AB$ 的中点时，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $D\\left ({3,\\sqrt {3}}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "∴ $CD{\\rm{/\\mskip-4mu/}}OA$ ，"
+    },
+    {
+     "step": 12,
+     "text": "如图所示，作 $\\mathrm{△}OAB$ 关于 $CD$ 的轴对称图形 $\\mathrm{△}O^{′}MA^{′}$"
+    },
+    {
+     "step": 14,
+     "text": "根据定义，可得 $\\vartriangle AOB$ 的“ $CD-$ 关联点”在 $\\mathrm{△}O^{′}MA^{′}$ 内，"
+    },
+    {
+     "step": 15,
+     "text": "在点 $E\\left ({1,0}\\right )$ ， $F\\left ({3,3}\\right )$ ， $G\\left ({4,2}\\right )$ 中， $F\\left ({3,3}\\right )$ 在 $\\mathrm{△}O^{′}MA^{′}$ 内，"
+    },
+    {
+     "step": 16,
+     "text": "∴点 $F$ 是 $\\vartriangle AOB$ 的“ $CD-$ 关联点”"
+    },
+    {
+     "step": 17,
+     "text": "（2）解：如图所示，作 $\\mathrm{△}OAB$ 关于 $CD$ 的轴对称图形 $\\mathrm{△}O^{′}MA^{′}$"
+    },
+    {
+     "step": 19,
+     "text": "连接 $CA,CA^{′}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $C$ 是 $BO$ 的中点， $\\mathrm{△}OAB$ 是等边三角形，依题意 $CA=\\sqrt {3}OC=2\\sqrt {3}$"
+    },
+    {
+     "step": 21,
+     "text": "∵ $CA,CA^{′}$ 关于 $CD$ 对称，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $CA=CA^{′}=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "又 $C\\left ({1,\\sqrt {3}}\\right )$"
+    },
+    {
+     "step": 24,
+     "text": "∴当 $CA^{′}{{\\rm{/\\mskip-4mu/}}}y$ 轴时， $A^{′}$ 点的纵坐标最大，最大为 $\\sqrt {3}+2\\sqrt {3}=3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "如图所示，"
+    },
+    {
+     "step": 27,
+     "text": "同理可得，当 $CB^{′}{{\\rm{/\\mskip-4mu/}}}$  $y$ 轴时， $B^{′}$ 点的纵坐标最小，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $CB=2,C\\left ({1,\\sqrt {3}}\\right )$"
+    },
+    {
+     "step": 29,
+     "text": "∴此时 $B^{′}{\\left ({1,\\sqrt {3}-2}\\right )}$"
+    },
+    {
+     "step": 30,
+     "text": "∵点 $P$ 是 $\\vartriangle AOB$ 的“ $CD-$ 关联点”"
+    },
+    {
+     "step": 31,
+     "text": "∴所有点  $P$ 的纵坐标 $t$ 的取值范围是 $\\sqrt {3}-2\\leqslant t\\leqslant 3\\sqrt {3}$"
+    },
+    {
+     "step": 32,
+     "text": "②∵ $CB=CO$ ,"
+    },
+    {
+     "step": 33,
+     "text": "当点 $D$ 在边 $AB$ 上运动时，当点 $D$ 与 $\\mathrm{A}$ 重合，则 $\\vartriangle A^{′}O^{′}B^{′}$ 与 $\\vartriangle ABO$ 重合，"
+    },
+    {
+     "step": 34,
+     "text": "当点 $D$ 与 $B$ 重合时，如图所示， $CD$ 与 $OB$ 重合，则 $A^{′},C,A$ 三点共线，此时 $\\angle ACA^{′}=180{}\\degree $"
+    },
+    {
+     "step": 35,
+     "text": "又∵ $CA=CA^{′}=2\\sqrt {3}$"
+    },
+    {
+     "step": 36,
+     "text": "∴ $A^{′}$ 在以 $C$ 为圆心 $2\\sqrt {3}$ 为半径的半圆上运动， $O^{′},B^{′}$ 分别在 $C$ 为圆心 $2$ 为半径的圆弧上运动，"
+    },
+    {
+     "step": 38,
+     "text": "其中， $ON=OM=MA=AN=2$ ，则 $\\vartriangle CON,\\vartriangle COM$ 为等边三角形，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\angle OCM=\\angle OCN=60{}\\degree $"
+    },
+    {
+     "step": 40,
+     "text": "∵ $P$ 在 $\\vartriangle A^{′}O^{′}B^{′}$ 内部，"
+    },
+    {
+     "step": 41,
+     "text": "如图所示，阴影部分即为所有点 $P$ 的轨迹，"
+    },
+    {
+     "step": 43,
+     "text": "∴所有点 $P$ 构成图形的周长是 $\\frac {120}{360}\\times 2{\\rm{π}}\\times CO+MA+AN+\\frac {1}{2}\\times 2{\\rm{π}}\\times CA=\\frac {2}{3}{\\rm{π}}\\times 2+4+{\\rm{π}}\\times 2\\sqrt {3}=\\left ({\\frac {4}{3}+2\\sqrt {3}}\\right ){\\rm{π}}+4$"
+    },
+    {
+     "step": 44,
+     "text": "（3）如图所示，取 $AB$ 的中点 $T$ ，连接 $CT$ ，"
+    },
+    {
+     "step": 45,
+     "text": "当 $P$ 点在 $CD$ 的上方时，"
+    },
+    {
+     "step": 47,
+     "text": "∵ $A\\left ({4,0}\\right )$ ， $B\\left ({2,2\\sqrt {3}}\\right )$"
+    },
+    {
+     "step": 48,
+     "text": "∴ $T$  $\\left ({3,\\sqrt {3}}\\right )$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $CT{\\rm{/\\mskip-4mu/}}OA$"
+    },
+    {
+     "step": 50,
+     "text": "∴ $\\angle BCT=\\angle BTC=60{}\\degree $"
+    },
+    {
+     "step": 51,
+     "text": "∴ $\\vartriangle BCT$ 是等边三角形， $\\angle CTD=120{}\\degree $"
+    },
+    {
+     "step": 52,
+     "text": "又∵ $\\mathrm{△}PCD$ 是等边三角形，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $\\angle PCD=\\angle BCT=60{}\\degree $ ， $BC=CT,PC=CD$"
+    },
+    {
+     "step": 54,
+     "text": "∴ $\\angle BCP=\\angle TCD$"
+    },
+    {
+     "step": 55,
+     "text": "∴ $\\vartriangle BCP≌\\vartriangle TCD$ ， $BP=TD$ ，"
+    },
+    {
+     "step": 56,
+     "text": "∴ $\\angle CBP=\\angle CTD=120{}\\degree $"
+    },
+    {
+     "step": 57,
+     "text": "又∵ $\\angle BOA=60{}\\degree $"
+    },
+    {
+     "step": 58,
+     "text": "∴ $\\angle CBP+\\angle BOA=180{}\\degree $"
+    },
+    {
+     "step": 59,
+     "text": "∴ $BP{\\rm{/\\mskip-4mu/}}OA$ ，即 $P$ 的纵坐标为 $2\\sqrt {3}$ ，即 $n=2\\sqrt {3}$"
+    },
+    {
+     "step": 60,
+     "text": "∵ $D$ 在 $AB$ 上运动， $AB=4$ ，当 $TD=0$ 时， $BP=0$ ，"
+    },
+    {
+     "step": 61,
+     "text": "∴ $P$ 在以 $B$ 为中点，长度为 $4$ 的线段上运动，即 $P$ 的横坐标范围为 $0\\leqslant m\\leqslant 4$ ，结合（2）可知符合题意，"
+    },
+    {
+     "step": 62,
+     "text": "当 $P$ 在 $CD$ 的下方时，如图所示，连接 $CM,MT$ ，"
+    },
+    {
+     "step": 64,
+     "text": "∵ $C\\left ({1,\\sqrt {3}}\\right ),T\\left ({3,\\sqrt {3}}\\right ),M\\left ({2,0}\\right )$ ，同理可得 $\\vartriangle OCM,\\vartriangle MTA,\\vartriangle BCT$ 都是等边三角形，且边长都为 $2$"
+    },
+    {
+     "step": 65,
+     "text": "∴ $\\angle CMO=\\angle AMT=60{}\\degree $ ，则 $\\angle CMT=60{}\\degree $"
+    },
+    {
+     "step": 66,
+     "text": "又 $CT{\\rm{/\\mskip-4mu/}}OA$ ，则 $\\angle TCM=\\angle CMO=60{}\\degree $ ，"
+    },
+    {
+     "step": 67,
+     "text": "∴ $△CMT$ 是等边三角形，"
+    },
+    {
+     "step": 68,
+     "text": "∴ $CM=CT$"
+    },
+    {
+     "step": 69,
+     "text": "∵ $\\mathrm{△}PCD$ 是等边三角形，"
+    },
+    {
+     "step": 70,
+     "text": "∴ $CD=CP$ ， $\\angle DCP=60{}\\degree $"
+    },
+    {
+     "step": 71,
+     "text": "又∵ $\\angle DCP=\\angle TCM=60{}\\degree $ ，"
+    },
+    {
+     "step": 72,
+     "text": "∴ $\\angle DCT=\\angle PCM$"
+    },
+    {
+     "step": 73,
+     "text": "∴ $\\vartriangle TCD≌\\vartriangle MCP$"
+    },
+    {
+     "step": 74,
+     "text": "∴ $DT=MP$ ， $\\angle CMP=\\angle CTD=60{}\\degree $"
+    },
+    {
+     "step": 75,
+     "text": "∴ $P$ 点在 $MT$ 上运动，"
+    },
+    {
+     "step": 76,
+     "text": "由（2）可得 $P$ 点的轨迹在 $M$ 点右侧时，在 $x$ 轴的上方，"
+    },
+    {
+     "step": 77,
+     "text": "∴当 $D$ 点在 $TA$ 上运动时， $P$ 点在第四象限，不合题意，"
+    },
+    {
+     "step": 78,
+     "text": "∴ $D$ 在 $BT$ 上运动时， $P$ 点在 $MT$ 上运动，"
+    },
+    {
+     "step": 79,
+     "text": "∵ $M\\left ({2,0}\\right )$ ， $T\\left ({3,\\sqrt {3}}\\right )$"
+    },
+    {
+     "step": 80,
+     "text": "∴ $2\\leqslant m\\leqslant 3$ ， $0\\leqslant n\\leqslant \\sqrt {3}$"
+    },
+    {
+     "step": 81,
+     "text": "综上所述， $0\\leqslant m\\leqslant 4$ ， $0\\leqslant n\\leqslant \\sqrt {3}$ 或 $n=2\\sqrt {3}$"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "等边三角形的判定与性质",
+     "几何变换——轴对称综合题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2b115ec618c14bb5be9817c0fc4e5ae3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $AB=AD，AC=AE$ ，且点C在 $DE$ 上， $\\angle BAD=\\angle CAE=50{}\\degree $ ，则 $\\angle BCD=$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$50{}\\degree $ /50度",
+    "expected": "$50{}\\degree $ /50度"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because \\angle BAD=\\angle CAE=50{}\\degree $ ．"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle BAD+\\angle CAD=\\angle CAE+\\angle CAD$ ．"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle BAC=\\angle DAE$ ．"
+    },
+    {
+     "step": 4,
+     "text": "在 $\\vartriangle ABC$ 和 $\\vartriangle ADE$ 中，"
+    },
+    {
+     "step": 5,
+     "text": "$\\begin{cases}AB=AD\\\\\\angle BAC=\\angle DAE\\\\AC=AE\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\mathrm{△}ABC≌\\mathrm{△}ADE({\\rm{S}}{\\rm{A}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle B=\\angle D$ ．"
+    },
+    {
+     "step": 8,
+     "text": "$\\because $ 对顶角相等，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle B+\\angle BAD=\\angle D+\\angle BCD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle BCD=\\angle BAD=50{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:42c17e7688c74fafac477b45e71d0536",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "课本再现：（1）把两个全等的矩形 $ABCD$ 和矩形 $CEFG$ 拼成如图1的图案，则 $\\angle ACF$ 的度数为；​​​​​​​‌图1迁移应用：（2）如图2，在正方形 $ABCD$ 中，E是 $CD$ 边上一点（不与点C、D重合），连接 $BE$ ，将 $BE$ 绕点E顺时针旋转 $90{}^\\circ $ 至 $FE$ ，作射线 $FD$ 交 $BC$ 的延长线于点G，求证： $CG=BC$ ；图2拓展延伸：（3）如图3，在菱形 $ABCD$ 中， $\\angle A=120{}^\\circ $ ，E是 $CD$ 边上一点（不与点C、D重合），连接 $BE$ ，将 $BE$ 绕点E顺时针旋转 $120{}^\\circ $ 至 $FE$ ，作射线 $FD$ 交 $BC$ 的延长线于点G．图3①线段 $CG$ 与 $BC$ 的数量关系是②连接 $AG$ ，点P为 $\\vartriangle ABG$ 内一点，连接 $PA{\\rm{，}}PB{\\rm{，}}PG$ ．若 $AB=6$ ，则 $AP+BP+PG$ 的最小值为．",
+   "options": [],
+   "answer": {
+    "value": "（1）90；（2）见解析；（3）① $CG=\\frac {1}{2}BC$ ；② $3\\sqrt {19}$",
+    "values": [
+     "（1）90；（2）见解析；（3）① $CG=\\frac {1}{2}BC$ ；② $3\\sqrt {19}$"
+    ],
+    "expected": "（1）90；（2）见解析；（3）① $CG=\\frac {1}{2}BC$ ；② $3\\sqrt {19}$",
+    "reference": "（1）90；（2）见解析；（3）① $CG=\\frac {1}{2}BC$ ；② $3\\sqrt {19}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵矩形 $ABCD$ 和矩形 $CEFG$ 是全等矩形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC=CF{\\rm{，}}AD=CG{\\rm{，}}\\angle ADC=\\angle CGF=90{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ADC$ 和 ${\\rm{R}}{\\rm{t}}\\mathrm{△}CGF$ 中，"
+    },
+    {
+     "step": 4,
+     "text": "$\\begin{cases}AC{\\rm{=}}FC\\\\AD{\\rm{=}}CG\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ ${\\rm{R}}{\\rm{t}}\\vartriangle ADC≌{\\rm{R}}{\\rm{t}}\\vartriangle CGF\\left ({{\\rm{H}}{\\rm{L}}}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle ACD=\\angle GFC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle GFC+\\angle GCF=90{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle ACD+\\angle GCF=90{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ACF=90{}^\\circ $"
+    },
+    {
+     "step": 10,
+     "text": "（2）如图，过点F作 $FH\\bot CD$ 交 $CD$ 延长线于点H，"
+    },
+    {
+     "step": 12,
+     "text": "∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $CB=CD{\\rm{，}}\\angle BCD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle H=\\angle BCD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 15,
+     "text": "由旋转的性质得： $\\angle BEF=90{}^\\circ {\\rm{，}}EF=BE$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $\\angle BEC+\\angle CBE=\\angle BEC+\\angle FEH=90{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle CBE=\\angle FEH$ ，"
+    },
+    {
+     "step": 18,
+     "text": "在 $\\vartriangle BEC$ 和 $\\mathrm{△}EFH$ 中，"
+    },
+    {
+     "step": 19,
+     "text": "$\\begin{cases}\\angle CBE=\\angle HEF\\\\\\angle BCE=\\angle H\\\\BE=EF\\end{cases}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\vartriangle BEC≌\\vartriangle EFH\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $FH=CE{\\rm{，}}EH=BC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $EH=CD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $CE+DE=DE+DH$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $CE=DH$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $FH=DH$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle FDH=45{}^\\circ $ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle CDG=45{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $\\angle DCG=90{}^\\circ $ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\mathrm{△}DCG$ 是等腰直角三角形，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $CG=CD=BC$ ；"
+    },
+    {
+     "step": 31,
+     "text": "（3）①过点F作 $\\angle EFH=\\angle BEC$ ，与 $ED$ 的延长线交于点H，"
+    },
+    {
+     "step": 33,
+     "text": "∵四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $CB=CD{\\rm{，}}\\angle A=\\angle BCD=120{}^\\circ $ ，"
+    },
+    {
+     "step": 35,
+     "text": "由旋转得 $\\angle BEF=120{}^\\circ {\\rm{，}}EF=BE$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle BEC+\\angle CBE=\\angle BEC+\\angle FEH=60{}^\\circ $ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle CBE=\\angle FEH$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\vartriangle BEC≌\\vartriangle EFH\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\angle H=\\angle BCD=120{}^\\circ {\\rm{，}}EH=BC{\\rm{，}}FH=CE$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $CD=EH$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $DH=CE$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $DH=FH$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $\\angle FDH=\\angle DFH=30{}^\\circ $ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\angle CDG=30{}^\\circ $ ，"
+    },
+    {
+     "step": 45,
+     "text": "∵ $\\angle DCG=180{}^\\circ -\\angle BCD=60{}^\\circ $ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $\\angle G=90{}^\\circ $ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\mathrm{△}DCG$ 是直角三角形，"
+    },
+    {
+     "step": 48,
+     "text": "∵ $\\angle CDG=30{}^\\circ $ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $CG=\\frac {1}{2}CD=\\frac {1}{2}BC$ ，"
+    },
+    {
+     "step": 50,
+     "text": "故答案为： $CG=\\frac {1}{2}BC$ ；"
+    },
+    {
+     "step": 51,
+     "text": "②如图，把 $\\vartriangle ABP$ 绕点B逆时针旋转 $60{}^\\circ $ ，点P的对应点为点N，点A的对应点为点M，过点M作 $CB$ 的垂线交 $CB$ 的延长线于点H，则 $BN=BP，MN=AP，MB=AB=6$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $\\vartriangle PBN$ 是等边三角形，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $PN=PB,$"
+    },
+    {
+     "step": 55,
+     "text": "∴ $PA+PB+PG=PG+PN+MN$ ，"
+    },
+    {
+     "step": 56,
+     "text": "当点 $G，P，N，M$ 四点共线时， $PG+PN+MN$ 的值最小，最小值为线段 $MG$ 的长，"
+    },
+    {
+     "step": 57,
+     "text": "∵四边形 $ABCD$ 是菱形，且 $\\angle ABC=60{}^\\circ $ ，"
+    },
+    {
+     "step": 58,
+     "text": "∴ $BC=AB=6$ ， $\\angle MBC=60{}^\\circ +60{}^\\circ =120{}^\\circ $ ，"
+    },
+    {
+     "step": 59,
+     "text": "∴ $\\angle MBH=60{}^\\circ $ ，"
+    },
+    {
+     "step": 60,
+     "text": "∴ $\\angle BMH=30{}^\\circ $ ，"
+    },
+    {
+     "step": 61,
+     "text": "∴ $BH=\\frac {1}{2}MB=3$ ，"
+    },
+    {
+     "step": 62,
+     "text": "∴ $MH=\\sqrt {MB{^{2}}-MH{^{2}}}=3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 63,
+     "text": "又 $CG=\\frac {1}{2}BC=3$ ，"
+    },
+    {
+     "step": 64,
+     "text": "∴ $HG=HB+BC+CG=3+6+3=12$ ，"
+    },
+    {
+     "step": 65,
+     "text": "∴ $MG=\\sqrt {MH{^{2}}+HG{^{2}}}=\\sqrt {27+144}=3\\sqrt {19}$"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "勾股定理",
+     "四边形综合",
+     "几何变换——旋转综合题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c4776eb299e9460b944388eea3b72ef3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平行四边形 $ABCD$ 中，E,F分别是 $AD$ , $BC$ 边上的点，且 $\\angle ABE=\\angle CDF$ ．(1)求证：四边形 $BEDF$ 是平行四边形；​​​​​​​‌(2)连接 $CE$ ，若 $CE$ 平分 $\\angle DCB$ ， $DF\\bot BC$ ， $DF=4$ ， $DE=5$ ，求平行四边形 $ABCD$ 的周长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)26",
+    "values": [
+     "(1)见解析(2)26"
+    ],
+    "expected": "(1)见解析(2)26",
+    "reference": "(1)见解析(2)26"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明： $\\because $ 四边形 $ABCD$ 为平行四边形，"
+    },
+    {
+     "step": 2,
+     "text": "$∴AD\\mathrm{/\\mskip-4mu/}BC$ ， $AD=BC$ ， $\\angle A=\\angle DCF$ ， $AB=CD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\angle ABE=\\angle CDF$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\vartriangle ABE≌\\vartriangle CDF\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\mathrm{∴}AE\\mathrm{=}CF$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AD-AE=BC-CF$ ，即 $DE=BF$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because DE{\\rm{/\\mskip-4mu/}}BF$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $ 四边形 $BEDF$ 是平行四边形；"
+    },
+    {
+     "step": 9,
+     "text": "（2） $\\because $ 四边形 $BEDF$ 是平行四边形，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore BF=DE$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because $ 四边形 $ABCD$ 是平行四边形，"
+    },
+    {
+     "step": 12,
+     "text": "${\\rm .}\\therefore AB=CD，AD=BC，AD{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle DEC=\\angle ECB$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because CE$ 平分 $\\angle DCB$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore ∠DCE=∠ECB$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle DEC=\\angle DCE$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore DE=CD=5$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore BF=DE=5$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because DF\\bot BC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore CF=\\sqrt {DC{^{2}}-DF{^{2}}}=\\sqrt {5{^{2}}-4{^{2}}}=3$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore BC=BF+FC=5+3=8$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 平行四边形 $ABCD$ 的周长 $=2\\left ({BC+CD}\\right )=2\\times \\left ({8+5}\\right )=26$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "等腰三角形的判定",
+     "平行四边形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:05aa5e41bada42a7b33a61198f80144b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平面直角坐标系中，C（4，4），点B，A分别在x轴正半轴和y轴正半轴上，∠ACB＝90°，则OA＋OB＝．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "8",
+    "expected": "8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过C作CM⊥y轴于M，CN⊥x轴于N，"
+    },
+    {
+     "step": 3,
+     "text": "∵C（4，4），∴CN=CM=4，∵x轴 ${\\rm ⊥\\mathit{y}}$ 轴，∴ ${\\rm ∠\\mathit{MON}=∠\\mathit{CNO}=∠\\mathit{CMO}=90°}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\rm ∠\\mathit{MCN}=360°-90°-90°-90°=90°}$ ，则四边形MONC是正方形，∴OM=ON=CN=CM=4，"
+    },
+    {
+     "step": 5,
+     "text": "∵ ${\\rm ∠\\mathit{ACB}=90°}$ ，∴ ${\\rm ∠\\mathit{ACB}=∠\\mathit{MON}}$ ，∴ ${\\rm ∠\\mathit{MCA}=90°-∠\\mathit{ACN}，∠\\mathit{BCN}=90°-∠\\mathit{ACN}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm ∠\\mathit{ACM}=∠\\mathit{BCN}}$ ，在 ${\\rm △\\mathit{ACM}}$ 和 ${\\rm △\\mathit{BCN}}$ 中，"
+    },
+    {
+     "step": 7,
+     "text": "$\\begin{cases}\\angle ACM=\\angle BCN\\\\CM=CN\\\\\\angle CMA=\\angle CNB\\end{cases}$ ，∴ ${\\rm △\\mathit{ACM}}$ ≌ ${\\rm △\\mathit{BCN}（ASA）}$ ，∴AM=BN，"
+    },
+    {
+     "step": 8,
+     "text": "∴OA+OB=OA+ON+BN=OA+ON+AM=ON+OM=4+4=8．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的判定与性质",
+    "knowledge_points": [
+     "全等三角形的判定与性质",
+     "坐标与图形性质",
+     "正方形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

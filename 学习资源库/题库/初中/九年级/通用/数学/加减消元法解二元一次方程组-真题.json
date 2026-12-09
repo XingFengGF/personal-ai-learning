@@ -1,0 +1,117 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f47cce6e035448ad963c674e9726652f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "二元一次不等式组 $\\begin{cases}-x+y=7\\\\4x+y=17\\end{cases}$ 的解为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\begin{cases}x=2\\\\y=9\\end{cases}$",
+    "expected": "$\\begin{cases}x=2\\\\y=9\\end{cases}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\begin{cases}-x+y=7①\\\\4x+y=17②,\\end{cases}$"
+    },
+    {
+     "step": 2,
+     "text": "②-①得：5x=10，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x=2,$"
+    },
+    {
+     "step": 4,
+     "text": "把x=2代入①得： $-2+y=7，$"
+    },
+    {
+     "step": 5,
+     "text": "解得：y=9，"
+    },
+    {
+     "step": 6,
+     "text": "则原方程组的解为 $\\begin{cases}x=2\\\\y=9\\end{cases}$"
+    },
+    {
+     "step": 7,
+     "text": "故答案为： $\\begin{cases}x=2\\\\y=9\\end{cases}$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "加减消元法解二元一次方程组",
+    "knowledge_points": [
+     "加减消元法解二元一次方程组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ffb0843c3e9f4d5ba91f4d46836da4fa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "“戴口罩、勤洗手、少聚会”是新冠疫情防控的有效措施，下表为某人两次购买普通口罩和 ${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩的记录，求每个普通口罩和每个 ${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩的销售价格．购买情况普通口罩/个${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩/个支出费用/元第一次6010140第二次4030280​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "每个普通口罩1元，每个 ${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩8元",
+    "values": [
+     "每个普通口罩1元，每个 ${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩8元"
+    ],
+    "expected": "每个普通口罩1元，每个 ${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩8元",
+    "reference": "每个普通口罩1元，每个 ${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩8元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设每个普通口罩 $x$ 元，每个 ${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩 $y$ 元．"
+    },
+    {
+     "step": 2,
+     "text": "根据题意得： $\\begin{cases}60x+10y=140\\\\40x+30y=280\\end{cases}$"
+    },
+    {
+     "step": 3,
+     "text": "解得 $\\begin{cases}x=1\\\\y=8\\end{cases}$"
+    },
+    {
+     "step": 4,
+     "text": "答：每个普通口罩1元，每个 ${\\rm{N}}{\\rm{9}}{\\rm{5}}$ 口罩8元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "加减消元法解二元一次方程组",
+    "knowledge_points": [
+     "加减消元法解二元一次方程组",
+     "表格或图示问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

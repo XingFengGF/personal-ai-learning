@@ -1,0 +1,64 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:693e22ac1cc64d7d98983a54bd9468ae",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某直播平台为备战“618”，准备代销进价为10元/本的精美手账本，根据品牌方要求，销售价不低于进价，且不高于进价的2倍．试销期间的数据显示：若刚好以进价出售，日销量为60本，当价格每提升1元时，日销量则下降2本．（1）直接写出日销量 $y$ 与销售单价 $x$ 的函数解析式；​​​​​​​‌（2）手账本销售单价定为多少元时，所获日销售利润最大？最大利润是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=-2x+80\\left ({10\\leqslant x\\leqslant 20}\\right )$（2）手账本单价为20元／本时，所获日销售利润最大，最大利润是400元",
+    "values": [
+     "（1） $y=-2x+80\\left ({10\\leqslant x\\leqslant 20}\\right )$（2）手账本单价为20元／本时，所获日销售利润最大，最大利润是400元"
+    ],
+    "expected": "（1） $y=-2x+80\\left ({10\\leqslant x\\leqslant 20}\\right )$（2）手账本单价为20元／本时，所获日销售利润最大，最大利润是400元",
+    "reference": "（1） $y=-2x+80\\left ({10\\leqslant x\\leqslant 20}\\right )$（2）手账本单价为20元／本时，所获日销售利润最大，最大利润是400元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据题意可得， $y=60-2\\left ({x-10}\\right )$ ，其中 $10\\leqslant x\\leqslant 20$ ，"
+    },
+    {
+     "step": 2,
+     "text": "即 $y=-2x+80\\left ({10\\leqslant x\\leqslant 20}\\right )$ ．"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：设利润为 $w$ ，则 $w=\\left ({x-10}\\right )\\left ({-2x+80}\\right )=-2{\\left({x-25}\\right)^{2}}+450$ ，"
+    },
+    {
+     "step": 4,
+     "text": "当 $x<25$ 时， $w$ 随 $x$ 的增大而增大，"
+    },
+    {
+     "step": 5,
+     "text": "故当 $x=20$ 时， $w$ 有最大值，最大值是400．"
+    },
+    {
+     "step": 6,
+     "text": "则当手账本单价为20元／本时，所获日销售利润最大，最大利润是400元"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "销售问题",
+    "knowledge_points": [
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

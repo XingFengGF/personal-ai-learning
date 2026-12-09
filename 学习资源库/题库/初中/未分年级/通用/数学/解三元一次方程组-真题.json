@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:d76bc00d030149059628a06fe5339748",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "电影票有$$10$$元、$$15$$元、$$20$$元三种票价，班长用$$500$$元买了$$30$$张电影票，其中票价为$$20$$元的比票价为$$10$$元的多（~ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$20$$张"
+    },
+    {
+     "key": "B",
+     "text": "$$15$$张"
+    },
+    {
+     "key": "C",
+     "text": "$$10$$张"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$张"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设购买$$10$$元、$$15$$元、$$20$$元的电影票分别为$$x$$、$$y$$、$$z$$张，  则根据题意，得$$\\begin{cases}\\textasciitilde x+y+z=10 ①   \\textasciitilde10x+15y+20z=500 ②\\end{cases}$$，  方法一：①$$-$$②$$\\times 10$$得，  $$5y+10z=200$$，  ∴$$z=\\frac{40-y}{2}=20-\\frac{y}{2}$$．  ①$$\\times 20-$$②得，  $$10x+5y=100$$，  ∴$$x=\\frac{20-y}{2}=10-\\frac{y}{2}$$．  方法二：②$$-$$①$$\\times 15$$得，  $$-5x+5z=50$$  ∴$$z-x=10$$．  ∴票价为$$20$$元的比票价为$$10$$元的多$$10$$张．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "解三元一次方程组",
+    "knowledge_points": [
+     "解三元一次方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814d56502a014d67871c8a2123",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "红光中学初一年级有$$3$$个班，已知一班、二班的平均人数与三班人数之和为$$45$$，二班、三班的平均人数与一班人数之和为$$48$$，一班、三班的平均人数与二班人数之和为$$47$$．则三个班的总人数为（~ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$68$$"
+    },
+    {
+     "key": "B",
+     "text": "$$70$$"
+    },
+    {
+     "key": "C",
+     "text": "$$72$$"
+    },
+    {
+     "key": "D",
+     "text": "$$74$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设一班、二班、三班的人数分别为$$x$$、$$y$$、$$z$$．  由题意，得$$\\left { \\begin{array} ~\\&\\dfrac{x+y}{2}+z=45    \\dfrac{y+z}{2}+x=48    \\dfrac{x+z}{2}+y=47   \\end{array} \\right.$$，  三式相加，得$$2(x+y+z)=140$$，  ∴$$x+y+z=70$$．  答：三个班的总人数为$$70$$人．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "解三元一次方程组",
+    "knowledge_points": [
+     "解三元一次方程组"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:c1cee196695047bfb1bd528eaf1181fd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$x\\ne-1$$，$$0$$，$$1$$，则$$\\frac{x-1}{\\textbar x-1\\textbar}+\\frac{\\textbar x\\textbar}{x}+\\frac{x+1}{\\textbar x+1\\textbar}$$的值可能是（ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "比$$3$$大的数"
+    },
+    {
+     "key": "B",
+     "text": "比$$-3$$小的数"
+    },
+    {
+     "key": "C",
+     "text": "$$\\pm1$$，$$\\pm3$$"
+    },
+    {
+     "key": "D",
+     "text": "比$$-3$$大，并且比$$3$$小的数"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$x ~\\textless{} ~-1$$时，$$\\frac{x-1}{\\textbar x-1\\textbar}+\\frac{\\textbar x\\textbar}{x}+\\frac{x+1}{\\textbar x+1\\textbar}=-1-1-1=-3$$，  当$$-1 ~\\textless{} ~x ~\\textless{} ~0$$时，$$\\frac{x-1}{\\textbar x-1\\textbar}+\\frac{\\textbar x\\textbar}{x}+\\frac{x+1}{\\textbar x+1\\textbar}=-1-1+1=-1$$，  当$$x\\textgreater1$$时，$$\\frac{x-1}{\\textbar x-1\\textbar}+\\frac{\\textbar x\\textbar}{x}+\\frac{x+1}{\\textbar x+1\\textbar}=1+1+1=3$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分类讨论思想",
+    "knowledge_points": [
+     "分类讨论思想"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:763bb39db02c4e47b1b29c9bf74ea4e0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "满足等式$${{\\left( 2-m \\right)}^{{{m}^{2}}-m-2}}=1$$的所有实数$$m$$的和为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3$$"
+    },
+    {
+     "key": "B",
+     "text": "$$4$$"
+    },
+    {
+     "key": "C",
+     "text": "$$5$$"
+    },
+    {
+     "key": "D",
+     "text": "$$6$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分三种情况进行讨论：  ①若$$2-m=1$$，即$$m=1$$时，满足已知等式；  ②若$$2-m=-1$$，即$$m=3$$时，  $${{\\left( 2-m \\right)}^{{{m}^{2}}-m-2}}={{(-1)}^{4}}=1$$满足已知等式；  ③若$$2-m\\ne \\pm 1$$，即$$m\\ne 1$$且$$m\\ne 3$$时，  由已知，得$$\\begin{cases}2-m\\ne 0    {{m}^{2}}-m-2=0 \\end{cases}$$，解得$$m=-1$$，  所以满足等式$${{\\left( 2-m \\right)}^{{{m}^{2}}-m-2}}=1$$的所有实数$$m$$的和$$1+3+(-1)=3$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分类讨论思想",
+    "knowledge_points": [
+     "分类讨论思想"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ea96a2af3d414fb9a73009b5f3257e95",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "北京居民生活用水实行阶梯价格制度，按年度用水量计算，将居民家庭全年用水量划分为三档，水价分档递增．2023年最新收费标准如下：阶梯户年用水量（单位：立方米）水价（单位：元/立方米）第一阶梯0−180（含）5第二阶梯181−260（含）7第三阶梯260以上9(1)若A家庭2023年用水量为200立方米，则该家庭应交水费元；​​​​​​​‌(2)若B家庭2023年水费为1838元，则该家庭年用水量为多少立方米？（列方程解答）",
+   "options": [],
+   "answer": {
+    "value": "(1)1040(2)302立方米",
+    "values": [
+     "(1)1040(2)302立方米"
+    ],
+    "expected": "(1)1040(2)302立方米",
+    "reference": "(1)1040(2)302立方米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $180\\times 5+7\\times \\left ({200-180}\\right )=1040$ （元），"
+    },
+    {
+     "step": 2,
+     "text": "故此题答案为：1040；"
+    },
+    {
+     "step": 3,
+     "text": "（2）设该家庭年用水量为x立方米，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $180\\times 5+7\\times \\left ({260-180}\\right )=1460<1838$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x>260$ ，"
+    },
+    {
+     "step": 6,
+     "text": "则： $180\\times 5+7\\times \\left ({260-180}\\right )+9\\left ({x-260}\\right )=1838$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得： $x=302$ ，"
+    },
+    {
+     "step": 8,
+     "text": "答：该家庭年用水量为302立方米．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "分段计费问题",
+    "knowledge_points": [
+     "分段计费问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dde43d06e3074a89af8916f6bda081a4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某市居民使用自来水按如下标准收费（水费按月缴纳）：户月用水量单价不超过 $12{\\rm{m}}{^{3}}$ 的部分$a元/{\\rm{m}}{^{3}}$超过 $12{\\rm{m}}{^{3}}$ 但不超过 $20{\\rm{m}}{^{3}}$ 的部分$1.​​​​​​​‌5a元/{\\rm{m}}{^{3}}$超过 $20{\\rm{m}}{^{3}}$ 的部分$2a元/{\\rm{m}}{^{3}}$(1)当 $a=2$ 时，某用户一个月用了 $16{\\rm{m}}{^{3}}$ 水，求该用户这个月应缴纳的水费．(2)设某户月用水量为 $n$ 立方米，当 $n>20$ 时，则该用户应缴纳的水费．（用含有 $a、n$ 的整式表示）．(3)当 $a=2$ 时，甲、乙两用户一个月共用水 $40{\\rm{m}}{^{3}}$ ，已知甲用户缴纳的水费超过了 $24$ 元，设甲用户这个月用水 $x{\\rm{m}}{^{3}}$ ，试求甲、乙两用户一个月共缴纳的水费（用含 $x$ 的整式表示）．",
+   "options": [],
+   "answer": {
+    "value": "(1) $36$ 元(2) $\\left ({2na-16a}\\right )$ 元(3)当 $12<x\\leqslant 20$ 时，共缴纳的水费 $\\left ({116-x}\\right )$ 元；当 $20<x\\leqslant 28$ 时，共缴纳的水费 $\\left ({x+76}\\right )$ 元；当 $28<x\\leqslant 40$ 时，共缴纳的水费 $\\left ({2x+48}\\right )$ 元",
+    "values": [
+     "(1) $36$ 元(2) $\\left ({2na-16a}\\right )$ 元(3)当 $12<x\\leqslant 20$ 时，共缴纳的水费 $\\left ({116-x}\\right )$ 元；当 $20<x\\leqslant 28$ 时，共缴纳的水费 $\\left ({x+76}\\right )$ 元；当 $28<x\\leqslant 40$ 时，共缴纳的水费 $\\left ({2x+48}\\right )$ 元"
+    ],
+    "expected": "(1) $36$ 元(2) $\\left ({2na-16a}\\right )$ 元(3)当 $12<x\\leqslant 20$ 时，共缴纳的水费 $\\left ({116-x}\\right )$ 元；当 $20<x\\leqslant 28$ 时，共缴纳的水费 $\\left ({x+76}\\right )$ 元；当 $28<x\\leqslant 40$ 时，共缴纳的水费 $\\left ({2x+48}\\right )$ 元",
+    "reference": "(1) $36$ 元(2) $\\left ({2na-16a}\\right )$ 元(3)当 $12<x\\leqslant 20$ 时，共缴纳的水费 $\\left ({116-x}\\right )$ 元；当 $20<x\\leqslant 28$ 时，共缴纳的水费 $\\left ({x+76}\\right )$ 元；当 $28<x\\leqslant 40$ 时，共缴纳的水费 $\\left ({2x+48}\\right )$ 元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：当 $a=2$ 时， $2\\times 12+2\\times 1.5\\times \\left ({16-12}\\right )=24+12=36$ ，"
+    },
+    {
+     "step": 2,
+     "text": "答：该用户这个月应缴纳 $36$ 元水费；"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：当 $n>20$ 时，该用户应缴纳的水费为："
+    },
+    {
+     "step": 4,
+     "text": "$12a+1.5a\\times \\left ({20-12}\\right )+2a\\times \\left ({n-20}\\right )=12a+12a+2na-40a=\\left ({2na-16a}\\right )$ 元；"
+    },
+    {
+     "step": 5,
+     "text": "（3）解：∵甲用户缴纳的水费超过了 $24$ 元，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $x>12$ ，"
+    },
+    {
+     "step": 7,
+     "text": "①当 $12<x\\leqslant 20$ 时， $20\\leqslant 40-x<28$ ，"
+    },
+    {
+     "step": 8,
+     "text": "甲用户缴纳的水费为 $2\\times 12+3\\times \\left ({x-12}\\right )=3x-12$ ，"
+    },
+    {
+     "step": 9,
+     "text": "乙用户缴纳的水费为 $12\\times 2+8\\times 3+4\\times \\left ({40-x-20}\\right )=128-4x$ ，"
+    },
+    {
+     "step": 10,
+     "text": "甲乙共缴纳的水费为 $3x-12+128-4x=\\left ({116-x}\\right )$ 元；"
+    },
+    {
+     "step": 11,
+     "text": "②当 $20<x\\leqslant 28$ 时， $12<40-x\\leqslant 20$ ，"
+    },
+    {
+     "step": 12,
+     "text": "甲用户缴纳的水费为 $2\\times 12+3\\times 8+4\\left ({x-20}\\right )=4x-32$ ，"
+    },
+    {
+     "step": 13,
+     "text": "乙用户缴纳的水费为 $2\\times 12+3\\times \\left ({40-x-12}\\right )=108-3x$ ，"
+    },
+    {
+     "step": 14,
+     "text": "甲乙共缴纳的水费为 $4x-32+108-3x=\\left ({x+76}\\right )$ 元；"
+    },
+    {
+     "step": 15,
+     "text": "③当 $28<x\\leqslant 40$ 时， $0<40-x\\leqslant 12$ ，"
+    },
+    {
+     "step": 16,
+     "text": "甲用户缴纳的水费为 $2\\times 12+3\\times 8+4\\times \\left ({x-20}\\right )=4x-32$ ，"
+    },
+    {
+     "step": 17,
+     "text": "乙用户缴纳的水费为 $2\\times \\left ({40-x}\\right )=80-2x$ ，"
+    },
+    {
+     "step": 18,
+     "text": "甲乙共缴纳的水费为 $4x-32+80-2x=\\left ({2x+48}\\right )$ 元；"
+    },
+    {
+     "step": 19,
+     "text": "答：当 $12<x\\leqslant 20$ 时，共缴纳的水费 $\\left ({116-x}\\right )$ 元；当 $20<x\\leqslant 28$ 时，共缴纳的水费 $\\left ({x+76}\\right )$ 元；当 $28<x\\leqslant 40$ 时，共缴纳的水费 $\\left ({2x+48}\\right )$ 元．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "分段计费问题",
+    "knowledge_points": [
+     "分段计费问题",
+     "有理数的混合运算",
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

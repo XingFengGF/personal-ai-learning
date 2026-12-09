@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:a4807cf7cac54265904f0c80c5f0a8c5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$b \\textless{} 0$$，$$0 \\textless{} \\textbar a\\textbar{} \\textless{} \\textbar b\\textbar{} \\textless{} \\textbar c\\textbar$$，且$$\\sqrt{\\frac{a{{b}^{2}}}{c}}=\\frac{b}{c}\\sqrt{ac}$$，则$$abc$$的大小顺序是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a \\textless{} b \\textless{} c$$"
+    },
+    {
+     "key": "B",
+     "text": "$$c \\textless{} b \\textless{} a$$"
+    },
+    {
+     "key": "C",
+     "text": "$$b \\textless{} a \\textless{} c$$"
+    },
+    {
+     "key": "D",
+     "text": "$$b \\textless{} c \\textless{} a$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意$$\\frac{b}{c}\\textgreater0$$，$$b \\textless{} 0$$，所以得到$$c \\textless{} 0$$，又$$ac\\textgreater0$$，$$c \\textless{} 0$$，可以得到$$a \\textless{} 0$$  所以$$a$$，$$b$$，$$c \\textless{} 0$$而$$0 \\textless{} \\textbar a\\textbar{} \\textless{} \\textbar b\\textbar{} \\textless{} \\textbar c\\textbar$$，故$$c \\textless{} b \\textless{} a$$选B"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "实数基础运算",
+    "knowledge_points": [
+     "实数基础运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8596dd213b9d4a9c9286fce6d168223a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "满足$$\\left\\textbar{} \\left\\textbar{} x-1 \\right\\textbar-\\left\\textbar{} x \\right\\textbar-\\left\\textbar{} x-1 \\right\\textbar+\\left\\textbar{} x \\right\\textbar=1$$的$$x$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\pm \\frac{1}{4}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{3}{4}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\pm \\frac{3}{4}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$x\\leqslant 0$$，原方程为：$$\\left\\textbar{} (-x+1)-(-x) \\right\\textbar-(-x+1)+(-x)=1$$，  即$$1+x-1-x=1$$，无解；  当$$0 ~\\textless{} ~x\\leqslant 1$$，原方程为：$$\\left\\textbar{} (1-x)-x \\right\\textbar-(1-x)+x=1$$，  即$$\\left\\textbar{} 1-2x \\right\\textbar-1+2x=1$$，这种情况下当$$0 ~\\textless{} ~x\\leqslant \\frac{1}{2}$$ 时，$$1-2x-1+2x=1$$无解；  当$$\\frac{1}{2} ~\\textless{} ~x\\leqslant 1$$，$$2x-1-1+2x=1$$，$$x=\\frac{3}{4}$$；  当$$x ~\\textless{} ~1$$，原方程为：$$\\left\\textbar{} (x-1)-x \\right\\textbar-(x-1)+x=1$$，  即$$1-(x-1)+x=1$$，无解．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "含绝对值的一元一次方程",
+    "knowledge_points": [
+     "含绝对值的一元一次方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

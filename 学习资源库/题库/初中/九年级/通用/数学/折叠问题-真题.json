@@ -1,0 +1,1256 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f65158937d3e4cff9ab145997eded35e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，以矩形ABOD的两边OD、OB为坐标轴建立直角坐标系，若E是AD的中点，将△ABE沿BE折叠后得到△GBE，延长BG交OD于F点．若OF＝1，FD＝2，则G点的坐标为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "( $\\frac {3}{5}$ ， $\\frac {2\\sqrt {6}}{5}$ )"
+    },
+    {
+     "key": "B",
+     "text": "( $\\frac {3}{5}$ ， $\\frac {4\\sqrt {6}}{5}$ )"
+    },
+    {
+     "key": "C",
+     "text": "( $\\frac {2}{5}$ ， $\\frac {4\\sqrt {6}}{5}$ )"
+    },
+    {
+     "key": "D",
+     "text": "( $\\frac {2}{5}$ ， $\\frac {3\\sqrt {6}}{5}$ )"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连结EF，作GH⊥x轴于H，如图，"
+    },
+    {
+     "step": 2,
+     "text": "∵四边形ABOD为矩形，"
+    },
+    {
+     "step": 3,
+     "text": "∴AB=OD=OF+FD=1+2=3．"
+    },
+    {
+     "step": 4,
+     "text": "∵△ABE沿BE折叠后得到△GBE，"
+    },
+    {
+     "step": 5,
+     "text": "∴BA=BG=3，EA=EG，∠BGE=∠A=90°．"
+    },
+    {
+     "step": 6,
+     "text": "∵点E为AD的中点，"
+    },
+    {
+     "step": 7,
+     "text": "∴AE=DE，"
+    },
+    {
+     "step": 8,
+     "text": "∴GE=DE．"
+    },
+    {
+     "step": 9,
+     "text": "在Rt△DEF和Rt△GEF中，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\begin{cases}ED=EG\\\\EF=EF\\end{cases}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴Rt△DEF≌Rt△GEF（HL），"
+    },
+    {
+     "step": 12,
+     "text": "∴FD=FG=2，"
+    },
+    {
+     "step": 13,
+     "text": "∴BF=BG+GF=3+2=5．"
+    },
+    {
+     "step": 14,
+     "text": "在Rt△OBF中，OF=1，BF=5，"
+    },
+    {
+     "step": 15,
+     "text": "∴OB$=\\sqrt {BF{^{2}}-OF{^{2}}}=2\\sqrt {6}$ ．"
+    },
+    {
+     "step": 16,
+     "text": "∵GH∥OB，"
+    },
+    {
+     "step": 17,
+     "text": "∴△FGH∽△FBO，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\frac {GH}{OB}=\\frac {FH}{OF}=\\frac {FG}{FB}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "即 $\\frac {GH}{2\\sqrt {6}}=\\frac {FH}{1}=\\frac {2}{5}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴GH$=\\frac {4\\sqrt {6}}{5}$ ，FH$=\\frac {2}{5}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴OH=OF﹣HF=1 $-\\frac {2}{5}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴G点坐标为（ $\\frac {3}{5}，\\frac {4\\sqrt {6}}{5}$ ）．"
+    },
+    {
+     "step": 23,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "矩形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ca11ac05119e41fda41a934354d10c7b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在矩形 $ABCD$ 中， $AB=6$ ， $AD=8$ ，点 $E$ 是边 $AD$ 上的一个动点，把 $\\vartriangle BAE$ 沿 $BE$ 折叠，点A落在 $A^{′}$ 处，如果 $A^{′}$ 恰在矩形的对角线上，则 $AE$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$3$ 或 $4.5$",
+    "expected": "$3$ 或 $4.5$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $ 四边形 $ABCD$ 是矩形， $AB=6$ ， $AD=8$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore ∠A=90{}^\\circ $ ， $BD=$  $\\sqrt {\\hspace{-0.5em}\\begin{array}{l}AB{^{2}}+AD{^{2}}\\end{array}\\hspace{-0.5em}}=\\sqrt {6{^{2}}+8{^{2}}}=10$ ，"
+    },
+    {
+     "step": 3,
+     "text": "当 $A^{′}$ 在 $BD$ 上时，如图 $1$ 所示："
+    },
+    {
+     "step": 5,
+     "text": "设 $AE=x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "由翻折的性质得： $E$  $A^{′}$  $=AE=x$ ， $B$  $A^{′}$  $=AB=6$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore ED=8-x$ ， $∠E$  $A^{′}$  $D=∠A=90{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $A^{′}$  $D=$  $BD-BA^{′}=10-6=4$  ，"
+    },
+    {
+     "step": 9,
+     "text": "在 $Rt\\vartriangle E$  $A^{′}$  $D$ 中，"
+    },
+    {
+     "step": 10,
+     "text": "$x{^{2}}+4{^{2}}=(8-x){^{2}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得： $x=3$  ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore AE=3$ ；"
+    },
+    {
+     "step": 13,
+     "text": "当点 $A^{′}$ 在 $AC$ 上时，如图 $2$ 所示："
+    },
+    {
+     "step": 15,
+     "text": "由翻折的性质得： $BE$ 垂直平分 $A$  $A^{′}$ ， $AC=10$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because $  $\\angle BAG=\\angle CAB$ ， $\\angle AGB=\\angle ABC=90{}^\\circ $"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  $\\vartriangle AGB∽\\vartriangle ABC$"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $\\frac {AG}{AB}=\\frac {AB}{AC}$"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore AB{^{2}}=AG\\cdot AC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore AG=$  $3.6$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because ∠AGE=∠D=90{}^\\circ $ ， $∠EAG=∠CAD$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\vartriangle AEG∽\\vartriangle ACD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {AE}{AC}=\\frac {AG}{AD}$ ，即 $\\frac {AE}{10}=\\frac {AG}{8}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore AG=$  $\\frac {4}{5}$  $AE=$  $3.6$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore AE=4.5$ ．"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore AE$ 的长为 $4.5$ 或 $3$ ．"
+    },
+    {
+     "step": 27,
+     "text": "故此题答案为 $3$ 或 $4.5$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "矩形的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:55a86052de1e40f3a83c6e642ef74b9b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，菱形 $ABCD$ 的对角线 $AC$ ， $BD$ 交于点 $O$ ．（1）如图1，过菱形 $ABCD$ 的顶点 $A$ 作 $AE\\bot BC$ 于点 $E$ ，交 $OB$ 于点 $H$ ，若 $AB=AC=6$ ，求 $\\vartriangle ABH$ 的面积；​​​​​​​‌（2）如图2，过菱形 $ABCD$ 的顶点 $A$ 作 $AF\\bot AD$ ，且 $AF=AD$ ．线段 $AF$ 交 $OB$ 于点 $H$ ．交 $BC$ 于点 $E$ ．当 $D$ ， $C$ ， $F$ 三点在同一直线上时，请用等式表示线段 $OH$ 、 $BH$ 之间的数量关系，并证明；（3）如图3，菱形 $ABCD$ 中， $\\angle ABC=45{}\\degree $ ．点 $P$ 为直线 $AD$ 上的动点，连接 $BP$ ，将线段 $BP$ 绕点 $B$ 逆时针旋转 $60{}\\degree $ 得到线段 $BQ$ ，连接 $AQ$ ，当线段 $AQ$ 的长度最小时，将 $\\vartriangle BAQ$ 沿直线 $AB$ 翻折得到 $△BAQ^{′}$ ，若延长 $AQ^{′}$ 与 $BC$ 、 $CD$ 所在的直线分别交于点M，N，直接写出 $\\frac {MN}{MC}$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $3\\sqrt {3}$（2） $BH=\\left ({2+2\\sqrt {2}}\\right )OH$ ，理由见详解（3） $\\sqrt {3}-1$",
+    "values": [
+     "（1） $3\\sqrt {3}$（2） $BH=\\left ({2+2\\sqrt {2}}\\right )OH$ ，理由见详解（3） $\\sqrt {3}-1$"
+    ],
+    "expected": "（1） $3\\sqrt {3}$（2） $BH=\\left ({2+2\\sqrt {2}}\\right )OH$ ，理由见详解（3） $\\sqrt {3}-1$",
+    "reference": "（1） $3\\sqrt {3}$（2） $BH=\\left ({2+2\\sqrt {2}}\\right )OH$ ，理由见详解（3） $\\sqrt {3}-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $ 四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AB=BC=CD=AD$ ， $AC⊥BD$ ， $OA=OC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because AB=AC=6$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AB=AC=BC=6$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore ΔABC$ 是等边三角形，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because AE\\bot CB$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle OAH=\\angle BAE=30{}\\degree $"
+    },
+    {
+     "step": 8,
+     "text": "$\\because AO=OC=3$ ， $BO=\\sqrt {3}AO=3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore OH=AO\\cdot {\\tan}30{}\\degree =\\sqrt {3}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore BH=BO-HO=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore S{{}_{△ABH}}=\\frac {1}{2}BH\\cdot AO=\\frac {1}{2}\\times 2\\sqrt {3}\\times 3=3\\sqrt {3}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2）解： $BH=\\left ({2+2\\sqrt {2}}\\right )OH$ ，理由如下："
+    },
+    {
+     "step": 13,
+     "text": "如图，连接 $CH$ ，在 $OC$ 上取一点 $Q$ ，使得 $OH=OQ$ ，连接 $HQ$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because AD\\bot AD$ ， $AD=AF$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle ADF=\\angle F=45{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because $ 四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\angle ABC=\\angle ADC=45{}\\degree $ ， $AD/\\mskip-4mu/CB$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore {\\rm{A}}{\\rm{E}}\\bot {\\rm{B}}{\\rm{C}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\angle AEB=\\angle AEC=90{}\\degree $ ， $AE=BE$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because DA=DC$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\angle DAC=\\angle DCA=67.5{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle EAC=\\angle EBH=22.5{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore △BEH≌△AEC({\\rm{A}}{\\rm{S}}{\\rm{A}})$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore BH=AC=2OC$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because BD$ 垂直平分线段 $AC$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore HA=HC$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore \\angle HCA=\\angle HAC=22.5{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because OQ=OH$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore \\angle OHQ=\\angle OQH=45{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\because \\angle OQH=\\angle QHC+\\angle QCH$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore \\angle QHC=\\angle HCQ=22.5{}\\degree $ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore QH=QC=\\sqrt {2}OH$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore OC=OH+CQ=OH+\\sqrt {2}OH$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore BH=AC=2OC=\\left ({2+2\\sqrt {2}}\\right )OH$ ；"
+    },
+    {
+     "step": 35,
+     "text": "（3）解：如图，以 $AB$ 为边向下作等边 $\\vartriangle ABT$ ，连接 $PT$ ，过点 $T$ 作 $TH\\bot AD$ 于点 $H$ ，在 $TH$ 上取一点 $J$ ，使得 $AJ=JT$ ．"
+    },
+    {
+     "step": 36,
+     "text": "$\\because \\angle PBQ=\\angle ABT=60{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore \\angle ABQ=\\angle TBP$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\because BP=BQ$ ， $BA=BT$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore △ABQ≌△PBT({\\rm{S}}{\\rm{A}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore AQ=PT$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore $ 当 $TP$ 与 $TH$ 重合时， $TP$ 的值最小，此时 $AQ$ 的值最小．"
+    },
+    {
+     "step": 42,
+     "text": "$\\because $ 四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore AD\\mathrm{/\\mskip-4mu/}CB$ ，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore \\angle BAD+\\angle ABC=180{}\\degree $ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\because \\angle ABC=45{}\\degree $ ， $\\angle BAT=60{}\\degree $ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore \\angle BAD=135{}\\degree $ ， $\\angle TAH=75{}\\degree $ ，"
+    },
+    {
+     "step": 47,
+     "text": "$\\because \\angle AHT=90{}\\degree $ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore \\angle ATH=15{}\\degree $ ，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore \\angle BAQ=\\angle BTH=60{}\\degree +15{}\\degree =75{}\\degree $ ．"
+    },
+    {
+     "step": 50,
+     "text": "如图，过点 $N$ 作 $NE\\bot AD$ 交于点 $E$ ，"
+    },
+    {
+     "step": 52,
+     "text": "根据折叠可得 $\\angle QAB=\\angle Q^{′}AB=75{}\\degree $ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore \\angle Q^{′}AD=\\angle BAD-\\angle Q^{′}AB=135{}\\degree -75{}\\degree =60{}\\degree $ ，"
+    },
+    {
+     "step": 54,
+     "text": "$\\because MC\\mathrm{/\\mskip-4mu/}AD$ ，"
+    },
+    {
+     "step": 55,
+     "text": "$\\therefore △NAD∽△NMC$ ，"
+    },
+    {
+     "step": 56,
+     "text": "$\\therefore \\frac {MN}{MC}=\\frac {NA}{AD}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "设 $AE=a$ ，则 $EN=\\sqrt {3}a$ ， $AN=2a$ ，"
+    },
+    {
+     "step": 58,
+     "text": "$\\because \\angle EDC=45{}\\degree $ ，"
+    },
+    {
+     "step": 59,
+     "text": "$\\therefore ED=EN=\\sqrt {3}a$ ，"
+    },
+    {
+     "step": 60,
+     "text": "$\\therefore \\frac {MN}{MC}=\\frac {NA}{AD}=\\frac {2a}{a+\\sqrt {3}a}=\\sqrt {3}-1$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "菱形的性质",
+     "旋转的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fd993c893bf4414a84bba0a157b563d1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB\\mathrm{=}90{}\\degree $ ， $\\angle B=45{}\\degree $ ， $BC=3{\\rm ，\\mathit{D}}$ 是边 $AB$ 上的一点，将 $\\mathrm{△}BCD$ 沿直线 $CD$ 翻折，使点B落在点 $B{{}_{1}}$ 的位置，若 $B{{}_{1}}D\\bot BC$ ，则 $\\angle BCB{{}_{1}}=$${}\\degree $ ， $BD=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$45{}\\degree $       $3\\sqrt {2}-3$",
+    "expected": "$45{}\\degree $       $3\\sqrt {2}-3$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图：延长 $B{{}_{1}}D$ 交 $BC$ 于E，过C作 $CF\\bot AB$ ，则 $\\angle BCF=45{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle B=45{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BDE=45{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle B{{}_{1}}DF=45{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵将 $\\mathrm{△}BCD$ 沿直线 $CD$ 翻折，使点B落在点 $B{{}_{1}}$ 的位置，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle B{{}_{1}}=\\angle B=45{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle B{{}_{1}}DF+\\angle B{{}_{1}}=90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $CB{{}_{1}}\\bot AB$ ，即 $CB{{}_{1}}$ 与 $CF$ 重合，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle BCB{{}_{1}}=\\angle BCF=45{}\\degree $ ；"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle FCD=\\angle DCE$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $DF\\bot CF,DE\\bot BC$"
+    },
+    {
+     "step": 13,
+     "text": "∴ $FD=DE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "设 $BD=x$ ，则 $BE=DE=FD=\\frac {\\sqrt {2}}{2}x$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB\\mathrm{=}90{}\\degree $ ， $\\angle B=45{}\\degree $ ， $BC=3$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $AC=BC=3$ ， $AB=\\sqrt {AC{^{2}}+BC{^{2}}}=3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $BF=\\frac {3}{2}\\sqrt {2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $FD+BD=FB$ ，即 $\\frac {\\sqrt {2}}{2}x+x=\\frac {3}{2}\\sqrt {2}$ ，解得： $x=3\\sqrt {2}-3$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $BD=3\\sqrt {2}-3$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d3a6e9edec22481999e3c8dba1b73d55",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，将矩形 $ABCD$ 沿对角线 $BD$ 翻折，点C落在 $C^{′}$ 处， $BC^{′}$ 交 $AD$ 于点E．过点 $C^{′}$ 作 $C^{′}F\\mathrm{/\\mskip-4mu/}CD$ ，交 $AD$ ， $BD$ 分别于点P，F，连接 $CF$ ．(1)求证：四边形 $C^{′}FCD$ 是菱形；​​​​​​​‌(2)若 $CD=4{\\rm{，}}BC=8$ ，求线段 $C{^{\\prime }}P$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $\\frac {12}{5}$",
+    "values": [
+     "(1)见解析(2) $\\frac {12}{5}$"
+    ],
+    "expected": "(1)见解析(2) $\\frac {12}{5}$",
+    "reference": "(1)见解析(2) $\\frac {12}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ 矩形 $ABCD$ 沿对角线 $BD$ 翻折，点C落在 $C^{′}$ 处， $BC^{′}$ 交 $AD$ 于点E，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $DC=DC^{′},\\angle FDC=\\angle FDC^{′}$ ， $FC=FC^{′}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $C^{′}F\\mathrm{/\\mskip-4mu/}CD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle C^{′}FD=\\angle FDC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $C^{′}F=DC^{′}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $C^{′}F=DC^{′}=DC=FC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形 $C^{′}FCD$ 是菱形．"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：∵ 矩形 $ABCD$ ， $CD=4{\\rm{，}}BC=8$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ADC=\\angle BAD=90{}\\degree $ ， $AB=CD=4,AD=BC=8$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ ${\\tan}\\angle ADB=\\frac {AB}{AD}=\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "∵ $C^{′}F\\mathrm{/\\mskip-4mu/}CD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle APF=\\angle ADC=\\angle DPF=90{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ ${\\tan}\\angle ADB=\\frac {PF}{PD}=\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 14,
+     "text": "设 $PF=x$ ，"
+    },
+    {
+     "step": 15,
+     "text": "则 $PD=2x$ ，"
+    },
+    {
+     "step": 16,
+     "text": "根据四边形 $C^{′}FCD$ 是菱形，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $C^{′}F=DC^{′}=DC=FC=4$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $C^{′}P=C^{′}F-PF=4-x$ ，"
+    },
+    {
+     "step": 19,
+     "text": "根据勾股定理，得 ${\\left({4-x}\\right)^{2}}+4x{^{2}}=16$ ，"
+    },
+    {
+     "step": 20,
+     "text": "解得 $x=\\frac {8}{5},x=0$ （舍去）．"
+    },
+    {
+     "step": 21,
+     "text": "∴ $C^{′}P=4-x=\\frac {12}{5}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "菱形的判定",
+     "矩形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6e3f1ee3117b4530b6433568607c740e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在正方形 $ABCD$ 中，E为边 $AD$ 的中点，连接 $BE$ ，将 $\\vartriangle ABE$ 沿 $BE$ 翻折，得到 $\\vartriangle A{^{\\prime }}BE$ ，连接 $A^{′}C，A^{′}D$ ，则下列结论不正确的是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点 $A^{′}$ 作 $FG{\\rm{/\\mskip-4mu/}}AB$ ，分别交 $AD$ ， $BC$ 于点 $F$ ， $G$ ，"
+    },
+    {
+     "step": 3,
+     "text": "由折叠的性质得 $\\angle AEB=\\angle A^{′}EB$ ， $AE=A^{′}E$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵E为边 $AD$ 的中点，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $AE=DE$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $DE=A^{′}E$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle EDA=\\angle EA^{′}D$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $\\angle AEA^{′}$ 是 $\\vartriangle A{^{\\prime }}ED$ 的外角，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle AEA^{′}=\\angle EDA+\\angle EA^{′}D$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle AEB=\\angle EDA^{′}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $A^{′}D\\mathrm{/\\mskip-4mu/}BE$ ，"
+    },
+    {
+     "step": 12,
+     "text": "故A正确；"
+    },
+    {
+     "step": 13,
+     "text": "∵四边形 $ABCD$ 为正方形，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $AB=BC=CD=DA$ ， $\\angle BAE=\\angle ABC=\\angle BCD=\\angle CDE=90{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "设 $AB=BC=CD=DA=10$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵E为边 $AD$ 的中点，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AE=DE=5$ ，"
+    },
+    {
+     "step": 18,
+     "text": "由折叠的性质得 $\\angle BAE=\\angle BA^{′}E=90{}\\degree $ ， $AE=A^{′}E=5$ ， $AB=A^{′}B=10$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $FG{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴四边形 $ABGF$ 和 $DCGF$ 为矩形，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $FG=AB=10$ ， $\\angle EFA^{′}=\\angle A^{′}GB=\\angle EA^{′}B=90{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "设 $DF=CG=x$ ，则 $EF=5-x$ ， $BG=10-x$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle EA^{′}F=90{}\\degree -\\angle GA^{′}B=\\angle A^{′}BG$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\vartriangle EA^{′}F∽\\vartriangle A^{′}BG$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {A^{′}F}{BG}=\\frac {EF}{A^{′}G}=\\frac {EA^{′}}{A^{′}B}=\\frac {5}{10}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $A^{′}F=\\frac {1}{2}BG=\\frac {1}{2}\\left ({10-x}\\right )$ ， $A^{′}G=2EF=2\\left ({5-x}\\right )$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∵ $A^{′}F+A^{′}G=FG=10$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\frac {1}{2}\\left ({10-x}\\right )+2\\left ({5-x}\\right )=10$ ，"
+    },
+    {
+     "step": 29,
+     "text": "解得 $x=2$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $DF=CG=2$ ， $A^{′}F=4$ ， $A^{′}G=6$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $A^{′}C=\\sqrt {6{^{2}}+2{^{2}}}=2\\sqrt {10}$ ， $A^{′}D=\\sqrt {4{^{2}}+2{^{2}}}=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $A^{′}C=\\sqrt {2}A^{′}D$ ，"
+    },
+    {
+     "step": 33,
+     "text": "故B正确；"
+    },
+    {
+     "step": 34,
+     "text": "∵ $△A^{′}CD$ 的面积 $=\\frac {1}{2}\\times 10\\times 2=10$ ， $\\vartriangle A^{′}DE$ 的面积 $=\\frac {1}{2}\\times 5\\times 4=10$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $△A^{′}CD$ 的面积 $=\\vartriangle A^{′}DE$ 的面积，"
+    },
+    {
+     "step": 36,
+     "text": "故C正确；"
+    },
+    {
+     "step": 37,
+     "text": "∵四边形 $A^{′}BED$ 的面积等于 $\\vartriangle A^{′}DE$ 的面积 $+\\vartriangle A^{′}BF$ 的面积 $=10+\\frac {1}{2}\\times 5\\times 10=35$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\vartriangle A^{′}BC$ 的面积 $=\\frac {1}{2}\\times 10\\times 6=30$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴四边形 $A^{′}BED$ 的面积 $\\ne \\vartriangle A^{′}BC$ 的面积，"
+    },
+    {
+     "step": 40,
+     "text": "故选项D不正确，符合题意；"
+    },
+    {
+     "step": 41,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "正方形的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e0025d7a94924bc6a6fa3b7befe205d6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在矩形纸片ABCD中，AB＝4，BC＝4 $\\sqrt {2}$ ，点E是AB的中点，点F是AD边上的一个动点，将△AEF沿EF所在直线翻折，得到△A'EF，连接A'C，A'D，则当△A'DC是以A'D为腰的等腰三角形时，FD的长是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "4 $\\sqrt {2}$ ﹣2或3 $\\sqrt {2}$",
+    "expected": "4 $\\sqrt {2}$ ﹣2或3 $\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：①当A′D=DC时，如图1，连接ED，"
+    },
+    {
+     "step": 3,
+     "text": "∵点E是AB的中点，AB=4，BC=4 $\\sqrt {2}$ ，四边形ABCD是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "∴AD=BC=4 $\\sqrt {2}$ ，∠A=90°，"
+    },
+    {
+     "step": 5,
+     "text": "∴DE= $\\sqrt {AE{^{2}}+AD{^{2}}}$ =6，"
+    },
+    {
+     "step": 6,
+     "text": "∵将△AEF沿EF所在直线翻折，得到△A'EF，"
+    },
+    {
+     "step": 7,
+     "text": "∴A′E=AE=2，"
+    },
+    {
+     "step": 8,
+     "text": "∵A′D=DC=AB=4，"
+    },
+    {
+     "step": 9,
+     "text": "∴DE=A′E+A′D=6，"
+    },
+    {
+     "step": 10,
+     "text": "∴点E，A′，D三点共线，"
+    },
+    {
+     "step": 11,
+     "text": "∵∠A=90°，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠FA′E=∠FA′D=90°，"
+    },
+    {
+     "step": 14,
+     "text": "设AF=x，则A′F=x，FD=4 $\\sqrt {2}$ -x，"
+    },
+    {
+     "step": 15,
+     "text": "在Rt△FA′D中，4^{2}+x^{2}=（4 $\\sqrt {2}$ -x）^{2}，"
+    },
+    {
+     "step": 16,
+     "text": "解得：x= $\\sqrt {2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴FD=3 $\\sqrt {2}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "②当A′D=A′C时，如图2，"
+    },
+    {
+     "step": 19,
+     "text": "∵A′D=A′C，"
+    },
+    {
+     "step": 20,
+     "text": "∴点A′在线段CD的垂直平分线上，"
+    },
+    {
+     "step": 21,
+     "text": "∴点A′在线段AB的垂直平分线上，"
+    },
+    {
+     "step": 22,
+     "text": "∵点E是AB的中点，"
+    },
+    {
+     "step": 23,
+     "text": "∴EA′是AB的垂直平分线，"
+    },
+    {
+     "step": 24,
+     "text": "∴∠AEA′=90°，"
+    },
+    {
+     "step": 25,
+     "text": "∵将△AEF沿EF所在直线翻折，得到△A'EF，"
+    },
+    {
+     "step": 26,
+     "text": "∴∠A=∠EA′F=90°，AF=FA′，"
+    },
+    {
+     "step": 27,
+     "text": "∴四边形AEA′F是正方形，"
+    },
+    {
+     "step": 28,
+     "text": "∴AF=AE=2，"
+    },
+    {
+     "step": 29,
+     "text": "∴DF=4 $\\sqrt {2}$ -2，"
+    },
+    {
+     "step": 30,
+     "text": "故此题答案为：4 $\\sqrt {2}$ -2或3 $\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "矩形的性质",
+     "正方形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b08dec4afe3645c2a73a478872804979",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知正方形 $ABCD$ 的边长为12， $E$ 、 $F$ 分别在边 $AB$ 、 $BC$ 上，将 $\\Delta BEF$ 沿 $EF$ 折叠，使得点 $B$ 落在正方形内部（不含边界）的点 $B\\mathrm{′}$ 处， $DB\\prime $ 的延长线交 $AB$ 于点 $G$ ．若点 $B\\mathrm{′}$ 在正方形的对称轴上，且满足 $S{{}_{\\mathrm{Δ}ADG}}=\\frac {1}{4}S{{}_{正方形ABCD}}$ ，则折痕 $EF$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$5\\sqrt {5}$ 或 $\\frac {13\\sqrt {13}}{4}$",
+    "expected": "$5\\sqrt {5}$ 或 $\\frac {13\\sqrt {13}}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $S{{}_{\\mathrm{Δ}ADG}}=\\frac {1}{4}S{{}_{正方形ABCD}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴点 $G$ 是 $AB$ 的中点，"
+    },
+    {
+     "step": 3,
+     "text": "又∵点 $B^{′}$ 在正方形的对称轴上，"
+    },
+    {
+     "step": 4,
+     "text": "∴分以下两种情况讨论："
+    },
+    {
+     "step": 5,
+     "text": "①如答案图l，当点 $B^{′}$ 在对角线 $AC$ 上时，过点 $B^{′}$ 作 $B^{′}P\\mathrm{⊥}AB$ 于点 $P$ ，过点 $F$ 作 $FQ\\bot BC$ 交 $PB\\prime $ 的延长线于点 $Q$ ，则四边形 $PBFO$ 为矩形，"
+    },
+    {
+     "step": 7,
+     "text": "∵在正方形 $ABCD$ 中， $AG//CD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\frac {AG}{CD}=\\frac {AB\\mathrm{′}}{B\\mathrm{′}C}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $AB=12$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $AC=12\\sqrt {2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $AB\\mathrm{′}=\\frac {1}{3}AC=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $\\angle BAC=45{}^\\circ $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AP=PB\\mathrm{′}=4$ ， $PB=QF=8$ ，由折叠可知 $\\mathrm{∠}EB^{′}F=\\mathrm{∠}EBF=90\\mathrm{°}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\mathrm{Δ}PEB\\mathrm{′}∽\\mathrm{Δ}QB\\mathrm{′}F$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\frac {B\\mathrm{′}E}{B\\mathrm{′}F}=\\frac {PE}{B\\mathrm{′}Q}=\\frac {B\\mathrm{′}P}{QF}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "设 $BE=B\\mathrm{′}E=m$ ， $BF=B\\mathrm{′}F=PQ=2m$ ，则 $B\\mathrm{′}Q=2m-4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $PE=\\frac {1}{2}(2m-4)$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $PB=QF$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\frac {1}{2}(2m-4)+m=8$ ，解得 $m=5$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $BF=10$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $EF=\\sqrt {BE{^{2}}+BF{^{2}}}=5\\sqrt {5}$ ；"
+    },
+    {
+     "step": 22,
+     "text": "②如答案图2．当点 $B\\mathrm{′}$ 在 $AD$ 的中垂线 $MN$ 上时， $B\\mathrm{′}$ 为 $DG$ 的中点，过点 $B\\mathrm{′}$ 作 $B\\prime P\\bot AB$ 于点 $P$ ，过点 $F$ 作 $FQ\\bot BC$ 交 $PB\\prime $ 的延长线于点 $Q$ ，"
+    },
+    {
+     "step": 24,
+     "text": "则 $AP=\\frac {1}{2}AG=\\frac {1}{4}AB=3$ ， $B\\mathrm{′}P=6$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $QF=BP=9$ ，同理①可得 $EF=\\frac {13\\sqrt {13}}{4}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "综上所述，折痕 $EF$ 的长为 $5\\sqrt {5}$ 或 $\\frac {13\\sqrt {13}}{4}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠问题",
+    "knowledge_points": [
+     "折叠问题",
+     "正方形的性质",
+     "相似三角形的综合问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:528dc15c812447fda972422b457932e5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "$2025$ 年横空出世的 $\\mathrm{D}\\mathrm{e}\\mathrm{e}\\mathrm{p}\\mathrm{S}\\mathrm{e}\\mathrm{e}\\mathrm{k}$ 可以在多个方面帮助中小学生提高能力，通过人机互动，学生可以学会如何提出问题、分析信息和评估答案，从而培养批判性思维能力，意义非凡．某校对学生进行了 $\\mathrm{D}\\mathrm{e}\\mathrm{e}\\mathrm{p}\\mathrm{S}\\mathrm{e}\\mathrm{e}\\mathrm{k}$ 的相关培训，并对培训效果进行了检测，并随机抽取了若干名同学的成绩，形成了如下的调查报告，请根据调查报告，回答下列问题：课题××学校学生对 $\\mathrm{D}\\mathrm{e}\\mathrm{e}\\mathrm{p}\\mathrm{S}\\mathrm{e}\\mathrm{e}\\mathrm{k}$ 掌握情况调查方式抽样调查调查对象××学校学生数据的整理与描述分组成绩 $x$ /分频数频率$A$$60\\leqslant x<70$$8$$0.​​​​​​​‌16$$B$$70\\leqslant x<80$$m$$0.24$$C$$80\\leqslant x<90$$n$$0.48$$D$$90\\leqslant x<100$$6$$p$调查结论…(1)上述表格中， $m=$， $n=$， $p=$；(2)所抽取学生成绩的中位数落在组；补全频数分布直方图；(3)若该校有 $1200$ 名学生参加了此次检测活动，请你估计成绩不低于 $80$ 分的学生有多少名？",
+   "options": [],
+   "answer": {
+    "value": "(1) $12$ ， $24$ ， $0.12$ ；(2) $C$ ，补图见解析；(3) $720$ .",
+    "values": [
+     "(1) $12$ ， $24$ ， $0.12$ ；(2) $C$ ，补图见解析；(3) $720$ ."
+    ],
+    "expected": "(1) $12$ ， $24$ ， $0.12$ ；(2) $C$ ，补图见解析；(3) $720$ .",
+    "reference": "(1) $12$ ， $24$ ， $0.12$ ；(2) $C$ ，补图见解析；(3) $720$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由数据可知，抽取的学生人数为 $8\\div 0.16=50$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $m=50\\times 0.24=12$ ， $n=50\\times 0.48=24$ ， $p=\\frac {6}{50}=0.12$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故答案为 $12$ ， $24$ ， $0.12$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：∵抽取了 $50$ 名学生，"
+    },
+    {
+     "step": 5,
+     "text": "∴学生成绩的中位数由低到高为第 $25$ 名和第 $26$ 名学生成绩的平均数，"
+    },
+    {
+     "step": 6,
+     "text": "∴中位数落在组 $C$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故答案为 $C$ ；"
+    },
+    {
+     "step": 8,
+     "text": "补全频数分布直方图如下："
+    },
+    {
+     "step": 10,
+     "text": "（3）解： $1200\\times \\left ({0.48+0.12}\\right )=720$ ，"
+    },
+    {
+     "step": 11,
+     "text": "答：估计成绩不低于 $80$ 分的学生有 $720$ 人．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "用样本估计总体",
+    "knowledge_points": [
+     "用样本估计总体",
+     "频数分布表",
+     "频数分布直方图"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

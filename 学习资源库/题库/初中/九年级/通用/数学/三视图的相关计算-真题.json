@@ -1,0 +1,286 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6535af7430aa496ca2e9f69e68b3e6c0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一透明的敞口正方体容器 $ABCD-A^{′}B^{′}C^{′}D^{′}$ 内装有一些有色液体，棱AB始终在水平桌面上，容器底部的倾斜角为α．（注：图①中 $\\angle CBE=α$ ，图②中 $BQ=3{\\rm{d}}{\\rm{m}}$ ）探究：如图①，液面刚好过棱 $CD$ ，并与棱 $BB^{′}$ 交于点Q，此时液体的三视图及尺寸如图②所示，那么图①中，液体形状为（填几何体的名称）；​​​​​​​‌利用图②中数据，计算出图①中液体的体积为多少？（提示：V＝底面积×高）拓展：在图①的基础上，以棱 $AB$ 为轴将容器向左或向右旋转，但不能使液体溢出．若从正面看，液面与棱 $CC^{′}$ 或 $CB$ 交于点P，点Q始终在棱 $BB^{′}$ 上，设 $PC=x{\\rm{d}}{\\rm{m}}$ ，则 $BQ$ 的长度为（用含x的代数式表示）．",
+   "options": [],
+   "answer": {
+    "value": "探究：三棱柱， $24$ ；拓展： $\\frac {12}{4-x}$  dm或 $(-x+3){\\rm{d}}{\\rm{m}}$",
+    "values": [
+     "探究：三棱柱， $24$ ；拓展： $\\frac {12}{4-x}$  dm或 $(-x+3){\\rm{d}}{\\rm{m}}$"
+    ],
+    "expected": "探究：三棱柱， $24$ ；拓展： $\\frac {12}{4-x}$  dm或 $(-x+3){\\rm{d}}{\\rm{m}}$",
+    "reference": "探究：三棱柱， $24$ ；拓展： $\\frac {12}{4-x}$  dm或 $(-x+3){\\rm{d}}{\\rm{m}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：探究：通过观察图形可知，几何体为三棱柱，"
+    },
+    {
+     "step": 2,
+     "text": "∵ $BQ=3{\\rm{d}}{\\rm{m}}$ ， $CQ=5{\\rm{d}}{\\rm{m}}$ ，正方体容器 $ABCD-A^{′}B^{′}C^{′}D^{′}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $CB=4{\\rm{d}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $S{{}_{\\vartriangle CBQ}}=\\frac {1}{2}\\times 4\\times 3=6{\\rm{d}}{\\rm{m}}{^{2}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴图①中液体的体积： $6\\times 4=24$  ${\\rm{d}}{\\rm{m}}{^{3}}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "拓展：若容器向左旋转，主视图如图①"
+    },
+    {
+     "step": 8,
+     "text": "∵液体体积不变，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {1}{2}(x+BQ)\\times 4\\times 4=24$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BQ=(-x+3){\\rm{d}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "若容器向右旋转，主视图如图②，"
+    },
+    {
+     "step": 13,
+     "text": "同理可知 $\\frac {1}{2}\\times (4-x)\\cdot BQ\\times 4=24$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BQ=\\frac {12}{4-x}{\\rm{d}}{\\rm{m}}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三视图的相关计算",
+    "knowledge_points": [
+     "三视图的相关计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a569b116c247459f9d8dfc9196e74772",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一透明的敞口正方体容器 $ABCD$  ${\\rm{﹣}}A^{′}B^{′}C^{′}D^{′}$ 装有一些液体，棱 $AB$ 始终在水平桌面上，容器底部的倾斜角为 $α$ （ $\\angle CBE=α$ ，如图所示）．探究：如图1，液面刚好过棱 $CD$ ，并与棱 $BB^{′}$ 交于点Q，此时液体的形状为直三棱柱，其三视图及尺寸如图②．解决问题：(1) $CQ$ 与 $BE$ 的位置关系是， $BQ$ 的长是${\\rm{d}}{\\rm{m}}$ ， $α=$°（注： ${\\sin}49{}^\\circ ={\\rm{c}}{\\rm{o}}{\\rm{s}}41{}^\\circ =\\frac {3}{4}$ ， ${\\tan}37{}^\\circ =\\frac {3}{4}$ ）(2)求液体的体积；​​​​​​​‌（参考算法：直棱柱体积V液 $=$ 底面积 $SBCQ\\times $ 高 $AB$ ）(3)在图1的基础上，以棱 $AB$ 为轴将容器向左或向右旋转，但不能使液体溢出．图3或图4是其正面示意图，若液面与棱 $C{^{\\prime }}C$ 或 $CB$ 交于点P、点Q始终在棱 $BB^{′}$ 上，设 $PC=x$ ， $BQ=y$ ，分别就图3和图4求y与x的函数关系式，并写出相应的 $α$ 的范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $CQ{\\rm{/\\mskip-4mu/}}BE$ ，3， $37{}^\\circ $(2) $24{\\rm{d}}{\\rm{m}}{^{3}}$(3) $y=-x+3$ 时， $0{}^\\circ \\leqslant α\\leqslant 37{}^\\circ $ ，  $y=\\frac {12}{4-x}$ ， $37{}^\\circ <α\\leqslant 53{}^\\circ $",
+    "values": [
+     "(1) $CQ{\\rm{/\\mskip-4mu/}}BE$ ，3， $37{}^\\circ $(2) $24{\\rm{d}}{\\rm{m}}{^{3}}$(3) $y=-x+3$ 时， $0{}^\\circ \\leqslant α\\leqslant 37{}^\\circ $ ，  $y=\\frac {12}{4-x}$ ， $37{}^\\circ <α\\leqslant 53{}^\\circ $"
+    ],
+    "expected": "(1) $CQ{\\rm{/\\mskip-4mu/}}BE$ ，3， $37{}^\\circ $(2) $24{\\rm{d}}{\\rm{m}}{^{3}}$(3) $y=-x+3$ 时， $0{}^\\circ \\leqslant α\\leqslant 37{}^\\circ $ ，  $y=\\frac {12}{4-x}$ ， $37{}^\\circ <α\\leqslant 53{}^\\circ $",
+    "reference": "(1) $CQ{\\rm{/\\mskip-4mu/}}BE$ ，3， $37{}^\\circ $(2) $24{\\rm{d}}{\\rm{m}}{^{3}}$(3) $y=-x+3$ 时， $0{}^\\circ \\leqslant α\\leqslant 37{}^\\circ $ ，  $y=\\frac {12}{4-x}$ ， $37{}^\\circ <α\\leqslant 53{}^\\circ $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $ 液体的形状为直三棱柱，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore CQ{\\rm{/\\mskip-4mu/}}BE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "由题知， $BC=AB=4{\\rm{d}}{\\rm{m}}$ , $CQ=5{\\rm{d}}{\\rm{m}}$ ,"
+    },
+    {
+     "step": 4,
+     "text": "根据勾股定理得． $BQ=\\sqrt {5{^{2}}-4{^{2}}}=3$ ；"
+    },
+    {
+     "step": 5,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle BCQ$ 中，  ${\\tan}\\angle BCQ=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore α=\\angle BCQ=37{}^\\circ $ ．"
+    },
+    {
+     "step": 7,
+     "text": "故此题答案为： $CQ{\\rm{/\\mskip-4mu/}}BE$ ，3， $37{}^\\circ $ ．"
+    },
+    {
+     "step": 8,
+     "text": "（2）解： $V{{}_{{\\rm{液}}}}=\\frac {1}{2}\\times 3\\times 4\\times 4=24$ （ ${\\rm{d}}{\\rm{m}}{^{3}}$ ）．"
+    },
+    {
+     "step": 9,
+     "text": "（3）解：当容器向左旋转时， $0{}^\\circ \\leqslant α\\leqslant 37{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because $ 液体体积不变，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $  $\\frac {1}{2}\\left ({x+y}\\right )\\times 4\\times 4=24$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $  $y=-x+3$ ．"
+    },
+    {
+     "step": 13,
+     "text": "当液面恰好到达容器口沿，即点Q与点 $B^{′}$ 重合时，如图5，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because $  $BB^{′}=4$ ，且 $\\frac {1}{2}PB\\cdot BB^{′}{\\times }4=24$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $  $PB=3$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  ${\\tan}\\angle PB^{′}B=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $\\angle PB^{′}B=37{}^\\circ $ ．"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $  $α=\\angle B^{′}PB=53{}^\\circ $ ．"
+    },
+    {
+     "step": 20,
+     "text": "此时 $37{}^\\circ \\leqslant α\\leqslant 53{}^\\circ $ ；"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $ 当容器向右旋转时， $37{}^\\circ <α\\leqslant 53{}^\\circ $ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because $ 液体体积不变，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $  $\\frac {1}{2}\\times y\\times \\left ({4-x}\\right )\\times 4=24$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $  $y=\\frac {12}{4-x}$  ；"
+    },
+    {
+     "step": 25,
+     "text": "综上所述，图3中y与x的函数关系式为 $y=-x+3$ ，相应的 $α$ 的范围是 $0{}^\\circ \\leqslant α\\leqslant 37{}^\\circ $ ，"
+    },
+    {
+     "step": 26,
+     "text": "图4中y与x的函数关系式为 $y=\\frac {12}{4-x}$ ，相应的 $α$ 的范围是 $37{}^\\circ <α\\leqslant 53{}^\\circ $ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三视图的相关计算",
+    "knowledge_points": [
+     "三视图的相关计算",
+     "函数的应用",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:de566efdba8d42058e567a267b3ca899",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，一个空间几何体的主视图和左视图都是边长为1的三角形，俯视图是一个圆，那么这个几何体的侧面积是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {\\mathrm{π}}{4}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {\\sqrt {2}π}{4}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {\\sqrt {2}π}{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {π}{2}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：综合主视图，俯视图，左视图可以看出这个几何体应该是圆锥，且底面圆的半径为 $\\frac {1}{2}$ ，母线长为1，"
+    },
+    {
+     "step": 2,
+     "text": "因此侧面面积为 $\\frac {1}{2}$ ×π×1＝ $\\frac {1}{2}$ π."
+    },
+    {
+     "step": 3,
+     "text": "故本题答案为：D."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三视图的相关计算",
+    "knowledge_points": [
+     "三视图的相关计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

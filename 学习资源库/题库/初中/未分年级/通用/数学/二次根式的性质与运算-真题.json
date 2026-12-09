@@ -1,0 +1,259 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:9592fb29be7a485790d29679b43b86d6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a=\\frac{\\sqrt[3]{3}}{\\sqrt{2}}$$，$$b=\\frac{\\sqrt[3]{2}+m}{\\sqrt{3}+m}$$，$$c=\\frac{\\sqrt[3]{3}+m}{\\sqrt{2}+m}$$，其中$$m\\textgreater0$$，那$$a$$，$$b$$，$$c$$的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\textgreater b\\textgreater c$$"
+    },
+    {
+     "key": "B",
+     "text": "$$c\\textgreater a\\textgreater b$$"
+    },
+    {
+     "key": "C",
+     "text": "$$a\\textgreater c\\textgreater b$$"
+    },
+    {
+     "key": "D",
+     "text": "$$b\\textgreater c\\textgreater a$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$\\sqrt[3]{3}=\\sqrt[6]{9}$$，$$\\sqrt{2}=\\sqrt[6]{8}$$．  因而$$\\sqrt[3]{3}\\textgreater\\sqrt{2}$$，$$a=\\frac{\\sqrt[3]{3}}{\\sqrt{2}}\\textgreater1$$，$$c=\\frac{\\sqrt[3]{3}+m}{\\sqrt{2}+m}\\textgreater1$$．  于是$$a-c=\\frac{\\sqrt[3]{3}}{\\sqrt{2}}-\\frac{\\sqrt[3]{3}+m}{\\sqrt{2}+m}$$  $$=\\frac{\\sqrt[3]{3}\\cdot \\sqrt{2}+m\\sqrt[3]{3}-\\sqrt{2}\\cdot \\sqrt[3]{3}-m\\sqrt{2}}{\\sqrt{2}\\left( \\sqrt{2}+m \\right)}\\textgreater0$$，  所以$$a\\textgreater c\\textgreater1$$，  又$$b=\\frac{\\sqrt[3]{2}+m}{\\sqrt{3}+m} ~\\textless{} ~1$$，  故$$a\\textgreater c\\textgreater b$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的性质与运算",
+    "knowledge_points": [
+     "二次根式的性质与运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:dcb5097fc8534d08b96ecfd924ee27f5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$y\\textgreater0$$时，$$\\sqrt{-{{x}^{3}}y}$$等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-x\\sqrt{xy}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x\\sqrt{xy}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-x\\sqrt{-xy}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$x\\sqrt{-xy}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$y\\textgreater0$$，可知$$x\\textless{}0$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的性质与运算",
+    "knowledge_points": [
+     "二次根式的性质与运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a04c036d3b8a43f4bec67b538bae6e32",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$m=1+ \\sqrt{2}$$，$$n=1- \\sqrt{2}$$且$$(7{{m}^{2}}-14m+a)(3{{n}^{2}}-6n-7)=8$$，则$$a$$的值等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-9$$"
+    },
+    {
+     "key": "B",
+     "text": "$$9$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-5$$"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由 $$m=1+ \\sqrt{2}$$得$$m-1=\\sqrt{2}$$，  两边平方，得$${{m}^{2}}-2m+1=2$$，  即$${{m}^{2}}-2m=1$$，同理得$${{n}^{2}}-2n=1$$，  又$$(7{{m}^{2}}-14m+a)(3{{n}^{2}}-6n-7)=8$$，  所以$$\\left( 7+a \\right)\\left( 3-7 \\right)=8$$，  解得$$a=-9$$，  故选：$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的性质与运算",
+    "knowledge_points": [
+     "二次根式的性质与运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:556ac3d0fb5e47d1b23e64c574062c18",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$x=\\frac{\\sqrt{5}-3}{2}$$，则代数式$$x(x+1)\\left( x+2 \\right)\\left( x+3 \\right)$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$x=\\frac{\\sqrt{5}-3}{2}$$，$$2x=\\sqrt{5}-3$$ ，$$2x+3=\\sqrt{5}$$， 两边同时平方整理得，$${{x}^{2}}+3x=-1$$．  $$x(x+1)(x+2)(x+3)=({{x}^{2}}+3x)({{x}^{2}}+3x+2)$$$$=-1\\times (-1+2)=-1$$．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的性质与运算",
+    "knowledge_points": [
+     "二次根式的性质与运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ffe0640a91794ccf943c1a3a585e9d49",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列四组根式中，是同类二次根式的一组是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\sqrt{2.5}$$和$$2\\sqrt{0.5}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3a\\sqrt{a}$$和$$3b\\sqrt{b}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\sqrt{{{a}^{2}}b}$$和$$\\sqrt{a{{b}^{2}}}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\sqrt{a{{b}^{7}}{{c}^{3}}}$$和$$\\sqrt{\\frac{{{c}^{3}}}{ab}}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\sqrt{a{{b}^{7}}{{c}^{3}}}={{b}^{3}}c\\sqrt{abc}$$，$$\\sqrt{\\frac{{{c}^{3}}}{ab}}=\\frac{c}{ab}\\sqrt{abc}$$，它们是同类二次根式．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的性质与运算",
+    "knowledge_points": [
+     "二次根式的性质与运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

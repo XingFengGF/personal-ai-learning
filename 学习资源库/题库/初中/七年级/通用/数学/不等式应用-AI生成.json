@@ -1,0 +1,160 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_equation:math_je057",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "带20元买笔记本(3元/本)、笔(2元/支)。至少买3本笔记本，最多能买几支笔？（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "7支"
+    },
+    {
+     "key": "B",
+     "text": "5支"
+    },
+    {
+     "key": "C",
+     "text": "8支"
+    },
+    {
+     "key": "D",
+     "text": "6支"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设买x本(y支)：3x+2y≤20, x≥3。最大化y则取x=3：9+2y≤20→y≤5.5→y_max=5\n验算:3本+5支=19≤20✓; 3本+6支=21>20✗"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "不等式应用",
+    "knowledge_points": [
+     "不等式应用",
+     "方程与不等式"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_equation:math_je064",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "竞赛20题：对1题+5分错/不答-2分。得分不低于60分至少对几题？（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "13道"
+    },
+    {
+     "key": "B",
+     "text": "16道"
+    },
+    {
+     "key": "C",
+     "text": "15道"
+    },
+    {
+     "key": "D",
+     "text": "14道"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设对x题：得分=5x-2(20-x)=7x-40≥60→7x≥100→x≥14.29→x≥15\n验算:14题得58<60✗;15题得65≥60✓"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "不等式应用",
+    "knowledge_points": [
+     "不等式应用",
+     "方程与不等式"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_equation:math_je065",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "≤100元买笔记本8元/本、笔5元/支。至少3本4支，最多几本笔记本？（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "9本"
+    },
+    {
+     "key": "B",
+     "text": "10本"
+    },
+    {
+     "key": "C",
+     "text": "11本"
+    },
+    {
+     "key": "D",
+     "text": "8本"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "8x+5y≤100, x≥3, y≥4。最大化x则y=4：8x+20≤100→8x≤80→x≤10\n验算:10本+4支=80+20=100✓;11本+4支=88+20=108>100✗"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "不等式应用",
+    "knowledge_points": [
+     "不等式应用",
+     "方程与不等式"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

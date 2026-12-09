@@ -1,0 +1,956 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:train:130",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一个体积为$80\\text{c}{{\\text{m}}^{3}}$的物体被放入盛满水的大烧杯中，静止后溢出了$76\\text{g}$的水，则该物体在水中的状态是__（填“漂浮”、“悬浮”或“沉底”），该物体的密度为__$\\text{kg/}{{\\text{m}}^{3}}$；若将其轻轻放入盛满酒精的大烧杯中，静止后会有__$\\text{g}$酒精溢出。（酒精的密度为$800\\text{kg/}{{\\text{m}}^{3}}$）",
+   "options": [],
+   "answer": {
+    "value": "漂浮；0.95×10^3；64",
+    "values": [
+     "漂浮",
+     "0.95×10^3",
+     "64"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1] 根据密度的公式$\\rho = \\\\frac{m}{V}$，求出排开的水的体积$V=\\\\frac{m}{\\\\rho}=\\\\frac{76g}{1g/cm^{3}}=76cm^{3}$，由于$76cm^{3}<80cm^{3}$，说明物体没有完全浸入水中，因此物体在水中的状态是漂浮。\\n[2] 因为物体在水中漂浮，其质量等于排开水的质量，即$m_{物}=76g$。密度通过质量除以体积计算得到，即${\\\\rho_{物}}=\\\\frac{m_{物}}{V_{物}}=\\\\frac{76g}{80cm^{3}}=0.95g/cm^{3}$，转换成国际单位制即${\\\\rho_{物}}=0.95\\\\times10^{3}kg/m^{3}$。\\n[3] 物体的密度$0.95\\\\times10^{3}kg/m^{3}$大于酒精的密度$800kg/m^{3}$，因此物体放入酒精中后会沉底。物体沉底时，排开的酒精体积等于物体的体积，利用排开酒精的质量公式${m_{酒精}}={\\\\rho_{酒精}}V_{排酒精}$，得出排开酒精的质量为$m_{酒精}=0.8g/cm^{3} \\\\times 80cm^{3}=64g$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:260",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "以下哪个数值最符合实际情况（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "一支铅笔的长度大约是18cm"
+    },
+    {
+     "key": "B",
+     "text": "两个鸡蛋的质量约为10g"
+    },
+    {
+     "key": "C",
+     "text": "漂浮在死海上的中学生，受到的浮力约为50N"
+    },
+    {
+     "key": "D",
+     "text": "一个标准大气压约为1000Pa"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查对物体常识性估计的理解。B选项中，通常一只鸡蛋的质量大约为50g，两只鸡蛋的质量接近100g，而非10g，因此B不正确。C选项中，一个中学生的重力大约在500N左右，漂浮在死海上意味着水对其施加的浮力也应该相当于其重力，约500N，而不是50N，所以C选项不正确。D选项中，一个标准大气压的数值约为1.01×10^5Pa，远大于1000Pa，故D选项不正确。A选项中，一支铅笔的长度通常是18cm左右，这是大多数铅笔的标准长度，因此这个数值是合理的。综上所述，选项A是正确的。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "常见物体的长度及长度的估测",
+     "质量",
+     "压强",
+     "大气压强",
+     "大气压的测量及标准大气压",
+     "标准大气压的值",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:336",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "“凤凰”号载人潜水器在水面航行时的排水量为9×10^6 kg，当注入1.5×10^6 kg海水后潜水器悬浮在150米深的地方，此时潜水器受到的浮力为__N，在下降过程中潜水器受到的水压__（选填“变大”、“变小”或“不变”），此时所受重力__（选填“大于”、“等于”或“小于”）浮力。",
+   "options": [],
+   "answer": {
+    "value": "1.05×10^8 N；变大；大于",
+    "values": [
+     "1.05×10^8 N",
+     "变大",
+     "大于"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，理解潜水器在水面浮航或悬浮时所受的浮力等于其排开水的重量，这基于阿基米德原理。潜水器在航行时排水量为9×10^6 kg，因此浮力等于这部分水的重力，即9×10^6 kg水的重力。当潜水器注入1.5×10^6 kg海水后，它排开的水总质量变为(9 + 1.5)×10^6 kg，因此此时的浮力F浮=G=mg=(9×10^6 kg + 1.5×10^6 kg)×10 N/kg=1.05×10^8 N。其次，根据水压计算公式p=ρgh，水压随深度h增加而增大，因此，潜水器在下潜过程中所受的水压会增大。再者，由于注水后潜水器悬浮在特定深度，表示注水后的总重力大于原先的浮力，即总重力（水重+潜水器重）大于浮力。这过程展示了阿基米德原理与水压随深度变化的关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:636",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一艘油轮满载时的排水量为6000t，当它满载在海面航行时，它所受的浮力为__N；它从大海进入长江船身会__（填“上浮一些”、“下沉一些”或“不变”）；在码头卸下7×10^5kg的燃料后，油轮排开水的体积是__m3。",
+   "options": [],
+   "answer": {
+    "value": "6×10^7；下沉一些；5300",
+    "values": [
+     "6×10^7",
+     "下沉一些",
+     "5300"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，根据阿基米德原理，浮在液体中的物体所受的浮力等于其排开的液体的重量。因此，我们可以计算满载油轮的浮力：\\nF浮 = G排 = m排 × g = 6000 × 10^3 kg × 10 N/kg = 6 × 10^7 N\\n这样我们就得到了满载油轮的浮力。\\n其次，当油轮从大海进入长江时，由于长江水的密度小于海水的密度，因此同样的浮力可以支持的重量会变小，所以油轮会下沉一些。\\n最后，卸下7 × 10^5 kg的燃料后，油轮及其剩余燃料的总重量变为：\\nm = 6000 × 10^3 kg - 7 × 10^5 kg = 5.3 × 10^6 kg\\n重力 G = m × g = 5.3 × 10^6 kg × 10 N/kg = 5.3 × 10^7 N\\n由于油轮漂浮时，浮力等于重力，因此此时油轮排开水的体积由浮力决定：\\nV = F浮' / (ρ水 × g) = 5.3 × 10^7 N / (1 × 10^3 kg/m^3 × 10 N/kg) = 5.3 × 10^3 m^3\\n综上所述，当油轮卸下燃料后排开的水体积是5300 m^3。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:737",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小凌在研究物体的“浮沉条件”时，将一个质量为90g的物体轻轻放入装满酒精的深桶中，结果溢出70g酒精。该物体受到的浮力是__N；这个物体的密度是__kg/m³。如果将其轻轻放入装满水的深桶中，会溢出__kg的水。（g取10N/kg，ρ酒精=0.8×10³kg/m³）",
+   "options": [],
+   "answer": {
+    "value": "0.7；1.0*10^3；0.09",
+    "values": [
+     "0.7",
+     "1.0*10^3",
+     "0.09"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1] 物体受到的浮力等于排开的酒精的重力。已知酒精的密度为0.8×10³kg/m³，溢出酒精的质量为70g，即0.07kg。排开的酒精重力G排 = m排 * g。代入数值得到G排 = 0.07kg * 10N/kg = 0.7N。因此，物体受到的浮力F浮 = 0.7N。\\n[2] 物体的密度计算需要其质量和体积，通过浮力F浮和酒精的密度ρ可以得出物体排开的体积V排。使用公式V排 = F浮 / (ρ * g)，代入数值计算得V排 = 0.7N / (0.8 * 10³ kg/m³ * 10N/kg) = 8.75 * 10^-5 m³。物体的质量为90g，即0.09kg，其密度ρ = m / V。代入数值得ρ = 0.09kg / 8.75 * 10^-5 m³ = 1.03 * 10³ kg/m³（四舍五入取1.0×10³ kg/m³）。\\n[3] 当物体放入水中时，如果物体密度小于水的密度，则它会漂浮。当漂浮时，浮力等于物体的重力。物体的重力等于其质量乘以重力加速度。漂浮时溢出的水的质量m排等于物体的质量m物，即m排 = m物 = 90g = 0.09kg。因此该物体溢出水的质量为0.09kg。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体在不同液体中的浮沉比较浮力和密度的大小"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1025",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "下列关于数据估计，接近实际的选项是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "中学生步行速度约为1.2m/s"
+    },
+    {
+     "key": "B",
+     "text": "中学生的身高约为170cm"
+    },
+    {
+     "key": "C",
+     "text": "人在游泳时所受的浮力约为500N"
+    },
+    {
+     "key": "D",
+     "text": "一次性医用口罩的重量约为5kg"
+    }
+   ],
+   "answer": {
+    "value": "ABC",
+    "values": [
+     "A",
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目核实学生对一些常见数值的估算准确性。A选项，中学生的步行速度约为1.2m/s，这与成年人的平均步行速度相似，估测合理。B选项，成年人平均身高约为170cm，中学生的身高接近这个数值，因此170cm的估计合理。C选项，游泳时人的浮力大约等于其体重的重力，通常约为500N，这在合理范围内。D选项，一次性医用口罩的实际重量只有几十克，而非5kg，显然不符实际。综上所述，选项A、B、C的估计值接近实际，D选项明显错误。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "常见物体的长度及长度的估测",
+     "质量",
+     "机械运动",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1148",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "近年来，轮船事故频发，以下提供了一些相关材料信息。请你仿照示例格式，从材料中摘录涉及物理知识的部分，并写出相应的物理知识或定律。\n①救援队抵达事故现场后，首先进行水下搜救，潜水员在进入深水区时需穿戴潜水设备；接着，救援队利用多个带有滑轮组的起吊设备将船体从水中打捞出来；清理船舱时，搜救人员使用重锤砸开变形的门窗，用撬棍搬开堵塞的障碍物，以便进一步的水下搜救，救援队利用起吊设备将船体移出事故水域。②专家建议：如果乘客落水，应立即穿上救生衣并迅速离开船体，以免被漩涡吸入；同时应抬头，保持身体倾斜，借助救生衣的浮力慢慢浮出水面，浮上水面后，手不要举出水面，应放在水下划水，保持头部在水面以上。\n序号\n材料原文\n物理知识\n样例\n避免被漩涡吸入船体\n漩涡中心位置的液体压强较低\n①\n__\n__\n②\n__\n__",
+   "options": [],
+   "answer": {
+    "value": "用撬棍搬开堵塞的障碍物；撬棍是省力杠杆，能减少力的使用；借助救生衣的浮力缓慢上浮；浮力大小取决于排开水的体积",
+    "values": [
+     "用撬棍搬开堵塞的障碍物",
+     "撬棍是省力杠杆，能减少力的使用",
+     "借助救生衣的浮力缓慢上浮",
+     "浮力大小取决于排开水的体积"
+    ],
+    "expected": "用撬棍搬开堵塞的障碍物；撬棍是省力杠杆，能减少力的使用；借助救生衣的浮力缓慢上浮；浮力大小取决于排开水的体积",
+    "reference": "用撬棍搬开堵塞的障碍物；撬棍是省力杠杆，能减少力的使用；借助救生衣的浮力缓慢上浮；浮力大小取决于排开水的体积"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在处理船难事故时，涉及到以下物理原理：①撬棍用于撬开堵塞物，因其作为省力杠杆能减少用力。这是杠杆原理的应用，通过增加作用力的作用臂来减小所需的力。②使用救生衣的浮力慢慢上浮，这利用了阿基米德原理，即物体受到的浮力等于它排开液体的重量。公式为：$$F_{\text{浮}} = \nho g V_{\text{排}}$$，其中$F_{\text{浮}}$为浮力，$\nho$为液体密度，$g$为重力加速度，$V_{\text{排}}$为排开的液体体积。救生衣的浮力帮助乘客浮出水面，确保安全。③使用滑轮组的起吊设备能够有效省力，改变力的方向，使打捞过程更加顺利。这些物理知识在救援行动中得到了有效的应用。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系",
+     "简单机械及其效率",
+     "杠杆"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1193",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "一个装满气体的飞艇质量为1.4×10^3千克，体积为1400立方米。当放入质量为m的货物时，飞艇刚好悬停在空中。已知空气的密度为1.25千克每立方米，重力加速度g取10牛顿/千克。求：\n（1）装满气体的飞艇所受的重力G；\n（2）空气对飞艇的浮力F；\n（3）货物的质量m。",
+   "options": [],
+   "answer": {
+    "value": "1.4×10^4 N；1.75×10^4 N；350 kg",
+    "values": [
+     "1.4×10^4 N",
+     "1.75×10^4 N",
+     "350 kg"
+    ],
+    "expected": "1.4×10^4 N；1.75×10^4 N；350 kg",
+    "reference": "1.4×10^4 N；1.75×10^4 N；350 kg"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）首先计算装满气体的飞艇所受的重力G：重力G等于飞艇质量m与重力加速度g的乘积，即G = mg = 1.4×10^3千克 × 10牛顿/千克 = 1.4×10^4牛顿。\\n（2）然后计算空气对飞艇的浮力F：浮力F等于空气密度ρ乘以重力加速度g和飞艇体积V的乘积，即F = ρgV = 1.25千克每立方米 × 10牛顿/千克 × 1.4×10^3立方米 = 1.75×10^4牛顿。\\n（3）最后计算货物的质量m：飞艇悬浮时，浮力F等于飞艇和货物的总重。设货物的重力G货，则G货 = F - G。由此可得货物的质量m = G货 / g = (1.75×10^4牛顿 - 1.4×10^4牛顿) / 10牛顿/千克 = 350千克。\\n点睛：利用浮力等于飞艇与货物总重的原理，可以计算出放入货物的质量。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1296",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "估测物理量是一种良好的学习习惯，也是掌握物理知识的重要技能之一。以下是小雨同学对他自身相关物理量的估测，其中比较合理的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "正常步行时对地的压强大约是2×10^4Pa"
+    },
+    {
+     "key": "B",
+     "text": "小雨同学的质量大约是500N"
+    },
+    {
+     "key": "C",
+     "text": "小雨游泳时受到的浮力大约为500N"
+    },
+    {
+     "key": "D",
+     "text": "小雨同学的体积大约是50dm^3"
+    }
+   ],
+   "answer": {
+    "value": "BCD",
+    "values": [
+     "B",
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查的是估测物理量的能力。A项，压强的估测可通过小雨同学的质量和单脚接触地面的面积来计算，设小雨质量为50kg，重力加速度为10m/s^2，步行时单脚着地的面积约为0.025m^2，压强为（50kg×10m/s^2）/0.025m^2 = 2×10^4Pa，合理。B项，小雨同学的质量不应当以牛顿为单位表示，这里其实应该是重力，而重力的单位是牛顿，C选项不合理。D项，游泳时所受的浮力等于小雨的重量，即500N，由此得出小雨游泳时的浮力估计值为500N，合理。综上，BCD选项是合理的估测，而A选项因不正确的单位不合理，因此正确答案为BCD。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "质量",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1319",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小莉依据表格中的数据，做出了以下四个结论，其中哪些是正确的（    ）\n物质\n密度$\\text{g}/\\text{cm}^3$\n冰\n0.9\n水银\n13.6\n煤油\n0.8\n铜\n8.9\n酒精\n0.8\n铝\n2.7",
+   "options": [
+    {
+     "key": "A",
+     "text": "煤油和水混合时，煤油会漂浮在水面上"
+    },
+    {
+     "key": "B",
+     "text": "倒掉一半的200克酒精，剩余酒精的密度变为$0.4\\text{g}/\\text{cm}^3$"
+    },
+    {
+     "key": "C",
+     "text": "所有固体的密度都比液体大"
+    },
+    {
+     "key": "D",
+     "text": "相同质量的实心铜球和实心铝球，铜球的体积比铝球小"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查密度与物质悬浮、沉浮关系以及物质密度的特性。A项：根据表格中的密度数据，煤油的密度为0.8g/cm³，水的密度为1g/cm³，因此煤油的密度小于水，会漂浮在水面上，A项正确。B项：密度是指单位体积的质量，倒掉部分酒精不会改变剩下酒精的密度，仍为0.8g/cm³，B项错误。C项：密度是物质的固有属性，并非所有固体的密度都大于液体，例如水银的密度13.6g/cm³大于铜8.9g/cm³和铝2.7g/cm³，C项错误。D项：根据密度公式V=$\\frac{m}{\\rho}$，在质量相等的情况下，铜（密度8.9g/cm³）比铝（密度2.7g/cm³）密度大，因此铜球的体积小于铝球的体积，D项正确。综上，正确选项为AD。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度的定义",
+     "密度公式的应用",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1363",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一块物体漂浮在水面上，排开水的体积为1.5×10^-3立方米。求：\n（1）物体所受的浮力F浮是多少？\n（2）物体所受的合力F合是多少？",
+   "options": [],
+   "answer": {
+    "value": "14.7N；0",
+    "values": [
+     "14.7N",
+     "0"
+    ],
+    "expected": "14.7N；0",
+    "reference": "14.7N；0"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "我们依次解决（1）和（2）两个问题：\n（1）当物体漂浮在水面上时，根据阿基米德原理，物体所受的浮力等于排开水的重量。首先计算浮力：\nF浮 = ρ水 × V排 × g\n这里，ρ水表示水的密度，V排表示物体排开水的体积，g代表重力加速度。代入数值得到：\nF浮 = 1.0 × 10^3 kg/m^3 × 1.5 × 10^-3 m^3 × 9.8 N/kg = 14.7 N\n所以，物体所受浮力的大小是14.7N。\n（2）物体漂浮在水面上，说明它受到的浮力与其所受的重力大小相等，且方向相反，因此二者相互抵消，使物体处于平衡状态。在平衡状态下，物体所受的合力F合为零，即：\nF合 = 0\n综上，得到（1）物体所受浮力的大小为14.7N；（2）物体受到的合力大小为0。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "同一直线上二力的合成",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1374",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "一艘摩托艇在加满燃油时的总质量为620kg，油箱的容积为12L，使用燃料的热值为4.8×10^7J/kg，密度为0.75×10^3kg/m3。已知摩托艇油箱已经加满油，驾驶员的质量为65kg，g取10N/kg。求：\n(1)油箱加满时燃油的质量；\n(2)驾驶员驾驶摩托艇准备航行时，摩托艇受到的浮力；\n(3)摩托艇以25m/s的速度在水中匀速航行时受到的阻力为2200N，加满一次燃料能航行的最大路程为80km，这时摩托艇的输出功率及效率。",
+   "options": [],
+   "answer": {
+    "value": "9 kg；6850 N；输出功率5.5×10^4 W，效率41.1%",
+    "values": [
+     "9 kg",
+     "6850 N",
+     "输出功率5.5×10^4 W，效率41.1%"
+    ],
+    "expected": "9 kg；6850 N；输出功率5.5×10^4 W，效率41.1%",
+    "reference": "9 kg；6850 N；输出功率5.5×10^4 W，效率41.1%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解析：\\n(1)根据密度公式计算油箱加满燃油的质量，m=ρV=0.75×10^3 kg/m^3×0.012 m^3=9 kg。\\n(2)摩托艇漂浮时受到的浮力等于其受到的重力，计算得到浮力F浮=G总=(m人+m艇)g=(65 kg+620 kg)×10 N/kg=6850 N。\\n(3)摩托艇匀速航行受到的阻力等于提供的动力，所以动力F=f=2200 N。摩托艇的输出功率P=Fv=2200 N×25 m/s=5.5×10^4 W。摩托艇做的有用功W=Fs=2200 N×8×10^4 m=1.76×10^8 J。油箱加满燃油放出的能量Q=qm=4.8×10^7 J/kg×9 kg=4.32×10^8 J。发动机效率η=W/Q×100%=1.76×10^8 J / 4.32×10^8 J×100%=40.7%。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系",
+     "P=Fv",
+     "热值的公式及相关计算",
+     "热机效率的计算与估算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1542",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "春季以来气候干燥，龙东地区多地发生火灾。假如被困在火灾现场，建筑物内的受困人员应捂住口鼻、弯腰迅速撤离火场，这是因为燃烧产生的有毒有害气体相对于空气来说（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "温度较高，会积聚在房间的上部"
+    },
+    {
+     "key": "B",
+     "text": "密度更大，会聚集在房间的下部"
+    },
+    {
+     "key": "C",
+     "text": "温度较低，会积聚在房间的下部"
+    },
+    {
+     "key": "D",
+     "text": "密度更小，会聚集在房间的上部"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考察的是物质的热胀冷缩特性以及密度与温度的关系。B选项提到密度较大，但由于燃烧产生的气体温度较高，密度会较小，所以B项错误。C项说温度较低，但实际上燃烧过程产生高温，所以C项错误。A项提到温度较高，燃烧产生的高温气体会升至房间上方，这是正确的。D项指出密度较小，符合燃烧产生的高温气体的特性，因此D项也是正确的。由此可知，根据物质热胀冷缩的原理和热气体上升的规律，正确答案为A和D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "温度对密度大小的影响",
+     "与密度有关的物理现象",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1614",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一块木头的总体积为200cm³，它在水中漂浮时，有1/5的体积露出水面，计算：\n(1)木头受到的浮力大小是多少？\n(2)该木头的密度是多少？",
+   "options": [],
+   "answer": {
+    "value": "1.6N；0.8×10^3kg/m^3",
+    "values": [
+     "1.6N",
+     "0.8×10^3kg/m^3"
+    ],
+    "expected": "1.6N；0.8×10^3kg/m^3",
+    "reference": "1.6N；0.8×10^3kg/m^3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解由题意知：(1) 首先，木块排开水的体积是总露出水面体积的4倍，即V排=(1-1/5)V=4/5V=4/5×200=160cm³。然后要计算浮力，先把体积换算成m³，所以V排=160×10^{-6}m³。木头受到的浮力F浮=ρ水gV排=1×10³kg/m³×10N/kg×160×10^{-6}m³=1.6N。(2) 木头漂浮时，所受浮力和重力相等，即G=F浮=1.6N。木头的重力G可以求出木头的质量m，所以m=G/g=1.6N/10N/kg=0.16kg。最后计算木头的密度，所以ρ=m/V，木头的体积需要使用m³作单位，得ρ=0.16kg/(200×10^{-6}m³)=0.8×10³kg/m³。考点：浮力的计算、物体的密度计算。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "利用阿基米德原理计算浮力、密度及质量",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1745",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一个圆柱形木块，重为750N，体积为0.09m³，底面积为0.12m²，木块漂浮在水面上。（g取10N/kg）求：\n(1)木块的密度是多少？\n(2)木块受到的浮力是多少？\n(3)木块浸入水中的高度是多少？",
+   "options": [],
+   "answer": {
+    "value": "0.833g/cm³；750N；0.625m",
+    "values": [
+     "0.833g/cm³",
+     "750N",
+     "0.625m"
+    ],
+    "expected": "0.833g/cm³；750N；0.625m",
+    "reference": "0.833g/cm³；750N；0.625m"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 首先计算木块的质量：木块重750N，已知重力加速度g=10N/kg，所以木块质量m=G/g=750N/10N/kg=75kg。接着，计算木块的密度：密度公式为ρ=m/V，将质量和体积代入得ρ=75kg/0.09m³=833.33kg/m³。将单位换算成通用单位，得ρ=0.833g/cm³。\n(2) 由于木块漂浮在水面上，根据物体的浮沉条件，木块受到的浮力大小等于木块重量，所以F浮=G=750N。\n(3) 运用阿基米德原理：F浮=ρ液×V排×g。由于木块漂浮，所以F浮=750N，ρ水=1g/cm³=1000kg/m³，g=10N/kg，代入公式得V排=F浮/(ρ水×g)=750N/(1000kg/m³×10N/kg)=0.075m³。排开水的体积即为物体浸入水的体积，由浸入体积和底面积计算出浸入深度h=V排/S=0.075m³/0.12m²=0.625m。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1877",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "一个圆柱体容器的底面积为${S_3}$，其中装有密度为${\\rho _3}$的液体，液体深度为${h_3}$。现在有一个底面积为${S_4}$（${S_3} > {S_4}$），高度为${h_4}$，密度为${\\rho _4}$的圆柱体物品。将其缓慢竖直放入容器内，直至其处于静止状态且容器内液体无溢出，圆柱体仍保持竖直。圆柱体所受浮力可能是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "${{\\rho _4}{S_4}{h_4}g$"
+    },
+    {
+     "key": "B",
+     "text": "${{\\rho _3}{S_4}{h_4}g$"
+    },
+    {
+     "key": "C",
+     "text": "${{\\rho _3}\\frac{{{S_3}{S_4}}}{{{S_3} - {S_4}}}{h_3}g$"
+    },
+    {
+     "key": "D",
+     "text": "${{\\rho _3}\\frac{{{S_3}{S_4}}}{{{S_3} - {S_4}}}{h_4}g$"
+    }
+   ],
+   "answer": {
+    "value": "ABC",
+    "values": [
+     "A",
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查对浮力问题的理解及计算。根据阿基米德原理，浮体所受浮力为其排开液体的重量。若圆柱体漂浮，其所受浮力等于其自身重量：$F_{浮} = mg = {\\rho _4}Vg = {\\rho _4}{S_4}{h_4}g$，因此选项A是正确的。若圆柱体悬浮或沉底但未露出液面，其排开的液体体积等于圆柱体体积，所受浮力为$F_{浮} = {\\rho _3}gV_{排} = {\\rho _3}{S_4}{h_4}g$，所以选项B正确。若圆柱体沉底且有部分露出液面，排开的液体体积小于其自身体积，需要通过液体高度与容器底面积的比值求解，计算得$F_{浮} = {\\rho _3}gV_{排} = {\\rho _3}g{S_4} \\times \\frac{{S_3}{h_3}}{{S_3} - {S_4}} = \\frac{{\\rho _3}{S_3}{S_4}}{{S_3} - {S_4}}{h_3}g$，因此选项C正确。选项D的公式不符合任何一种情况，因此是错误的。综上所述，选项ABC符合题意，答案选择ABC。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用",
+     "物体沉浮状态与浮力、重力和体积的关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1939",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一个密实小球依次放入两个分别装有足量水和足量乙醇的容器中，受到的浮力分别为0.85牛顿和0.78牛顿，已知乙醇的密度为0.78×10^3千克/米^3。则小球在水和乙醇中的浮沉状态及其密度是多少？",
+   "options": [],
+   "answer": {
+    "value": "在水中漂浮，在乙醇中下沉；0.85×10^3kg/m^3",
+    "values": [
+     "在水中漂浮，在乙醇中下沉",
+     "0.85×10^3kg/m^3"
+    ],
+    "expected": "在水中漂浮，在乙醇中下沉；0.85×10^3kg/m^3",
+    "reference": "在水中漂浮，在乙醇中下沉；0.85×10^3kg/m^3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先分析小球在水和乙醇中的浮沉状态。由浮力公式F浮=ρ液体gV排液体，如果小球在两种液体中都漂浮，则排开液体的体积相等，导致浮力相等，但已知F浮水=0.85N和F浮乙醇=0.78N，所以小球不可能在两种液体中都漂浮。因为水的密度大于乙醇的密度（假设水的密度为1.0×10^3kg/m^3），因此小球在乙醇中的排液体积大于在水中的排液体积，即小球在水中漂浮，在乙醇中沉没。根据公式计算两种情况小球排开液体的体积：V排水=F浮水/(ρ水×g)=0.85N/(1.0×10^3kg/m^3×10N/kg)=8.5×10^-5 m^3和V排乙醇=F浮乙醇/(ρ乙醇×g)=0.78N/(0.78×10^3kg/m^3×10N/kg)=1×10^-4 m^3。在乙醇中沉没时小球的体积即为V排乙醇，进而得出小球的质量m球=ρ水×V排水=1.0×10^3kg/m^3×8.5×10^-5m^3=0.085kg。由此计算小球的密度ρ球=m球/V球=0.085kg/1×10^-4m^3=0.85×10^3 kg/m^3。本题考查了对浮力、重力、密度概念的理解及其关系的应用。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "重力的概念",
+     "浮力",
+     "阿基米德原理",
+     "阿基米德原理的应用",
+     "物体的浮沉条件",
+     "物体浮沉条件的应用"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1954",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一个小球在水中可以漂浮。如果将它放入密度小于水的酒精中，分析小球可能出现的状态。",
+   "options": [],
+   "answer": {
+    "value": "漂浮；沉底；悬浮",
+    "values": [
+     "漂浮",
+     "沉底",
+     "悬浮"
+    ],
+    "expected": "漂浮；沉底；悬浮",
+    "reference": "漂浮；沉底；悬浮"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "小球在水中漂浮说明小球的密度小于水的密度。题目给出的条件表明酒精的密度比水的密度小，因此，我们需要分析小球在酒精中的行为。第一种情况，如果小球的密度小于酒精的密度，浮力大于重力，导致小球漂浮在酒精表面。第二种情况，如果小球的密度大于酒精的密度，重力大于浮力，小球会沉到容器底部。第三种情况，如果小球的密度与酒精的密度相等，浮力等于重力，小球将悬浮在酒精中的某一位置。因此，综上所述，小球在酒精中可能出现漂浮、沉底或悬浮三种状态。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八下 第十章 浮力 10.3",
+    "unit": "运动和相互作用",
+    "knowledge_points": [
+     "力学",
+     "浮力",
+     "物体的浮沉条件"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

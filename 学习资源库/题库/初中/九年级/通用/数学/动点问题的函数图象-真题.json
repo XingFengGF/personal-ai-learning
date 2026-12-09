@@ -1,0 +1,908 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2f66eae5b73d4d55a0285a7d7c66635c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，Rt△ABC中，AC=BC=2，正方形CDEF的顶点D、F分别在AC、BC边上，C、D两点不重合，设CD的长度为x，△ABC与正方形CDEF重叠部分的面积为y，则下列图象中能表示y与x之间的函数关系的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "（A）"
+    },
+    {
+     "key": "B",
+     "text": "（B）"
+    },
+    {
+     "key": "C",
+     "text": "（C）"
+    },
+    {
+     "key": "D",
+     "text": "（D）"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：当0＜x⩽1时，y=x^{2}，"
+    },
+    {
+     "step": 2,
+     "text": "当1＜x⩽2时，ED交AB于M，EF交AB于N，如图，"
+    },
+    {
+     "step": 4,
+     "text": "CD=x，则AD=2-x，"
+    },
+    {
+     "step": 5,
+     "text": "∵Rt△ABC中，AC=BC=2，"
+    },
+    {
+     "step": 6,
+     "text": "∴△ADM为等腰直角三角形，"
+    },
+    {
+     "step": 7,
+     "text": "∴DM=2-x，"
+    },
+    {
+     "step": 8,
+     "text": "∴EM=x-（2-x）=2x-2，"
+    },
+    {
+     "step": 9,
+     "text": "∴S_{△ENM}= $\\frac {1}{2}$ （2x-2）^{2}=2（x-1）^{2}，"
+    },
+    {
+     "step": 10,
+     "text": "∴y=x^{2}-2（x-1）^{2}=-x^{2}+4x-2=-（x-2）^{2}+2，"
+    },
+    {
+     "step": 11,
+     "text": "∴y= $\\begin{cases}x{^{2}}，(0＜x\\leqslant 1)\\\\-{\\left({x-2}\\right)^{2}}+2，(1＜x\\leqslant 2)\\end{cases}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0b72d10fde394064913fe926c310a542",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在边长为 $2{\\rm{c}}{\\rm{m}}$ 的菱形 $ABCD$ 中， $\\angle BAD=120{}\\degree $ ，点 $P$ ， $\\mathbf{Q}$ 同时从点 $A$ 出发，点 $P$ 以 $1{\\rm{c}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度沿 $A-C-D$ 的方向运动，点 $\\mathbf{Q}$ 以 $2{\\rm{c}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度沿 $A-B-C-D$ 的方向运动，当其中一点到达点 $D$ 时，两点都随即停止运动．设运动时间为 $x\\left ({{\\rm{s}}}\\right )$ ， $△APQ$ 的面积为 $y\\left ({{\\rm{c}}{\\rm{m}}{^{2}}}\\right )$ ，则下列能大致反映 $y$ 与 $x$ 之间关系的函数图象是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "A",
+    "values": [
+     "A"
+    ],
+    "expected": "A",
+    "reference": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $ 四边形 $ABCD$ 为菱形， $\\angle BAD=120{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AB=BC=CD=DA=2{\\rm{c}}{\\rm{m}}$ ， $\\angle B=\\angle D=60{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\vartriangle ABC$ ， $\\vartriangle ACD$ 都是等边三角形，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle CAB=\\angle ACB=\\angle ACD=60{}\\degree $ ．"
+    },
+    {
+     "step": 5,
+     "text": "如图1，当 $0\\leqslant x\\leqslant 1$ 时， $AQ=2x\\left ({{\\rm{c}}{\\rm{m}}}\\right )$ ， $AP=x\\left ({{\\rm{c}}{\\rm{m}}}\\right )$ ，作 $PE\\bot AB$ 于点 $E$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore PE=\\sin \\angle PAE\\cdot AP=\\frac {\\sqrt {3}}{2}x\\left ({{\\rm{c}}{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore y=\\frac {1}{2}AQ\\cdot PE=\\frac {1}{2}\\times 2x\\cdot \\frac {\\sqrt {3}}{2}x=\\frac {\\sqrt {3}}{2}x{^{2}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故选项D不正确；"
+    },
+    {
+     "step": 9,
+     "text": "如图2，当 $1<x\\leqslant 2$ 时， $AP=x{\\rm{c}}{\\rm{m}}$ ， $CQ=\\left ({4-2x}\\right ){\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "作 $QF\\bot AC$ 于点 $F$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore QF=\\sin \\angle ACB\\cdot CQ=\\frac {\\sqrt {3}}{2}\\left ({4-2x}\\right ){\\rm （\\mathit{cm}）}$ ， $\\therefore y=\\frac {1}{2}AP\\cdot QF=\\frac {1}{2}x\\times \\frac {\\sqrt {3}}{2}\\left ({4-2x}\\right )=-\\frac {\\sqrt {3}}{2}x{^{2}}+\\sqrt {3}x$ ，"
+    },
+    {
+     "step": 12,
+     "text": "故选项B不正确；"
+    },
+    {
+     "step": 13,
+     "text": "如图3，当 $2<x\\leqslant 3$ 时， $CQ=\\left ({2x-4}\\right ){\\rm{c}}{\\rm{m}}$ ， $CP=\\left ({x-2}\\right ){\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore PQ=CQ-CP=\\left ({2x-4}\\right )-\\left ({x-2}\\right )=\\left ({x-2}\\right ){\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "作 $AG\\bot DC$ 于点 $G$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore AG=\\sin \\angle ACD\\cdot AC=\\frac {\\sqrt {3}}{2}\\times 2=\\sqrt {3}{\\rm （\\mathit{cm}）}$ ， $\\therefore y=\\frac {1}{2}AG\\cdot PQ=\\frac {1}{2}\\times \\sqrt {3}\\left ({x-2}\\right )=\\frac {\\sqrt {3}}{2}x-\\sqrt {3}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "故选项C不正确．"
+    },
+    {
+     "step": 18,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象",
+     "图形问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0dfe678fde5c455d87439fad34252f0f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在矩形 $ABCD$ 中， $BC=4$ ， $AB=2$ ，点 $P$ 从A点出发，沿折线 $ADC$ 运动，过点 $P$ 作对角线 $AC$ 的垂线，交折线 $ABC$ 于 $\\mathbf{Q}$ ．设点 $P$ 运动的路程为 $x$ ， $△APQ$ 的面积为 $y$ ，则 $y$ 关于 $x$ 的函数图象大致为（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，当 $0<x<1$ 时，点 $P$ 在 $AD$ 边上，点 $Q$ 在 $AB$ 边上，"
+    },
+    {
+     "step": 2,
+     "text": "，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\angle DAC+\\angle BAC=\\angle AQP+\\angle BAC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle DAC=\\angle AQP$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle ADC=\\angle QAP=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\vartriangle ADC∽\\vartriangle QAP$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\frac {AP}{CD}=\\frac {AQ}{AD}$ ，即 $\\frac {x}{2}=\\frac {AQ}{4}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore AQ=2x$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore S{{}_{\\vartriangle APQ}}=\\frac {1}{2}AP\\cdot AQ=\\frac {1}{2}\\times 2x\\cdot x=x{^{2}}$ ,"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ 图象是开口向上的抛物线，"
+    },
+    {
+     "step": 11,
+     "text": "如图，当 $1\\leqslant x\\leqslant 4$ 时，点 $P$ 在 $AD$ 边上，点 $Q$ 在 $BC$ 边上，"
+    },
+    {
+     "step": 12,
+     "text": "，"
+    },
+    {
+     "step": 13,
+     "text": "则 $△APQ$ 中， $AP$ 边上的的高为2，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore S{{}_{\\vartriangle APQ}}=\\frac {1}{2}\\cdot AP\\times 2=x$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 图象是一次函数，且随着 $x$ 的增大而增大，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $  $1\\leqslant x\\leqslant 4$ 时，图象是线段，"
+    },
+    {
+     "step": 17,
+     "text": "如图，当 $4<x<6$ 时，点 $P$ 在 $CD$ 边上，点 $Q$ 在 $BC$ 边上，"
+    },
+    {
+     "step": 18,
+     "text": "，"
+    },
+    {
+     "step": 19,
+     "text": "在矩形 $ABCD$ 中， $\\angle ADC=\\angle BCD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle CAD+\\angle ACD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because PQ\\bot AC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle CPQ+\\angle ACD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle CAD=\\angle CPQ$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore \\vartriangle ACD\\mathrm{∽}\\vartriangle CPQ$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\frac {AD}{CP}=\\frac {CD}{CQ}$ ，即 $\\frac {4}{4+2-x}=\\frac {2}{CQ}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore CQ=3-\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore BQ=BC-CQ=1+\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore S{{}_{\\vartriangle APQ}}=2\\times 4-\\frac {1}{2}\\times 2\\times \\left ({1+\\frac {1}{2}x}\\right )-\\frac {1}{2}\\times 4\\times \\left ({4-x}\\right )-\\frac {1}{2}\\times \\left ({6-x}\\right )\\left ({3-\\frac {1}{2}x}\\right )=-\\frac {1}{4}x{^{2}}+\\frac {1}{2}x+6$"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore $ 当 $4<x<6$ 时，图象是开口向下的抛物线，"
+    },
+    {
+     "step": 30,
+     "text": "故此题答案为D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象",
+     "图形问题",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6b49ae85122649efa4a41a6c891bb5ff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， 在边长为 $2cm$ 且一个内角为 $60{^{\\circ }}$ 的菱形 $ABCD$ 中， 点 $P$ 以每秒 $1cm$ 的速度从点 $A$ 出发，沿 $AD\\to DC$ 的路径运动，到点 $C$ 停止，点 $M$ 也以每秒 $1cm$ 的速度从点A出发，沿 $AB$ 方向运动，到点 $B$ 停止，两点同时出发，过点 $P$ 作 $PQ$ ⊥ $BD$ ， $PQ$ 与边 $CD$ （或边 $AD$ ）交于点 $\\mathbf{Q}$ ， $ΔAMQ$ 的面积 $y(cm{^{2}})$ 与点 $P$ 的运动时间 $x$ （秒）的函数图象大致是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "C",
+    "values": [
+     "C"
+    ],
+    "expected": "C",
+    "reference": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点B作BO⊥DC于点O，连接AC，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $ABCD$ 是边长为 $2cm$ 且一个内角为 $60{^{\\circ }}$ 的菱形，"
+    },
+    {
+     "step": 4,
+     "text": "∴以AB为底的菱形的高为BO，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $BO={\\sin}60{}^\\circ \\times BC=\\frac {\\sqrt {3}}{2}\\times 2=\\sqrt {3}$  ，"
+    },
+    {
+     "step": 6,
+     "text": "当P点由A出发向D运动，假设运动时间为x， $0<x\\leqslant 2$  时，P点由A出发向D运动，"
+    },
+    {
+     "step": 7,
+     "text": "∵点 $M$ 也以每秒 $1cm$ 的速度从点A出发，沿 $AB$ 方向运动，到点 $B$ 停止，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $y=S{{}_{ΔAMQ}}=\\frac {1}{2}\\times AM\\times BO=\\frac {\\sqrt {3}}{2}AM=\\frac {\\sqrt {3}}{2}t$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴当 $0<x\\leqslant 2$  时 $ΔAMQ$ 的面积匀速递增，当 $x=2$  时面积达到最大，此时面积为："
+    },
+    {
+     "step": 10,
+     "text": "$y=S{{}_{ΔAMQ}}=\\frac {\\sqrt {3}}{2}\\times 2=\\sqrt {3}$ ，故排除A、D；"
+    },
+    {
+     "step": 11,
+     "text": "当P点由D出发向C运动时， $2<x\\leqslant 4$  时M点停在B点，"
+    },
+    {
+     "step": 12,
+     "text": "此时Q点在AD上，作QR⊥AB于点R，"
+    },
+    {
+     "step": 14,
+     "text": "此时 $y=S{{}_{ΔAMQ}}=\\frac {1}{2}\\times AB\\times QM=\\frac {1}{2}\\times 2\\times QM=\\sqrt {3}QM=(4-t)\\times \\frac {\\sqrt {3}}{2}=2\\sqrt {3}-\\frac {\\sqrt {3}}{2}t$ ，"
+    },
+    {
+     "step": 15,
+     "text": "故 $ΔAMQ$ 的面积递减且符合一次函数的图像，排除B选C，"
+    },
+    {
+     "step": 16,
+     "text": "故选：C；"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象",
+     "菱形的性质",
+     "特殊角的三角函数值"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bc30b0b7a1244aacbf92485cfaecf150",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知正方形 $ABCD$ 的边长为 $4cm$ ，动点 $P$ 从 $A$ 出发，沿 $AD$ 边以 $1cm/s$ 的速度运动，动点 $\\mathbf{Q}$ 从 $B$ 出发，沿 $BC-CD$ 边以 $2cm/s$ 的速度运动，点 $P,Q$ 同时出发，运动到点 $D$ 时均停止运动．设运动时间为 $x$ (单位： $s$ )， $\\vartriangle BPQ$ 的面积为 $y$ (单位： $cm{^{2}}$ )，则 $y$ 与 $x$ 之间的函数图象大致是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "B",
+    "values": [
+     "B"
+    ],
+    "expected": "B",
+    "reference": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①当 $0\\leqslant x\\leqslant 2$ 时，如下图："
+    },
+    {
+     "step": 3,
+     "text": "此时BQ= $2x$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $y=\\frac {1}{2}\\times 4\\times 2x=4x$ ，"
+    },
+    {
+     "step": 5,
+     "text": "②当 $2\\leqslant x\\leqslant 4$ 时，如下图："
+    },
+    {
+     "step": 7,
+     "text": "此时PD= $4-x$ ，DQ= $8-2x$ ，CQ= $2x-4$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $y=\\frac {1}{2}\\left ({4-x+4}\\right )\\times 4-\\frac {1}{2}\\times \\left ({4-x}\\right )\\left ({8-2x}\\right )-\\frac {1}{2}\\times 4\\times \\left ({2x-4}\\right )=-x{^{2}}+2x+8$ ，"
+    },
+    {
+     "step": 9,
+     "text": "综上所述， $y$ 与 $x$ 之间的函数关系可以用两段函数图象表示，纵观各个选项的图象只有选项B符合，"
+    },
+    {
+     "step": 10,
+     "text": "故选：B."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象",
+     "图形问题",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1533f02f561d4bf385702a91cda386ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在两个全等的 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 和 ${\\rm{R}}{\\rm{t}}\\mathrm{△}DEF$ 中， $\\angle ABC=\\angle DEF=90{}\\degree $ ， $\\angle BAC=\\angle EDF=30{}\\degree $ ， $AC=DF=4$ ，斜边 $AC$ ， $DF$ 在一条直线上且点 $A$ 与 $F$ 重合， $\\vartriangle ABC$ 保持不动， $\\vartriangle DEF$ 以每秒2个单位长度的速度向右移动，直到点 $D$ 与点 $C$ 重合即停止运动，若两个三角形重叠部分的面积为 $y$ 个单位面积， $\\vartriangle DEF$ 的移动时间为 $x$ 秒，则 $y$ 关于 $x$ 的函数的大致图象是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "C",
+    "values": [
+     "C"
+    ],
+    "expected": "C",
+    "reference": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：当 $0\\leqslant x\\leqslant 2$ 时，如图，设 $AB$ 与 $EF$ 相交于点O，"
+    },
+    {
+     "step": 3,
+     "text": "由平移性质得 $EF{\\rm{/\\mskip-4mu/}}BC$ ，则 $\\angle AOF=\\angle ABC=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle AOF$ 中， $\\angle OAF=30{}\\degree $ ， $AF=2x$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $OF=\\frac {1}{2}AF=x$ ，则 $OA=\\sqrt {3}OF=\\sqrt {3}x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴重叠部分面积 $y=\\frac {1}{2}OF\\cdot OA=\\frac {1}{2}\\cdot x\\cdot \\sqrt {3}x=\\frac {\\sqrt {3}}{2}x{^{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴函数图象是抛物线，开口向上，位于对称轴y轴右侧图象的一部分，"
+    },
+    {
+     "step": 8,
+     "text": "当 $x=2$ 时， $y=\\frac {\\sqrt {3}}{2}\\times 2{^{2}}=2\\sqrt {3}$ ，此时点D与点A重合；"
+    },
+    {
+     "step": 9,
+     "text": "当 $2<x\\leqslant 4$ 时，如图，则 $\\angle DOC=\\angle E=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle COD$ 中， $\\angle ODC=30{}\\degree $ ， $CD=8-2x$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $OC=\\frac {1}{2}CD=4-x$ ，则 $OD=\\sqrt {3}OC=\\sqrt {3}\\left ({4-x}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴重叠部分面积 $y=\\frac {1}{2}OD\\cdot OC=\\frac {1}{2}\\cdot \\left ({4-x}\\right )\\cdot \\sqrt {3}\\left ({4-x}\\right )=\\frac {\\sqrt {3}}{2}{\\left({x-4}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴函数y的图象是抛物线开口向上，位于对称轴左侧图象的一部分，"
+    },
+    {
+     "step": 15,
+     "text": "故选项C符合题意．"
+    },
+    {
+     "step": 16,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e6f16314d40b41118be214ca3d93a19d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图1，动点P从菱形ABCD的顶点A出发，沿A→C→D以1cm/s的速度运动到点D．设点P的运动时间为（s），△PAB的面积为y（cm^{2}）．表示y与x的函数关系的图象如图2所示，则a的值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt {5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {5}{2}$"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "2 $\\sqrt {5}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由图2知，菱形的边长为a，对角线AC$=\\sqrt {5}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "则对角线BD为2 $\\sqrt {a{^{2}}-(\\frac {\\sqrt {5}}{2}){^{2}}}=$ 2 $\\sqrt {a{^{2}}-\\frac {5}{4}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "当点P在线段AC上运动时，"
+    },
+    {
+     "step": 4,
+     "text": "y$=\\frac {1}{2}$AP$\\times \\frac {1}{2}$BD$=\\frac {1}{2}\\times \\sqrt {a{^{2}}-\\frac {5}{4}}$x，"
+    },
+    {
+     "step": 5,
+     "text": "由图2知，当x$=\\sqrt {5}$ 时，y＝a，"
+    },
+    {
+     "step": 6,
+     "text": "即a$=\\frac {1}{2}\\times \\sqrt {a{^{2}}-\\frac {5}{4}}\\times \\sqrt {5}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得：a$=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故选：B．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f4248cd50559450080725a831f8686ec",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，边长为1的等边三角形 $A^{′}B^{′}C^{′}$ 开始在边长为2的等边三角形 $ABC$ 左边， $C^{′}$ 点与 $B$ 点重合，大三角形固定不动，然后把小三角形沿 $BC$ 边自左向右平移，直至移出大三角形外停止（ $B^{′}$ 点与 $C$ 点重合），设小三角形移动距离为 $x$ ，两个三角形重叠面积为 $y$ ，则 $y$ 关于 $x$ 的函数图象是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "C",
+    "values": [
+     "C"
+    ],
+    "expected": "C",
+    "reference": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：①0⩽x⩽1时，两个三角形重叠面积为边长为x的小正三角形的面积，根据边长为a的等边三角形的面积为 $\\frac {\\sqrt {3}a{^{2}}}{4}$ 得，y＝ $\\frac {\\sqrt {3}x{^{2}}}{4}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "②当1＜x⩽2时，两个三角形重叠面积为小三角形的面积，y＝ $\\frac {\\sqrt {3}}{4}$"
+    },
+    {
+     "step": 3,
+     "text": "③当2＜x⩽3时，两个三角形重叠面积为边长是(x﹣2)的正三角形的面积，y＝ $\\frac {\\sqrt {3}{\\left({x-2}\\right)^{2}}}{4}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象",
+     "勾股定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:154d445b21804cc1b8daa53a5640c9c6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 ${\\rm{R}}{\\rm{t}}\\vartriangle ABC$ 中， $\\angle C=90{}^\\circ $ ， $\\angle A=60{}^\\circ $ ，点D是边 $AC$ 上的一点， $DE{\\rm{/\\mskip-4mu/}}AB$ 交 $BC$ 于点E，将 $\\vartriangle CDE$ 沿 $DE$ 翻折得到 $\\vartriangle C{^{\\prime }}DE$ ，设 $AD$ 的长为x， $\\vartriangle C{^{\\prime }}DE$ 与四边形 $ADEB$ 重叠部分的面积为S，则S与x之间的函数关系的图象大致是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "A",
+    "values": [
+     "A"
+    ],
+    "expected": "A",
+    "reference": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设 $AC$ 的长为a，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $BC={\\tan}30{}^\\circ \\times AC=\\sqrt {3}a$ ，"
+    },
+    {
+     "step": 2,
+     "text": "如图①，当 $0\\leqslant x<\\frac {a}{2}$ 时， $C^{′}$ 在 $\\vartriangle ABC$ 外，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $DE{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle CDE=\\angle A,\\angle C^{′}GH=\\angle C^{′}DE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "由翻折性质可知 $\\angle CDE=\\angle C^{′}DE$ , $C^{′}D=CD=a-x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle A=\\angle C^{′}GH=\\angle AGD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $GD=AD=x$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $GC^{′}=a-2x$ ，"
+    },
+    {
+     "step": 9,
+     "text": "由翻折性质可知 $\\angle CED=\\angle C^{′}ED$ , $C^{′}E=CE$ ， $\\angle B=\\angle CED=\\angle C^{′}ED=\\angle EHB$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $EB=EH$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $DE{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\frac {CD}{CA}=\\frac {CE}{BC}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\frac {a-x}{a}=\\frac {CE}{\\sqrt {3}a}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $CE=-\\sqrt {3}x+\\sqrt {3}a$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $C^{′}E=CE=-\\sqrt {3}x+\\sqrt {3}a$ ， $EB=EH=BC-CE=\\sqrt {3}x$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $C^{′}H=C^{′}E-EH=CE-BE=-\\sqrt {3}x+\\sqrt {3}a-\\sqrt {3}x=\\sqrt {3}\\left ({a-2x}\\right )$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $S=S{{}_{\\vartriangle C^{′}DE}}-S{{}_{\\vartriangle C^{′}GH}}$"
+    },
+    {
+     "step": 18,
+     "text": "$=\\frac {1}{2}C^{′}D\\cdot C^{′}E-\\frac {1}{2}GC^{′}{\\cdot }C^{′}H$"
+    },
+    {
+     "step": 19,
+     "text": "$=\\frac {\\sqrt {3}}{2}{\\left({a-x}\\right)^{2}}-\\frac {\\sqrt {3}}{2}{\\left({a-2x}\\right)^{2}}$"
+    },
+    {
+     "step": 20,
+     "text": "$=-\\frac {\\sqrt {3}}{2}\\left ({3x{^{2}}-2ax}\\right )$"
+    },
+    {
+     "step": 22,
+     "text": "如图②当 $\\frac {a}{2}\\leqslant x\\leqslant a$ 时，点 $C^{′}$ 在 $\\vartriangle ABC$ 内部包括在 $AB$ 边上，此时 $△DEC^{′}$ 和 $\\vartriangle ABC$ 重合部分是完整的 $△DEC^{′}$ ，由翻折性质知 $\\vartriangle DEC^{′}≌\\vartriangle DEC$"
+    },
+    {
+     "step": 23,
+     "text": "∵ $DE{\\rm{/\\mskip-4mu/}}AB$"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\frac {CD}{CA}=\\frac {CE}{BC}$"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {a-x}{a}=\\frac {CE}{\\sqrt {3}a}$"
+    },
+    {
+     "step": 26,
+     "text": "∴ $CE=-\\sqrt {3}x+\\sqrt {3}a$"
+    },
+    {
+     "step": 27,
+     "text": "∴ $S=\\frac {1}{2}CD\\cdot CE=\\frac {1}{2}\\left ({a-x}\\right )\\left ({-\\sqrt {3}x+\\sqrt {3}a}\\right )=\\frac {\\sqrt {3}}{2}{\\left({a-x}\\right)^{2}}$"
+    },
+    {
+     "step": 29,
+     "text": "∴ $S=\\begin{cases}-\\frac {\\sqrt {3}}{2}\\left ({3x{^{2}}-2ax}\\right )\\left ({0\\leqslant x<\\frac {a}{2}}\\right )\\\\\\frac {\\sqrt {3}}{2}{\\left({a-x}\\right)^{2}}\\left ({\\frac {a}{2}\\leqslant x\\leqslant a}\\right )\\end{cases}$"
+    },
+    {
+     "step": 30,
+     "text": "故图象先增后减，只有A符合"
+    },
+    {
+     "step": 31,
+     "text": "故此题答案为A．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "动点问题的函数图象",
+    "knowledge_points": [
+     "动点问题的函数图象",
+     "等腰三角形的判定与性质",
+     "平行线分线段成比例定理",
+     "特殊角的三角函数值"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

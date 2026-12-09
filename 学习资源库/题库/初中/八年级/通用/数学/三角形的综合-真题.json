@@ -1,0 +1,554 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:05ba5e705be84c0f9c04ff5bcdbcb80f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）发现：如图1，点A为线段BC外一动点，且BC=a，AB=b，填空：当点A位于_时，线段AC的长取得最大值，且最大值为_（用含a，b的式子表示）（2）应用：点A为线段BC外一动点，且BC=4，AB=1，如图2所示，分别以AB，AC为边，作等边三角形ABD和等边三角形ACE，连接CD，BE．①求证：BE=CD②直接写出线段BE长的最大值．（3）拓展：如图3，在平面直角坐标系中，点A的坐标为（2，0），点B的坐标为（5，0），点P为线段AB外一动点，且PA=3，PM=PB，∠BPM=90°，请直接写出线段AM长的最大值​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）CB的延长线上，a+b；（2）①见解析；②5；（3） $3\\sqrt {2}{\\rm +3}$",
+    "values": [
+     "（1）CB的延长线上，a+b；（2）①见解析；②5；（3） $3\\sqrt {2}{\\rm +3}$"
+    ],
+    "expected": "（1）CB的延长线上，a+b；（2）①见解析；②5；（3） $3\\sqrt {2}{\\rm +3}$",
+    "reference": "（1）CB的延长线上，a+b；（2）①见解析；②5；（3） $3\\sqrt {2}{\\rm +3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵点A为线段BC外一动点，且BC=a，AB=b，"
+    },
+    {
+     "step": 2,
+     "text": "∴当点A位于CB的延长线上时，线段AC的长取得最大值，且最大值为BC+AB=a+b，"
+    },
+    {
+     "step": 3,
+     "text": "故答案为：CB的延长线上，a+b；"
+    },
+    {
+     "step": 4,
+     "text": "（2）①证明：∵ ${\\rm △\\mathit{ABD}}$ 与 ${\\rm △\\mathit{ACE}}$ 是等边三角形，"
+    },
+    {
+     "step": 5,
+     "text": "∴AD=AB，AC=AE，∠BAD=∠CAE=60°，"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm ∠\\mathit{BAD}+∠\\mathit{BAC}=∠\\mathit{CAE}+∠\\mathit{BAC}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "即 ${\\rm ∠\\mathit{CAD}=∠\\mathit{EAB}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "在 ${\\rm △\\mathit{CAD}}$ 与 ${\\rm △\\mathit{EAB}}$ 中， $\\begin{cases}AD=AB\\\\\\angle CAD=\\angle EAB\\\\AC=AE\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ ${\\rm △\\mathit{CAD}}$ ≌ ${\\rm △\\mathit{EAB}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴CD=BE；"
+    },
+    {
+     "step": 11,
+     "text": "②∵线段BE长的最大值=线段CD的最大值，"
+    },
+    {
+     "step": 12,
+     "text": "由（1）知，当线段CD的长取得最大值时，点D在CB的延长线上，"
+    },
+    {
+     "step": 13,
+     "text": "∴最大值为BD+BC=AB+BC=5；"
+    },
+    {
+     "step": 14,
+     "text": "（3）如图3−1中，连接BM，"
+    },
+    {
+     "step": 16,
+     "text": "∵将 ${\\rm △\\mathit{APM}}$ 绕着点P顺时针旋转90°得到 ${\\rm △\\mathit{PBN}}$ ，连接AN，则 ${\\rm △\\mathit{APN}}$ 是等腰直角三角形，"
+    },
+    {
+     "step": 17,
+     "text": "∴PN=PA=3，BN=AM，"
+    },
+    {
+     "step": 18,
+     "text": "∵A的坐标为（2，0），点B的坐标为（5，0），"
+    },
+    {
+     "step": 19,
+     "text": "∴OA=2，OB=5，"
+    },
+    {
+     "step": 20,
+     "text": "∴AB=3，"
+    },
+    {
+     "step": 21,
+     "text": "∴线段AM长的最大值=线段BN长的最大值，"
+    },
+    {
+     "step": 22,
+     "text": "∴当N在线段BA的延长线时，线段BN取得最大值，（如图3−2中）"
+    },
+    {
+     "step": 24,
+     "text": "最大值 ${\\rm =\\mathit{AB}+\\mathit{AN}}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ ${\\rm \\mathit{AN}=}\\sqrt {2}{\\rm \\mathit{AP}=}$  $3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴最大值为 $3\\sqrt {2}{\\rm +3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形的综合",
+    "knowledge_points": [
+     "三角形的综合",
+     "全等三角形的综合问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a9d46425c1084ce4afba9239b7e77650",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ACB\\mathrm{=}90{}\\degree {\\rm ，\\mathit{D}}$ 为 $AB$ 中点，点E在直线 $BC$ 上（点E不与点B，C重合），连接 $DE$ ，过点D作 $DF\\bot DE$ 交直线 $AC$ 于点F，连接 $EF$ ．（1）如图1，当点F与点A重合时，请直接写出线段 $EF$ 与 $BE$ 的数量关系：．（2）如图2，当点F不与点A重合时，请写出线段 $AF$ ， $EF$ ， $BE$ 之间的数量关系，并说明理由；​​​​​​​‌（3）若 $AC=5$ ， $BC=3$ ， $EC=1$ ，请直接写出线段AF的长．",
+   "options": [],
+   "answer": {
+    "value": "（1） ${\\rm （1）}EF=EB$（2）结论： $AF{^{2}}+BE{^{2}}=EF{^{2}}$ ，见详解（3） $AF$ 的长为 $\\frac {11}{5}$ 或1",
+    "values": [
+     "（1） ${\\rm （1）}EF=EB$（2）结论： $AF{^{2}}+BE{^{2}}=EF{^{2}}$ ，见详解（3） $AF$ 的长为 $\\frac {11}{5}$ 或1"
+    ],
+    "expected": "（1） ${\\rm （1）}EF=EB$（2）结论： $AF{^{2}}+BE{^{2}}=EF{^{2}}$ ，见详解（3） $AF$ 的长为 $\\frac {11}{5}$ 或1",
+    "reference": "（1） ${\\rm （1）}EF=EB$（2）结论： $AF{^{2}}+BE{^{2}}=EF{^{2}}$ ，见详解（3） $AF$ 的长为 $\\frac {11}{5}$ 或1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：结论： $EF=BE$ ．"
+    },
+    {
+     "step": 2,
+     "text": "理由：如图1中，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because AD=DB$ ， $DE⊥AB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore DE$ 垂直平分 $AB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore EF=EB$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（2）结论： $AF{^{2}}+BE{^{2}}=EF{^{2}}$ ．"
+    },
+    {
+     "step": 7,
+     "text": "理由：如图2中，过点 $A$ 作 $AJ\\bot AC$ 交 $ED$ 的延长线于 $J$ ，连接 $FJ$ ．"
+    },
+    {
+     "step": 8,
+     "text": "$\\because AJ\\bot AC$ ， $EC\\bot AC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AJ{\\rm{/\\mskip-4mu/}}BE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle AJD=\\angle DEB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "在 $\\vartriangle AJD$ 和 $\\vartriangle BED$ 中，"
+    },
+    {
+     "step": 12,
+     "text": "$\\begin{cases}\\angle AJD=\\angle DEB\\\\\\angle ADJ=\\angle BDE\\\\AD=BD\\end{cases}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\vartriangle AJD≌\\vartriangle BED({\\rm{A}}{\\rm{A}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore AJ=BE$ ， $DJ=DE$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because DF\\bot EJ$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore FJ=EF$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because \\angle FAJ=90{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore AF{^{2}}+AJ{^{2}}=FJ{^{2}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore AF{^{2}}+BE{^{2}}=EF{^{2}}$ ．"
+    },
+    {
+     "step": 20,
+     "text": "（3）如图 $3-1$ 中，当点 $E$ 在线段 $BC$ 上时，设 $AF=x$ ，则 $CF=5-x$ ．"
+    },
+    {
+     "step": 21,
+     "text": "$\\because BC=3$ ， $CE=1$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore BE=2$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\because EF{^{2}}=AF{^{2}}+BE{^{2}}=CF{^{2}}+CE{^{2}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore x{^{2}}+2{^{2}}=(5-x){^{2}}+1{^{2}}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore x=\\frac {11}{5}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore AF=\\frac {11}{5}$ ．"
+    },
+    {
+     "step": 27,
+     "text": "如图 $3-2$ 中，当点 $E$ 在线段 $BC$ 的延长线上时，设 $AF=x$ ，则 $CF=5-x$ ．"
+    },
+    {
+     "step": 28,
+     "text": "$\\because BC=3$ ， $CE=1$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore BE=4$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\because EF{^{2}}=AF{^{2}}+BE{^{2}}=CF{^{2}}+CE{^{2}}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore x{^{2}}+4{^{2}}=(5-x){^{2}}+1{^{2}}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore x=1$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore AF=1$ ，"
+    },
+    {
+     "step": 34,
+     "text": "综上所述，满足条件的 $AF$ 的长为 $\\frac {11}{5}$ 或1．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形的综合",
+    "knowledge_points": [
+     "三角形的综合",
+     "勾股定理",
+     "全等三角形的判定与性质",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:002df5fc6ac64a4d9a321636e53430de",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：如图， ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle BAC=90{}^\\circ $ ，点A在 $y$ 轴上，点 $B、$ 点 $C$ 分别在 $x$ 轴的负半轴与正半轴上， $C\\left ({4,0}\\right ),\\angle ABC=30{}^\\circ $ ．(1)求点 $B$ 的坐标．(2)动点 $P$ 从点 $C$ 出发，以每秒1个单位长度的速度向终点A运动，过点 $P$ 作 $PM{\\rm{/\\mskip-4mu/}}x$ 轴，交直线 $AB$ 于点 $M$ ，设线段 $PM$ 的长为 $d$ ，点 $P$ 的运动时间为 $t$ 秒，求 $d$ 与 $t$ 的关系式（用 $t$ 表示 $d$ ，不用写出 $t$ 的取值范围）．(3)在（2）的条件下，动点 $Q$ 从点 $B$ 向终点 $C$ 运动（与点 $P$ 同时出发），速度为3个单位长度/秒，作等边 $\\mathrm{△}QPH$ （点 $Q、P、H$ 按顺时针顺序排列），连接 $CH、AQ$ ，若 $CH=\\frac {16}{3}$ ，求 $t$ 值和 $AQ$ 的长．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $B\\left ({-12，0}\\right )$(2) $d=16-2t$(3) $t=\\frac {8}{3}$ ， $AQ=8$ 或 $t=\\frac {16}{3}$ ， $AQ=8$",
+    "values": [
+     "(1) $B\\left ({-12，0}\\right )$(2) $d=16-2t$(3) $t=\\frac {8}{3}$ ， $AQ=8$ 或 $t=\\frac {16}{3}$ ， $AQ=8$"
+    ],
+    "expected": "(1) $B\\left ({-12，0}\\right )$(2) $d=16-2t$(3) $t=\\frac {8}{3}$ ， $AQ=8$ 或 $t=\\frac {16}{3}$ ， $AQ=8$",
+    "reference": "(1) $B\\left ({-12，0}\\right )$(2) $d=16-2t$(3) $t=\\frac {8}{3}$ ， $AQ=8$ 或 $t=\\frac {16}{3}$ ， $AQ=8$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle BAC=90{}^\\circ $ ， $\\angle ABC=30{}^\\circ $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ACO=60{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle CAO=30{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $C\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $OC=4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AC=2OC=8$ ，"
+    },
+    {
+     "step": 7,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle AOC$ 中，根据勾股定理可得： $AO=\\sqrt {AC{^{2}}-OC{^{2}}}=4\\sqrt {3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AB=2AO=8\\sqrt {3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}AOB$ 中，根据勾股定理可得： $BO=\\sqrt {AB{^{2}}-AO{^{2}}}=12$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $B\\left ({-12,0}\\right )$ ．"
+    },
+    {
+     "step": 11,
+     "text": "（2）解：如图："
+    },
+    {
+     "step": 13,
+     "text": "∵点P的速度每秒1个单位长度，运动时间为t秒，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $PC=t$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $AP=AC-PC=8-t$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $PM{\\rm{/\\mskip-4mu/}}x$ 轴，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle AMP=\\angle ABC=30{}^\\circ $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $PM=2AP=2\\left ({8-t}\\right )=16-2t$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $d=16-2t$ ．"
+    },
+    {
+     "step": 20,
+     "text": "（3）解：当点H在x轴下方时，如图：在x轴上截取 $CM=CP$ ，连接 $PM$ ，如图所示："
+    },
+    {
+     "step": 22,
+     "text": "∵ $CM=CP$ ， $\\angle ACO=60{}^\\circ $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $△PCM$ 为等边三角形，则 $PM=PC,\\angle CPM=60{}^\\circ $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵ $\\mathrm{△}QPH$ 为等边三角形，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $PQ=PH,\\angle QPH=60{}^\\circ $ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle CPM-\\angle MPH=\\angle QPH-\\angle MPH$ ，即 $\\angle QPM=\\angle HPC$ ，"
+    },
+    {
+     "step": 27,
+     "text": "在 $\\mathrm{Δ}QPM$ 和 $△HPC$ 中，"
+    },
+    {
+     "step": 28,
+     "text": "$\\begin{cases}PQ=PH\\\\\\angle QPM=\\angle HPC\\\\PM=PC\\end{cases}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\vartriangle QPM≌\\vartriangle HPC\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $QM=CH=\\frac {16}{3}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $BQ=3t$ ， $CP=CM=t$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $QM=BC-BQ-CM=\\left [4-\\left ({-12}\\right )\\right ]-3t-t=\\frac {16}{3}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "解得： $t=\\frac {8}{3}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "当 $t=\\frac {8}{3}$ 时， $OQ=\\left |{OB-BQ}\\right |=\\left |{12-3t}\\right |=4$ ，"
+    },
+    {
+     "step": 35,
+     "text": "根据勾股定理得： $AQ=\\sqrt {OA{^{2}}+OQ{^{2}}}=\\sqrt {{\\left({4\\sqrt {3}}\\right)^{2}}+4{^{2}}}=8$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $t=\\frac {8}{3}$ ， $AQ=8$ ．"
+    },
+    {
+     "step": 37,
+     "text": "当点H在x轴上方时，如图：在x轴上截取 $CN=CP$ ，连接 $PN$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∵ $CN=CP$ ， $\\angle ACO=60{}^\\circ $ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\mathrm{Δ}PCN$ 为等边三角形，则 $PN=PC,\\angle CPN=60{}^\\circ $ ，"
+    },
+    {
+     "step": 41,
+     "text": "∵ $\\mathrm{△}QPH$ 为等边三角形，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $PQ=PH,\\angle QPH=60{}^\\circ $ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $\\angle CPN-\\angle CPQ=\\angle QPH-\\angle CPQ$ ，即 $\\angle QPN=\\angle HPC$ ，"
+    },
+    {
+     "step": 44,
+     "text": "在 $\\vartriangle QPN$ 和 $△HPC$ 中，"
+    },
+    {
+     "step": 45,
+     "text": "$\\begin{cases}PQ=PH\\\\\\angle QPN=\\angle HPC\\\\PN=PC\\end{cases}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $\\vartriangle QPN≌\\vartriangle HPC\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $QN=CH=\\frac {16}{3}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∵ $BQ=3t$ ， $CP=CN=t$ ，，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $QN=BQ+CN-BC=3t+t-\\left [4-\\left ({-12}\\right )\\right ]=\\frac {16}{3}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "解得： $t=\\frac {16}{3}$ ，"
+    },
+    {
+     "step": 51,
+     "text": "当 $t=\\frac {16}{3}$ 时， $OQ=\\left |{OB-BQ}\\right |=\\left |{12-3t}\\right |=4$ ，"
+    },
+    {
+     "step": 52,
+     "text": "根据勾股定理得： $AQ=\\sqrt {OA{^{2}}+OQ{^{2}}}=\\sqrt {{\\left({4\\sqrt {3}}\\right)^{2}}+4{^{2}}}=8$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $t=\\frac {16}{3}$ ， $AQ=8$ ．"
+    },
+    {
+     "step": 54,
+     "text": "综上： $t=\\frac {8}{3}$ ， $AQ=8$ 或 $t=\\frac {16}{3}$ ， $AQ=8$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "三角形的综合",
+    "knowledge_points": [
+     "三角形的综合",
+     "勾股定理",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

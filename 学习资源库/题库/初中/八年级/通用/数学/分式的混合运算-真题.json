@@ -1,0 +1,108 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6b8fb05569ef4caaac46dbbcd2dfdd48",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "数学来源于生活，生活中处处有数学，我们用平时喝的糖水做“糖水实验”也能验证一些数学结论．现有a克糖水，其中含有b克糖( $a>b>0$ )，则糖水的浓度(即糖与糖水的质量比)为 $\\frac {b}{a}$ ．实验1∶加入m克水，则糖水的浓度为 $\\frac {b}{a+m}$ ． 生活经验告诉我们，糖水加水后甜味会变淡，由此可以写出一个不等式∶ $\\frac {b}{a}>\\frac {b}{a+m}$ ， 我们趣称为“糖水不等式”．(1)实验2∶将“实验1”中的“加入m克水”改为“加入m克糖”，则糖水的浓度发生了变化，根据生活经验，请你写出一个新的“糖水不等式”：， 并验证你写的不等式的正确性．(2)设a、b、c为 $\\vartriangle ABC$ 三边的长，根据上述实验，求证∶ $\\frac {c}{a+b}+\\frac {a}{b+c}+\\frac {b}{a+c}<2$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {b}{a}<\\frac {b+m}{a+m}$ ，见解析(2)见解析",
+    "values": [
+     "(1) $\\frac {b}{a}<\\frac {b+m}{a+m}$ ，见解析(2)见解析"
+    ],
+    "expected": "(1) $\\frac {b}{a}<\\frac {b+m}{a+m}$ ，见解析(2)见解析",
+    "reference": "(1) $\\frac {b}{a}<\\frac {b+m}{a+m}$ ，见解析(2)见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\frac {b}{a}<\\frac {b+m}{a+m}$ ，证明如下："
+    },
+    {
+     "step": 2,
+     "text": "加入m克糖后，糖水浓度为 $\\frac {b+m}{a+m}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\frac {b+m}{a+m}-\\frac {b}{a}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\frac {a\\left ({b+m}\\right )-b\\left ({a+m}\\right )}{a\\left ({a+m}\\right )}$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\frac {m\\left ({a-b}\\right )}{a\\left ({a+m}\\right )}$"
+    },
+    {
+     "step": 6,
+     "text": "∵ $a>b>0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $a-b>0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "又∵ $m>0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {m\\left ({a-b}\\right )}{a\\left ({a+m}\\right )}>0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {b+m}{a+m}-\\frac {b}{a}>0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {b}{a}<\\frac {b+m}{a+m}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2）解：∵a、b、c为 $\\vartriangle ABC$ 的三边长"
+    },
+    {
+     "step": 13,
+     "text": "∴ $a+b>c,b+c>a,c+a>b$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\frac {c}{a+b}<1$  ， $\\frac {a}{b+c}<1$ ， $\\frac {b}{a+c}<1$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∴由（1）的结论知道： $\\frac {c}{a+b}<\\frac {2c}{a+b+c}$ ， $\\frac {a}{b+c}<\\frac {2a}{a+b+c}$ ， $\\frac {b}{c+a}<\\frac {2b}{a+b+c}$"
+    },
+    {
+     "step": 16,
+     "text": "三式相加得："
+    },
+    {
+     "step": 17,
+     "text": "$\\frac {c}{a+b}+\\frac {a}{b+c}+\\frac {b}{a+c}<\\frac {2c}{a+b+c}+\\frac {2a}{a+b+c}+\\frac {2c}{a+b+c}=\\frac {2\\left ({a+b+c}\\right )}{a+b+c}=2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式的混合运算",
+    "knowledge_points": [
+     "分式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

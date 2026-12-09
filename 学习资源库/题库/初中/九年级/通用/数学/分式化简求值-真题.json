@@ -1,0 +1,495 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:26a09c90e9ce4a72a23f771890a7c3ab",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）计算： ${\\left({\\frac {1}{2}}\\right)^{-1}}+2019{^{0}}+\\sqrt {27}-2\\cos 30{}^\\circ $（2）先化简，再求值， $\\frac {a-2}{a+3}\\div \\frac {a{^{2}}-4}{2a+6}-\\frac {5}{a+2}$ ，其中 $a=-5$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $3+2\\sqrt {3}$ ；（2） $-\\frac {3}{a+2}$ ，1．",
+    "values": [
+     "（1） $3+2\\sqrt {3}$ ；（2） $-\\frac {3}{a+2}$ ，1．"
+    ],
+    "expected": "（1） $3+2\\sqrt {3}$ ；（2） $-\\frac {3}{a+2}$ ，1．",
+    "reference": "（1） $3+2\\sqrt {3}$ ；（2） $-\\frac {3}{a+2}$ ，1．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解:原式 $=2+1+3\\sqrt {3}-2\\times \\frac {\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 2,
+     "text": "$=3+2\\sqrt {3}$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（2）解:原式 $=\\frac {a-2}{a+3}\\cdot \\frac {2\\left ({a+3}\\right )}{\\left ({a+2}\\right )\\left ({a-2}\\right )}-\\frac {5}{a+2}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\frac {2}{a+2}-\\frac {5}{a+2}$"
+    },
+    {
+     "step": 5,
+     "text": "$=-\\frac {3}{a+2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "当 $a=-5$ 时，原式 $=-\\frac {3}{-5+2}=1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值",
+     "实数的运算",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:94140fc29f604114b935b34dfff8078c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "先化简，再求值： $\\frac {m{^{2}}-4m+4}{m-1}$ ÷（ $\\frac {3}{m-1}$ ﹣m﹣1），其中m＝6．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {2-m}{2+m}$ ，﹣ $\\frac {1}{2}$",
+    "values": [
+     "$\\frac {2-m}{2+m}$ ，﹣ $\\frac {1}{2}$"
+    ],
+    "expected": "$\\frac {2-m}{2+m}$ ，﹣ $\\frac {1}{2}$",
+    "reference": "$\\frac {2-m}{2+m}$ ，﹣ $\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：原式 $=\\frac {{\\left({m-2}\\right)^{2}}}{m-1}\\div \\frac {3-\\left ({m-1}\\right )\\left ({m+1}\\right )}{m-1}$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\frac {{\\left({m-2}\\right)^{2}}}{m-1}\\cdot \\frac {m-1}{\\left ({2+m}\\right )\\left ({2-m}\\right )}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {2-m}{2+m}$"
+    },
+    {
+     "step": 4,
+     "text": "当 $m＝6$ 时，原式 $=\\frac {2-6}{2+6}=-\\frac {1}{2}$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b44cf78d00e547908727c8d90b3b5527",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "先化简，再求值： $\\frac {b{^{2}}}{a{^{2}}-ab}\\div \\left ({\\frac {a{^{2}}-b{^{2}}}{a{^{2}}-2ab+b{^{2}}}+\\frac {a}{b-a}}\\right )$ ，其中a，b满足 $\\sqrt {2a-b+2}+{\\left({a+b-3}\\right)^{2}}=0$ ，​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {b}{a}$ ，8",
+    "values": [
+     "$\\frac {b}{a}$ ，8"
+    ],
+    "expected": "$\\frac {b}{a}$ ，8",
+    "reference": "$\\frac {b}{a}$ ，8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\frac {b{^{2}}}{a{^{2}}-ab}\\div \\left ({\\frac {a{^{2}}-b{^{2}}}{a{^{2}}-2ab+b{^{2}}}+\\frac {a}{b-a}}\\right )$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\frac {b{^{2}}}{a{^{2}}-ab}\\div \\left ({\\frac {\\left ({a+b}\\right )\\left ({a-b}\\right )}{{\\left({a-b}\\right)^{2}}}-\\frac {a}{a-b}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {b{^{2}}}{a{^{2}}-ab}\\div \\left ({\\frac {a+b}{a-b}-\\frac {a}{a-b}}\\right )$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\frac {b{^{2}}}{a{^{2}}-ab}\\div \\frac {a+b-a}{a-b}$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\frac {b{^{2}}}{a\\left ({a-b}\\right )}\\div \\frac {b}{a-b}$"
+    },
+    {
+     "step": 6,
+     "text": "$=\\frac {b{^{2}}}{a\\left ({a-b}\\right )}\\times \\frac {a-b}{b}$"
+    },
+    {
+     "step": 7,
+     "text": "$=\\frac {b}{a}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $\\sqrt {2a-b+2}+{\\left({a+b-3}\\right)^{2}}=0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\begin{cases}2a-b+2=0\\\\a+b-3=0\\end{cases}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "解得 $\\begin{cases}a=\\frac {1}{3}\\\\b=\\frac {8}{3}\\end{cases}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {b{^{2}}}{a{^{2}}-ab}\\div \\left ({\\frac {a{^{2}}-b{^{2}}}{a{^{2}}-2ab+b{^{2}}}+\\frac {a}{b-a}}\\right )$  $=\\frac {b}{a}=\\frac {8}{3}\\div \\frac {1}{3}=8$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值",
+     "分式的混合运算",
+     "加减消元法解二元一次方程组",
+     "算术平方根非负性的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:293ab93dd92e44049e0a30b57a155aeb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）先化简，再求值：（1﹣ $\\frac {1}{m+2}$ ）÷ $\\frac {m{^{2}}+2m+1}{m{^{2}}-4}$ ，其中m＝1；​​​​​​​‌（2）解方程： $\\frac {1}{x-3}$ ＝3+ $\\frac {x}{3-x}$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {m-2}{m+1}$ ，﹣ $\\frac {1}{2}$ ；（2）x＝5",
+    "values": [
+     "（1） $\\frac {m-2}{m+1}$ ，﹣ $\\frac {1}{2}$ ；（2）x＝5"
+    ],
+    "expected": "（1） $\\frac {m-2}{m+1}$ ，﹣ $\\frac {1}{2}$ ；（2）x＝5",
+    "reference": "（1） $\\frac {m-2}{m+1}$ ，﹣ $\\frac {1}{2}$ ；（2）x＝5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）（1﹣ $\\frac {1}{m+2}$ ）÷ $\\frac {m{^{2}}+2m+1}{m{^{2}}-4}$"
+    },
+    {
+     "step": 2,
+     "text": "＝ $\\left ({\\frac {m+2}{m+2}-\\frac {1}{m+2}}\\right )\\div \\frac {(m+1){^{2}}}{(m+2)(m-2)}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "＝ $\\frac {m+1}{m+2}\\cdot \\frac {(m+2)(m-2)}{(m+1){^{2}}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "＝ $\\frac {m-2}{m+1}$ ．"
+    },
+    {
+     "step": 5,
+     "text": "当m＝1时，原式＝ $\\frac {1-2}{1+1}$ ＝ $-\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2） $\\frac {1}{x-3}$ ＝3+ $\\frac {x}{3-x}$"
+    },
+    {
+     "step": 7,
+     "text": "$\\frac {1}{x-3}$ ＝3- $\\frac {x}{x-3}$"
+    },
+    {
+     "step": 8,
+     "text": "去分母得：1＝3x﹣9﹣x，"
+    },
+    {
+     "step": 9,
+     "text": "解得：x＝5，"
+    },
+    {
+     "step": 10,
+     "text": "经检验x＝5是分式方程的解．"
+    },
+    {
+     "step": 11,
+     "text": "∴原分式方程的解为：x＝5．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值",
+     "分式的混合运算",
+     "解分式方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:474a71600e9d48e8934bd86681d3ed98",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "先化简，再求值： $(\\frac {1}{a-1}-1)\\div \\frac {a{^{2}}-4a+4}{a{^{2}}-1}$ ，其中 $a=(\\sqrt {2}-1){^{0}}+(\\frac {1}{3}){^{-1}}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {a+1}{2-a},-\\frac {5}{2}$",
+    "values": [
+     "$\\frac {a+1}{2-a},-\\frac {5}{2}$"
+    ],
+    "expected": "$\\frac {a+1}{2-a},-\\frac {5}{2}$",
+    "reference": "$\\frac {a+1}{2-a},-\\frac {5}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：原式＝ $(\\frac {1}{a-1}-\\frac {a-1}{a-1})\\times \\frac {(a+1)(a-1)}{(a-2){^{2}}}$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\frac {2-a}{a-1}\\times \\frac {(a+1)(a-1)}{(a-2){^{2}}}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {a+1}{2-a}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "当 $a=(\\sqrt {2}-1){^{0}}+(\\frac {1}{3}){^{-1}}$  $=1+3=4$ 时，"
+    },
+    {
+     "step": 5,
+     "text": "原式＝ $\\frac {4+1}{2-4}=-\\frac {5}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:52c50941a0fd4ed7a0f3c1bda57b4adb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）计算： $(-1){^{2019}}+{\\cos}45^\\circ +\\frac {3}{\\sqrt {2}}+(3.​​​​​​​‌14-π){^{0}}$（2）先化简，再求值： $\\left ({\\frac {1}{a-b}-\\frac {b}{a{^{2}}-b{^{2}}}}\\right )\\div \\frac {a{^{2}}-ab}{a{^{2}}-2ab+b{^{2}}}$ ，其中a、b满足 $a+b-\\frac {2}{3}=0$",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {{\\rm{x}}{{}_{1}}}{{\\rm{x}}{{}_{2}}}$ ；（2） $\\frac {1}{a+b}$ ， $\\frac {3}{2}$ .",
+    "values": [
+     "（1） $\\frac {{\\rm{x}}{{}_{1}}}{{\\rm{x}}{{}_{2}}}$ ；（2） $\\frac {1}{a+b}$ ， $\\frac {3}{2}$ ."
+    ],
+    "expected": "（1） $\\frac {{\\rm{x}}{{}_{1}}}{{\\rm{x}}{{}_{2}}}$ ；（2） $\\frac {1}{a+b}$ ， $\\frac {3}{2}$ .",
+    "reference": "（1） $\\frac {{\\rm{x}}{{}_{1}}}{{\\rm{x}}{{}_{2}}}$ ；（2） $\\frac {1}{a+b}$ ， $\\frac {3}{2}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）原式＝﹣1+ $\\frac {\\sqrt {2}}{2}+\\frac {3\\sqrt {2}}{2}$ +1"
+    },
+    {
+     "step": 2,
+     "text": "＝2 $\\sqrt {2}$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（2）原式＝ $\\left [\\frac {1}{a-b}-\\frac {b}{(a+b)(a-b)}\\right ]\\times \\frac {(a-b){^{2}}}{a(a-b)}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\frac {1}{a}-\\frac {b}{a(a+b)}$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\frac {a}{a(a+b)}$"
+    },
+    {
+     "step": 6,
+     "text": "$=\\frac {1}{a+b}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵a+b＝ $\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴原式＝ $1\\div \\frac {2}{3}=\\frac {3}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值",
+     "实数的运算",
+     "零指数幂",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9782f18522ce4251b3f3a9dc29b3d0ce",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知P= $\\frac {1}{x-3}$ ﹣ $\\frac {1}{x+3}$ ÷ $\\frac {x-4}{x{^{2}}-9}$ ．（1）化简P；​​​​​​​‌（2）若x是不等式组 $\\begin{cases}3-x\\mathrm{\\leqslant }0\\\\12-2x>0\\end{cases}$ 的整数解，求P的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {-x{^{2}}+7x-13}{x{^{2}}-7x+12}$ ；（2） $-\\frac {3}{2}$ ．",
+    "values": [
+     "（1） $\\frac {-x{^{2}}+7x-13}{x{^{2}}-7x+12}$ ；（2） $-\\frac {3}{2}$ ．"
+    ],
+    "expected": "（1） $\\frac {-x{^{2}}+7x-13}{x{^{2}}-7x+12}$ ；（2） $-\\frac {3}{2}$ ．",
+    "reference": "（1） $\\frac {-x{^{2}}+7x-13}{x{^{2}}-7x+12}$ ；（2） $-\\frac {3}{2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）P= $\\frac {1}{x-3}$ ﹣ $\\frac {1}{x+3}$ ÷ $\\frac {x-4}{x{^{2}}-9}$"
+    },
+    {
+     "step": 2,
+     "text": "= $\\frac {1}{x-3}-\\frac {1}{x+3}\\cdot \\frac {(x+3)(x-3)}{x-4}$"
+    },
+    {
+     "step": 3,
+     "text": "= $\\frac {1}{x-3}-\\frac {x-3}{x-4}$"
+    },
+    {
+     "step": 4,
+     "text": "= $\\frac {x-4-(x-3){^{2}}}{(x-3)(x-4)}$"
+    },
+    {
+     "step": 5,
+     "text": "= $\\frac {x-4-x{^{2}}+6x-9}{(x-3)(x-4)}$"
+    },
+    {
+     "step": 6,
+     "text": "= $\\frac {-x{^{2}}+7x-13}{x{^{2}}-7x+12}$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）由不等式组 $\\begin{cases}3-x\\mathrm{\\leqslant }0\\\\12-2x>0\\end{cases}$ ，得3⩽x＜6，"
+    },
+    {
+     "step": 8,
+     "text": "∵x是不等式组 $\\begin{cases}3-x\\mathrm{\\leqslant }0\\\\12-2x>0\\end{cases}$ 的整数解，"
+    },
+    {
+     "step": 9,
+     "text": "∴x=3，4，5，"
+    },
+    {
+     "step": 10,
+     "text": "当x=3或x=4时原分式无意义，"
+    },
+    {
+     "step": 11,
+     "text": "∴x=5，"
+    },
+    {
+     "step": 12,
+     "text": "当x=5时，原式= $\\frac {-5{^{2}}+7\\times 5-13}{5{^{2}}-7\\times 5+12}$ = $-\\frac {3}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值",
+     "解一元一次不等式组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

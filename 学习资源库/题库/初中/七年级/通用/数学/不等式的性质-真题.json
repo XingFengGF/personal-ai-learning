@@ -1,0 +1,523 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:9543adee7f0c4cbbba9914e1b031aa53",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $x\\geqslant 7$ ，且 $y=1-2x$ ，则 $y$ 的取值范围是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$y\\leqslant -13$"
+    },
+    {
+     "key": "B",
+     "text": "$y\\geqslant -13$"
+    },
+    {
+     "key": "C",
+     "text": "$y\\geqslant 13$"
+    },
+    {
+     "key": "D",
+     "text": "$y\\leqslant 15$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $  $x\\geqslant 7$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $  $-2x\\leqslant -2\\times 7$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $  $1-2x\\leqslant 1-2\\times 7$ ，"
+    },
+    {
+     "step": 4,
+     "text": "即 $1-2x\\leqslant -13$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $  $y$ 的取值范围是 $y\\leqslant -13$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9fdaf6c895ae40fe923f1b36faa1affa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知一个不等式组有解， $x{{}_{1}}，x{{}_{2}}$ 是它的解集中的解，若存在一个实数 $a$ ，使得 $x{{}_{1}}+x{{}_{2}}=a$ 成立，我们把 $a$ 叫做不等式组的“立信幸运数”．例如，不等式组 $\\begin{cases}x>1\\\\x>2\\end{cases}$ 的解集为 $x>2$ ，任取它的解 $x{{}_{1}}，x{{}_{2}}$ ，则 $x{{}_{1}}，x{{}_{2}}$ 均比 $2$ 大，则它的“立信幸运数” $a$ 也比 $2$ 要大，若取 $x{{}_{1}}=3，x{{}_{2}}=5$ ，则 $x{{}_{1}}+x{{}_{2}}=3+5=8$ ，则 $8$ 是该不等式组的“立信幸运数”．（1）下列不等式组中，“立信幸运数” $a$ 可能等于 $9$ 的是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）C（2） $\\frac {2}{3}\\leqslant a\\leqslant \\frac {7}{2}$（3） $-\\frac {5}{2}<m<-\\frac {7}{4}$",
+    "values": [
+     "（1）C（2） $\\frac {2}{3}\\leqslant a\\leqslant \\frac {7}{2}$（3） $-\\frac {5}{2}<m<-\\frac {7}{4}$"
+    ],
+    "expected": "（1）C（2） $\\frac {2}{3}\\leqslant a\\leqslant \\frac {7}{2}$（3） $-\\frac {5}{2}<m<-\\frac {7}{4}$",
+    "reference": "（1）C（2） $\\frac {2}{3}\\leqslant a\\leqslant \\frac {7}{2}$（3） $-\\frac {5}{2}<m<-\\frac {7}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $\\begin{cases}x<1\\\\x\\leqslant -2\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $x\\leqslant -{{2}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "即 $x{{}_{1}}\\leqslant -2，x{{}_{2}}\\leqslant -2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $x{{}_{1}}+x{{}_{2}}=a\\leqslant -2+\\left ({-2}\\right )=-4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "故A选项不符合题意；"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\begin{cases}x<2\\\\x\\geqslant -1\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $-1\\leqslant x<2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "即 $x{{}_{1}}<2，x{{}_{2}}<2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $x{{}_{1}}+x{{}_{2}}=a<2+2=4$ ，"
+    },
+    {
+     "step": 10,
+     "text": "故B选项不符合题意；"
+    },
+    {
+     "step": 11,
+     "text": "∵ $\\begin{cases}x>0\\\\x>3\\end{cases}$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $x>3$"
+    },
+    {
+     "step": 13,
+     "text": "即 $x{{}_{1}}>3，x{{}_{2}}>3$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $x{{}_{1}}+x{{}_{2}}=a>3+3=6$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\begin{cases}x>0\\\\x>3\\end{cases}$ 的“立信幸运数” $a$ 可能等于 $9$ ."
+    },
+    {
+     "step": 16,
+     "text": "（2）解：依题意， $\\begin{cases}5x-2\\leqslant 3\\left ({x+1}\\right )①\\\\x-2a\\leqslant 2x-1②\\end{cases}$"
+    },
+    {
+     "step": 17,
+     "text": "由 $①$ 解得 $x\\leqslant \\frac {5}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "由 $②$ 解得 $x\\geqslant 1-2a$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵关于 $x$ 的不等式组 $\\begin{cases}5x-2\\leqslant 3\\left ({x+1}\\right )\\\\x-2a\\leqslant 2x-1\\end{cases}$ 有解，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $1-2a\\leqslant \\frac {5}{2}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "解得 $a\\geqslant -\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $x{{}_{1}}=1$ 是它的解，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $1-2a\\leqslant 1$ ，"
+    },
+    {
+     "step": 24,
+     "text": "解得 $a\\geqslant 0$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $x{{}_{1}}+x{{}_{2}}=a$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $1+x{{}_{2}}=a$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $x{{}_{2}}=a-1$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $1-2a\\leqslant a-1\\leqslant \\frac {5}{2}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $2-2a\\leqslant a\\leqslant \\frac {7}{2}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "解得 $\\frac {2}{3}\\leqslant a\\leqslant \\frac {7}{2}$ ."
+    },
+    {
+     "step": 31,
+     "text": "（3）解：∵ $\\begin{cases}2{\\rm{s}}+3t-2x=0\\\\s-t-\\frac {x}{6}=0\\end{cases}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "整理得 $\\begin{cases}2{\\rm{s}}+3t-2x=0①\\\\6s-6t-x=0②\\end{cases}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$①\\times 3-②$ 解得 $t=\\frac {1}{3}x$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$①\\times 2+②$ 解得 $s=\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $s>\\frac {b}{3}-c-\\frac {a}{2}-1$"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\frac {1}{2}x>\\frac {b}{3}-c-\\frac {a}{2}-1$"
+    },
+    {
+     "step": 37,
+     "text": "整理得 $x>\\frac {2b}{3}-2c-a-2$"
+    },
+    {
+     "step": 38,
+     "text": "∵ $b-2c=2$"
+    },
+    {
+     "step": 39,
+     "text": "∴ $x>-\\frac {2}{3}-\\frac {2}{3}c-a$"
+    },
+    {
+     "step": 40,
+     "text": "∵ $t<-b+\\frac {10}{9}c+\\frac {10}{9}{\\rm \\mathit{，}}$  $t=\\frac {1}{3}x$"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\frac {1}{3}x<-b+\\frac {10}{9}c+\\frac {10}{9}$"
+    },
+    {
+     "step": 42,
+     "text": "整理得 $x<-3b+\\frac {10}{3}c+\\frac {10}{3}$"
+    },
+    {
+     "step": 43,
+     "text": "∵ $b-2c=2$"
+    },
+    {
+     "step": 44,
+     "text": "∴ $x<-\\frac {8}{3}-\\frac {8}{3}c$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∵该不等式组有解，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $\\frac {2b}{3}-2c-a-2<x<-\\frac {8}{3}-\\frac {8}{3}c$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∵ $2am=b-3a,a>0$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $m=\\frac {b-3a}{2a}=\\frac {b}{2a}-\\frac {3}{2}=\\frac {2+2c}{2a}-\\frac {3}{2}$ ， $a=\\frac {b}{2m+3}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∵ $x{{}_{1}}=-\\frac {2b}{3}$ 是该不等式组的解， $a$ 是该不等式组的“立信幸运数”， $a>0$ ， $2am=b-3a$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $x{{}_{1}}+x{{}_{2}}=a=\\frac {b}{2m+3}$ ，"
+    },
+    {
+     "step": 51,
+     "text": "即 $-\\frac {2b}{3}+x{{}_{2}}=\\frac {b}{2m+3}$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∵ $m=\\frac {2+2c}{2a}-\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $x{{}_{2}}=a+\\frac {4}{3}+\\frac {4}{3}c$ ，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $-\\frac {2}{3}-\\frac {2}{3}c-a<-\\frac {2b}{3}<-\\frac {8}{3}-\\frac {8}{3}c,-\\frac {2}{3}-\\frac {2}{3}c-a<a+\\frac {4}{3}+\\frac {4}{3}c<-\\frac {8}{3}-\\frac {8}{3}c,$"
+    },
+    {
+     "step": 55,
+     "text": "整理得 $\\begin{cases}1+c+\\frac {3}{2}a>b>4+4c\\\\1+c+\\frac {3}{2}a>-\\frac {3}{2}a-2-2c>4+4c,\\end{cases}$"
+    },
+    {
+     "step": 56,
+     "text": "解得 $-1<\\frac {2+2c}{2a}<-\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "∴ $-1-\\frac {3}{2}<\\frac {2+2c}{2a}-\\frac {3}{2}<-\\frac {1}{4}-\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 58,
+     "text": "即 $-\\frac {5}{2}<\\frac {2+2c}{2a}-\\frac {3}{2}<-\\frac {7}{4}$ ，"
+    },
+    {
+     "step": 59,
+     "text": "∵ $m=\\frac {2+2c}{2a}-\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 60,
+     "text": "∴ $-\\frac {5}{2}<m<-\\frac {7}{4}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质",
+     "加减消元法解二元一次方程组",
+     "解一元一次不等式组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0980b69290c34c4e997ac35bf8f06b60",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $a>b$ ，判断下列不等式，不正确的有（      ）．​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3a>3b$"
+    },
+    {
+     "key": "B",
+     "text": "$2-a>2-b$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {a}{m{^{2}}+1}>\\frac {b}{m{^{2}}+1}$"
+    },
+    {
+     "key": "D",
+     "text": "$a-b\\mathrm{>}0$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A． 由 $a>b$ ，两边同乘正数3，得 $3a>3b$ ，原不等式正确，不符合题意．"
+    },
+    {
+     "step": 2,
+     "text": "B． 由 $a>b$ ，两边同乘 $-1$ 得 $-a<-b$ ，两边再加2得 $2-a<2-b$ ，原不等式不正确，符合题意．"
+    },
+    {
+     "step": 3,
+     "text": "C． 由 $a>b$ ， $m{^{2}}+1>0$ ，两边同除以 $m{^{2}}+1$ ，得 $\\frac {a}{m{^{2}}+1}>\\frac {b}{m{^{2}}+1}$ ，原不等式正确，不符合题意．"
+    },
+    {
+     "step": 4,
+     "text": "D． 由 $a>b$ 直接移项得 $a-b\\mathrm{>}0$ ，原不等式正确，不符合题意．"
+    },
+    {
+     "step": 5,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:15fef2202f634068bd09c24b7f1a6126",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "小明从一商店买了3个相同的玻璃杯，平均每个a元，又从另一个商店买了2个相同的玻璃杯，平均每个b元，后来他以每个 $\\frac {a+b}{2}$ 元的价格把玻璃杯全部都卖给了乙，结果赔了钱，你能用不等式的知识说明原因吗？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "见解析",
+    "values": [
+     "见解析"
+    ],
+    "expected": "见解析",
+    "reference": "见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：因为赔了钱，所以×5＜3a＋2b，"
+    },
+    {
+     "step": 2,
+     "text": "∴5a＋5b＜6a＋4b，"
+    },
+    {
+     "step": 3,
+     "text": "∴－a＋b＜0，即b＜a，"
+    },
+    {
+     "step": 4,
+     "text": "∴赔钱的原因是b＜a."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:16cf96cb09de43ccaf621b9e1bb9bef1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若设 ${\\rm A＝}\\frac {m-2}{1+2m+m{^{2}}}\\div (m-\\frac {3m}{m+1})$ ，当 $m{\\rm ＝4}$ 时，记此时A的值为 $f(4)$ ；当 $m{\\rm ＝3}$ 时，记此时A的值为 $f(3)$ ；……则关于 $x$ 的不等式 $\\frac {2-x}{2}-\\frac {x-3}{4}\\leqslant f(3)+\\cdot \\cdot \\cdot $  $+f(119)$ 的解集为.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$x\\geqslant \\frac {19}{10}$ .",
+    "expected": "$x\\geqslant \\frac {19}{10}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： ${\\rm A=}\\frac {m-2}{1+2m+m{^{2}}}\\div \\left ({m-\\frac {3m}{m+1}}\\right ){\\rm =}$  $\\frac {1}{m}\\times \\frac {1}{m+1}{\\rm =}$  $\\frac {1}{m}-\\frac {1}{m+1}$"
+    },
+    {
+     "step": 2,
+     "text": "${\\rm f（3）=}\\frac {1}{3}-\\frac {1}{4}$ ，…， ${\\rm f（119）=}\\frac {1}{119}-\\frac {1}{120}$"
+    },
+    {
+     "step": 3,
+     "text": "所以：f（3）+… ${\\rm +f（119）=}\\frac {1}{3}-\\frac {1}{4}{\\rm +}$ … ${\\rm +}\\frac {1}{119}-\\frac {1}{120}{\\rm =}$  $\\frac {1}{3}-\\frac {1}{120}{\\rm =}$  $\\frac {39}{120}$"
+    },
+    {
+     "step": 4,
+     "text": "$\\frac {2-x}{2}-\\frac {x-3}{4}\\leqslant \\frac {39}{120}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质",
+     "分式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

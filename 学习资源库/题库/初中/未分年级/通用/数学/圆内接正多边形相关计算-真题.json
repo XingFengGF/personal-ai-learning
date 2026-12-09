@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:04f3d76d27ee4c90afb164d96c79ad26",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果$$20$$个点将某圆周$$20$$等分，那么顶点只能在这$$20$$个点中选取的正多边形的个数有（ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$8$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$12$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$24$$个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\text{C}$$：$$12$$个；$$\\frac{20}{4}+\\frac{20}{5}+\\frac{20}{10}+\\frac{20}{20}=12$$．\n设正$$k$$边形满足条件，则除去$$k$$个顶点外的$$20-k$$个点均匀的分布在正$$k$$边形各边所对的劣弧上，则有：\n于是$$\\frac{20-k}{k}=\\frac{20}{k}-1$$ 是整数，故$$k$$能整除$$20$$，同时$$k\\geqslant 3$$3．\n所以$$k=4$$或$$5$$或$$10$$或$$20$$，\n故所求正多边形的个数为$$\\frac{20}{4}+\\frac{20}{5}+\\frac{20}{10}+\\frac{20}{20}=12$$．\n故选$$C$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "圆内接正多边形相关计算",
+    "knowledge_points": [
+     "圆内接正多边形相关计算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

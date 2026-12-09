@@ -1,0 +1,212 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo055",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在四边形ABCD中，AD平行BC，angle A=90度，AB=4，BC=6，CD=5，则AD=(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "过D作DE垂直BC于E。ABED构成矩形→BE=AD，DE=AB=4。Rt三角形DEC中CE=sqrt(CD平方-DE平方)=sqrt(25-16)=3。BC=BE+CE=AD+3=6→AD=3。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何综合",
+    "knowledge_points": [
+     "几何综合",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo056",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在正方形ABCD中，E、F分别为AB、BC中点，连接DE、DF、EF。正方形边长为4，S三角形DEF=(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "6"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "S正方形=16。S_ADE=1/2*4*2=4，S_CDF=1/2*4*2=4，S_BEF=1/2*2*2=2。S_DEF=S正方形-S_ADE-S_CDF-S_BEF=16-4-4-2=6。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何综合",
+    "knowledge_points": [
+     "几何综合",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo057",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "直角三角形ABC中，angle ACB=90度，CD是斜边AB上的高。CD=6，AD:DB=1:3，则AB=(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "12"
+    },
+    {
+     "key": "B",
+     "text": "16"
+    },
+    {
+     "key": "C",
+     "text": "4*sqrt(6)"
+    },
+    {
+     "key": "D",
+     "text": "8*sqrt(3)"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "射影定理：CD平方=AD*DB=36。AD:DB=1:3，设AD=x，DB=3x→3x平方=36→x=2*sqrt(3)。AB=AD+DB=4x=8*sqrt(3)。"
+    }
+   ],
+   "difficulty": 0.7,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何综合",
+    "knowledge_points": [
+     "几何综合",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  },
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo065",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系中，A(0,3)、B(4,0)。将三角形OAB绕原点O顺时针旋转90°得到三角形OA'B'，则点A'的坐标为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "(3,-3)"
+    },
+    {
+     "key": "B",
+     "text": "(3,0)"
+    },
+    {
+     "key": "C",
+     "text": "(0,-3)"
+    },
+    {
+     "key": "D",
+     "text": "(-3,3)"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A(0,3)绕O顺时针转90度：x'=x*cos90+y*sin90=0+3*1=3，y'=-x*sin90+y*cos90=0+0=0？不对。顺时针90度的旋转公式：(x,y)->(y,-x)。所以A'(3,-3)。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何综合",
+    "knowledge_points": [
+     "几何综合",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo076",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在矩形ABCD中，AB=6，BC=8。E是边BC上一点，将三角形ABE沿AE折叠，使点B落在对角线AC上的点F处。则BE的长为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "3.5"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "建系：A(0,6)，B(0,0)，C(8,0)，D(8,6)。设BE=x，E(x,0)。折叠性质：AF=AB=6，EF=BE=x。F在对角线AC上：直线AC方程y=6−0.75x（从A(0,6)到C(8,0)）。设F=(t,6−0.75t)。\n由AF=6：AF²=t²+(0.75t)²=1.5625t²=36 → t=4.8，F=(4.8,2.4)。\n由EF=x：(x−4.8)²+2.4²=x² → x²−9.6x+28.8+5.76=x² → −9.6x+28.8=0 → x=3。\n验证：BE=3时EF=√(3.24+5.76)=3✓；AF=√(23.04+12.96)=6✓。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "折叠与变换",
+    "knowledge_points": [
+     "折叠与变换",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2357 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4a49f6aed8cb4d298b0a46da299ddb66",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系xOy中，已知B（0，2），C（1，﹣ $\\frac {3}{2}$ ），点A在x轴正半轴上，且OA＝2OB，抛物线y＝ax^{2}＋bx（a≠0）经过点A、C．（1）求这条抛物线的表达式；​​​​​​​‌（2）将抛物线先向右平移m个单位，再向上平移1个单位，此时点C恰好落在直线AB上的点C′处，求m的值；（3）设点B关于原抛物线对称轴的对称点为B′，联结AC，如果点F在直线AB′上，∠ACF＝∠BAO，求点F的坐标．",
+   "options": [],
+   "answer": {
+    "value": "（1）y＝ $\\frac {1}{2}$x^{2}﹣2x；（2）4；（3）F坐标为（4， $\\frac {5}{2}$ ）或（4，﹣1.5）．",
+    "values": [
+     "（1）y＝ $\\frac {1}{2}$x^{2}﹣2x；（2）4；（3）F坐标为（4， $\\frac {5}{2}$ ）或（4，﹣1.5）．"
+    ],
+    "expected": "（1）y＝ $\\frac {1}{2}$x^{2}﹣2x；（2）4；（3）F坐标为（4， $\\frac {5}{2}$ ）或（4，﹣1.5）．",
+    "reference": "（1）y＝ $\\frac {1}{2}$x^{2}﹣2x；（2）4；（3）F坐标为（4， $\\frac {5}{2}$ ）或（4，﹣1.5）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵B（0，2），"
+    },
+    {
+     "step": 2,
+     "text": "∴OB＝2，"
+    },
+    {
+     "step": 3,
+     "text": "∵点A在x轴正半轴上，且OA＝2OB，"
+    },
+    {
+     "step": 4,
+     "text": "∴A（4，0），"
+    },
+    {
+     "step": 5,
+     "text": "∴将A（4，0），C（1，﹣ $\\frac {3}{2}$ ）代入y＝ax^{2}＋bx得："
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}0=16a+4b\\\\-\\frac {3}{2}=a+b\\end{cases}$ ，解得 $\\begin{cases}a=\\frac {1}{2}\\\\b=-2\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴抛物线的表达式为y＝ $\\frac {1}{2}$x^{2}﹣2x；"
+    },
+    {
+     "step": 8,
+     "text": "（2）设直线AB的解析式是y＝mx＋n，"
+    },
+    {
+     "step": 9,
+     "text": "将A（4，0），B（0，2）代入得："
+    },
+    {
+     "step": 10,
+     "text": "$\\begin{cases}0=4m+n\\\\2=n\\end{cases}$ ，解得 $\\begin{cases}m=\\frac {1}{2}\\\\n=2\\end{cases}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴直线AB的解析式是y＝﹣ $\\frac {1}{2}$x＋2，"
+    },
+    {
+     "step": 12,
+     "text": "∵抛物线y＝ $\\frac {1}{2}$x^{2}﹣2x向右平移m个单位，再向上平移1个单位，则其上的点C也向右平移m个单位，再向上平移1个单位，而C（1，﹣ $\\frac {3}{2}$ ），"
+    },
+    {
+     "step": 13,
+     "text": "∴C′（1＋m，﹣ $\\frac {1}{2}$ ），"
+    },
+    {
+     "step": 14,
+     "text": "∵C′（1＋m，﹣ $\\frac {1}{2}$ ）在直线AB上，"
+    },
+    {
+     "step": 15,
+     "text": "∴﹣ $\\frac {1}{2}$ ＝﹣ $\\frac {1}{2}$ （1＋m）＋2，"
+    },
+    {
+     "step": 16,
+     "text": "∴m＝4；"
+    },
+    {
+     "step": 17,
+     "text": "（3）∵y＝ $\\frac {1}{2}$x^{2}﹣2x对称轴为x＝2，B（0，2），点B关于原抛物线对称轴的对称点为B′，"
+    },
+    {
+     "step": 18,
+     "text": "∴B′（4，2），"
+    },
+    {
+     "step": 19,
+     "text": "∵A（4，0），"
+    },
+    {
+     "step": 20,
+     "text": "∴直线AB′为x＝4，"
+    },
+    {
+     "step": 21,
+     "text": "点F在直线AB′上，∠ACF＝∠BAO，分两种情况："
+    },
+    {
+     "step": 22,
+     "text": "①F在A上方，如图："
+    },
+    {
+     "step": 24,
+     "text": "过A作AG⊥CF于G，过G作GH//x轴交直线x＝4于H，过C作CM⊥x轴交直线GH于M，"
+    },
+    {
+     "step": 25,
+     "text": "∵B（0，2），A（4，0），"
+    },
+    {
+     "step": 26,
+     "text": "∴tan∠BAO＝ $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∵∠ACF＝∠BAO，AG⊥CF，"
+    },
+    {
+     "step": 28,
+     "text": "∴tan∠ACF＝ $\\frac {1}{2}$ ，即 $\\frac {AG}{CG}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "而∠MCG＝90°﹣∠MGC＝∠AGH，∠M＝∠AHG，"
+    },
+    {
+     "step": 30,
+     "text": "∴△MCG∽△HGA，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\frac {AH}{MG}=\\frac {GH}{MC}=\\frac {AG}{CG}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴MC＝GH，MG＝2AH，"
+    },
+    {
+     "step": 33,
+     "text": "设G（m，n），则MC＝n＋1.5，MG＝m﹣1，GH＝4﹣m．AH＝n，"
+    },
+    {
+     "step": 34,
+     "text": "∴n＋1.5＝2（4﹣m），且m﹣1＝2n，"
+    },
+    {
+     "step": 35,
+     "text": "解得m＝2.8，n＝0.9，"
+    },
+    {
+     "step": 36,
+     "text": "∴G（2.8，0.9），"
+    },
+    {
+     "step": 37,
+     "text": "又C$(1,-1.5)$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴直线GC解析式为：y＝ $\\frac {4}{3}$x﹣ $\\frac {17}{6}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "令x＝4得y＝ $\\frac {5}{2}$"
+    },
+    {
+     "step": 40,
+     "text": "∴F（4， $\\frac {5}{2}$ ），"
+    },
+    {
+     "step": 41,
+     "text": "②F在A下方，"
+    },
+    {
+     "step": 43,
+     "text": "延长AC交y轴于D，过C作CF//x轴交直线x＝4于F，"
+    },
+    {
+     "step": 44,
+     "text": "∵A（4，0），C（1，﹣1.5），"
+    },
+    {
+     "step": 45,
+     "text": "∴直线AC解析式为y＝ $\\frac {1}{2}$x﹣2，"
+    },
+    {
+     "step": 46,
+     "text": "∴D（0，﹣2），"
+    },
+    {
+     "step": 47,
+     "text": "∵B（0，2），"
+    },
+    {
+     "step": 48,
+     "text": "∴B，D关于x轴对称，"
+    },
+    {
+     "step": 49,
+     "text": "∴∠BAO＝∠DAO，"
+    },
+    {
+     "step": 50,
+     "text": "若∠ACF＝∠BAO，"
+    },
+    {
+     "step": 51,
+     "text": "则∠ACF＝∠DAO，"
+    },
+    {
+     "step": 52,
+     "text": "∴CF//x轴，"
+    },
+    {
+     "step": 53,
+     "text": "∴F$(4,-1.5)$"
+    },
+    {
+     "step": 54,
+     "text": "综上所述，∠ACF＝∠DAO，F坐标为或 $(4,\\frac {5}{2})$ 或 $(4,-1.5)$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:87752d4fd9f04a65b7eb80394387d454",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，曲线 $y{{}_{1}}$ 抛物线的一部分，且表达式为： $y{{}_{1}}=\\frac {\\sqrt {3}}{3}(x{^{2}}-2x-3)(x\\leqslant 3)$ 曲线 $y{{}_{{\\rm{2}}}}$ 与曲线 $y{{}_{1}}$ 关于直线 $x=3$ 对称．（1）求A、B、C三点的坐标和曲线 $y{{}_{{\\rm{2}}}}$ 的表达式；​​​​​​​‌（2）过点D作 $CD\\parallel x$ 轴交曲线 $y{{}_{1}}$ 于点D，连接AD，在曲线 $y{{}_{{\\rm{2}}}}$ 上有一点M，使得四边形ACDM为筝形（如果一个四边形的一条对角线被另一条对角线垂直平分，这样的四边形为筝形），请求出点M的横坐标．（3）设直线CM与 $x$ 轴交于点N，试问在线段MN下方的曲线 $y{{}_{{\\rm{2}}}}$ 上是否存在一点P，使△PMN的面积最大？若存在，求出点P的坐标；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）A（－1,0），B（3，0），C（0， $-\\sqrt {3}$ ）， $y{{}_{{\\rm{2}}}}=\\frac {\\sqrt {3}}{3}(x{^{2}}-10x+21)$  $(x\\geqslant 3)$ （2） $x=\\frac {{\\rm{1}}3+\\sqrt {{\\rm{7}}{\\rm{3}}}}{{\\rm{2}}}$ ；（3） $(\\frac {13}{2},-\\frac {7\\sqrt {3}}{4})$",
+    "values": [
+     "（1）A（－1,0），B（3，0），C（0， $-\\sqrt {3}$ ）， $y{{}_{{\\rm{2}}}}=\\frac {\\sqrt {3}}{3}(x{^{2}}-10x+21)$  $(x\\geqslant 3)$ （2） $x=\\frac {{\\rm{1}}3+\\sqrt {{\\rm{7}}{\\rm{3}}}}{{\\rm{2}}}$ ；（3） $(\\frac {13}{2},-\\frac {7\\sqrt {3}}{4})$"
+    ],
+    "expected": "（1）A（－1,0），B（3，0），C（0， $-\\sqrt {3}$ ）， $y{{}_{{\\rm{2}}}}=\\frac {\\sqrt {3}}{3}(x{^{2}}-10x+21)$  $(x\\geqslant 3)$ （2） $x=\\frac {{\\rm{1}}3+\\sqrt {{\\rm{7}}{\\rm{3}}}}{{\\rm{2}}}$ ；（3） $(\\frac {13}{2},-\\frac {7\\sqrt {3}}{4})$",
+    "reference": "（1）A（－1,0），B（3，0），C（0， $-\\sqrt {3}$ ）， $y{{}_{{\\rm{2}}}}=\\frac {\\sqrt {3}}{3}(x{^{2}}-10x+21)$  $(x\\geqslant 3)$ （2） $x=\\frac {{\\rm{1}}3+\\sqrt {{\\rm{7}}{\\rm{3}}}}{{\\rm{2}}}$ ；（3） $(\\frac {13}{2},-\\frac {7\\sqrt {3}}{4})$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）解：在 $y{{}_{1}}=\\frac {\\sqrt {3}}{3}(x{^{2}}-2x-3)$ 中，令 $y{{}_{1}}=0$ ，则有 $0=\\frac {\\sqrt {3}}{3}\\left ({x{^{2}}-2x-3}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $x{{}_{1}}=-1$ 或 $x{{}_{2}}=3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ A（－1,0），B（3，0），"
+    },
+    {
+     "step": 4,
+     "text": "又 $\\because $ C与 $y$ 轴的交点，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ C（0， $-\\sqrt {3}$ ），"
+    },
+    {
+     "step": 6,
+     "text": "又曲线 $y{{}_{2}}$ 与曲线 $y{{}_{1}}$ 关于直线 $x=3$ 对称，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 曲线 $y{{}_{2}}$ 可由曲线 $y{{}_{1}}$ 向右平移4个单位得到，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $y{{}_{{\\rm{2}}}}=\\frac {\\sqrt {3}}{3}(x{^{2}}-10x+21)$  $(x\\geqslant 3)$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：若AD垂直平分CM，则可知CDMA为菱形，此时点M（1,0）"
+    },
+    {
+     "step": 10,
+     "text": "显然不在 $y{{}_{{\\rm{2}}}}$ 上；"
+    },
+    {
+     "step": 11,
+     "text": "故直线CM垂直平分AD，取AD中点P，易求其坐标为"
+    },
+    {
+     "step": 12,
+     "text": "（1， $-\\frac {\\sqrt {3}}{2}$ ）,"
+    },
+    {
+     "step": 13,
+     "text": "故直线CN的解析式为： $y{{}_{{\\rm{C}}{\\rm{N}}}}=\\sqrt {3}x-\\sqrt {3}$"
+    },
+    {
+     "step": 14,
+     "text": "求其与 $y{{}_{{\\rm{2}}}}$ 的交点坐标： $\\begin{cases}y=\\sqrt {3}x-\\sqrt {3}\\\\y=\\frac {\\sqrt {3}}{3}(x{^{2}}-10x+21)\\end{cases}$"
+    },
+    {
+     "step": 15,
+     "text": "解之得： $x{{}_{1}}=\\frac {{\\rm{1}}3+\\sqrt {{\\rm{7}}{\\rm{3}}}}{{\\rm{2}}}$ ， $x{{}_{2}}=\\frac {{\\rm{1}}3-\\sqrt {{\\rm{7}}{\\rm{3}}}}{{\\rm{2}}}$ （不合舍去）"
+    },
+    {
+     "step": 16,
+     "text": "故 $x=\\frac {{\\rm{1}}3+\\sqrt {{\\rm{7}}{\\rm{3}}}}{{\\rm{2}}}$"
+    },
+    {
+     "step": 17,
+     "text": "（3）因为MN的长度固定，故点P到MN的距离最大时，△PMN的面积最大"
+    },
+    {
+     "step": 18,
+     "text": "故设：另一直线 $y=\\sqrt {3}x+b$ 与 $y{{}_{{\\rm{2}}}}$ 相交于点P，很显然它们只有一个交点时，满足条件．"
+    },
+    {
+     "step": 19,
+     "text": "即： $\\begin{cases}y=\\sqrt {3}x+b\\\\y=\\frac {\\sqrt {3}}{3}(x{^{2}}-10x+21)\\end{cases}$ 只有唯一一个解的时候，这个点就是点P"
+    },
+    {
+     "step": 20,
+     "text": "解之得：  $x=\\frac {13}{2}$"
+    },
+    {
+     "step": 21,
+     "text": "将 $x=\\frac {13}{2}$ 代入 $y{{}_{{\\rm{2}}}}=\\frac {\\sqrt {3}}{3}(x{^{2}}-10x+21)$"
+    },
+    {
+     "step": 22,
+     "text": "$y=-\\frac {7\\sqrt {3}}{12}$"
+    },
+    {
+     "step": 23,
+     "text": "故点P的坐标为 $(\\frac {13}{2},-\\frac {7\\sqrt {3}}{4})$"
+    },
+    {
+     "step": 25,
+     "text": "考点：二次函数的综合题"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2fcff6c5ff6346e29f6c3d3ed3d28526",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，抛物 $y=ax{^{2}}+bx+2\\left ({a\\ne 0}\\right )$ 线过点 $\\left ({1,3}\\right )$ ，交y轴于C点，交x轴于A，B两点（A在B的左侧），连接 $AC$ ， $BC$ ， ${\\tan}\\angle CBA=\\frac {1}{2}$ ．(1)求抛物线的表达式；​​​​​​​‌(2)点P是直线 $BC$ 上方抛物线上的一动点，过点P作 $PD\\bot BC$ 于点D，点Q是抛物线对称轴上的一动点，连接 $PQ$ ， $BQ$ ，当线段 $PD$ 长度取得最大值时，求 $PQ+BQ$ 的最小值；(3)在（2）中线段 $PD$ 长度取得最大值的条件下，连接 $PA$ ，将抛物线沿射线 $CB$ 方向平移得到新抛物线 $y^{′}$ ，使得新抛物线 $y^{′}$ 经过点B，且与直线 $CB$ 相交于另一点M，点N为新抛物线 $y^{′}$ 上的一个动点，当 $\\angle PAC+\\angle BMN=45{}\\degree $ ，请直接写出所有符合条件的点N的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$(2) $PQ+BQ$ 的最小值为 $3\\sqrt {2}$(3)点N的坐标有 $\\left ({3,-2}\\right )$ 或 $\\left ({\\frac {17}{3},\\frac {10}{9}}\\right )$",
+    "values": [
+     "(1) $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$(2) $PQ+BQ$ 的最小值为 $3\\sqrt {2}$(3)点N的坐标有 $\\left ({3,-2}\\right )$ 或 $\\left ({\\frac {17}{3},\\frac {10}{9}}\\right )$"
+    ],
+    "expected": "(1) $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$(2) $PQ+BQ$ 的最小值为 $3\\sqrt {2}$(3)点N的坐标有 $\\left ({3,-2}\\right )$ 或 $\\left ({\\frac {17}{3},\\frac {10}{9}}\\right )$",
+    "reference": "(1) $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$(2) $PQ+BQ$ 的最小值为 $3\\sqrt {2}$(3)点N的坐标有 $\\left ({3,-2}\\right )$ 或 $\\left ({\\frac {17}{3},\\frac {10}{9}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：令 $x=0$ 得 $y=2$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $C\\left ({0,2}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ ${\\tan}\\angle CBA=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OB=2OC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $B\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "把 $B\\left ({4,0}\\right )$ ， $C\\left ({0,2}\\right )$ 代入 $y=ax{^{2}}+bx+2\\left ({a\\ne 0}\\right )$ ，得"
+    },
+    {
+     "step": 7,
+     "text": "$\\begin{cases}16a+4b+2=0\\\\a+b+2=3\\end{cases}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $\\begin{cases}a=-\\frac {1}{2}\\\\b=\\frac {3}{2}\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）解：设直线 $BC$ 的解析式为 $y=kx+n$ ，"
+    },
+    {
+     "step": 11,
+     "text": "则 $\\begin{cases}4k+n=0\\\\n=2\\end{cases}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\begin{cases}k=-\\frac {1}{2}\\\\n=2\\end{cases}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore y=-\\frac {1}{2}x+2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because $  $B\\left ({4,0}\\right )$ ， $C\\left ({0,2}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore OB=4$ ， $OC=2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore BC=\\sqrt {2{^{2}}+4{^{2}}}=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "如图过点P作y轴的平行线交 $BC$ 于点E，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $\\angle PDE=\\angle COB=90{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\angle PED=\\angle OCB$"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\mathrm{△}PDE∽\\mathrm{△}BOC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\frac {PD}{BO}=\\frac {PE}{BC}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\frac {PD}{4}=\\frac {PE}{2\\sqrt {5}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $PD=\\frac {2\\sqrt {5}}{5}PE$"
+    },
+    {
+     "step": 25,
+     "text": "设 $P\\left ({m{\\rm{,}}-\\frac {1}{2}m{^{2}}+\\frac {3}{2}m+2}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "则 $E\\left ({m{\\rm{,}}-\\frac {1}{2}m+2}\\right )$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $  $PD=\\frac {2\\sqrt {5}}{5}PE$"
+    },
+    {
+     "step": 28,
+     "text": "$=\\frac {2\\sqrt {5}}{5}\\left [\\left ({-\\frac {1}{2}m{^{2}}+\\frac {3}{2}m+2}\\right )-\\left ({-\\frac {1}{2}m+2}\\right )\\right ]$"
+    },
+    {
+     "step": 29,
+     "text": "$=-\\frac {\\sqrt {5}}{5}m{^{2}}+\\frac {4\\sqrt {5}}{5}m$"
+    },
+    {
+     "step": 30,
+     "text": "$=-\\frac {\\sqrt {5}}{5}{\\left({m-2}\\right)^{2}}+\\frac {4\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $\\frac {\\sqrt {5}}{5}<0$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴当 $m=2$ 时， $PD$ 有最大值 $\\frac {4\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "此时点P的坐标为 $(2{\\rm{,}}3)$ ，"
+    },
+    {
+     "step": 34,
+     "text": "作点B关于对称轴 $x=\\frac {3}{2}$ 的对称点 $B^{′}(-1{\\rm{,}}0)$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $PQ+BQ=PQ+QB^{′}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴当 ${\\rm \\mathit{P}，\\mathit{Q}，}B^{′}$ 共线时， $PQ+QB^{′}$ 取得最小值 $PB^{′}=3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $.PQ+BQ$ 的最小值为 $PB^{′}=3\\sqrt {2}$ ；"
+    },
+    {
+     "step": 38,
+     "text": "（3）解： $\\because $ 将抛物线沿射线 $CB$ 方向平移得到新抛物线 $y^{′}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "且 ${\\tan}\\angle CBA=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore $ 设将抛物线沿射线 $CB$ 方向平移 $\\sqrt {5}m$ （ $m>0$ ）个长度单位，"
+    },
+    {
+     "step": 41,
+     "text": "则将抛物线沿 $x$ 轴向右平移 $2m$ （ $m>0$ ）个长度单位，向下平移 $m$ 个长度单位，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore y^{′}=-\\frac {1}{2}{\\left({x-2m}\\right)^{2}}+\\frac {3}{2}\\left ({x-2m}\\right )+2-m$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\because $ 新抛物线 $y^{′}$ 经过点B，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore $  $-\\frac {1}{2}{\\left({4-2m}\\right)^{2}}+\\frac {3}{2}\\left ({4-2m}\\right )+2-m=0$ ，"
+    },
+    {
+     "step": 45,
+     "text": "整理得： $m{^{2}}-2m=0$ ，"
+    },
+    {
+     "step": 46,
+     "text": "解得： $m{{}_{1}}=2$ ， $m{{}_{2}}=0$ （舍去），"
+    },
+    {
+     "step": 47,
+     "text": "$\\therefore y^{′}=-\\frac {1}{2}{\\left({x-4}\\right)^{2}}+\\frac {3}{2}\\left ({x-4}\\right )+2-2$ ，"
+    },
+    {
+     "step": 48,
+     "text": "$=-\\frac {1}{2}x{^{2}}+\\frac {11}{2}x-14$ ，"
+    },
+    {
+     "step": 49,
+     "text": "如图，"
+    },
+    {
+     "step": 51,
+     "text": "过点 $P$ 作 $PH\\bot x$ 轴交于 $H$ ，过点 $\\mathrm{A}$ 作直线 $AE{\\rm{/\\mskip-4mu/}}BC$ 交 $y$ 轴于 $E{{}_{1}}$ ，"
+    },
+    {
+     "step": 52,
+     "text": "$\\therefore \\angle OAE{{}_{1}}=\\angle ACB$ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore \\angle OAE{{}_{1}}=\\angle FBM$ ，"
+    },
+    {
+     "step": 54,
+     "text": "$\\because P\\left ({2,3}\\right )$ ， $A\\left ({-1,0}\\right )$ ，"
+    },
+    {
+     "step": 55,
+     "text": "$\\therefore AH=PH=3$ ，"
+    },
+    {
+     "step": 56,
+     "text": "$\\therefore {\\tan}\\angle PAH=\\frac {PH}{AH}=1$ ，"
+    },
+    {
+     "step": 57,
+     "text": "$\\therefore \\angle PAH=45{}\\degree $ ，"
+    },
+    {
+     "step": 58,
+     "text": "$\\because AB=4-\\left ({-1}\\right )=5$ ，"
+    },
+    {
+     "step": 59,
+     "text": "$OA=1$ ，"
+    },
+    {
+     "step": 60,
+     "text": "$OC=2$ ，"
+    },
+    {
+     "step": 61,
+     "text": "$\\therefore AC{^{2}}=1{^{2}}+2{^{2}}=5$ ，"
+    },
+    {
+     "step": 62,
+     "text": "$BC{^{2}}=2{^{2}}+4{^{2}}=20$ ，"
+    },
+    {
+     "step": 63,
+     "text": "$AB{^{2}}=5{^{2}}=25$ ，"
+    },
+    {
+     "step": 64,
+     "text": "$\\therefore AC{^{2}}+BC{^{2}}=AB{^{2}}$ ，"
+    },
+    {
+     "step": 65,
+     "text": "$\\therefore \\vartriangle ACB$ 是直角三角形，"
+    },
+    {
+     "step": 66,
+     "text": "$\\therefore \\angle ACB=90{}\\degree $ ，"
+    },
+    {
+     "step": 67,
+     "text": "$\\therefore \\angle CAE{{}_{1}}=90{}\\degree $ ，"
+    },
+    {
+     "step": 68,
+     "text": "$\\therefore \\angle PAC+\\angle OAE{{}_{1}}$"
+    },
+    {
+     "step": 69,
+     "text": "$=90{}\\degree -\\angle PAH$"
+    },
+    {
+     "step": 70,
+     "text": "$=45{}\\degree $ ，"
+    },
+    {
+     "step": 71,
+     "text": "①当 $N$ 在射线 $BC$ 的下方时，如图，"
+    },
+    {
+     "step": 73,
+     "text": "$\\therefore $ 当 $MN/\\mskip-4mu/x$ 轴时，"
+    },
+    {
+     "step": 74,
+     "text": "$\\therefore $  $\\angle BMN=\\angle FBM$ ，"
+    },
+    {
+     "step": 75,
+     "text": "$\\therefore \\angle BMN=\\angle OAE{{}_{1}}$ ，"
+    },
+    {
+     "step": 76,
+     "text": "$\\therefore $  $\\angle PAC+\\angle BMN=45{}\\degree $ ，"
+    },
+    {
+     "step": 77,
+     "text": "联立 $\\begin{cases}y=-\\frac {1}{2}x+2\\\\y=-\\frac {1}{2}x{^{2}}+\\frac {11}{2}x-14\\end{cases}$ ，"
+    },
+    {
+     "step": 78,
+     "text": "解得： $\\begin{cases}x{{}_{1}}=4\\\\y{{}_{1}}=0\\end{cases}$ ， $\\begin{cases}x{{}_{2}}=8\\\\y{{}_{1}}=-2\\end{cases}$ ，"
+    },
+    {
+     "step": 79,
+     "text": "$\\therefore M\\left ({8,-2}\\right )$ ，"
+    },
+    {
+     "step": 80,
+     "text": "$\\therefore y{{}_{N}}=-2$ ，"
+    },
+    {
+     "step": 81,
+     "text": "$\\therefore $  $-\\frac {1}{2}x{^{2}}+\\frac {11}{2}x-14=-2$"
+    },
+    {
+     "step": 82,
+     "text": "解得： $x{{}_{3}}=3$ ， $x{{}_{4}}=8$ ，"
+    },
+    {
+     "step": 83,
+     "text": "$\\therefore N\\left ({3,-2}\\right )$ ；"
+    },
+    {
+     "step": 84,
+     "text": "②当 $N$ 在射线 $BC$ 的上方时，如图，"
+    },
+    {
+     "step": 86,
+     "text": "直线 $MN$ 交 $x$ 轴于 $G$ ，"
+    },
+    {
+     "step": 87,
+     "text": "由①得 $\\angle FBM=\\angle BMN$ ，"
+    },
+    {
+     "step": 88,
+     "text": "$\\therefore BG=MG$ ，"
+    },
+    {
+     "step": 89,
+     "text": "设直线 $MN$ 的解析式为 $y=k{{}_{1}}x+b{{}_{1}}$ ，则有"
+    },
+    {
+     "step": 90,
+     "text": "$8k{{}_{1}}+b{{}_{1}}=-2$ ，"
+    },
+    {
+     "step": 91,
+     "text": "解得： $b{{}_{1}}=-2-8k{{}_{1}}$ ，"
+    },
+    {
+     "step": 92,
+     "text": "$\\therefore $  $y=k{{}_{1}}x-2-8k{{}_{1}}$ ，"
+    },
+    {
+     "step": 93,
+     "text": "当 $y=0$ 时，"
+    },
+    {
+     "step": 94,
+     "text": "$k{{}_{1}}x-2-8k{{}_{1}}=0$ ，"
+    },
+    {
+     "step": 95,
+     "text": "解得： $x=\\frac {2}{k{{}_{1}}}+8$ ，"
+    },
+    {
+     "step": 96,
+     "text": "$\\therefore G\\left ({\\frac {2}{k{{}_{1}}}+8,0}\\right )$ ，"
+    },
+    {
+     "step": 97,
+     "text": "$\\therefore BG=\\frac {2}{k{{}_{1}}}+8-4$"
+    },
+    {
+     "step": 98,
+     "text": "$=\\frac {2}{k{{}_{1}}}+4$ ，"
+    },
+    {
+     "step": 99,
+     "text": "$GM{^{2}}={\\left({-2}\\right)^{2}}+{\\left({8-\\frac {2}{k{{}_{1}}}-8}\\right)^{2}}$"
+    },
+    {
+     "step": 100,
+     "text": "$=\\frac {4}{k{{}_{1}^{2}}}$ ，"
+    },
+    {
+     "step": 101,
+     "text": "$\\therefore $  ${\\left({\\frac {2}{k{{}_{1}}}+4}\\right)^{2}}=\\frac {4}{k{{}_{1}^{2}}}$ ，"
+    },
+    {
+     "step": 102,
+     "text": "解得： $k{{}_{1}}=-\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 103,
+     "text": "经检验： $k{{}_{1}}=-\\frac {4}{3}$ 是此方程的根；"
+    },
+    {
+     "step": 104,
+     "text": "$\\therefore $  $b{{}_{1}}=-2-8\\times \\left ({-\\frac {4}{3}}\\right )=\\frac {26}{3}$ ，"
+    },
+    {
+     "step": 105,
+     "text": "$\\therefore $ 直线 $MN$ 的解析式为 $y=-\\frac {4}{3}x+\\frac {26}{3}$ ，"
+    },
+    {
+     "step": 106,
+     "text": "联立 $\\begin{cases}y=-\\frac {4}{3}x+\\frac {26}{3}\\\\y=-\\frac {1}{2}x{^{2}}+\\frac {11}{2}x-14\\end{cases}$ ，"
+    },
+    {
+     "step": 107,
+     "text": "解得： $\\begin{cases}x{{}_{5}}=8\\\\y{{}_{5}}=-2\\end{cases}$ ， $\\begin{cases}x{{}_{6}}=\\frac {17}{3}\\\\y{{}_{6}}=\\frac {10}{9}\\end{cases}$ ，"
+    },
+    {
+     "step": 108,
+     "text": "$\\therefore $  $N\\left ({\\frac {17}{3}{\\rm{,}}\\frac {10}{9}}\\right )$ ；"
+    },
+    {
+     "step": 109,
+     "text": "综上所述： $N$ 的坐标为 $(3{\\rm{,}}-2)$ 或 $\\left ({\\frac {17}{3}{\\rm{,}}\\frac {10}{9}}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的综合",
+     "相似三角形的判定与性质综合",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dab715a406ae497ba6e8340600dfc4d6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，已知抛物线 $C{{}_{1}}∶y=ax{^{2}}+bx+3$ （ $a$ 、 $b$ 为常数，且 $a\\ne 0$ ）与 $x$ 轴交于 $\\mathrm{A}$ 、 $B$ 两点（点 $\\mathrm{A}$ 在点 $B$ 的左侧），与 $y$ 轴交于点 $C$ ，点 $D\\left ({1,4}\\right )$ 为该抛物线的顶点，点 $E$ 为该抛物线的对称轴 $l$ 与 $x$ 轴的交点，连接 $BD$ ．(1)求抛物线 $C{{}_{1}}$ 的函数表达式；​​​​​​​‌(2)将抛物线 $C{{}_{1}}$ 向下平移 $m(m>0)$ 个单位，得到抛物线 $C{{}_{2}}$ ，若点 $F$ 为抛物线 $C{{}_{2}}$ 的顶点，请问在平移过程中，是否存在 $m$ ，使得 $\\mathrm{△}AEF$ 与 $\\vartriangle BDE$ 相似（包含全等）？若存在，请求出所有符合条件的 $m$ 的值；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-x{^{2}}+2x+3$(2)存在 $m$ ，使得 $\\mathrm{△}AEF$ 与 $\\vartriangle BDE$ 相似， $m$ 的值为3或5或8",
+    "values": [
+     "(1) $y=-x{^{2}}+2x+3$(2)存在 $m$ ，使得 $\\mathrm{△}AEF$ 与 $\\vartriangle BDE$ 相似， $m$ 的值为3或5或8"
+    ],
+    "expected": "(1) $y=-x{^{2}}+2x+3$(2)存在 $m$ ，使得 $\\mathrm{△}AEF$ 与 $\\vartriangle BDE$ 相似， $m$ 的值为3或5或8",
+    "reference": "(1) $y=-x{^{2}}+2x+3$(2)存在 $m$ ，使得 $\\mathrm{△}AEF$ 与 $\\vartriangle BDE$ 相似， $m$ 的值为3或5或8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵拋物线 $C{{}_{1}}$ 的顶点坐标为 $D\\left ({1，4}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴抛物线 $C{{}_{1}}$ 的对称轴 $l$ 为直线 $x=1$ ，即 $-\\frac {b}{2a}=1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $b=-2a$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴抛物线 $C{{}_{1}}∶y=ax{^{2}}-2ax+3$ ．"
+    },
+    {
+     "step": 5,
+     "text": "将点 $D\\left ({1，4}\\right )$ 代入，得 $4=a-2a+3$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得 $a=-1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore b=2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴抛物线 $C{{}_{1}}$ 的函数表达式为 $y=-x{^{2}}+2x+3$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：在 $y=-x{^{2}}+2x+3$ 中，令 $y=0$ ，得 $x{{}_{1}}=-1，x{{}_{2}}=3$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $A\\left ({-1，0}\\right )，B\\left ({3，0}\\right )$ ．"
+    },
+    {
+     "step": 11,
+     "text": "∵顶点 $D\\left ({1，4}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $E\\left ({1，0}\\right )，DE=4，BE=2，AE=2$ ．"
+    },
+    {
+     "step": 13,
+     "text": "∵抛物线 $C{{}_{1}}$ 向下平移 $m(m>0)$ 个单位得到抛物线 $C{{}_{2}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴点 $F$ 在直线 $l$ 上，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle BED=\\angle AEF=90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "分类讨论：①当 $\\mathrm{△}AEF∽\\mathrm{△}BED$ 时，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {EF}{DE}=\\frac {AE}{BE}$ ，即 $\\frac {EF}{4}=\\frac {2}{2}，$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $EF=4$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $F\\left ({1,4}\\right )$ （与点D重合，舍）或 $F\\left ({1,-4}\\right )$ ．"
+    },
+    {
+     "step": 20,
+     "text": "∴此时 $4-\\left ({-4}\\right )=8$ ；"
+    },
+    {
+     "step": 21,
+     "text": "②当 $\\vartriangle AEF∽\\vartriangle DEB$ 时，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\frac {EF}{BE}=\\frac {AE}{DE}$ ，即 $\\frac {EF}{2}=\\frac {2}{4}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore EF=1$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $F\\left ({1,1}\\right )$ 或 $F\\left ({1,-1}\\right )$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴此时 $m=4-1=3$ 或 $m=4-\\left ({-1}\\right )=5$ ．"
+    },
+    {
+     "step": 26,
+     "text": "综上可知，存在 $m$ ，使得 $\\mathrm{△}AEF$ 与 $\\vartriangle DEB$ 相似， $m$ 的值为3或5或8．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的综合",
+     "相似三角形的性质",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dc0a8551126e4218af503f3d2598397c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1所示，平面直角坐标系中，抛物线 $y=ax{{}^{2}}-2ax+3$ 交x轴于A、B两点，与y轴交于点C，已知点A坐标为 $\\left ({-1，0}\\right )$ ．(1)求抛物线解析式及其顶点坐标．(2)若将抛物线向右平移m个单位，得新抛物线“V”，若“V”与坐标轴仅有两个交点，求m值．(3)若点M为线段 $AB$ 上一动点，过点M作y轴平行线，该平行线与“V”交点为N，请直接写出点N的纵坐标 $y{{}_{N}}$ 的取值范围．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-x{{}^{2}}+2x+3$ ，顶点坐标为 $\\left ({1，4}\\right )$(2) $m=1$(3) $-5\\leqslant y{{}_{N}}\\leqslant 4$",
+    "values": [
+     "(1) $y=-x{{}^{2}}+2x+3$ ，顶点坐标为 $\\left ({1，4}\\right )$(2) $m=1$(3) $-5\\leqslant y{{}_{N}}\\leqslant 4$"
+    ],
+    "expected": "(1) $y=-x{{}^{2}}+2x+3$ ，顶点坐标为 $\\left ({1，4}\\right )$(2) $m=1$(3) $-5\\leqslant y{{}_{N}}\\leqslant 4$",
+    "reference": "(1) $y=-x{{}^{2}}+2x+3$ ，顶点坐标为 $\\left ({1，4}\\right )$(2) $m=1$(3) $-5\\leqslant y{{}_{N}}\\leqslant 4$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：将 $A\\left ({-1,0}\\right )$ 代入抛物线的解析式 $y=ax{{}^{2}}-2ax+3$ 得： $0=a+2a+3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $a=-1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴抛物线解析式为 $y=-x{{}^{2}}+2x+3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "把抛物线解析式化为顶点式得： $y=-\\left ({x-1}\\right ){{}^{2}}+4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴顶点坐标为 $\\left ({1，4}\\right )$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $\\because $ 抛物线 $y=-\\left ({x-1}\\right ){{}^{2}}+4$ 向右平移m个单位得新抛物线“V”，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 抛物线“V”的函数解析式为 $y=-\\left ({x-1-m}\\right ){{}^{2}}+4$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because $ 抛物线“V”的开口向下，顶点坐标在x轴上方，"
+    },
+    {
+     "step": 9,
+     "text": "∴抛物线“V”与x轴必有2个交点，且与y轴有1个交点，"
+    },
+    {
+     "step": 10,
+     "text": "∵抛物线“V”与坐标轴有且仅有两个交点，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $ 抛物线“V”必过原点，"
+    },
+    {
+     "step": 12,
+     "text": "将原点坐标 $\\left ({0,0}\\right )$ ，代入 $y=-\\left ({x-1-m}\\right ){{}^{2}}+4$ 中得： $0=-\\left ({0-1-m}\\right ){{}^{2}}+4$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得 $m=1$ 或 $m=-3$ （舍去）；"
+    },
+    {
+     "step": 14,
+     "text": "（3）解：由（2）得抛物线“V”的函数解析式为 $y=-\\left ({x-2}\\right ){{}^{2}}+4$ ，"
+    },
+    {
+     "step": 15,
+     "text": "在 $y=-x{{}^{2}}+2x+3$ 中，令 $y=0$ ，则 $-x{{}^{2}}+2x+3=0$ ，"
+    },
+    {
+     "step": 16,
+     "text": "解得 $x{\\rm{=}}-{\\rm{1}}$ 或 $x=3$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $B\\left ({3，0}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵点M在线段 $AB$ 上运动，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $-1\\leqslant x{{}_{M}}\\leqslant 3$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $MN/\\mskip-4mu/y$ 轴，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $x{{}_{N}}=x{{}_{M}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $-1\\leqslant x{{}_{N}}\\leqslant 3$ ，"
+    },
+    {
+     "step": 23,
+     "text": "在 $y=-\\left ({x-2}\\right ){{}^{2}}+4$ 中，当 $x{\\rm{=}}-{\\rm{1}}$ 时， $y=-5$ ，当 $x=3$ 时， $y{\\rm{=}}-{\\rm{3}}$ ，当 $x=2$ 时， $y=4$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴在 $y=-\\left ({x-2}\\right ){{}^{2}}+4$ 中，当 $-1\\leqslant x\\leqslant 3$ 时， $-5\\leqslant y\\leqslant 4$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵点N在抛物线 $y=-\\left ({x-2}\\right ){{}^{2}}+4$ 图象上，且 $-1\\leqslant x{{}_{N}}\\leqslant 3$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $-5\\leqslant y{{}_{N}}\\leqslant 4$ ．"
+    },
+    {
+     "step": 27,
+     "text": "【点睛】本题主要考查了待定系数法求抛物线解析式，抛物线与坐标轴的交点问题，抛物线的平移问题，灵活运用所学知识是解题的关键．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的综合",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9e6df04e1da54b8d918417a6b7b3bed7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，抛物线 $y=ax{^{2}}+bx+2\\left ({a\\ne 0}\\right )$ 过点 $\\left ({1,3}\\right )$ ，交y轴于C点，交x轴于 ${\\rm \\mathit{A}，}B\\left ({4,0}\\right )$ 两点（A在B的左侧），连接 $AC$ ， $BC$ ．（1）求抛物线的表达式；​​​​​​​‌（2）点P是直线 $BC$ 上方抛物线上的一动点，过点P作 $PD\\bot BC$ 于点D，点Q是抛物线对称轴上的一动点，连接 $PQ$ ， $BQ$ ，当线段 $PD$ 长度取得最大值时，求 $PQ+BQ$ 的最小值；（3）在（2）中线段 $PD$ 长度取得最大值的条件下，连接 $PA$ ，将抛物线沿射线 $CB$ 方向平移得到新抛物线 $y^{′}$ ，使得新抛物线 $y^{′}$ 经过点B，且与直线 $CB$ 相交于另一点M，点N为新抛物线 $y^{′}$ 上的一个动点，当 $\\angle PAC+\\angle BMN=45{}\\degree $ ，请直接写出所有符合条件的点N的坐标．",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$（2） $PQ+BQ$ 的最小值为 $3\\sqrt {2}$（3）N的坐标为 $\\left ({3,-2}\\right )$ 或 $\\left ({\\frac {17}{3},\\frac {10}{9}}\\right )$",
+    "values": [
+     "（1） $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$（2） $PQ+BQ$ 的最小值为 $3\\sqrt {2}$（3）N的坐标为 $\\left ({3,-2}\\right )$ 或 $\\left ({\\frac {17}{3},\\frac {10}{9}}\\right )$"
+    ],
+    "expected": "（1） $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$（2） $PQ+BQ$ 的最小值为 $3\\sqrt {2}$（3）N的坐标为 $\\left ({3,-2}\\right )$ 或 $\\left ({\\frac {17}{3},\\frac {10}{9}}\\right )$",
+    "reference": "（1） $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$（2） $PQ+BQ$ 的最小值为 $3\\sqrt {2}$（3）N的坐标为 $\\left ({3,-2}\\right )$ 或 $\\left ({\\frac {17}{3},\\frac {10}{9}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：将 $\\left ({1,3}\\right )$ ， $B\\left ({4,0}\\right )$ 代入 $y=ax{^{2}}+bx+2\\left ({a\\ne 0}\\right )$"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $  $\\begin{cases}a+b+2=3\\\\16a+4b+2=0\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $  $\\begin{cases}a=-\\frac {1}{2}\\\\b=\\frac {3}{2}\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：如图1，"
+    },
+    {
+     "step": 7,
+     "text": "作 $PE\\bot AB$ 于 $E$ ，交 $BC$ 于 $F$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore PE{\\rm{/\\mskip-4mu/}}y$ 轴，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle PFD=\\angle BCO$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵当 $x=0$ 时， $y=2$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore C\\left ({0,2}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore OC=2$ ，又 $OB=4$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore BC=\\sqrt {2{^{2}}+4{^{2}}}=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\sin \\angle PFD=\\sin \\angle BCO=\\frac {OB}{BC}=\\frac {2\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore PD=PF\\cdot \\sin \\angle PFD=\\frac {2\\sqrt {5}}{5}PF$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 当 $PF$ 最大时， $PD$ 最大，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because C(0,2)$ ， $B(4,0)$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $ 直线 $BC$ 的解析式为： $y=-\\frac {1}{2}x+2$ ，"
+    },
+    {
+     "step": 19,
+     "text": "设 $P(m,-\\frac {1}{2}m{^{2}}+\\frac {3}{2}m+2)$ ， $F(m,-\\frac {1}{2}m+2)$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore PF=(-\\frac {1}{2}m{^{2}}+\\frac {3}{2}m+2)-(-m+2)=-\\frac {1}{2}(m-2){^{2}}+2$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because -\\frac {1}{2}<0$ ， $0<m<4$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 当 $m=2$ 时， $PF$ 最大，"
+    },
+    {
+     "step": 23,
+     "text": "$\\because -\\frac {1}{2}\\times 2{^{2}}+\\frac {3}{2}\\times 2+2=3$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore P(2,3)$ ，"
+    },
+    {
+     "step": 25,
+     "text": "连接 $AP$ ，交对称轴于点 $Q$ ，则 $PQ+BQ$ 最小，最小值是 $AP$ 的长，"
+    },
+    {
+     "step": 26,
+     "text": "由 $-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2=0$ 得，"
+    },
+    {
+     "step": 27,
+     "text": "$x=4$ 或 $x=-1$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore A(-1,0)$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore AP=\\sqrt {{\\left({-1-2}\\right)^{2}}+3{^{2}}}=3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore PQ+BQ$ 的最小值为： $3\\sqrt {2}$ ；"
+    },
+    {
+     "step": 31,
+     "text": "（3）解：如图2，"
+    },
+    {
+     "step": 33,
+     "text": "抛物线 $y=-\\frac {1}{2}x{^{2}}+\\frac {3}{2}x+2=-\\frac {1}{2}(x-\\frac {3}{2}){^{2}}+2+\\frac {9}{8}$ 向右平移4个单位，向下平移2个单位后为： $y=-\\frac {1}{2}(x-\\frac {3}{2}-4){^{2}}+\\frac {9}{8}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "即： $y=-\\frac {1}{2}(x-\\frac {11}{2}){^{2}}+\\frac {9}{8}=-\\frac {1}{2}x{^{2}}+\\frac {11}{2}x-14$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\because PE=AE=3$ ， $\\angle AEP=90{}\\degree $ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore \\angle PAE=45{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\because \\angle AOC=90{}\\degree $ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\angle AFO=45{}\\degree $ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore \\angle PAC+\\angle ACF=\\angle AFO=45{}\\degree $ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\because {\\tan}\\angle ACO=\\frac {OA}{OC}=\\frac {1}{2}$ ， ${\\tan}\\angle ABC\\mathrm{=}\\frac {OC}{OB}\\mathrm{=}\\frac {2}{4}\\mathrm{=}\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore \\angle ACO=\\angle ABC$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore \\angle ABC+\\angle PAC=45{}\\degree $ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\because \\angle PAC+\\angle BMN=45{}\\degree $ ，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore \\angle ABC=\\angle BMN$ ，"
+    },
+    {
+     "step": 45,
+     "text": "当 $MN{\\rm{/\\mskip-4mu/}}AB$ 时， $\\angle ABC=\\angle BMN$ ，"
+    },
+    {
+     "step": 46,
+     "text": "由题意得，"
+    },
+    {
+     "step": 47,
+     "text": "当 $C$ 平移到点 $B$ ，点 $B(4,0)$ 平移到 $M$ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore M\\left ({8,-2}\\right )$ ，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore N\\left ({\\frac {11}{2}\\times 2-8,-2}\\right )$ ，即 $N\\left ({3,-2}\\right )$ ，"
+    },
+    {
+     "step": 50,
+     "text": "作 $\\angle BMN^{′}=\\angle BMN$ ，交 $y^{′}$ 于 $N^{′}$ ，交 $x$ 轴于点 $W$ ，"
+    },
+    {
+     "step": 51,
+     "text": "设 $W(t,0)$ ，"
+    },
+    {
+     "step": 52,
+     "text": "$\\because \\angle WBM=\\angle ABC$ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore \\angle WBM=\\angle BMN^{′}$ ，"
+    },
+    {
+     "step": 54,
+     "text": "$\\therefore WB=WM$ ，"
+    },
+    {
+     "step": 55,
+     "text": "$\\therefore (8-t){^{2}}+2{^{2}}=(t-4){^{2}}$ ，"
+    },
+    {
+     "step": 56,
+     "text": "$\\therefore t=\\frac {13}{2}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "$\\therefore W\\left ({\\frac {13}{2},0}\\right )$ ，"
+    },
+    {
+     "step": 58,
+     "text": "$\\therefore MW$ 的解析式为： $y=-\\frac {4}{3}x+\\frac {26}{3}$ ，"
+    },
+    {
+     "step": 59,
+     "text": "由 $-\\frac {4}{3}x+\\frac {26}{3}=-\\frac {1}{2}x{^{2}}+\\frac {11}{2}x-14$ 得， $x=8$ 或 $x=\\frac {17}{3}$ ，"
+    },
+    {
+     "step": 60,
+     "text": "$\\because $  $-\\frac {1}{2}\\times (\\frac {17}{3}){^{2}}+\\frac {11}{2}\\times \\frac {17}{3}-14=\\frac {10}{9}$ ，"
+    },
+    {
+     "step": 61,
+     "text": "$\\therefore N^{′}(\\frac {17}{3},\\frac {10}{9})$ ，"
+    },
+    {
+     "step": 62,
+     "text": "综上所述： $N(3,-2)$ 或 $(\\frac {17}{3},\\frac {10}{9})$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的综合",
+     "解直角三角形",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fd04180adb334db0be619c58cc3f9a43",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "已知抛物线 $C{{}_{1}}$ 的函数解析式为 $y=ax{^{2}}+bx-3a$ ，若抛物线 $C{{}_{1}}$ 经过点 $(0,-3)$ ，对称轴为直线 $x=1$ ．（1）求抛物线 $C{{}_{1}}$ 的解析式．（2）已知实数 $x>0$ ，请证明： $x+\\frac {1}{x}\\geqslant 2$ ，并说明 $x$ 为何值时才会有 $x+\\frac {1}{x}=2$ ．（3）若抛物线 $C{{}_{1}}$ 先向上平移4个单位，再向左平移1个单位后得到抛物线 $C{{}_{2}}$ ，设 $A(m,y{{}_{1}})$ ， $B(n,y{{}_{2}})$ 是 $C{{}_{2}}$ 上的两个不同点，且满足： $\\angle AOB=90{}^\\circ $ ， $m>0$ ， $n<0$ .​​​​​​​‌请你用含有 $m$ 的表达式表示出 $ΔAOB$ 的面积 $S$ ，并求出 $S$ 的最小值及 $S$ 取最小值时一次函数 $OA$ 的函数解析式．（参考公式：在平面直角坐标系中，若 $P\\left ({x{{}_{1}},y{{}_{1}}}\\right ),\\quad Q\\left ({x{{}_{2}},y{{}_{2}}}\\right )$ ，则 $P，Q$ 两点间的距离 $|PQ|=\\sqrt {{\\left({x{{}_{2}}-x{{}_{1}}}\\right)^{2}}+{\\left({y{{}_{2}}-y{{}_{1}}}\\right)^{2}}}$ ）",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=x{^{2}}-2x-3$ ；（2）证明详见解析，当且仅当x＝1时， $x+\\frac {1}{x}=2$ 成立；（3） $S$  $=\\frac {1}{2}(m+\\frac {1}{m})$ ，S_{Δ}_{AOB}的最小值为1，直线OA的一次函数解析式为y＝x",
+    "values": [
+     "（1） $y=x{^{2}}-2x-3$ ；（2）证明详见解析，当且仅当x＝1时， $x+\\frac {1}{x}=2$ 成立；（3） $S$  $=\\frac {1}{2}(m+\\frac {1}{m})$ ，S_{Δ}_{AOB}的最小值为1，直线OA的一次函数解析式为y＝x"
+    ],
+    "expected": "（1） $y=x{^{2}}-2x-3$ ；（2）证明详见解析，当且仅当x＝1时， $x+\\frac {1}{x}=2$ 成立；（3） $S$  $=\\frac {1}{2}(m+\\frac {1}{m})$ ，S_{Δ}_{AOB}的最小值为1，直线OA的一次函数解析式为y＝x",
+    "reference": "（1） $y=x{^{2}}-2x-3$ ；（2）证明详见解析，当且仅当x＝1时， $x+\\frac {1}{x}=2$ 成立；（3） $S$  $=\\frac {1}{2}(m+\\frac {1}{m})$ ，S_{Δ}_{AOB}的最小值为1，直线OA的一次函数解析式为y＝x"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵ 抛物线 $C{{}_{1}}$ 过点 $(0,-3)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $-3=-3a$ ，∴ $a=1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $y=x{^{2}}+bx-3$ ."
+    },
+    {
+     "step": 4,
+     "text": "又∵ 抛物线 $C{{}_{1}}$ 的对称轴为直线 $x=1$"
+    },
+    {
+     "step": 5,
+     "text": "∴  $-\\frac {b}{2\\times 1}{\\rm{=}}1$ ，即 $b=-2$ ."
+    },
+    {
+     "step": 6,
+     "text": "∴ 抛物线 $C{{}_{1}}$ 的解析式为 $y=x{^{2}}-2x-3$ ."
+    },
+    {
+     "step": 7,
+     "text": "（2） ∵ $x>0$ ，∴ $x+\\frac {1}{x}-2=(\\sqrt {x}){^{2}}-2\\sqrt {x}\\times \\frac {1}{\\sqrt {x}}+(\\frac {1}{\\sqrt {x}}){^{2}}=(\\sqrt {x}-\\frac {1}{\\sqrt {x}}){^{2}}\\geqslant {\\rm{0}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $x+\\frac {1}{x}\\geqslant 2$ ，当且仅当x＝1时， $x+\\frac {1}{x}=2$ 成立."
+    },
+    {
+     "step": 9,
+     "text": "（3）由（1）知抛物线 $C{{}_{1}}$ 解析式为 $y=x{^{2}}-2x-3=(x-1){^{2}}-4$ ，"
+    },
+    {
+     "step": 10,
+     "text": "抛物线 $C{{}_{2}}$ 是抛物线 $C{{}_{1}}$ 先向上平移4个单位，再向左平移1个单位后得到的，"
+    },
+    {
+     "step": 11,
+     "text": "∴ 抛物线 $C{{}_{2}}$ 的解析式为 $y=x{^{2}}$ ."
+    },
+    {
+     "step": 12,
+     "text": "∵ $A(m,y{{}_{1}})$ ， $B(n,y{{}_{2}})$ 是 $C{{}_{2}}$ 上的两个不同点，"
+    },
+    {
+     "step": 13,
+     "text": "∴Ａ(m，m^{２})，B（n，n^{２}）."
+    },
+    {
+     "step": 14,
+     "text": "又∵ $\\angle AOB=90{}^\\circ $ ， $m>0$ ， $n<0$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴OA^{2}+OB^{2}=AB^{2}，"
+    },
+    {
+     "step": 16,
+     "text": "∴m^{2}＋m^{4}＋n^{2}＋n^{4}＝(m－n)^{2}＋(m^{2}－n^{2})^{2}，"
+    },
+    {
+     "step": 17,
+     "text": "化简得： $mn=-1$ ."
+    },
+    {
+     "step": 18,
+     "text": "∵S_{Δ}_{AOB}= $\\frac {{\\rm{1}}}{{\\rm{2}}}OA\\cdot OB$ = $\\frac {{\\rm{1}}}{{\\rm{2}}}\\sqrt {m{^{2}}+m{^{4}}}\\cdot \\sqrt {n{^{2}}+n{^{4}}}{\\rm{=}}\\frac {{\\rm{1}}}{{\\rm{2}}}\\sqrt {m{^{2}}n{^{2}}{\\rm{+}}m{^{4}}n{^{4}}+m{^{4}}n{^{2}}+m{^{2}}n{^{4}}}$"
+    },
+    {
+     "step": 19,
+     "text": "${\\rm{=}}\\frac {{\\rm{1}}}{{\\rm{2}}}\\sqrt {{\\rm{2}}+m{^{2}}+n{^{2}}}=\\frac {1}{2}\\sqrt {2+m{^{2}}+\\frac {1}{m{^{2}}}}{\\rm{=}}\\frac {1}{2}\\sqrt {(m+\\frac {1}{m}){^{2}}}=\\frac {1}{2}\\left ({m+\\frac {1}{m}}\\right )\\geqslant \\frac {1}{2}\\cdot 2=1$ ."
+    },
+    {
+     "step": 20,
+     "text": "由（2）知：当且仅当 $m{\\rm{=}}\\frac {1}{m}$ 时，上式等号成立."
+    },
+    {
+     "step": 21,
+     "text": "又∵ $m>0$ ， $n<0$ ，且 $mn=-1$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $m=1$ ， $n=-1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴S_{Δ}_{AOB}的最小值为１，此时m＝1，Ａ(1,1)，"
+    },
+    {
+     "step": 24,
+     "text": "∴ 直线OA的一次函数解析式为y＝x．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的最值",
+     "二次函数的综合",
+     "勾股定理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:84ad6bcd9bc242d2aa484b0fa41893c9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系 $xOy$ 中，二次函数 $y=ax{^{2}}+bx-3$ 的图象与x轴相交于点 $A\\left ({-1,0}\\right )$ 、B，与y轴相交于点C，其对称轴是直线 $x=1$ ．(1) $a=$， $b=$；​​​​​​​‌(2)连接 $BC{\\rm ，\\mathit{P}}$ 是抛物线上一动点，记点P横坐标为p，满足 $1<p<3$ ，过点p分别作 $PD\\parallel x$ 轴，交抛物线于点D，作 $PE\\bot BC$ ，垂足为E，求 $PD+\\sqrt {2}PE$ 的最大值；(3)将原抛物线向右平移一定距离，使得平移后的抛物线经过点B，M是第二象限原抛物线上的一点，过点M作直线 $MB$ ，交平移后抛物线于点N．记点M、N的横坐标分别为m、n，判断 $n-m$ 的值是否为定值，若是，请求出这个定值，若不是，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $1,-2$(2)4(3)是定值， $m-n=8$",
+    "values": [
+     "(1) $1,-2$(2)4(3)是定值， $m-n=8$"
+    ],
+    "expected": "(1) $1,-2$(2)4(3)是定值， $m-n=8$",
+    "reference": "(1) $1,-2$(2)4(3)是定值， $m-n=8$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵二次函数 $y=ax{^{2}}+bx-3$ 的图象与x轴相交于点 $A\\left ({-1,0}\\right )$ ，对称轴是直线 $x=1$ ．"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\begin{cases}a-b-3=0\\\\-\\frac {b}{2a}=1\\end{cases}$ ，解得： $\\begin{cases}a=1\\\\b=-2\\end{cases}$ ；"
+    },
+    {
+     "step": 3,
+     "text": "故答案为： $1,-2$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）由（1）知： $y{\\rm{=}}x{^{{{2}}}}-{{2}}x-{{3}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴当 $y=x{^{2}}-2x-3=0$ 时， $x{{}_{1}}=3,x{{}_{2}}=-1$ ，当 $x=0$ 时， $y{\\rm{=}}-{{3}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $B\\left ({3,0}\\right ),C\\left ({0,-3}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $OB=OC=3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle OBC=\\angle OCB=45{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "设 $BC$ 的解析式为： $y=kx-3$ ，把 $B\\left ({3,0}\\right )$ ，代入 $y=kx-3$ ，得： $k=1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $y=x-3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "过点 $P$ 作 $PF\\bot x$ 轴交 $BC$ 于点 $G$ ，则： $PF\\mathrm{/\\mskip-4mu/}OC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle PGE=\\angle OCB=45{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "由题意，得： $P\\left ({p,p{^{2}}-2p-3}\\right )$ ，则： $G\\left ({p,p-3}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $PG=p-3-p{^{2}}+2p+3=-p{^{2}}+3p$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $PE\\bot BC$ ，  $\\angle PGE=45{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\mathrm{△}PEG$ 为等腰直角三角形，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $PG=\\sqrt {2}PE=-p{^{2}}+3p$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $PD\\parallel x$ 轴，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $PD=p$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $PD+\\sqrt {2}PE=p-p{^{2}}+3p=-p{^{2}}+4p=-{\\left({p-2}\\right)^{2}}+4$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $1<p<3$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴当 $p=2$ 时， $PD+\\sqrt {2}PE$ 有最大值为4；"
+    },
+    {
+     "step": 24,
+     "text": "（3）是定值："
+    },
+    {
+     "step": 25,
+     "text": "∵ $y=x{^{2}}-2x-3={\\left({x-1}\\right)^{2}}-4$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵将原抛物线向右平移一定距离，使得平移后的抛物线经过点B，"
+    },
+    {
+     "step": 27,
+     "text": "∴设平移后的抛物线为： $y={\\left({x-1-h}\\right)^{2}}-4\\left ({h>0}\\right )$ ，把 $B\\left ({3,0}\\right )$ ，代入，得： ${\\left({3-1-h}\\right)^{2}}-4=0$ ，"
+    },
+    {
+     "step": 28,
+     "text": "解得： $h=4$ 或 $h=0$ （舍去）；"
+    },
+    {
+     "step": 29,
+     "text": "∴ $y={\\left({x-5}\\right)^{2}}-4=x{^{2}}-10x+21$ ，"
+    },
+    {
+     "step": 30,
+     "text": "设 $M\\left ({m,m{^{2}}-2m-3}\\right )$ ， $N\\left ({n,n{^{2}}-10n+21}\\right )$ ，"
+    },
+    {
+     "step": 31,
+     "text": "设直线 $BM$ 的解析式为： $y=k\\left ({x-3}\\right )$ ，把点 $M\\left ({m,m{^{2}}-2m-3}\\right )$ ，代入得："
+    },
+    {
+     "step": 32,
+     "text": "$m{^{2}}-2m-3=k\\left ({m-3}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "解得： $k=m+1$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $y=\\left ({m+1}\\right )\\left ({x-3}\\right )$ ，"
+    },
+    {
+     "step": 35,
+     "text": "把点 $N\\left ({n,n{^{2}}-10n+21}\\right )$ 代入 $y=k\\left ({x-3}\\right )$ ，得： $n{^{2}}-10n+21=k\\left ({n-3}\\right )$ ，"
+    },
+    {
+     "step": 36,
+     "text": "解得： $k=n-7$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $m+1=n-7$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $m-n=-8$ ，即： $m-n$ 为定值，为8．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的综合",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fabc545a7df548ed8e2874aa7f656703",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，抛物线 $y=ax{^{2}}+bx+c\\left ({a\\ne 0}\\right )$ 与x轴交于A、B两点，与y轴交于点C，且点A、B的坐标分别为 $A(-2,0)$ 、 $B(4,0)$ ，点C的坐标为 $\\left ({0,6}\\right )$ ．点D是抛物线第一象限上一个动点．设点D的横坐标为 $m\\left ({0<m<4}\\right )$ ，连接 $BC$ 、 $DC$ 、 $DB$ ．(1)求抛物线的解析式；​​​​​​​‌(2)当四边形 $BOCD$ 的面积最大时，求m的值；(3)在（2）的条件下，若点M是x轴上一动点，点N是抛物线上一动点，试判断是否存在这样的点M，使得以点B、D、M、N为顶点的四边形是平行四边形．若存在，请直接写出占M的坐标；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-\\frac {3}{4}x{^{2}}+\\frac {3}{2}x+6$(2) $2$(3) $(2,0)$ 或 $\\left ({\\sqrt {17}-1,0}\\right )$ 或 $\\left ({-\\sqrt {17}-1,0}\\right )$ 或 $\\left ({6,0}\\right )$",
+    "values": [
+     "(1) $y=-\\frac {3}{4}x{^{2}}+\\frac {3}{2}x+6$(2) $2$(3) $(2,0)$ 或 $\\left ({\\sqrt {17}-1,0}\\right )$ 或 $\\left ({-\\sqrt {17}-1,0}\\right )$ 或 $\\left ({6,0}\\right )$"
+    ],
+    "expected": "(1) $y=-\\frac {3}{4}x{^{2}}+\\frac {3}{2}x+6$(2) $2$(3) $(2,0)$ 或 $\\left ({\\sqrt {17}-1,0}\\right )$ 或 $\\left ({-\\sqrt {17}-1,0}\\right )$ 或 $\\left ({6,0}\\right )$",
+    "reference": "(1) $y=-\\frac {3}{4}x{^{2}}+\\frac {3}{2}x+6$(2) $2$(3) $(2,0)$ 或 $\\left ({\\sqrt {17}-1,0}\\right )$ 或 $\\left ({-\\sqrt {17}-1,0}\\right )$ 或 $\\left ({6,0}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得"
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}4a-2b+c=0\\\\16a+4b+c=0\\\\c=6\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $\\begin{cases}a=-\\frac {3}{4}\\\\b=\\frac {3}{2}\\\\c=6\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 抛物线的解析式为 $y=-\\frac {3}{4}x{^{2}}+\\frac {3}{2}x+6$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：如图，过 $D$ 点作 $DE\\bot x$ 轴交于 $E$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore D\\left ({m,-\\frac {3}{4}m{^{2}}+\\frac {3}{2}m+6}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore OE=m$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$BE=OB-OE$"
+    },
+    {
+     "step": 9,
+     "text": "$=4-m$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$DE=-\\frac {3}{4}m{^{2}}+\\frac {3}{2}m+6$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore S{{}_{四边形OBDC}}=S{{}_{梯形OEDC}}+S{{}_{\\vartriangle BED}}$"
+    },
+    {
+     "step": 12,
+     "text": "$=\\frac {1}{2}OE\\left ({DE+OC}\\right )+\\frac {1}{2}BE\\cdot DE$"
+    },
+    {
+     "step": 13,
+     "text": "$=\\frac {1}{2}\\times m\\left ({-\\frac {3}{4}m{^{2}}+\\frac {3}{2}m+6+6}\\right )+\\frac {1}{2}\\times \\left ({4-m}\\right )\\left ({-\\frac {3}{4}m{^{2}}+\\frac {3}{2}m+6}\\right )$"
+    },
+    {
+     "step": 14,
+     "text": "$=-\\frac {3}{2}m{^{2}}+6m+12$"
+    },
+    {
+     "step": 15,
+     "text": "$=-\\frac {3}{2}{\\left({m-2}\\right)^{2}}+18$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\because -\\frac {3}{2}<0$ ， $0<m<4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $ 当 $m=2$ 时， $S{{}_{四边形OBDC}}$ 取得最大值；"
+    },
+    {
+     "step": 18,
+     "text": "（3）解： $\\therefore $  $y{{}_{D}}=-\\frac {3}{4}\\times 4+\\frac {3}{2}\\times 2+6$"
+    },
+    {
+     "step": 19,
+     "text": "$=6$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore D\\left ({2,6}\\right )$ ；"
+    },
+    {
+     "step": 21,
+     "text": "① $BD$ 为边时，"
+    },
+    {
+     "step": 22,
+     "text": "（ⅰ）当 $N$ 与 $C$ 重合时，此时四边形 $BDNM$ 是平行四边形，"
+    },
+    {
+     "step": 23,
+     "text": "$\\because C\\left ({0,6}\\right )$ ， $D\\left ({2,6}\\right )$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore DN{\\rm{/\\mskip-4mu/}}x$ 轴，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because $ 四边形 $BDNM$ 是平行四边形，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore BM=CD=2$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore M\\left ({2,0}\\right )$ ；"
+    },
+    {
+     "step": 28,
+     "text": "（ⅱ）如图，当构成四边形 $BDNM$ 是平行四边形时，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because $ 点 $D$ 由点 $B$ 向左平移 $2$ 个单位，再向上平移 $6$ 个单位，"
+    },
+    {
+     "step": 30,
+     "text": "$\\because $ 点 $M$ 由点 $N$ 向左平移 $2$ 个单位，再向上平移 $6$ 个单位，"
+    },
+    {
+     "step": 31,
+     "text": "设 $N\\left ({n,-\\frac {3}{4}n{^{2}}+\\frac {3}{2}n+6}\\right )$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore $  $M\\left ({n-2,-\\frac {3}{4}n{^{2}}+\\frac {3}{2}n+12}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because M$ 在 $x$ 轴上，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore $  $-\\frac {3}{4}n{^{2}}+\\frac {3}{2}n+12=0$ ，"
+    },
+    {
+     "step": 35,
+     "text": "解得： $n{{}_{1}}=1+\\sqrt {17}$ ， $n{{}_{2}}=1-\\sqrt {17}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "当 $n=1+\\sqrt {17}$ 时，"
+    },
+    {
+     "step": 37,
+     "text": "$n-2=\\sqrt {17}-1$ ，"
+    },
+    {
+     "step": 38,
+     "text": "当 $n=1-\\sqrt {17}$ 时，"
+    },
+    {
+     "step": 39,
+     "text": "$n-2=-\\sqrt {17}-1$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore M\\left ({\\sqrt {17}-1,0}\\right )$ 或 $\\left ({-\\sqrt {17}-1,0}\\right )$ ；"
+    },
+    {
+     "step": 41,
+     "text": "②如图， $BD$ 为对角线时，"
+    },
+    {
+     "step": 43,
+     "text": "此时当 $N$ 与 $C$ 重合时，四边形 $BNDM$ 是平行四边形，"
+    },
+    {
+     "step": 44,
+     "text": "同理可求： $M\\left ({6,0}\\right )$ ；"
+    },
+    {
+     "step": 45,
+     "text": "综上所述：  $M$ 的坐标为 $(2,0)$ 或 $\\left ({\\sqrt {17}-1,0}\\right )$ 或 $\\left ({-\\sqrt {17}-1,0}\\right )$ 或 $\\left ({6,0}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的综合",
+     "平行四边形的判定与性质",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b56d9a772f1f4384b28070e7ce4669ec",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，已知抛物线 $y=ax{^{2}}+bx+c\\left ({a\\ne 0}\\right )$ 与x轴交于A，B两点，与y轴交于点C，其中 $B\\left ({-1,0}\\right )$ ， $OA=7OB$ ，连接 $AC$ ， $BC$ ， ${\\tan}\\angle CAB=\\frac {1}{2}$ ．(1)求该抛物线的解析式；​​​​​​​‌(2)如图1，点M为线段 $OC$ （不含端点O，C）上一点，连接 $MB$ 并延长交抛物线于点P，连接 $AP$ ， $CP$ ，当 $\\mathrm{△}ACP$ 面积最大时，求点M的坐标及 $\\mathrm{△}ACP$ 面积的最大值；(3)如图2，将该抛物线沿射线 $AC$ 方向平移，当它过点B时得到新抛物线，点F为新抛物线与x轴的另一个交点，点G为新抛物线的顶点，连接 $BG$ ， $FG$ ，过点B作 $BH{\\rm{/\\mskip-4mu/}}FG$ 交新抛物线于点H，连接 $FH$ ．在新抛物线上确定一点N，使得 $\\angle NCA=\\angle FBG+\\angle BHF$ ，写出所有符合条件的点N的坐标，并写出求解点N的坐标的其中一种情况的过程．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=\\frac {1}{2}x{^{2}}+4x+\\frac {7}{2}$(2) $\\mathrm{△}ACP$ 的面积有最大值 $\\frac {343}{16}$ ， $M\\left ({0,\\frac {7}{4}}\\right )$ ；(3) $\\left ({-\\sqrt {10},\\sqrt {10}+\\frac {7}{2}}\\right )$ 或 $\\left ({-6+\\sqrt {46},\\frac {91}{2}-7\\sqrt {46}}\\right )$",
+    "values": [
+     "(1) $y=\\frac {1}{2}x{^{2}}+4x+\\frac {7}{2}$(2) $\\mathrm{△}ACP$ 的面积有最大值 $\\frac {343}{16}$ ， $M\\left ({0,\\frac {7}{4}}\\right )$ ；(3) $\\left ({-\\sqrt {10},\\sqrt {10}+\\frac {7}{2}}\\right )$ 或 $\\left ({-6+\\sqrt {46},\\frac {91}{2}-7\\sqrt {46}}\\right )$"
+    ],
+    "expected": "(1) $y=\\frac {1}{2}x{^{2}}+4x+\\frac {7}{2}$(2) $\\mathrm{△}ACP$ 的面积有最大值 $\\frac {343}{16}$ ， $M\\left ({0,\\frac {7}{4}}\\right )$ ；(3) $\\left ({-\\sqrt {10},\\sqrt {10}+\\frac {7}{2}}\\right )$ 或 $\\left ({-6+\\sqrt {46},\\frac {91}{2}-7\\sqrt {46}}\\right )$",
+    "reference": "(1) $y=\\frac {1}{2}x{^{2}}+4x+\\frac {7}{2}$(2) $\\mathrm{△}ACP$ 的面积有最大值 $\\frac {343}{16}$ ， $M\\left ({0,\\frac {7}{4}}\\right )$ ；(3) $\\left ({-\\sqrt {10},\\sqrt {10}+\\frac {7}{2}}\\right )$ 或 $\\left ({-6+\\sqrt {46},\\frac {91}{2}-7\\sqrt {46}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：  $\\because B(-1,0)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$∴OB=1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because OA=7OB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore A(-7,0)$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $  ${\\tan}\\angle CAB=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $  $\\frac {OC}{OA}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore OC=\\frac {7}{2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore C(0,\\frac {7}{2})$ ，"
+    },
+    {
+     "step": 9,
+     "text": "将 $A$ 、 $B$ 、 $C$ 三点代入 $y=ax{^{2}}+bx+c$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $  $\\begin{cases}c=\\frac {7}{2}\\\\a-b+c=0\\\\49a-7b+c=0\\end{cases}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得 $\\begin{cases}a=\\frac {1}{2}\\\\b=4\\\\c=\\frac {7}{2}\\end{cases}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 抛物线的解析式为 $y=\\frac {1}{2}x{^{2}}+4x+\\frac {7}{2}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（2）解：设直线 $AC$ 的解析式为 $y=kx+\\frac {7}{2}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore -7k+\\frac {7}{2}=0$ ，"
+    },
+    {
+     "step": 15,
+     "text": "解得 $k=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 直线 $AC$ 的解析式为 $y=\\frac {1}{2}x+\\frac {7}{2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "过 $P$ 点作 $PQ{\\rm{/\\mskip-4mu/}}y$ 轴交 $AC$ 于点 $Q$ ，如图1，"
+    },
+    {
+     "step": 19,
+     "text": "设 $P\\left ({t,\\frac {1}{2}t{^{2}}+4t+\\frac {7}{2}}\\right )$ ，则 $Q\\left ({t,\\frac {1}{2}t+\\frac {7}{2}}\\right )$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore PQ=\\frac {1}{2}t+\\frac {7}{2}-\\left ({\\frac {1}{2}t{^{2}}+4t+\\frac {7}{2}}\\right )=-\\frac {1}{2}t{^{2}}-\\frac {7}{2}t$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore S{{}_{\\vartriangle ACP}}=\\frac {1}{2}\\times 7\\times \\left ({-\\frac {1}{2}t{^{2}}-\\frac {7}{2}t}\\right )=-\\frac {7}{4}{\\left({t+\\frac {7}{2}}\\right)^{2}}+\\frac {343}{16}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 当 $t=-\\frac {7}{2}$ 时， $\\mathrm{△}ACP$ 的面积有最大值 $\\frac {343}{16}$ ，此时 $P\\left ({-\\frac {7}{2},-\\frac {35}{8}}\\right )$ ，"
+    },
+    {
+     "step": 23,
+     "text": "设直线 $PB$ 的解析式为 $y=k^{′}x+b^{′}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $  $\\begin{cases}-k^{′}+b^{′}=0\\\\-\\frac {7}{2}k^{′}+b^{′}=-\\frac {35}{8}\\end{cases}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "解得 $\\begin{cases}k^{′}=\\frac {7}{4}\\\\b^{′}=\\frac {7}{4}\\end{cases}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $ 直线 $PB$ 的解析式为 $y=\\frac {7}{4}x+\\frac {7}{4}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore M\\left ({0,\\frac {7}{4}}\\right )$ ；"
+    },
+    {
+     "step": 28,
+     "text": "（3）解：设抛物线沿 $x$ 轴正半轴方向平移 $2m$ 个单位，则沿 $y$ 轴正方形平移 $m$ 个单位，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore $ 平移后的函数解析式为 $y=\\frac {1}{2}(x+4-2m){^{2}}-\\frac {9}{2}+m$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\because $ 经过点 $B$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore 0=\\frac {1}{2}(-1+4-2m){^{2}}-\\frac {9}{2}+m$ ，"
+    },
+    {
+     "step": 32,
+     "text": "解得 $m=0$ （舍 $)$ 或 $m=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore $ 平移后的函数解析式为 $y=\\frac {1}{2}(x-1){^{2}}-2$ ，"
+    },
+    {
+     "step": 34,
+     "text": "当 $y=0$ 时， $\\frac {1}{2}(x-1){^{2}}-2=0$ ，"
+    },
+    {
+     "step": 35,
+     "text": "解得 $x{\\rm{=}}-{{1}}$ 或 $x=3$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore F(3,0)$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\because G$ 是顶点，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore G(1,-2)$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore $ 直线 $GF$ 的解析式为 $y=x-3$ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\because BH{\\rm{/\\mskip-4mu/}}FG$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore $ 直线 $HB$ 的解析式为 $y=x+1$ ，"
+    },
+    {
+     "step": 42,
+     "text": "当 $x+1=\\frac {1}{2}(x-1){^{2}}-2$ 时，解得 $x=5$ 或 $x{\\rm{=}}-{{1}}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore H(5,6)$ ，"
+    },
+    {
+     "step": 44,
+     "text": "过点 $G$ 作 $x$ 轴的垂线与 $HF$ 的延长线交于 $K$ 点，与 $x$ 轴交于 $L$ 点，过点 $G$ 作 $GE\\bot HK$ 交于 $E$ 点，过点 $C$ 作 $x$ 轴的平行线 $CT$ ，过点 $N$ 作 $NT\\bot CT$ 交于 $T$ 点，如图2，"
+    },
+    {
+     "step": 46,
+     "text": "$\\because $ 直线 $BH$ 与 $y$ 轴的交点 $(0,1)$ ， $OB=1$ ，"
+    },
+    {
+     "step": 47,
+     "text": "$\\therefore \\angle HBF=45{}^\\circ $ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\because LF=2$ ， $GL=2$ ，"
+    },
+    {
+     "step": 49,
+     "text": "$\\therefore \\angle BFG=45{}^\\circ $ ，"
+    },
+    {
+     "step": 50,
+     "text": "$\\therefore \\angle BFE=\\angle HBF+\\angle BHF=\\angle FBG+\\angle BHF$ ，"
+    },
+    {
+     "step": 51,
+     "text": "$\\because \\angle NCA=\\angle FBG+\\angle BHF$ ，"
+    },
+    {
+     "step": 52,
+     "text": "$\\therefore \\angle NCA=\\angle BFE$ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\because $ 直线 $HF$ 的解析式为 $y=3x-9$ ，"
+    },
+    {
+     "step": 54,
+     "text": "$\\therefore K(1,-6)$ ，"
+    },
+    {
+     "step": 55,
+     "text": "$\\because \\vartriangle LKF∽\\vartriangle EKG$ ，"
+    },
+    {
+     "step": 56,
+     "text": "$\\therefore $  $\\frac {LK}{EK}=\\frac {LF}{EG}$ ，即 $\\frac {6}{KE}=\\frac {2}{EG}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "$\\therefore KE=3EG$ ，"
+    },
+    {
+     "step": 58,
+     "text": "$\\because GK=4$ ，"
+    },
+    {
+     "step": 59,
+     "text": "$\\because GE{^{2}}+(3GE){^{2}}=GK{^{2}}$ ，"
+    },
+    {
+     "step": 60,
+     "text": "$\\therefore EG=\\frac {2\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 61,
+     "text": "$\\therefore EK=\\frac {6\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 62,
+     "text": "$\\because KF=2\\sqrt {10}$ ，"
+    },
+    {
+     "step": 63,
+     "text": "$\\therefore FE=\\frac {4\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 64,
+     "text": "$\\therefore {\\tan}\\angle GFE=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 65,
+     "text": "当 $N$ 点在 $C$ 点上方时，"
+    },
+    {
+     "step": 66,
+     "text": "$\\because TC{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 67,
+     "text": "$\\therefore \\angle NCT=\\angle CAB$ ，"
+    },
+    {
+     "step": 68,
+     "text": "$\\because {\\tan}\\angle CAB=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 69,
+     "text": "$\\therefore \\angle ACT=\\angle GFE$ ，"
+    },
+    {
+     "step": 70,
+     "text": "$\\therefore \\angle NCT=45{}^\\circ $ ，"
+    },
+    {
+     "step": 71,
+     "text": "设 $N\\left ({n,\\frac {1}{2}(n-1){^{2}}-2}\\right )$ ，"
+    },
+    {
+     "step": 72,
+     "text": "$\\therefore -n=\\frac {1}{2}(n-1){^{2}}-2-\\frac {7}{2}$ ，"
+    },
+    {
+     "step": 73,
+     "text": "解得 $n=\\sqrt {10}$ （舍 $)$ 或 $n=-\\sqrt {10}$ ，"
+    },
+    {
+     "step": 74,
+     "text": "∴ $N\\left ({-\\sqrt {10},\\sqrt {10}+\\frac {7}{2}}\\right )$ ；"
+    },
+    {
+     "step": 75,
+     "text": "当 $N$ 点在 $C$ 点下方时，设 $NT$ 与直线 $AC$ 交于 $S$ 点，过 $N$ 点作 $NR\\bot AC$ 交于 $R$ 点，"
+    },
+    {
+     "step": 76,
+     "text": "∴ $S\\left ({-\\sqrt {10},\\frac {7}{2}--\\frac {1}{2}\\sqrt {10}}\\right )$ ，"
+    },
+    {
+     "step": 77,
+     "text": "$\\therefore SC=\\frac {5\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 78,
+     "text": "$\\because $  $\\frac {1}{2}\\times \\sqrt {10}\\times \\sqrt {10}=\\frac {1}{2}\\times \\frac {5\\sqrt {2}}{2}NR$ ，"
+    },
+    {
+     "step": 79,
+     "text": "$\\therefore NR=3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 80,
+     "text": "$\\because {\\tan}\\angle NCR=3$ ，"
+    },
+    {
+     "step": 81,
+     "text": "$\\therefore CR=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 82,
+     "text": "设 $R\\left ({x,\\frac {1}{2}x+\\frac {7}{2}}\\right )$ ，"
+    },
+    {
+     "step": 83,
+     "text": "$\\therefore x{^{2}}+\\frac {1}{4}x{^{2}}=2$ ，"
+    },
+    {
+     "step": 84,
+     "text": "解得 $x=\\frac {2\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 85,
+     "text": "∴ $R\\left ({\\frac {2\\sqrt {10}}{5},\\frac {\\sqrt {10}}{5}+\\frac {7}{2}}\\right )$ ，"
+    },
+    {
+     "step": 86,
+     "text": "$\\therefore $ 直线 $NR$ 的解析式为 $y=-2x-\\sqrt {10}+\\frac {7}{2}$ ，"
+    },
+    {
+     "step": 87,
+     "text": "设 $N$ 点关于直线 $AC$ 的对称点为 $N^{′}{\\left ({n,-2n-\\sqrt {10}+\\frac {7}{2}}\\right )}$ ，"
+    },
+    {
+     "step": 88,
+     "text": "$\\because CN=CN^{′}$ ，"
+    },
+    {
+     "step": 89,
+     "text": "$\\therefore 2\\sqrt {5}=\\sqrt {n{^{2}}+(\\sqrt {10}+2n){^{2}}}$ ，"
+    },
+    {
+     "step": 90,
+     "text": "解得 $n=\\frac {\\sqrt {10}}{5}$ 或 $n=-\\sqrt {10}$ （舍 $)$ ，"
+    },
+    {
+     "step": 91,
+     "text": "∴ $N^{′}{\\left ({\\frac {\\sqrt {10}}{5},-\\frac {7\\sqrt {10}}{5}+\\frac {7}{2}}\\right )}$ ，"
+    },
+    {
+     "step": 92,
+     "text": "$\\therefore $ 直线 $CN^{′}$ 的解析式为 $y=-7x+\\frac {7}{2}$ ，"
+    },
+    {
+     "step": 93,
+     "text": "当 $-7x+\\frac {7}{2}=\\frac {1}{2}(x-1){^{2}}-2$ 时，解得 $x=-6+\\sqrt {46}$ 或 $x=-6-\\sqrt {46}$ （舍 $)$ ；"
+    },
+    {
+     "step": 94,
+     "text": "∴ $N\\left ({-6+\\sqrt {46},\\frac {91}{2}-7\\sqrt {46}}\\right )$ ；"
+    },
+    {
+     "step": 95,
+     "text": "综上所述： $N$ 点坐标为 $\\left ({-\\sqrt {10},\\sqrt {10}+\\frac {7}{2}}\\right )$ 或 $\\left ({-6+\\sqrt {46},\\frac {91}{2}-7\\sqrt {46}}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数图象的平移",
+    "knowledge_points": [
+     "二次函数图象的平移",
+     "二次函数的最值",
+     "二次函数的综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

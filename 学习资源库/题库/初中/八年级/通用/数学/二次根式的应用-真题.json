@@ -1,0 +1,216 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:93ac2e5dea6043d9b9a70fcdde821479",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读材料：例：说明代数式 $\\sqrt {x{^{2}}+1}+\\sqrt {(x-3){^{2}}+4}$ 的几何意义，并求它的最小值．解： $\\sqrt {x{^{2}}+1}+\\sqrt {(x-3){^{2}}+4}=\\sqrt {(x-0){^{2}}+1}+\\sqrt {(x-3){^{2}}+2{^{2}}}$ ．几何意义：如图，建立平面直角坐标系，点 $P(x,0)$ 是 $x$ 轴上一点，则 $\\sqrt {(x-0){^{2}}+1}$ 可以看成点 $P$ 与点 $A(0,1)$ 的距离， $\\sqrt {(x-3){^{2}}+2{^{2}}}$ 可以看成点 $P$ 与点 $B(3,2)$ 的距离，所以原代数式的值可以看成线段 $PA$ 与 $PB$ 长度之和，它的最小值就是 $PA+PB$ 的最小值．求最小值：设点 $A$ 关于 $x$ 轴对称点为 $A^{′}$ ，则 $PA=PA^{′}$ ．因此，求 $PA+PB$ 的最小值，只需求 $PA^{′}+PB$ 的最小值，而点 $A^{′}$ ， $B$ 间的直线段距离最短，所以 $PA^{′}+PB$ 的最小值为线段 $A^{′}B$ 的长度．为此，构造直角三角形 $A^{′}CB$ ，因为 $A^{′}C=3$ ， $CB=3$ ，所以由勾股定理得 $A^{′}B=3\\sqrt {2}$ ，即原式的最小值为 $3\\sqrt {2}$ ．根据以上阅读材料，解答下列问题：(1)代数式 $\\sqrt {(x-1){^{2}}+1}+\\sqrt {（x-2）{^{2}}+16}$ 的值可以看成平面直角坐标系中点 $P(x,0)$ 与点 $A(1,1)$ ，点B的距离之和．（填写点B的坐标）(2)代数式 $\\sqrt {x{^{2}}+25}+\\sqrt {x{^{2}}-12x+45}$ 的值可以看成平面直角坐标系中点 $P\\left ({x,0}\\right )$与点A、点B的距离之和．（填写点A，B的坐标）(3)求出代数式 $\\sqrt {x{^{2}}+25}$ + $\\sqrt {x{^{2}}-12x+45}$ 的最小值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({2,4}\\right )$ ；(2) $\\left ({0,5}\\right ),\\left ({6,3}\\right )$ ；(3)最小值为10．",
+    "values": [
+     "(1) $\\left ({2,4}\\right )$ ；(2) $\\left ({0,5}\\right ),\\left ({6,3}\\right )$ ；(3)最小值为10．"
+    ],
+    "expected": "(1) $\\left ({2,4}\\right )$ ；(2) $\\left ({0,5}\\right ),\\left ({6,3}\\right )$ ；(3)最小值为10．",
+    "reference": "(1) $\\left ({2,4}\\right )$ ；(2) $\\left ({0,5}\\right ),\\left ({6,3}\\right )$ ；(3)最小值为10．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵原式= $\\sqrt {(x-1){^{2}}+1}+\\sqrt {（x-2）{^{2}}+4{^{2}}}$  ，"
+    },
+    {
+     "step": 2,
+     "text": "∴代数式 $\\sqrt {(x-1){^{2}}+1}+\\sqrt {（x-2）{^{2}}+16}$ 的值可以看成平面直角坐标系中点 $P\\left ({x，0}\\right )$ 与点 $A\\left ({1，1}\\right )$ ，点 $B\\left ({2,4}\\right )$ 的距离之和；"
+    },
+    {
+     "step": 3,
+     "text": "（2）∵原式= $\\sqrt {x{^{2}}+5{^{2}}}+\\sqrt {(x-6){^{2}}+3{^{2}}}$ 的形式，"
+    },
+    {
+     "step": 4,
+     "text": "∴所求代数式的值可以看成平面直角坐标系中点 $P\\left ({x，0}\\right )$ 与点 $A\\left ({0,5}\\right ),B\\left ({6,3}\\right )$ 的距离之和．"
+    },
+    {
+     "step": 5,
+     "text": "（3）如图所示，设点A关于x轴的对称点为 $A^{′}$ ，则 $PA=PA^{′}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "要求 $PA+PB$ 的最小值，只需求 $PA^{′}+PB$ 的最小值，即线段 $A^{′}B$ 的长度，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $A\\left ({0,5}\\right ),B\\left ({6,3}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $A^{′}{\\left ({0,-5}\\right )}$ ， $A^{′}C=6,BC=8$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $A^{′}B=\\sqrt {A^{′}C{^{2}}+BC{^{2}}}=10$  ，"
+    },
+    {
+     "step": 11,
+     "text": "∴代数式 $\\sqrt {x{^{2}}+25}+\\sqrt {x{^{2}}-12x+45}$ 的最小值为10．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式的应用",
+    "knowledge_points": [
+     "二次根式的应用",
+     "数轴上两点之间的距离",
+     "最短路径问题",
+     "轴对称的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7496cb526a04421bb0133b2fd121e353",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在八年级“趣味数学”社团活动上，小星设计了一个“猜猜哪个数最大”的游戏，他准备了10张同样的卡片，正面分别写有数字 $\\sqrt {3}$ ， $2\\sqrt {3}$ ， $3\\sqrt {3}$ ， $\\cdots \\cdots $ ， $9\\sqrt {3}$ ， $10\\sqrt {3}$ ．游戏规则是：先将卡片顺序打乱，参与者至少从中随机抽取三张，并将它们正面向下放置在桌面上．小星依次将相邻两张卡片上的数的和告诉参与者，请参与者猜出其中哪张卡片上的数字最大．【初步尝试】（1）小芳同学参与了该游戏，她随机抽取了三张卡片，并将它们正面向下放置在桌面上（如图1）．这三张卡片分别记为 $\\mathrm{A}$ ， $B$ ， $C$ ．小芳将小星告诉她的相邻两张卡片上的数的和简记如下： $\\left ({A,B}\\right )=6\\sqrt {3}$ ， $\\left ({B,C}\\right )=9\\sqrt {3}$ ， $\\left ({C,A}\\right )=11\\sqrt {3}$ ．然后进行如下推导：设 $\\mathrm{A}$ ， $B$ ， $C$ 卡片上对应的数分别为 $a$ ， $b$ ， $c$ ．则 $a+b=6\\sqrt {3}$ ①， $b+c=9\\sqrt {3}$ ②， $c+a=11\\sqrt {3}$ ③由②-①，得 $c-a=3\\sqrt {3}>0$ ， $\\therefore c>a$ .​​​​​​​‌由②-③，得 $b-a=-2\\sqrt {3}<0$ ， $\\therefore b<a$小芳经过以上的推导后，最终判断卡片上的数最大．【类比解答】（2）小华同学随机抽取了五张卡片，并将它们正面向下放置在桌面上（图2）．这五张卡片分别记为 $\\mathrm{A}$ ， $B$ ， $C$ ， $D$ ， $E$ ．小华也将小星告诉他的相邻两张卡片上的数的和简记如下： $\\left ({A,B}\\right )=13\\sqrt {3}$ ， $\\left ({B,C}\\right )=14\\sqrt {3}$ ， $\\left ({C,D}\\right )=8\\sqrt {3}$ ， $\\left ({D,E}\\right )=12\\sqrt {3}$ ， $\\left ({E,A}\\right )=15\\sqrt {3}$ ．请你帮小华判断，这五张卡片中，哪张卡片上的数字最大？并说明理由．【迁移运用】（3）在（2）的条件下，小华进一步思考，求出了卡片 $\\mathrm{A}$ ， $B$ ， $C$ ， $D$ ， $E$ 上写的数字．它们分别是： $\\mathrm{A}$， $B$， $C$， $D$， $E$．（直接写结果）",
+   "options": [],
+   "answer": {
+    "value": "（1）C；（2）E卡片上的数字最大，理由见详解；（3） $5\\sqrt {3},8\\sqrt {3},6\\sqrt {3},2\\sqrt {3},10\\sqrt {3}$",
+    "values": [
+     "（1）C；（2）E卡片上的数字最大，理由见详解；（3） $5\\sqrt {3},8\\sqrt {3},6\\sqrt {3},2\\sqrt {3},10\\sqrt {3}$"
+    ],
+    "expected": "（1）C；（2）E卡片上的数字最大，理由见详解；（3） $5\\sqrt {3},8\\sqrt {3},6\\sqrt {3},2\\sqrt {3},10\\sqrt {3}$",
+    "reference": "（1）C；（2）E卡片上的数字最大，理由见详解；（3） $5\\sqrt {3},8\\sqrt {3},6\\sqrt {3},2\\sqrt {3},10\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）根据题意得 $c>a$ . $b<a$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore c>a>b$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴C卡片上的数最大."
+    },
+    {
+     "step": 4,
+     "text": "（2）设 $\\mathrm{A}$ ， $B$ ， $C$ ， $D$ ， $E$ 卡片上对应的数分别为 $a$ ， $b$ ， $c{\\rm ，\\mathit{d}，\\mathit{e}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\left ({A,B}\\right )=13\\sqrt {3}$ ， $\\left ({B,C}\\right )=14\\sqrt {3}$ ， $\\left ({C,D}\\right )=8\\sqrt {3}$ ， $\\left ({D,E}\\right )=12\\sqrt {3}$ ， $\\left ({E,A}\\right )=15\\sqrt {3}$"
+    },
+    {
+     "step": 6,
+     "text": "∴ $a+b=13\\sqrt {3}$ ①， $b+c=14\\sqrt {3}$ ②， $c+d=8\\sqrt {3}$ ③， $d+e=12\\sqrt {3}$ ④， $e+a=15\\sqrt {3}$ ⑤，"
+    },
+    {
+     "step": 7,
+     "text": "由②-①，得 $c-a=\\sqrt {3}>0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore c>a$ ."
+    },
+    {
+     "step": 9,
+     "text": "由②-③，得 $b-d=6\\sqrt {3}>0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore b>d$ ，"
+    },
+    {
+     "step": 11,
+     "text": "由④-③，得 $e-c=4\\sqrt {3}>0$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore e>c$ ."
+    },
+    {
+     "step": 13,
+     "text": "由⑤-④，得 $a-d=3\\sqrt {3}>0$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore a>d$ ，"
+    },
+    {
+     "step": 15,
+     "text": "由⑤-①，得 $e-b=2\\sqrt {3}>0$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore e>b$ ."
+    },
+    {
+     "step": 17,
+     "text": "综上可得： $e>c>a$ 且 $e>b>d$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴e最大，即E卡片上的数字最大；"
+    },
+    {
+     "step": 19,
+     "text": "（3）由（2）得 $a+b=13\\sqrt {3}$ ①， $b+c=14\\sqrt {3}$ ②， $c+d=8\\sqrt {3}$ ③， $d+e=12\\sqrt {3}$ ④， $e+a=15\\sqrt {3}$ ⑤， $c-a=\\sqrt {3}$ ⑥， $b-d=6\\sqrt {3}$ ⑦， $e-c=4\\sqrt {3}$ ⑧， $a-d=3\\sqrt {3}$ ⑨， $e-b=2\\sqrt {3}$ ⑩，"
+    },
+    {
+     "step": 20,
+     "text": "∴⑥+⑧得 $e-a=5\\sqrt {3}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "联立得 $\\begin{cases}e-a=5\\sqrt {3}\\\\e+a=15\\sqrt {3}\\end{cases}$ ，解得： $\\begin{cases}e=10\\sqrt {3}\\\\a=5\\sqrt {3}\\end{cases}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "代入 $a=5\\sqrt {3}$ 到①，得 $b=8\\sqrt {3}$ ；"
+    },
+    {
+     "step": 23,
+     "text": "代入 $b=8\\sqrt {3}$ 到②，得 $c=6\\sqrt {3}$ ；"
+    },
+    {
+     "step": 24,
+     "text": "代入 $c=6\\sqrt {3}$ 到③，得 $d=2\\sqrt {3}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式的应用",
+    "knowledge_points": [
+     "二次根式的应用",
+     "二次根式的混合运算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

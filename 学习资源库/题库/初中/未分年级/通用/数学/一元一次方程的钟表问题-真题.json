@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:c942880b33f942548e9397704b44ea28",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "上午九点钟的时候，时针与分针成直角，那么下一次时针与分针成直角的时间是．  At 9:00 a.m., the hour hand is at right angles to the minute hand, so the next time the hour hand is at right angles to the minute hand is ．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$9$$:$$30$$"
+    },
+    {
+     "key": "B",
+     "text": "$$10$$:$$5$$"
+    },
+    {
+     "key": "C",
+     "text": "$$10$$:$$5\\frac{5}{11}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$9$$:$$32\\frac{8}{11}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设再次转成直角的时间间隔为$$x$$，则  $$(6-\\frac{1}{2})x=180$$，  ∴$$x=32\\frac{8}{11}$$．  所以下一次时针与分针成直角的时间为$$9$$时$$32\\frac{8}{11}$$分．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的钟表问题",
+    "knowledge_points": [
+     "一元一次方程的钟表问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

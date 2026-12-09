@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:f9a0e198ece44318bf70d1711f07589d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$x=1$$满足$$2m{{x}^{2}}-{{m}^{2}}x-m=0$$，则$$m$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$0$$或$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "任意实数"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将$$x=1$$代入到题设的等式，得：$$m-{{m}^{2}}=0$$，  解得$$m=0$$或$$1$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "含参方程",
+    "knowledge_points": [
+     "含参方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2c18aaa59fee4452a29dc4200d2aea95",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在一列数$${{x}_{1}}$$，$${{x}_{2}}$$，$${{x}_{3}}$$，$$\\cdots $$中，已知$${{x}_{1}}=1$$，且当$$k\\geqslant 2$$时，  $${{x}_{k}}={{x}_{k-1}}+1-4\\left( \\left[ \\frac{k-1}{4} \\right]-\\left[ \\frac{k-2}{4} \\right] \\right)$$  （$$[a]$$表示不超过实数$$a$$的最大整数，例如$$[2.6]=2$$，$$[0.2]=0$$），则$${{x}_{2010}}$$等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$${{x}_{1}}=1$$和$${{x}_{k}}={{x}_{k-1}}+1-4\\left( \\left[ \\frac{k-1}{4} \\right]-\\left[ \\frac{k-2}{4} \\right] \\right)$$可得  $${{x}_{1}}=1$$，$${{x}_{2}}=2$$，$${{x}_{3}}=3$$，$${{x}_{4}}=4$$，  $${{x}_{5}}=1$$，$${{x}_{6}}=2$$，$${{x}_{7}}=3$$，$${{x}_{8}}=4$$，  $$\\cdots $$  因为$$2010=4\\times 502+2$$，所以$${{x}_{2010}}=2$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "含参方程",
+    "knowledge_points": [
+     "含参方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

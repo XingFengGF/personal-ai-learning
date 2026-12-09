@@ -1,0 +1,626 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:50ac4a13b756484fa169a6ef2507996d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，直线l_{1}∥l_{2}，且分别与直线l交于C，D两点，把一块含30°角的三角尺按如图所示的位置摆放，若∠1＝50°，则∠2的度数为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "90°"
+    },
+    {
+     "key": "B",
+     "text": "110°"
+    },
+    {
+     "key": "C",
+     "text": "108°"
+    },
+    {
+     "key": "D",
+     "text": "100°"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，"
+    },
+    {
+     "step": 3,
+     "text": "∵l_{1}∥l_{2}，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠1=∠3=50°，"
+    },
+    {
+     "step": 5,
+     "text": "又∵∠4=30°，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠2=180°-∠3-∠4=180°-50°-30°=100°，"
+    },
+    {
+     "step": 7,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行同位角相等",
+    "knowledge_points": [
+     "两直线平行同位角相等",
+     "余角和补角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2df6374a53a04679a793603d9b71221e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知， $\\angle ABC$ 和 $\\angle DEF$ 中， $AB{\\rm{/}}{\\rm{/}}DE$ ， $BC{\\rm{/}}{\\rm{/}}EF$ ．试探究：（1）如图1， $\\angle B$ 与 $\\angle E$ 的关系是；​​​​​​​‌（2）如图2，写出 $\\angle B$ 与 $\\angle E$ 的关系，并说明理由；（3）根据上述探究，请归纳得到一个真命题．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\angle B=\\angle E$ ；（2） $\\angle B+\\angle E=180{}^\\circ $ ，见解析；（3）如果两个角的两边分别平行，那么这两个角相等或者互补",
+    "values": [
+     "（1） $\\angle B=\\angle E$ ；（2） $\\angle B+\\angle E=180{}^\\circ $ ，见解析；（3）如果两个角的两边分别平行，那么这两个角相等或者互补"
+    ],
+    "expected": "（1） $\\angle B=\\angle E$ ；（2） $\\angle B+\\angle E=180{}^\\circ $ ，见解析；（3）如果两个角的两边分别平行，那么这两个角相等或者互补",
+    "reference": "（1） $\\angle B=\\angle E$ ；（2） $\\angle B+\\angle E=180{}^\\circ $ ，见解析；（3）如果两个角的两边分别平行，那么这两个角相等或者互补"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明：如下图："
+    },
+    {
+     "step": 3,
+     "text": "设DE交BC于点G"
+    },
+    {
+     "step": 4,
+     "text": "∵ $AB{\\rm{/}}{\\rm{/}}DE$"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle B=\\angle DGC$"
+    },
+    {
+     "step": 6,
+     "text": "又∵ $BC{\\rm{/}}{\\rm{/}}EF$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle DGC=\\angle E$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle B=\\angle E$"
+    },
+    {
+     "step": 9,
+     "text": "（2）如下图：设BC与DE交于点G"
+    },
+    {
+     "step": 11,
+     "text": "∵ $AB{\\rm{/}}{\\rm{/}}DE$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle B=\\angle DGC$"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $BC{\\rm{/}}{\\rm{/}}EF$"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle E+\\angle BGE=180{}^\\circ $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $\\angle BGE=\\angle DGC$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle B+\\angle E=180{}^\\circ $ ．"
+    },
+    {
+     "step": 17,
+     "text": "（3）如果两个角的两边分别平行，那么这两个角相等或者互补．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行同位角相等",
+    "knowledge_points": [
+     "两直线平行同位角相等",
+     "两直线平行同旁内角互补"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:45ef3f142bb843f8891c9e8835fc470b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "【基础探究】如图①， $\\vartriangle ABC$ 中， $AB=AC$ ， $∠BAC=45{}\\degree $ ， $AE$ 平分 $∠BAC$ 交 $BC$ 于点E，作 $CD\\bot AB$ 于点 ${\\rm \\mathit{D}，}CD$ 与 $AE$ 交于点F，则 $\\vartriangle BDC≌$．（直接写出结论，不需写证明过程）【发现规律】如图②， $\\vartriangle ABC$ 中， $AB=AC$ ， $∠BAC=90{}\\degree $ ， $CE$ 平分 $∠ACB$ 交 $AB$ 于点D，作 $BE\\bot CD$ 交 $CD$ 延长线于点E．若 $CD=6$ ，则 $BE=$．（直接写出结论，不需写解答过程）【变式拓展】如图③， $\\vartriangle ABC$ 中， $AB=AC$ ， $∠BAC=90{}\\degree $ ，点D在线段 $BC$ 上，作 $\\angle BDE=\\frac {1}{2}\\angle ACB$ ， $DE$ 交 $AB$ 于点F，作 $BE\\bot DE$ 于点E．试探究线段 $BE$ 与 $DF$ 的数量关系，写出并证明你的结论．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "【基础探究】 $\\vartriangle FDA$ ，【发现规律】3，【变式拓展】 $BE=\\frac {1}{2}DF$ ．见详解",
+    "values": [
+     "【基础探究】 $\\vartriangle FDA$ ，【发现规律】3，【变式拓展】 $BE=\\frac {1}{2}DF$ ．见详解"
+    ],
+    "expected": "【基础探究】 $\\vartriangle FDA$ ，【发现规律】3，【变式拓展】 $BE=\\frac {1}{2}DF$ ．见详解",
+    "reference": "【基础探究】 $\\vartriangle FDA$ ，【发现规律】3，【变式拓展】 $BE=\\frac {1}{2}DF$ ．见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[基础探究]∵ $∠BAC=45{}\\degree $ ， $CD\\bot AB$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $∠ACD=∠BAC=45{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $CD=AD$ ， $∠BDC=∠FDA=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $∠BCD=90{}\\degree -∠B$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AB=AC$ ， $AE$ 平分 $∠BAC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AE\\bot BC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $∠FAD=90{}\\degree -∠B$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $∠BCD=∠FAD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\vartriangle BDC≌\\vartriangle FDA\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ."
+    },
+    {
+     "step": 10,
+     "text": "[发现规律]延长 $BE$ 交 $CA$ 延长线于F，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $CD$ 平分 $∠ACB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $∠FCE=∠BCE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $CE=CE,\\angle CEF=\\angle CEB=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\vartriangle CEF≌\\vartriangle CEB\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $FE=BE=\\frac {1}{2}BF$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $∠DAC=∠CEF=∠BAF=90{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle ACD+\\angle F=\\angle ABF+\\angle F=90{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $∠ACD=∠ABF$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $AC=AB,\\angle CAD=\\angle BAF=90{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\vartriangle ACD≌\\vartriangle ABF\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $CD=BF$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $BE=\\frac {1}{2}CD=\\frac {1}{2}\\times 6=3$ ."
+    },
+    {
+     "step": 23,
+     "text": "[变式拓展] $BE=\\frac {1}{2}DF$ ．理由如下："
+    },
+    {
+     "step": 24,
+     "text": "过点D作 $DG\\parallel AC$ ，交 $BE$ 的延长线于点G，与 $AF$ 相交于H，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $DG\\parallel AC$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $∠GDB=∠C$ ， $∠BHD=∠A=90{}\\degree $ ，"
+    },
+    {
+     "step": 27,
+     "text": "∵ $\\angle EDB=\\frac {1}{2}\\angle C$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle EDB=\\angle EDG=\\frac {1}{2}\\angle C$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $BE\\bot ED$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $∠BED=90{}\\degree $ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $∠BED=∠BHD$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $∠EFB=∠HFD$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $∠EBF=∠HDF$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $AB=AC$ ， $∠BAC=90{}\\degree $ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $∠C=∠ABC=45{}\\degree $ ，"
+    },
+    {
+     "step": 36,
+     "text": "∵ $DG\\parallel AC$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $∠GDB=∠C=45{}\\degree $ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $∠GDB=∠ABC=45{}\\degree $ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $BH=DH$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵ $\\angle HBE=\\angle HDF$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\vartriangle BGH≌\\vartriangle DFH\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $BG=DF$ ，"
+    },
+    {
+     "step": 43,
+     "text": "又∵ $\\angle BDE=\\angle GDE$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\vartriangle BDE≌\\vartriangle GE\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $BE=EG$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $BE=\\frac {1}{2}BG=\\frac {1}{2}DF$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行同位角相等",
+    "knowledge_points": [
+     "两直线平行同位角相等",
+     "等腰三角形的判定与性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5e7e1239ceb54165b4a092a3abc9c2d1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，将直尺与三角尺叠放在一起，如果 $\\mathrm{∠}2=62\\mathrm{°}$ ，那么 $\\angle 1$ 的度数为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$28{}^\\circ $",
+    "expected": "$28{}^\\circ $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵将直尺与三角尺叠放在一起，"
+    },
+    {
+     "step": 2,
+     "text": "∴AB//CD，∠EOF=90°，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠2=∠3，"
+    },
+    {
+     "step": 4,
+     "text": "∵∠1+∠3=∠EOF=90°， $\\mathrm{∠}2=62\\mathrm{°}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠1=90°-62°=28°，"
+    },
+    {
+     "step": 7,
+     "text": "故答案为：28°"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行同位角相等",
+    "knowledge_points": [
+     "两直线平行同位角相等"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ed4b9c18db694e35ab97c3860bd8ebcb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "已知 $\\angle MAN=α\\left ({0{}\\degree <α<45{}\\degree }\\right )$ ，点 $B$ ， $C$ 分别在射线 $AN$ ， $AM$ 上，将线段 $BC$ 绕点 $B$ 顺时针旋转 $180{}\\degree -2α$ 得到线段 $BD$ ，过点 $D$ 作 $AN$ 的垂线交射线 $AM$ 于点 $E$ .​​​​​​​‌（1）如图1，当点 $D$ 在射线 $AN$ 上时，求证： $C$ 是 $AE$ 的中点；（2）如图2，当点 $D$ 在 $∠MAN$ 内部时，作 $DF\\mathrm{/\\mskip-4mu/}AN$ ，交射线 $AM$ 于点 $F$ ，用等式表示线段 $EF$ 与 $AC$ 的数量关系，并证明.",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2） $EF=2AC$ ，理由见详解",
+    "values": [
+     "（1）见详解（2） $EF=2AC$ ，理由见详解"
+    ],
+    "expected": "（1）见详解（2） $EF=2AC$ ，理由见详解",
+    "reference": "（1）见详解（2） $EF=2AC$ ，理由见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：连接 $CD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "由题意得： $BC=BD$ ， $\\angle CBD=180{}\\degree -2α$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BDC=\\angle BCD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle BDC+\\angle BCD+\\angle CBD=180{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle BDC=\\frac {180{}\\degree -\\left ({180{}\\degree -2α}\\right )}{2}=α$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle BDC=\\angle A$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $CA=CD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $DE\\bot AN$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle 1+\\angle A=\\angle 2+\\angle BDC=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle 1=\\angle 2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $CD=CE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $CA=CE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴点 $C$ 是 $AE$ 的中点；"
+    },
+    {
+     "step": 15,
+     "text": "（2）解： $EF=2AC$ ，"
+    },
+    {
+     "step": 16,
+     "text": "在射线 $AM$ 上取点H，使得 $BH=BA$ ，取 $EF$ 的中点G，连接 $DG$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $BH=BA$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle BAH=\\angle BHA=α$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle ABH=180{}\\degree -2α=\\angle CBD$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle ABC=\\angle HBD$ ，"
+    },
+    {
+     "step": 22,
+     "text": "又∵ $BC=BD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\vartriangle ABC≌\\vartriangle HBD$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $AC=DH$ ， $\\angle BHD=\\angle A=α$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle FHD=\\angle BHA+\\angle BHD=2α$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $DF\\mathrm{/\\mskip-4mu/}AN$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle EFD=\\angle A=α$ ， $\\angle EDF=\\angle 3=90{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $G$ 是 $EF$ 的中点，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $GF=GD$ ， $EF=2GD$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle GFD=\\angle GDF=α$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\angle HGD=2α$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle HGD=\\angle FHD$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $DG=DH$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $AC=DH$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\mathrm{D}\\mathrm{G}=\\mathrm{A}\\mathrm{C}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $EF=2AC$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两直线平行同位角相等",
+    "knowledge_points": [
+     "两直线平行同位角相等",
+     "等腰三角形的判定与性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

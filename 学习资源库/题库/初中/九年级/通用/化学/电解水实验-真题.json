@@ -1,0 +1,571 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:585e6cf85e3a4c6f932e32ef31a1959e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "为研究影响电解水反应速率的因素，化学小组利用12V直流电源进行相关实验，数据如图：编号温度NaOH溶液浓度a管气体体积b管气体体积电解时间120℃2%9.8mL20mL54.0s220℃5%9.8mL20mL36.2s330℃2%9.9mL20mLx430℃5%9.9mL20mL35.4s（1）通过上表数据分析，a管内产生的气体为。​​​​​​​‌（2）分析四组实验数据，推测实验3的电解时间“x”的最小合理范围是。（3）在实验过程中，装置和操作均符合规范。实验中a管气体体积总是小于b管气体体积的二分之一，写出一条你认为合理的原因是。（4）结合对比实验的研究方法，对比表中数据，写出一条从表格中获得的结论。",
+   "options": [],
+   "answer": {
+    "value": "（1）氧气(O_{2})（2）35.4＜x＜54.0（3）氧气比氢气更易溶于水(氧气与电极材料发生反应)（4）其他条件相同时，NaOH溶液浓度越大，电解水反应速率越快(时间越短)；其他条件相同时，温度越高，电解水反应速率越快(时间越短)",
+    "values": [
+     "（1）氧气(O_{2})（2）35.4＜x＜54.0（3）氧气比氢气更易溶于水(氧气与电极材料发生反应)（4）其他条件相同时，NaOH溶液浓度越大，电解水反应速率越快(时间越短)；其他条件相同时，温度越高，电解水反应速率越快(时间越短)"
+    ],
+    "expected": "（1）氧气(O_{2})（2）35.4＜x＜54.0（3）氧气比氢气更易溶于水(氧气与电极材料发生反应)（4）其他条件相同时，NaOH溶液浓度越大，电解水反应速率越快(时间越短)；其他条件相同时，温度越高，电解水反应速率越快(时间越短)",
+    "reference": "（1）氧气(O_{2})（2）35.4＜x＜54.0（3）氧气比氢气更易溶于水(氧气与电极材料发生反应)（4）其他条件相同时，NaOH溶液浓度越大，电解水反应速率越快(时间越短)；其他条件相同时，温度越高，电解水反应速率越快(时间越短)"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）电解水时，正氧负氢，氢二氧一。通过上表数据分析，a管内产生的气体为氧气。"
+    },
+    {
+     "step": 2,
+     "text": "（2）对比实验必须控制变量唯一，其它条件都应该相同，才可探究出该条件对实验是否有影响。分析实验数据可知，电解时间受温度和氢氧化钠溶液浓度的影响，温度升高或氢氧化钠溶液的浓度增大，反应速率越快。所以推测实验3的电解时间“x”的最小合理范围是35.4＜x＜54.0。"
+    },
+    {
+     "step": 3,
+     "text": "（3）在实验过程中，装置和操作均符合规范。实验中a管气体体积总是小于b管气体体积的二分之一，写出一条你认为合理的原因是氧气比氢气更易溶于水。"
+    },
+    {
+     "step": 4,
+     "text": "（4）结合对比实验的研究方法，对比表中数据，从表格中获得的结论：其他条件相同时，NaOH溶液浓度越大，电解水反应速率越快(时间越短)；其他条件相同时，温度越高，电解水的反应速率越快。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6b2948b4459e42d89f1799a082799529",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "水与甲、乙、丙物质转化关系如右下图，甲为单质，乙为化合物。​​​​​​​‌下列说法错误的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "若反应①为电解水，负极产生的气体是甲，则甲是H_{2}"
+    },
+    {
+     "key": "B",
+     "text": "若甲为O_{2}，则反应①可以通过植物的光合作用实现"
+    },
+    {
+     "key": "C",
+     "text": "若乙能使紫色石蕊试液变红，则乙可能是H_{2}CO_{3}"
+    },
+    {
+     "key": "D",
+     "text": "若丙能在甲中燃烧，则丙不可能是单质"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、电解水时正极产生氧气，负极产生氢气，则甲是氢气；正确。"
+    },
+    {
+     "step": 2,
+     "text": "B、光合作用的反应物是二氧化碳和水，生成物是葡萄糖和氧气，反应①可以通过植物的光合作用实现；正确。"
+    },
+    {
+     "step": 3,
+     "text": "C、水和二氧化碳反应产生碳酸，碳酸能使紫色石蕊试液变红；水和二氧化硫反应产生亚硫酸，也能使紫色石蕊试液变红；则乙可以是碳酸等；正确。"
+    },
+    {
+     "step": 4,
+     "text": "D、丙能在甲中燃烧，产生水，则丙可以是氢气或甲烷等，氢气是单质；错误。"
+    },
+    {
+     "step": 5,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验",
+     "自然界的碳循环和氧循环",
+     "酸碱指示剂"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3b2a86466aca49aa85b967c54e20c47f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "海水制氢分直接制氢和间接制氢两种技术路线。​​​​​​​‌目前多采用先淡化后制氢的间接制氢技术，该工艺流程复杂且成本高昂。中国工程院院士谢和平团队研制出了海水直接制氢新技术。该技术彻底隔绝了海水中的离子，实现了无淡化过程、无副反应、无额外能耗的高效海水原位直接电解制氢，破解了有害腐蚀这一困扰海水电解制氢领域的最大难题。根据上文，回答下列问题：(1)海水电解制氢最大的难题是。(2)隔膜2的作用是。(3)海水原位直接电解制氢中，A电极应与电源的极相连。(4)海水原位电解制氢消耗的是。",
+   "options": [],
+   "answer": {
+    "value": "(1)海水对设备具有较强腐蚀(2)隔绝了海水中的离子(3)正(4)A(5)高效（合理答案即可）",
+    "values": [
+     "(1)海水对设备具有较强腐蚀(2)隔绝了海水中的离子(3)正(4)A(5)高效（合理答案即可）"
+    ],
+    "expected": "(1)海水对设备具有较强腐蚀(2)隔绝了海水中的离子(3)正(4)A(5)高效（合理答案即可）",
+    "reference": "(1)海水对设备具有较强腐蚀(2)隔绝了海水中的离子(3)正(4)A(5)高效（合理答案即可）"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据“破解了有害腐蚀这一困扰海水电解制氢领域半个世纪的难题”可知，海水电解制氢最大的难题是海水对设备具有较强腐蚀，故填：海水对设备具有较强腐蚀；"
+    },
+    {
+     "step": 2,
+     "text": "（2）根据“该技术彻底隔绝了海水中的离子”可推测，隔膜2的作用是隔绝了海水中的离子，故填：隔绝了海水中的离子；"
+    },
+    {
+     "step": 3,
+     "text": "（3）电解水中，根据“正氧负氢、氧一氢二”，A电极端产生的气体为氧气，则A电极应与电源的正极相连，故填：正；"
+    },
+    {
+     "step": 4,
+     "text": "（4）海水原位电解制氢的原理与电解水原理相同，即水通电分解生成氢气和氧气。"
+    },
+    {
+     "step": 5,
+     "text": "A、根据上述分析，海水原位电解制氢消耗的是海水中的水，故A正确；"
+    },
+    {
+     "step": 6,
+     "text": "B、根据上述分析，海水原位电解未消耗海水中的阳离子，故B错误；"
+    },
+    {
+     "step": 7,
+     "text": "C、根据上述分析，海水原位电解未消耗海水中的阴离子，故C错误；"
+    },
+    {
+     "step": 8,
+     "text": "D、根据上述分析，海水原位电解制氢消耗的是海水中的水，故D错误；"
+    },
+    {
+     "step": 9,
+     "text": "故选A。"
+    },
+    {
+     "step": 10,
+     "text": "（5）根据文中“目前多采用先淡化后制氢的间接制氢技术，该工艺流程复杂且成本高昂。中国工程院院士谢和平团队研制出了海水直接制氢新技术。该技术彻底隔绝了海水中的离子，实现了无淡化过程、无副反应、无额外能耗的高效海水原位直接电解制氢，破解了有害腐蚀这一困扰海水电解制氢领域的最大难题。”可知，海水原位电解制氢技术的优点是：工艺流程较简单且成本较低、无副反应、无额外能耗、高效、且破解了有害腐蚀等优点，故填：高效（或工艺流程较简单、或成本较低等合理答案均可）。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6b4bd6c996634aa2a80db6d9ed409169",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "如图所示的四个图象，能正确反映对应变化关系的是​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "A",
+    "values": [
+     "A"
+    ],
+    "expected": "A",
+    "reference": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、电解水时生成的氢气和氧气的体积比是2:1，故A正确；"
+    },
+    {
+     "step": 2,
+     "text": "B、木炭在密闭的容器内燃烧时二氧化碳的质量应该是增加的，故B不正确；"
+    },
+    {
+     "step": 3,
+     "text": "C、加热一定量的高锰酸钾制氧气时氧气的质量是不断增加的，当高锰酸钾完全反应后氧气的质量不再增加，故C不正确；"
+    },
+    {
+     "step": 4,
+     "text": "D、二氧化锰催化过氧化氢制氧气，是催化剂，反应前后质量不变，图示不符，D不正确。"
+    },
+    {
+     "step": 5,
+     "text": "故选：A。。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验",
+     "过氧化氢制取氧气",
+     "高锰酸钾制取氧气"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fbbfeaf653f340b6a0d56ad29a8140ac",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "电解水时常在水中加入一些NaOH来增强水的导电性。​​​​​​​‌为研究影响电解水反应速率的因素,某课外活动小组进行了实验探究,数据记录如下表(直流电,电压:12V):实验编号温度(℃)NaOH溶液浓度(%)H_{2}体积(mL)O_{2}体积( mL)电解时间(s)A202%209.854.0B205%209.836.2C302%209.646.2D305%209.7X请回答问题:(1)电解水反应的表达式为。(2)比较实验A和B,可得到的结论是:。(3)比较实验A和C,可得到的结论是:。(4)分析实验A、B、C的数据,实验D的电解时间“X”是。A  37.8 B 35.4 C 50.2   D 55.6(5)理论上,电解水产生H_{2}、O_{2}的体积比为2:1,但实验结果比大于理论值,请从两种气体物理性质分析,可能的原因是。",
+   "options": [],
+   "answer": {
+    "value": "$水\\begin{array}{}\\underset\\longrightarrow {通电}\\\\\\;\\end{array}氢气{\\rm{+}}氧气$ ；氢氧化钠溶液浓度越高,电解水的速度越快；温度越高电解水的速率越快；B；相同条件下，氢气难溶于水,氧气不易溶于水；",
+    "values": [
+     "$水\\begin{array}{}\\underset\\longrightarrow {通电}\\\\\\;\\end{array}氢气{\\rm{+}}氧气$ ；氢氧化钠溶液浓度越高,电解水的速度越快；温度越高电解水的速率越快；B；相同条件下，氢气难溶于水,氧气不易溶于水；"
+    ],
+    "expected": "$水\\begin{array}{}\\underset\\longrightarrow {通电}\\\\\\;\\end{array}氢气{\\rm{+}}氧气$ ；氢氧化钠溶液浓度越高,电解水的速度越快；温度越高电解水的速率越快；B；相同条件下，氢气难溶于水,氧气不易溶于水；",
+    "reference": "$水\\begin{array}{}\\underset\\longrightarrow {通电}\\\\\\;\\end{array}氢气{\\rm{+}}氧气$ ；氢氧化钠溶液浓度越高,电解水的速度越快；温度越高电解水的速率越快；B；相同条件下，氢气难溶于水,氧气不易溶于水；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）电解水生成氢气和氧气，文字表达式 $水\\begin{array}{}\\underset\\longrightarrow {通电}\\\\\\;\\end{array}氢气{\\rm{+}}氧气$ ，故填： $水\\begin{array}{}\\underset\\longrightarrow {通电}\\\\\\;\\end{array}氢气{\\rm{+}}氧气$ ；"
+    },
+    {
+     "step": 2,
+     "text": "（2）比较实验A和B，AB相比溶液浓度不同，氢氧化钠浓度越大产生相同体积氢气，所需时间越短，可得到的结论是氢氧化钠溶液浓度越高,电解水的速度越快，故填：氢氧化钠溶液浓度越高,电解水的速度越快；"
+    },
+    {
+     "step": 3,
+     "text": "（3）比较实验A和C，温度越高产生相同体积氢气，所需时间越短，可得到的结论是温度越高，电解速度越快，故填：温度越高，电解速度越快。"
+    },
+    {
+     "step": 4,
+     "text": "（4）实验D的温度最高，浓度最大，故产生相同体积氢气，消耗时间最短，应小于36.2，故选：B。"
+    },
+    {
+     "step": 5,
+     "text": "（5）理论上，电解水产生氢气、氧气的体积比为2：1，但实验结果比理论值大，可能的原因是相同条件下，氢气难溶于水,氧气不易溶于水，故填：相同条件下，氢气难溶于水,氧气不易溶于水。"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e170a5c8debc47e185095a41318636f6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "水是生命之源，也是重要的溶剂。​​​​​​​‌下列有关水的说法正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "生活中常用煮沸的方法降低水的硬度"
+    },
+    {
+     "key": "B",
+     "text": "自来水厂净水过程中，必须有蒸馏的步骤"
+    },
+    {
+     "key": "C",
+     "text": "加肥皂水搅拌产生泡沫多、浮渣少的水是硬水"
+    },
+    {
+     "key": "D",
+     "text": "电解水生成氢气和氧气，说明水中含有氢分子和氧分子"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A.加热煮沸时，水中的钙离子、镁离子能够以碳酸钙沉淀、氢氧化镁沉淀的形式从水中析出，从而降低水的硬度，故生活中常用煮沸的方法降低水的硬度，故A说法正确；"
+    },
+    {
+     "step": 2,
+     "text": "B.自来水的净化过程包括沉淀、过滤、吸附、消毒等，但不包括蒸馏，故B说法错误；"
+    },
+    {
+     "step": 3,
+     "text": "C.加肥皂水搅拌产生泡沫少、浮渣多的水是硬水，产生泡沫多的是软水，故C说法错误；"
+    },
+    {
+     "step": 4,
+     "text": "D.电解水生成氢气和氧气，氢气是由氢元素组成的，氧气是由氧元素组成的，根据质量守恒定律，化学反应前后元素种类不变，则说明水是由氢元素和氧元素组成的，故D说法错误；"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验",
+     "自来水厂的净化流程",
+     "软水与硬水的区分",
+     "硬水软化的方法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b8ad4354e21a4a5091cf644e8b3c4e12",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "甲、乙、丙有如图所示的转化关系( “→”表示反应一步实现，部分物质和反应条件已略去)，下列各组物质按照甲、乙、丙的顺序不符合要求的是​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "C、CO、 CO_{2}"
+    },
+    {
+     "key": "B",
+     "text": "C、CO_{2}、H_{2}CO_{3}"
+    },
+    {
+     "key": "C",
+     "text": "H_{2}O_{2}、H_{2}O、O_{2}"
+    },
+    {
+     "key": "D",
+     "text": "H_{2}O_{2}、H_{2}、H_{2}O"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、碳在氧气中不充分燃烧生成一氧化碳，一氧化碳燃烧生成二氧化碳，二氧化碳与碳在高温下反应生成一氧化碳，能按照甲、乙、丙的顺序进行一步转化，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、碳与氧气反应生成二氧化碳，二氧化碳和水反应生成碳酸，碳酸分解生成二氧化碳和水，能按照甲、乙、丙的顺序进行一步转化，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、过氧化氢分解生成水和氧气，氢气在氧气中燃烧生成水，水通电分解生成氢气和氧气，能按照甲、乙、丙的顺序进行一步转化，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、过氧化氢无法生成氢气，不能按照甲、乙、丙的顺序进行一步转化，符合题意。故选D。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验",
+     "过氧化氢制取氧气",
+     "碳单质和碳的氧化物的转化"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9de510cfd98b445e9303a80f1a81abf2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "proof",
+   "stem": "如图两个实验都可以证明水的组成。​​​​​​​‌(1)如图甲是用100mL量筒等仪器组装成的简易电解水装置，从图中可知，乙量筒内气体的体积约为mL，用带火星的木条靠近乙量筒产生的气体，观察到。(2)如图乙，在空气中点燃纯净的氢气，并在火焰上方罩一只干燥的凉烧杯，观察到的现象为，烧杯内壁出现水雾，用手触摸烧杯，烧杯发烫，说明氢气燃烧（填“放出”或“吸收”）热量。(3)甲、乙两个实验说明水是由组成的，电解水的文字表达式为。",
+   "options": [],
+   "answer": {
+    "value": "(1)20；带火星的木条复燃；(2)产生淡蓝色的火焰；放出；(3)氢元素和氧元素或H、O元素； ${\\rm 水\\xrightarrow []{\\mathrm{通电}}氢气+氧气}$",
+    "values": [
+     "(1)20；带火星的木条复燃；(2)产生淡蓝色的火焰；放出；(3)氢元素和氧元素或H、O元素； ${\\rm 水\\xrightarrow []{\\mathrm{通电}}氢气+氧气}$"
+    ],
+    "expected": "(1)20；带火星的木条复燃；(2)产生淡蓝色的火焰；放出；(3)氢元素和氧元素或H、O元素； ${\\rm 水\\xrightarrow []{\\mathrm{通电}}氢气+氧气}$",
+    "reference": "(1)20；带火星的木条复燃；(2)产生淡蓝色的火焰；放出；(3)氢元素和氧元素或H、O元素； ${\\rm 水\\xrightarrow []{\\mathrm{通电}}氢气+氧气}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）电解水时，正极产生的是氧气，负极产生的是氢气，二者体积比为1:2，乙量筒与电源正极相连，所以乙量筒内气体的为氧气，乙量筒内气体体积为甲量筒内的一半，甲量筒内气体体积为40mL，所以乙量筒内气体的体积约为20m；由于乙量筒内气体为氧气，所以用带火星的木条靠近乙量筒产生的气体，观察到带火星的木条复燃。"
+    },
+    {
+     "step": 2,
+     "text": "（2）氢气在空气中燃烧产生淡蓝色火焰，故观察到的现象为产生淡蓝色的火焰；用手触摸烧杯，烧杯发烫，说明氢气燃烧放出热量。"
+    },
+    {
+     "step": 3,
+     "text": "（3）水在通电的条件下反应生成氢气和氧气，说明生成物中含有氢元素和氧元素，且该反应为分解反应，根据质量守恒定律，化学反应前后元素种类不变，说明生成物中的氢元素和氧元素都是来自于水中，即说明水是由氢元素和氧元素组成的；"
+    },
+    {
+     "step": 4,
+     "text": "氢气燃烧是氢气和氧气在点燃的条件下反应生成水，且该反应是化合反应，同理，根据质量守恒定律，化学反应前后元素种类不变，也能说明水是由氢元素和氧元素组成的。"
+    },
+    {
+     "step": 5,
+     "text": "电解水的文字表达式为： ${\\rm 水{\\xrightarrow []{通电}}氢气+氧气}$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1049c0be27b345a18452e0708d6c684c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列图像与描述相符的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "电解水一段时间"
+    },
+    {
+     "key": "B",
+     "text": "红磷在体积不变的密闭容器中燃烧"
+    },
+    {
+     "key": "C",
+     "text": "用酒精灯加热一定质量的高锰酸钾固体"
+    },
+    {
+     "key": "D",
+     "text": "一定温度下向未饱和 ${\\rm{K}}{\\rm{N}}{\\rm{O}}{{}_{{{3}}}}$ 溶液中不断加入 ${\\rm{K}}{\\rm{N}}{\\rm{O}}{{}_{{{3}}}}$ 固体"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、通电分解水，生成氢气和氧气的体积（而不是质量）之比为2：1，故选项图像错误；"
+    },
+    {
+     "step": 2,
+     "text": "B、红磷燃烧放出大量的热，温度升高，压强增大；随着反应的进行氧气被消耗，温度逐渐恢复至室温，压强逐渐减小，最终压强一定比反应前小，故选项图像错误；"
+    },
+    {
+     "step": 3,
+     "text": "C、高锰酸钾在加热条件下生成锰酸钾、二氧化锰和氧气，加热到一定温度高锰酸钾才能分解，随着反应的进行，氧气逸出，固体中氧元素的质量逐渐减少，至完全反应不再发生改变，但最终剩余固体为锰酸钾和二氧化锰的混合物，氧元素的质量不可能减少至0，故选项图像错误；"
+    },
+    {
+     "step": 4,
+     "text": "D、一定温度下向未饱和KNO_{3}溶液中不断加入KNO_{3}固体，硝酸钾固体能继续溶解，溶质质量增加，至溶液达到饱和状态，溶质质量不再发生改变，故选项图像正确。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电解水实验",
+    "knowledge_points": [
+     "电解水实验",
+     "高锰酸钾制取氧气",
+     "饱和溶液与不饱和溶液"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

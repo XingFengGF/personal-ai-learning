@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:d22cc70b85cb44b3a538b90ddeb04ad8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "把二次根式$$a\\sqrt{-\\frac{1}{a}}$$化为最简二次根式，结果是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\sqrt{-a}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-\\sqrt{a}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-\\sqrt{-a}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\sqrt{a}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$a\\textless{}0$$，所以$$a\\sqrt{-\\frac{1}{a}}=-\\sqrt{{{(-a)}^{2}}\\frac{1}{-a}}=-\\sqrt{-a}$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "最简二次根式",
+    "knowledge_points": [
+     "最简二次根式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

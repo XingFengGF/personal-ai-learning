@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:559d4eb851e8462fb138dcad01350420",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a+b+c=0$$，则$$\\frac{\\left\\textbar{} a \\right\\textbar}{a}+\\frac{\\left\\textbar{} b \\right\\textbar}{b}+\\frac{\\left\\textbar{} c \\right\\textbar}{c}+\\frac{\\left\\textbar{} ab \\right\\textbar}{ab}+\\frac{\\left\\textbar{} ac \\right\\textbar}{ac}+\\frac{\\left\\textbar{} bc \\right\\textbar}{bc}+\\frac{\\left\\textbar{} abc \\right\\textbar}{abc}$$的值为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-7$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$7$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "方法一：  依题意，$$a$$，$$b$$，$$c$$都不为$$0$$，  ∵$$a+b+c=0$$，  ∴$$a$$，$$b$$，$$c$$中既有正数，又有负数．  若$$a$$，$$b$$，$$c$$中只有一个正数，不妨设$$a\\textgreater0$$，则$$b\\textless{}0$$，$$c\\textless{}0$$，  则$$\\frac{\\left\\textbar{} a \\right\\textbar}{a}+\\frac{\\left\\textbar{} b \\right\\textbar}{b}+\\frac{\\left\\textbar{} c \\right\\textbar}{c}+\\frac{\\left\\textbar{} ab \\right\\textbar}{ab}+\\frac{\\left\\textbar{} ac \\right\\textbar}{ac}+\\frac{\\left\\textbar{} bc \\right\\textbar}{bc}+\\frac{\\left\\textbar{} abc \\right\\textbar}{abc}$$  $$=1-1-1-1-1+1+1$$  $$=-1$$．  若$$a$$，$$b$$，$$c$$中只有一个负数，不妨设$$a\\textless{}0$$，则$$b\\textgreater0$$，$$c\\textgreater0$$，  则$$\\frac{\\left\\textbar{} a \\right\\textbar}{a}+\\frac{\\left\\textbar{} b \\right\\textbar}{b}+\\frac{\\left\\textbar{} c \\right\\textbar}{c}+\\frac{\\left\\textbar{} ab \\right\\textbar}{ab}+\\frac{\\left\\textbar{} ac \\right\\textbar}{ac}+\\frac{\\left\\textbar{} bc \\right\\textbar}{bc}+\\frac{\\left\\textbar{} abc \\right\\textbar}{abc}$$  $$=-1+1+1-1-1+1-1$$  $$=-1$$．  方法二：  取特殊值．  ∵$$a+b+c=0$$，不妨设$$a=2$$，$$b=c=-1$$，  则$$\\frac{\\left\\textbar{} a \\right\\textbar}{a}+\\frac{\\left\\textbar{} b \\right\\textbar}{b}+\\frac{\\left\\textbar{} c \\right\\textbar}{c}+\\frac{\\left\\textbar{} ab \\right\\textbar}{ab}+\\frac{\\left\\textbar{} ac \\right\\textbar}{ac}+\\frac{\\left\\textbar{} bc \\right\\textbar}{bc}+\\frac{\\left\\textbar{} abc \\right\\textbar}{abc}$$  $$=1-1-1-1-1+1+1$$  $$=-1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "绝对值的非负性",
+    "knowledge_points": [
+     "绝对值的非负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac49074e023206014e25c1b67272c1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有理数$$b$$满足$$\\left\\textbar{} b \\right\\textbar\\textless{}3$$，并且有理数$$a$$使得$$a\\textless{}b$$恒能成立，则$$a$$的取值范围是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "小于或等于$$3$$的有理数"
+    },
+    {
+     "key": "B",
+     "text": "小于$$3$$的有理数"
+    },
+    {
+     "key": "C",
+     "text": "小于或等于$$-3$$的有理数"
+    },
+    {
+     "key": "D",
+     "text": "小于$$-3$$的有理数"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\left\\textbar{} b \\right\\textbar\\textless{}3$$就是$$-3\\textless{}b\\textless{}3$$，只有当$$a\\leqslant -3$$时，$$a\\textless{}b$$恒成立，选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "绝对值的非负性",
+    "knowledge_points": [
+     "绝对值的非负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac49074e023206014e20d832d865d8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a\\textless{}0$$，$$b\\textgreater0$$，且$$\\left\\textbar{} a \\right\\textbar\\textless{}\\left\\textbar{} b \\right\\textbar$$，则$$a+b=$$（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\left\\textbar{} b \\right\\textbar-\\left\\textbar{} a \\right\\textbar$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-\\left\\textbar{} a \\right\\textbar-\\left\\textbar{} b \\right\\textbar$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\left\\textbar{} a \\right\\textbar-\\left\\textbar{} b \\right\\textbar$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\left\\textbar{} a \\right\\textbar+\\left\\textbar{} b \\right\\textbar$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$a\\textless{}0$$，所以$$\\left\\textbar{} a \\right\\textbar=-a$$．  因为$$b\\textgreater0$$，所以$$\\left\\textbar{} b \\right\\textbar=b$$．  所以$$a+b=-\\left\\textbar{} a \\right\\textbar+\\left\\textbar{} b \\right\\textbar$$．选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "绝对值的非负性",
+    "knowledge_points": [
+     "绝对值的非负性"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

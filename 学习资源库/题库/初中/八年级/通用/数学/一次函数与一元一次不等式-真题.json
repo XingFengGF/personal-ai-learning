@@ -1,0 +1,586 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:64d39d1169ef4e6ab515e8a3fb65e455",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知经过点 $A\\left ({-1,0}\\right )$ 的直线 $l{{}_{1}}$ ： $y=kx+b$ 与直线 $l{{}_{2}}$ ： $y=-x+2$ 交于点 $P$ ，点 $P$ 横坐标为 $1$ ，直线 $l{{}_{2}}$ 与 $x$ 轴交于点 $B$ ．(1)求直线 $l{{}_{1}}$ 的表达式；​​​​​​​‌(2)求 $\\vartriangle PAB$ 的面积；(3)请直接写出 $kx+b>-x+2$ 时， $x$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=\\frac {1}{2}x+\\frac {1}{2}$ ；(2) $\\frac {3}{2}$ ；(3) $x>1$ ．",
+    "values": [
+     "(1) $y=\\frac {1}{2}x+\\frac {1}{2}$ ；(2) $\\frac {3}{2}$ ；(3) $x>1$ ．"
+    ],
+    "expected": "(1) $y=\\frac {1}{2}x+\\frac {1}{2}$ ；(2) $\\frac {3}{2}$ ；(3) $x>1$ ．",
+    "reference": "(1) $y=\\frac {1}{2}x+\\frac {1}{2}$ ；(2) $\\frac {3}{2}$ ；(3) $x>1$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵ $P$ 点横坐标为 $1$ ，"
+    },
+    {
+     "step": 2,
+     "text": "将 $x=1$ 代入 $y=-x+2$ ，得 $y=1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $P\\left ({1,1}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "将 $A\\left ({-1,0}\\right )$ ， $P\\left ({1,1}\\right )$ 代入 $y=kx+b$ 中，"
+    },
+    {
+     "step": 5,
+     "text": "得 $\\begin{cases}0=-k+b,\\\\1=k+b,\\end{cases}$ 解得 $\\begin{cases}k=\\frac {1}{2},\\\\b=\\frac {1}{2},\\end{cases}$"
+    },
+    {
+     "step": 6,
+     "text": "∴直线 $l{{}_{1}}$ 的表达式为 $y=\\frac {1}{2}x+\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）当 $y=0$ 时， $0=-x+2$ ，则 $x=2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $B\\left ({2,0}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AB=3$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $S{{}_{\\vartriangle PAB}}=\\frac {1}{2}\\times 3\\times 1=\\frac {3}{2}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（3）∵点 $P$ 的横坐标为 $1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $l{{}_{1}}$ 在 $l{{}_{2}}$ 上方时， $x>1$ ．"
+    },
+    {
+     "step": 13,
+     "text": "∴ $kx+b>-x+2$ 时， $x$ 的取值范围为 $x>1$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数与一元一次不等式",
+    "knowledge_points": [
+     "一次函数与一元一次不等式",
+     "待定系数法求一次函数解析式",
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b4b614ca32c74bc591a1d385dd46be8f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系 $xOy$ 中，直线 $y=-\\frac {1}{2}x-\\frac {5}{2}$ 与x轴，y轴分别交于点B，C，直线 $y=k\\left ({x-1}\\right )$ 过定点A．（1）直接写出点A，B，C的坐标．（2）若 $k=\\frac {1}{4}$ ，先在图1中画出 $y=k\\left ({x-1}\\right )$  和  $y=\\left |{x-2}\\right |$ 的函数图象，再求 $k\\left ({x-1}\\right )<\\left |{x-2}\\right |$ 的解集．（3）如图 2 ，设点P在直线  $y=-\\frac {9}{2}$  上，过点P作直线  $PQ\\mathrm{/\\mskip-4mu/}AC$  ，交y轴于正半轴点Q， 若  $BC$ 平分线段  $PQ$  ，求点P的坐标．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $A\\left ({1,0}\\right )$ ， $B\\left ({-5,0}\\right )$ ， $C\\left ({0,-\\frac {5}{2}}\\right )$（2）画见详解， $x\\frac {7}{3}$（3） $P\\left ({-2,-\\frac {9}{2}}\\right )$",
+    "values": [
+     "（1） $A\\left ({1,0}\\right )$ ， $B\\left ({-5,0}\\right )$ ， $C\\left ({0,-\\frac {5}{2}}\\right )$（2）画见详解， $x\\frac {7}{3}$（3） $P\\left ({-2,-\\frac {9}{2}}\\right )$"
+    ],
+    "expected": "（1） $A\\left ({1,0}\\right )$ ， $B\\left ({-5,0}\\right )$ ， $C\\left ({0,-\\frac {5}{2}}\\right )$（2）画见详解， $x\\frac {7}{3}$（3） $P\\left ({-2,-\\frac {9}{2}}\\right )$",
+    "reference": "（1） $A\\left ({1,0}\\right )$ ， $B\\left ({-5,0}\\right )$ ， $C\\left ({0,-\\frac {5}{2}}\\right )$（2）画见详解， $x\\frac {7}{3}$（3） $P\\left ({-2,-\\frac {9}{2}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵直线 $y=-\\frac {1}{2}x-\\frac {5}{2}$ 与x轴，y轴分别交于点B，C，"
+    },
+    {
+     "step": 2,
+     "text": "∴当 $x=0$ 时， $y=-\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "当 $y=-\\frac {1}{2}x-\\frac {5}{2}=0$ 时，解得： $x=-5$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $B\\left ({-5,0}\\right )$ ， $C\\left ({0,-\\frac {5}{2}}\\right )$ ；"
+    },
+    {
+     "step": 5,
+     "text": "∵直线 $y=k\\left ({x-1}\\right )$ 过定点A．"
+    },
+    {
+     "step": 6,
+     "text": "∴ $x-1=0$ ，解得： $x=1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $A\\left ({1,0}\\right )$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解： $y=\\frac {1}{4}\\left ({x-1}\\right )$  和  $y=\\left |{x-2}\\right |$ 的函数图象如图所示，"
+    },
+    {
+     "step": 10,
+     "text": "当 $\\frac {1}{4}\\left ({x-1}\\right )=\\left |{x-2}\\right |$ 时，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {1}{4}\\left ({x-1}\\right )=x-2$ 或 $\\frac {1}{4}\\left ({x-1}\\right )=2-x$ ，"
+    },
+    {
+     "step": 12,
+     "text": "解得： $x=\\frac {7}{3}$ 或 $x=\\frac {9}{5}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $x{{}_{T}}=\\frac {9}{5}$ ， $x{{}_{Q}}=\\frac {7}{3}$ ；"
+    },
+    {
+     "step": 14,
+     "text": "结合图象可得 $k\\left ({x-1}\\right )\\frac {7}{3}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "（3）解：如图，记 $PQ$ 与 $BC$ 的交点为 $T$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $C\\left ({0,-\\frac {5}{2}}\\right )$ ， $A\\left ({1,0}\\right )$ ，直线 $AC$ 为 $y=k\\left ({x-1}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $-k=-\\frac {5}{2}$ ，解得： $k=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴直线 $AC$ 为 $y=\\frac {5}{2}\\left ({x-1}\\right )$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $PQ\\mathrm{/\\mskip-4mu/}AC$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴设 $PQ$ 为 $y=\\frac {5}{2}x+n$ ；"
+    },
+    {
+     "step": 22,
+     "text": "当 $x=0$ 时， $y=n$ ，即 $Q\\left ({0,n}\\right )$ ，"
+    },
+    {
+     "step": 23,
+     "text": "联立： $\\begin{cases}y=-\\frac {9}{2}\\\\y=\\frac {5}{2}x+n\\end{cases}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "解得： $\\begin{cases}x=-\\frac {2}{5}n-\\frac {9}{5}\\\\y=-\\frac {9}{2}\\end{cases}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $P\\left ({-\\frac {2}{5}n-\\frac {9}{5},-\\frac {9}{2}}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $BC$ 平分线段  $PQ$  ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $TP=TQ$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $T\\left ({-\\frac {1}{5}n-\\frac {9}{10},\\frac {1}{2}n-\\frac {9}{4}}\\right )$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $-\\frac {1}{2}\\left ({-\\frac {1}{5}n-\\frac {9}{10}}\\right )-\\frac {5}{2}=\\frac {1}{2}n-\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "解得： $n=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $P\\left ({-2,-\\frac {9}{2}}\\right )$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数与一元一次不等式",
+    "knowledge_points": [
+     "一次函数与一元一次不等式",
+     "一次函数的图象和性质",
+     "一次函数与二元一次方程（组）"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:83dac792dd7945058129d6cc8a95f9f2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，直线 $y=kx+b$ 分别交坐标轴于 $(-5,0)$ ， $(0,3)$ 两点，则关于x的不等式 $kx+b>0$ 的解集是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$x>-5$",
+    "expected": "$x>-5$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由图象可知，在x轴上方的函数图象所对应的自变量的取值为 $x>-5$ ，"
+    },
+    {
+     "step": 2,
+     "text": "则不等式 $kx+b>0$ 的解集是 $x>-5$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数与一元一次不等式",
+    "knowledge_points": [
+     "一次函数与一元一次不等式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cf16d5a80bb542d1a0b2173943153c95",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，一次函数 $y{{}_{1}}=2x+1$ 图象与x轴交于点A，一次函数 $y{{}_{2}}=kx+b$ 图象与x轴交于点 $B\\left ({4,0}\\right )$ ，两函数图象交于点 $C\\left ({1,m}\\right )$ ．(1)求一次函数 $y{{}_{2}}=kx+b$ 的表达式；​​​​​​​‌(2)下列说法正确的有（填序号）；①关于x的不等式 $kx+b>0$ 的解集是 $x<4$ ；②当 $0<x<4$ 时，一次函数值 $y{{}_{2}}$ 的取值范围是 $0<y<3$ ；③关于x的方程 $kx+b=2x+1$ 的解是 $x=1$ ；④关于x的不等式 $kx+b\\geqslant 2x+1$ 的解集是 $x\\leqslant 1$ ．(3)观察图象，请直接写出不等式 $\\left ({2x+1}\\right )\\left ({kx+b}\\right )<0$ 的解集．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y{{}_{2}}=-x+4$ ；(2)①③④；(3) $x4$ .",
+    "values": [
+     "(1) $y{{}_{2}}=-x+4$ ；(2)①③④；(3) $x4$ ."
+    ],
+    "expected": "(1) $y{{}_{2}}=-x+4$ ；(2)①③④；(3) $x4$ .",
+    "reference": "(1) $y{{}_{2}}=-x+4$ ；(2)①③④；(3) $x4$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵一次函数 $y{{}_{1}}=2x+1$ 图象经过点 $C\\left ({1,m}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $m=2\\times 1+1=3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $C\\left ({1,3}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵一次函数 $y{{}_{2}}=kx+b$ 图象经过点 $C\\left ({1,3}\\right )$ 和 $B\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\begin{cases}k+b=3\\\\4k+b=0\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得 $\\begin{cases}k=-1\\\\b=4\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴一次函数 $y{{}_{2}}=-x+4$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：观察图象，"
+    },
+    {
+     "step": 9,
+     "text": "①关于x的不等式 $kx+b>0$ 的解集是 $x<4$ ，说法正确；"
+    },
+    {
+     "step": 10,
+     "text": "②令 $x=0$ ，则 $y{{}_{2}}=4$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴当 $0<x<4$ 时，一次函数值 $y{{}_{2}}$ 的取值范围是 $0<y<4$ ，原说法错误；"
+    },
+    {
+     "step": 12,
+     "text": "③关于x的方程 $kx+b=2x+1$ 的解是 $x=1$ ，说法正确；"
+    },
+    {
+     "step": 13,
+     "text": "④关于x的不等式 $kx+b\\geqslant 2x+1$ 的解集是 $x\\leqslant 1$ ，说法正确．"
+    },
+    {
+     "step": 14,
+     "text": "综上，正确的说法是①③④，"
+    },
+    {
+     "step": 15,
+     "text": "故答案为①③④；"
+    },
+    {
+     "step": 16,
+     "text": "（3）解：∵ $\\left ({2x+1}\\right )\\left ({kx+b}\\right )<0$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\begin{cases}2x+1>0\\\\kx+b0\\end{cases}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "观察图象， $\\begin{cases}2x+1>0\\\\kx+b4$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\begin{cases}2x+10\\end{cases}$ 的解集为 $x<-\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "综上， $\\left ({2x+1}\\right )\\left ({kx+b}\\right )4$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数与一元一次不等式",
+    "knowledge_points": [
+     "一次函数与一元一次不等式",
+     "一次函数的图象和性质",
+     "一次函数与一元一次方程",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7c110410270d428fb6a97662bc67e1b3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一次函数 $y=kx+b$ （ $k$ ， $b$ 为常数，且 $k\\ne 0$ ）中的 $x$ 与 $y$ 的部分对应值如下表：$x$$-1$1$y$$-3$$m$当 $m0$ 的解集是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x<0$"
+    },
+    {
+     "key": "B",
+     "text": "$x<-1$"
+    },
+    {
+     "key": "C",
+     "text": "$x>-1$"
+    },
+    {
+     "key": "D",
+     "text": "$x>-3$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由表格可知，当x从 $-1$ 增加到1时，y从 $-3$ 变为m，且 $m<-3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴y随x的增大而减小，如图所示，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\left ({k-3}\\right )x+b>0$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $kx-3x+b>0$"
+    },
+    {
+     "step": 5,
+     "text": "∴ $kx+b>3x$"
+    },
+    {
+     "step": 6,
+     "text": "∵当 $x=-1$ 时，一次函数 $y=3x=-3$"
+    },
+    {
+     "step": 7,
+     "text": "∴一次函数 $y=kx+b$ 与一次函数 $y=3x$ 交于点 $\\left ({-1,-3}\\right )$ ，如图所示，"
+    },
+    {
+     "step": 9,
+     "text": "∴由图象可得，当 $x3x$"
+    },
+    {
+     "step": 10,
+     "text": "∴关于 $x$ 的一元一次不等式 $\\left ({k-3}\\right )x+b>0$ 的解集是 $x<-1$ ．"
+    },
+    {
+     "step": 11,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数与一元一次不等式",
+    "knowledge_points": [
+     "一次函数与一元一次不等式",
+     "一次函数的图象和性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:95c30754fa994c04a6ee08c275d90d17",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "数学小组在学习“一元一次不等式与一次函数”这一节课后，尝试解决“一元一次不等式与其它函数”的关系问题．他们确定以函数 $y=|x+1|$ 为研究对象，通过作图，观察图象，归纳性质等探究过程，进一步理解一元一次不等式与函数的关系．请根据以下探究过程，回答问题．(1)作出函数 $y=|x+1|$ 的图象．①列表：$x$…$-4$$-3$$-2$$-1$012…$y$…3$a$10123…其中，表格中 $a$ 的值为；​​​​​​​‌②描点，连线：根据表格的数据，请在直角坐标系中描出对应值为坐标的点，并画出该函数的图象；(2)观察函数 $y=|x+1|$ 的图象，回答下列问题：①当 $x=$时，函数 $y=|x+1|$ 有最小值，最小值为；②当时（填自变量 $x$ 的取值范围）， $y$ 随 $x$ 的增大而增大；(3)已知直线 $y=-\\frac {1}{3}x+1{\\rm ，}$ 请结合图象，直接写出不等式 $-\\frac {1}{3}x+1>\\left |{x+1}\\right |$ 的解集是；(4)若直线 $y=kx+\\frac {1}{2}$ 与 $y=|x+1|$ 有2个交点，则 $k$ 的取值范围是．",
+   "options": [],
+   "answer": {
+    "value": "(1)①2；②见解析(2)① $-1{\\rm ，0}$ ；② $x>-1$(3) $-3<x<0$(4) $-1<k<\\frac {1}{2}$",
+    "values": [
+     "(1)①2；②见解析(2)① $-1{\\rm ，0}$ ；② $x>-1$(3) $-3<x<0$(4) $-1<k<\\frac {1}{2}$"
+    ],
+    "expected": "(1)①2；②见解析(2)① $-1{\\rm ，0}$ ；② $x>-1$(3) $-3<x<0$(4) $-1<k<\\frac {1}{2}$",
+    "reference": "(1)①2；②见解析(2)① $-1{\\rm ，0}$ ；② $x>-1$(3) $-3<x<0$(4) $-1<k<\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①当 $x=-3$ 时 ${\\rm ，}y=|x+1|=|-3+1|=2$"
+    },
+    {
+     "step": 2,
+     "text": "故 $a$ 的值为 $2$"
+    },
+    {
+     "step": 3,
+     "text": "②函数图象如图所示："
+    },
+    {
+     "step": 5,
+     "text": "（2）解：由图象可知："
+    },
+    {
+     "step": 6,
+     "text": "①当 $x{\\rm{=}}-{{1}}$ 时，函数 $y=|x+1|$ 有最小值，最小值为 $0$"
+    },
+    {
+     "step": 7,
+     "text": "②当 $x>-1$ 时 ${\\rm ，}y$ 随 $x$ 的增大而增大"
+    },
+    {
+     "step": 8,
+     "text": "（3）解：在同一坐标系中画出直线 $y=-\\frac {1}{3}x+1$ 的图象，如图所示："
+    },
+    {
+     "step": 10,
+     "text": "交点坐标为 $\\left ({0,1}\\right )$ 和 $\\left ({-3,2}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "故当 $-3\\left |{x+1}\\right |$"
+    },
+    {
+     "step": 12,
+     "text": "（4）解： $y=kx+\\frac {1}{2}$ 绕绕点 $\\left ({0,\\frac {1}{2}}\\right )$ 旋转形成的直线簇："
+    },
+    {
+     "step": 14,
+     "text": "当直线 $y=kx+\\frac {1}{2}$ 平行于直线 $y=|x+1|$ 左侧部分时 ${\\rm ，}k=-1;$"
+    },
+    {
+     "step": 15,
+     "text": "当直线 $y=kx+\\frac {1}{2}$ 经过点 $\\left ({-1,0}\\right )$ 时 ${\\rm ，}k=\\frac {1}{2}$"
+    },
+    {
+     "step": 16,
+     "text": "故当 $-1<k<\\frac {1}{2}$ 时，直线 $y=kx+\\frac {1}{2}$ 与 $y=|x+1|$ 有2个交点"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一次函数与一元一次不等式",
+    "knowledge_points": [
+     "一次函数与一元一次不等式",
+     "从函数的图象获取信息",
+     "一次函数的图象和性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

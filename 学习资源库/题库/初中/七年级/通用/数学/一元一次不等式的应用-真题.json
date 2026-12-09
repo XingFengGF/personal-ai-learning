@@ -1,0 +1,149 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:daf9b014c0b34a689b9ad59490eaa2b5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在日常生活中，“老人”是一个模糊的概念，有人想用“老人系数”来表示一个人的老年化程度，其中一个人的“老人系数”计算方法如下表：人的年龄 $x$ 岁$x\\leqslant 60$$60<x<80$$x\\geqslant 80$该人的老人系数$0$$\\frac {x-60}{20}$$1$按照这样的规定，当某人的“老人系数”不小于 $0.​​​​​​​‌65$ 时，该人的年龄至少为岁；",
+   "options": [],
+   "answer": {
+    "value": "$73$",
+    "expected": "$73$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设此人年龄为x岁，"
+    },
+    {
+     "step": 2,
+     "text": "由此人的“老人系数”不小于 $0.65$ 时，得 $\\frac {x-60}{20}\\geqslant 0.65$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x\\geqslant 73$ ."
+    },
+    {
+     "step": 4,
+     "text": "故此人至少73岁."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式的应用",
+    "knowledge_points": [
+     "一元一次不等式的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cd5a4a8a0452444ab97e2366623897a8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "定义一种运算： $a∗b=\\begin{cases}a,a\\geqslant b\\\\b,a3$ 的解集是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x>1$ 或 $x<\\frac {1}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$-1<x<\\frac {1}{3}$"
+    },
+    {
+     "key": "C",
+     "text": "$x>1$ 或 $x<-1$"
+    },
+    {
+     "key": "D",
+     "text": "$x>\\frac {1}{3}$ 或 $x<-1$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意得，当 $2x+1\\geqslant 2-x$ 时，"
+    },
+    {
+     "step": 2,
+     "text": "即 $x\\geqslant \\frac {1}{3}$ 时， $(2x+1)∗(2-x)=2x+1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "则 $2x+1>3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得 $x>1$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴此时原不等式的解集为 $x>1$ ；"
+    },
+    {
+     "step": 6,
+     "text": "当 $2x+1<2-x$ 时，"
+    },
+    {
+     "step": 7,
+     "text": "即 $x<\\frac {1}{3}$ 时， $(2x+1)∗(2-x)=2-x$ ，"
+    },
+    {
+     "step": 8,
+     "text": "则 $2-x>3$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得 $x<-1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴此时原不等式的解集为 $x<-1$ ；"
+    },
+    {
+     "step": 11,
+     "text": "综上所述，不等式 $(2x+1)∗(2-x)>3$ 的解集是 $x>1$ 或 $x<-1$ ．"
+    },
+    {
+     "step": 12,
+     "text": "故此题答案为C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式的应用",
+    "knowledge_points": [
+     "一元一次不等式的应用",
+     "解一元一次不等式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

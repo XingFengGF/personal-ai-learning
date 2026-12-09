@@ -1,0 +1,52 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:036e0c3a27e644fd905b3ec85d428937",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "（1）学校进行了防震安全疏散演练，同学们听到警报声响起，立即有序疏散，说明声音能够。​​​​​​​‌（2）地震产生的声波属于；医生用的“B超”是。（均选填“次声波”“超声波”或“可听声”）（3）科学家利用“回声定位”原理可以测量距离，但由于，此方法不能用于太空测距。现在利用激光测距仪发出一束激光射向月球，大约经历了2.54s接收到反射光（已知光传播的速度是3×10^{8}m/s），试问：地球到月球的距离大约是多少千米？",
+   "options": [],
+   "answer": {
+    "value": "（1）信息　（2）次声波；超声波　（3）真空不能传声；3.81×10^{5}km",
+    "expected": "（1）信息　（2）次声波；超声波　（3）真空不能传声；3.81×10^{5}km"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）学校进行了防震安全疏散演练，同学们听到警报声响起，立即有序疏散，说明声音能传递信息。"
+    },
+    {
+     "step": 2,
+     "text": "（2）地震产生的声波属于次声波，它的频率范围低于20Hz，所以地震前人们并没有感知到；医生用的“B超”是利用了频率大于20000Hz的超声波。"
+    },
+    {
+     "step": 3,
+     "text": "（3）科学家利用“回声定位”原理可以测量距离，但由于真空不能传声，此方法不能用于太空测距；激光传播的路程为 $s=vt=3\\times 10{^{8}}{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times 2.54{\\rm{s}}=7.62\\times 10{^{8}}{\\rm{m}}$ ，所以地球和月球之间的距离为 $L=\\frac {s}{2}=\\frac {1}{2}\\times 7.62\\times 10{^{8}}{\\rm{m}}{\\rm{=}}{\\rm{3}}{\\rm{.}}{\\rm{8}}{\\rm{1}}\\times {\\rm{1}}{\\rm{0}}{^{5}}{\\rm{k}}{\\rm{m}}$ 。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "声与信息",
+    "knowledge_points": [
+     "声与信息",
+     "超声波的特点",
+     "次声波的特点",
+     "速度公式及其应用",
+     "声音的传播条件"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

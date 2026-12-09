@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b7902090c64f4ad8a777f0659ac65b77",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，已知圆柱的底面直径 ${\\rm \\mathit{BC}=}\\frac {6}{π}$ ，高AB=3，小虫在圆柱表面爬行，从C点爬到A点，然后再沿另一面爬回C点，则小虫爬行的最短路程为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3\\sqrt {2}$"
+    },
+    {
+     "key": "B",
+     "text": "$3\\sqrt {5}$"
+    },
+    {
+     "key": "C",
+     "text": "$6\\sqrt {5}$"
+    },
+    {
+     "key": "D",
+     "text": "$6\\sqrt {2}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "把圆柱侧面展开，展开图如右图所示，点A、C的最短距离为线段AC的长．"
+    },
+    {
+     "step": 3,
+     "text": "在RT△ADC中，∠ADC=90°，CD=AB=3，AD为底面半圆弧长，AD=3，所以 ${\\rm \\mathit{AC}=}3\\sqrt {2}$ ，∴从C点爬到A点，然后再沿另一面爬回C点，则小虫爬行的最短路程为 ${\\rm 2\\mathit{AC}=}6\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "两点间的距离",
+    "knowledge_points": [
+     "两点间的距离",
+     "几何体的展开图"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

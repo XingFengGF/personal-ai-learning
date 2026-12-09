@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:4d770b275d5b4c5092e11ea0d3bb814d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "口袋中有$$20$$个球，其中白球$$9$$个，红球$$5$$个，黑球$$6$$个，现从中任取$$10$$个球，使得白球不少于$$2$$个但不多于$$8$$个，红球不少于$$2$$个，黑球不多于$$3$$个，那么上述取法的种数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$14$$"
+    },
+    {
+     "key": "B",
+     "text": "$$16$$"
+    },
+    {
+     "key": "C",
+     "text": "$$18$$"
+    },
+    {
+     "key": "D",
+     "text": "$$20$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "用枚举法：  红球个数   白球个数     黑球个数    种数    $$5$$   $$2$$，$$3$$，$$4$$，$$5$$  $$3$$，$$2$$，$$1$$，$$0$$    $$4$$    $$4$$   $$3$$，$$4$$，$$5$$，$$6$$  $$3$$，$$2$$，$$1$$，$$0$$    $$4$$    $$3$$   $$4$$，$$5$$，$$6$$，$$7$$  $$3$$，$$2$$，$$1$$，$$0$$    $$4$$    $$2$$   $$5$$，$$6$$，$$7$$，$$8$$  $$3$$，$$2$$，$$1$$，$$0$$    $$4$$  所以共$$16$$种．故选$$B$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "计数问题-枚举法",
+    "knowledge_points": [
+     "计数问题-枚举法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

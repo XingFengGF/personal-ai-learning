@@ -1,0 +1,82 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d5f3bfde9ea94a01b2122ed2ed637425",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在由边长为1个单位长度的小正方形组成的8×8网格中，已知格点三角形ABC(顶点为网格线的交点)．(1)将△ABC绕点A顺时针旋转90°得到△AB_{1}C_{1}(点B，C的对应点分别为点B_{1}，C_{1})，画出△AB_{1}C_{1}；​​​​​​​‌(2)将△ABC平移，使得点A与点C_{1}重合，得到△A_{2}B_{2}C_{2}(点A，B，C的对应点分别为点A_{2}，B_{2}，C_{2}，画出△A_{2}B_{2}C_{2})并说明平移过程；(3)填空：sin∠B_{1}C_{1}B_{2}=．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）见解析；（3） $\\frac {\\sqrt {2}}{10}$ ．",
+    "values": [
+     "（1）见解析；（2）见解析；（3） $\\frac {\\sqrt {2}}{10}$ ．"
+    ],
+    "expected": "（1）见解析；（2）见解析；（3） $\\frac {\\sqrt {2}}{10}$ ．",
+    "reference": "（1）见解析；（2）见解析；（3） $\\frac {\\sqrt {2}}{10}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)△AB_{1}C_{1}如图(1)所示．"
+    },
+    {
+     "step": 2,
+     "text": "(2)△A_{2}B_{2}C_{2}如图(1)所示．"
+    },
+    {
+     "step": 3,
+     "text": "平移过程：将△ABC先向上平移1个单位长度，再向右平移4个单位长度或先向右平移4个单位长度，再向上平移1个单位长度．"
+    },
+    {
+     "step": 5,
+     "text": "(3) $\\frac {\\sqrt {2}}{10}$"
+    },
+    {
+     "step": 6,
+     "text": "如图(2)，过点B_{2}作B_{2}D⊥B_{1}C_{1}于点D．"
+    },
+    {
+     "step": 7,
+     "text": "由题意可得，B_{1}B_{2}=1，B_{2}C_{1}= $\\sqrt {5}$ ，B_{1}C_{1}= $\\sqrt {10}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ ${\\rm{S}}{{}_{\\vartriangle B{{}_{1}}C{{}_{1}}B{{}_{2}}}}$ = $\\frac {1}{2}$ ×1×1= $\\frac {1}{2}$ × $\\sqrt {10}$ ×B_{2}D，"
+    },
+    {
+     "step": 9,
+     "text": "∴B_{2}D= $\\frac {\\sqrt {10}}{10}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴sin∠B_{1}C_{1}B_{2}= $\\frac {B{{}_{2}}D}{B{{}_{2}}C{{}_{1}}}=\\frac {\\sqrt {2}}{10}$ ．"
+    },
+    {
+     "step": 11,
+     "text": "故答案为： $\\frac {\\sqrt {2}}{10}.$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "作图——平移",
+    "knowledge_points": [
+     "作图——平移",
+     "画旋转图形",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

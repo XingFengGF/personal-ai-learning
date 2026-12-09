@@ -1,0 +1,1090 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fa0e6c8316c94fba859b670ecea72c2b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，AB是⊙O的直径，弦CD⊥AB，点E是 $\\overset ⌢{{AB}}$ 上一点，点D关于CE的对称点F恰好落在DA的延长线上，连结CF．（1）求证：∠BAD＝∠ECF．（2）若tan∠BAD＝ $\\frac {2}{3}$ ，AF＝9，求⊙O的半径．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2） $\\frac {13\\sqrt {13}}{2}$",
+    "values": [
+     "（1）见解析；（2） $\\frac {13\\sqrt {13}}{2}$"
+    ],
+    "expected": "（1）见解析；（2） $\\frac {13\\sqrt {13}}{2}$",
+    "reference": "（1）见解析；（2） $\\frac {13\\sqrt {13}}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）连接 $BD$ ，如下图："
+    },
+    {
+     "step": 3,
+     "text": "∵AB是⊙O的直径"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ADB=90{}^\\circ $ ，即 $DB⊥DF$"
+    },
+    {
+     "step": 5,
+     "text": "∵点D与点F关于CE的对称"
+    },
+    {
+     "step": 6,
+     "text": "∴ $DF\\bot CE$ ， $\\angle ECF=\\angle DCE$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CE//DB$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle DCE=\\angle BDC$"
+    },
+    {
+     "step": 9,
+     "text": "∵AB是⊙O的直径，弦CD⊥AB"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\overset ⌢{{BC}}=\\overset ⌢{{BD}}$"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle BDC=\\angle BAD$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle ECF=\\angle BAD$"
+    },
+    {
+     "step": 13,
+     "text": "（2）设 $AD$ 与 $CE$ 的交点为 $M$ ， $CD$ 与 $AB$ 的交点为 $N$ ，如下图："
+    },
+    {
+     "step": 15,
+     "text": "设 $BD=2x$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $\\tan \\angle BAD＝\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AD=3x$ ， $DF=9+3x$"
+    },
+    {
+     "step": 18,
+     "text": "由题意可得： $DM=\\frac {1}{2}DF=\\frac {9+3x}{2}$"
+    },
+    {
+     "step": 19,
+     "text": "由（1）得 $\\angle ADB=\\angle BND=90{}^\\circ $"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle BDN=\\angle DAB$"
+    },
+    {
+     "step": 21,
+     "text": "∴ ${\\tan}\\angle BDN=\\frac {2}{3}$ ，即 $\\frac {{\\sin}\\angle BDN}{{\\cos}\\angle BDN}=\\frac {2}{3}$"
+    },
+    {
+     "step": 22,
+     "text": "根据三角函数关系 ${\\sin}{^{2}}\\angle BDN+{\\cos}{^{2}}\\angle BDN=1$"
+    },
+    {
+     "step": 23,
+     "text": "可得 ${\\sin}\\angle BDN=\\frac {2\\sqrt {13}}{13}$ ， ${\\cos}\\angle BDN=\\frac {3\\sqrt {13}}{13}$"
+    },
+    {
+     "step": 24,
+     "text": "∴ $DN=BD\\times {\\cos}\\angle BDN=\\frac {6\\sqrt {13}}{13}x$"
+    },
+    {
+     "step": 25,
+     "text": "由（1）得： $CD=2DN=\\frac {12\\sqrt {13}}{13}x$ ， $\\angle BDN=\\angle DCE$"
+    },
+    {
+     "step": 26,
+     "text": "∴ ${\\sin}\\angle DCE=\\frac {DM}{CD}=\\frac {2\\sqrt {13}}{13}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "即 $\\frac {\\frac {9+3x}{2}}{\\frac {12\\sqrt {13}}{13}x}=\\frac {2\\sqrt {13}}{13}$ ，解得 $x=13$"
+    },
+    {
+     "step": 28,
+     "text": "∴ $BD=26,AD=39$"
+    },
+    {
+     "step": 29,
+     "text": "由勾股定理得： $AB=\\sqrt {AD{^{2}}+BD{^{2}}}=13\\sqrt {13}$"
+    },
+    {
+     "step": 30,
+     "text": "∴ $OA=\\frac {1}{2}AB=\\frac {13\\sqrt {13}}{2}$ ，即半径为 $\\frac {13\\sqrt {13}}{2}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:030da8a088724a60a68f2790650a8b1b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，⊙O的半径为1，弦 $AB=\\sqrt {2}$ ， $\\overset ⌢{{AC}}=\\overset ⌢{{BC}}$ ，点 $P$ 为劣弧 $AC$ 上一个动点，延长 $BP$ 至点 $Q$ ，使 $BP\\cdot BQ=AB{^{2}}$ ，当点 $P$ 由点 $A$ 运动到点 $C$ 时，点 $Q$ 的运动路径长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\sqrt {2}$",
+    "expected": "$\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图："
+    },
+    {
+     "step": 3,
+     "text": "连接 $AP，AQ$ ，"
+    },
+    {
+     "step": 4,
+     "text": "当 $BP\\cdot BQ=AB{^{2}}$ 时，"
+    },
+    {
+     "step": 5,
+     "text": "即 $\\frac {BP}{AB}=\\frac {AB}{BQ}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\angle B=\\angle B$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\vartriangle BAP∽\\vartriangle BQA$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle BAQ=\\angle BPA$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴点Q的路径是经过A点的线段 $AQ$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴当点P在点C时，"
+    },
+    {
+     "step": 11,
+     "text": "∵ ${\\mathop {AC}\\limits_{}^{�}}={\\mathop {BC}\\limits_{}^{�}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AC=BC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "即 $AP=PB$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $AB=AQ$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $AB=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $AQ=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴点 $Q$ 的运动路径长为 $\\sqrt {2}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3f673cfa8d2b4889b1f6865a16dfd95c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，点P在y轴的正半轴上，⊙P交x轴于B、C两点，交y轴于点A，以AC为直角边作等腰Rt△ACD，连接BD分别交y轴和AC于E、F两点，连接AB．（1）求证：AB＝AD；​​​​​​​‌（2）若BF＝4，DF＝6，求线段CD的长；（3）当⊙P的大小发生变化而其他条件不变时， $\\frac {DE}{AO}$ 的值是否发生变化？若不发生变化，请求出其值；若发生变化，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）2 $\\sqrt {15}$ ；（3）不发生变化， $\\sqrt {2}$",
+    "values": [
+     "（1）见解析；（2）2 $\\sqrt {15}$ ；（3）不发生变化， $\\sqrt {2}$"
+    ],
+    "expected": "（1）见解析；（2）2 $\\sqrt {15}$ ；（3）不发生变化， $\\sqrt {2}$",
+    "reference": "（1）见解析；（2）2 $\\sqrt {15}$ ；（3）不发生变化， $\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵OA⊥BC，且OA过圆心点P，"
+    },
+    {
+     "step": 2,
+     "text": "∴OB＝OC，"
+    },
+    {
+     "step": 3,
+     "text": "在△AOB和△AOC中，"
+    },
+    {
+     "step": 4,
+     "text": "$\\begin{cases}{\\rm{O}}{\\rm{A}}={\\rm{O}}{\\rm{B}}\\\\\\angle {\\rm{A}}{\\rm{O}}{\\rm{B}}=\\angle {\\rm{A}}{\\rm{O}}{\\rm{C}}\\\\{\\rm{O}}{\\rm{A}}={\\rm{O}}{\\rm{A}}\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴△AOB≌△AOC（SAS），"
+    },
+    {
+     "step": 6,
+     "text": "∴AB＝AC，"
+    },
+    {
+     "step": 7,
+     "text": "∵以AC为直角边作等腰Rt△ACD，"
+    },
+    {
+     "step": 8,
+     "text": "∴AD＝AC，"
+    },
+    {
+     "step": 9,
+     "text": "∴AB＝AD；"
+    },
+    {
+     "step": 10,
+     "text": "（2）如图1，过点A作AM⊥BD于M，"
+    },
+    {
+     "step": 11,
+     "text": "由（1）知，AB＝AD，"
+    },
+    {
+     "step": 12,
+     "text": "∴DM＝ $\\frac {1}{2}$ BD，"
+    },
+    {
+     "step": 13,
+     "text": "∵BF＝4，DF＝6，"
+    },
+    {
+     "step": 14,
+     "text": "∴BD＝10，"
+    },
+    {
+     "step": 15,
+     "text": "∴DM＝5，"
+    },
+    {
+     "step": 16,
+     "text": "∵∠AMD＝90°＝∠DAF，∠ADM＝∠FDA，"
+    },
+    {
+     "step": 17,
+     "text": "∴△ADM∽△FDA，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\frac {AD}{DF}=\\frac {DM}{AD}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\frac {AD}{6}=\\frac {5}{AD}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴AD＝ $\\sqrt {30}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "在等腰直角三角形ADC中，CD＝ $\\sqrt {2}$ AD＝2 $\\sqrt {15}$ ；"
+    },
+    {
+     "step": 22,
+     "text": "（3） $\\frac {DE}{AO}$ 的值是不发生变化，"
+    },
+    {
+     "step": 23,
+     "text": "理由：如图2，过点D作DH⊥y轴于H，作DQ⊥x轴于Q，"
+    },
+    {
+     "step": 24,
+     "text": "∴∠AHD＝90°＝∠COA，"
+    },
+    {
+     "step": 25,
+     "text": "∴∠ADH+∠DAH＝90°，"
+    },
+    {
+     "step": 26,
+     "text": "∵∠CAD＝90°，"
+    },
+    {
+     "step": 27,
+     "text": "∴∠CAO+∠DAH＝90°，"
+    },
+    {
+     "step": 28,
+     "text": "∴∠ADH＝∠CAO，"
+    },
+    {
+     "step": 29,
+     "text": "∵AD＝AC，"
+    },
+    {
+     "step": 30,
+     "text": "∴△ADH≌△ACO（AAS），"
+    },
+    {
+     "step": 31,
+     "text": "∴DH＝AO，AH＝OC，"
+    },
+    {
+     "step": 32,
+     "text": "∵∠OHD＝∠QOH＝∠OQD＝90°，"
+    },
+    {
+     "step": 33,
+     "text": "∴四边形OQDH是矩形，DH＝OQ，DQ＝OH，"
+    },
+    {
+     "step": 34,
+     "text": "又∵HO＝AH+AO＝OC+DH＝OB+DH＝OB+OQ＝BQ，"
+    },
+    {
+     "step": 35,
+     "text": "∴DQ＝BQ，"
+    },
+    {
+     "step": 36,
+     "text": "∴△DBQ为等腰直角三角形，"
+    },
+    {
+     "step": 37,
+     "text": "∴∠DBQ＝45°，"
+    },
+    {
+     "step": 38,
+     "text": "∴∠DEH＝∠BEO＝45°，"
+    },
+    {
+     "step": 39,
+     "text": "∴sin∠DEH＝ $\\frac {DH}{DE}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\frac {DH}{DE}$ ＝ $\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\frac {DE}{DH}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\frac {DE}{AO}=\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用",
+     "等腰三角形的判定与性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:89efbd2722d74bf7b72e99fb4ed96c60",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，△ABC内接于⊙O， $BC=2,AB=AC$ ，点 $D$ 为 $\\overset ⌢{{AC}}$ 上的动点，且 ${\\rm{c}}{\\rm{o}}{\\rm{s}}B=\\frac {\\sqrt {10}}{10}$ .​​​​​​​‌(1)求 $AB$ 的长度；(2)在点D运动的过程中，弦AD的延长线交BC的延长线于点E，问AD•AE的值是否变化？若不变，请求出AD•AE的值；若变化，请说明理由.(3)在点D的运动过程中，过A点作AH⊥BD，求证： $BH=CD+DH$ .",
+   "options": [],
+   "answer": {
+    "value": "(1)  $AB=\\sqrt {10}$ ；(2)  $AD\\cdot AE=10$ ；（3）证明见解析.",
+    "values": [
+     "(1)  $AB=\\sqrt {10}$ ；(2)  $AD\\cdot AE=10$ ；（3）证明见解析."
+    ],
+    "expected": "(1)  $AB=\\sqrt {10}$ ；(2)  $AD\\cdot AE=10$ ；（3）证明见解析.",
+    "reference": "(1)  $AB=\\sqrt {10}$ ；(2)  $AD\\cdot AE=10$ ；（3）证明见解析."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1)过A作AF⊥BC，垂足为F，交⊙O于G，"
+    },
+    {
+     "step": 2,
+     "text": "∵AB=AC，AF⊥BC，∴BF=CF= $\\frac {1}{2}$ BC=1，"
+    },
+    {
+     "step": 3,
+     "text": "在RtΔAFB中，BF=1，∴AB= $\\frac {BF}{{\\cos}B}=\\frac {1}{\\frac {\\sqrt {10}}{10}}=\\sqrt {10}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）连接DG，"
+    },
+    {
+     "step": 5,
+     "text": "∵AF⊥BC，BF=CF，∴AG为⊙O的直径，∴∠ADG=∠AFE=90°，"
+    },
+    {
+     "step": 6,
+     "text": "又∵∠DAG=∠FAE，∴△DAG∽△FAE，"
+    },
+    {
+     "step": 7,
+     "text": "∴AD：AF=AG：AE，"
+    },
+    {
+     "step": 8,
+     "text": "∴AD•AE=AF•AG，"
+    },
+    {
+     "step": 9,
+     "text": "连接BG，则∠ABG=90°，∵BF⊥AG，∴BF^{2}=AF•FG，"
+    },
+    {
+     "step": 10,
+     "text": "∵AF= $\\sqrt {AB{^{2}}-BF{^{2}}}$ =3，"
+    },
+    {
+     "step": 11,
+     "text": "∴FG= $\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴AD•AE=AF•AG=AF•（AF+FG）=3× $\\frac {10}{3}$ =10；"
+    },
+    {
+     "step": 13,
+     "text": "（3）连接CD，延长BD至点N，使DN=CD，连接AN，"
+    },
+    {
+     "step": 14,
+     "text": "∵∠ADB=∠ACB=∠ABC，∠ADC+∠ABC=180°，∠ADN+∠ADB=180°，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠ADC=∠ADN，"
+    },
+    {
+     "step": 16,
+     "text": "∵AD=AD，CD=ND，"
+    },
+    {
+     "step": 17,
+     "text": "∴△ADC≌△ADN，"
+    },
+    {
+     "step": 18,
+     "text": "∴AC=AN，"
+    },
+    {
+     "step": 19,
+     "text": "∵AB=AC，∴AB=AN，"
+    },
+    {
+     "step": 20,
+     "text": "∵AH⊥BN，"
+    },
+    {
+     "step": 21,
+     "text": "∴BH=HN=HD+CD."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d96e24faec7541dba3ebf245e7e9ca20",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在△ABC 中，AB=AC，BC=8.​​​​​​​‌  $\\odot {\\rm{O}}$ 是△ABC的外接圆，其半径为5. 若点A在优弧BC上，则 ${\\rm{t}}{\\rm{a}}{\\rm{n}}∠{\\rm{A}}{\\rm{B}}{\\rm{C}}$ 的值为.",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，作AD⊥BC，垂足为D，连接OB，"
+    },
+    {
+     "step": 2,
+     "text": "∵AB=AC，∴BD=CD= $\\frac {1}{2}$ BC= $\\frac {1}{2}$ ×8=4，"
+    },
+    {
+     "step": 3,
+     "text": "∴AD垂直平分BC，"
+    },
+    {
+     "step": 4,
+     "text": "∴AD过圆心O，"
+    },
+    {
+     "step": 5,
+     "text": "在Rt△OBD中，OD= $\\sqrt {OB{^{2}}-BD{^{2}}}=\\sqrt {5{^{2}}-4{^{2}}}$ =3，"
+    },
+    {
+     "step": 6,
+     "text": "∴AD=AO+OD=8，"
+    },
+    {
+     "step": 7,
+     "text": "在Rt△ABD中，tan∠ABC= $\\frac {AD}{BD}=\\frac {8}{4}$ =2，"
+    },
+    {
+     "step": 8,
+     "text": "故答案为2."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:abe71599ca734a55b530ad7d7c08b361",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "筒车是我国古代发明的一种水利灌溉工具，彰显了我国古代劳动人民的智慧，如图1，点P表示筒车的一个盛水桶．如图2，当筒车工作时，盛水桶的运行路径是以轴心O为圆心，5m为半径的圆，且圆心在水面上方．若圆被水面截得的弦AB长为8m，则筒车工作时，盛水桶在水面以下的最大深度为m．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过O点作半径OD⊥AB于E，如图，"
+    },
+    {
+     "step": 2,
+     "text": "∴ ${\\rm \\mathit{AE}＝\\mathit{BE}＝}\\frac {1}{2}{\\rm \\mathit{AB}＝}$  $\\frac {1}{2}{\\rm ×8＝4}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "在Rt△AEO中， ${\\rm \\mathit{OE}＝}\\sqrt {OA{^{2}}-AE{^{2}}}{\\rm ＝}$  $\\sqrt {5{^{2}}-4{^{2}}}{\\rm ＝3}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ED＝OD﹣OE＝5﹣3＝2（m），"
+    },
+    {
+     "step": 5,
+     "text": "答：筒车工作时，盛水桶在水面以下的最大深度为2m．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:86cbfabcf6f540e58edd6c3bb4965dbf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "把球放在长方体纸盒内，球的一部分露出盒外，其截面如图所示，已知EF＝CD＝2cm，则球的半径为cm．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {5}{4}$",
+    "expected": "$\\frac {5}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：EF的中点M，作MN⊥AD于点M，取MN上的球心O，连接OF，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠C＝∠D＝90°，"
+    },
+    {
+     "step": 5,
+     "text": "∴四边形CDMN是矩形，"
+    },
+    {
+     "step": 6,
+     "text": "∴MN＝CD＝2"
+    },
+    {
+     "step": 7,
+     "text": "设OF＝x，则ON＝OF，"
+    },
+    {
+     "step": 8,
+     "text": "∴OM＝MN﹣ON＝2﹣x，MF＝1，"
+    },
+    {
+     "step": 9,
+     "text": "在直角三角形OMF中，OM^{2}+MF^{2}＝OF^{2}，"
+    },
+    {
+     "step": 10,
+     "text": "即：（2﹣x）^{2}+1^{2}＝x^{2}，"
+    },
+    {
+     "step": 11,
+     "text": "解得：x＝ $\\frac {5}{4}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "故答案为： $\\frac {5}{4}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:37000b6ad27948e2bb69fe7c2d31e675",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，点 $A$ 和动点 $P$ 在直线 $l$ 上，点 $P$ 关于点 $A$ 的对称点为 $Q$ ，以 $AQ$ 为边作 $Rt△ABQ$ ，使 $\\angle BAQ=90{}^\\circ $ ， $AQ:AB=3:4$ ，作 $\\mathrm{△}ABQ$ 的外接圆 $O$ ．点 $C$ 在点 $P$ 右侧， $PC=4$ ，过点 $C$ 作直线 $m\\bot l$ ，过点 $O$ 作 $OD\\bot m$ 于点 $D$ ，交 $AB$ 右侧的圆弧于点 $E$ ．在射线 $CD$ 上取点 $F$ ，使 $DF=\\frac {3}{2}CD$ ，以 $DE$ ， $DF$ 为邻边作矩形 $DEGF$ ．设 $AQ=3x$ ．（1）用关于 $x$ 的代数式表示 $BQ=$， $DF=$．（2）当点 $P$ 在点 $A$ 右侧时，若矩形 $DEGF$ 的面积等于90，求 $AP$ 的长．（3）当点 $P$ 在点 $A$ 右侧时，作直线 $BG$ 交 $\\odot O$ 于点 $N$ ，若 $BN$ 的弦心距为1，求 $AP$ 的长．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $5x$ ， $3x$ ；（2）9；（3） $6\\sqrt {2}$ ．",
+    "values": [
+     "（1） $5x$ ， $3x$ ；（2）9；（3） $6\\sqrt {2}$ ．"
+    ],
+    "expected": "（1） $5x$ ， $3x$ ；（2）9；（3） $6\\sqrt {2}$ ．",
+    "reference": "（1） $5x$ ， $3x$ ；（2）9；（3） $6\\sqrt {2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图，设AB和OE交于点H．"
+    },
+    {
+     "step": 3,
+     "text": "在 $Rt△ABQ$ 中，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $AQ:AB=3:4$ ， $AQ=3x$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $AB=4x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $BQ=5x$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $OD\\bot m$ ， $m\\bot l$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OD//l$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $OB=OQ$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ ${\\rm{A}}{\\rm{H}}={\\rm{B}}{\\rm{H}}=\\frac {1}{2}{\\rm{A}}{\\rm{B}}=2{\\rm{x}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $CD=2x$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ ${\\rm{F}}{\\rm{D}}=\\frac {3}{2}{\\rm{C}}{\\rm{D}}=3{\\rm{x}}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "故答案为： $5x$ ， $3x$ ；"
+    },
+    {
+     "step": 14,
+     "text": "（2）∵ $AP=AQ=3x$ ， $PC=4$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $CQ=6x+4$ ，"
+    },
+    {
+     "step": 16,
+     "text": "作 $OM\\bot AQ$ 于点 $M$ ，如图，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $OM//AB$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $\\odot O$ 是 $\\mathrm{△}ABQ$ 的外接圆， $\\angle BAQ=90{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴点 $O$ 是 $BQ$ 的中点，"
+    },
+    {
+     "step": 20,
+     "text": "∴ ${\\rm{Q}}{\\rm{M}}={\\rm{A}}{\\rm{M}}=\\frac {3}{2}{\\rm{x}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ ${\\rm{O}}{\\rm{D}}={\\rm{M}}{\\rm{C}}=\\frac {3}{2}{\\rm{x}}+3x+4=\\frac {9}{2}{\\rm{x}}+4$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ ${\\rm{O}}{\\rm{E}}=\\frac {1}{2}{\\rm{B}}{\\rm{Q}}=\\frac {5}{2}{\\rm{x}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $ED=\\frac {9}{2}{\\rm{x}}+4-\\frac {5}{2}=2x+4$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$S{{}_{矩形DEGF}}=DF\\cdot DE=3x\\left ({2x+4}\\right )=90$ ，"
+    },
+    {
+     "step": 25,
+     "text": "解得： $x{{}_{1}}=-5$ （舍去）， $x{{}_{2}}=3$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $AP=3x=9$ ；"
+    },
+    {
+     "step": 28,
+     "text": "（3）如图，连接 $NQ$ ，过点 $B$ 作 $BM\\bot EG$ 于点 $M$ ，由点 $O$ 到 $BN$ 的弦心距为1，得 $NQ=2$ ，"
+    },
+    {
+     "step": 29,
+     "text": "由（1）（2）可知 $OH=\\sqrt {OB{^{2}}-BH{^{2}}}=\\frac {3}{2}x$ ， $OD=\\frac {9}{2}x+4$ ， $ED=2x+4$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $BM=HE=OD-OH-ED=\\frac {9}{2}x+4x-\\frac {3}{2}x-2x-4=x$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $GM=EG-EM=3x-2x=x$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $GM=BM=x$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $\\angle GBM=45{}^\\circ $ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $BM//AQ$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $AI=AB=4x$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $IQ=x$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $NQ=\\frac {\\sqrt {2}}{2}IQ=\\frac {\\sqrt {2}}{2}x=2$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $x=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $AP=3x=6\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8f2c6d4fe5f74b288c09d0f32145e54e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知⊙O的半径OA＝2，弦AB、AC的长分别为 $2\\sqrt {3},2\\sqrt {2}$ ，则∠BAC＝．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "15°或75°．",
+    "expected": "15°或75°．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点O作OM⊥AB于M，"
+    },
+    {
+     "step": 3,
+     "text": "在直角△AOM中，OA=2．"
+    },
+    {
+     "step": 4,
+     "text": "∵OM⊥AB，"
+    },
+    {
+     "step": 5,
+     "text": "∴AM= $\\frac {1}{2}$AB= $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴cos∠OAM= $\\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "则∠OAM=30°，"
+    },
+    {
+     "step": 8,
+     "text": "同理可以求出∠OAC=45°，"
+    },
+    {
+     "step": 9,
+     "text": "当AB，AC位于圆心的同侧时，∠BAC的度数为45-30=15°；"
+    },
+    {
+     "step": 10,
+     "text": "当AB，AC位于圆心的异侧时，∠BAC的度数为45+30=75°．"
+    },
+    {
+     "step": 11,
+     "text": "故答案为：15°或75°．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0832c8e2079b494384851c9a5448574e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $AB$ 、 $CD$ 是半径为5的 $\\odot O$ 的两条弦， $AB=8$ ， $CD=6$ ， $MN$ 是直 径， $AB\\bot MN$ 于点 $E$ ， $CD\\bot MN$ 于点 $FPC$ ， $P$ 为 $EF$ 上的任意一点，则 $PA+PC$ 的最小值为.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$7\\sqrt {2}$",
+    "expected": "$7\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连接OA，OB，OC，作CH垂直于AB于H．"
+    },
+    {
+     "step": 3,
+     "text": "根据垂径定理，得到BE=  $BE=\\frac {1}{2}AB=4,CF=\\frac {1}{2}CD=3$"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore OE=\\sqrt {OB{^{2}}-BE{^{2}}}=\\sqrt {5{^{2}}-4{^{2}}}=3$"
+    },
+    {
+     "step": 5,
+     "text": "$OF=\\sqrt {OC{^{2}}-CF{^{2}}}=\\sqrt {5{^{2}}-3{^{2}}}=4$"
+    },
+    {
+     "step": 6,
+     "text": "∴CH=OE+OF=3+4=7，"
+    },
+    {
+     "step": 7,
+     "text": "BH=BE+EH=BE+CF=4+3=7，"
+    },
+    {
+     "step": 8,
+     "text": "在直角△BCH中根据勾股定理得到BC=7 $\\sqrt {2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "则PA+PC的最小值为7 $\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "垂径定理的应用",
+    "knowledge_points": [
+     "垂径定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

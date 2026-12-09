@@ -1,0 +1,364 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fc3fffe191d04086966d271d81c325b5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【概念学习】规定：求若干个相同的有理数(均不等 $0$ )的除法运算叫做除方，如 $2\\div 2\\div 2$ ，类比有理数的乘方，把 $2\\div 2\\div 2$ 记作 $2{^{③}}$ ，读作“ $2$ 的圈 $3$ 次方” $.​​​​​​​‌$ 一般地，把 $\\underbrace{a\\div a\\div a\\div \\cdots \\div a}_{n个a}$  $\\left ({a\\ne 0}\\right )$ 记作 $a{^{\\mathrm{ⓝ}}}$ ，读作“ $a$ 的圈 $n$ 次方”．【初步探究】（1）直接写出计算结果： $2{^{③}}=$ _；【深入思考】我们知道，有理数的除法运算可以转化为乘法运算，有理数的除方运算如何转化为乘方运算呢？（2）仿照上面的算式，将运算结果直接写成幂的形式： $3{^{④}}=$ _；（3）将一个非零有理数 $a$ 的圈 $n$ 次方写成幂的形式是_；（4）计算： $6{^{2}}\\div (-\\frac {1}{3}){^{④}}\\times (-2){^{③}}$ ．【拓展延伸】求 $3{^{③}}+3{^{④}}+3{^{⑤}}+\\cdots \\cdots {\\rm +}$的值．为解决上面的数学问题，我们可以运用数形结合的思想方法，通过不断地分割一个面积为 $1$ 的正方形，把数量关系和几何图形巧妙地结合起来．如计算 $\\frac {1}{2}+\\frac {1}{2{^{2}}}+\\frac {1}{2{^{3}}}+\\ldots \\ldots +\\frac {1}{2{^{{\\rm{n}}}}}$ ．第 $1$ 次分割，把正方形的面积二等分，其中阴影部分的面积为 $\\frac {1}{2}$ ；第 $2$ 次分割，把上次分割图中空白部分的面积继续二等分，阴影部分的面积之和为 $\\frac {1}{2}+\\frac {1}{2{^{2}}}$ ；第 $3$ 次分割，把上次分割图中空白部分的面积继续二等分，阴影部分的面积之和为 $\\frac {1}{2}+\\frac {1}{2{^{2}}}+\\frac {1}{2{^{3}}}$ ；$\\ldots $第 $n$ 次分割，把上次分割图中空白部分的面积最后二等分，所有阴影部分的面积之和为 $\\frac {1}{2}+\\frac {1}{2{^{2}}}+\\frac {1}{2{^{3}}}+\\ldots \\ldots +\\frac {1}{2{^{n}}}$ ，最后空白部分的面积是 $\\frac {1}{2{^{n}}}$ ．根据第 $n$ 次分割图可得等式： $\\frac {1}{2}+\\frac {1}{2{^{2}}}+\\frac {1}{2{^{3}}}+\\ldots \\ldots +\\frac {1}{2{^{n}}}=1-\\frac {1}{2{^{n}}}$ ．（5） $3{^{③}}+3{^{④}}+3{^{⑤}}+\\cdots \\cdots +$=_；(可以在面积为 $1$ 的正方形(备用图)上画图进行分析)",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{2}$ ；（2） ${\\left({\\frac {1}{3}}\\right)^{2}}$ ；（3） ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；（4） $-2$ ；（5）见详解， $\\frac {3{^{2022}}-1}{2\\times 3{^{2022}}}$",
+    "values": [
+     "（1） $\\frac {1}{2}$ ；（2） ${\\left({\\frac {1}{3}}\\right)^{2}}$ ；（3） ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；（4） $-2$ ；（5）见详解， $\\frac {3{^{2022}}-1}{2\\times 3{^{2022}}}$"
+    ],
+    "expected": "（1） $\\frac {1}{2}$ ；（2） ${\\left({\\frac {1}{3}}\\right)^{2}}$ ；（3） ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；（4） $-2$ ；（5）见详解， $\\frac {3{^{2022}}-1}{2\\times 3{^{2022}}}$",
+    "reference": "（1） $\\frac {1}{2}$ ；（2） ${\\left({\\frac {1}{3}}\\right)^{2}}$ ；（3） ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；（4） $-2$ ；（5）见详解， $\\frac {3{^{2022}}-1}{2\\times 3{^{2022}}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $2{^{③}}$  $=2\\div 2\\div 2=2\\times \\frac {1}{2}\\times \\frac {1}{2}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "故答案为： $\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（2） $3{^{④}}$  $=3\\div 3\\div 3\\div 3=3\\times \\frac {1}{3}\\times \\frac {1}{3}\\times \\frac {1}{3}={\\left({\\frac {1}{3}}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故答案为： ${\\left({\\frac {1}{3}}\\right)^{2}}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（3）解：∵ $a{^{ⓝ}}={\\mathop {{\\mathop {a\\div a\\div a\\div \\cdots \\div a}\\limits_{�}^{}}}\\limits_{n个a}^{}}=a\\times \\frac {1}{a}\\times {\\mathop {{\\mathop {\\frac {1}{a}\\times \\cdots \\times \\frac {1}{a}}\\limits_{�}^{}}}\\limits_{n-2个\\frac {1}{a}}^{}}={\\left({\\frac {1}{a}}\\right)^{n-2}}$"
+    },
+    {
+     "step": 6,
+     "text": "∴一个非零有理数a的圈n次方写成幂的形式是 ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故答案为： ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（4）解： $6{^{2}}\\div \\left ({-\\frac {1}{3}}\\right ){^{④}}\\times \\left ({-2}\\right ){^{③}}$"
+    },
+    {
+     "step": 9,
+     "text": "$=36\\div \\frac {1}{{\\left({-\\frac {1}{3}}\\right)^{2}}}\\times \\frac {1}{\\left ({-2}\\right )}$"
+    },
+    {
+     "step": 10,
+     "text": "$=36\\times \\frac {1}{9}\\times \\left ({-\\frac {1}{2}}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "$=-2$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（5）解：第1次分割，把正方形的面积三等分，其中阴影部分的面积为 $\\frac {2}{3}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "第2次分割，把上次分割图中空白部分的面积继续三等分，阴影部分的面积之和为 $\\frac {2}{3}+\\frac {2}{3{^{2}}}$ ；"
+    },
+    {
+     "step": 14,
+     "text": "第3次分割，把上次分割图中空白部分的面积继续三等分，阴影部分的面积之和为 $\\frac {2}{3}+\\frac {2}{3{^{2}}}+\\frac {2}{3{^{3}}}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "…"
+    },
+    {
+     "step": 16,
+     "text": "第n次分割，把上次分割图中空白部分的面积最后三等分，所有阴影部分的面积之和为 $\\frac {2}{3}+\\frac {2}{3{^{2}}}+\\frac {2}{3{^{3}}}+\\ldots \\ldots +\\frac {2}{3{^{n}}}$ ，最后空白部分的面积是 $\\frac {1}{3{^{n}}}$ ．"
+    },
+    {
+     "step": 17,
+     "text": "如图所示："
+    },
+    {
+     "step": 19,
+     "text": "根据第n次分割图可得等式： $\\frac {2}{3}+\\frac {2}{3{^{2}}}+\\frac {2}{3{^{3}}}+\\ldots \\ldots +\\frac {2}{3{^{n}}}{\\rm =}$  $1-\\frac {1}{3{^{n}}}=\\frac {3{^{n}}-1}{3{^{n}}}$ ．"
+    },
+    {
+     "step": 20,
+     "text": "则 $\\frac {1}{3}+\\frac {1}{3{^{2}}}+\\frac {1}{3{^{3}}}+\\ldots \\ldots +\\frac {1}{3{^{n}}}=\\frac {3{^{n}}-1}{2\\times 3{^{n}}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $3{^{③}}+3{^{④}}+3{^{⑤}}+\\cdots \\cdots +$$=\\frac {1}{3}+\\frac {1}{3{^{2}}}+\\frac {1}{3{^{3}}}+\\ldots \\ldots +\\frac {1}{3{^{2022}}}$"
+    },
+    {
+     "step": 22,
+     "text": "$=\\frac {3{^{2022}}-1}{2\\times 3{^{2022}}}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的乘方",
+    "knowledge_points": [
+     "有理数的乘方",
+     "有理数的混合运算",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1eb1fa81d2ef47789f2a5a866e9231e4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "观察下列各式： $1{^{2}}=\\frac {1\\times 2\\times 3}{6}$ ；​​​​​​​‌ $1{^{2}}+2{^{2}}=\\frac {2\\times 3\\times 5}{6}$ ； $1{^{2}}+2{^{2}}+3{^{2}}=\\frac {3\\times 4\\times 7}{6}$ ； $1{^{2}}+2{^{2}}+3{^{2}}+4{^{2}}=\\frac {4\\times 5\\times 9}{6}$ ；…(1)根据你发现的规律，计算算式的值： $1{^{2}}+2{^{2}}+3{^{2}}+4{^{2}}+5{^{2}}+6{^{2}}+7{^{2}}=$；(2)请用一个含n的算式表示这个规律： $1{^{2}}+2{^{2}}+3{^{2}}+\\ldots +n{^{2}}=$；(3)根据发现的规律，请计算算式： $51{^{2}}+52{^{2}}+53{^{2}}+\\ldots +60{^{2}}$ 的值（写出必要的解题过程）．",
+   "options": [],
+   "answer": {
+    "value": "(1) $140$(2) $\\frac {n\\left ({n+1}\\right )\\left ({2n+1}\\right )}{6}$(3) $30885$",
+    "values": [
+     "(1) $140$(2) $\\frac {n\\left ({n+1}\\right )\\left ({2n+1}\\right )}{6}$(3) $30885$"
+    ],
+    "expected": "(1) $140$(2) $\\frac {n\\left ({n+1}\\right )\\left ({2n+1}\\right )}{6}$(3) $30885$",
+    "reference": "(1) $140$(2) $\\frac {n\\left ({n+1}\\right )\\left ({2n+1}\\right )}{6}$(3) $30885$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：依题意， $1{^{2}}+2{^{2}}+3{^{2}}+4{^{2}}+5{^{2}}+6{^{2}}+7{^{2}}=\\frac {7\\times 8\\times 15}{6}=140$ ；"
+    },
+    {
+     "step": 2,
+     "text": "（2）解：依题意， $1{^{2}}+2{^{2}}+3{^{2}}+\\ldots +n{^{2}}=\\frac {n\\left ({n+1}\\right )\\left ({2n+1}\\right )}{6}$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（3）解：依题意，"
+    },
+    {
+     "step": 4,
+     "text": "$51{^{2}}+52{^{2}}+\\ldots +59{^{2}}+60{^{2}}$"
+    },
+    {
+     "step": 5,
+     "text": "$=\\left ({1{^{2}}+2{^{2}}+3{^{2}}+\\ldots +59{^{2}}+60{^{2}}}\\right )-\\left ({1{^{2}}+2{^{2}}+\\ldots +49{^{2}}+50{^{2}}}\\right )$"
+    },
+    {
+     "step": 6,
+     "text": "$=\\frac {60\\times 61\\times 121}{6}-\\frac {50\\times 51\\times 101}{6}$"
+    },
+    {
+     "step": 7,
+     "text": "$=73810-42925$"
+    },
+    {
+     "step": 8,
+     "text": "$=30885$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的乘方",
+    "knowledge_points": [
+     "有理数的乘方",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1b66815220a24270b921beddc0a29869",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "计算：(1) $-8-\\left ({-12}\\right )+\\left ({-4}\\right )\\div \\left ({-\\frac {1}{4}}\\right )$ ．(2) $3{^{3}}\\div \\left ({-9}\\right )+3{^{2}}\\times {\\left({-\\frac {1}{3}}\\right)^{2}}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)20(2) $-2$",
+    "values": [
+     "(1)20(2) $-2$"
+    ],
+    "expected": "(1)20(2) $-2$",
+    "reference": "(1)20(2) $-2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $-8-\\left ({-12}\\right )+\\left ({-4}\\right )\\div \\left ({-\\frac {1}{4}}\\right )$"
+    },
+    {
+     "step": 2,
+     "text": "$=-8+12+16$"
+    },
+    {
+     "step": 3,
+     "text": "$=20$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解： $3{^{3}}\\div \\left ({-9}\\right )+3{^{2}}\\times {\\left({-\\frac {1}{3}}\\right)^{2}}$"
+    },
+    {
+     "step": 5,
+     "text": "$=27\\div \\left ({-9}\\right )+9\\times \\frac {1}{9}$"
+    },
+    {
+     "step": 6,
+     "text": "$=-3+1$"
+    },
+    {
+     "step": 7,
+     "text": "$=-2$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的乘方",
+    "knowledge_points": [
+     "有理数的乘方"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bf2e3d72a2a54ce1831ef30ea21496a4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【概念学习】现规定：求若干个相同的有理数（均不等于0）的商的运算叫做除方，比如 $2\\div 2\\div 2$ ，$\\left ({-3}\\right )\\div \\left ({-3}\\right )\\div \\left ({-3}\\right )\\div \\left ({-3}\\right )$ 等，类比有理数的乘方，我们把 $2\\div 2\\div 2$ 写作 $2{^{③}}$ ．读作“2的圈3次方”， $\\left ({-3}\\right )\\div \\left ({-3}\\right )\\div \\left ({-3}\\right )\\div \\left ({-3}\\right )$ 写作 $\\left ({-3}\\right ){^{④}}$ ，读作“ $\\left ({-3}\\right )$ 的圈4次方”，一般地把 $n$ 个 ${\\rm{a}}\\left ({{\\rm{a}}\\ne 0}\\right )$ 的商 $\\underbrace{a\\div a\\div a\\div \\cdot \\cdot \\cdot \\cdot \\cdot \\cdot \\div a}_{n个a}$ ，写作 $a{^{\\mathrm{ⓝ}}}$ ，读作“ $a$ 的圈 ${\\rm{n}}$ 次方”．除方 $\\to $  $2{^{④}}{\\rm{=}}2\\div 2\\div 2\\div 2{\\rm{=}}2\\times \\frac {1}{2}\\times \\frac {1}{2}\\times \\frac {1}{2}{\\rm{=}}{\\left({\\frac {1}{2}}\\right)^{2}}$  $\\to $ 乘方幂的形式【初步探究】（1）直接写出计算结果： $5{^{⑧}}=$， $\\left ({-\\frac {1}{2}}\\right ){^{③}}{\\rm{=}}$；​​​​​​​‌（2）下列关于除方说法中，错误的有；（在横线上填写序号即可）①任何非零数的圈2次方都等于1②任何非零数的圈3次方都等于它的倒数③负数的圈奇数次方结果是负数，负数的圈偶数次方结果是正数④圈 $n$ 次方等于它本身的数是1或 $-1$ ．【深度学习】我们知道，有理数的减法运算可以转化为加法运算，除法运算可以转化为乘法运算，那么有理数的除方运算如何转化为乘方运算呢？（3）归纳：请把有理数 $a\\left ({a\\ne 0}\\right )$ 的圈 $n\\left ({n\\geqslant 3}\\right )$ 次方写成幂的形式为： $a{^{\\mathrm{ⓝ}}}$；（4）比较大小： $\\left ({-2}\\right ){^{⑧}}$$\\left ({-4}\\right ){^{⑥}}$ （填“ $>$ ”“ $<$ ”或“ $=$ ”）；（5）计算： $-1{^{③}}+14{^{2}}\\div \\left ({-\\frac {1}{2}}\\right ){^{①}}\\times \\left ({-7}\\right ){^{④}}$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{15625}$ ， $-2$ ；（2）④；（3） ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；（4） $>$ ；（5） $-9$",
+    "values": [
+     "（1） $\\frac {1}{15625}$ ， $-2$ ；（2）④；（3） ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；（4） $>$ ；（5） $-9$"
+    ],
+    "expected": "（1） $\\frac {1}{15625}$ ， $-2$ ；（2）④；（3） ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；（4） $>$ ；（5） $-9$",
+    "reference": "（1） $\\frac {1}{15625}$ ， $-2$ ；（2）④；（3） ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；（4） $>$ ；（5） $-9$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）应用除方变乘方幂的形式， $5{^{⑧}}=\\left ({\\frac {1}{5}}\\right ){^{{\\rm{6}}}}{\\rm{=}}\\frac {1}{15625}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "$\\left ({-\\frac {1}{2}}\\right ){^{③}}{\\rm{=}}\\left ({\\frac {1}{-\\frac {1}{2}}}\\right ){\\rm{=}}-2$ ；"
+    },
+    {
+     "step": 3,
+     "text": "故此题答案为 $\\frac {1}{15625}$ ， $-2$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）①任何非零数的圈2次方都等于1，即 $a{^{②}}={\\left({\\frac {1}{a}}\\right)^{0}}=1$ ，正确，故本选项不符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "②任何非零数的圈3次方都等于它的倒数， $\\left ({a}\\right ){^{③}}{\\rm{=}}\\left ({\\frac {1}{a}}\\right )$ ，正确，故本选项不符合题意；"
+    },
+    {
+     "step": 6,
+     "text": "③负数的圈奇数次方结果是负数，负数的圈偶数次方结果是正数，即奇数次方表示为 $2n+1$ ，负数的圈奇数次方结果 ${\\left({\\frac {1}{-a}}\\right)^{2n-1}}$ ，由于 $2n-1$ 为奇数，则 ${\\left({-\\frac {1}{a}}\\right)^{2n-1}}$ 为负数；偶数次方表示为 $2n$ ，负数的圈偶数次方结果 ${\\left({-\\frac {1}{a}}\\right)^{2n-2}}$ ，由于 $2n-2$ 为偶数，则 ${\\left({-\\frac {1}{a}}\\right)^{2n-2}}$ 为正数，正确，故本选项不符合题意；"
+    },
+    {
+     "step": 7,
+     "text": "④圈 $n$ 次方等于它本身的数是1或 $-1$ ．由于圈 $n$ 次方等于它本身的数是1； $-1$ 的圈偶数次方等于1， $-1$ 的圈奇数次方等于 $-1$ ，错误，故本选项符合题意；"
+    },
+    {
+     "step": 8,
+     "text": "故此题答案为④；"
+    },
+    {
+     "step": 9,
+     "text": "（3） $a{^{\\mathrm{ⓝ}}}{\\rm{=}}\\underbrace{a\\div a\\div a\\div \\cdots \\div a}_{n}=a\\times \\underbrace{\\frac {1}{a}\\times \\frac {1}{a}\\times \\cdots \\times \\frac {1}{a}}_{n-1}={\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "故此题答案为 ${\\left({\\frac {1}{a}}\\right)^{n-2}}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（4） $\\left ({-2}\\right ){^{⑧}}={\\left({-\\frac {1}{2}}\\right)^{6}}=\\frac {1}{64}$ ， $\\left ({-4}\\right ){^{⑥}}={\\left({-\\frac {1}{4}}\\right)^{4}}=\\frac {1}{256}$ ，由于 $\\frac {1}{64}>\\frac {1}{256}$ ，则 $\\left ({-2}\\right ){^{⑧}}>\\left ({-4}\\right ){^{⑥}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "故此题答案为 $>$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（5） $-1{^{③}}+14{^{2}}\\div \\left ({-\\frac {1}{2}}\\right ){^{①}}\\times \\left ({-7}\\right ){^{④}}$"
+    },
+    {
+     "step": 14,
+     "text": "$=-1+14{^{2}}\\div \\left ({-\\frac {1}{2}}\\right )^{①}\\times {\\left ({-\\frac {1}{7}}\\right )^{2}}$"
+    },
+    {
+     "step": 15,
+     "text": "$=-1+196\\times \\left ({-2}\\right )\\times \\frac {1}{49}$"
+    },
+    {
+     "step": 16,
+     "text": "$=-1-8$"
+    },
+    {
+     "step": 17,
+     "text": "$=-9$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "有理数的乘方",
+    "knowledge_points": [
+     "有理数的乘方",
+     "有理数的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

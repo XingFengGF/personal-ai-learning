@@ -1,0 +1,97 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7ffe261ea168425f95dec4780c90446b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在一个支架的横杆点 $O$ 处用一根绳悬挂一个小球 $\\mathrm{A}$ ，小球 $\\mathrm{A}$ 可以摆动，如图， $OA$ 表示小球静止时的位置，当小球从 $OA$ 摆到 $OB$ 位置时，过点 $B$ 作 $BD\\bot OA$ 于点 $D$ ，当小球摆到 $OC$ 位置时， $OB$ 与 $OC$ 恰好垂直，过点 $C$ 作 $CE\\bot OA$ 于点 $E$ ，测得 $CE=24{\\rm{c}}{\\rm{m}}$ ， $OA=30{\\rm{c}}{\\rm{m}}$ ，求 $AD$ 的长．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$6{\\rm{c}}{\\rm{m}}$",
+    "values": [
+     "$6{\\rm{c}}{\\rm{m}}$"
+    ],
+    "expected": "$6{\\rm{c}}{\\rm{m}}$",
+    "reference": "$6{\\rm{c}}{\\rm{m}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $  $OB$ 和 $OC$ 是由 $OA$ 摆动得到，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore OB=CO$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $  $OB\\bot OC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle BOC=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because BD\\bot OA$ ， $CE\\bot OA$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle BDO=\\angle OEC=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle BOD+\\angle OBD=90{}\\degree $ ， $\\angle BOD+\\angle EOC=90{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle OBD=\\angle COE$ ，"
+    },
+    {
+     "step": 9,
+     "text": "在 $\\vartriangle OBD$ 和 $\\vartriangle COE$ 中，"
+    },
+    {
+     "step": 10,
+     "text": "$\\begin{cases}\\angle BDO=\\angle OEC\\\\\\angle OBD=\\angle COE\\\\OB=CO\\end{cases}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\vartriangle OBD≌\\vartriangle COE\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore OD=CE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because CE=24{\\rm{c}}{\\rm{m}},OA=30{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore AD=OA-OD=OA-CE=6{\\rm{c}}{\\rm{m}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形实际应用",
+    "knowledge_points": [
+     "全等三角形实际应用",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

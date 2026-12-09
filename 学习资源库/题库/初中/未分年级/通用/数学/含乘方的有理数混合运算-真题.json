@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:7594601d492e48b18ecd962567ca1886",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知两个不同的质数$$p$$、$$q$$满足下列关系：$$p^{2}-2001p+m=0$$，$$q^{2}-2001q+m=0$$，$$m$$是适当的整数，那么$$p^{2}+q^{2}$$的数值是（ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4004006$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3996005$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3996003$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4004004$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "两式相减，得$$(p-q)(p+q-2001)=0$$，  ∵$$p\\ne q$$，  ∴$$p+q=2001$$，而$$p$$、$$q$$为质数，  ∴$$p$$、$$q$$中有一个为$$2$$，另一个为$$1999$$．  ∴$$p^{2}+q^{2}=2^{2}+1999^{2}=3996005$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "含乘方的有理数混合运算",
+    "knowledge_points": [
+     "含乘方的有理数混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3c1f3a7acbec496fae1209e5e9b3e677",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列计算中，正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(-x-y){^{2}}=-x{^{2}}-2xy-y{^{2}}$"
+    },
+    {
+     "key": "B",
+     "text": "$(m+3n){^{2}}=m{^{2}}+9n{^{2}}$"
+    },
+    {
+     "key": "C",
+     "text": "$(-3x+y){^{2}}=3x{^{2}}-6xy+y{^{2}}$"
+    },
+    {
+     "key": "D",
+     "text": "${\\left({\\frac {1}{2}x+5}\\right)^{2}}=\\frac {1}{4}x{^{2}}+5x+25$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、 ${\\left({-x-y}\\right)^{2}}=x{^{2}}+2xy+y{^{2}}$ ，故原选项计算错误，不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、  ${\\left({m+3n}\\right)^{2}}=m{^{2}}+6mn+9n{^{2}}$ ，故原选项计算错误，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、 ${\\left({-3x+y}\\right)^{2}}=9x{^{2}}-6xy+y{^{2}}$ ，故原选项计算错误，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、 ${\\left({\\frac {1}{2}x+5}\\right)^{2}}=\\frac {1}{4}x{^{2}}+5x+25$ ，故原选项计算正确，符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "完全平方公式",
+    "knowledge_points": [
+     "完全平方公式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:79f1bb94cba44dbc92f7c8638d2ec69b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "把图1中的菱形沿对角线分成四个全等的直角三角形，将这四个直角三角形分别拼成如图2，图3所示的正方形，如果图2和图3每个图形中间的正方形面积分别为7和1，则图1中菱形的面积为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "6",
+    "expected": "6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设菱形较长对角线长为 $2a$ ，较短对角线长为 $2b$ ，"
+    },
+    {
+     "step": 2,
+     "text": "由图2得 $a{^{2}}+b{^{2}}=7$"
+    },
+    {
+     "step": 3,
+     "text": "由图3得 $a-b=1$ ，即 ${\\left({a-b}\\right)^{2}}=1$"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore a{^{2}}+b{^{2}}-2ab=1$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore 2ab=a{^{2}}+b{^{2}}-1=6$"
+    },
+    {
+     "step": 6,
+     "text": "所以菱形的面积为： $\\frac {1}{2}\\times 2a\\times 2b=2ab=6$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "完全平方公式",
+    "knowledge_points": [
+     "完全平方公式",
+     "菱形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:646f71c2e19b4014be987700961076c2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "知识生成：我们已经知道，通过计算几何图形的面积可以表示一些代数恒等式，如图1可以得到 ${\\left({a+b}\\right)^{2}}=a{^{2}}+2ab+b{^{2}}$ ，等式变形可得 $a{^{2}}+b{^{2}}={\\left({a+b}\\right)^{2}}-2ab$ ，基于此，请解答下列问题：（1）直接应用：若 $ab=3,a+b=3$ ，直接写出 $a{^{2}}+b{^{2}}$ 的值为；​​​​​​​‌（2）类比应用：若 $x\\left ({2-x}\\right )=1$ ，则 $x{^{2}}+{\\left({2-x}\\right)^{2}}=$；（直接写结果）（3）知识迁移：两个全等的直角三角形， ${\\rm{R}}{\\rm{t}}\\vartriangle ABD≌{\\rm{R}}{\\rm{t}}\\vartriangle CBE$ ，其中 $\\angle ABD=\\angle CBE=90{}\\degree $ ．如图2所示放置，其中 $C$ ， $B$ ， $D$ 在一直线上，连接 $AC$ ， $DE$ ，若 $AE=4$ ， $S{{}_{\\mathrm{△}ABD}}=10$ ，设 $AB=BC=a,BD=BE=b$ ，求四边形 $ACDE$ 的面积 $\\mathrm{S}$ 的大小．",
+   "options": [],
+   "answer": {
+    "value": "（1）3（2） $2$（3）28",
+    "values": [
+     "（1）3（2） $2$（3）28"
+    ],
+    "expected": "（1）3（2） $2$（3）28",
+    "reference": "（1）3（2） $2$（3）28"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $ab=3$ ， $a+b=3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a{^{2}}+b{^{2}}={\\left({a+b}\\right)^{2}}-2ab$"
+    },
+    {
+     "step": 3,
+     "text": "$=3{^{2}}-2\\times 3$"
+    },
+    {
+     "step": 4,
+     "text": "$=3$ ."
+    },
+    {
+     "step": 5,
+     "text": "（2）解：∵ $x\\left ({2-x}\\right )=1$ ， $x+\\left ({2-x}\\right )=2$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $x{^{2}}+{\\left({2-x}\\right)^{2}}=\\left [x+\\left ({2-x}\\right )\\right ]{^{2}}-2x\\left ({2-x}\\right )$"
+    },
+    {
+     "step": 7,
+     "text": "$=2{^{2}}-2\\times 1$"
+    },
+    {
+     "step": 8,
+     "text": "$=2$ ."
+    },
+    {
+     "step": 9,
+     "text": "（3）解：∵ ${\\rm{R}}{\\rm{t}}\\vartriangle ABD≌{\\rm{R}}{\\rm{t}}\\vartriangle CBE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BD=BE$ ， $AB=CB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "设 $AB=CB=a\\left ({a>0}\\right )$ ， $BD=BE=b\\left ({b>0}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $AE=4$ ， $AB-BE=AE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $a-b=4$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $S{{}_{\\mathrm{△}ABD}}=10$ ， $\\angle ABD=\\angle CBE=90{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\frac {1}{2}AB\\cdot BD=\\frac {1}{2}ab=10$ ，即 $ab=20$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴四边形 $ACDE$ 的面积 $S=S{{}_{\\vartriangle ABC}}+S{{}_{\\vartriangle BDE}}$"
+    },
+    {
+     "step": 17,
+     "text": "$=\\frac {1}{2}AB\\cdot BC+\\frac {1}{2}BD\\cdot BE$"
+    },
+    {
+     "step": 18,
+     "text": "$=\\frac {1}{2}a{^{2}}+\\frac {1}{2}b{^{2}}$"
+    },
+    {
+     "step": 19,
+     "text": "$=\\frac {1}{2}\\left ({a{^{2}}+b{^{2}}}\\right )$"
+    },
+    {
+     "step": 20,
+     "text": "$=\\frac {1}{2}\\left [{\\left({a-b}\\right)^{2}}+2ab\\right ]$"
+    },
+    {
+     "step": 21,
+     "text": "$=\\frac {1}{2}\\times \\left ({4{^{2}}+2\\times 20}\\right )$"
+    },
+    {
+     "step": 22,
+     "text": "$=28$ ，"
+    },
+    {
+     "step": 23,
+     "text": "所以四边形 $ACDE$ 的面积 $\\mathrm{S}$ 的大小为 $28$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "完全平方公式",
+    "knowledge_points": [
+     "完全平方公式",
+     "完全平方公式与几何图形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

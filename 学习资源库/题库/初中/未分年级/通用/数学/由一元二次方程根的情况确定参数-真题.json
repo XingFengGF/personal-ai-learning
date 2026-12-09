@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac50a75139269a0151626e686052f8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若实数$$a$$、$$b$$满足$$\\frac{1}{2}a-ab+{{b}^{2}}+2=0$$，则实数$$a$$的取值范围是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a\\leqslant -2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a\\geqslant 4$$"
+    },
+    {
+     "key": "C",
+     "text": "$$a\\leqslant -2$$或$$a\\geqslant 4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-2\\leqslant a\\leqslant 4$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原方程即为$${{b}^{2}}-ab+\\frac{1}{2}a+2=0$$，  $$\\Delta ={{(-a)}^{2}}-4(\\frac{1}{2}a+2)\\geqslant 0$$，  解得$$a\\leqslant -2$$或$$a\\geqslant 4$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "由一元二次方程根的情况确定参数",
+    "knowledge_points": [
+     "由一元二次方程根的情况确定参数"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

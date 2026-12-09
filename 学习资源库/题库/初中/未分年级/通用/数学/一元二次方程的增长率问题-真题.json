@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:7b21b04006b240a68ce5ad0f29fc41e5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "定义：一个工厂一年的生产增长率就是：  $$\\frac{当年产值 - 前一年产值}{前一年产值}\\times 100 \\%$$  如果该工厂$$2000$$年的产值要达到$$1998$$年产值的$$1.44$$倍，而且每年的生产增长率都是$$x$$，则$$x$$等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$5 \\%$$"
+    },
+    {
+     "key": "B",
+     "text": "$$10 \\%$$"
+    },
+    {
+     "key": "C",
+     "text": "$$15 \\%$$"
+    },
+    {
+     "key": "D",
+     "text": "$$20 \\%$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$1998$$年的产值为$$1$$，则$$1999$$年产值为$$1+x$$，$$2000$$年产值为$$(1+x)+(1+x)x={{(1+x)}^{2}}$$．依题意，应当$${{(1+x)}^{2}}=1.44$$．  因为$${{(\\pm 1.2)}^{2}}=1.44$$，且$$x\\textgreater0$$，  所以$$1+x=1.2$$，$$x=0.2=20 \\%$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程的增长率问题",
+    "knowledge_points": [
+     "一元二次方程的增长率问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

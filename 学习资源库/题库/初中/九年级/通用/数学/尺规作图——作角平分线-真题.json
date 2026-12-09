@@ -1,0 +1,98 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b97ec5b8c71b4d26a1f2fa9a11b0acc6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，E、F两点分别在平行四边形ABCD的边CD、AD上，AE＝CF，AE、CF相交于点O．（1）用尺规作出∠AOC的角平分线OM（保留作图痕迹，不写作法）；​​​​​​​‌（2）求证：OM一定经过B点．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）见解析",
+    "values": [
+     "（1）见解析；（2）见解析"
+    ],
+    "expected": "（1）见解析；（2）见解析",
+    "reference": "（1）见解析；（2）见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图，OM即为所求；"
+    },
+    {
+     "step": 3,
+     "text": "（2）如图，连接BE、BF，"
+    },
+    {
+     "step": 5,
+     "text": "∵△ABE以AB为底，高是平行四边形AB边的高，"
+    },
+    {
+     "step": 6,
+     "text": "∴S_{△ABE}＝ $\\frac {1}{2}$ S_{平行四边形}_{ABCD}，"
+    },
+    {
+     "step": 7,
+     "text": "同理S_{△BCF}＝ $\\frac {1}{2}$ S_{平行四边形}_{ABCD}，"
+    },
+    {
+     "step": 8,
+     "text": "∴S_{△ABE}＝S_{△BCF}，"
+    },
+    {
+     "step": 9,
+     "text": "作BG⊥OC于点G，BH⊥OA于点H，"
+    },
+    {
+     "step": 10,
+     "text": "∴S_{△ABE}＝ $\\frac {1}{2}$ AE•BH，"
+    },
+    {
+     "step": 11,
+     "text": "S_{△BCF}＝ $\\frac {1}{2}$ CF•BG，"
+    },
+    {
+     "step": 12,
+     "text": "∵S_{△ABE}＝S_{△BCF}，AE＝CF，"
+    },
+    {
+     "step": 13,
+     "text": "∴BH＝BG，"
+    },
+    {
+     "step": 14,
+     "text": "∵BG⊥OC，BH⊥OA，"
+    },
+    {
+     "step": 15,
+     "text": "∴点B在∠AOC的平分线上，"
+    },
+    {
+     "step": 16,
+     "text": "即OM一定经过B点．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "尺规作图——作角平分线",
+    "knowledge_points": [
+     "尺规作图——作角平分线",
+     "平行四边形的对角线互相平分",
+     "线段垂直平分线的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

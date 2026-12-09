@@ -1,0 +1,349 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f3284b9df99449baa6626222c94d7f88",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图①，图②，在 $9\\times 9$ 的正方形网格中，按要求画平行四边形，使每个图形同时满足下列条件：（1）它的四个顶点以及对角线交点都在格点上；​​​​​​​‌（2）所画的图形的周长是整数；（3）两个图形不全等．",
+   "options": [],
+   "answer": {
+    "value": "见解析（答案不唯一）",
+    "values": [
+     "见解析（答案不唯一）"
+    ],
+    "expected": "见解析（答案不唯一）",
+    "reference": "见解析（答案不唯一）"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图， $▱ABCD$ 和 $▱EFGH$ 为所求作的平行四边形．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行四边形的对边平行且相等",
+    "knowledge_points": [
+     "平行四边形的对边平行且相等"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6d5891bb00824122a3ed1e9d06438518",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在某次数学探究活动中，小明将一张斜边为4的等腰直角三角形 $ABC\\left ({\\angle A=90{}^\\circ }\\right )$ 硬纸片剪切成如图所示的四块（其中D，E，F分别为 $AB$ ， $AC$ ， $BC$ 的中点，G，H分别为 $DE$ ， $BF$ 的中点），小明将这四块纸片重新组合拼成四边形（相互不重叠，不留空隙），则所能拼成的四边形中周长的最小值为，最大值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "8      $8+2\\sqrt {2}$",
+    "expected": "8      $8+2\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 2,
+     "text": "如图1， $BC=4$ ， $AC=4\\times \\frac {\\sqrt {2}}{2}=2\\sqrt {2}$ ， $CI=BD=CE=\\frac {1}{2}AC=\\sqrt {2}$"
+    },
+    {
+     "step": 3,
+     "text": "$DI=BC=4$"
+    },
+    {
+     "step": 4,
+     "text": "∴四边形 $BCID$ 周长= $4+4+2\\sqrt {2}{\\rm{=}}8{{+}}2\\sqrt {2}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "如图2， $AF=AI=IC=FC=2$"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形 $AFCI$ 周长为 $2\\times 4=8$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行四边形的对边平行且相等",
+    "knowledge_points": [
+     "平行四边形的对边平行且相等",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c7977ea5ffbe4df280f3c6ea16238dfb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $E,F$ 是 $▱ABCD$ 的边 $AD$ 上的两点，连接 $CE,BF$ 交于点 $O,△EOF$ 的面积为 $4$ ， $\\vartriangle BOC$ 的面积为 $9$ ，四边形 $ABOE$ 的面积为 $7$ ，则图中阴影部分的面积为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$10$",
+    "expected": "$10$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵四边形 $ABCD$ 是平行四边形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=CD$ ， $AD=BC$ ， $AB/\\mskip-4mu/CD$  $,$  $AD\\mathrm{/\\mskip-4mu/}BC$  $,$"
+    },
+    {
+     "step": 3,
+     "text": "如图，将 $\\vartriangle ECD$ 沿 $DA$ 向左平移，使 $CD$ 边与 $AB$ 边重合， $O$ 、 $E$ 、 $F$ 的对应点为 $O^{′}、E^{′}、F^{′}$ ，则 $OF\\mathrm{/\\mskip-4mu/}O^{′}F^{′}$  $,$  $S{{}_{\\vartriangle E^{′}F^{′}O^{′}}}=S{{}_{\\vartriangle EFO}}=4$  $,$  $S{{}_{四边形FOCD}}=S{{}_{四边形O^{′}F^{′}AB}}$"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\vartriangle EOF$ 的面积为 $4$ ， $\\vartriangle BOC$ 的面积为 $9$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $S{{}_{\\vartriangle EFO}}:S{{}_{\\vartriangle BOC}}=4:9$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $AD\\mathrm{/\\mskip-4mu/}BC$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle EFO∽\\vartriangle CBO$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BO:OF=3:2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $OF:BF=2:5$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $O^{′}F^{′}:BF=2:5$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $OF\\mathrm{/\\mskip-4mu/}O^{′}F^{′}$  $,$"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\vartriangle E^{′}O^{′}F^{′}∽\\vartriangle E^{′}BF$  $,$"
+    },
+    {
+     "step": 14,
+     "text": "∴ $S{{}_{\\vartriangle E^{′}O^{′}F^{′}}}:S{{}_{\\vartriangle E^{′}BF}}={\\left({O^{′}F^{′}:BF}\\right)^{2}}={\\left({2:5}\\right)^{2}}=4:25$"
+    },
+    {
+     "step": 15,
+     "text": "∴ $S{{}_{\\vartriangle E^{′}O^{′}F^{′}}}:S{{}_{\\vartriangle E^{′}BF}}=4:25$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $S{{}_{\\vartriangle E^{′}BF}}=\\frac {25}{4}\\times 4=25$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $S{{}_{四边形O^{′}F^{′}AB}}=25-2\\times 4-7=10$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $S{{}_{四边形FOCD}}=S{{}_{四边形O^{′}F^{′}AB}}=10$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行四边形的对边平行且相等",
+    "knowledge_points": [
+     "平行四边形的对边平行且相等",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:36c07c6e7ace4904a105aabadec4eb89",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "邻边不相等的平行四边形纸片，剪去一个菱形，余下一个四边形，称为第一次操作；​​​​​​​‌在余下的四边形纸片中再剪去一个菱形，又余下一个四边形，称为第二 次操作;……依此类推，若第n次操作余下的四边形是菱形，则称原平行四边形为n阶准菱形．如图1，平行四边形ABCD中，若AB=1，BC=2，则平行四边形ABCD为1阶准菱形．（1）判断与推理：①邻边长分别为2和3的平行四边形是阶准菱形；②为了剪去一个菱形，进行如下操作：如图2，把平行四边形ABCD沿BE折叠（点E在AD上），使点A落在BC边上的点F，得到四边形ABFE，请证明四边形ABFE是菱形；（2）操作与计算：已知平行四边形ABCD的邻边长分别为l，a（a>1），且是3阶准菱形，请画出平行四边形ABCD及裁剪线的示意图，并在图形下方写出a的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）①2；②见详解；（2）见详解，a的值分别是： ${\\rm a_{1}=4，a_{2}=}\\frac {5}{2}{\\rm ，a_{3}=}$  $\\frac {5}{3}{\\rm ，a_{4}=}$  $\\frac {4}{3}$ ．",
+    "values": [
+     "（1）①2；②见详解；（2）见详解，a的值分别是： ${\\rm a_{1}=4，a_{2}=}\\frac {5}{2}{\\rm ，a_{3}=}$  $\\frac {5}{3}{\\rm ，a_{4}=}$  $\\frac {4}{3}$ ．"
+    ],
+    "expected": "（1）①2；②见详解；（2）见详解，a的值分别是： ${\\rm a_{1}=4，a_{2}=}\\frac {5}{2}{\\rm ，a_{3}=}$  $\\frac {5}{3}{\\rm ，a_{4}=}$  $\\frac {4}{3}$ ．",
+    "reference": "（1）①2；②见详解；（2）见详解，a的值分别是： ${\\rm a_{1}=4，a_{2}=}\\frac {5}{2}{\\rm ，a_{3}=}$  $\\frac {5}{3}{\\rm ，a_{4}=}$  $\\frac {4}{3}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）①邻边长分别为2和3的平行四边形是2阶准菱形."
+    },
+    {
+     "step": 2,
+     "text": "②如图2，由BE是四边形ABFE的对称轴，即知 ${\\rm ∠ABE=∠FBE}$ ，且AB=BF，EA=EF，又因为AE∥BF，所以 ${\\rm ∠AEB=∠FBE}$ ，从而有 ${\\rm ∠AEB=∠ABE}$ ，因此AB=AE，据此可知AB=AE=EF=BF，故四边形ABFE为菱形；"
+    },
+    {
+     "step": 4,
+     "text": "（2）如图，必为a＞3，且a=4；"
+    },
+    {
+     "step": 6,
+     "text": "如图，必为2<a<3，且a=2.5；"
+    },
+    {
+     "step": 8,
+     "text": "如图，必为 $\\frac {3}{2}$ <a<2，且 ${\\rm a-1+}\\frac {1}{2}(a-1)=1$ ，解得 ${\\rm a=}\\frac {5}{3}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "如图，必为1<a< $\\frac {3}{2}$ ，且3（a−1）=1，解得 ${\\rm a=}\\frac {4}{3}$"
+    },
+    {
+     "step": 12,
+     "text": "综上所述，a的值分别是： ${\\rm a_{1}=4，a_{2}=}\\frac {5}{2}{\\rm ，a_{3}=}$  $\\frac {5}{3}{\\rm ，a_{4}=}$  $\\frac {4}{3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行四边形的对边平行且相等",
+    "knowledge_points": [
+     "平行四边形的对边平行且相等",
+     "规律型：图形的变化类",
+     "菱形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9d2680a619694a808a95ed491c1328e0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平行四边形 $ABCD$ 中， $AB=6$ ， $BC=8$ ，对角线 $AC$ ， $BD$ 相交于点O，在 $AB$ 的延长线上取点E，使 $BE=2$ ，连接 $EO$ 交 $BC$ 于点F，则 $BF$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {8}{5}$",
+    "expected": "$\\frac {8}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点O作 $OG{\\rm{/\\mskip-4mu/}}AD$ ，交 $AB$ 于点G，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 为平行四边形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AD{\\rm{/\\mskip-4mu/}}BC$ ， $BO=DO=\\frac {1}{2}BD$ ， $AD=BC=8$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $OG{\\rm{/\\mskip-4mu/}}AD{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\vartriangle BOG∽\\vartriangle BDA$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {OG}{AD}=\\frac {BG}{AB}=\\frac {BO}{BD}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OG=\\frac {1}{2}AD=4$ ， $BG=\\frac {1}{2}AB=3$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $BE=2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $EG=BE+BG=5$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $BF{\\rm{/\\mskip-4mu/}}OG$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\vartriangle BEF∽\\vartriangle GEO$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\frac {BF}{OG}=\\frac {BE}{EG}=\\frac {2}{5}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BF=\\frac {2}{5}OG=\\frac {8}{5}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行四边形的对边平行且相等",
+    "knowledge_points": [
+     "平行四边形的对边平行且相等",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

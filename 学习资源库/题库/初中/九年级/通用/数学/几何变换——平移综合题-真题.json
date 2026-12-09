@@ -1,0 +1,463 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:617bd5b1b5464e11a474b309200559e7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系xOy中，A（﹣1，2）．（1）将点A向右平移3个单位长度，再向上平移1个单位长度，得到点B，则点B的坐标是．（2）点C与点A关于原点O对称，则点C的坐标是．（3）反比例函数的图象经过点B，则它的解析式是．（4）一次函数的图象经过A，C两点，则它的解析式是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）（2,3）；（2）（1，-2）；（3） $y=\\frac {6}{x}$ ；（4） $y=-2x$",
+    "values": [
+     "（1）（2,3）；（2）（1，-2）；（3） $y=\\frac {6}{x}$ ；（4） $y=-2x$"
+    ],
+    "expected": "（1）（2,3）；（2）（1，-2）；（3） $y=\\frac {6}{x}$ ；（4） $y=-2x$",
+    "reference": "（1）（2,3）；（2）（1，-2）；（3） $y=\\frac {6}{x}$ ；（4） $y=-2x$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）将点A向右平移3个单位长度，再向上平移1个单位长度，得到点B，则点B的坐标是（2，3）；"
+    },
+    {
+     "step": 2,
+     "text": "（2）点C与点A关于原点O对称，则点C的坐标是（1，﹣2）；"
+    },
+    {
+     "step": 3,
+     "text": "（3）设反比例函数解析式为y＝ $\\frac {k}{x}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "把B（2，3）代入得：k＝6，"
+    },
+    {
+     "step": 5,
+     "text": "∴反比例函数解析式为y＝ $\\frac {6}{x}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（4）设一次函数解析式为y＝mx+n，"
+    },
+    {
+     "step": 7,
+     "text": "把A（﹣1，2）与C（1，﹣2）代入得： $\\begin{cases}-m+n=2\\\\m+n=-2\\end{cases}$ 　，"
+    },
+    {
+     "step": 8,
+     "text": "解得： $\\begin{cases}m=-2\\\\n=0\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "则一次函数解析式为 $y=-2x$ ．"
+    },
+    {
+     "step": 10,
+     "text": "故答案为：（1）（2，3）；（2）（1，﹣2）；（3）y＝ $\\frac {6}{x}$ ；（4）y＝﹣2x．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——平移综合题",
+    "knowledge_points": [
+     "几何变换——平移综合题",
+     "反比例函数综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:47e50a67c2c546639af6747cf626f8e9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，过点C(3,4)的直线 $y=2x+b$ 交 $x$ 轴于点A，∠ABC=90°，AB=CB，曲线 $y=\\frac {k}{x}（x>0）$ 过点B，将点A沿 $y$ 轴正方向平移 $a$ 个单位长度恰好落在该曲线上，则 $a$ 的值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "4",
+    "expected": "4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分别过点B、点C作 $y$ 轴和 $x$ 轴的平行线，两条平行线相交于点M，与 $x$ 轴的交点为N，则∠M=∠ANB=90°，"
+    },
+    {
+     "step": 2,
+     "text": "把C(3,4)代入 $y=2x+b$ ，得4=6+b，解得：b=-2，"
+    },
+    {
+     "step": 3,
+     "text": "所以y=2x-2，"
+    },
+    {
+     "step": 4,
+     "text": "令y=0，则0=2x-2，解得：x=1，"
+    },
+    {
+     "step": 5,
+     "text": "所以A(1，0)，"
+    },
+    {
+     "step": 6,
+     "text": "∵∠ABC=90°，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠CBM+∠ABN=90°，"
+    },
+    {
+     "step": 8,
+     "text": "∵∠ANB=90°，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠BAN+∠ABN=90°，"
+    },
+    {
+     "step": 10,
+     "text": "∴∠CBM=∠BAN，"
+    },
+    {
+     "step": 11,
+     "text": "又∵∠M=∠ANB=90°，AB=BC，"
+    },
+    {
+     "step": 12,
+     "text": "∴△ABN≌△BCM，"
+    },
+    {
+     "step": 13,
+     "text": "∴AN=BM，BN=CM，"
+    },
+    {
+     "step": 14,
+     "text": "∵C(3，4)，∴设AN=m，CM=n，"
+    },
+    {
+     "step": 15,
+     "text": "则有 $\\begin{cases}m+n=4\\\\m+1-n=3\\end{cases}$ ，解得 $\\begin{cases}m=3\\\\n=1\\end{cases}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ON=3+1=4，BN=1，"
+    },
+    {
+     "step": 17,
+     "text": "∴B(4，1)，"
+    },
+    {
+     "step": 18,
+     "text": "∵曲线 $y=\\frac {k}{x}（x>0）$ 过点B，"
+    },
+    {
+     "step": 19,
+     "text": "∴k=4，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $y=\\frac {4}{x}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵将点A沿 $y$ 轴正方向平移 $a$ 个单位长度恰好落在该曲线上，此时点A移动后对应点的坐标为(1，a)，"
+    },
+    {
+     "step": 22,
+     "text": "∴a=4，"
+    },
+    {
+     "step": 23,
+     "text": "故答案为：4."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——平移综合题",
+    "knowledge_points": [
+     "几何变换——平移综合题",
+     "反比例函数综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:faee3fc239b2451c8d1f7bffdf107526",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "对于平面内有公共点的两个图形，若将其中一个图形沿着某个方向移动一定的距离d后与另一个图形重合，则称这两个图形存在“平移关联”，其中一个图形叫做另一个图形的“平移关联图形”．(1)如图1，B，C，D是线段AE的四等分点．若 $AE=4$ ，则在图中，线段AC的“平移关联图形”是， $d=$（写出符合条件的一种情况即可）；​​​​​​​‌(2)如图2，等边三角形 $ABC$ 的边长是2．用直尺和圆规作出 $\\vartriangle ABC$ 的一个“平移关联图形”，且满足 $d=2$ （保留作图痕迹，不要求写作法）；(3)如图3，在平面直角坐标系 $xOy$ 中，点D，E，G的坐标分别是 $\\left ({-1,0}\\right )$ 、 $\\left ({1,0}\\right )$ 、 $\\left ({0,4}\\right )$ ，以点G为圆心，r为半径画圆．若对 $\\odot G$ 上的任意点F，连接 $DE,EF,FD$ 所形成的图形都存在“平移关联图形”，且满足 $d\\geqslant 3$ ，直接写出r的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $CE$ ， $2$ ；(2)图见解析（答案不唯一）；(3) $0<r\\leqslant \\sqrt {17}-3$ 或 $r\\geqslant 3+\\sqrt {17}$",
+    "values": [
+     "(1) $CE$ ， $2$ ；(2)图见解析（答案不唯一）；(3) $0<r\\leqslant \\sqrt {17}-3$ 或 $r\\geqslant 3+\\sqrt {17}$"
+    ],
+    "expected": "(1) $CE$ ， $2$ ；(2)图见解析（答案不唯一）；(3) $0<r\\leqslant \\sqrt {17}-3$ 或 $r\\geqslant 3+\\sqrt {17}$",
+    "reference": "(1) $CE$ ， $2$ ；(2)图见解析（答案不唯一）；(3) $0<r\\leqslant \\sqrt {17}-3$ 或 $r\\geqslant 3+\\sqrt {17}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵B，C，D是线段AE的四等分点 ${\\rm ．}AE=4$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=BC=CD=DE=1$ ，∴ $AC=BD=CE=2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴线段 $AC$ 的平移图形是 $CE$ ， $d=2$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：如图： $\\mathrm{△}EBD$ 即为所求；"
+    },
+    {
+     "step": 6,
+     "text": "由作图可知： $BE=CE=AB=AC,BC=BD=BE=CE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形 $ABEC$ 为菱形，∴ $CE{\\rm{/\\mskip-4mu/}}AB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $BC=BD=CE$ ，∴四边形 $CBDE$ 为菱形，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BD=DE=BE=AB=2$ ， ∴ $\\mathrm{△}EBD$ 即为所求；"
+    },
+    {
+     "step": 10,
+     "text": "（3）∵点D，E，G的坐标分别是 $\\left ({-1,0}\\right )$ 、 $\\left ({1,0}\\right )$ 、 $\\left ({0,4}\\right )$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $OD=OE=1,OG=4$ ，∴ $DE=2,DG=EG=\\sqrt {1{^{2}}+4{^{2}}}=\\sqrt {17}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵对 $\\odot G$ 上的任意点F，连接 $DE,EF,FD$ 所形成的图形都存在“平移关联图形”，且满足 $d\\geqslant 3$ ，且 $DE=2<3$ ，∴ $DF\\geqslant 3,EF\\geqslant 3$ ，"
+    },
+    {
+     "step": 13,
+     "text": "当 $DE$ 在圆外时，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $DF\\geqslant DG-GF$ ， $EF\\geqslant EG-GF$ ，∴ $\\sqrt {17}-GF\\geqslant 3$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $GF\\leqslant \\sqrt {17}-3$ ，∴ $0<r\\leqslant \\sqrt {17}-3$ ．"
+    },
+    {
+     "step": 17,
+     "text": "当 $DE$ 在圆内时，则 $GF-\\sqrt {17}\\geqslant 3$ ，∴ $GF-\\sqrt {17}\\geqslant 3$ ，∴ $r\\geqslant 3+\\sqrt {17}$ ；"
+    },
+    {
+     "step": 19,
+     "text": "综上， $0<r\\leqslant \\sqrt {17}-3$ 或 $r\\geqslant 3+\\sqrt {17}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——平移综合题",
+    "knowledge_points": [
+     "几何变换——平移综合题",
+     "勾股定理",
+     "菱形的判定与性质综合",
+     "直线和圆的位置关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3aec679e54f14837970d7bfc317b02cd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图（1），在平面直角坐标系中抛物线 $y=ax{^{2}}+bx+4$  $\\left ({a\\ne 0}\\right )$ 与 $y$ 轴交于点 $A$ ，与 $x$ 轴交于点 $C\\left ({-2,0}\\right )$ ，且经过点 $B\\left ({8,4}\\right )$ ，连接 $AB$ ， $BO$ ，作 $AM\\bot OB$ 于点 $M$ ，将 $Rt\\vartriangle OMA$ 沿 $y$ 轴翻折，点 $M$ 的对应点为点 $N$ ．解答下列问题：（1）抛物线的解析式为，顶点坐标为；​​​​​​​‌（2）判断点 $N$ 是否在直线 $AC$ 上，并说明理由；（3）如图（2），将图（1）中 $Rt\\vartriangle OMA$ 沿着 $OB$ 平移后，得到 $Rt△DEF$ ．若 $DE$ 边在线段 $OB$ 上，点 $F$ 在抛物线上，连接 $AF$ ，求四边形 $AMEF$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+4$ ，（4， $\\frac {36}{5}$ ）；（2）在，理由见解析；（3）22．",
+    "values": [
+     "（1） $y=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+4$ ，（4， $\\frac {36}{5}$ ）；（2）在，理由见解析；（3）22．"
+    ],
+    "expected": "（1） $y=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+4$ ，（4， $\\frac {36}{5}$ ）；（2）在，理由见解析；（3）22．",
+    "reference": "（1） $y=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+4$ ，（4， $\\frac {36}{5}$ ）；（2）在，理由见解析；（3）22．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：把点 $C\\left ({-2,0}\\right )$ ，点 $B\\left ({8,4}\\right )$ 代入抛物线解析式 $y=ax{^{2}}+bx+4$  $\\left ({a\\ne 0}\\right )$ 得："
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}4a-2b+4=0\\\\64a+8b+4=4\\end{cases}$  ，解得 $\\begin{cases}a=-\\frac {1}{5}\\\\b=\\frac {8}{5}\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "即抛物线解析式为： $y=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $y=-\\frac {1}{5}(x-4){^{2}}+\\frac {36}{5}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴顶点坐标为（4， $\\frac {36}{5}$ ）"
+    },
+    {
+     "step": 6,
+     "text": "故答案为： $y=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+4$ ，（4， $\\frac {36}{5}$ ）；"
+    },
+    {
+     "step": 7,
+     "text": "（2）∵ $y=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+4$ 与y轴交于A点，"
+    },
+    {
+     "step": 8,
+     "text": "∴A点坐标为(0，4)，"
+    },
+    {
+     "step": 9,
+     "text": "又∵B点坐标为(8，4)，故AB⊥y轴，"
+    },
+    {
+     "step": 10,
+     "text": "∵AM⊥OB，"
+    },
+    {
+     "step": 11,
+     "text": "∴∠MAB+∠B=∠MAB+∠MAO，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠MAO=∠B，"
+    },
+    {
+     "step": 13,
+     "text": "∵OA=4，AB=8，"
+    },
+    {
+     "step": 14,
+     "text": "∴tan∠MAO=tan∠B= $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "将 $Rt\\vartriangle OMA$ 沿 $y$ 轴翻折，点 $M$ 的对应点为点 $N$ ．"
+    },
+    {
+     "step": 16,
+     "text": "∴tan∠MAO=tan∠NAO= $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "又∵ OC=2，tan∠CAO$=\\frac {OC}{OA}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴∠CAO=∠NAO，即AC与AN共线，"
+    },
+    {
+     "step": 19,
+     "text": "故N点直线AC上；"
+    },
+    {
+     "step": 20,
+     "text": "（3）∵B点坐标为(8，4)，"
+    },
+    {
+     "step": 21,
+     "text": "∴直线OB解析式为 $y=\\frac {1}{2}x$ ，"
+    },
+    {
+     "step": 22,
+     "text": "平移规律可知，AF//OB，又因为点A坐标为 $\\left ({0,4}\\right )$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴直线AF解析式为 $y=\\frac {1}{2}x+4$ ，"
+    },
+    {
+     "step": 24,
+     "text": "联立解析式得方程组： $\\begin{cases}y=\\frac {1}{2}x+4\\\\y=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+4\\end{cases}$  ，解得 $\\begin{cases}x{{}_{1}}=0\\\\y{{}_{1}}=4\\end{cases}$ ， $\\begin{cases}x{{}_{2}}=\\frac {11}{2}\\\\y{{}_{2}}=\\frac {27}{4}\\end{cases}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "故F点坐标为： $\\left ({\\frac {11}{2},\\frac {27}{4}}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "由平移性质可知四边形AODF是平行四边形， $Rt\\vartriangle OMA$ ≌ $Rt△DEF$ ．"
+    },
+    {
+     "step": 27,
+     "text": "∴四边形 $AMEF$ 的面积=平行四边形AODF面积，"
+    },
+    {
+     "step": 28,
+     "text": "∵平行四边形AODF面积= $OA\\centerdot x{{}_{F}}=4\\times \\frac {11}{2}=22$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴四边形 $AMEF$ 的面积为22．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "几何变换——平移综合题",
+    "knowledge_points": [
+     "几何变换——平移综合题",
+     "图形问题",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

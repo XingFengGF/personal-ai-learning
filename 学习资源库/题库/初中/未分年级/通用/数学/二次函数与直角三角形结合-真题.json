@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:69648d5657094f4d80a7a53d2e2d1833",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$\\text{Rt}\\triangle ABC$$在三个顶点$$A$$、$$B$$、$$C$$均在抛物线$$y={{x}^{2}}$$上，并且斜边$$AB$$平行于$$x$$轴．若斜边上的高为$$h$$，则(  )．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$h \\textless{} 1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$h=1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1 \\textless{} h \\textless{} 2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$h\\textgreater2$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设点$$A$$的坐标为$$\\left( a,{{a}^{2}} \\right)$$，点$$C$$的坐标为$$\\left( c,{{c}^{2}} \\right)$$，$$\\left( \\left\\textbar{} c \\right\\textbar{} \\textless{} \\left\\textbar{} a \\right\\textbar{} \\right)$$，则点$$B$$的坐标为$$\\left( -a,{{a}^{2}} \\right)$$，由勾股定理，得$$A{{C}^{2}}={{\\left( c-a \\right)}^{2}}+{{\\left( {{c}^{2}}-{{a}^{2}} \\right)}^{2}}$$，$$B{{C}^{2}}={{\\left( c+a \\right)}^{2}}+{{\\left( {{c}^{2}}+{{a}^{2}} \\right)}^{2}}$$，$$A{{C}^{2}}+B{{C}^{2}}=A{{B}^{2}}$$，所以$${{\\left( {{a}^{2}}-{{c}^{2}} \\right)}^{2}}={{a}^{2}}-{{c}^{2}}$$．由于$${{a}^{2}}\\textgreater{{c}^{2}}$$，所以$${{a}^{2}}-{{c}^{2}}=1$$，根据图象知斜边$$AB$$上高$${{h}^{2}}={{a}^{2}}-{{c}^{2}}=1$$，所以$$h=1$$，故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次函数与直角三角形结合",
+    "knowledge_points": [
+     "二次函数与直角三角形结合"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

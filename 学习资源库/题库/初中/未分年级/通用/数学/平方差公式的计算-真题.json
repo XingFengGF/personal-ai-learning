@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:b620a93731de4354b60909cb45ba5e04",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a$$，$$b$$都是正整数，且满足$$a_{{}}^{2}-b_{{}}^{2}+9=2018$$，则$$a+b$$的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$44$$"
+    },
+    {
+     "key": "B",
+     "text": "$$45$$"
+    },
+    {
+     "key": "C",
+     "text": "$$46$$"
+    },
+    {
+     "key": "D",
+     "text": "$$49$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$a_{{}}^{2}-b_{{}}^{2}+9-2018$$，  ∴$$a_{{}}^{2}-b_{{}}^{2}=2009$$，  ∴$$(a+b)(a-b)=2009$$，  ∵$$2009=7\\times 7\\times 41=41\\times 49$$，  ∵$$a\\cdot b$$都是正整数，  ∴$$a+b$$为正整数，且$$a+b\\textgreater a-b$$，  ∴$$a+b=49$$，  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "平方差公式的计算",
+    "knowledge_points": [
+     "平方差公式的计算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

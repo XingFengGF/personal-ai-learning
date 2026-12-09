@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ec78c5693d6249b7a0d89578b1b13baa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程组$$\\begin{cases}xy+yz=63    xz+yz=23 \\end{cases}$$的正整数解的组数是（~ ）.",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "先由第二个方程确定$$z=1$$，进而原方程组可化为$$\\begin{cases}xy+y=63    x+y=23 \\end{cases}$$，  消去$$y$$可得：$$\\left( 23-x \\right)\\left( x+1 \\right)=63$$，即$${{x}^{2}}-22x+40=0$$．  解得：$${{x}_{1}}=20$$，$${{x}_{2}}=2$$．  所以，原方程组有两组解：（$$2$$，$$21$$ ，$$1$$），（$$20$$，$$3$$ ，$$1$$）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "多元二次方程（组）",
+    "knowledge_points": [
+     "多元二次方程（组）"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:23614d800dcc43bcb1b2131d77afd761",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a$$、$$b$$、$$c$$满足$${{a}^{2}}+2b=7$$，$${{b}^{2}}-2c=-1$$，$${{c}^{2}}-6a=-17$$，则$$a+b+c$$的值等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$\\begin{cases}{{a}^{2}}+2b=7①    {{b}^{2}}-2c=-1 ②   {{c}^{2}}-6a=-17③ \\end{cases}$$  ∴①$$+$$②$$+$$③得，$${{a}^{2}}+2b+{{b}^{2}}-2c+{{c}^{2}}-6a=-11$$  $${{a}^{2}}-6a+9+{{b}^{2}}+2b+1+{{c}^{2}}-2c+1=0$$  $${{(a-3)}^{2}}+{{(b+1)}^{2}}+{{(c-1)}^{2}}=0$$  ∴$$a-3=0$$，$$b+1=0$$，$$c-1=0$$  ∴$$a=3$$，$$b=-1$$，$$c=1$$  ∴$$a+b+c=3$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "多元二次方程（组）",
+    "knowledge_points": [
+     "多元二次方程（组）"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b0c6eaa4265342ce80ff0e7f37078e1c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知三个两两互质的正整数$$x$$，$$y$$，$$z$$满足方程组$$\\begin{cases}{{x}^{3}}+{{y}^{3}}+3xyz={{z}^{3}}    {{x}^{2}}+7{{y}^{2}}={{z}^{2}}    \\end{cases}$$，则$${{x}^{2}}+{{y}^{2}}+{{x}^{2}}$$等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$10$$"
+    },
+    {
+     "key": "B",
+     "text": "$$18$$"
+    },
+    {
+     "key": "C",
+     "text": "$$19$$"
+    },
+    {
+     "key": "D",
+     "text": "$$26$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$${{x}^{3}}+{{y}^{3}}+3xyz={{z}^{3}}$$，  得$${{x}^{3}}+{{y}^{3}}+{{\\left( -z \\right)}^{3}}-3xy\\left( -z \\right)=0$$，  所以$$\\left( x+y-z \\right)\\left( {{x}^{2}}+{{y}^{2}}+{{z}^{2}}-xy+yz+zx \\right)=0$$，  因为，$${{x}^{2}}+{{y}^{2}}+{{z}^{2}}-xy+yz+zx=\\frac{1}{2}\\left[ {{\\left( x-y \\right)}^{2}}+{{\\left( y+z \\right)}^{2}}+{{\\left( z+x \\right)}^{2}} \\right]\\textgreater0$$，  所以$$x+y-z=0$$，即$$z=x+y$$，  所以$$7{{x}^{2}}={{z}^{2}}-{{x}^{2}}=\\left( z-x \\right)\\left( z+x \\right)=y\\left( 2z+y \\right)$$，  ∴$$7y=2x+y$$，  所以$$x=3y$$，$$z=4y$$，  由于$$1=\\left( x,y \\right)=\\left( 3y,y \\right)=y$$，  所以，$$x=3$$，$$y=1$$，$$z=4$$，于是$${{x}^{2}}+{{y}^{2}}+{{z}^{2}}=26$$．  故选：$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "多元二次方程（组）",
+    "knowledge_points": [
+     "多元二次方程（组）"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

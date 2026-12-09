@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d9539f1014d9b5a53790a02",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "两个$$10$$次多项式的和是（~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$20$$次多项式"
+    },
+    {
+     "key": "B",
+     "text": "$$10$$次多项式"
+    },
+    {
+     "key": "C",
+     "text": "$$100$$次多项式"
+    },
+    {
+     "key": "D",
+     "text": "不高于$$10$$次的多项式"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "多项式$${{x}^{10}}+x$$与$$-{{x}^{10}}+{{x}^{2}}$$之和为$${{x}^{2}}+x$$是个次数低于$$10$$次的多项式，选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "多项式的定义",
+    "knowledge_points": [
+     "多项式的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

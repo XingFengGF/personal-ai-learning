@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6bb2292d42af4bf69aa14a0e540297ca",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "光明中学八年级甲、乙、丙三个班中，每班的学生人数都为40名，某次数学考试的成绩统计如图：(每组分数含最小值，不含最大值)丙班数学成绩频数统计表分数50～6060～7070～8080～9090～100人数1415119根据上图及统计表提供的信息，则80～90分这一组人数最多的班是​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "甲",
+    "expected": "甲"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据频数分布直方图可知，"
+    },
+    {
+     "step": 2,
+     "text": "甲班80～90分这一组人数大于12人，根据扇形统计图可知，"
+    },
+    {
+     "step": 3,
+     "text": "乙班80～90分这一组人数为40×（1-35%-10%-5%-20%）=12人，"
+    },
+    {
+     "step": 4,
+     "text": "根据频数统计表可知，丙班80～90分这一组人数最多为11人，"
+    },
+    {
+     "step": 5,
+     "text": "所以80～90分这一组人数最多的班是甲班；"
+    },
+    {
+     "step": 6,
+     "text": "故答案为甲"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "频数分布表",
+    "knowledge_points": [
+     "频数分布表"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

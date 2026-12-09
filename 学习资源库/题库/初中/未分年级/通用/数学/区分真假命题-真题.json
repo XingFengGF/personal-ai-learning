@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d4b1928014d4c0ec4eb052d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下面有$$4$$个判断：  ①互为相反数的两个数的绝对值相等；  ②如果$$n$$的绝对值等于$$n$$，则$$n$$一定为正数；  ③点$$M$$在数轴上距原点$$2$$个单位长度，且位于原点右侧．若将向左移动$$5$$个单位长度，则此点对应的值为$$-3$$；  ④两个数相加，它们的和一定大于其中一个加数．  其中，正确判断的个数为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①正确；  ②$$n$$为$$0$$时也满足要求，故错误；  ③正确；  ④如$$(-1)+(-2)=-3$$，$$-3\\textless{}-2$$且$$-3\\textless{}-1$$，故错误．  综上，正确的个数为两个．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "区分真假命题",
+    "knowledge_points": [
+     "区分真假命题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

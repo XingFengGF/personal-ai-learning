@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:05ce0a5cd40b4f1ab2dc36c13feee723",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a$$是方程$${{x}^{3}}+3x-1=0$$的一个实数根，则直线$$y=ax+1-a$$不经过．",
+   "options": [
+    {
+     "key": "A",
+     "text": "第一象限"
+    },
+    {
+     "key": "B",
+     "text": "第二象限"
+    },
+    {
+     "key": "C",
+     "text": "第三象限"
+    },
+    {
+     "key": "D",
+     "text": "第四象限"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$x\\leqslant 0$$时，$${{x}^{2}}+3x-1 ~\\textless{} ~0$$，此时$$x\\leqslant 0$$时，原方程无解，  当$$x\\geqslant \\frac{1}{3}$$时，$${{x}^{3}}+3x-1\\textgreater0$$时，此时原方程的实数根只能在$$\\left( 0,\\frac{1}{3} \\right)$$之间，因为$$a$$是方程$${{x}^{3}}+3x-1=0$$的一个实数根，所以$$0 ~\\textless{} ~a ~\\textless{} ~\\frac{1}{3}$$，对于相线$$y=ax+1-a$$，由于$$a\\textgreater0$$，$$1-a\\textgreater0$$，所以，直线不经过第四象限．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次函数基础",
+    "knowledge_points": [
+     "一次函数基础"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:5c32c3cb23154fcb821ffac061a3e73b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系中，横、纵坐标都是整数的点称为整点，已知$$k$$为整数，若函数$$y=2x-1$$与$$y=kx+k$$的图象的交点是整点，则$$k$$的值有（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解方程组$$\\left { \\begin{matrix}y=2x-1    y=kx+k   \\end{matrix} \\right.$$，  得$$x=\\frac{-1-k}{k-2}=-1-\\frac{3}{k-2}$$．  因为交点的横坐标$$x$$的值为整数（此时交点的纵坐标$$y$$也一定为整数），  则$$k-2$$应该是$$3$$的约数，  即$$k-2$$的值可以是$$1$$，$$-1$$，$$3$$，$$-3$$，  所以$$k$$的值可以是$$3$$，$$1$$，$$5$$，$$-1$$，共有$$4$$个．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次函数基础",
+    "knowledge_points": [
+     "一次函数基础"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:eddaf324d7854339aa4fb3872c104066",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "点$$(-7,m)$$和点$$(-8,n)$$都在直线$$y=-2x-6$$上，则$$m$$和$$n$$的大小关系是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$m\\textgreater n$$"
+    },
+    {
+     "key": "B",
+     "text": "$$m\\textless{}n$$"
+    },
+    {
+     "key": "C",
+     "text": "$$m=n$$"
+    },
+    {
+     "key": "D",
+     "text": "不能确定的"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为直线$$y=-2x-6$$的斜率$$k=-2\\textless{}0$$，  所以$$y$$随$$x$$的增大而减小．  由于$$-7\\textgreater-8$$，  所以$$m\\textless{}n$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次函数基础",
+    "knowledge_points": [
+     "一次函数基础"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

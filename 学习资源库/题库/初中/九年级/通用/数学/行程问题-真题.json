@@ -1,0 +1,344 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b6b18587f77a4a3fb4903bbe2e15486f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "元朝朱世杰的《算学启蒙》一书记载：“今有良马日行二百四十里，驽马日行一百五十里，驽马先行一十二日，问良马几何日追及之．”如图是两匹马行走路s关于行走的时间t和函数图象，则两图象交点P的坐标是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（32，4800）",
+    "expected": "（32，4800）"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意可得，150t＝240（t﹣12），"
+    },
+    {
+     "step": 2,
+     "text": "解得，t＝32，"
+    },
+    {
+     "step": 3,
+     "text": "则150t＝150×32＝4800，"
+    },
+    {
+     "step": 4,
+     "text": "∴点P的坐标为（32，4800），"
+    },
+    {
+     "step": 5,
+     "text": "故答案为（32，4800）．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "行程问题",
+    "knowledge_points": [
+     "行程问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bfa5fe0a97e8469f8c18f5e398d70878",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图(1)，公路上有A、B、C三个车站，一辆汽车从A站以速度v_{1}匀速驶向B站，到达B站后不停留，以速度v_{2}匀速驶向C站，汽车行驶路程y(千米)与行驶时间x(小时)之间的函数图象如图(2)所示．(1)当汽车在A、B两站之间匀速行驶时，求y与x之间的函数关系式及自变量的取值范围；​​​​​​​‌(2)求出v_{2}的值；(3)若汽车在某一段路程内刚好用50分钟行驶了90千米，求这段路程开始时x的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）y=100x，（0＜x＜3）；（2）120千米/小时；（3）这段路程开始时x的值是2.5小时．",
+    "values": [
+     "（1）y=100x，（0＜x＜3）；（2）120千米/小时；（3）这段路程开始时x的值是2.5小时．"
+    ],
+    "expected": "（1）y=100x，（0＜x＜3）；（2）120千米/小时；（3）这段路程开始时x的值是2.5小时．",
+    "reference": "（1）y=100x，（0＜x＜3）；（2）120千米/小时；（3）这段路程开始时x的值是2.5小时．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据图象可设汽车在A、B两站之间匀速行驶时，y与x之间的函数关系式为y=kx，"
+    },
+    {
+     "step": 2,
+     "text": "∵图象经过（1，100），"
+    },
+    {
+     "step": 3,
+     "text": "∴k=100，"
+    },
+    {
+     "step": 4,
+     "text": "∴y与x之间的函数关系式为y=100x，（0＜x＜3）；"
+    },
+    {
+     "step": 5,
+     "text": "（2）当y=300时，x=3，"
+    },
+    {
+     "step": 6,
+     "text": "4﹣3=1小时，420﹣300=120千米，"
+    },
+    {
+     "step": 7,
+     "text": "∴v_{2}=120千米/小时；"
+    },
+    {
+     "step": 8,
+     "text": "（3）设汽车在A、B两站之间匀速行驶x小时，则在汽车在B、C两站之间匀速行驶（ $\\frac {5}{6}$ ﹣x）小时，"
+    },
+    {
+     "step": 9,
+     "text": "由题意得，100x+120（ $\\frac {5}{6}$ ﹣x）=90，"
+    },
+    {
+     "step": 10,
+     "text": "解得x=0.5，"
+    },
+    {
+     "step": 11,
+     "text": "3﹣0.5=2.5小时．"
+    },
+    {
+     "step": 12,
+     "text": "答：这段路程开始时x的值是2.5小时．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "行程问题",
+    "knowledge_points": [
+     "行程问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:573847804afe4340ac2f9bc7bf6965a5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一辆快车从甲地开往乙地，一辆慢车从乙地开往甲地，两车同时出发，设慢车离乙地的距离为y_{1}（km），快车离乙地的距离为y_{2}（km），慢车行驶时间为x（h），两车之间的距离为S（km），y_{1}，y2与x的函数关系图象如图①所示，S与x的函数关系图象如图②所示：（1）图中的a=，b=．（2）求快车在行驶的过程中S关于x的函数关系式．（3）直接写出两车出发多长时间相距200km?​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）a=6, b= $\\frac {15}{4}$ ；（2） $S=\\begin{cases}-160x+600\\left ({0\\mathrm{\\leqslant }x<\\frac {15}{4}}\\right )\\\\160x-600\\left ({\\frac {15}{4}\\mathrm{\\leqslant }x<6}\\right )\\\\60x(6\\mathrm{\\leqslant }x\\mathrm{\\leqslant }10)\\end{cases}$  ；（3） $\\frac {5}{2}h$ 或5h",
+    "values": [
+     "（1）a=6, b= $\\frac {15}{4}$ ；（2） $S=\\begin{cases}-160x+600\\left ({0\\mathrm{\\leqslant }x<\\frac {15}{4}}\\right )\\\\160x-600\\left ({\\frac {15}{4}\\mathrm{\\leqslant }x<6}\\right )\\\\60x(6\\mathrm{\\leqslant }x\\mathrm{\\leqslant }10)\\end{cases}$  ；（3） $\\frac {5}{2}h$ 或5h"
+    ],
+    "expected": "（1）a=6, b= $\\frac {15}{4}$ ；（2） $S=\\begin{cases}-160x+600\\left ({0\\mathrm{\\leqslant }x<\\frac {15}{4}}\\right )\\\\160x-600\\left ({\\frac {15}{4}\\mathrm{\\leqslant }x<6}\\right )\\\\60x(6\\mathrm{\\leqslant }x\\mathrm{\\leqslant }10)\\end{cases}$  ；（3） $\\frac {5}{2}h$ 或5h",
+    "reference": "（1）a=6, b= $\\frac {15}{4}$ ；（2） $S=\\begin{cases}-160x+600\\left ({0\\mathrm{\\leqslant }x<\\frac {15}{4}}\\right )\\\\160x-600\\left ({\\frac {15}{4}\\mathrm{\\leqslant }x<6}\\right )\\\\60x(6\\mathrm{\\leqslant }x\\mathrm{\\leqslant }10)\\end{cases}$  ；（3） $\\frac {5}{2}h$ 或5h"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由s与x之间的函数的图像可知："
+    },
+    {
+     "step": 2,
+     "text": "当位于C点时，两车之间的距离增加变缓，由此可以得到a=6，"
+    },
+    {
+     "step": 3,
+     "text": "∵快车每小时行驶100千米，慢车每小时行驶60千米，两地之间的距离为600，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $b=600\\div (100+60)=\\frac {15}{4}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）∵从函数的图象上可以得到A、B、C、D点的坐标分别为：（0，600）、（ $\\frac {15}{4}$ ，0）、（6，360）、（10，600），"
+    },
+    {
+     "step": 6,
+     "text": "∴设线段AB所在直线解析式为：S=kx+b，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\begin{cases}b=600\\\\\\frac {15}{4}k+b=0\\end{cases}$"
+    },
+    {
+     "step": 8,
+     "text": "解得：k=-160，b=600，"
+    },
+    {
+     "step": 9,
+     "text": "设线段BC所在的直线的解析式为：S=kx+b，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\begin{cases}\\frac {15}{4}k+b=0\\\\6k+b=360\\end{cases}$"
+    },
+    {
+     "step": 11,
+     "text": "解得：k=160，b=-600，"
+    },
+    {
+     "step": 12,
+     "text": "设直线CD的解析式为：S=kx+b，"
+    },
+    {
+     "step": 13,
+     "text": "$\\begin{cases}6k+b=360\\\\10k+b=600\\end{cases}$"
+    },
+    {
+     "step": 14,
+     "text": "解得：k=60，b=0"
+    },
+    {
+     "step": 15,
+     "text": "∴ $S=\\begin{cases}-160x+600\\left ({0\\mathrm{\\leqslant }x<\\frac {15}{4}}\\right )\\\\160x-600\\left ({\\frac {15}{4}\\mathrm{\\leqslant }x<6}\\right )\\\\60x(6\\mathrm{\\leqslant }x\\mathrm{\\leqslant }10)\\end{cases}$"
+    },
+    {
+     "step": 16,
+     "text": "（3）当两车相遇前相距200km，"
+    },
+    {
+     "step": 17,
+     "text": "此时：S=-160x+600=200，解得： $x=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "当两车相遇后相距200km，"
+    },
+    {
+     "step": 19,
+     "text": "此时：S=160x-600=200，解得：x=5，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $x=\\frac {5}{2}$ 或5时两车相距200千米"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "行程问题",
+    "knowledge_points": [
+     "行程问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d812df7fab594c94b9786f0a85b9c1ef",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "甲乙两人同时登同一座山，甲乙两人距地面的高度 $y$ （米）与登山时间 $x$  （分）之间的函数图象如图所示，根据图象所提供的信息解答下列问题：（1）乙在提速前登山的速度是米／分钟，乙在 $A$  地提速时距地面的高度 $b$ 为米．（2）若乙提速后，乙比甲提前了9分钟到达山顶，请求出乙提速后 $y$  和 $x$  之间的函数关系式．（3）登山多长时间时，乙追上了甲，此时甲距 $C$  地的高度为多少米？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）15，30；（2） $y=30x-30$ ；（3）登山6.5分钟，乙追上了甲，此时甲距C地的高度为65米",
+    "values": [
+     "（1）15，30；（2） $y=30x-30$ ；（3）登山6.5分钟，乙追上了甲，此时甲距C地的高度为65米"
+    ],
+    "expected": "（1）15，30；（2） $y=30x-30$ ；（3）登山6.5分钟，乙追上了甲，此时甲距C地的高度为65米",
+    "reference": "（1）15，30；（2） $y=30x-30$ ；（3）登山6.5分钟，乙追上了甲，此时甲距C地的高度为65米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）乙在提速前登山的速度是 $15\\div 1=$ 15（米／分钟），乙在 $A$  地提速时距地面的高度 $b$ 为 $15\\times 2=$ 30 （米）；"
+    },
+    {
+     "step": 2,
+     "text": "（2）t=20-9=11，"
+    },
+    {
+     "step": 3,
+     "text": "设乙提速后的函数关系式为： $y=kx+b$ ，图象经过   $（2，30）{\\rm{\\;}}（11,300）$"
+    },
+    {
+     "step": 4,
+     "text": "则 $\\begin{cases}30=2k+b\\\\300=11k+b\\end{cases}$"
+    },
+    {
+     "step": 5,
+     "text": "解得： $k=30,b=-30$"
+    },
+    {
+     "step": 6,
+     "text": "所以乙提速后的关系式： $y=30x-30$  ．"
+    },
+    {
+     "step": 7,
+     "text": "（3）设甲的函数关系式为： $y=mx+n$  ，将点 $（0，100）$ 和点 $（20，300）$  代入，则  $\\begin{cases}{\\rm{n}}=100\\\\20m+n=300\\end{cases}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得： $m=10,n=100$"
+    },
+    {
+     "step": 9,
+     "text": "甲的函数关系式为： $y=10x+100$ ； 由题意得："
+    },
+    {
+     "step": 10,
+     "text": "$\\begin{cases}{\\rm{y}}=30x-30\\\\y=10x+100\\end{cases}$"
+    },
+    {
+     "step": 11,
+     "text": "解得： $x=6.5{\\rm{\\;}},y=165$ ，"
+    },
+    {
+     "step": 12,
+     "text": "相遇时甲距 $C$  地的高度为： $165﹣100=65$  （米）"
+    },
+    {
+     "step": 13,
+     "text": "答：登山6.5分钟，乙追上了甲，此时甲距C地的高度为65米."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "行程问题",
+    "knowledge_points": [
+     "行程问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:2481ca16aa1040a59b9de9463d8015a2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "船在江中顺水航行与逆水航行的速度之比为$$7:2$$，那么它在两港间往返一次的平均速度与顺水速度之比为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{7}{14}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{9}{14}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{2}{9}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{4}{9}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由已知条件可设船顺水航行的速度是$$7v$$，逆水航行的速度是$$2v$$，设两港之间的距离为$$s$$，则船往返一次的平均速度为$$\\frac{2s}{\\frac{s}{7v}+\\frac{s}{2v}}=\\frac{28}{9}v$$，从而平均速度与顺水速度之比为$$\\frac{28}{9}v:7v=\\frac{4}{9}$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "方程应用",
+    "knowledge_points": [
+     "方程应用"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

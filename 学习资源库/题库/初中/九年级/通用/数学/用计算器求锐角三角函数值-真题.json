@@ -1,0 +1,77 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:721fc875e47c4040a89e630ecb2e7da7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "要想使人安全地攀上斜靠在墙面上的梯子的顶端，梯子与地面所成的角α一般要满足50°⩽∠α⩽75°．如果现有一个长6m的梯子，那么（1）使用这个梯子最高可以安全攀上多高的墙？（结果精确到0.​​​​​​​‌1m）（2）当梯子底端距离墙面2.4m时，梯子与地面所成的锐角α等于多少？（结果精确到1°）这时人是否能够安全使用这个梯子？",
+   "options": [],
+   "answer": {
+    "value": "（1）约 $5.8{\\rm{m}}$ ；（2）约 $66{}^\\circ $ ，可以安全使用梯子",
+    "values": [
+     "（1）约 $5.8{\\rm{m}}$ ；（2）约 $66{}^\\circ $ ，可以安全使用梯子"
+    ],
+    "expected": "（1）约 $5.8{\\rm{m}}$ ；（2）约 $66{}^\\circ $ ，可以安全使用梯子",
+    "reference": "（1）约 $5.8{\\rm{m}}$ ；（2）约 $66{}^\\circ $ ，可以安全使用梯子"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）当∠BAC=75°时，梯子能安全使用且它的顶端最高；"
+    },
+    {
+     "step": 2,
+     "text": "在Rt△ABC中，有sin∠BAC= $\\frac {BC}{AB}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴BC=AB•sin∠BAC=6×sin75°≈5.8；"
+    },
+    {
+     "step": 4,
+     "text": "答：安全使用这个梯子时，梯子的顶端距离地面的最大高度BC约为5.8m；"
+    },
+    {
+     "step": 5,
+     "text": "（2）在Rt△ABC中，有cos∠BAC= $\\frac {AC}{AB}$ =0.4，"
+    },
+    {
+     "step": 6,
+     "text": "利用计算器求得∠BAC≈66°，"
+    },
+    {
+     "step": 7,
+     "text": "∵50°＜66°＜75°，"
+    },
+    {
+     "step": 8,
+     "text": "∴这时人能安全使用这个梯子．"
+    },
+    {
+     "step": 9,
+     "text": "答：人能够安全使用这个梯子．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "用计算器求锐角三角函数值",
+    "knowledge_points": [
+     "用计算器求锐角三角函数值",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

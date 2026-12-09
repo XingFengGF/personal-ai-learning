@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d9b553f18e4b450ab0f9f3ce00798e98",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "甲城市有2个景点 $A$ 、 $B$ ，乙城市由3个景点 $C$ 、 $D$ 、 $E$ ，从中随机选取景点游览，求下列事件的概率：(1)选取1个景点，恰好在甲城市；​​​​​​​‌(2)选取2个景点，恰好在同一个城市．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {2}{5}$(2) $\\frac {2}{5}$",
+    "values": [
+     "(1) $\\frac {2}{5}$(2) $\\frac {2}{5}$"
+    ],
+    "expected": "(1) $\\frac {2}{5}$(2) $\\frac {2}{5}$",
+    "reference": "(1) $\\frac {2}{5}$(2) $\\frac {2}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：随机选取1个景点，有5种等可能结果： $A$ 、 $B$ 、 $C$ 、 $D$ 、 $E$ ，其中恰好在甲城市的为 $A$ 、 $B$ 占2种，"
+    },
+    {
+     "step": 2,
+     "text": "∴恰好在甲城市的概率 $=\\frac {2}{5}$ ，即随机选取1个景点，恰好在甲城市的概率为 $\\frac {2}{5}$ ．"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：随机选取2个景点，共有10种等可能结果： $AB$ 、 $AC$ 、 $AD$ 、 $AE$ 、 $BC$ 、 $BD$ 、 $BE$ 、 $CD$ 、 $CE$ 、 $DE$ ，其中满足恰好在同一个城市的为： $AB$ 、 $CD$ 、 $CE$ 、 $DE$ ，占其中4种，"
+    },
+    {
+     "step": 4,
+     "text": "∴恰好在同一个城市的概率 $=\\frac {4}{10}=\\frac {2}{5}$ 即随机选取2个景点，恰好在同一个城市的概率为 $\\frac {2}{5}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列举法求概率",
+    "knowledge_points": [
+     "列举法求概率"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

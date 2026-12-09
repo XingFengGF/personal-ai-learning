@@ -1,0 +1,566 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:114daa27fb43402491017a5da305b166",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某校为举办风筝艺术节计划购买一批风筝．已知哪吒2系列风筝的单价比普通动物风筝的单价多35元，用1300元购买哪吒2系列风筝的数量与用600元购买普通动物风筝的数量相同．（1）求哪吒2系列风筝和普通动物风筝的单价；​​​​​​​‌（2）若购买150个风筝，哪吒2系列风筝的数量不少于普通动物风筝数量的 $\\frac {2}{3}$ ，问：购买哪吒2系列风筝的数量为多少时，学校花费最少．",
+   "options": [],
+   "answer": {
+    "value": "（1）哪吒2系列风筝的单价为65元，普通动物风筝的单价为30元；（2）购买哪吒2系列风筝60个，学校花费最少．",
+    "values": [
+     "（1）哪吒2系列风筝的单价为65元，普通动物风筝的单价为30元；（2）购买哪吒2系列风筝60个，学校花费最少．"
+    ],
+    "expected": "（1）哪吒2系列风筝的单价为65元，普通动物风筝的单价为30元；（2）购买哪吒2系列风筝60个，学校花费最少．",
+    "reference": "（1）哪吒2系列风筝的单价为65元，普通动物风筝的单价为30元；（2）购买哪吒2系列风筝60个，学校花费最少．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：（1）设哪吒2系列风筝的单价为 $x$ 元，则普通动物风筝的单价为 $\\left ({x-35}\\right )$ 元，"
+    },
+    {
+     "step": 2,
+     "text": "根据题意得 $\\frac {1300}{x}=\\frac {600}{x-35}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x=65$ ，"
+    },
+    {
+     "step": 4,
+     "text": "经检验， $x=65$ 是方程的解，也符合题意，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore x-35=65-35=30$ ，"
+    },
+    {
+     "step": 6,
+     "text": "答：哪吒2系列风筝的单价为65元，普通动物风筝的单价为30元；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：设购买哪吒2系列风筝 $m$ 个，学校花费 $W$ 元，则购买普通动物风筝 $\\left ({150-m}\\right )$ 个，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because $ 哪吒2系列风筝的数量不少于普通动物风筝数量的 $\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore m\\geqslant \\frac {2}{3}\\left ({150-m}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "解得 $m\\geqslant 60$ ，"
+    },
+    {
+     "step": 11,
+     "text": "根据题意得 $W=65m+30\\left ({150-m}\\right )=35m+4500$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\because 35>0$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $ 当 $m=60$ 时， $W$ 取最小值．"
+    },
+    {
+     "step": 14,
+     "text": "答：购买哪吒2系列风筝60个，学校花费最少．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "其他问题",
+    "knowledge_points": [
+     "其他问题",
+     "分式方程的实际应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dd1d4dba906b413c8176ff4ea81899d4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在某市中考体考前，某初三学生对自己某次实心球训练的录像进行分析，发现实心球飞行高度y（米）与水平距离x（米）之间的关系为 $y=-\\frac {1}{12}x{^{2}}+\\frac {2}{3}x+\\frac {5}{3}$ ，由此可知该生此次实心球训练的成绩为米．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "10",
+    "expected": "10"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：当 $y＝0$ 时， $y=-\\frac {1}{12}x{^{2}}+\\frac {2}{3}x+\\frac {5}{3}=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得， $x=-2$ （舍去）， $x=10$ ．"
+    },
+    {
+     "step": 3,
+     "text": "故答案为10．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "其他问题",
+    "knowledge_points": [
+     "其他问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e2e4d97f39d947c1b829925eb21dd1de",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "某班有50名学生，平均身高为166cm，其中20名女生的平均身高为163cm，则30名男生的平均身高为cm．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "168．",
+    "expected": "168．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设男生的平均身高为x，根据题意有："
+    },
+    {
+     "step": 2,
+     "text": "（20×163+30x）÷50 =166，"
+    },
+    {
+     "step": 3,
+     "text": "解得x=168（cm）．"
+    },
+    {
+     "step": 4,
+     "text": "故答案为168．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "其他问题",
+    "knowledge_points": [
+     "其他问题",
+     "加权平均数"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0c998024bd5640b6a4126c49da639d3e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在平面直角坐标系xOy中，直线y＝kx（k＞0）与双曲线y$=\\frac {2}{x}$ 的交于M（x_{1}，y_{1}），N（x_{2}，y_{2}）两点，则x_{1}•y_{2}的值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "−2",
+    "expected": "−2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵y=kx(k>0)图像关于(0，0)中心对称，"
+    },
+    {
+     "step": 2,
+     "text": "∵k>0，"
+    },
+    {
+     "step": 3,
+     "text": "∴图像经过一、三象限，"
+    },
+    {
+     "step": 4,
+     "text": "y$=\\frac {2}{x}$ 图像也关于(0，0)中心对称，"
+    },
+    {
+     "step": 5,
+     "text": "∵2>0，"
+    },
+    {
+     "step": 6,
+     "text": "∴图像经过一、三象限，"
+    },
+    {
+     "step": 7,
+     "text": "又∵M、N为y=kx与y$=\\frac {2}{x}$ 交点，"
+    },
+    {
+     "step": 8,
+     "text": "∴M、N也关于原点中心对称，且一个在第三象限，一个在第一象限，"
+    },
+    {
+     "step": 9,
+     "text": "∴M(x_{1}，  $\\frac {2}{x{{}_{1}}}$  )，N(−x_{1}， $-\\frac {2}{x{{}_{1}}}$ )，"
+    },
+    {
+     "step": 10,
+     "text": "∴x_{1}⋅y_{2}= $x{{}_{1}}\\cdot \\left ({-\\frac {2}{x{{}_{1}}}}\\right )$ =−2，"
+    },
+    {
+     "step": 11,
+     "text": "故答案为−2．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "其他问题",
+    "knowledge_points": [
+     "其他问题",
+     "反比例函数的图象",
+     "反比例函数的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:474f46795e104695a507d0a10d31c29b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "电子体重科读数直观又便于携带，为人们带来了方便．某综合实践活动小组设计了简易电子体重秤：制作一个装有踏板（踏板质量忽略不计）的可变电阻R_{1}，R_{1}与踏板上人的质量m之间的函数关系式为R_{1}＝km＋b（其中k，b为常数，0⩽m⩽120），其图象如图1所示；​​​​​​​‌图2的电路中，电源电压恒为8伏，定值电阻R0的阻值为30欧，接通开关，人站上踏板，电压表显示的读数为U0 ，该读数可以换算为人的质量m，温馨提示：①导体两端的电压U，导体的电阻R，通过导体的电流I，满足关系式I＝ $\\frac {U}{R}$ ；②串联电路中电流处处相等，各电阻两端的电压之和等于总电压．（1）求k，b的值；（2）求R_{1}关于U_{0}的函数解析式；（3）用含U_{0}的代数式表示m；（4）若电压表量程为0~6伏，为保护电压表，请确定该电子体重秤可称的最大质量．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\begin{cases}b=240\\\\k=-2\\end{cases}$ ；（2） $R{{}_{1}}=\\frac {240}{U{{}_{0}}}-30$ ；I（3） $m=135-\\frac {120}{U{{}_{0}}}$ ；（4）该电子体重秤可称的最大质量为115千克．",
+    "values": [
+     "（1） $\\begin{cases}b=240\\\\k=-2\\end{cases}$ ；（2） $R{{}_{1}}=\\frac {240}{U{{}_{0}}}-30$ ；I（3） $m=135-\\frac {120}{U{{}_{0}}}$ ；（4）该电子体重秤可称的最大质量为115千克．"
+    ],
+    "expected": "（1） $\\begin{cases}b=240\\\\k=-2\\end{cases}$ ；（2） $R{{}_{1}}=\\frac {240}{U{{}_{0}}}-30$ ；I（3） $m=135-\\frac {120}{U{{}_{0}}}$ ；（4）该电子体重秤可称的最大质量为115千克．",
+    "reference": "（1） $\\begin{cases}b=240\\\\k=-2\\end{cases}$ ；（2） $R{{}_{1}}=\\frac {240}{U{{}_{0}}}-30$ ；I（3） $m=135-\\frac {120}{U{{}_{0}}}$ ；（4）该电子体重秤可称的最大质量为115千克．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）把（0，240），（120，0）代入R_{1}＝km＋b，得 $\\begin{cases}240=b\\\\0=120k+b\\end{cases}$ ，解得： $\\begin{cases}b=240\\\\k=-2\\end{cases}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "（2）∵ $\\frac {U{{}_{0}}}{30}=\\frac {8-U{{}_{0}}}{R{{}_{1}}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $R{{}_{1}}=\\frac {240}{U{{}_{0}}}-30$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（3）由（1）可知： $\\begin{cases}b=240\\\\k=-2\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴R_{1}＝ $-2$m＋240，"
+    },
+    {
+     "step": 6,
+     "text": "又∵ $R{{}_{1}}=\\frac {240}{U{{}_{0}}}-30$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {240}{U{{}_{0}}}-30$ = $-2$m＋240，即： $m=135-\\frac {120}{U{{}_{0}}}$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（4）∵电压表量程为0~6伏，"
+    },
+    {
+     "step": 9,
+     "text": "∴当 $U{{}_{0}}=6$ 时， $m=135-\\frac {120}{6}=115$"
+    },
+    {
+     "step": 10,
+     "text": "答：该电子体重秤可称的最大质量为115千克．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "其他问题",
+    "knowledge_points": [
+     "其他问题",
+     "反比例函数的应用",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:79f3aa157de348a19f0152811f798cee",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "向阳村2010年的人均收入为12000元，2012年的人均收入为14520元，求人均收入的年平均增长率．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "10%．",
+    "values": [
+     "10%．"
+    ],
+    "expected": "10%．",
+    "reference": "10%．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设这两年的平均增长率为x，"
+    },
+    {
+     "step": 2,
+     "text": "由题意得： $12000(1+x){^{2}}=14520$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x{{}_{1}}=-2.1$ （不合题意舍去）， $x{{}_{2}}=0.1=10\\%$ ．"
+    },
+    {
+     "step": 4,
+     "text": "答：这两年的平均增长率为10%．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "其他问题",
+    "knowledge_points": [
+     "其他问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3028e7fd13424fffb1d6aea328b65afb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "综合实践草莓种植大棚的设计生活背景草莓种植大棚是一种具有保温性能的框架结构．如图示，一般使用钢结构作为骨架，上面覆上一层或多层塑料膜，这样就形成了一个温室空间．建立模型如图，已知某草莓园的种植大棚横截面由抛物线 $APB$ 和矩形 $OABC$ ，其中点 $P$ 为抛物线的顶点，大棚最高处离地面 $4{\\rm{m}}$ ，宽 $OC=8{\\rm{m}}{\\rm \\mathit{，}}$  $OA=2{\\rm{m}}$ ．现以点 $O$ 为坐标原点， $OC$ 所在直线为 $x$ 轴， $OA$ 所在直线为 $y$ 轴建立平面直角坐标系．任务一求抛物线 $APB$ 的解析式．任务二已知，照明灯 $E、F$ 到地面的距离均为 $3{\\rm{m}}{\\rm \\mathit{，}}$ 求灯 $E、F$ 之间的水平距离．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "任务一： $y=-\\frac {1}{8}(x-4){^{2}}-4$ ；任务二： $4\\sqrt {2}{\\rm{m}}$ ．",
+    "values": [
+     "任务一： $y=-\\frac {1}{8}(x-4){^{2}}-4$ ；任务二： $4\\sqrt {2}{\\rm{m}}$ ．"
+    ],
+    "expected": "任务一： $y=-\\frac {1}{8}(x-4){^{2}}-4$ ；任务二： $4\\sqrt {2}{\\rm{m}}$ ．",
+    "reference": "任务一： $y=-\\frac {1}{8}(x-4){^{2}}-4$ ；任务二： $4\\sqrt {2}{\\rm{m}}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：任务一：由题意得抛物线的顶点为 $\\left ({4,4}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴设抛物线的解析式为 $y=a{\\left({x-4}\\right)^{2}}+4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "又∵抛物线过 $(0,2)$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $2=16a+4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $a=-\\frac {1}{8}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴抛物线的解析式为 $y=-\\frac {1}{8}{\\left({x-4}\\right)^{2}}+4$ ；"
+    },
+    {
+     "step": 7,
+     "text": "任务二：当 $y=3$ 时，即 $-\\frac {1}{8}{\\left({x-4}\\right)^{2}}+4=3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得： $x=4\\pm 2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $E、F$ 的横坐标分别为 $4-2\\sqrt {2}$ ， $4+2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $EF=4\\sqrt {2}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "答：两灯间的水平距离为 $4\\sqrt {2}{\\rm{m}}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "其他问题",
+    "knowledge_points": [
+     "其他问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b3acbdac2e2249b0ae63d25186123507",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "人工智能与实体经济融合能够引领产业转型，提升人们生活品质．某科创公司计划投入一笔资金购进 $\\mathrm{A}$ 、 $B$ 两种型号的芯片．已知购进2片 $\\mathrm{A}$ 型芯片和1片 $B$ 型芯片共需900元，购进1片 $\\mathrm{A}$ 型芯片和3片 $B$ 型芯片共需950元．(1)求购进1片 $\\mathrm{A}$ 型芯片和1片 $B$ 型芯片各需多少元？(2)若该科创公司计划购进 $\\mathrm{A}$ 、 $B$ 两种型号的芯片共10万片，根据生产的需要，购进 $\\mathrm{A}$ 型芯片的数量不低于 $B$ 型芯片数量的4倍，问该公司如何购买芯片所需资金最少？最少资金是多少万元？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)购进1片 $\\mathrm{A}$ 型芯片需 $350$ 元，购进1片 $B$ 型芯片需 $200$ 元；(2)该公司购买 $\\mathrm{A}$ 型芯片8万片， $B$ 型芯片2万片所需资金最少,最少资金是 $3200$ 万元",
+    "values": [
+     "(1)购进1片 $\\mathrm{A}$ 型芯片需 $350$ 元，购进1片 $B$ 型芯片需 $200$ 元；(2)该公司购买 $\\mathrm{A}$ 型芯片8万片， $B$ 型芯片2万片所需资金最少,最少资金是 $3200$ 万元"
+    ],
+    "expected": "(1)购进1片 $\\mathrm{A}$ 型芯片需 $350$ 元，购进1片 $B$ 型芯片需 $200$ 元；(2)该公司购买 $\\mathrm{A}$ 型芯片8万片， $B$ 型芯片2万片所需资金最少,最少资金是 $3200$ 万元",
+    "reference": "(1)购进1片 $\\mathrm{A}$ 型芯片需 $350$ 元，购进1片 $B$ 型芯片需 $200$ 元；(2)该公司购买 $\\mathrm{A}$ 型芯片8万片， $B$ 型芯片2万片所需资金最少,最少资金是 $3200$ 万元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设购进1片 $\\mathrm{A}$ 型芯片需 $x$ 元，购进1片 $B$ 型芯片需 $y$ 元，"
+    },
+    {
+     "step": 2,
+     "text": "由题意得： $\\begin{cases}2x+y=900\\\\x+3y=950\\end{cases}$ ，解得： $\\begin{cases}x=350\\\\y=200\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "答：购进1片 $\\mathrm{A}$ 型芯片需 $350$ 元，购进1片 $B$ 型芯片需 $200$ 元；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：设购进 $\\mathrm{A}$ 型芯片的数量为 $a$ 万片，则购进 $B$ 型芯片数量为 $\\left ({10-a}\\right )$ 万片，"
+    },
+    {
+     "step": 5,
+     "text": "由题意得： $a\\geqslant 4\\left ({10-a}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得； $a\\geqslant 8$ ，"
+    },
+    {
+     "step": 7,
+     "text": "令购买芯片所需资金为 $w$ ，"
+    },
+    {
+     "step": 8,
+     "text": "则 $w=350a+200\\left ({10-a}\\right )=150a+2000$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because 150>0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore w$ 随 $a$ 的增大而增大，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $ 当 $a=8$ 时， $w$ 最小，最小值为 $150\\times 8+2000=3200$ 万元，"
+    },
+    {
+     "step": 12,
+     "text": "$10-a=2$ 万片，"
+    },
+    {
+     "step": 13,
+     "text": "答：该公司购买 $\\mathrm{A}$ 型芯片8万片， $B$ 型芯片2万片所需资金最少,最少资金是 $3200$ 万元"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "其他问题",
+    "knowledge_points": [
+     "其他问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

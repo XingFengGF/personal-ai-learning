@@ -1,0 +1,70 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fdae4cd2187645a5bc193903b165c8e4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知实数k，现有甲、乙、丙、丁四人对关于x的方程 $kx{^{2}}-(k+2)x+\\frac {1}{4}k=0$ 进行了讨论：甲说：这一定是关于x的一元二次方程；​​​​​​​‌    乙说：这有可能是关于x的一元一次方程；丙说：当 $k\\geqslant -1$ 时，该方程有实数根；    丁说：只有当 $k\\geqslant -1$ 且 $k\\ne 0$ 时，该方程有实数根．正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "乙和丙说的对"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：当 $k=0$ 时， $kx{^{2}}-(k+2)x+\\frac {1}{4}k=0$ 为一元一次方程，故甲的说法错误，乙的说法正确；"
+    },
+    {
+     "step": 2,
+     "text": "①当 $k=0$ 时，方程为 $-2x=0$ ，此时方程的根为 $x=0$ ，即k可以取0；"
+    },
+    {
+     "step": 3,
+     "text": "②当 $k\\ne 0$ 时，方程为一元二次方程，当 $Δ\\geqslant 0$ 时，方程有实数根，即 ${\\left({k+2}\\right)^{2}}-4\\times \\frac {1}{4}k\\geqslant 0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得 $k\\geqslant -1$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore k\\geqslant -1$ 且 $k\\ne 0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "综上所述：当 $k\\geqslant -1$ 时，方程有实数根，故丙的说法正确，丁的说法错误，"
+    },
+    {
+     "step": 7,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的定义",
+    "knowledge_points": [
+     "一元一次方程的定义",
+     "一元二次方程的定义",
+     "一元二次方程根的判别式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

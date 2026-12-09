@@ -1,0 +1,392 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f2ea5c40517640cf8114ba2f97c00157",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在 $\\vartriangle ABC$ 中，点D是 $\\vartriangle ABC$ 的边 $BC$ 的中点．（1）如图1，连接 $AD$ ，过点D作 $DE⊥AB$ 交 $AB$ 延长线于点E，若 $\\vartriangle ABC$ 的面积是 ${\\rm 12，}AB=4$ ，求线段 $DE$ 的长；​​​​​​​‌（2）如图2，点F是线段 $AC$ 上一点，连接 $FD$ 并延长交 $AB$ 延长线于G．若 $CF=AB$ ， $\\angle AFD=\\angle ABD$ ，求证： $DG=DF+BC$ ；（3）如图3，点M是 $AB$ 延长线上一点，连接 $CM$ ，连接 $DM$ ，点H为 $DM$ 所在直线上一点，连接 $CH$ ，将 $\\vartriangle BCH$ 沿 $CH$ 翻折至 $\\vartriangle ABC$ 所在平面内得到 $\\vartriangle B{^{\\prime }}CH$ ，连接 $B^{′}M$ ，若 $\\frac {BC}{MC}=\\frac {5}{6}$ ，当线段 $B^{′}M$ 最大时，直接写出 $\\frac {DH}{MH}$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $DE=3$（2）见详解（3） $\\frac {5}{12}$",
+    "values": [
+     "（1） $DE=3$（2）见详解（3） $\\frac {5}{12}$"
+    ],
+    "expected": "（1） $DE=3$（2）见详解（3） $\\frac {5}{12}$",
+    "reference": "（1） $DE=3$（2）见详解（3） $\\frac {5}{12}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵点D是 $\\vartriangle ABC$ 的边 $BC$ 的中点，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $BD=CD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\vartriangle ABC$ 的面积是12，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $S{{}_{△ABD}}=\\frac {1}{2}S{{}_{△ABC}}=6$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵过点D作 $DE⊥AB$ 交 $AB$ 延长线于点 ${\\rm \\mathit{E}，}AB=4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\frac {1}{2}AB\\cdot DE=6$ ，即 $\\frac {1}{2}\\times 4\\times DE=6$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $DE=3$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）证明：如图，在 $DG$ 上取一点 $E$ ，使得 $DF=DE$ ，连接 $BE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵点D是 $\\vartriangle ABC$ 的边 $BC$ 的中点，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $BD=CD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "在 $\\vartriangle CDF$ 和 $\\vartriangle BDE$ 中，"
+    },
+    {
+     "step": 13,
+     "text": "$\\begin{cases}DF=DE\\\\\\angle CDF=\\angle BDE\\\\CD=BD\\end{cases}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\vartriangle CDF≌\\vartriangle BDE\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $BE=CF$ ， $\\angle CFD=\\angle BED$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $CF=AB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AB=BE$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $\\angle C+\\angle A+\\angle ABD=180{}\\degree $ ， $\\angle G+\\angle A+\\angle AFD=180{}\\degree $ ， $\\angle AFD=\\angle ABD$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle A=\\angle G$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $\\angle CFD+\\angle AFD=180{}\\degree $ ， $\\angle BED+\\angle BEG=180{}\\degree $ ， $\\angle CFD=\\angle BED$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle AFD=\\angle BEG$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $\\angle AFD=\\angle ABD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $∠BEG=∠ABD$ ，"
+    },
+    {
+     "step": 24,
+     "text": "在 $\\vartriangle ABC$ 和 $\\vartriangle BEG$ 中，"
+    },
+    {
+     "step": 25,
+     "text": "$\\begin{cases}\\angle ABC=\\angle BEG\\\\\\angle C=\\angle G\\\\AB=BE\\end{cases}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\vartriangle ABC≌\\vartriangle BEG\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $EG=BC$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $DG=DE+EG=DF+BC$ ；"
+    },
+    {
+     "step": 29,
+     "text": "（3）解：∵ $\\frac {BC}{MC}=\\frac {5}{6}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴设 $BC=5a$ ，则 $MC=6a$ ，"
+    },
+    {
+     "step": 31,
+     "text": "由折叠的性质可得： $B^{′}C=BC=5a$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴点 $B^{′}$ 在以 $C$ 为圆心， $5a$ 为半径的圆上，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $CM+B^{′}C\\geqslant B^{′}M$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴当 $C$ 、 $M$ 、 $B^{′}$ 在同一直线上时， $B^{′}M$ 最大，为 $B^{′′}M$ ，"
+    },
+    {
+     "step": 36,
+     "text": "连接 $BB^{′′}$ ，作 $BB^{′′}$ 的垂直平分线交直线 $DM$ 于 $H^{′}$ ，连接 $B^{′′}H^{′}$ 、 $BH^{′}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "由折叠的性质可得： $S{{}_{\\vartriangle B^{′′}CH^{′}}}=S{{}_{\\vartriangle BCH^{′}}}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∵点D是 $\\vartriangle ABC$ 的边 $BC$ 的中点，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $BD=CD$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $S{{}_{\\vartriangle BDH^{′}}}=S{{}_{\\vartriangle CDH^{′}}}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $S{{}_{\\vartriangle B^{′′}CH^{′}}}=S{{}_{\\vartriangle BCH^{′}}}=2S{{}_{\\vartriangle CDH^{′}}}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "设点 $H^{′}$ 到直线 $CM$ 的距离为 $h$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∵ $S{{}_{\\vartriangle B^{′′}CH^{′}}}=\\frac {1}{2}B^{′′}C\\cdot h$ ， $S{{}_{\\vartriangle MCH^{′}}}=\\frac {1}{2}CM\\cdot h$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\frac {S{{}_{\\vartriangle B^{′′}CH^{′}}}}{S{{}_{\\vartriangle MCH^{′}}}}=\\frac {\\frac {1}{2}B^{′′}C\\cdot h}{=\\frac {1}{2}CM\\cdot h}=\\frac {B^{′′}C}{CM}=\\frac {5a}{6a}=\\frac {5}{6}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\frac {2S{{}_{\\vartriangle CDH^{′}}}}{S{{}_{\\vartriangle CDH^{′}}}+S{{}_{\\vartriangle CDM}}}=\\frac {5}{6}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $S{{}_{\\vartriangle CDM}}=\\frac {7}{5}S{{}_{\\vartriangle CDH^{′}}}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "设点 $C$ 到直线 $DM$ 的距离为 $h{{}_{1}}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∵ $S{{}_{\\vartriangle CDH^{′}}}=\\frac {1}{2}DH^{′}{\\cdot }h{{}_{1}}$ ， $S{{}_{\\vartriangle MCH^{′}}}=\\frac {1}{2}MH^{′}{\\cdot }h{{}_{1}}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $\\frac {DH^{′}}{MH^{′}}=\\frac {S{{}_{\\vartriangle CDH^{′}}}}{S{{}_{\\vartriangle MCH^{′}}}}=\\frac {S{{}_{\\vartriangle CDH^{′}}}}{S{{}_{\\vartriangle CDH^{′}}}+S{{}_{\\vartriangle CDM}}}=\\frac {S{{}_{\\vartriangle CDH^{′}}}}{S{{}_{\\vartriangle CDH^{′}}}+\\frac {7}{5}S{{}_{\\vartriangle CDH^{′}}}}=\\frac {5}{12}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "即 $\\frac {DH}{MH}=\\frac {5}{12}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三角形的中线",
+    "knowledge_points": [
+     "三角形的中线",
+     "全等三角形的判定与性质",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2526682a370f43cea78e7df65ccedace",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在等边 $\\vartriangle ABC$ 中，边 $AB=8$ 厘米，若动点 $P$ 从点 $C$ 开始，按 $C\\to B\\to A\\to C$ 的路径运动，且速度为1厘米/秒，设点 $P$ 的运动时间为 $t$ 秒．（1）当 $t=4$ 时，判断 $AP$ 与 $BC$ 的位置关系，并说明理由；​​​​​​​‌（2）当 $\\mathrm{△}PBC$ 的面积为 $\\vartriangle ABC$ 面积的一半时，求 $t$ 的值；（3）另有一点 $Q$ ，从点 $C$ 开始，按 $C\\to A\\to B\\to C$ 的路径运动，且速度为2厘米/秒，若 $P$ 、 $Q$ 两点同时出发，当 $P$ 、 $Q$ 中有一点到达终点时，另一点也停止运动．当 $t$ 为何值时，直线 $PQ$ 把 $\\vartriangle ABC$ 的周长分成相等的两部分．",
+   "options": [],
+   "answer": {
+    "value": "（1） $AP\\bot BC$ ，理由见详解（2）t的值为12秒或20秒（3）4秒或12秒",
+    "values": [
+     "（1） $AP\\bot BC$ ，理由见详解（2）t的值为12秒或20秒（3）4秒或12秒"
+    ],
+    "expected": "（1） $AP\\bot BC$ ，理由见详解（2）t的值为12秒或20秒（3）4秒或12秒",
+    "reference": "（1） $AP\\bot BC$ ，理由见详解（2）t的值为12秒或20秒（3）4秒或12秒"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $AP\\bot BC$ ，理由如下："
+    },
+    {
+     "step": 2,
+     "text": "如图：当 $t=4$ 秒时， $CP=4\\times 1=4{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵在等边 $\\vartriangle ABC$ 中， $AB=8{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $BC=AB=8{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴此时P为 $BC$ 的中点，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AP$ 为等边 $\\vartriangle ABC$ 的中线，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AP\\bot BC$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：∵由题意得： $S{{}_{\\vartriangle PBC}}=\\frac {1}{2}S{{}_{\\vartriangle ABC}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴如图：当P为AB中点时，满足题意，"
+    },
+    {
+     "step": 12,
+     "text": "此时，P点运动路程为： $BC+BP=8+4=12$   ${\\rm (cm)}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴P点运动时间为： $12\\div 1=12$  (秒)；"
+    },
+    {
+     "step": 14,
+     "text": "如图：当P为 $AC$ 中点时，满足题意，"
+    },
+    {
+     "step": 16,
+     "text": "此时，P点运动路程为： $BC+AB+AP=8+{{8}}+4=20{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴P点运动的时间为： $20\\div 1=20$  (秒)．"
+    },
+    {
+     "step": 18,
+     "text": "∴综上，t的值为12秒或20秒．"
+    },
+    {
+     "step": 19,
+     "text": "（3）解：∵点P的速度为1厘米/秒，点Q的速度为2厘米/秒，"
+    },
+    {
+     "step": 20,
+     "text": "∴如图：当 $0<t\\leqslant 4$ 时，点P在 $BC$ 上，点Q在 $AC$ 上，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $PC+CQ=t+2t=3t{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because PC+CQ=\\frac {1}{2}\\left ({AB+AC+BC}\\right )=12{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $3t=12$ ，解得： $t=4$ ，符合 $0<t\\leqslant 4$ ；"
+    },
+    {
+     "step": 25,
+     "text": "当 $4<t\\leqslant 8$ 时，点Q在 $AB$ 上，点P在 $BC$ 上，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore BP=\\left ({8-t}\\right ){\\rm{c}}{\\rm{m}}$ ， $BQ=\\left ({16-2t}\\right ){\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because BQ+BP=\\frac {1}{2}\\left ({AB+AC+BC}\\right )=12{\\rm{c}}{\\rm{m}}$ ．"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\left ({8-t}\\right )+\\left ({16-2t}\\right )=12$ ，解得： $t=4$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴不符合 $4<t\\leqslant 8$ ，舍去；"
+    },
+    {
+     "step": 31,
+     "text": "当 $8<t\\leqslant 12$ 时，点Q在 $BC$ 上，点P在 $AB$ 上，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $BP=\\left ({t\\mathrm{-}8}\\right ){\\rm{c}}{\\rm{m}}{\\rm{，}}BQ=\\left ({2t\\mathrm{-}{{1}}{{6}}}\\right ){\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\because BP+BQ=\\frac {1}{2}\\left ({AB+AC+BC}\\right )=12{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $t-8+2t-16=12$ ，解得： $t=12$ ，符合 $8<t\\leqslant 12$ ．"
+    },
+    {
+     "step": 36,
+     "text": "∴综上，符合条件的t的值为：4秒或12秒．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "三角形的中线",
+    "knowledge_points": [
+     "三角形的中线",
+     "等边三角形的性质",
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

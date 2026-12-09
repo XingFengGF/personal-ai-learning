@@ -1,0 +1,98 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2ea499eb2e2e44219092ec12e9283ea4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "在图所示的电路中，电阻R_{1}、R_{2}的阻值相等，开关S闭合后，电路正常工作，电流表和电压表的示数分别为I_{0}和U_{0}。​​​​​​​‌一段时间后，观察到其中一个电表示数突然变大，已知电路中仅有一处故障，且只发生在电阻R_{1}、R_{2}上，请根据以上信息写出两电表示数及相对应的故障。",
+   "options": [],
+   "answer": {
+    "value": "见解析",
+    "values": [
+     "见解析"
+    ],
+    "expected": "见解析",
+    "reference": "见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，R_{1}R_{2}串联，电压表测R_{2}两端电压，电流表测电路中电流。因为电阻R_{1}、R_{2}的阻值相等，电流表和电压表的示数分别为I_{0}和U_{0}，即R_{2}两端电压为U_{0}，同时R_{1}两端电压为U_{0}，电源电压为2U_{0}。一段时间后，观察到其中一个电表示数突然变大，已知电路中仅有一处故障，且只发生在电阻R_{1}、R_{2}上。"
+    },
+    {
+     "step": 2,
+     "text": "若R_{1}断路，电压表、电流表示数均为0，不符合题意；若R_{2}断路，电压表测电源电压，变大至2U_{0}，电流表示数为0，符合题意；若R_{1}短路，电压表测电源电压，变大至2U_{0}，电路中总电阻减小为原来的一半，电流表示数变大至2I_{0}，不符合题意；若R_{2}短路，电压表并联在导线两端，示数为0，电路中总电阻减小为原来的一半，电流表示数变大至2I_{0}，符合题意。"
+    },
+    {
+     "step": 3,
+     "text": "综上：若电压表示数为2U_{0}，电流表示数为0，则电阻R_{2}断路；若电压表示数为0，电流表示数为2I_{0}，则电阻R_{2}短路。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "应用欧姆定律进行电路故障分析",
+    "knowledge_points": [
+     "应用欧姆定律进行电路故障分析",
+     "电流表、电压表在判断电路故障中的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a663445722784f8a94a339d5889ca529",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "在如图所示的电路中，R_{1}、R_{2}为定值电阻且阻值相等，电源电压为U且不变。​​​​​​​‌闭合开关S后，电路正常工作，电流表示数为I。一段时间后观察到仅有一个电表示数变小。已知电路中只有一处故障，且发生在电阻R_{1}或R_{2}上。请写出两电表的示数及其对应的故障。",
+   "options": [],
+   "answer": {
+    "value": "V表示数为0，A表示数为2I，R_{2}短路；V表示数为U，A表示数为0，R_{2}断路",
+    "expected": "V表示数为0，A表示数为2I，R_{2}短路；V表示数为U，A表示数为0，R_{2}断路"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意可知，电压表测的是R_{2}两端的电压；假设R_{1}短路，那么电压表测的是电源电压，电压表的示数变大，根据 $I=\\frac {U}{R}$ 可知，电路中的总电阻变小，那么电流变大，即电流表的示数变大，两电表的示数都变大，这与题意不符合，故不可能是R_{1}短路；假设R_{1}断路，那么没有电流流过R_{1}、R_{2}和电流表，电流表示数为零，电压表的示数也为零，即两表的示数都变小，这与题意不符合，故不可能是R_{1}断路；假设R_{2}短路，那么电压表的示数变小，变为零，电路中的总电阻变小，根据 $I=\\frac {U}{R}$ 可知，电流变大，这与题意相符合，由题意可知 $I=\\frac {U}{2R}$ ，而R_{2}短路后"
+    },
+    {
+     "step": 2,
+     "text": "$I{^{^{′}}}=\\frac {U}{R}=2I$"
+    },
+    {
+     "step": 3,
+     "text": "即电流表的示数是2I；假设R_{2}断路，那么没有电流流过电流表，电流表示数变小为零，电压表测的是电源电压U，电压示数变大，这与题意相符合。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "应用欧姆定律进行电路故障分析",
+    "knowledge_points": [
+     "应用欧姆定律进行电路故障分析",
+     "电流表、电压表在判断电路故障中的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:7e27544af0044292b5d9bcede847ed9b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$x=\\frac{\\sqrt{5}-3}{2}$$，则代数式$$x\\left( x+1 \\right)\\left( x+2 \\right)\\left( x+3 \\right)$$的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：$$\\because x=\\frac{\\sqrt{5}-3}{2}$$，  $$\\therefore 2x=\\sqrt{5}-3$$，  $$2x+3=\\sqrt{5}$$  $${{\\left( 2x+3 \\right)}^{2}}={{\\left( \\sqrt{5} \\right)}^{2}}$$，  $$4{{x}^{2}}+12x+9=5$$，  $$\\therefore {{x}^{2}}+3x=-1$$，  $$\\therefore $$原式$$=\\left( {{x}^{2}}+3x \\right)\\left( {{x}^{2}}+3x+2 \\right)$$  $$=-1\\times \\left( -1+2 \\right)$$  $$=-1$$；  故选：$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式化简求值",
+    "knowledge_points": [
+     "二次根式化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:c9395fc2390c452eb1c5f6f490bedc7e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$\\sqrt[3]{3}{{\\left( \\sqrt[3]{\\frac{4}{9}}-\\sqrt[3]{\\frac{2}{9}}+\\sqrt[3]{\\frac{1}{9}} \\right)}^{-1}}$$可以化简成（~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\sqrt[3]{3}\\left( \\sqrt[3]{2}+1 \\right)$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\sqrt[3]{3}\\left( \\sqrt[3]{2}-1 \\right)$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\sqrt[3]{2}-1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\sqrt[3]{2}+1$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式$$={{3}^{\\frac{1}{3}}}{{\\left( \\frac{1}{9} \\right)}^{-\\frac{1}{3}}}{{\\left( {{2}^{\\frac{2}{3}}}-{{2}^{\\frac{1}{3}}}+1 \\right)}^{-1}}$$  $$=3\\left[ \\frac{{{\\left( {{2}^{\\frac{1}{3}}} \\right)}^{3}}+1}{{{2}^{\\frac{1}{3}}}+1} \\right]^{-1}$$  $$={{2}^{\\frac{1}{3}}}+1$$  $$=\\sqrt[3]{2}+1$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式化简求值",
+    "knowledge_points": [
+     "二次根式化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:5d3adc2a63984a488b0222d7d96fc126",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a+b=2$$，$$\\frac{{{(1-a)}^{2}}}{b}+\\frac{{{(1-b)}^{2}}}{a}=-4$$，则$$ab$$的值为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-\\frac{1}{2}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{1}{2}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$\\frac{{{(1-a)}^{2}}}{b}+\\frac{{{(1-b)}^{2}}}{a}=-4$$可得$$a{{(1-a)}^{2}}+b{{(1-b)}^{2}}=-4ab$$，  即$$(a+b)-2({{a}^{2}}+{{b}^{2}})+{{a}^{3}}+{{b}^{3}}+4ab=0$$，  即$$2-2({{a}^{2}}+{{b}^{2}})+2({{a}^{2}}-ab+{{b}^{2}})+4ab=0$$，  即$$2-2ab+4ab=0$$，  所以$$ab=-1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二元二次方程（组）",
+    "knowledge_points": [
+     "二元二次方程（组）"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

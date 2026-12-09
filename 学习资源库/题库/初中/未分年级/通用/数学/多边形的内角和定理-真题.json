@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:4d3afa6f7a8e4b07a4fab7c8168dd442",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个凸四边形的四个内角可以（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "都是锐角"
+    },
+    {
+     "key": "B",
+     "text": "都是直角"
+    },
+    {
+     "key": "C",
+     "text": "都是钝角"
+    },
+    {
+     "key": "D",
+     "text": "有三个是直角，另一个是锐角或钝角"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "凸四边形的四个内角的和是$$360{}^{}\\circ $$．  若四个内角都是锐角，则内角和小于$$360{}^{}\\circ $$；  若四个内角都是钝角，则内角和大于$$360{}^{}\\circ $$；  若有三个是直角，另一个是锐角或钝角，则内角和不为$$360{}^{}\\circ $$；  若四个内角都是直角，则内角和等于$$360{}^{}\\circ $$，这时可以构成凸四边形，符合题意．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "多边形的内角和定理",
+    "knowledge_points": [
+     "多边形的内角和定理"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

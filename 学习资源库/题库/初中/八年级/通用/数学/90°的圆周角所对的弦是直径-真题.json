@@ -1,0 +1,203 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5e84a9a21dd541c2a2200d28a6546984",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在 $\\vartriangle ABC$ 中， $∠ACB=90{}\\degree $ ，点D是边 $AB$ 上一动点，点E是直线 $AC$ 上的点，且 $∠CDE=45{}\\degree $ ．（1）如图1，若 $∠B=30{}\\degree $ ， $DE{\\rm{/\\mskip-4mu/}}BC$ ，且 $AE=1$ ，求线段 $CD$ 的长；​​​​​​​‌（2）如图2，若 $BC=BD$ ， $DE$ 的延长线交 $BC$ 的延长线于点F，求证： $CF=AC+AD$ ；（3）如图3，若 $AC=BC$ ，且 $BC=4$ ，过点C作 $CM\\bot CD$ 交 $DE$ 的延长线于点M，连接 $AM$ ，点N为线段 $AM$ 的中点，连接 $NC$ ， $NB$ ，当 $NC+NB$ 最小时，直接写出 $\\vartriangle ADM$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\sqrt {6}$（2）见详解（3） $\\frac {3}{2}$",
+    "values": [
+     "（1） $\\sqrt {6}$（2）见详解（3） $\\frac {3}{2}$"
+    ],
+    "expected": "（1） $\\sqrt {6}$（2）见详解（3） $\\frac {3}{2}$",
+    "reference": "（1） $\\sqrt {6}$（2）见详解（3） $\\frac {3}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $DE{\\rm{/\\mskip-4mu/}}BC$ ， $∠ACB=90{}\\degree $"
+    },
+    {
+     "step": 2,
+     "text": "∴ $∠AED=∠CED=90{}\\degree $"
+    },
+    {
+     "step": 3,
+     "text": "∵ $∠B=30{}\\degree $ ， $AE=1$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AD=2AE=2\\times 1=2$"
+    },
+    {
+     "step": 5,
+     "text": "∴ $DE=\\sqrt {AD{^{2}}-AE{^{2}}}=\\sqrt {2{^{2}}-1{^{2}}}=\\sqrt {3}$"
+    },
+    {
+     "step": 6,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle DEC$ 中， $∠CDE=45{}\\degree $"
+    },
+    {
+     "step": 7,
+     "text": "∴ $DE=CE=\\sqrt {3}$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $CD=\\sqrt {DE{^{2}}+CE{^{2}}}=\\sqrt {(\\sqrt {3)}{^{2}}+(\\sqrt {3)}{^{2}}}=\\sqrt {6}$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）证明：在 $CA$ 的延长线上截取 $AG=AD$ ，连接 $FG，GD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "设 $∠CAB=x{}\\degree $ ，则 $∠AGD=∠ADG=\\frac {1}{2}x{}\\degree $ ， $∠B=90{}\\degree -x{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "在 $\\vartriangle BCD$ 中， $BC=BD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $∠CDB=\\frac {180{}\\degree -\\left ({90{}\\degree -x{}\\degree }\\right )}{2}=45{}\\degree +\\frac {1}{2}x{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "又∵ $∠CDE=45{}\\degree $"
+    },
+    {
+     "step": 14,
+     "text": "∴ $∠FDA=180{}\\degree -∠CDE-∠CDB=180{}\\degree -45{}\\degree -\\left ({45{}\\degree +\\frac {1}{2}x{}\\degree }\\right )=90{}\\degree -\\frac {1}{2}x{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $∠FDG=∠FDA+∠ADG=90{}\\degree -\\frac {1}{2}x{}\\degree +\\frac {1}{2}x{}\\degree =90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "又∵ $∠FCG=90{}\\degree $"
+    },
+    {
+     "step": 17,
+     "text": "∴ $F、C、D、G$ 四点在以 $FG$ 为直径的圆上，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $∠FGC=∠FDC=45{}\\degree $"
+    },
+    {
+     "step": 19,
+     "text": "∴ $∠GFC=∠FGC=45{}\\degree $"
+    },
+    {
+     "step": 20,
+     "text": "∴ $FC=CG=CA+AG=CA+AD$"
+    },
+    {
+     "step": 22,
+     "text": "（3）解：∵ $CM\\bot CD$ ， $∠ACB=90{}\\degree $"
+    },
+    {
+     "step": 23,
+     "text": "∴ $∠MCD=∠ACB=90{}\\degree $"
+    },
+    {
+     "step": 24,
+     "text": "即 $∠MCA=∠DCB$"
+    },
+    {
+     "step": 25,
+     "text": "$\\because ∠CDM=45{}\\degree $ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $CM=CD$ ，"
+    },
+    {
+     "step": 27,
+     "text": "又∵ $AC=BC$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\vartriangle MCA≌\\vartriangle DCB$"
+    },
+    {
+     "step": 29,
+     "text": "∴ $∠MAC=∠CBD=45{}\\degree $ ， $BD=AM$"
+    },
+    {
+     "step": 30,
+     "text": "∴ $∠MAD=90{}\\degree $"
+    },
+    {
+     "step": 31,
+     "text": "作点B关于 $AM$  的对称点 $B^{′}$ ，连 $CB^{′}$ ，交 $AM$ 于点N，这时 $NC+NB$ 最小，过点C作 $CH\\bot AB$ 于点H，"
+    },
+    {
+     "step": 32,
+     "text": "则 $AB^{′}=AB=4，CH=AH=\\frac {1}{2}AB=2$"
+    },
+    {
+     "step": 33,
+     "text": "$\\because AN\\parallel CH$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\vartriangle B^{′}AN∽\\vartriangle BHC$"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\frac {AN}{CH}=\\frac {B^{′}A}{B^{′}H}$ ，即 $\\frac {AN}{2}=\\frac {4}{6}$"
+    },
+    {
+     "step": 36,
+     "text": "解得： $AN=1.5$"
+    },
+    {
+     "step": 37,
+     "text": "$\\because $ 点N为线段 $AM$ 的中点，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $AM=3$"
+    },
+    {
+     "step": 39,
+     "text": "∴ $BD=AM=3$"
+    },
+    {
+     "step": 40,
+     "text": "∴ $AD=1$"
+    },
+    {
+     "step": 41,
+     "text": "∴ $S{{}_{\\vartriangle ADM}}=\\frac {1}{2}\\times AD\\times AM=\\frac {1}{2}\\times 1\\times 3=\\frac {3}{2}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "90°的圆周角所对的弦是直径",
+    "knowledge_points": [
+     "90°的圆周角所对的弦是直径",
+     "轴对称的性质",
+     "相似三角形的判定与性质综合",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

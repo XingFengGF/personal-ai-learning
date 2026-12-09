@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d9efd56014da555a4c6074c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若一个数的立方小于这个数的相反数，那么这个数是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "正数"
+    },
+    {
+     "key": "B",
+     "text": "负数"
+    },
+    {
+     "key": "C",
+     "text": "奇数"
+    },
+    {
+     "key": "D",
+     "text": "偶数"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设该数为$$a$$，由题意$$-a$$为$$a$$的相反数，且有$${{a}^{3}}\\textless{}-a$$，  ∴$${{a}^{3}}+a\\textless{}0$$，$$a({{a}^{2}}+1)\\textless{}0$$，  因为$${{a}^{2}}+1\\textgreater0$$，所以$$a\\textless{}0$$，即该数一定是负数，选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数乘方运算",
+    "knowledge_points": [
+     "有理数乘方运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814d9efd56014daa76494d0aa4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a$$是有理数，则在下列说法中正确的一个是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-a$$是负数"
+    },
+    {
+     "key": "B",
+     "text": "$${{a}^{2}}$$是正数"
+    },
+    {
+     "key": "C",
+     "text": "$$-\\left\\textbar{} {{a}^{2}} \\right\\textbar$$是负数"
+    },
+    {
+     "key": "D",
+     "text": "$${{(a-1993)}^{2}}+0.001$$是正数"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$a=0$$，显然$$\\text{A}$$，$$\\text{B}$$，$$\\text{C}$$，均不正确，应排除，所以选$$\\text{D}$$．  事实上，对任意有理数$$a$$，都有$${{(a-1993)}^{2}}\\geqslant 0$$，  所以$${{(a-1993)}^{2}}+0.001\\textgreater0$$是正数．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数乘方运算",
+    "knowledge_points": [
+     "有理数乘方运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

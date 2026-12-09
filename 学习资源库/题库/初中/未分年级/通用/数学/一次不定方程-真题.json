@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8a37c6c0712341dca6171b287a9452e4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知互不相等的实数$$a$$，$$b$$，$$c$$满足$$a+\\frac{1}{b}=b+\\frac{1}{c}=c+\\frac{1}{a}=t$$，则$$t=$$．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$+1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\pm 2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\pm 1$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由$$a+\\frac{1}{b}=b+\\frac{1}{c}=c+\\frac{1}{a}=t$$，  得$$b=\\frac{1}{t-a}$$，$$c=\\frac{at-1}{a}$$，$$\\frac{1}{t-a}+\\frac{at-1}{a}=t$$，  整理得$$a{{t}^{3}}-{{t}^{2}}-{{a}^{2}}{{t}^{2}}+{{a}^{2}}-at+1=0$$，  即$$({{t}^{2}}-1)({{a}^{2}}-at+1)=0$$．  同理得：$$({{t}^{2}}-1)({{b}^{2}}-bt+1)=0$$，$$({{t}^{2}}-1)({{c}^{2}}-ct+1)=0$$．  若$${{t}^{2}}-1\\ne 0$$，则$$a$$，$$b$$，$$c$$为二次方程$${{x}^{2}}-xt+1=0$$的解，  这与$$a$$，$$b$$，$$c$$互不相等矛盾，不满足题意，  故$${{t}^{2}}-1=0$$，  即$$t=\\pm 1$$．  $$\\frac{1}{b}=t-a$$，∴$$b=\\frac{1}{t-a}$$，  $$c=t-\\frac{1}{a}$$，∴$$\\frac{1}{c}=\\frac{1}{t-\\dfrac{1}{a}}$$，  ∴$$t=b+\\frac{1}{c}=\\frac{1}{t-a}+\\frac{1}{t-\\dfrac{1}{a}}$$，  ∴$$t\\left( t-a \\right)\\left( t-\\dfrac{1}{a} \\right)=t-\\dfrac{1}{a}+t-a$$，  整理得$$\\left( t-a-\\frac{1}{a} \\right)\\left( {{t}^{2}}-1 \\right)=0$$，  $$a$$，$$ b$$，$$ c$$互不相等，∴$$t\\ne a+\\frac{1}{a}$$，  ∴$${{t}^{2}}=1$$，  ∴$$t=\\pm 1$$．  故答案为：$$\\pm 1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一次不定方程",
+    "knowledge_points": [
+     "一次不定方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

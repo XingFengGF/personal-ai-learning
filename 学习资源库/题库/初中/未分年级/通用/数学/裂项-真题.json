@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:07f7f530a2f8444a8b4a70b5510a6b38",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$A=48\\times \\left( \\frac{1}{{{3}^{2}}-4}+\\frac{1}{{{4}^{2}}-4}+\\cdots +\\frac{1}{{{100}^{2}}-4} \\right)$$，则与$$A$$最接近的正整数是（  ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$18$$"
+    },
+    {
+     "key": "B",
+     "text": "$$20$$"
+    },
+    {
+     "key": "C",
+     "text": "$$24$$"
+    },
+    {
+     "key": "D",
+     "text": "$$25$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$\\frac{1}{{{a}^{2}}-4}=\\frac{1}{(a+2)(a-2)}=\\frac{1}{4}\\left( \\frac{1}{a+2}-\\frac{1}{a-2} \\right)$$，  ∴$$A=48\\times \\left( \\frac{1}{{{3}^{2}}-4}+\\frac{1}{{{4}^{2}}-4}+\\cdots +\\frac{1}{{{100}^{2}}-4} \\right)$$  $$=48\\times \\frac{1}{4}\\left( \\frac{1}{3-2}-\\frac{1}{3+2}+\\frac{1}{4-2}-\\frac{1}{4+2}+\\frac{1}{5-2}-\\frac{1}{5+2}+\\cdots +\\frac{1}{100-2}-\\frac{1}{100+2} \\right)$$  $$=48\\times \\frac{1}{4}\\left( 1-\\frac{1}{5}+\\frac{1}{2}-\\frac{1}{6}+\\frac{1}{3}-\\frac{1}{7}+\\cdots +\\frac{1}{98}-\\frac{1}{102} \\right)$$  $$=12\\times \\left( 1+\\frac{1}{2}+\\frac{1}{3}+\\frac{1}{4}-\\frac{1}{99}-\\frac{1}{100}-\\frac{1}{101}-\\frac{1}{102} \\right)$$  $$=12\\times \\left( \\frac{25}{12}-\\frac{1}{99}-\\frac{1}{100}-\\frac{1}{101}-\\frac{1}{102} \\right)$$．  ∵$$\\frac{1}{99}+\\frac{1}{100}+\\frac{1}{101}+\\frac{1}{102}\\textless{}\\frac{4}{99}\\textless{}\\frac{4}{96}=\\frac{1}{24}$$，  ∴$$\\frac{25}{12}\\textgreater\\frac{25}{12}-\\frac{1}{99}-\\frac{1}{100}-\\frac{1}{101}-\\frac{1}{102}\\textgreater\\frac{25}{12}-\\frac{1}{24}=\\frac{49}{24}$$，  ∴$$12\\times \\frac{25}{12}\\textgreater12\\times \\left( \\frac{25}{12}-\\frac{1}{99}-\\frac{1}{100}-\\frac{1}{101}-\\frac{1}{102} \\right)\\textgreater12\\times \\frac{49}{24}$$．  即$$25\\textgreater A\\textgreater24.5$$，  ∴与$$A$$最接近的正整数是$$25$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "裂项",
+    "knowledge_points": [
+     "裂项"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

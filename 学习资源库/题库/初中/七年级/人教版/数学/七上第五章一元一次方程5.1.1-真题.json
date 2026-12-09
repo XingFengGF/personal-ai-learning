@@ -1,0 +1,45 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:246",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若关于$x$的方程$2x + b = 4$的解在数轴上与原点的距离为3，则$b$的值是__。",
+   "options": [],
+   "answer": {
+    "value": "-2或10",
+    "expected": "-2或10",
+    "values": [
+     "-2或10"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题目要求解关于$x$的一元一次方程，并找到满足条件的$b$值。\\n首先，根据题意，方程$2x + b = 4$的解在数轴上距离原点为3，所以$x$可以是3或-3（因为距离是绝对值，有两个可能的$x$值）。\\n然后，我们将$x = 3$和$x = -3$分别代入原方程求$b$。\\n当$x = 3$时，代入方程$2x + b = 4$得$2*3 + b = 6 + b = 4$，解得$b = -2$。\\n当$x = -3$时，代入方程$2x + b = 4$得$2*(-3) + b = -6 + b = 4$，解得$b = 10$。\\n因此，综合两种情况，$b$的值可以是-2或10。\\n本题考察了解一元一次方程的能力，关键在于正确理解解的定义和求解步骤的准确性。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第五章 一元一次方程 5.1.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "方程的解"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

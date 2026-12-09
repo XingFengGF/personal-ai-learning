@@ -1,0 +1,129 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4b577111466445a3be1c3c1118614c41",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "近视镜镜片焦距 $y$ （米）是镜片度数 $x$ （度）的某种函数，下表记录了一些数据：$x$ （度）…$100$$250$$400$$500$…$y$ （米）…$1.​​​​​​​‌00$$0.40$$0.25$$0.20$…利用表格中的数据关系计算：当镜片度数为 $200$ 度时，镜片焦距为米．",
+   "options": [],
+   "answer": {
+    "value": "$0.5$",
+    "expected": "$0.5$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据表格数据可得，100×1= 250×0.4 =400×0.25=500×0.2=100，"
+    },
+    {
+     "step": 2,
+     "text": "所以近视镜镜片的焦距(单位：米)与度数x(单位:度)成反比例，"
+    },
+    {
+     "step": 3,
+     "text": "所以y关于x的函数关系式是：y= $\\frac {100}{x}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "将x=200代入解析式y= $\\frac {100}{x}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "得y= $\\frac {100}{200}$ = 0.5，"
+    },
+    {
+     "step": 6,
+     "text": "故答案为：0.5."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "反比例函数的应用",
+    "knowledge_points": [
+     "反比例函数的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:acd61e36e0d440959166dadb32d59ff9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "近视眼镜的度数y(度)与镜片焦距x(m)成反比例，已知200度近视眼镜镜片的焦距为0.​​​​​​​‌5 m，则y与x的函数关系式为（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "${\\rm \\mathit{y}＝}\\frac {100}{x}$"
+    },
+    {
+     "key": "B",
+     "text": "${\\rm \\mathit{y}＝}\\frac {1}{2x}$"
+    },
+    {
+     "key": "C",
+     "text": "${\\rm \\mathit{y}＝}\\frac {200}{x}$"
+    },
+    {
+     "key": "D",
+     "text": "${\\rm \\mathit{y}＝}\\frac {1}{200x}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意，设 ${\\rm \\mathit{y}＝}\\frac {k}{x}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "由于点(0.5,200)适合这个函数解析式，则k＝0.5×200＝100，"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\rm y＝}\\frac {100}{x}$ ."
+    },
+    {
+     "step": 4,
+     "text": "故眼镜度数y与镜片焦距x之间的函数关系式为 ${\\rm \\mathit{y}＝}\\frac {100}{x}$ ."
+    },
+    {
+     "step": 5,
+     "text": "故选A."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "反比例函数的应用",
+    "knowledge_points": [
+     "反比例函数的应用",
+     "反比例函数解析式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

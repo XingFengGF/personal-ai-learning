@@ -160,6 +160,7 @@ class QuestionRecord:
     error_taxonomy: list[Any]
     knowledge_point_ids: tuple[UUID, ...]
     difficulty: float | None
+    statistical_difficulty: float | None
     quality_grade: str
     status: str
     source: str
@@ -186,6 +187,8 @@ class QuestionRecord:
             stem=self.stem,
             answer=dict(self.answer),
             solution_steps=[dict(step) for step in self.solution_steps],
+            status=self.status,
+            statistical_difficulty=self.statistical_difficulty,
         )
 
 
@@ -1384,6 +1387,7 @@ class SqlQuestionBankService(QuestionBankService):
             error_taxonomy=list(row.error_taxonomy or []),
             knowledge_point_ids=_uuid_tuple(row.knowledge_point_ids),
             difficulty=row.difficulty,
+            statistical_difficulty=row.statistical_difficulty,
             quality_grade=row.quality_grade,
             status=row.status,
             source=row.source,

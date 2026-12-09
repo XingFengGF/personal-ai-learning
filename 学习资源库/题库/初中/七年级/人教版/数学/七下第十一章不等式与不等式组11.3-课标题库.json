@@ -1,0 +1,311 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cnmath:cnm_099_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "解不等式组 {x>1, x≤4}。解集是",
+   "options": [
+    {
+     "key": "A",
+     "text": "x>1"
+    },
+    {
+     "key": "B",
+     "text": "x≤4"
+    },
+    {
+     "key": "C",
+     "text": "无解"
+    },
+    {
+     "key": "D",
+     "text": "1<x≤4"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "取两个不等式的公共部分：大于 1 且不超过 4，即 1<x≤4。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "一元一次不等式组的解法"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_099_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "不等式组 {2x-1>3, x-5≤0} 的所有整数解之和是多少？",
+   "options": [],
+   "answer": {
+    "value": "12",
+    "expected": "12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由第一式得 x>2，由第二式得 x≤5，解集 2<x≤5，整数解 3、4、5，和为 12。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "一元一次不等式组的解法"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_099_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若不等式组 {x>a, x<3} 无解，则 a 的取值范围是",
+   "options": [
+    {
+     "key": "A",
+     "text": "a<3"
+    },
+    {
+     "key": "B",
+     "text": "a>3"
+    },
+    {
+     "key": "C",
+     "text": "a≥3"
+    },
+    {
+     "key": "D",
+     "text": "a≤3"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要无解，x>a 与 x3 与 x<3 也无公共部分）。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "一元一次不等式组的解法"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_100_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "把一批书分给 x 名学生，每人 3 本则多 8 本；每人 5 本则最后一人分得 1~4 本（不满 5 本）。列出关于 x 的不等式组。（再求出 x 的所有整数取值，答案只填 x 的值，多个用逗号隔开）",
+   "options": [],
+   "answer": {
+    "value": "5，6",
+    "expected": "5，6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "书共 3x+8 本，最后一人分得 3x+8-5(x-1)=13-2x 本，列出 1≤13-2x<5，解得 4<x≤6，x 为整数，故 x=5 或 6。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "不等式组的应用"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_100_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某数 x 的 2 倍大于 6，且 x 与 3 的和小于 8，对应的不等式组是",
+   "options": [
+    {
+     "key": "A",
+     "text": "{2x8}"
+    },
+    {
+     "key": "B",
+     "text": "{2x>6, x+3>8}"
+    },
+    {
+     "key": "C",
+     "text": "{2x≥6, x+3≤8}"
+    },
+    {
+     "key": "D",
+     "text": "{2x>6, x+3<8}"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "“大于”用 >，“小于”用 6, x+3<8}。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "不等式组的应用"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_100_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "把一些糖分给 x 个小朋友，每人 3 颗则剩 5 颗；若每人 4 颗，则最后一个小朋友分得的糖不足 4 颗（至少 1 颗）。x 最大是多少？",
+   "options": [],
+   "answer": {
+    "value": "8",
+    "expected": "8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "糖共 3x+5 颗，最后一人得 3x+5-4(x-1)=9-x 颗，1≤9-x<4，解得 5<x≤8，所以 x 最大为 8。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "不等式组的应用"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_100_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "关于 x 的不等式组 {x>2, x<m} 恰有 2 个整数解，则整数 m 的值是多少？",
+   "options": [],
+   "answer": {
+    "value": "5",
+    "expected": "5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "整数解只能是 3 和 4，所以需 4<m≤5，整数 m=5。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "七下 第十一章 不等式与不等式组 11.3",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "不等式组的应用"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  }
+ ]
+}

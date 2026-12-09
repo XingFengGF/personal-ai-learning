@@ -1,0 +1,92 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b09994e2d7994339a06db7e87e6044bc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "我国新疆棉花以绒长、产量高、品质好而著称于世．来自国家统计局消息，2020年新疆棉花的播种量比2019年播种量有所下降，但棉花产量却大幅增长，又到棉花播种的季节，棉农老李与老张计划租用播种机进行播种，租用公司有A、B、C三种类型的棉花播种机．它们的租金分别为每天每台A型500元，B型850元，C型1300元．已知A、B、C每台播种机每小时播种亩数之比为1：2：4，A、B类型播种机每天工作时间相同，C类型播种机每天工作时间是它们的 $\\frac {3}{4}$ ．老李准备三类机器均租用，总共租用8台机器，刚好6天能完成播种．棉农老张的种植面积比老李家多 $\\frac {1}{3}$ ，他同样租用了8台机器，但是他将A型和C型的数量进行交换，B型的数量不变，老张也刚好整数天数完成插种，则老张完成播种至少需付元租金．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "6600",
+    "expected": "6600"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设老李租用A型x台、B型y台、C型（8-x-y）台，则老张租用A型（8-x-y）台、B型y台、C型x台，若A、B类型播种机每天工作t小时，"
+    },
+    {
+     "step": 2,
+     "text": "老李家的种植面积为： $6[tx+2ty+4\\times \\frac {3}{4}t(8-x-y)]=144t-12tx-6ty$ ；"
+    },
+    {
+     "step": 3,
+     "text": "设老张家n天完成，老张家的种植面积为： $n[t(8-x-y)+2ty+4\\times \\frac {3}{4}tx]=8nt+2ntx+nty$ ，"
+    },
+    {
+     "step": 4,
+     "text": "列方程得， $\\frac {4}{3}(144t-12tx-6ty)=8nt+2ntx+nty$ ，"
+    },
+    {
+     "step": 5,
+     "text": "化简得， $192-8n=(8+n)(2x+y)$"
+    },
+    {
+     "step": 6,
+     "text": "∵n为正整数，"
+    },
+    {
+     "step": 7,
+     "text": "∴n=8，"
+    },
+    {
+     "step": 8,
+     "text": "$2x+y=8$ ，"
+    },
+    {
+     "step": 9,
+     "text": "则老张租用方案为："
+    },
+    {
+     "step": 10,
+     "text": "方案一、A型1台、B型6台、C型1台,费用为500+800×6+1300=6600（元）；"
+    },
+    {
+     "step": 11,
+     "text": "方案二、A型2台、B型4台、C型2台,费用为500×2+800×4+1300×2=6800（元）；"
+    },
+    {
+     "step": 12,
+     "text": "方案三、A型3台、B型2台、C型3台,费用为500×3+800×2+1300×3=7000（元）；"
+    },
+    {
+     "step": 13,
+     "text": "老张完成播种至少需付6600元租金．"
+    },
+    {
+     "step": 14,
+     "text": "故答案为：6600．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "方案问题",
+    "knowledge_points": [
+     "方案问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

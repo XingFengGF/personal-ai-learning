@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:243c5b94cf5a48a6ba60d7d45f1b9f7d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a$$是整数，则以下四个代数式中，不可能得整数值的是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{3a+2}{5}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{2-a}{3}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{3a+1}{6}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{5a-2}{7}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "取$$a=1$$，$$\\frac{3a+2}{5}$$，否定$$\\text{A}$$．  取$$a=5$$，$$\\frac{2-a}{3}=-1$$，否定$$\\text{B}$$．  取$$a=-1$$，$$\\frac{5a-2}{7}=-1$$，否定$$\\text{D}$$．  又当$$a$$是整数时，$$3a+1$$表示被$$3$$除余$$1$$的整数，故不可能是$$6$$的倍数．  所以$$\\frac{3a+1}{6}$$不可能得整数值．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数加减混合运算",
+    "knowledge_points": [
+     "有理数加减混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0f934972cc214856acd463dbb79bc321",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，将长方形纸片 $ABCD$ 沿折痕 $EF$ 折叠，点D，C的对应点分别为点 $D^{′}$ ， $C^{′}$ ， $C{^{\\prime }}D{^{\\prime }}$ 交 $BC$ 于点G，再把三角形 $GC^{′}F$ 沿 $GF$ 折叠，点 $C^{′}$ 的对应点为点H，若 $\\angle D^{′}GH=104{}\\degree $ ， $\\angle DED^{′}$ 的度数是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$128{}\\degree $ /128度",
+    "expected": "$128{}\\degree $ /128度"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\angle D^{′}GH=104{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle C^{′}GH=180{}\\degree -\\angle D^{′}GH=76{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "根据折叠可知： $\\angle CGF=\\angle HGF$ ， $\\angle C^{′}=\\angle C=\\angle H=90{}\\degree $ ， $\\angle CFE=\\angle C^{′}FE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\angle DEF=\\angle D^{′}EF$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle C^{′}GF=\\angle HGF=\\frac {1}{2}\\angle C^{′}GH=38{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle GFC^{′}=180{}\\degree -90{}\\degree -38{}\\degree =52{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle CFE=\\angle C^{′}FE=\\frac {1}{2}\\left ({360{}\\degree -180{}\\degree +52{}\\degree }\\right )=116{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵长方形纸片中 $AD{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle DEF=180{}\\degree -\\angle CFE=64{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle DEF=\\angle D^{′}EF=64{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle DED^{′}=2\\times 64{}\\degree =128{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "两直线平行同旁内角互补",
+    "knowledge_points": [
+     "两直线平行同旁内角互补",
+     "对顶角、邻补角",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

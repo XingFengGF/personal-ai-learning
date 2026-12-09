@@ -1,0 +1,406 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:beb19e79e8df4b0b840f242ac3e8c6f0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "对于平面直角坐标系xOy中的图形M、N，给出如下定义：P为图形M上任意一点，Q为图形N上任意一点，如果P，Q两点间的距离有最小值，那么称这个最小值为图形M，N间的“近距离”，记作 $d(M，N)$ ．在 $▱ABCD$ 中，点 $A\\left ({4，8}\\right )$ ， $B\\left ({-4，0}\\right )$ ， $C\\left ({-4，-8}\\right )$ ， $D\\left ({4，0}\\right )$ ，如图 1．(1)直接写出d(点O,  $▱ABCD$ )=；​​​​​​​‌(2)若点P在y轴正半轴上，d（点P， $▱ABCD$）=4，求点P坐标；(3)已知点 $E\\left ({a,-a}\\right )，F\\left ({a+2，-a}\\right )，G\\left ({a+1,-a-1}\\right )，H\\left ({a+3,-a-1}\\right )$ ，顺次连接点E、F、H、G，将得到的四边形记为图形W（包括边界）．①当 $a=-1$ 时，在图 2 中画出图形W，直接写出 $d(W,▱ABCD)$ 的值；②若  $0\\leqslant d(W,▱ABCD)<1$ ，直接写出a的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $2\\sqrt {2}$(2) $\\left ({0,4+4\\sqrt {2}}\\right )$(3)①作图见解析， $\\sqrt {2}$ ；② $-4-\\frac {\\sqrt {2}}{2}<a<-2+\\frac {\\sqrt {2}}{2}$ 或 $-\\frac {\\sqrt {2}}{2}<a<2+\\frac {\\sqrt {2}}{2}$",
+    "values": [
+     "(1) $2\\sqrt {2}$(2) $\\left ({0,4+4\\sqrt {2}}\\right )$(3)①作图见解析， $\\sqrt {2}$ ；② $-4-\\frac {\\sqrt {2}}{2}<a<-2+\\frac {\\sqrt {2}}{2}$ 或 $-\\frac {\\sqrt {2}}{2}<a<2+\\frac {\\sqrt {2}}{2}$"
+    ],
+    "expected": "(1) $2\\sqrt {2}$(2) $\\left ({0,4+4\\sqrt {2}}\\right )$(3)①作图见解析， $\\sqrt {2}$ ；② $-4-\\frac {\\sqrt {2}}{2}<a<-2+\\frac {\\sqrt {2}}{2}$ 或 $-\\frac {\\sqrt {2}}{2}<a<2+\\frac {\\sqrt {2}}{2}$",
+    "reference": "(1) $2\\sqrt {2}$(2) $\\left ({0,4+4\\sqrt {2}}\\right )$(3)①作图见解析， $\\sqrt {2}$ ；② $-4-\\frac {\\sqrt {2}}{2}<a<-2+\\frac {\\sqrt {2}}{2}$ 或 $-\\frac {\\sqrt {2}}{2}<a<2+\\frac {\\sqrt {2}}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)"
+    },
+    {
+     "step": 2,
+     "text": "解：由 $A,B,C,D$ 的点坐标可知 $O$ 为 $▱ABCD$ 对角线的交点，"
+    },
+    {
+     "step": 3,
+     "text": "∴点 $O$ 到 $BC$ ， $AD$ 的距离相等且为4；点 $O$ 到 $AB$ ， $CD$ 的距离相等；"
+    },
+    {
+     "step": 4,
+     "text": "如图1，记 $AB$ 与 $y$ 轴的交点为 $M$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $AD=8=BD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle ABD=\\angle BMO=45{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OM=OB=4$ ，"
+    },
+    {
+     "step": 9,
+     "text": "在 $Rt\\vartriangle OBM$ 中，由勾股定理得 $BM=\\sqrt {OB{^{2}}+OM{^{2}}}=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "设 $O$ 到 $AB$ 的距离为 $h$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $S{{}_{\\vartriangle BOM}}=\\frac {1}{2}\\times OB\\times OM=\\frac {1}{2}BM\\times h$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\frac {1}{2}\\times 4\\times 4=\\frac {1}{2}\\times 4\\sqrt {2}\\times h$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得 $h=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $2\\sqrt {2}<4$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴d(点O， $▱ABCD$ ) 的值为 $2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "故答案为： $2\\sqrt {2}$ ．"
+    },
+    {
+     "step": 17,
+     "text": "(2)"
+    },
+    {
+     "step": 18,
+     "text": "解：如图1，作 $PQ\\bot AB$ 于 $Q$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵d（点P， $▱ABCD$）=4，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $PQ=4$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\angle PMQ=\\angle BMO=45{}^\\circ $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $MQ=PQ=4$ ，"
+    },
+    {
+     "step": 23,
+     "text": "在 $Rt\\mathrm{△}PQM$ 中，由勾股定理得 $PM=\\sqrt {MQ{^{2}}+PQ{^{2}}}=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $OP=4+4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴点P坐标为 $\\left ({0,4+4\\sqrt {2}}\\right )$ ．"
+    },
+    {
+     "step": 26,
+     "text": "(3)"
+    },
+    {
+     "step": 27,
+     "text": "解：①∵ $a=-1$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $E(-1,1)、F(1，1)、G(0,0)、H(2,0)$ ，"
+    },
+    {
+     "step": 29,
+     "text": "在坐标系中描点，依次连接如图2所示， $▱EFHG$ 即为图形 $W$ ，"
+    },
+    {
+     "step": 31,
+     "text": "延长 $GE$ 交 $AB$ 于 $M$ ，交 $CD$ 于 $K$ ，延长 $FH$ ，交 $CD$ 于 $N$ ，由 $E(-1,1)$ ， $F(1，1)$ ， $G(0,0)$ ， $H(2,0)$ 可知 $\\angle MGB=45{}^\\circ =\\angle ABD$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle OMB=90{}^\\circ =\\angle GKD$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $MO=BM$ ， $ME=HN$ ，"
+    },
+    {
+     "step": 34,
+     "text": "由题意知， $d(W,▱ABCD)=ME$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $OE=\\sqrt {1+1}=\\sqrt {2}$ ， $OM{^{2}}+BM{^{2}}=OB{^{2}}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $OM=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "同理 $OK=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $ME=OM-OE=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $d(W,▱ABCD)$ 的值为 $\\sqrt {2}$ ．"
+    },
+    {
+     "step": 40,
+     "text": "②由 $E,F,H,G$ 的坐标可知， $EF=GH=2$ ， $EG=FH=\\sqrt {2}$ ，四边形 $EFHG$ 是一个大小不变的平行四边形，且 $E$ 点沿着直线 $MK$ 运动，如图2，作 $HJ\\bot EG$ 的延长线于 $J$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∵ $\\angle JOH=\\angle OHJ=45{}^\\circ $ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $JG=HJ=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $EJ=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $EJ=OK$ ，"
+    },
+    {
+     "step": 45,
+     "text": "当 $0\\leqslant a\\leqslant 2$ 时， $W$ 与 $▱ABCD$ 有交点， $d(W,▱ABCD)=0$ ，"
+    },
+    {
+     "step": 46,
+     "text": "当 $a>2$ ， $KE=1$ 时， $OE=OK+KE=2\\sqrt {2}+1$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $E\\left ({2+\\frac {\\sqrt {2}}{2},-2-\\frac {\\sqrt {2}}{2}}\\right )$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴可知 $0\\leqslant a<2+\\frac {\\sqrt {2}}{2}$ 时， $0\\leqslant d(W,▱ABCD)<1$ ；"
+    },
+    {
+     "step": 49,
+     "text": "当 $a<0$ ， $JK=1$ 时， $OE=EJ-OJ=2\\sqrt {2}-\\left ({2\\sqrt {2}-1}\\right )=1$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $E\\left ({-\\frac {\\sqrt {2}}{2},\\frac {\\sqrt {2}}{2}}\\right )$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∴可知 $-\\frac {\\sqrt {2}}{2}<a<0$ 时， $0<d(W,▱ABCD)<1$ ；"
+    },
+    {
+     "step": 52,
+     "text": "当 $E$ 在 $M$ 右侧且 $ME=1$ 时， $OE=2\\sqrt {2}-1$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $E\\left ({-2+\\frac {\\sqrt {2}}{2},2-\\frac {\\sqrt {2}}{2}}\\right )$ ，"
+    },
+    {
+     "step": 54,
+     "text": "当 $J$ 在 $M$ 的左侧且 $JM=1$ 时， $OE=EJ+JM+OM=4\\sqrt {2}+1$ ，"
+    },
+    {
+     "step": 55,
+     "text": "∴ $E\\left ({-4-\\frac {\\sqrt {2}}{2},4+\\frac {\\sqrt {2}}{2}}\\right )$ ，"
+    },
+    {
+     "step": 56,
+     "text": "∴可知 $-4-\\frac {\\sqrt {2}}{2}<a<-2+\\frac {\\sqrt {2}}{2}$ 时， $0\\leqslant d(W,▱ABCD)<1$ ；"
+    },
+    {
+     "step": 57,
+     "text": "综上所述， $a$ 的取值范围为 $-4-\\frac {\\sqrt {2}}{2}<a<-2+\\frac {\\sqrt {2}}{2}$ 或 $-\\frac {\\sqrt {2}}{2}<a<2+\\frac {\\sqrt {2}}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "勾股定理",
+    "knowledge_points": [
+     "勾股定理",
+     "坐标与图形性质",
+     "等腰三角形的判定与性质",
+     "平行四边形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5c56ed094dba4aabb2fa187d76abca7e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，小明在方格纸中选择格点作为顶点画 $▱ABCD$ 和 $\\vartriangle BCE$ ．(1)请你在方格纸中找到点 $D$ ，补全 $▱ABCD$ ；​​​​​​​‌(2)若每个正方形小格的边长为1，请计算线段 $CE$ 的长度并判断 $AD$ 与 $CE$ 的位置关系，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $CE=4\\sqrt {5}$ ， $AD\\bot CE$ ，理由见解析",
+    "values": [
+     "(1)见解析(2) $CE=4\\sqrt {5}$ ， $AD\\bot CE$ ，理由见解析"
+    ],
+    "expected": "(1)见解析(2) $CE=4\\sqrt {5}$ ， $AD\\bot CE$ ，理由见解析",
+    "reference": "(1)见解析(2) $CE=4\\sqrt {5}$ ， $AD\\bot CE$ ，理由见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图所示，即为所求；"
+    },
+    {
+     "step": 2,
+     "text": "∵ $AB=CD，AB/\\mskip-4mu/CD$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴四边形 $ABCD$ 是平行四边形；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解： $AD\\bot CE$ ，理由如下："
+    },
+    {
+     "step": 6,
+     "text": "由勾股定理得 $CE{^{2}}=4{^{2}}+8{^{2}}=80$ ， $BC{^{2}}=2{^{2}}+4{^{2}}=20$ ， $BE{^{2}}=10{^{2}}=100$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CE=4\\sqrt {5}$ ， $CE{^{2}}+BC{^{2}}=BE{^{2}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle BCE$ 是直角三角形，即 $\\angle BCE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BC\\bot CE$"
+    },
+    {
+     "step": 10,
+     "text": "∵四边形 $ABCD$ 是平行四边形，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $AD{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AD\\bot CE$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "勾股定理",
+    "knowledge_points": [
+     "勾股定理",
+     "勾股定理的逆定理",
+     "平行四边形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:705a5a409ed14b07a2e6d4fb3d3bc991",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图的数轴上，点 $\\mathrm{A}$ ， $C$ 对应的实数分别为1，3，线段 $AB⊥AC$ 于点 $\\mathrm{A}$ ，且 $AB$ 长为1个单位长度．若以点 $C$ 为圆心， $BC$ 长为半径的弧交数轴于0和1之间的点 $P$ ，则点 $P$ 表示的实数为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$3-\\sqrt {5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\sqrt {5}-2$"
+    },
+    {
+     "key": "C",
+     "text": "$\\sqrt {5}-1$"
+    },
+    {
+     "key": "D",
+     "text": "$3-\\sqrt {10}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：在直角三角形 $ABC$ 中， $BC=\\sqrt {AB{^{2}}+AC{^{2}}}=\\sqrt {1{^{2}}+2{^{2}}}=\\sqrt {5}$ ．"
+    },
+    {
+     "step": 2,
+     "text": "∴点P表示的数为 $3-\\sqrt {5}$ ．"
+    },
+    {
+     "step": 3,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "勾股定理",
+    "knowledge_points": [
+     "勾股定理",
+     "实数与数轴"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

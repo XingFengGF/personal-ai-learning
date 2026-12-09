@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:40a63f856f5d4accab0c0a8706ed73f3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设正整数$$a$$，$$m$$，$$n$$满足$$\\sqrt{{{a}^{2}}-4\\sqrt{2}}=\\sqrt{m}-\\sqrt{n}$$，则这样的$$a$$，$$m$$，$$n$$的取值．",
+   "options": [
+    {
+     "key": "A",
+     "text": "有$$1$$组"
+    },
+    {
+     "key": "B",
+     "text": "有$$2$$组"
+    },
+    {
+     "key": "C",
+     "text": "多于$$2$$组"
+    },
+    {
+     "key": "D",
+     "text": "不存在"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "将原式两边平方得到$${{a}^{2}}-4\\sqrt{2}=m+n-2\\sqrt{mn}$$，由于$$a$$，$$m$$，$$n$$都是正整数，所以$${{a}^{2}}=m+n$$，$$mn=8$$．又$$m\\textgreater n$$，仅当$$m=8$$，$$n=1$$时$$a$$为正整数．所以共有$$1$$组解．所以选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "多重二次根式",
+    "knowledge_points": [
+     "多重二次根式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

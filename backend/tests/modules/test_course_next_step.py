@@ -69,18 +69,21 @@ def _outline_payload(codes: list[str]) -> dict:
 
 def _question(
     *,
-    space_id: UUID,
+    space_id: UUID | None,
     stage: str,
     knowledge_point_id: UUID,
     stem: str,
     grade: str = "A",
     difficulty: float = 0.5,
+    scope: str = "space",
+    status: str = "published",
+    owner_user_id: UUID | None = None,
 ) -> Question:
     return Question(
         id=uuid4(),
-        scope="space",
+        scope=scope,
         space_id=space_id,
-        owner_user_id=None,
+        owner_user_id=owner_user_id,
         stage_tag=stage,
         subject="math",
         question_type="choice",
@@ -91,7 +94,7 @@ def _question(
         knowledge_point_ids=[str(knowledge_point_id)],
         difficulty=difficulty,
         quality_grade=grade,
-        status="published",
+        status=status,
         version=1,
         source="manual",
         created_by=None,
@@ -331,6 +334,26 @@ def _seed_content(
     return question_a.id, question_b.id
 
 
+def _seed_questions(app, questions: list[Question]) -> None:
+    async def run() -> None:
+        async with app.state.db.session() as session:
+            session.add_all(questions)
+            await session.commit()
+
+    asyncio.run(run())
+
+
+def _set_question_status(app, question_id: UUID, status: str) -> None:
+    async def run() -> None:
+        async with app.state.db.session() as session:
+            row = await session.get(Question, question_id)
+            assert row is not None
+            row.status = status
+            await session.commit()
+
+    asyncio.run(run())
+
+
 def _record_attempt(
     client: TestClient, headers: dict[str, str], question_id: UUID
 ) -> None:
@@ -495,3 +518,65 @@ def test_style_only_changes_reason(env: Env) -> None:
 def test_other_space_topic_is_not_readable(env: Env) -> None:
     response = _next(env.client, env.outsider_headers, env.topic_id)
     assert response.status_code == 404
+
+
+def test_fallback_questions_require_published_and_non_personal(env: Env) -> None:
+    """`questions.knowledge_point_ids` 回退不得绕过发布状态与 personal 隔离。"""
+
+    topic_id = _create_topic(env.client, env.alice_headers, env.stage)
+    _insert_outline(env.app.state.db, topic_id, ["d1", "d2"])
+    _materialize(env.client, env.alice_headers, topic_id)
+    nodes = _node_ids(env.app.state.db, topic_id)
+
+    draft = _question(
+        space_id=env.space_id,
+        stage=env.stage,
+        knowledge_point_id=nodes["d1"],
+        stem="空间草稿题",
+        status="draft",
+    )
+    personal = _question(
+        space_id=env.space_id,
+        stage=env.stage,
+        knowledge_point_id=nodes["d2"],
+        stem="个人题",
+        scope="personal",
+        status="published",
+        owner_user_id=env.bob,
+    )
+    public_pending = _question(
+        space_id=None,
+        stage=env.stage,
+        knowledge_point_id=nodes["d2"],
+        stem="公共未发布题",
+        scope="public",
+        status="pending",
+    )
+    published_space = _question(
+        space_id=env.space_id,
+        stage=env.stage,
+        knowledge_point_id=nodes["d2"],
+        stem="空间已发布题",
+        status="published",
+    )
+    _seed_questions(env.app, [draft, personal, public_pending, published_space])
+
+    # Bob 无 d1 掌握证据 → next=d1；draft 未发布必须被回退过滤掉。
+    first = _next(env.client, env.bob_headers, topic_id).json()
+    assert first["next_node"]["code"] == "d1"
+    assert first["questions"] == []
+
+    # 发布后同一回退路径才可见。
+    _set_question_status(env.app, draft.id, "published")
+    second = _next(env.client, env.bob_headers, topic_id).json()
+    assert [item["question_id"] for item in second["questions"]] == [str(draft.id)]
+
+    # 两次作答让 d1 达到掌握阈值，课程 next 落到 d2。
+    _record_attempt(env.client, env.bob_headers, draft.id)
+    _record_attempt(env.client, env.bob_headers, draft.id)
+    third = _next(env.client, env.bob_headers, topic_id).json()
+    assert third["next_node"]["code"] == "d2"
+    # personal 与公共 pending 都不出现；只有空间已发布题可见。
+    assert [item["question_id"] for item in third["questions"]] == [
+        str(published_space.id)
+    ]

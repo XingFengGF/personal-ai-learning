@@ -1,0 +1,45 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:873",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "点A从数轴上表示2的点出发，第一次先向左移动1个单位，再向右移动2个单位；第二次先向左移动3个单位，再向右移动4个单位；第三次先向左移动5个单位，再向右移动6个单位……请问第n次移动后，点A在数轴上的位置是__。",
+   "options": [],
+   "answer": {
+    "value": "n+2",
+    "expected": "n+2",
+    "values": [
+     "n+2"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题目描述，点A从2开始，每次移动的顺序是先左后右。每次左移的距离是奇数，右移的距离是偶数，且右移的单位比左移的单位多1。每次移动后的结果是：\n第一次：-1 + 2 = +1\n第二次：-3 + 4 = +1\n第三次：-5 + 6 = +1\n...\n第n次：-(2n-1) + 2n = +1\n因此，每次移动后，点A的位置都会向右移动1个单位。所以第n次移动后，点A的位置比初始位置向右移动了n个单位。初始位置是2，因此第n次移动后点A的位置是2 + n。\n综上所述，第n次移动后，点A在数轴上表示的数是n+2。\n本题通过分析移动规律和代数表达式，培养学生的归纳和解题能力，同时复习了相反数的概念。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1/3.2",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "相反意义的量",
+     "用代数式表示数、图形的规律"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

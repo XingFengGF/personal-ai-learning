@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:acc6571216fb4a57844c12626cf1d845",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "任何一个正整数$$n$$都可以写成两个正整数相乘的形式，对于两个乘数的差的绝对值最小的一种分解$$n=p\\times q$$（$$p\\leqslant q$$)可称为正整数$$n$$的最佳分解，并规定$$F(n)=\\frac{p}{q}$$．如：$$12=1\\times 12=2\\times 6=3\\times 4$$，则$$F(12)=\\frac{3}{4}$$．  则在以下结论  ①$$F(2)=\\frac{1}{2}$$．  ②$$F(24)=\\frac{3}{8}$$．  ③若$$n$$是一个完全平方数，则$$F(n)=1$$．  ④若$$n$$是一个完全立方数，即$$n={{a}^{3}}$$（$$a$$是正整数)，则$$F(n)=\\frac{1}{a}$$中，正确的结论有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$1$$个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$2=1\\times 2$$，所以$$F(2)=\\frac{1}{2}$$，①正确；  因为$$24=1\\times 24=2\\times 12=3\\times 8=4\\times 6$$，所以$$F(24)=\\frac{4}{6}=\\frac{2}{3}$$，②错误；  若$$n$$是一个完全平方数，设$$n={{a}^{2}}$$，则$$F(n)=\\frac{a}{a}=1$$，③正确；  若$$n$$是一个完全立方数，$$F(n)$$可能不等于$$\\frac{1}{a}$$，如$$64=43=8\\times 8$$，$$F(64)=1$$，④错误．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "完全平方数",
+    "knowledge_points": [
+     "完全平方数"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:c62fbbba557448b0825048e223c8dafe",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果对于不小于$$8$$的自然数$$n$$，当$$3n+1$$是一个完全平方数时，$$n+1$$都能表示成$$k$$个完全平方数的和，那么$$k$$的最小值为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$3n+1$$是一个完全平方数，那这个完全平方数$$a$$显然不是$$3$$的倍数．  设$$a=3t\\pm 1$$，则$${{a}^{2}}=9{{t}^{2}}\\pm 6t+1$$，  $${{a}^{2}}=3n+1=9{{t}^{2}}\\pm 6t+1$$，$$\\textasciitilde\\Rightarrow n=3{{t}^{2}}\\pm 2t$$，  $$n+1=3{{t}^{2}}\\pm 2t+1={{(t\\pm 1)}^{2}}+{{t}^{2}}+{{t}^{2}}$$．  而若$$k$$为$$1$$，当$$n=21$$时$$3n+1=64$$是完全平方数，但是$$n+1=22$$不能写成一个或两个完全平方数的和，故$$k$$最小为$$3$$，选择$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "完全平方数",
+    "knowledge_points": [
+     "完全平方数"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:dc18f91ec8dd4ac18ad8ced1811c815a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "满足$${{1998}^{2}}+{{m}^{2}}={{1997}^{2}}+{{n}^{2}}(0\\textless{}m\\textless{}n\\textless{}1998)$$的整数对（$$m$$，$$n$$），共有~\\uline{~~~~~~~~~~}~个．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3$$"
+    },
+    {
+     "key": "B",
+     "text": "$$4$$"
+    },
+    {
+     "key": "C",
+     "text": "$$5$$"
+    },
+    {
+     "key": "D",
+     "text": "$$6$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "整理得$$n^{2}-m^{2}=3995=5\\times17\\times47$$，$$(n-m)(n+m)=5\\times17\\times47$$，  ∵对$$3995$$的任意整数分拆均可得到$$(m,n)$$，$$0\\textless m\\textless n\\textless1998$$，  ∴$$\\begin{cases} n-m=5   n+m=17\\times47    \\end{cases}$$或$$\\begin{cases} n-m=17    n+m=5\\times47    \\end{cases}$$或$$ \\begin{cases} n-m=47    n+m=17\\times5    \\end{cases} $$或$$\\left { \\begin{array}{l} {m+n=5\\times17\\times47}  {m-n=1} \\end{array}\\right. $$，  ∴满足条件的整数对$$(m,n)$$共$$4$$个．  故答案为$$4$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "完全平方数",
+    "knowledge_points": [
+     "完全平方数"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

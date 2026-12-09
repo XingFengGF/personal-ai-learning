@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ab732b18103646509b9e40d79e48039e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "方程$$x+y+z=7$$的正整数解有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$10$$组"
+    },
+    {
+     "key": "B",
+     "text": "$$12$$组"
+    },
+    {
+     "key": "C",
+     "text": "$$15$$组"
+    },
+    {
+     "key": "D",
+     "text": "$$16$$组"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$x$$，$$y$$ ，$$z$$均为正整数，且$$x+y+z=7$$，  所以$$1\\leqslant x\\leqslant 5$$．  下面分类讨论：  当$$x=1$$时，有$$5$$组解；当$$x=2$$时，有$$4$$组解；  当$$x=3$$时，有$$3$$组解；当$$x=4$$时，有$$2$$组解；  当$$x=5$$时，有$$1$$组解．  共计$$5+4+3+2+1=15$$（组）解．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "特殊方程",
+    "knowledge_points": [
+     "特殊方程"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:train:155",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "关于家庭用冰箱，下列选项中哪个是正确的？（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "冰箱的高度大约为3米"
+    },
+    {
+     "key": "B",
+     "text": "冰箱冷藏室的温度可以达到4°C"
+    },
+    {
+     "key": "C",
+     "text": "冰箱的额定电压是380V"
+    },
+    {
+     "key": "D",
+     "text": "冰箱的冷冻室通过固态制冷剂升华来制冷"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题测试对家用冰箱的基本知识。A选项中，普通家用冰箱的高度通常在2米左右，3米明显过高，不符合实际。B选项正确，因为冷藏室的正常保鲜温度一般在4°C左右。C选项中，家用电器通常使用220V电压，而不是380V。D选项错误，因为冰箱是通过液态制冷剂的蒸发吸热进行制冷，而不是固态制冷剂的升华。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十九章 生活用电 19.2",
+    "unit": "能量",
+    "knowledge_points": [
+     "常见物体的长度及长度的估测",
+     "家庭电路的基本组成",
+     "温度的概念、摄氏温标",
+     "利用汽化和液化知识解释生活现象"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:684",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "描述: 在家庭电路中，各个电器是__连接的，它们消耗的电能通过__来计量。",
+   "options": [],
+   "answer": {
+    "value": "并联；千瓦·时",
+    "values": [
+     "并联",
+     "千瓦·时"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1] 在家庭电路中，各种电器设备可以独立操作，互不干扰，这表明它们采用了并联的连接方式。\\n[2] 家庭用电的消耗量通常是用千瓦·时（度）来计算的，这是衡量电力消耗的标准单位。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十九章 生活用电 19.2",
+    "unit": "能量",
+    "knowledge_points": [
+     "焦耳定律的公式及简单应用",
+     "家庭电路的基本组成"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

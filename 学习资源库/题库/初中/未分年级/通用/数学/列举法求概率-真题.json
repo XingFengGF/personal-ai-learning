@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:5ca6d9542ba84570815b16642e06a663",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "把一枚六个面编号分别为$$1$$，$$2$$，$$3$$，$$4$$，$$5$$，$$6$$的质地均匀的正方体骰子先后投掷$$2$$次，若两个正面朝上的编号分别为$$m$$，$$n$$，则二次函数$$y={{x}^{2}}+mx+n$$的图象与$$x$$轴有两个不同交点的概率是  ．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{5}{12}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{4}{9}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{17}{36}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{1}{2}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "掷骰子有$$6\\times 6=36$$种情况．  根据题意有：$$4n-{{m}^{2}}\\textless{}0$$，  因此满足的点有：$$n=1$$，$$m=3$$，$$4$$，$$5$$，$$6$$，  $$n=2$$，$$m=3$$，$$4$$，$$5$$，$$6$$，  $$n=3$$，$$m=4$$，$$5$$，$$6$$，  $$n=4$$，$$m=5$$，$$6$$，  $$n=5$$，$$m=5$$，$$6$$，  $$n=6$$，$$m=5$$，$$6$$，  共有$$17$$种，  故概率为：$$17\\div 36=\\frac{17}{36}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "列举法求概率",
+    "knowledge_points": [
+     "列举法求概率"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8dd73ac27738473d864762fb5885be77",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$6$$张不同的卡片上分别写有数字$$2$$，$$2$$，$$4$$，$$4$$，$$6$$，$$6$$，从中取出$$3$$张，则这$$3$$张卡片上所写的数字可以作为三角形的三边长的概率是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1}{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{2}{5}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{2}{3}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{3}{4}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "若取出的$$3$$张卡片上的数字互不相同，有$$2\\times 2\\times 2=8$$种取法；  若取出的$$3$$张卡片上的数字有相同的，有$$3\\times 4=12$$种取法．  所以，从$$6$$张不同的卡片中取出$$3$$张，共有$$812=20$$种取法．  要使得三个数字可以构成三角形的三边长，  只可能是：$$(2,4,4)$$，$$(4,4,6)$$，$$(2,6,6)$$，$$(4,6,6)$$，  由于不同的卡片上所写数字有重复，  所以，取出的$$3$$张卡片上所写的数字可以作为三角形的三边长的情况共有$$4\\times 2=8$$种．  因此，所求概率为$$\\frac{8}{20}=\\frac{2}{5}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "列举法求概率",
+    "knowledge_points": [
+     "列举法求概率"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

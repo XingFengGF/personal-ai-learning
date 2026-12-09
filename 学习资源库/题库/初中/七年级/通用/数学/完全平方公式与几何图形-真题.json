@@ -1,0 +1,325 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ae5cea01f6b74089b4c2e63dc3c044c0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "通过计算几何图形的面积可以验证一些代数恒等式．（1）如图①是一个大正方形被分割成了边长分别为a和b的两个正方形，长宽分别为a和b的两个长方形，利用这个图形可以验证公式，这种验证思路体现了下列哪一个数学思想（）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） ${\\left({a+b}\\right)^{2}}=a{^{2}}+2ab+b{^{2}}{\\rm ，A}$ ；（2）28；（3） $-\\frac {2025}{2}$ ；（4） $25$",
+    "values": [
+     "（1） ${\\left({a+b}\\right)^{2}}=a{^{2}}+2ab+b{^{2}}{\\rm ，A}$ ；（2）28；（3） $-\\frac {2025}{2}$ ；（4） $25$"
+    ],
+    "expected": "（1） ${\\left({a+b}\\right)^{2}}=a{^{2}}+2ab+b{^{2}}{\\rm ，A}$ ；（2）28；（3） $-\\frac {2025}{2}$ ；（4） $25$",
+    "reference": "（1） ${\\left({a+b}\\right)^{2}}=a{^{2}}+2ab+b{^{2}}{\\rm ，A}$ ；（2）28；（3） $-\\frac {2025}{2}$ ；（4） $25$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）图①中大正方形的面积用“边长的平方”表示为 ${\\left({a+b}\\right)^{2}}$ ，用“各部分面积之和”表示为 $a{^{2}}+2ab+b{^{2}}$ ，利用数形结合的数学思想验证了公式 ${\\left({a+b}\\right)^{2}}=a{^{2}}+2ab+b{^{2}}$ ．"
+    },
+    {
+     "step": 2,
+     "text": "（2）∵ $xy=4,x+y=6$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\left({x+y}\\right)^{2}}=x{^{2}}+2xy+y{^{2}}=36$ ，"
+    },
+    {
+     "step": 4,
+     "text": "即 $x{^{2}}+y{^{2}}+8=36$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x{^{2}}+y{^{2}}=28$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（3）设 $x-2024=m$ ， $2025-x=n$ ，"
+    },
+    {
+     "step": 7,
+     "text": "则 $m+n=1$ ， $m{^{2}}+n{^{2}}=2026$ ， $\\left ({x-2024}\\right )\\left ({2025-x}\\right )=mn$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ ${\\left({m+n}\\right)^{2}}=m{^{2}}+2mn+n{^{2}}=1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "即 $2026+2mn=1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$mn=-\\frac {2025}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\left ({x-2024}\\right )\\left ({2025-x}\\right )=-\\frac {2025}{2}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "（4） 空白部分面积为168，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $4\\times \\frac {1}{2}ab=168$ ，"
+    },
+    {
+     "step": 14,
+     "text": "即 $ab=84$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $AG=19$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $b+a=19$"
+    },
+    {
+     "step": 17,
+     "text": "∴ $EP{^{2}}={\\left({a-b}\\right)^{2}}=\\left [{\\left({a+b}\\right)^{2}}-4ab\\right ]=19{^{2}}-4\\times 84=25$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "完全平方公式与几何图形",
+    "knowledge_points": [
+     "完全平方公式与几何图形",
+     "整式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e5957d7be7d84634b85b23cf02e909aa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "图(1)是一个用4个长为x，宽为y的长方形和中间一个小正方形密铺而形成的大正方形．(x＞y＞0)(1)若大正方形的面积为36，小正方形的面积为4，则x－y的值为，x＋y的值为．(2)若长方形的长和宽分别为9－m和m－4，则大正方形的边长为；​​​​​​​‌若满足(9－m)·(m－4)＝4，则(9－m)^{2}＋(m－4)^{2}的值为．(3)如图(2)，正方形ABCD的边长是c，它由四个直角边长分别是a，b(a＞b)的直角三角形和中间一个小正方形组成，猜想a，b，c三边长的数量关系，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "见解析",
+    "values": [
+     "见解析"
+    ],
+    "expected": "见解析",
+    "reference": "见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)∵大正方形的面积为36，小正方形的面积为4，∴(x＋y)^{2}＝36，(x－y)^{2}＝4."
+    },
+    {
+     "step": 2,
+     "text": "又∵x＞y＞0，∴x＋y＝6，x－y＝2."
+    },
+    {
+     "step": 3,
+     "text": "故答案为2，6."
+    },
+    {
+     "step": 4,
+     "text": "(2)大正方形的边长为x＋y＝9－m＋m－4＝5."
+    },
+    {
+     "step": 5,
+     "text": "∵(9－m)(m－4)＝4，"
+    },
+    {
+     "step": 6,
+     "text": "∴(9－m)^{2}＋(m－4)^{2}＝[(9－m)＋(m－4)]^{2}－2(9－m)(m－4)＝5^{2}－8＝17."
+    },
+    {
+     "step": 7,
+     "text": "故答案为5，17."
+    },
+    {
+     "step": 8,
+     "text": "(3)a，b，c三边长的数量关系为a^{2}＋b^{2}＝c^{2}.理由如下："
+    },
+    {
+     "step": 9,
+     "text": "由题图(2)可得，小正方形的边长为a－b."
+    },
+    {
+     "step": 10,
+     "text": "由大正方形的面积等于小正方形的面积与4个直角三角形的面积和可得，"
+    },
+    {
+     "step": 11,
+     "text": "(a－b)^{2}＋ $\\frac{1}{2}$ab×4＝c^{2}，即a^{2}＋b^{2}＝c^{2}."
+    },
+    {
+     "step": 12,
+     "text": "【方法技巧】"
+    },
+    {
+     "step": 13,
+     "text": "a^{2}＋b^{2}＝(a＋b)^{2}－2ab；"
+    },
+    {
+     "step": 14,
+     "text": "a^{2}＋b^{2}＝(a－b)^{2}＋2ab；"
+    },
+    {
+     "step": 15,
+     "text": "(a＋b)^{2}＋(a－b)^{2}＝2(a^{2}＋b^{2})；"
+    },
+    {
+     "step": 16,
+     "text": "(a＋b)^{2}－(a－b)^{2}＝4ab."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "完全平方公式与几何图形",
+    "knowledge_points": [
+     "完全平方公式与几何图形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d5bdcf40e88a45a8b606bdd91ea9b9f6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "数形结合是数学学习中一种很重要的思维方法，“数”的精确描述与“形”的直观刻画，使代数问题与几何问题相互转化，例如，利用图1中图形面积的两种不同表示方式可以得到等式 ${\\left({a-b}\\right)^{2}}=a{^{2}}-2ab+b{^{2}}$ ．【解决问题】（1）如图2，用四个全等的长方形（x，y为两条邻边长，且 $x>y$ ）拼成一个大正方形，内含一个小正方形，若大正方形的边长为m，小正方形的边长为n，则下列关系式中，正确的是．（只填序号）① $x-y=n$ ；​​​​​​​‌② $xy=\\frac {m{^{2}}-n{^{2}}}{4}$ ；③ $x{^{2}}-y{^{2}}=mn$ ；④ ${\\left({x+y}\\right)^{2}}=m{^{2}}+n{^{2}}$ ．（2）用四个全等的直角三角形（a，b是直角边，c是斜边）和一个边长为c的正方形拼接成一个大正方形如图3所示，根据此图形，可以得到一个关于a，b，c的等式，请你写出这个等式，并说明理由．（3）①如图4是由几个小正方形和小长方形拼成的一个边长为 $a+b+c$ 的大正方形，用不同的方法表示这个大正方形的面积，得到的等式为；②已知 $a+b+c=11$ ， $ab+bc+ac=38$ ，利用①中所得到的等式，求代数式 $a{^{2}}+b{^{2}}+c{^{2}}$ 的值．【创新设计】（4）如图5，A型是边长为a的正方形，B型是长为b、宽为a的长方形，C型是边长为b的正方形，其中A型、B型、C型都有若干个．请你用A型、B型、C型拼出一个长方形或正方形（A型、B型、C型至少使用一次，拼接时不可有重叠、不可有缝隙），并根据你的拼图写出一个关于a，b的等式．",
+   "options": [],
+   "answer": {
+    "value": "（1）①②③；（2） $a{^{2}}+b{^{2}}=c{^{2}}$ ，理由见详解；（3）① ${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2bc+2ac$ ；②45；（4）见详解",
+    "values": [
+     "（1）①②③；（2） $a{^{2}}+b{^{2}}=c{^{2}}$ ，理由见详解；（3）① ${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2bc+2ac$ ；②45；（4）见详解"
+    ],
+    "expected": "（1）①②③；（2） $a{^{2}}+b{^{2}}=c{^{2}}$ ，理由见详解；（3）① ${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2bc+2ac$ ；②45；（4）见详解",
+    "reference": "（1）①②③；（2） $a{^{2}}+b{^{2}}=c{^{2}}$ ，理由见详解；（3）① ${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2bc+2ac$ ；②45；（4）见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）图2中，小正方形的边长 $x-y=n$ ，因此①正确；"
+    },
+    {
+     "step": 2,
+     "text": "图2中大正方形的边长 $m$ ，因此面积为 $m{^{2}}$ ，中间小正方形的边长为 $n$ ，因此面积为 $n{^{2}}{\\rm ，4}$ 个小长方形的面积为 $4xy$ ，由拼图可知 $m{^{2}}-n{^{2}}=4xy$ ，即 $xy=\\frac {m{^{2}}-n{^{2}}}{4}$ ，因此②正确；"
+    },
+    {
+     "step": 3,
+     "text": "由拼图可知 $x+y=m$ ， $x-y=n$ ，所以 $(x+y)(x-y)=mn$ ，即 $x{^{2}}-y{^{2}}=mn$ ，因此③正确；"
+    },
+    {
+     "step": 4,
+     "text": "∵ $x+y=m$ ， $x-y=n$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ ${\\left({x+y}\\right)^{2}}=m{^{2}}$ ， ${\\left({x-y}\\right)^{2}}=n{^{2}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $x{^{2}}+2xy+y{^{2}}=m{^{2}}$ ， $x{^{2}}-2xy+y{^{2}}=n{^{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $m{^{2}}+n{^{2}}=2\\left ({x{^{2}}+y{^{2}}}\\right )$ ，故④错误."
+    },
+    {
+     "step": 8,
+     "text": "（2） $a{^{2}}+b{^{2}}=c{^{2}}$ ，理由如下："
+    },
+    {
+     "step": 9,
+     "text": "图3中大正方形的面积为 $(a+b){^{2}}$ ，小正方形的面积为 $c{^{2}}{\\rm ，4}$ 个直角三角形的面积和为 $2ab$ ，"
+    },
+    {
+     "step": 10,
+     "text": "因此有 $(a+b){^{2}}=c{^{2}}+2ab$ ，即 $a{^{2}}+b{^{2}}=c{^{2}}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（3）①由拼图可知，图4中大正方形的边长为 $a+b+c$ ，∴图4中大正方形的面积为 ${\\left({a+b+c}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "又∵图4中大正方形是由三个边长为a，b，c的正方形和两个边长为a，b的长方形，两个边长为c，b的长方形，两个边长为a，c的长方形拼成，"
+    },
+    {
+     "step": 13,
+     "text": "∴图4中大正方形的面积为 ${\\left({a+b+c}\\right)^{2}}=a{^{2}}+b{^{2}}+c{^{2}}+2ab+2bc+2ac$ ；"
+    },
+    {
+     "step": 14,
+     "text": "② $\\because a+b+c=11$ ， $ab+bc+ac=38$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\mathrm{∴}a{^{2}}+b{^{2}}+c{^{2}}$"
+    },
+    {
+     "step": 16,
+     "text": "$=(a+b+c){^{2}}-2(ab+bc+ac)$"
+    },
+    {
+     "step": 17,
+     "text": "$=121-76$"
+    },
+    {
+     "step": 18,
+     "text": "$=45$ ．"
+    },
+    {
+     "step": 19,
+     "text": "（4）画图：如图所示（画图不唯一），"
+    },
+    {
+     "step": 21,
+     "text": "根据拼图，可得关于 $a$ ， $b$ 的等式是： $(a+b){^{2}}=a{^{2}}+2ab+b{^{2}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "完全平方公式与几何图形",
+    "knowledge_points": [
+     "完全平方公式与几何图形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

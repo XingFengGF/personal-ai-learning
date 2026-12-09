@@ -1,0 +1,252 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:18b315ecf8264115b8a7b05c63113285",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "汽车在公路上匀速行驶，驾驶员发现前方路口信号灯转为红色，经一定反应时间后开始踩刹车，汽车车速 $v$ 随时间 $t$ 的变化关系如图所示。​​​​​​​‌由图可知在反应时间内汽车驶过的距离为m，在刹车时间内汽车驶过的距离为m，那么在刹车时间内汽车的平均速度为${\\rm{m}}/{\\rm{s}}$ ；若驾驶员饮酒，从发现信号灯转为红色到汽车完全停止共前进了15m，驾驶员驾驶汽车的行驶速度以及刹车距离不变，则驾驶员饮酒时的反应时间为s。",
+   "options": [],
+   "answer": {
+    "value": "5；5；5；1",
+    "expected": "5；5；5；1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由图可知，在反应时间内汽车驶过的距离为 $s=vt=10{\\rm{m}}/{\\rm{s}}\\times 0.5{\\rm{s}}=5{\\rm{m}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "由图可知，刹车距离为 $s{{}_{1}}=\\frac {10\\times \\left ({1.5-0.5}\\right )}{2}{\\rm{m}}=5{\\rm{m}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "从开始刹车到刹停，刹车时间为 $t{{}_{2}}=t{{}_{1}}-t=1.5{\\rm{s}}-0.5{\\rm{s}}=1{\\rm{s}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "汽车的平均速度为 $v{{}_{1}}=\\frac {s{{}_{1}}}{t{{}_{2}}}=\\frac {5{\\rm{m}}}{1{\\rm{s}}}=5{\\rm{m}}/{\\rm{s}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "若驾驶员饮酒，从发现信号灯转为红色到汽车完全停止共前进了15m，驾驶员驾驶汽车的行驶速度以及刹车距离不变，则反应距离为 $s{{}_{2}}=s-s{{}_{1}}=15{\\rm{m}}-5{\\rm{m}}=10{\\rm{m}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "驾驶员饮酒时的反应时间为 $t{{}_{3}}=\\frac {s{{}_{2}}}{v}=\\frac {10{\\rm{m}}}{10{\\rm{m}}/{\\rm{s}}}=1{\\rm{s}}$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平均速度及其计算",
+    "knowledge_points": [
+     "平均速度及其计算",
+     "速度公式及其应用",
+     "速度的图像问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:48ae7173361c48dfa1f8b76fc8b721d6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "汽车遇到紧急情况停车要经历反应和制动两个过程。​​​​​​​‌汽车在反应过程中做匀速直线运动，在制动过程做变速直线运动。如图所示，某司机驾车前行，突然发现前方66m处有障碍物。平时司机从发现险情到刹车制动需要的反应时间为0.5s，这段时间内汽车保持原速匀速前行了12m。汽车制动后还要继续向前滑行21m，用时2.5s才能停下。求：（1）汽车制动前的速度是多少km/h？（2）汽车整个过程的平均速度是多少m/s？（3）若司机酒后驾车，反应时间是平时的4倍，请通过计算判断汽车是否会撞上障碍物。",
+   "options": [],
+   "answer": {
+    "value": "（1）86.4km/h；（2）11m/s；（3）该司机会撞上障碍物",
+    "values": [
+     "（1）86.4km/h；（2）11m/s；（3）该司机会撞上障碍物"
+    ],
+    "expected": "（1）86.4km/h；（2）11m/s；（3）该司机会撞上障碍物",
+    "reference": "（1）86.4km/h；（2）11m/s；（3）该司机会撞上障碍物"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）汽车制动前的速度是 $v{{}_{1}}=\\frac {s{{}_{1}}}{t{{}_{1}}}=\\frac {12{\\rm{m}}}{0.5{\\rm{s}}}=24{\\rm{m}}/{\\rm{s}}=86.4{\\rm{k}}{\\rm{m}}/{\\rm{h}}$"
+    },
+    {
+     "step": 2,
+     "text": "（3）若司机酒后驾车，反应时间是平时的4倍，请通过计算判断汽车是否会撞上障碍物。"
+    },
+    {
+     "step": 3,
+     "text": "（2）汽车整个过程的平均速度是 $v=\\frac {S{{}_{总{{ }}}}}{t{{}_{总{{ }}}}}=\\frac {S{{}_{1}}+S{{}_{2}}}{t{{}_{1}}+t{{}_{2}}}=\\frac {12{\\rm{m}}+21{\\rm{m}}}{0.5{\\rm{s}}+2.5{\\rm{s}}}=11{\\rm{m}}/{\\rm{s}}$"
+    },
+    {
+     "step": 4,
+     "text": "（3）若司机酒后驾车，司机制动前后汽车行驶的距离为 $s=12{\\rm{m}}\\times 4+21{\\rm{m}}=69{\\rm{m}}{\\rm{>}}{{6}}{{6}}{\\rm{m}}$"
+    },
+    {
+     "step": 5,
+     "text": "所以汽车会撞上"
+    },
+    {
+     "step": 6,
+     "text": "答：（1）汽车制动前的速度是86.4km/h；"
+    },
+    {
+     "step": 7,
+     "text": "（2）汽车整个过程的平均速度是11m/s；"
+    },
+    {
+     "step": 8,
+     "text": "（3）该司机会撞上障碍物。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平均速度及其计算",
+    "knowledge_points": [
+     "平均速度及其计算",
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c30019800cbd40bba9743c1ab5e98004",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图示，在2020年东京奥运会田径比赛男子百米半决赛中，我国运动员苏炳添跑出了9秒83的好成绩，获得半决赛第一，并且打破亚洲纪录，一举创造历史——他成为第一位跑进奥运会男子百米决赛的中国选手，圆了无数中国田径迷的梦想。​​​​​​​‌他在3s时的速度为8.0m/s，到达终点时的速度为10.8m/s，则他在全程内的平均速度大约是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$8.0{\\rm{m}}/{\\rm{s}}$"
+    },
+    {
+     "key": "B",
+     "text": "$9.4{\\rm{m}}/{\\rm{s}}$"
+    },
+    {
+     "key": "C",
+     "text": "$10.2{\\rm{m}}/{\\rm{s}}$"
+    },
+    {
+     "key": "D",
+     "text": "$10.8{\\rm{m}}/{\\rm{s}}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "全程的路程为s=100m，全程所用的时间为t=9.83s，所以全程的平均速度为"
+    },
+    {
+     "step": 2,
+     "text": "$v=\\frac {s}{t}=\\frac {100{\\rm{m}}}{9.83{\\rm{s}}}=10.2{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 3,
+     "text": "故ABD不符合题意，C符合题意。"
+    },
+    {
+     "step": 4,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平均速度及其计算",
+    "knowledge_points": [
+     "平均速度及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:799f3f44949b4c07b2c9c51db1f6b4fb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "周六早晨，明明爸爸开车带着明明从家里出发去奶奶家，已知明明家到奶奶家路程为 $s$ ，开始汽车以速度 $v{{}_{1}}$ 做匀速直线运动，当车行驶了一半路程时，车子出了点小故障，爸爸修车时间刚好与前半程行驶时间相同，后半程爸爸加快了汽车行驶的速度，此时车以速度 $v{{}_{2}}$ 做匀速直线运动，直到奶奶家，请你帮明明求出从家到奶奶家全程的平均速度，并从图中画出全程的 $s-t$ 图像（标明图像每个点所对应的横纵坐标）。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {2v{{}_{1}}v{{}_{2}}}{v{{}_{1}}+2v{{}_{2}}}$ ；",
+    "values": [
+     "$\\frac {2v{{}_{1}}v{{}_{2}}}{v{{}_{1}}+2v{{}_{2}}}$ ；"
+    ],
+    "expected": "$\\frac {2v{{}_{1}}v{{}_{2}}}{v{{}_{1}}+2v{{}_{2}}}$ ；",
+    "reference": "$\\frac {2v{{}_{1}}v{{}_{2}}}{v{{}_{1}}+2v{{}_{2}}}$ ；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据 $v=\\frac {s}{t}$ 可知，前半程运动的时间 $t{{}_{1}}=\\frac {\\frac {s}{2}}{v{{}_{1}}}=\\frac {s}{2v{{}_{1}}}$"
+    },
+    {
+     "step": 2,
+     "text": "后半程所用时间 $t{{}_{2}}=\\frac {\\frac {s}{2}}{v{{}_{2}}}=\\frac {s}{2v{{}_{2}}}$"
+    },
+    {
+     "step": 3,
+     "text": "中途修车用时 $t{{}_{3}}=t{{}_{1}}$ ，所以全程用时 $t=t{{}_{1}}+t{{}_{2}}+t{{}_{3}}=2t{{}_{1}}+t{{}_{2}}=2\\times \\frac {s}{2v{{}_{1}}}+\\frac {s}{2v{{}_{2}}}=\\frac {\\left ({2v{{}_{2}}+v{{}_{1}}}\\right )s}{2v{{}_{1}}v{{}_{2}}}$"
+    },
+    {
+     "step": 4,
+     "text": "则全程的平均速度 $v=\\frac {s}{t}=\\frac {s}{\\frac {\\left ({2v{{}_{2}}+v{{}_{1}}}\\right )s}{2v{{}_{1}}v{{}_{2}}}}=\\frac {2v{{}_{1}}v{{}_{2}}}{v{{}_{1}}+2v{{}_{2}}}$"
+    },
+    {
+     "step": 5,
+     "text": "因为在 $s-t$ 图像中，倾斜的直线表示物体做匀速直线运动，且倾斜度越大，速度越大，平行于时间轴的直线表示静止，故其图像为："
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平均速度及其计算",
+    "knowledge_points": [
+     "平均速度及其计算",
+     "速度的图像问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

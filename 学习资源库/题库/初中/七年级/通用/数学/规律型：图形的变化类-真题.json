@@ -1,0 +1,180 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:39f8620c498a4ec4ac3dfb7b27015247",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "用相同的小棒按如图所示方式摆图形摆第5个图形需要（      ）根小棒，用41根小棒摆出的图形是第（      ）个图形．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "26     8",
+    "expected": "26     8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由所给图形可知，"
+    },
+    {
+     "step": 2,
+     "text": "摆第1个图形所需小棒的根数为： $6=1\\times 5+1$ ；"
+    },
+    {
+     "step": 3,
+     "text": "摆第2个图形所需小棒的根数为： $11=2\\times 5+1$ ；"
+    },
+    {
+     "step": 4,
+     "text": "摆第3个图形所需小棒的根数为： $16=3\\times 5+1$ ；"
+    },
+    {
+     "step": 5,
+     "text": "$\\ldots $ ，"
+    },
+    {
+     "step": 6,
+     "text": "所以摆第 $n$ 个图形所需小棒的根数为 $(5n+1)$ 根，"
+    },
+    {
+     "step": 7,
+     "text": "当 $n=5$ 时，"
+    },
+    {
+     "step": 8,
+     "text": "$5n+1=26$ （根），"
+    },
+    {
+     "step": 9,
+     "text": "即摆第5个图形所需小棒的根数为26根．"
+    },
+    {
+     "step": 10,
+     "text": "令 $5n+1=41$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得 $n=8$ ，"
+    },
+    {
+     "step": 12,
+     "text": "即用41根小棒摆出的图形是第8个图形．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "规律型：图形的变化类",
+    "knowledge_points": [
+     "规律型：图形的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b0cf72fa0d41444cb931737434eb0ad6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某类简单化合物是一类由碳、氢元素组成的有机化合物质，如图是这类物质前4种化合物的分子结构模型图，其中灰球代表碳原子，白球代表氢原子.​​​​​​​‌(1)按照图中规律，第5种化合物的分子结构模型中氢原子的个数是个,第10种化合物的分子结构模型中氢原子的个数是个;(2)按照规律，第n种化合物的分子结构模型中氢原子的个数是个；(3)按照这一规律，这类物质化合物的分子结构模型中会有2024个氢原子吗？如果有，请说明是第几种化合物；如果没有，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1)12,22;(2) $\\left ({2n+2}\\right )$ ;(3)有，第1011种物质化合物的分子结构模型中会有2024个氢原子.",
+    "values": [
+     "(1)12,22;(2) $\\left ({2n+2}\\right )$ ;(3)有，第1011种物质化合物的分子结构模型中会有2024个氢原子."
+    ],
+    "expected": "(1)12,22;(2) $\\left ({2n+2}\\right )$ ;(3)有，第1011种物质化合物的分子结构模型中会有2024个氢原子.",
+    "reference": "(1)12,22;(2) $\\left ({2n+2}\\right )$ ;(3)有，第1011种物质化合物的分子结构模型中会有2024个氢原子."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由所给图形可知，"
+    },
+    {
+     "step": 2,
+     "text": "第1种化合物的分子模型中，氢原子的个数为 $4=1\\times 2+2$ ,"
+    },
+    {
+     "step": 3,
+     "text": "第2种化合物的分子模型中，氢原子的个数为 $6=2\\times 2+2$ ,"
+    },
+    {
+     "step": 4,
+     "text": "第3种化合物的分子模型中，氢原子的个数为 $8=3\\times 2+2$ ,"
+    },
+    {
+     "step": 5,
+     "text": "…，"
+    },
+    {
+     "step": 6,
+     "text": "所以第n种化合物的分子模型中，氢原子的个数为 $\\left ({2n+2}\\right )$ 个，"
+    },
+    {
+     "step": 7,
+     "text": "当 $n=5$ 时， $2n+2=2\\times 5+2=12$ （个）"
+    },
+    {
+     "step": 8,
+     "text": "当 $n=10$ 时， $2n+2=2\\times 10+2=22$ （个），"
+    },
+    {
+     "step": 9,
+     "text": "故答案为12，22．"
+    },
+    {
+     "step": 10,
+     "text": "（2）解：由（1）知，第n种化合物的分子结构模型中氢原子的个数是 $\\left ({2n+2}\\right )$ 个,"
+    },
+    {
+     "step": 11,
+     "text": "故答案为 $\\left ({2n+2}\\right )$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（3）解：存在，理由如下,"
+    },
+    {
+     "step": 13,
+     "text": "令 $2n+2=2024$ ，"
+    },
+    {
+     "step": 14,
+     "text": "解得 $n=1011$ ，"
+    },
+    {
+     "step": 15,
+     "text": "所以，第1011种物质化合物的分子结构模型中会有2024个氢原子．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "规律型：图形的变化类",
+    "knowledge_points": [
+     "规律型：图形的变化类"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:baf1aa6c4e564a2da59e95f9e50052b0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若m和n为实数， $\\sqrt {-m{^{2}}}+\\sqrt {-n}=2$ ，则 $m+n=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-4$",
+    "expected": "$-4$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：  $\\because m{^{2}}\\geqslant 0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "又 $\\because -m{^{2}}\\geqslant 0$ ， $-n\\geqslant 0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore m=0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because \\sqrt {-m{^{2}}}+\\sqrt {-n}=2$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore 0+\\sqrt {-n}=2$"
+    },
+    {
+     "step": 6,
+     "text": "即 $-n=4$"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore n=-4$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore m+n=0+(-4)=-4$ ，"
+    },
+    {
+     "step": 9,
+     "text": "故此题答案为： $-4$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次根式有意义的条件",
+    "knowledge_points": [
+     "二次根式有意义的条件",
+     "代数式求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ba25b5edf6d44279837fecd250cae5e5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）计算： $-2{^{2}}+(-\\frac {1}{3}){^{-1}}+2\\sin 60{}^\\circ -\\left |{1-\\sqrt {3}}\\right |$（2）先化简，再求值： $\\left ({\\frac {x{^{2}}-1}{x{^{2}}-2x+1}-x-1}\\right )\\div \\frac {x+1}{x-1}$ ，其中 $x$ 满足 $\\sqrt {x-2}=2-x$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）-6；（2）2-x，0",
+    "values": [
+     "（1）-6；（2）2-x，0"
+    ],
+    "expected": "（1）-6；（2）2-x，0",
+    "reference": "（1）-6；（2）2-x，0"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）-2^{2}+（- $\\frac {1}{3}$ ）^{-1}+2sin60°-|1- $\\sqrt {3}$ |"
+    },
+    {
+     "step": 2,
+     "text": "=-4+（-3）+2× $\\frac {\\sqrt {3}}{2}$ -（ $\\sqrt {3}$ -1）"
+    },
+    {
+     "step": 3,
+     "text": "=-4+（-3）+ $\\sqrt {3}$ - $\\sqrt {3}$ +1"
+    },
+    {
+     "step": 4,
+     "text": "=-6；"
+    },
+    {
+     "step": 5,
+     "text": "（2）（ $\\frac {x{^{2}}-1}{x{^{2}}-2x+1}$ -x-1）÷ $\\frac {x+1}{x-1}$"
+    },
+    {
+     "step": 6,
+     "text": "=［ $\\frac {\\left ({x+1}\\right )\\left ({x-1}\\right )}{{\\left({x-1}\\right)^{2}}}$ －(x+1)］ $\\frac {x-1}{x+1}$"
+    },
+    {
+     "step": 7,
+     "text": "=1-（x-1）"
+    },
+    {
+     "step": 8,
+     "text": "=1-x+1"
+    },
+    {
+     "step": 9,
+     "text": "=2-x，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\sqrt {x-2}=2-x$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\{\\hspace{-0.5em}\\begin{array}{l}x-2\\geqslant 0\\\\2-x\\geqslant 0\\end{array}\\hspace{-0.5em}$"
+    },
+    {
+     "step": 12,
+     "text": "∴x=2，"
+    },
+    {
+     "step": 13,
+     "text": "当x=2时，原式=2-2=0．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次根式有意义的条件",
+    "knowledge_points": [
+     "二次根式有意义的条件",
+     "分式的混合运算",
+     "分式化简求值",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

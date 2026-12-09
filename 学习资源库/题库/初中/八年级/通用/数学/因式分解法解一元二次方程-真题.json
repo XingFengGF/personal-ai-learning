@@ -1,0 +1,159 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0604717a10054a6dad7732fcdedbdb3f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "杭州亚运会的三个吉祥物“琮琮”“宸宸”“莲莲”组合名为“江南忆”，出自唐朝诗人白居易的名句“江南忆，最忆是杭州”，它融合了杭州的历史人文、自然生态和创新基因．吉祥物一开售，就深受大家的喜爱．某商店以每件32元的价格购进某款亚运会吉祥物，以每件60的价格出售．经统计，四月份的销售量为256件，六月份的销售量为400件．(1)求该款吉祥物四月份到六月份销售量的月平均增长率；​​​​​​​‌(2)经市场预测，七月份的销售量将与六月份持平，现商场为了减少库存，采用降价促销方式，调查发现，该吉祥物每降价1元，月销售量就会增加20件，当该吉祥物售价为多少元时，月销售利润达10800元？",
+   "options": [],
+   "answer": {
+    "value": "(1)该款吉祥物四月份到六月份销售量的月平均增长率为 $25\\%$ ；(2)该款吉祥物售价为50元时，月销售利润达10800元．",
+    "values": [
+     "(1)该款吉祥物四月份到六月份销售量的月平均增长率为 $25\\%$ ；(2)该款吉祥物售价为50元时，月销售利润达10800元．"
+    ],
+    "expected": "(1)该款吉祥物四月份到六月份销售量的月平均增长率为 $25\\%$ ；(2)该款吉祥物售价为50元时，月销售利润达10800元．",
+    "reference": "(1)该款吉祥物四月份到六月份销售量的月平均增长率为 $25\\%$ ；(2)该款吉祥物售价为50元时，月销售利润达10800元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设该款吉祥物四月份到六月份销售量的月平均增长率为 $m$ ，则六月份的销售量为 $256(1+m){^{2}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "根据题意得： $256(1+m){^{2}}=400$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $m{{}_{1}}=0.25=25\\%$ ， $m{{}_{2}}=-2.25$ （不符合题意，舍去），"
+    },
+    {
+     "step": 4,
+     "text": "答：该款吉祥物四月份到六月份销售量的月平均增长率为 $25\\%$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：设该吉祥物售价为 $y$ 元，则每件的销售利润为 $\\left ({y-32}\\right )$ 元，月销售量为 $400+20\\left ({60-y}\\right )=\\left ({1600-20y}\\right )$ （件 $)$ ，"
+    },
+    {
+     "step": 6,
+     "text": "根据题意得： $\\left ({y-32}\\right )\\left ({1600-20y}\\right )=10800$ ，"
+    },
+    {
+     "step": 7,
+     "text": "整理得： $y{^{2}}-112y+3100=0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得： $y{{}_{1}}=50$ ， $y{{}_{2}}=62$ （不符合题意，舍去），"
+    },
+    {
+     "step": 9,
+     "text": "答：该款吉祥物售价为50元时，月销售利润达10800元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程",
+     "直接开平方法解一元二次方程",
+     "营销、利润问题",
+     "增长率问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9d6e83b564554a959df0b480db7022a8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "解方程：(1) $x{^{2}}+4x-5=0$ ；​​​​​​​‌(2)下面是小蒋同学解一元二次方程的过程，请仔细阅读并完成相应的任务．解方程： ${\\left({3x-1}\\right)^{2}}=2\\left ({3x-1}\\right )$ ，解：方程两边同除以 $\\left ({3x-1}\\right )$ ，得 $3x-1=2\\cdots $ 第一步移项，合并同类项，得 $3x=3\\cdots $ 第二步系数化为 $1$ ，得 $x=1\\cdots $ 第三步任务：$①$ 小蒋的解法从第步开始出现错误；$②$ 请写出此题的正确解题过程．",
+   "options": [],
+   "answer": {
+    "value": "(1) $x{{}_{1}}=-5$ ， $x{{}_{2}}=1$(2) $①$ 一    $②$  $x{{}_{1}}=\\frac {1}{3}$ ， $x{{}_{2}}=1$",
+    "values": [
+     "(1) $x{{}_{1}}=-5$ ， $x{{}_{2}}=1$(2) $①$ 一    $②$  $x{{}_{1}}=\\frac {1}{3}$ ， $x{{}_{2}}=1$"
+    ],
+    "expected": "(1) $x{{}_{1}}=-5$ ， $x{{}_{2}}=1$(2) $①$ 一    $②$  $x{{}_{1}}=\\frac {1}{3}$ ， $x{{}_{2}}=1$",
+    "reference": "(1) $x{{}_{1}}=-5$ ， $x{{}_{2}}=1$(2) $①$ 一    $②$  $x{{}_{1}}=\\frac {1}{3}$ ， $x{{}_{2}}=1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $x{^{2}}+4x-5=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\left ({x+5}\\right )\\left ({x-1}\\right )=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore x+5=0$ 或 $x-1=0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore x{{}_{1}}=-5$ ， $x{{}_{2}}=1$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解： $①$ 在第一步中，方程两边同除以 $\\left ({3x-1}\\right )$ ，需要 $3x-1\\ne 0$ ，故小蒋的解法从第一步开始出现错误，"
+    },
+    {
+     "step": 6,
+     "text": "故答案为：一；"
+    },
+    {
+     "step": 7,
+     "text": "$②$   ${\\left({3x-1}\\right)^{2}}=2\\left ({3x-1}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "移项，得 ${\\left({3x-1}\\right)^{2}}-2\\left ({3x-1}\\right )=0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "因式分解，得 $\\left ({3x-1}\\right )\\left ({3x-3}\\right )=0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore 3x-1=0$ 或 $3x-3=0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore x{{}_{1}}=\\frac {1}{3}$ ， $x{{}_{2}}=1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "因式分解法解一元二次方程",
+    "knowledge_points": [
+     "因式分解法解一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

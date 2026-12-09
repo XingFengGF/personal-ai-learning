@@ -1,0 +1,163 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b7143724a5a446f5a7efb885fc144ff5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "质量为60kg的小明是一位武术爱好者，他以马步姿势（如图所示）练功时，他每只脚与水平地面的接触面积是 ${{2}}00{\\rm{c}}{\\rm{m}}{^{2}}$ ，则其中一只脚对水平地面的压力为N，其中一只脚对地面的压强为Pa；他走路时对水平地面的压强为Pa。​​​​​​​‌（g取10N/kg）",
+   "options": [],
+   "answer": {
+    "value": "300；1.5×10^{4}；3×10^{4}",
+    "expected": "300；1.5×10^{4}；3×10^{4}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "其中一只脚对水平地面的压力 $F=\\frac {G}{2}=\\frac {mg}{2}=\\frac {60{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}{2}=300{\\rm{N}}$ ，一只脚对地面的压强 $p=\\frac {F}{S}=\\frac {300{\\rm{N}}}{200\\times 10{^{-4}}{\\rm{m}}{^{2}}}=1.5\\times 10{^{4}}{\\rm{P}}{\\rm{a}}$ ，他走路时单脚着地，对地面的压力等于重力，对水平地面的压强 $p^{′}=\\frac {F^{′}}{S}=\\frac {G}{S}=\\frac {600{\\rm{N}}}{200\\times 10{^{-4}}{\\rm{m}}{^{2}}}=3\\times 10{^{4}}{\\rm{P}}{\\rm{a}}$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力的概念及其计算",
+    "knowledge_points": [
+     "压力的概念及其计算",
+     "压强的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fe87f72c71c54a479953e4277fb1e03b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "科学小组的小南发现了一个工艺品，由密度不同的均匀圆柱体A、B组成。​​​​​​​‌经测量，A、B的底面积分别为 ${\\rm 250}{\\rm{c}}{\\rm{m}}{^{2}}$ 和 ${\\rm 200}{\\rm{c}}{\\rm{m}}{^{2}}{\\rm ，B}$ 高10cm。将其置于水平放置的传感器上，沿水平方向切割如图甲所示。传感器所受压强随切去高度h的变化图像如图乙所示。下列说法正确的是（      ）",
+   "options": [],
+   "answer": {
+    "value": "C",
+    "expected": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．切割前A对传感器的压强为6000Pa，A对传感器的压力 $F^{′}=pS{{}_{A}}=6000{\\rm{P}}{\\rm{a}}\\times 250\\times 10{^{-4}}{\\rm{m}}{^{{{2}}}}{\\rm{=}}{{1}}{{5}}{{0}}{\\rm{N}}$ ，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．由图像乙可知，当h=30cm时，传感器所受压强为0，则A、B的总高度为30cm，则A的高度 $h{{}_{{\\rm{A}}}}=h-h{{}_{{\\rm{B}}}}={{3}}{{0}}{\\rm{c}}{\\rm{m}}{{-}}{{1}}{{0}}{\\rm{c}}{\\rm{m}}{\\rm{=}}{{2}}{{0}}{\\rm{c}}{\\rm{m}}$ ，由图像乙可知，传感器所受压随切去高度h的函数"
+    },
+    {
+     "step": 3,
+     "text": "$p=-200{\\rm{P}}{\\rm{a}}{\\rm{/}}{\\rm{c}}{\\rm{m}}\\times h+6000{\\rm{P}}{\\rm{a}}$ ，当B全部切去时，传感器所受压强 $p=-200{\\rm{P}}{\\rm{a}}{\\rm{/}}{\\rm{c}}{\\rm{m}}\\times h+6000{\\rm{P}}a=-200{\\rm{P}}{\\rm{a}}{\\rm{/}}{\\rm{c}}{\\rm{m}}\\times 10{\\rm{c}}{\\rm{m}}+6000{\\rm{P}}{\\rm{a}}=4000{\\rm{P}}{\\rm{a}}$ ，根据 $p=\\frac {F}{S}=\\frac {G}{S}=\\frac {ρgSh}{S}=ρgh$ ，可得，A的密度 $ρ{{}_{A}}=\\frac {p}{gh{{}_{A}}}=\\frac {{{4}}{{0}}{{0}}{{0}}{\\rm{P}}{\\rm{a}}}{{{1}}{{0}}{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times {{0}}{{.}}{{2}}{\\rm{m}}}=2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}=2{\\rm{g}}{\\rm{/}}{\\rm{c}}{\\rm{m}}{^{{{3}}}}$"
+    },
+    {
+     "step": 4,
+     "text": "故B错误；"
+    },
+    {
+     "step": 5,
+     "text": "CD．A的重力 $G{{}_{A}}=m{{}_{A}}g=ρ{{}_{A}}gV{{}_{A}}=2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times 250\\times 20\\times 10{^{-6}}{\\rm{m}}{^{{{3}}}}{\\rm{=}}{{1}}{{0}}{{0}}{\\rm{N}}{\\rm ，B}$ 的重力"
+    },
+    {
+     "step": 6,
+     "text": "$G{{}_{{\\rm{B}}}}=G{{}_{总}}-G{{}_{{\\rm{A}}}}={{1}}{{5}}{{0}}{\\rm{N}}{{-}}{{1}}{{0}}{{0}}{\\rm{N}}{\\rm{=}}{{5}}{{0}}{\\rm{N}}$ ，当h=6cm时，B切去的重力 $G{{}_{B切}}=\\frac {{{6}}{\\rm{c}}{\\rm{m}}}{{{1}}{{0}}{\\rm{c}}{\\rm{m}}}\\times G{{}_{B}}=\\frac {{{6}}{\\rm{c}}{\\rm{m}}}{{{1}}{{0}}{\\rm{c}}{\\rm{m}}}\\times 50{\\rm{N}}{\\rm{=}}{{3}}{{0}}{\\rm{N}}{\\rm ，B}$ 剩余部分对A的压强 $p^{′}=\\frac {F{{}_{剩B}}}{S{{}_{{\\rm{B}}}}}=\\frac {G{{}_{剩{\\rm{B}}}}}{S{{}_{{\\rm{B}}}}}=\\frac {G{{}_{{\\rm{B}}}}-G{{}_{切{\\rm{B}}}}}{S{{}_{{\\rm{B}}}}}=\\frac {{{5}}{{0}}{\\rm{N}}{{-}}{{3}}{{0}}{\\rm{N}}}{200\\times 10{^{-4}}m{^{2}}}=1000{\\rm{P}}{\\rm{a}}$ ，当h=6cm时，剩余样品与切割前的总重之比 $\\frac {G{{}_{剩余}}}{G{{}_{总}}}=\\frac {G{{}_{总}}-G{{}_{{\\rm{B}}切}}}{G{{}_{总}}}=\\frac {{{1}}{{5}}{{0}}{\\rm{N}}{{-}}{{3}}{{0}}{\\rm{N}}}{{{1}}{{5}}{{0}}{\\rm{N}}}{\\rm{=}}\\frac {{{1}}{{2}}{{0}}{\\rm{N}}}{{{1}}{{5}}{{0}}{\\rm{N}}}{\\rm{=}}\\frac {{{4}}}{{{5}}}$ ，故C正确，D错误。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力的概念及其计算",
+    "knowledge_points": [
+     "压力的概念及其计算",
+     "压强的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:51ba3ae6550e40ecbccc76766efee767",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "下列说法正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "压力与重力总是大小相等"
+    },
+    {
+     "key": "B",
+     "text": "接触面积越大，压强一定越小"
+    },
+    {
+     "key": "C",
+     "text": "压力越大，压强一定越大"
+    },
+    {
+     "key": "D",
+     "text": "压强是反映压力作用效果的物理量"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．压力和重力是两种不同性质的力，只有当把物体放在水平地面上时，对地面的压力大小才等于物体重力，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "BC．由 $p=\\frac {F}{S}$  知道，影响压力大小的因素是压力和受力面积，所以，接触面积越大，压强不一定越小，压力越大，压强也不一定越大，故BC错误；"
+    },
+    {
+     "step": 3,
+     "text": "D．压强是物体单位面积上受到的压力，压强是反映压力作用效果的物理量，故D正确。"
+    },
+    {
+     "step": 4,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "压力的概念及其计算",
+    "knowledge_points": [
+     "压力的概念及其计算",
+     "压强的定义及单位"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

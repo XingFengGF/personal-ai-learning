@@ -1,0 +1,136 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:97e72d82dddf400ead73a66d6a94730c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "解分式方程：（1） $\\frac {x-2}{x+3}-\\frac {3}{x-3}=1$ ；​​​​​​​‌（2） $\\frac {2x+2}{x}-\\frac {x+2}{x-2}=\\frac {x{^{2}}-2}{x{^{2}}-2x}$ ．",
+   "options": [],
+   "answer": {
+    "value": "(1)x= $\\frac {3}{4}$ ；(2)x=- $\\frac {1}{2}$ ．",
+    "values": [
+     "(1)x= $\\frac {3}{4}$ ；(2)x=- $\\frac {1}{2}$ ．"
+    ],
+    "expected": "(1)x= $\\frac {3}{4}$ ；(2)x=- $\\frac {1}{2}$ ．",
+    "reference": "(1)x= $\\frac {3}{4}$ ；(2)x=- $\\frac {1}{2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)方程两边同乘(x＋3)(x－3)，得(x－2)(x－3)－3(x＋3)＝(x＋3)(x－3)，"
+    },
+    {
+     "step": 2,
+     "text": "整理得－8x＝－6，解得x＝ $\\frac {3}{4}$ ．"
+    },
+    {
+     "step": 3,
+     "text": "经检验，x＝ $\\frac {3}{4}$ 是原方程的根．"
+    },
+    {
+     "step": 4,
+     "text": "(2)原方程可化为 $\\frac {2\\left ({x+1}\\right )}{x}$ － $\\frac {x+2}{x-2}$ ＝ $\\frac {x{^{2}}-2}{x\\left ({x-2}\\right )}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "方程两边同时乘x(x－2)，"
+    },
+    {
+     "step": 6,
+     "text": "得2(x＋1)(x－2)－x(x＋2)＝x^{2}－2，"
+    },
+    {
+     "step": 7,
+     "text": "整理得－4x＝2，"
+    },
+    {
+     "step": 8,
+     "text": "解得x＝－ $\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 9,
+     "text": "经检验，x＝－ $\\frac {1}{2}$ 是原方程的解．"
+    },
+    {
+     "step": 10,
+     "text": "【点睛】解分式方程的关键是去分母，因此将分式方程转化为整式方程时要准确确定最简公分母．找最简公分母时，要注意把各分母按同一字母降幂排列，是多项式能因式分解的要先进行分解．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "解分式方程",
+    "knowledge_points": [
+     "解分式方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8e2febc6eec444f9a026dac5c6a532ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解方程： $\\frac {1}{x+1}+\\frac {2}{x{^{2}}-1}=0$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "原分式方程无解",
+    "values": [
+     "原分式方程无解"
+    ],
+    "expected": "原分式方程无解",
+    "reference": "原分式方程无解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据解分式方程的方法求解即可，注意要检验．"
+    },
+    {
+     "step": 2,
+     "text": "解：方程两边都乘以 $\\left ({x+1}\\right )\\left ({x-1}\\right )$ ，得： $x-1+2=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x=-1$ ，"
+    },
+    {
+     "step": 4,
+     "text": "检验：把 $x=-1$ 代入 $\\left ({x+1}\\right )\\left ({x-1}\\right )=0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x=-1$ 是增根，原分式方程无解．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "解分式方程",
+    "knowledge_points": [
+     "解分式方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

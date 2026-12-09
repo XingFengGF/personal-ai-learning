@@ -1,0 +1,306 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:8663196fb13c4a598286afc4c0ceba7f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，直线 $l{{}_{1}}:y=-\\frac {1}{2}x$ 与反比例函数 $y=\\frac {k}{x}$ 的图象交于点A，B（点A在点B的左侧），已知点A的纵坐标是1．(1)求反比例函数的表达式；​​​​​​​‌(2)如图，将直线 $l{{}_{1}}:y=-\\frac {1}{2}x$ 向上平移2个单位长度后得到新的直线 $l{{}_{2}}$ ，点M在直线 $l{{}_{2}}$ 上，设点M的横坐标为 $t\\left ({0<t<4}\\right )$ ．连接 $AM$ ， $BM$ ．①求 $\\vartriangle ABM$ 的面积；②当 $\\vartriangle ABM$ 是直角三角形时，求点M的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-\\frac {2}{x}$(2)①4；② $\\left ({\\frac {14}{5},\\frac {3}{5}}\\right )$ 或 $\\left ({2,1}\\right )$",
+    "values": [
+     "(1) $y=-\\frac {2}{x}$(2)①4；② $\\left ({\\frac {14}{5},\\frac {3}{5}}\\right )$ 或 $\\left ({2,1}\\right )$"
+    ],
+    "expected": "(1) $y=-\\frac {2}{x}$(2)①4；② $\\left ({\\frac {14}{5},\\frac {3}{5}}\\right )$ 或 $\\left ({2,1}\\right )$",
+    "reference": "(1) $y=-\\frac {2}{x}$(2)①4；② $\\left ({\\frac {14}{5},\\frac {3}{5}}\\right )$ 或 $\\left ({2,1}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：把 $y=1$ 代入 $y=-\\frac {1}{2}x$ ，得 $x=-2$"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $  $A\\left ({-2,1}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "又∵直线 $l{{}_{1}}:y=-\\frac {1}{2}x$ 与反比例函数 $y=\\frac {k}{x}$ 的图象交于点A，B"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $  $\\frac {k}{-2}=1$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $  $k=-2$"
+    },
+    {
+     "step": 6,
+     "text": "故反比例函数的表达式为 $y=-\\frac {2}{x}$"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：①如图，"
+    },
+    {
+     "step": 9,
+     "text": "过点M作 $MN/\\mskip-4mu/y$ 轴交直线 $l{{}_{1}}$ 于点N，则 $MN=2$ ，由对称性可知， $B\\left ({2,-1}\\right )$"
+    },
+    {
+     "step": 10,
+     "text": "当 $0<t\\leqslant 2$ 时， $S{{}_{\\vartriangle ABM}}=S{{}_{\\vartriangle AMN}}+S{{}_{\\vartriangle BMN}}=\\frac {1}{2}MN\\times \\left ({x{{}_{N}}-x{{}_{A}}}\\right )+\\frac {1}{2}MN\\times \\left ({x{{}_{B}}-x{{}_{N}}}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "$=\\frac {1}{2}MN\\times \\left ({x{{}_{B}}-x{{}_{A}}}\\right )=\\frac {1}{2}\\times 2\\times 4=4$"
+    },
+    {
+     "step": 12,
+     "text": "当 $2<t<4$ 时， $S{{}_{\\vartriangle ABM}}=S{{}_{\\vartriangle AMN}}-S{{}_{\\vartriangle BMN}}=\\frac {1}{2}MN\\times \\left ({x{{}_{N}}-x{{}_{A}}}\\right )-\\frac {1}{2}MN\\times \\left ({x{{}_{N}}-x{{}_{B}}}\\right )$"
+    },
+    {
+     "step": 13,
+     "text": "$=\\frac {1}{2}MN\\times \\left ({x{{}_{B}}-x{{}_{A}}}\\right )=\\frac {1}{2}\\times 2\\times 4=4$"
+    },
+    {
+     "step": 14,
+     "text": "综上所述， $\\vartriangle ABM$ 的面积为4"
+    },
+    {
+     "step": 15,
+     "text": "②由题意可知，直线 $l{{}_{2}}$ 的函数表达式为 $y=-\\frac {1}{2}x+2$ ，令 $x=0$ ，则 $y=2$ ；令 $y=0$ ，则 $x=4$"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 直线 $l{{}_{2}}$ 与x轴的交点为 $\\left ({4,0}\\right )$ ，与y轴的交点为 $(0,2)$"
+    },
+    {
+     "step": 17,
+     "text": "$\\because $  $0<t<4$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $ 点M在直线 $l{{}_{2}}$ 的第一象限图象上，当 $\\vartriangle ABM$ 是直角三角形时，存在以下两种情况."
+    },
+    {
+     "step": 19,
+     "text": "${\\rm （i）}$ 当 $\\angle MBA=90{}\\degree $ 时， 设 $M(x,-\\frac {1}{2}x+2)$ ，过点 $B$ 作一条直线 $l{{}_{3}}$ 平行 $x$ 轴，过点 $A、M$ 作垂线交直线 $l{{}_{3}}$ 于点 $C、D$ ，使 $AC\\bot l{{}_{3}},MD\\bot l{{}_{3}}$ ．"
+    },
+    {
+     "step": 20,
+     "text": "根据坐标系可知， $AC=2,BC=4,BD=x-2,MD=-\\frac {1}{2}x+2+1=-\\frac {1}{2}x+3$ ，"
+    },
+    {
+     "step": 21,
+     "text": "根据勾股定理可得， $AB{^{2}}=2{^{2}}+4{^{2}}=20$ ， $BM{^{2}}=(x-2){^{2}}+(-\\frac {1}{2}x+3){^{2}}=\\frac {5}{4}x{^{2}}-7x+13$ ，"
+    },
+    {
+     "step": 22,
+     "text": "由①得： $S{{}_{\\vartriangle ABM}}=\\frac {1}{2}\\times AB\\times BM=4$"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore AB{^{2}}\\cdot BM{^{2}}=64$"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore 20\\times (\\frac {5}{4}x{^{2}}-7x+13)=64$ ，"
+    },
+    {
+     "step": 25,
+     "text": "解得 $x=\\frac {14}{5}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $  $M\\left ({\\frac {14}{5},\\frac {3}{5}}\\right )$ ；"
+    },
+    {
+     "step": 28,
+     "text": "${\\rm （ii）}$ 当 $\\angle BMA=90{}\\degree $ 时，设 $M\\left ({t,-\\frac {1}{2}t+2}\\right )$ ，连接 $OM$"
+    },
+    {
+     "step": 29,
+     "text": "$\\because $  $\\mathrm{△}MAB$ 是直角三角形，且点O是线段 $AB$ 的中点，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore $  $MO=\\frac {1}{2}AB$ ."
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore $  $t{^{2}}+{\\left({-\\frac {1}{2}t+2}\\right)^{2}}=\\frac {1}{4}\\times \\left [{\\left({-2-2}\\right)^{2}}+{\\left({1+1}\\right)^{2}}\\right ]$"
+    },
+    {
+     "step": 32,
+     "text": "整理，得 $5t{^{2}}-8t-4=0$ ，解得 $t{{}_{1}}=2$ ， $t{{}_{2}}=-\\frac {2}{5}$ （舍去）"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore $  $M\\left ({2,1}\\right )$"
+    },
+    {
+     "step": 34,
+     "text": "综上所述，当 $\\vartriangle ABM$ 是直角三角形时，点M的坐标为 $\\left ({\\frac {14}{5},\\frac {3}{5}}\\right )$ 或 $(2,1)$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数图象的平移",
+    "knowledge_points": [
+     "一次函数图象的平移",
+     "反比例函数的性质",
+     "反比例函数综合",
+     "轴对称的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:39e483bc13bf44edb1e06fab1c948caf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "对于平面直角坐标系 $xOy$ 中的点 $P$ 和图形 $W$ ，给出如下定义：若图形 $W$ 上存在点 $Q$ ，使得点 $P$ 绕着点 $Q$ 旋转 $90{}^\\circ $ 得到的对应点 $P^{′}$ 在图形 $W$ 上，则称点 $P$ 为图形 $W$ 的“关联点”．(1)图形 $W$ 是线段 $AB$ ，其中点A的坐标为 $(0,2)$ ，点 $B$ 的坐标为 $(3,2)$ ，①如图1，在点 $P{{}_{1}}(-1,\\,2)$ ， $P{{}_{2}}(2,\\,4)$ ， $P{{}_{3}}(3,\\,-1)$ ， $P{{}_{4}}(4,\\,0)$ 中，线段 $AB$ 的“关联点”是；​​​​​​​‌②如图2，若直线 $y=\\frac {1}{3}x+b$ 上存在点 $P$ ，使点 $P$ 为线段 $AB$ 的“关联点”，求 $b$ 的取值范围；(2)图形 $W$ 是以 $T(t,\\,0)$ 为圆心， $1$ 为半径的 $\\odot $  $T$ ．已知点 $M(6,\\,0)$ ， $N(0,\\,2\\sqrt {3})$ ．若线段 $MN$ 上存在点 $P$ ，使点 $P$ 为 $\\odot $  $T$ 的“关联点”，直接写出 $t$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1)① $P{{}_{2}}$ ， $P{{}_{3}}$ ② $-2\\mathrm{\\leqslant }b\\mathrm{\\leqslant }5$(2) $4-2\\sqrt {2}\\mathrm{\\leqslant }t\\mathrm{\\leqslant }7+\\sqrt {2}$",
+    "values": [
+     "(1)① $P{{}_{2}}$ ， $P{{}_{3}}$ ② $-2\\mathrm{\\leqslant }b\\mathrm{\\leqslant }5$(2) $4-2\\sqrt {2}\\mathrm{\\leqslant }t\\mathrm{\\leqslant }7+\\sqrt {2}$"
+    ],
+    "expected": "(1)① $P{{}_{2}}$ ， $P{{}_{3}}$ ② $-2\\mathrm{\\leqslant }b\\mathrm{\\leqslant }5$(2) $4-2\\sqrt {2}\\mathrm{\\leqslant }t\\mathrm{\\leqslant }7+\\sqrt {2}$",
+    "reference": "(1)① $P{{}_{2}}$ ， $P{{}_{3}}$ ② $-2\\mathrm{\\leqslant }b\\mathrm{\\leqslant }5$(2) $4-2\\sqrt {2}\\mathrm{\\leqslant }t\\mathrm{\\leqslant }7+\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①依题意，线段 $AB$ 的“关联点” $P$ 在如图所示的阴影部分（含外边缘线段，不含线段 $AB$ ），其中点 $C(0,5)$ ， $D(3,5)$ ， $E(3,-1)$ ， $F(0,-1)$ ，点 $G$ 是线段 $AD$ 与 $BC$ 的交点，点 $H$ 是线段 $AE$ 与 $BF$ 的交点，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $P{{}_{2}}(2,\\,4)$ ， $P{{}_{3}}(3,\\,-1)$ 是线段 $AB$ 的“关联点”，  $P{{}_{1}}(-1,\\,2)$ ， $P{{}_{4}}(4,\\,0)$ 不是线段 $AB$ 的“关联点”；"
+    },
+    {
+     "step": 4,
+     "text": "②若直线 $y=\\frac {1}{3}x+b$ 过点 $E(3,-1)$ ，可得 $b=-2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "若直线 $y=\\frac {1}{3}x+b$ 过点 $C(0,5)$ ，可得 $b=5$ ，"
+    },
+    {
+     "step": 6,
+     "text": "结合函数图象，可得 $b$ 的取值范围是 $-2\\mathrm{\\leqslant }b\\mathrm{\\leqslant }5$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：如图所示，图形 $W$ 是以 $T(t,\\,\\,0)$ 为圆心， $1$ 为半径的 $\\odot $  $T$ ，"
+    },
+    {
+     "step": 8,
+     "text": "在 $\\odot T$ 上任意取一点 $Q$ ，将点 $T$ 绕 $Q$ 点旋转 $90{}^\\circ $ 得到 $T^{′}$ ，在 $\\odot T^{′}$ 上的点是 $\\odot T$ 的关联点，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $TQ=T^{′}Q=1,\\angle TQT^{′}=90{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $TT^{′}=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $PT$  $=1+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "即 $\\odot T$ 的关联点是以 $T$ 为圆心，半径为 $1+\\sqrt {2}$ 和 $\\sqrt {2}-1$ 的两个圆组成的圆环部分，如图所示，阴影部分，"
+    },
+    {
+     "step": 15,
+     "text": "当点 $P$ 与 $M$ 重合，则半径为 $1+\\sqrt {2}$ 的 $\\odot T$ 经过点 $P$ 时， $t$ 取得最大值，"
+    },
+    {
+     "step": 16,
+     "text": "∵点 $M(6,\\,0)$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $OM=6$ ，"
+    },
+    {
+     "step": 18,
+     "text": "则 $t=6+1+\\sqrt {2}=7+\\sqrt {2}$ ，如图所示，"
+    },
+    {
+     "step": 20,
+     "text": "当半径为 $1+\\sqrt {2}$ 的 $\\odot T$ 与 $MN$ 相切时，如图所示，此时 $t$ 取得最小值，"
+    },
+    {
+     "step": 22,
+     "text": "∵点 $M(6,\\,0)$ ， $N(0,\\,2\\sqrt {3})$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $OM=6,ON=2\\sqrt {3}$ ，则 ${\\tan}\\angle MON=\\frac {ON}{OM}=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle PMT=\\angle OMN=30{}^\\circ $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵半径为 $1+\\sqrt {2}$ 的 $\\odot T$ 与 $MN$ 相切，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $TP\\bot MN$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $TM=2PT=2+2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $T\\left ({6-2-2\\sqrt {2},0}\\right )$ ，即 $4-2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "综上所述， $4-2\\sqrt {2}\\mathrm{\\leqslant }t\\mathrm{\\leqslant }7+\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一次函数图象的平移",
+    "knowledge_points": [
+     "一次函数图象的平移",
+     "切线的性质定理",
+     "旋转的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

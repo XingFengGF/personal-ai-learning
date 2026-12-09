@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:fdef853b0a4546da8f7ce29cf4c240f8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$\\left( {{y}^{2}}-1 \\right){{x}^{2}}+\\left( y+1 \\right)x+9=0$$是关于$$x$$的一元一次方程，则代数式$$\\left( 4x+y \\right)\\left( 2x-y \\right)+y$$的值是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$54$$"
+    },
+    {
+     "key": "B",
+     "text": "$$56$$"
+    },
+    {
+     "key": "C",
+     "text": "$$169$$"
+    },
+    {
+     "key": "D",
+     "text": "$$171$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$\\left( {{y}^{2}}-1 \\right){{x}^{2}}+\\left( y+1 \\right)x+9=0$$是关于$$x$$的一元一次方程，  所以$${{y}^{2}}-1=0$$，$$y+1\\ne 0$$，  所以$$y=1$$．  从而方程$$\\left( {{y}^{2}}-1 \\right){{x}^{2}}+\\left( y+1 \\right)x+9=0$$可变形为$$2x+9=0$$，  解得$$x=-\\frac{9}{2}$$．  所以$$\\left( 4x+y \\right)\\left( 2x-y \\right)+y$$  $$=\\left[ 4\\left( -\\frac{9}{2} \\right)+1 \\right]\\left[ 2\\left( -\\frac{9}{2} \\right)-1 \\right]+1$$  $$=-17\\times (-10)+1$$  $$=170+1$$  $$=171$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的定义",
+    "knowledge_points": [
+     "一元一次方程的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

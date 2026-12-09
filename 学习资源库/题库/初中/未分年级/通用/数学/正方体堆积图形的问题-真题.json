@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:0920517f41b94856b59041ecce6682c9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将一个棱长是整数厘米的长方体的各表面都刷成红色，然后将这个长方体分割成若干个棱长为$$1$$厘米的小正方体，若任何一面都没有涂色的小正方体有$$11$$个，则原来的长方体的体积是~\\uline{~~~~~~~~~~}~立方厘米．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$117$$"
+    },
+    {
+     "key": "B",
+     "text": "$$99$$"
+    },
+    {
+     "key": "C",
+     "text": "$$96$$"
+    },
+    {
+     "key": "D",
+     "text": "$$84$$"
+    },
+    {
+     "key": "E",
+     "text": "$$48$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设该长方体的棱长分别为$$a$$厘米，$$b$$厘米，$$c$$厘米，$$(a\\geqslant b\\geqslant c)$$，  则由题意得$$(a-2)(b-2)(c-2)=11$$，  ∵$$11$$为质数，  ∴$$a-2=11$$，$$b-2=1$$，$$c-2=1$$，  ∴$$a=13$$，$$b=3$$，$$c=3$$，  ∴长方体的体积$$V=abc=117$$立方厘米．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "正方体堆积图形的问题",
+    "knowledge_points": [
+     "正方体堆积图形的问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

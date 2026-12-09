@@ -1,0 +1,77 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:00d292d280db4770a1102a64731eaeaa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解方程（组）：(1) ${\\left({x-3}\\right)^{2}}-4=0$(2) $\\begin{cases}y=x-4\\\\x+y=6\\end{cases}$​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $x=5$ 或 $x=1$ ；(2) $\\begin{cases}x=5\\\\y=1\\end{cases}$",
+    "values": [
+     "(1) $x=5$ 或 $x=1$ ；(2) $\\begin{cases}x=5\\\\y=1\\end{cases}$"
+    ],
+    "expected": "(1) $x=5$ 或 $x=1$ ；(2) $\\begin{cases}x=5\\\\y=1\\end{cases}$",
+    "reference": "(1) $x=5$ 或 $x=1$ ；(2) $\\begin{cases}x=5\\\\y=1\\end{cases}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)解： ${\\left({x-3}\\right)^{2}}-4=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $ 移项得 ${\\left({x-3}\\right)^{2}}=4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 直接开平方得 $x-3=\\pm 2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $  $x=5$ 或 $x=1$ ；"
+    },
+    {
+     "step": 5,
+     "text": "(2) $\\begin{cases}y=x-4①\\\\x+y=6②\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "将①代入②得 $x+\\left ({x-4}\\right )=6$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore 2x=10$ ，解得 $x=5$ ，"
+    },
+    {
+     "step": 8,
+     "text": "将 $x=5$ 代入①得 $y=5-4=1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $ 方程组的解为： $\\begin{cases}x=5\\\\y=1\\end{cases}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二元一次方程组的特殊解法",
+    "knowledge_points": [
+     "二元一次方程组的特殊解法",
+     "直接开平方法解一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

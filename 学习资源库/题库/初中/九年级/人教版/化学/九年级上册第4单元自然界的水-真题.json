@@ -1,0 +1,187 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:chemistry:test:270",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "问题: 以下哪项实验能够确定水的组成成分？（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "水的纯化"
+    },
+    {
+     "key": "B",
+     "text": "水的蒸发"
+    },
+    {
+     "key": "C",
+     "text": "氢气燃烧"
+    },
+    {
+     "key": "D",
+     "text": "水的电解"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考察了通过实验确定水的组成成分的能力。A选项中的水的纯化仅仅是去除水中的杂质，没有涉及水的组成成分，不符合题意。B选项中的水的蒸发是物理变化，改变了水的物态没有揭示其组成成分，因此不符合题意。C选项中的氢气燃烧过程实际上是氢气和氧气结合生成水，间接证明了水由氢和氧元素组成，符合题意。D选项中的水的电解是化学分解反应，通过电解水生成氢气和氧气，直接揭示了水由氢和氧元素组成，符合题意。因此，正确答案是C和D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第4单元 自然界的水",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "水的组成实验",
+     "电解水原理"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:test:275",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在水的电解过程中，以下对实验现象的描述正确的是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "正极生成氧气，负极生成氢气"
+    },
+    {
+     "key": "B",
+     "text": "氢气的生成量是氧气的两倍"
+    },
+    {
+     "key": "C",
+     "text": "气体的体积比为2：1"
+    },
+    {
+     "key": "D",
+     "text": "气体的体积比为1：2"
+    }
+   ],
+   "answer": {
+    "value": "ABD",
+    "values": [
+     "A",
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查水的电解现象。根据电解水的基本原理，正极会产生氧气，负极产生氢气，因此选项A正确。实验中，氢气的体积确实是氧气的两倍，对应选项B。由于氢气和氧气的体积比为2:1，选项C描述错误，选项D正确。综上所述，正确答案为ABD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第4单元 自然界的水",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "水的组成实验",
+     "电解水的实验现象、生成物的验证",
+     "电解水实验的结论"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2074",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下实验中，现象和结论对应正确的是哪几项？\n \n实验过程\n实验现象\n得出结论\nA\n将一定量的CO2注入软塑料瓶中，加入少量蒸馏水，紧盖瓶盖并振荡\n塑料瓶收缩\nCO2与水发生反应\nB\n用相同力度互相划刻铜片和黄铜片\n铜片的划痕较深\n黄铜的硬度大于铜片\nC\n将带有火星的木条插入装有氧气的集气瓶中\n木条重新燃烧\n氧气能够支持燃烧\nD\n在电解装置中加入水并通上直流电\n两极产生气体，气体体积比为1:2\n水是一种可以分解的化合物",
+   "options": [
+    {
+     "key": "A",
+     "text": "A"
+    },
+    {
+     "key": "B",
+     "text": "B"
+    },
+    {
+     "key": "C",
+     "text": "C"
+    },
+    {
+     "key": "D",
+     "text": "D"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题考察的是学生对化学实验现象及其背后结论的判断能力。A项中，CO2溶解于水会导致气体体积减少，导致塑料瓶收缩，但这并不一定表明发生了化学反应，可能仅仅是物理溶解，因此A项结论不正确。B项中，黄铜作为铜和锌的合金，硬度比纯铜大，从实验划痕的深浅可以推断出硬度差异，因此B项结论正确。C项中，氧气助燃的特性可以使带火星的木条重新燃烧，因此C项结论正确。D项中，虽然水的电解会产生氢气和氧气，但题目中并未提供足够的实验细节来验证气体的体积比为1:2，D项结论不准确。所以正确答案为B和C。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第4单元 自然界的水",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "氧气助燃性及实验",
+     "二氧化碳与水的反应及相关实验",
+     "金属材料",
+     "合金",
+     "合金概念、组成、性质与用途的关系",
+     "水的组成实验"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:abdcf28a07f1473481892c90006b36aa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读与思考请你仔细阅读下列材料，并完成相应的任务．在学习了第一章的知识后，老师布置了一道规律探索题，如下：观察下列各式：$15{^{2}}=225，25{^{2}}=625，35{^{2}}=1225，\\ldots $个位数字是5的两位数平方后，末尾的两个数有什么规律？为什么？小丽的思考如下：假设个位数字是5的两位数的十位数字为 $a$ ，则这个两位数可以表示为 $10a+5$ ，这个两位数的平方为 ${\\left({10a+5}\\right)^{2}}=$①，由此可知个位数字是5的两位数平方后末尾的两个数是②．（1）任务一：补全上面小丽的解答过程：①：②（2）任务二：小丽继续探究发现，个位数字是5的两位数平方后，除了末尾两个数有规律外，其它数位上的数也有规律，并且与原两位数的十位数字有关．①请直接写出：65^{2}=；​​​​​​​‌②请用代数式表示小丽发现的这一规律：（3）任务三：类比小丽的探索思路，观察： $9\\times 11$ ， $19\\times 21$ ， $29\\times 31{\\rm ，．．}$ ．的计算结果，请用代数式表示你发现的规律：",
+   "options": [],
+   "answer": {
+    "value": "（1） $100a{^{2}}+100a+25$ ； $25$（2）① $4225$ ；② $100a\\left ({a+1}\\right )+25$（3） $100b{^{2}}-1$",
+    "values": [
+     "（1） $100a{^{2}}+100a+25$ ； $25$（2）① $4225$ ；② $100a\\left ({a+1}\\right )+25$（3） $100b{^{2}}-1$"
+    ],
+    "expected": "（1） $100a{^{2}}+100a+25$ ； $25$（2）① $4225$ ；② $100a\\left ({a+1}\\right )+25$（3） $100b{^{2}}-1$",
+    "reference": "（1） $100a{^{2}}+100a+25$ ； $25$（2）① $4225$ ；② $100a\\left ({a+1}\\right )+25$（3） $100b{^{2}}-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） ${\\left({10a+5}\\right)^{2}}={\\left({10a}\\right)^{2}}+2\\times 5\\times 10a+25=100a{^{2}}+100a+25$ ，末尾的两个数是 $25$ ．"
+    },
+    {
+     "step": 2,
+     "text": "故答案是： $100a{^{2}}+100a+25$ ； $25$ ．"
+    },
+    {
+     "step": 3,
+     "text": "（2） $①$ 由（1）可得： $65{^{2}}={\\left({60+5}\\right)^{2}}=60{^{2}}+2\\times 60\\times 5+25=3600+600+25=4225$ ；"
+    },
+    {
+     "step": 4,
+     "text": "故答案是： $4225$ ．"
+    },
+    {
+     "step": 5,
+     "text": "$②$  ${\\left({10a+5}\\right)^{2}}={\\left({10a}\\right)^{2}}+2\\times 5\\times 10a+25=100a{^{2}}+100a+25=100a\\left ({a+1}\\right )+25$ ；"
+    },
+    {
+     "step": 6,
+     "text": "故答案是： $100a\\left ({a+1}\\right )+25$ ．"
+    },
+    {
+     "step": 7,
+     "text": "（3）根据观察可得："
+    },
+    {
+     "step": 8,
+     "text": "$9\\times 11=\\left [10\\times \\left ({1-1}\\right )+9\\right ]+\\left ({10\\times 1+1}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$19\\times 21=\\left [10\\times \\left ({2-1}\\right )+9\\right ]+\\left ({10\\times 2+1}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$29\\times 31=\\left [10\\times \\left ({3-1}\\right )+9\\right ]+\\left ({10\\times 3+1}\\right )$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\cdots \\cdots $"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 当十位上的数字为 $b$  $\\left ({b\\geqslant 0}\\right )$ 时，"
+    },
+    {
+     "step": 13,
+     "text": "$\\left [10\\left ({b-1}\\right )+9\\right ]\\left ({10b+1}\\right )$"
+    },
+    {
+     "step": 14,
+     "text": "$=\\left ({10b-1}\\right )\\left ({10b+1}\\right )$"
+    },
+    {
+     "step": 15,
+     "text": "$=100b{^{2}}-1$ ；"
+    },
+    {
+     "step": 16,
+     "text": "故答案是： $100b{^{2}}-1$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "多项式乘多项式",
+    "knowledge_points": [
+     "多项式乘多项式",
+     "完全平方公式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:45168f48de1e41dd8b39b68e4d41d4de",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知式子 $\\left ({x{^{2}}-x+3}\\right )\\left ({2ax-1}\\right )$ 的结果中不含 $x{^{2}}$ 项，则 $a$ 的值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-\\frac {1}{2}$",
+    "expected": "$-\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\left ({x{^{2}}-x+3}\\right )\\left ({2ax-1}\\right )=2ax{^{3}}-x{^{2}}-2ax{^{2}}+x+6ax-3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$=2ax{^{3}}-(1+2a)x{^{2}}+(1+6a)x-3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵式子 $\\left ({x{^{2}}-x+3}\\right )\\left ({2ax-1}\\right )$ 的结果中不含 $x{^{2}}$ 项，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $-1-2a=0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得 $a=-\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 6,
+     "text": "故答案为 $-\\frac {1}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "多项式乘多项式",
+    "knowledge_points": [
+     "多项式乘多项式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

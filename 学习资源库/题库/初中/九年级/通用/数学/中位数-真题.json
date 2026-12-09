@@ -1,0 +1,295 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:adedb654f6f04674ba5fbde064461e73",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某校举行汉字听写大赛，参赛学生的成绩如下表：成绩（分）8990929495人数46857对于这组数据，下列说法错误的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "平均数是92"
+    },
+    {
+     "key": "B",
+     "text": "中位数是92"
+    },
+    {
+     "key": "C",
+     "text": "众数是92"
+    },
+    {
+     "key": "D",
+     "text": "极差是6"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A、平均数为 $\\frac {89\\times 4+90\\times 6+92\\times 8+94\\times 5+95\\times 7}{4+6+8+5+7}=\\frac {2767}{30}$ ≠92，符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B、中位数是 $\\frac {92{\\rm{+}}92}{2}$ =92，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C、众数为92，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D、极差为95-89=6，不符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "故选A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中位数",
+    "knowledge_points": [
+     "中位数",
+     "众数",
+     "算术平均数",
+     "极差"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f4a808805a0f40c2b833ddee0d032aa2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "为了推动全社会自觉尊法学法守法用法，促进全面依法治国，某区每年都举办普法知识竞赛，该区某单位甲、乙两个部门各有员工200人，要在这两个部门中挑选一个部门代表单位参加今年的竞赛，为了解这两个部门员工对法律知识的掌握情况，进行了抽样调查，从甲、乙两个部门各随机抽取20名员工，进行了法律知识测试，获得了他们的成绩（百分制），并对数据（成绩）进行整理，描述和分析，下面给出了部分信息．a．甲部门成绩的频数分布直方图如下（数据分成6组：40⩽x＜50，50⩽x＜60，60⩽x＜70，70⩽x＜80，80⩽x＜90，90⩽x⩽100）b．乙部门成绩如下：40  52   70  70   71   73  77  78   80   8182  82  82   82   83   83  83   86  91   94c．甲、乙两部门成绩的平均数、方差、中位数如下：平均数方差中位数甲79.​​​​​​​‌636.8478.5乙77147.2md．近五年该单位参赛员工进入复赛的出线成绩如下：2014年2015年2016年2017年2018年出线成绩（百分制）7981808182根据以上信息，回答下列问题：（1）写出表中m的值；（2）可以推断出选择部门参赛更好，理由为；（3）预估（2）中部门今年参赛进入复赛的人数为．",
+   "options": [],
+   "answer": {
+    "value": "（1）81.5；（2）甲，甲的平均成绩高，且方差小，成绩稳定．（3）80人",
+    "values": [
+     "（1）81.5；（2）甲，甲的平均成绩高，且方差小，成绩稳定．（3）80人"
+    ],
+    "expected": "（1）81.5；（2）甲，甲的平均成绩高，且方差小，成绩稳定．（3）80人",
+    "reference": "（1）81.5；（2）甲，甲的平均成绩高，且方差小，成绩稳定．（3）80人"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）将乙组成绩的中位数m＝ $\\frac {81+82}{2}$ ＝81.5；"
+    },
+    {
+     "step": 2,
+     "text": "（2）可以推断出选择甲部门参赛更好，理由为甲的平均成绩高，且方差小，成绩稳定；"
+    },
+    {
+     "step": 3,
+     "text": "故答案为甲，甲的平均成绩高，且方差小，成绩稳定．"
+    },
+    {
+     "step": 4,
+     "text": "（3）预估（2）中部门今年参赛进入复赛的人数为200× $\\frac {7+1}{20}$ ＝80（人），"
+    },
+    {
+     "step": 5,
+     "text": "故答案为80人．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中位数",
+    "knowledge_points": [
+     "中位数",
+     "用样本估计总体",
+     "频数分布直方图",
+     "算术平均数",
+     "方差"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:71b4c4d7f1fa44e5ab5c4acaf75297c9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某数学课外小组开展数学“闯关”游戏（游戏一共10关），根据活动结果绘制成如图所示的两幅尚不完整的统计图．（1）数学课外小组的总人数为人， $a=$，请补充完整条形统计图；​​​​​​​‌（2）写出闯关结果的众数；（3）再加入 $n$ 名同学闯关，已知这 $n$ 名同学的闯关结果均大于7关，若这 $n$ 名同学加入后闯关结果的中位数与原闯关结果的中位数相等，则 $n$ 最多是名．",
+   "options": [],
+   "answer": {
+    "value": "（1） $20$ ， $15$ ，（2）7关（3）5",
+    "values": [
+     "（1） $20$ ， $15$ ，（2）7关（3）5"
+    ],
+    "expected": "（1） $20$ ， $15$ ，（2）7关（3）5",
+    "reference": "（1） $20$ ， $15$ ，（2）7关（3）5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $2\\div 10\\%=20$ （人），"
+    },
+    {
+     "step": 2,
+     "text": "即数学课外小组的总人数为 $20$ 人，"
+    },
+    {
+     "step": 3,
+     "text": "$\\frac {3}{20}\\times 100\\%=15\\%$ ，"
+    },
+    {
+     "step": 4,
+     "text": "即 $a=15$ ，"
+    },
+    {
+     "step": 5,
+     "text": "9关的人数为 $20\\times 20\\%=4$ （人），补全条形统计图如下："
+    },
+    {
+     "step": 7,
+     "text": "（2）闯关结果数最多的是7关，共6人，故闯关结果的众数为7关；"
+    },
+    {
+     "step": 8,
+     "text": "（3）原闯关成绩分别为：5，5，6，6，6，6，6，7，7，7，7，7，7，8，8，8，9，9，9，9，中位数为 $\\frac {7+7}{2}=7$ ，"
+    },
+    {
+     "step": 9,
+     "text": "再新加入 $n$ 名同学闯关后，若中位数仍然为7，需最右侧的7排第13位，"
+    },
+    {
+     "step": 10,
+     "text": "$\\frac {20+n+1}{2}=13$"
+    },
+    {
+     "step": 11,
+     "text": "$n=5$"
+    },
+    {
+     "step": 12,
+     "text": "这时 $n$ 取最大值为5．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中位数",
+    "knowledge_points": [
+     "中位数",
+     "众数",
+     "条形统计图"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8bd647228af9492f9e74e0f40af5531f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某实验中学为了解学生周末玩手机时间，随机抽取部分学生进行调查，将所得数据整理成如下不完整的频数分布表，根据统计表解答下列问题．时间 $x$ （小时／周）痴迷手机类型频数频率$0\\leqslant x<2$极低型$4$$0.​​​​​​​‌08$$2\\leqslant x<4$轻度型$10$$a$$4\\leqslant x<6$中度型$b$$0.24$$6\\leqslant x<8$重度型$18$$0.36$$8\\leqslant x<10$极重度型$6$$0.12$（1）求样本容量及 $a$ ， $b$ 的值；（2）利用各组的“组中值”求这组数据的平均数，并指出中位数落在哪一组；（3）该中学共有学生 $2000$ 名，估计该校学生中周末玩手机时间不低于 $6$ 小时的学生的人数；（4）该校决定对抽查的“极重度型痴迷手机”的 $6$ 名学生进行进一步调查，已知该 $6$ 名学生有 $4$ 名男生和 $2$ 名女生，若从中随机抽取 $2$ 名学生，请用画树状图或列表法求抽到的学生恰好是 $1$ 名男生和 $1$ 名女生的概率．",
+   "options": [],
+   "answer": {
+    "value": "（1）样本容量为 $50$ ， $a=0.2$ ， $b=12$ ；（2） $5.48$ 小时，中位数落在“ $4\\leqslant x<6$ ”或“中度型”这一组；（3）估计该校学生中周末玩手机时间不低于 $6$ 小时的学生的人数为 $960$ 名；（4）抽到的学生恰好是 $1$ 名男生和 $1$ 名女生的概率 $\\frac {8}{15}$ ．",
+    "values": [
+     "（1）样本容量为 $50$ ， $a=0.2$ ， $b=12$ ；（2） $5.48$ 小时，中位数落在“ $4\\leqslant x<6$ ”或“中度型”这一组；（3）估计该校学生中周末玩手机时间不低于 $6$ 小时的学生的人数为 $960$ 名；（4）抽到的学生恰好是 $1$ 名男生和 $1$ 名女生的概率 $\\frac {8}{15}$ ．"
+    ],
+    "expected": "（1）样本容量为 $50$ ， $a=0.2$ ， $b=12$ ；（2） $5.48$ 小时，中位数落在“ $4\\leqslant x<6$ ”或“中度型”这一组；（3）估计该校学生中周末玩手机时间不低于 $6$ 小时的学生的人数为 $960$ 名；（4）抽到的学生恰好是 $1$ 名男生和 $1$ 名女生的概率 $\\frac {8}{15}$ ．",
+    "reference": "（1）样本容量为 $50$ ， $a=0.2$ ， $b=12$ ；（2） $5.48$ 小时，中位数落在“ $4\\leqslant x<6$ ”或“中度型”这一组；（3）估计该校学生中周末玩手机时间不低于 $6$ 小时的学生的人数为 $960$ 名；（4）抽到的学生恰好是 $1$ 名男生和 $1$ 名女生的概率 $\\frac {8}{15}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：样本容量为 $4\\div 0.08=50$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a=10\\div 50=0.2$ ， $b=50\\times 0.24=12$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：五个组的组中值分别是： $1$ ， $3$ ， $5$ ， $7$ ， $9$ ，"
+    },
+    {
+     "step": 4,
+     "text": "平均数为： $\\frac {1\\times 4+3\\times 10+5\\times 12+7\\times 18+9\\times 6}{50}=5.48$ （小时），"
+    },
+    {
+     "step": 5,
+     "text": "中位数是第  $25$  和 $26$ 个数据的平均数，落在“ $4\\leqslant x<6$ ”或“中度型”这一组；"
+    },
+    {
+     "step": 6,
+     "text": "（3）解： $2000\\times \\frac {18+6}{50}=960$ （名），"
+    },
+    {
+     "step": 7,
+     "text": "答：估计该校学生中周末玩手机时间不低于 $6$ 小时的学生的人数为 $960$ 名；"
+    },
+    {
+     "step": 8,
+     "text": "（4）解：画树状图如图，"
+    },
+    {
+     "step": 10,
+     "text": "一共有 $30$ 种等可能结果，其中恰好是 $1$ 名男生和 $1$ 名女生的结果有 $16$ 种，"
+    },
+    {
+     "step": 11,
+     "text": "∴抽到的学生恰好是 $1$ 名男生和 $1$ 名女生的概率 $\\frac {16}{30}=\\frac {8}{15}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中位数",
+    "knowledge_points": [
+     "中位数",
+     "用样本估计总体",
+     "列表法或树状图法求概率"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

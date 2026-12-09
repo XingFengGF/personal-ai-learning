@@ -1,0 +1,212 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:31159716cf6245d29285293701a16c56",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "面积是$$48$$的矩形的边长和对角线的长都是整数，则它的周长等于(  )．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$20$$"
+    },
+    {
+     "key": "B",
+     "text": "$$28$$"
+    },
+    {
+     "key": "C",
+     "text": "$$36$$"
+    },
+    {
+     "key": "D",
+     "text": "$$40$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设矩形的边长分别是$$a$$、$$b$$，对角线的长是$$c$$，则$${{a}^{2}}+{{b}^{2}}={{c}^{2}}$$．  已知矩形的面积是$$ab=48=3\\times {{2}^{4}}$$，$$a$$，$$b$$都是整数，不妨设$$\\alpha \\leqslant b$$，则$$(a,b)$$可能是  $$(1,48)$$，$$(2,24)$$，$$(3,16)$$，$$(4,12)$$，$$(6,8)$$，  分别代入$${{a}^{2}}+{{b}^{2}}={{c}^{2}}$$，只有当$$a=6$$，$$b=8$$时，$$c$$才是整数$$10$$，其他情况得到的$$c$$的值都不是整数．  所以，矩形的边长分别是$$6$$、$$8$$，周长是$$28$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整除的概念与基本性质",
+    "knowledge_points": [
+     "整除的概念与基本性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:22380d4644834359905105f9548085cd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$n$$是小于$$100$$的正整数且使$$2{{n}^{2}}-3n-2$$是$$6$$的倍数，则符合条件的所有正整数$$n$$的和是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$784$$"
+    },
+    {
+     "key": "B",
+     "text": "$$850$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1536$$"
+    },
+    {
+     "key": "D",
+     "text": "$$1634$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$2{{n}^{2}}-3n-2$$是$$6$$的倍数，  ∴$$2\\textbar({{2n}^{2}}-3n-2)$$，  ∴$$2\\textbar3n$$，  ∴$$2\\textbar n$$．  设$$n=2m$$（$$m$$是正整数），  则$$2{{n}^{2}}-3n-2=8{{m}^{2}}-6m-2=6{{m}^{2}}-6m+2({{m}^{2}}-1)$$．  又∵$$2{{n}^{2}}-3n-2$$是$$6$$的倍数，  ∴$${{m}^{2}}-1$$是$$3$$的倍数，  ∴$$m=3k+1$$或$$m=3k+2$$，其中$$k$$是非负整数，  ∴$$n=2(3k+1)=6k+2$$或$$n=2(3k+2)=6k+4$$，其中$$k$$是非负整数，  ∴符合条件的所有正整数$$n$$的和为  $$(2+8+14+\\cdots +92+98)+(4+10+16+\\cdots +88+94)=1634$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整除的概念与基本性质",
+    "knowledge_points": [
+     "整除的概念与基本性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:984ad06b86174492b6a781f012cdc9d9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a$$，$$b$$，$$c$$是前$$3$$个质数，并且$$a\\textless{}b\\textless{}c$$，现给出下列四个判断：  ①$${{(a+b)}^{2}}$$不能被$$c$$整除；  ②$${{a}^{2}}+{{b}^{2}}$$不能被$$c$$整除；  ③$${{(b+c)}^{2}}$$不能被$$a$$整除；  ④$${{a}^{2}}+{{c}^{2}}$$不能被$$b$$整除．  其中不正确的判断是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "①、②"
+    },
+    {
+     "key": "B",
+     "text": "①、③"
+    },
+    {
+     "key": "C",
+     "text": "②、③"
+    },
+    {
+     "key": "D",
+     "text": "③、④"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意，得$$a=2$$，$$b=3$$，$$c=5$$，  $${{(a+b)}^{2}}=25$$，$$c=5$$，①不正确；  $${{a}^{2}}+{{b}^{2}}=13$$，$$c=5$$，②正确；  $${{(b+c)}^{2}}=64$$，$$a=2$$，③不正确；  $${{a}^{2}}+{{c}^{2}}=29$$，$$b=3$$，④正确；  不正确的判断是①、③．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整除的概念与基本性质",
+    "knowledge_points": [
+     "整除的概念与基本性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:e44c04b574b34353a951be650fad88b7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a$$，$$b$$，$$c$$是三个大于$$3$$的质数，则下列判断中一定正确的是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a+b+c$$是偶数"
+    },
+    {
+     "key": "B",
+     "text": "$${{a}^{2}}+{{b}^{2}}+{{c}^{2}}$$是偶数"
+    },
+    {
+     "key": "C",
+     "text": "$$a+b+c$$是$$3$$的倍数"
+    },
+    {
+     "key": "D",
+     "text": "$${{a}^{2}}+{{b}^{2}}+{{c}^{2}}$$是$$3$$的倍数"
+    },
+    {
+     "key": "E",
+     "text": "$$a+b+c$$是质数"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\text{A}$$选项：因为$$a$$，$$b$$，$$c$$是三个大于$$3$$的质数，  所以$$a$$，$$b$$，$$c$$一定均为奇数，  所以$$a+b+c$$是奇数．错误．  $$\\text{B}$$选项：因为$$a$$，$$b$$，$$c$$均为奇数，  所以$$a^{2}$$、$$b^{2}$$，$$c^{2}$$也为奇数，  所以$${{a}^{2}}+{{b}^{2}}+{{c}^{2}}$$是奇数．错误．  $$\\text{C}$$选项：若$$a=5$$、$$b=7$$、$$c=11$$，  则$$a+b+c=23$$，不是$$3$$的倍数．错误．  $$\\text{D}$$选项：因为除了$$3$$，所有质数的平方除以$$3$$余数均为$$1$$，  所以$${{a}^{2}}+{{b}^{2}}+{{c}^{2}}$$是$$3$$的倍数，正确．  故选$$\\text{D}$$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整除的概念与基本性质",
+    "knowledge_points": [
+     "整除的概念与基本性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b66d2c504f404b82b8f6a1814c9fcf68",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "课外科技小组研制了一种航模飞机，通过实验，得到飞机飞行高度h（米）随飞行时间t（秒）变化的规律如下表所示：t/秒00.​​​​​​​‌511.522.533.544.5…h/米1.87.311.815.317.819.319.819.317.815.3…下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "飞行时间t每增加1秒，飞行高度h就增加10米"
+    },
+    {
+     "key": "B",
+     "text": "飞行时间t每增加1秒，飞行高度h就减少4米"
+    },
+    {
+     "key": "C",
+     "text": "飞行时间t为1.5秒和4.5秒时，飞行高度h相同"
+    },
+    {
+     "key": "D",
+     "text": "从0秒到2秒飞机上升的高度是15米"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由表格数据可得， $0\\sim 3$ 秒过程中，随着飞行时间的增加，飞行高度增加，从3秒后，随着飞行时间的增加，飞行高度减小，故A、B不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "由表格可得，飞行时间t为1.5秒和4.5秒时，飞行高度h相同，故C符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "由表格可得，从0秒到2秒飞机飞行的高度是 $17.8-1.8=16$ （米），故D不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "列表法",
+    "knowledge_points": [
+     "列表法"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

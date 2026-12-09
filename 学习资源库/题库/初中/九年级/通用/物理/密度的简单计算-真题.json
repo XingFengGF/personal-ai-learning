@@ -1,0 +1,66 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:6ad17f5bbbcf4817bc02022b5f4fe311",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "在“抗洪抢险”中，几位同学找到了一张总体积为 $0.​​​​​​​‌2{\\rm{m}}{^{3}}$ 的质量分布均匀的长方体塑料泡沫床垫，将其放入水中时，床垫有 $\\frac {1}{5}$ 体积浸没在水中，求：（1）此时床垫受到浮力多大？（2）床垫的密度是多少？（3）若被救的人平均质量为50kg，要保证安全，该床垫一次最多能承载多少个人？",
+   "options": [],
+   "answer": {
+    "value": "（1）400N　（2） $0{{.}}2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ 　（3）3个人",
+    "values": [
+     "（1）400N　（2） $0{{.}}2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ 　（3）3个人"
+    ],
+    "expected": "（1）400N　（2） $0{{.}}2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ 　（3）3个人",
+    "reference": "（1）400N　（2） $0{{.}}2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ 　（3）3个人"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）床垫排开水的体积 $V{{}_{排}}=\\frac {1}{5}V=\\frac {1}{5}\\times 0.2{\\rm{m}}{^{3}}=0.04{\\rm{m}}{^{3}}$ ，床垫受到的浮力 $F{{}_{浮}}=ρgV{{}_{排}}=1000{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times 0.04{\\rm{m}}{^{3}}=400{\\rm{N}}$"
+    },
+    {
+     "step": 2,
+     "text": "（2）床垫漂浮，其受到的浮力等于重力，则床垫重 $G=mg=m\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}=F{{}_{浮}}=400{\\rm{N}}$ ，解得：床垫的质量 $m=40{\\rm{k}}{\\rm{g}}$ ，床垫的密度 $ρ=\\frac {m}{V}=\\frac {40{\\rm{k}}{\\rm{g}}}{0.2{\\rm{m}}{^{3}}}=0.2\\times 10{^{3}}{\\rm kg}/{\\rm m}{^{3}}$"
+    },
+    {
+     "step": 3,
+     "text": "（3）床垫完全浸入水中受到的浮力 $F{{}_{浮1}}=ρgV{{}_{排1}}=ρgV=1000{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times 0.2{\\rm{m}}{^{3}}=2000{\\rm{N}}$ ，床垫一次能承载人数 $n=\\frac {F{{}_{浮1}}-G}{G{{}_{人}}}=\\frac {2000{\\rm{N}}-400{\\rm{N}}}{50{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=3.2$ ，要保证安全，该床垫一次最多能承载3人。"
+    },
+    {
+     "step": 4,
+     "text": "答：（1）此时床垫受到浮力为400N；"
+    },
+    {
+     "step": 5,
+     "text": "（2）床垫的密度是 $0{{.}}2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（3）若被救的人平均质量为50kg，要保证安全，该床垫一次最多能承载3个人。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "密度的简单计算",
+    "knowledge_points": [
+     "密度的简单计算",
+     "阿基米德原理的应用",
+     "物体的浮沉条件及其应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

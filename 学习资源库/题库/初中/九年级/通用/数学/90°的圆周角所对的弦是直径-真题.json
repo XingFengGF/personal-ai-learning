@@ -1,0 +1,905 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:37124e0e7e3c40c397af92a05f71b725",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，抛物线 $y=\\frac {1}{2}x{^{2}}$ 与一次函数 $y=kx+b\\left ({k>0,b>0}\\right )$ 交于A、B两点，连接OA，OB．（1）当 $k=\\frac {3}{2}$ ， $b=2$ 时，求A、B两点的坐标．（2）若 $b=2$ ，作 $OP\\bot AB$ ，则点P到y轴距离的最大值为．（3）如图2，若 $k=1$ ，设直线AB与y轴交于点C，过点B作x轴垂线交AO延长线于点E，交x轴于点D．①求证： $CO=DE$ ；​​​​​​​‌②连接CE，交OD于点F，请判断直线BF与抛物线的公共点个数，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $A\\left ({-1,\\frac {1}{2}}\\right )$ ， $B\\left ({4,8}\\right )$（2）1（3）①见详解；②直线BF与抛物线的公共点个数为1个",
+    "values": [
+     "（1） $A\\left ({-1,\\frac {1}{2}}\\right )$ ， $B\\left ({4,8}\\right )$（2）1（3）①见详解；②直线BF与抛物线的公共点个数为1个"
+    ],
+    "expected": "（1） $A\\left ({-1,\\frac {1}{2}}\\right )$ ， $B\\left ({4,8}\\right )$（2）1（3）①见详解；②直线BF与抛物线的公共点个数为1个",
+    "reference": "（1） $A\\left ({-1,\\frac {1}{2}}\\right )$ ， $B\\left ({4,8}\\right )$（2）1（3）①见详解；②直线BF与抛物线的公共点个数为1个"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：把 $k=\\frac {3}{2}$ ， $b=2$ 代入 $y=kx+b$ ，得"
+    },
+    {
+     "step": 2,
+     "text": "$y=\\frac {3}{2}x+2$"
+    },
+    {
+     "step": 3,
+     "text": "联立 $\\begin{cases}y=\\frac {3}{2}x+2\\\\y=\\frac {1}{2}x{^{2}}\\end{cases}$ ，解得： $\\begin{cases}x{{}_{1}}=-1\\\\y{{}_{1}}=\\frac {1}{2}\\end{cases}$ ， $\\begin{cases}x{{}_{2}}=4\\\\y{{}_{2}}=8\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $A\\left ({-1,\\frac {1}{2}}\\right )$ ， $B\\left ({4,8}\\right )$ ．"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：设直线 $AB$ 交y轴于C，如图，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $OP\\bot AB$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle OPC=90{}\\degree $"
+    },
+    {
+     "step": 9,
+     "text": "∴点P在以 $OC$ 为直径的圆上，"
+    },
+    {
+     "step": 10,
+     "text": "过点P作 $PD\\bot OC$ 于D，"
+    },
+    {
+     "step": 11,
+     "text": "∴当 $PD=\\frac {1}{2}OC$ 时， $PD$ 最大，最大值为 $\\frac {1}{2}OC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $b=2$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $OC=b=2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $PD$ 最大 $=\\frac {1}{2}OC=1$ ，即点P到y轴距离的最大值为1．"
+    },
+    {
+     "step": 15,
+     "text": "（3）①证明：∵ $k=1$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $y=x+b$"
+    },
+    {
+     "step": 17,
+     "text": "当 $x=0$ ， $y=b$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $C\\left ({0,b}\\right )$"
+    },
+    {
+     "step": 19,
+     "text": "∵ $b>0$"
+    },
+    {
+     "step": 20,
+     "text": "∴ $OC=b$"
+    },
+    {
+     "step": 21,
+     "text": "联立得： $\\begin{cases}y=x+b\\\\y=\\frac {1}{2}x{^{2}}\\end{cases}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "解得： $\\begin{cases}x{{}_{1}}=1-\\sqrt {1+2b}\\\\y{{}_{1}}=\\frac {1}{2}{\\left({1-\\sqrt {1+2b}}\\right)^{2}}\\end{cases}$ ， $\\begin{cases}x{{}_{2}}=1+\\sqrt {1+2b}\\\\y{{}_{2}}=\\frac {1}{2}{\\left({1+\\sqrt {1+2b}}\\right)^{2}}\\end{cases}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $A\\left ({1-\\sqrt {1+2b},\\frac {1}{2}{\\left({1-\\sqrt {1+2b}}\\right)^{2}}}\\right )$ ， $B\\left ({1+\\sqrt {1+2b},\\frac {1}{2}{\\left({1+\\sqrt {1+2b}}\\right)^{2}}}\\right )$ ，"
+    },
+    {
+     "step": 24,
+     "text": "设直线 $OA$ 解析式为 $y=sx$ ，"
+    },
+    {
+     "step": 25,
+     "text": "把 $A\\left ({1-\\sqrt {1+2b},\\frac {1}{2}{\\left({1-\\sqrt {1+2b}}\\right)^{2}}}\\right )$ 代入，得"
+    },
+    {
+     "step": 26,
+     "text": "$s\\left ({1-\\sqrt {1+2b}}\\right )=\\frac {1}{2}{\\left({1-\\sqrt {1+2b}}\\right)^{2}}$"
+    },
+    {
+     "step": 27,
+     "text": "∴ $s=\\frac {1}{2}\\left ({1-\\sqrt {1+2b}}\\right )$"
+    },
+    {
+     "step": 28,
+     "text": "∴直线 $OA$ 解析式为 $y=\\frac {1}{2}\\left ({1-\\sqrt {1+2b}}\\right )x$"
+    },
+    {
+     "step": 29,
+     "text": "∵ $BE⊥x$ 轴于D，"
+    },
+    {
+     "step": 30,
+     "text": "∴点E横坐标与点B横坐标相同，"
+    },
+    {
+     "step": 31,
+     "text": "把 $x=1+\\sqrt {1+2b}$ 代入 $y=\\frac {1}{2}\\left ({1-\\sqrt {1+2b}}\\right )x$ ，得 $y=-b$"
+    },
+    {
+     "step": 32,
+     "text": "∴ $E\\left ({1+\\sqrt {1+2b},-b}\\right )$"
+    },
+    {
+     "step": 33,
+     "text": "∵ $b>0$"
+    },
+    {
+     "step": 34,
+     "text": "∴ $DE=\\left |{-b}\\right |=b$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $OC=DE$ ；"
+    },
+    {
+     "step": 36,
+     "text": "②解：如图，"
+    },
+    {
+     "step": 38,
+     "text": "∵ $\\angle COF=\\angle EDF=90{}\\degree $  $\\angle OFC=\\angle DFE$ ， $OC=DE$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\vartriangle OCF≌\\vartriangle DEF\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $OF=FD$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $OF=\\frac {1}{2}OD$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∵ $B\\left ({1+\\sqrt {1+2b},\\frac {1}{2}{\\left({1+\\sqrt {1+2b}}\\right)^{2}}}\\right )$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $F\\left ({\\frac {1}{2}\\left ({1+\\sqrt {1+2b}}\\right ),0}\\right )$ ，"
+    },
+    {
+     "step": 44,
+     "text": "设直线 $BF$ 解析式为 $y=mx+n$ ，"
+    },
+    {
+     "step": 45,
+     "text": "把 $F\\left ({\\frac {1}{2}\\left ({1+\\sqrt {1+2b}}\\right ),0}\\right )$ ， $B\\left ({1+\\sqrt {1+2b},\\frac {1}{2}{\\left({1+\\sqrt {1+2b}}\\right)^{2}}}\\right )$ 代入，得"
+    },
+    {
+     "step": 46,
+     "text": "$\\begin{cases}\\frac {1}{2}\\left ({1+\\sqrt {1+2b}}\\right )m+n=0\\\\\\left ({1+\\sqrt {1+2b}}\\right )m+n=\\frac {1}{2}{\\left({1+\\sqrt {1+2b}}\\right)^{2}}\\end{cases}$ ，解得 $\\begin{cases}m=1+\\sqrt {1+2b}\\\\n=-\\frac {1}{2}{\\left({1+\\sqrt {1+2b}}\\right)^{2}}\\end{cases}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴直线 $BF$ 解析式为 $y=\\left ({1+\\sqrt {1+2b}}\\right )x-\\frac {1}{2}{\\left({1+\\sqrt {+2b}}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "联立，得 $\\begin{cases}y=\\left ({1+\\sqrt {1+2b}}\\right )x-\\frac {1}{2}{\\left({1+\\sqrt {+2b}}\\right)^{2}}\\\\y=\\frac {1}{2}x{^{2}}\\end{cases}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $\\left ({1+\\sqrt {1+2b}}\\right )x-\\frac {1}{2}{\\left({1+\\sqrt {+2b}}\\right)^{2}}=\\frac {1}{2}x{^{2}}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "即 $x{^{2}}-2\\left ({1+\\sqrt {1+2b}}\\right )x+{\\left({1+\\sqrt {+2b}}\\right)^{2}}=0$ ，"
+    },
+    {
+     "step": 51,
+     "text": "${\\rm{Δ}}=\\left [-2\\left ({1+\\sqrt {+2b}}\\right )\\right ]{^{2}}-4{\\left({1+\\sqrt {+2b}}\\right)^{2}}=0$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∴方程 $x{^{2}}-2\\left ({1+\\sqrt {1+2b}}\\right )x+{\\left({1+\\sqrt {+2b}}\\right)^{2}}=0$ 有两相等实数根，"
+    },
+    {
+     "step": 53,
+     "text": "∴直线 $BF$ 与抛物线只有一个交点．"
+    },
+    {
+     "step": 54,
+     "text": "即直线BF与抛物线的公共点个数为1个．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "90°的圆周角所对的弦是直径",
+    "knowledge_points": [
+     "90°的圆周角所对的弦是直径",
+     "二次函数与一元二次方程",
+     "二次函数的综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:df7574173c4f47839ea40c2bcc23a1cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知四边形 $ABCD$ 内接于 $\\odot O，∠ADC=90{^{\\circ }}$ ，连接 $BD$ ．（1）如图，线段 $CB$ 绕点 $C$ 顺时针旋转 $α\\left ({0{^{\\circ }}<α<180{^{\\circ }}}\\right )$ 得到线段 $CE$ ，当 $\\angle DCE=\\angle DBC$ ，求证：直线 $CE$ 与 $\\odot O$ 相切；​​​​​​​‌（2）如图，点 $F$ 为 $\\odot O$ 上一点， $DF\\bot BC$ 于 $G$ 点， $\\odot O$ 的半径为 $3{\\rm{c}}{\\rm{m}}$ ，①求 $\\overset{\\frown}{{BF}}+\\overset{\\frown}{{CD}}$ ；②若 $\\angle BDC=60{^{\\circ }}$ ，过点 $B$ 作 $BM\\bot CD$ ，垂足为 $M$ ， $BM$ 交 $FD$ 于点 $N$ ，连接 $ON$ ，补全图形，探究 $\\angle NOC$ 和 $\\angle BDF$ 之间的数量关系，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2）① $3\\mathrm{π}{\\rm{c}}{\\rm{m}}$ ；② $\\angle BDF=60{}\\degree -\\angle NOC$ ；理由见详解.",
+    "values": [
+     "（1）见详解（2）① $3\\mathrm{π}{\\rm{c}}{\\rm{m}}$ ；② $\\angle BDF=60{}\\degree -\\angle NOC$ ；理由见详解."
+    ],
+    "expected": "（1）见详解（2）① $3\\mathrm{π}{\\rm{c}}{\\rm{m}}$ ；② $\\angle BDF=60{}\\degree -\\angle NOC$ ；理由见详解.",
+    "reference": "（1）见详解（2）① $3\\mathrm{π}{\\rm{c}}{\\rm{m}}$ ；② $\\angle BDF=60{}\\degree -\\angle NOC$ ；理由见详解."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC$ 为直径， $\\angle DAC+\\angle DCA=90{}\\degree $ ."
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle DBC=\\angle DAC,\\angle DCE=\\angle DBC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle DCE=\\angle DAC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ACE=\\angle DCE+\\angle DCA=\\angle DAC+\\angle DCA=90{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AC\\bot CE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CE$ 与 $\\odot O$ 相切；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：①连接 $AC$ ， $OD$ ， $OB$ ， $OF$ ，如下图，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $AC$ 为直径，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $A,O,C$ 在一条直线上."
+    },
+    {
+     "step": 13,
+     "text": "∵ $DF\\bot BC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle DGB=90{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle CBD+\\angle BDF=90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $\\angle COD=2\\angle CBD,\\angle BOF=2\\angle BDF$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle COD+\\angle BOF=2\\angle CBD+2\\angle BDF=2(\\angle CBD+\\angle BDF)=180{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\overset{\\frown}{{BF}}+\\overset{\\frown}{{CD}}=\\frac {180}{180}\\times \\mathrm{π}\\times 3=3\\mathrm{π}\\left ({{\\rm{c}}{\\rm{m}}}\\right )$ ；"
+    },
+    {
+     "step": 19,
+     "text": "② $\\angle BDF=60{}\\degree -\\angle NOC$ ."
+    },
+    {
+     "step": 20,
+     "text": "理由如下："
+    },
+    {
+     "step": 21,
+     "text": "连接 $AC$ 交 $DF$ 于 $H$ ，连接 $OD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $\\angle ADC=\\angle BMC=90{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $AD{\\rm{/\\mskip-4mu/}}BM$ ."
+    },
+    {
+     "step": 25,
+     "text": "∵ $\\angle ABC=90{}\\degree {\\rm{，}}\\angle DGC=90{}\\degree $ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle ABC=\\angle DGC$"
+    },
+    {
+     "step": 27,
+     "text": "∴ $AB{\\rm{/\\mskip-4mu/}}DF$ ."
+    },
+    {
+     "step": 28,
+     "text": "∵ $AD{\\rm{/\\mskip-4mu/}}BN,AB{\\rm{/\\mskip-4mu/}}DN$ ,"
+    },
+    {
+     "step": 29,
+     "text": "∴四边形 $ABND$ 是平行四边形，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $AB=DN$ ."
+    },
+    {
+     "step": 31,
+     "text": "∵ $\\angle BAC=60{}\\degree $ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $AB=AC·\\cos \\angle CAB=AC·\\cos 60{}\\degree =\\frac {1}{2}AC=OA=OC=OD$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $DN=OD$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle DON=\\angle DNO$ ."
+    },
+    {
+     "step": 35,
+     "text": "∵ $AB{\\rm{/\\mskip-4mu/}}DF$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle DHA=\\angle BAC=60{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle DNO=\\angle NOH+\\angle NHO=\\angle NOC+\\angle DHA=\\angle NOC+60{}\\degree $ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\angle DON=\\angle NOC+60{}\\degree $ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\angle DOC=\\angle DON+\\angle NOC=2\\angle NOC+60{}\\degree $ ."
+    },
+    {
+     "step": 40,
+     "text": "∵ $\\angle COD+\\angle BOF=180{}\\degree $ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\angle BOF=180{}\\degree -\\angle COD=180{}\\degree -(2\\angle NOC+60{}\\degree )=120{}\\degree -2\\angle NOC$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\angle BDF=\\frac {1}{2}\\angle BOF=\\frac {1}{2}\\times (120{}\\degree -2\\angle NOC)=60{}\\degree -\\angle NOC$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "90°的圆周角所对的弦是直径",
+    "knowledge_points": [
+     "90°的圆周角所对的弦是直径",
+     "切线的判定定理",
+     "弧长公式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fae4edce52a04635a02cff93dbffdb1f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图 $1$ ， $AB$ 为 $\\odot O$ 的直径， $P$ 为 $AB$ 延长线上的点， $PD$ 为 $\\odot O$ 的切线，切点为 $D$ ， $CD\\perp AB$ ，垂足为 $E$ ， $C$ 在 $\\odot O$ 上，连接 $CO$ ， $PC$ ．$(1)$ 求证： $PC$ 为 $\\odot O$ 的切线；​​​​​​​‌$(2)$ 如图 $2$ ， $M$ 是线段 $PC$ 上一点，若 $OM$ 平分 $\\angle COP$ ， $OM$ 与线段 $CE$ 交于点 $N$ ．$①$ 求证： $△OMP{\\rm ∽}$  $△ONC$ ；$②$ 若 $CM=10$ ， $MN=4\\sqrt{5}$ ，求 $ON$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "见详解",
+    "values": [
+     "见详解"
+    ],
+    "expected": "见详解",
+    "reference": "见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明： $(1)$ 连接 $OD$ ，如图 $1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because PD$ 为 $\\odot O$ 切线，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle ODP=90°$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because AB\\perp CD$ ，且 $AB$ 为 $\\odot O$ 直径，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AB$ 垂直平分 $CD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore PC=PD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle PCD=\\angle PDC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "又 $\\because OC=OD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle OCD=\\angle ODC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle OCP=\\angle OCD+\\angle PCD=\\angle ODC+\\angle PDC=90°$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore OC\\perp PC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore PC$ 为 $\\odot O$ 的切线；"
+    },
+    {
+     "step": 14,
+     "text": "$(2)①\\because AB\\perp CD$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle CEP=90°$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle ECP+\\angle MPO=90°$ ，"
+    },
+    {
+     "step": 17,
+     "text": "又 $\\angle OCD+\\angle ECP=90°$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle MPO=\\angle OCD$ ，"
+    },
+    {
+     "step": 19,
+     "text": "又 $OM$ 平分 $\\angle COP$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle CON=\\angle MOP$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore △OMP{\\rm ∽}$  $△ONC$ ；"
+    },
+    {
+     "step": 22,
+     "text": "解： $②$ 过 $C$ 作 $CG\\perp OM$ 于 $G$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\because △OMP{\\rm ∽}$  $△ONC$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\angle CNO=\\angle OMP$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\because 180°-\\angle CNO=180°-\\angle OMP$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore \\angle CMO=\\angle CNM$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore CM=CN=10$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because CG\\perp MN$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore NG=MG=2\\sqrt{5}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore CG=\\sqrt{C{M}^{2}-M{G}^{2}}=4\\sqrt{5}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\tan \\angle CMN=\\frac{CG}{MG}=\\frac{4\\sqrt{5}}{2\\sqrt{5}}=2$ ，"
+    },
+    {
+     "step": 33,
+     "text": "又在 $Rt△COM$ 中，"
+    },
+    {
+     "step": 34,
+     "text": "$\\tan \\angle CMN=\\frac{OC}{CM}=2$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore OC=2CM=20$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore OM=\\sqrt{O{C}^{2}+C{M}^{2}}=10\\sqrt{5}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore ON-OM-MN=10\\sqrt{5}-4\\sqrt{5}=6\\sqrt{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "90°的圆周角所对的弦是直径",
+    "knowledge_points": [
+     "90°的圆周角所对的弦是直径",
+     "切线的判定定理",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:39f4258079b1420fadcbf9c57e87c6c8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "定义：只有一组邻边相等且互相垂直的四边形叫做等直四边形．理解：（1）如图1，在等直四边形 $ABCD$ 中， $AB=AD$ ， $AB\\bot AD$ ，若 $BC=CD$ ，求证： $\\angle ACB=\\angle ACD$ ；​​​​​​​‌（2）如图2，在四边形 $ABCD$ 中， $AB\\bot AD$ ， $\\angle ABC+\\angle ADC=180{}\\degree $ ， $\\angle ACB=\\angle ACD$ ，求证：四边形 $ABCD$ 是等直四边形；探究：（3）如图3，在 $\\odot O$ 中，圆内接四边形 $ABCD$ 是等直四边形， $AB=AD$ ， $AB\\bot AD$ ，点P为 $AB$ 上一点，点Q为 $AD$ 上一点，且 $BP=AQ$ ，连接 $PQ$ ，点M为 $\\overset{\\frown}{{CD}}$ 的中点，连接 $AM$ 交 $PQ$ 于点E，交 $BD$ 于点F，若 $\\angle MAC=\\angle APQ$ ， $EF=3EQ$ ， $BD=4\\sqrt {5}$ ，求 $BC$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）详见详解（2）详见详解（2） $\\frac {12\\sqrt {5}}{5}$",
+    "values": [
+     "（1）详见详解（2）详见详解（2） $\\frac {12\\sqrt {5}}{5}$"
+    ],
+    "expected": "（1）详见详解（2）详见详解（2） $\\frac {12\\sqrt {5}}{5}$",
+    "reference": "（1）详见详解（2）详见详解（2） $\\frac {12\\sqrt {5}}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：根据题意得，在等直四边形 $ABCD$ 中， $AB\\bot AD$ ， $AB=AD$ ，"
+    },
+    {
+     "step": 2,
+     "text": "又∵ $BC=CD$ ， $AC=AC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\vartriangle ABC≌\\vartriangle ADC\\left ({{\\rm{S}}{\\rm{S}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ACB=\\angle ACD$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（2）证明：延长 $CB$ 至K，使 $CK=CD$ ，连接 $AK$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle ACB=\\angle ACD$ ， $AC=AC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle ACK≌\\vartriangle ACD\\left ({SAS}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle AKB=\\angle ADC$ ， $AK=AD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $\\angle ABC+\\angle ADC=180{}\\degree $ ， $\\angle ABC+\\angle ABK=180{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle AKB=\\angle ABK=\\angle D$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AB=AK$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AB=AD$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $AB\\bot AD$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴四边形 $ABCD$ 是等直四边形．"
+    },
+    {
+     "step": 17,
+     "text": "（3）解：∵点M为 $\\overset{\\frown}{{CD}}$ 中点，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\overset{\\frown}{{MC}}=\\overset{\\frown}{{MD}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle DAM=\\angle MAC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle DAM=\\angle MAC=\\angle APQ$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $AB\\bot AD$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle BAD=90{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $BD$ 是圆O的直径，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle DAM+\\angle PAE=\\angle APQ+\\angle PAE=90{}\\degree $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle AEP=180{}\\degree -90{}\\degree =90{}\\degree $ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $AM\\bot PQ$ ，"
+    },
+    {
+     "step": 27,
+     "text": "延长 $PA$ 至点N使 $AN=BP$ ，连接 $NQ$ ，则 $\\angle NAQ=\\angle PAQ=90{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $AB=AD$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\angle ADB=45{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∵ $BP=AQ$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $AN=AQ$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle N=\\angle ADB=45{}\\degree $ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $AN=BP$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $BP+AP=AP+AN$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $AB=PN=AD$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∵ $\\angle DAF=\\angle APQ,PN=AD,\\angle N=\\angle ADB=45{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\vartriangle PQN≌\\vartriangle AFD\\left ({ASA}\\right )$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $AF=PQ$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∵ $EF=3EQ$ ，设 $EQ=m$ ， $AE=n$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $EF=3m$ ，"
+    },
+    {
+     "step": 41,
+     "text": "则 $PE=3m+n-m=2m+n$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∵ $\\angle MAQ=\\angle APE$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle MAQ={\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle APE$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\frac {m}{n}=\\frac {n}{2m+n}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $m=\\frac {1}{2}n$ 或 $m=-n$ （舍），"
+    },
+    {
+     "step": 46,
+     "text": "∴ ${\\rm{t}}{\\rm{a}}{\\rm{n}}∠DAM=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "连接 $BM$ 交 $CD$ 于R，连接 $DM$ ，"
+    },
+    {
+     "step": 48,
+     "text": "，"
+    },
+    {
+     "step": 49,
+     "text": "∵ $\\angle DAM=\\angle MAC$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $CM=DM$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∴ $\\angle CDM=\\angle MBD=\\angle CBM=\\angle DAM$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∴ ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle MBD={\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle DAM={\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle CBM=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∵ $BD$ 为圆直径，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $\\angle BMD=\\angle BCD=90{}\\degree $ ，"
+    },
+    {
+     "step": 55,
+     "text": "设 $MR=a$ ，则 $DM=2a$ ， $BM=4a$ ，"
+    },
+    {
+     "step": 56,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}BMD$ 中， ${\\left({2a}\\right)^{2}}+{\\left({4a}\\right)^{2}}={\\left({4\\sqrt {5}}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "∵ $a>0$ ，"
+    },
+    {
+     "step": 58,
+     "text": "∴ $a=2$ ，"
+    },
+    {
+     "step": 59,
+     "text": "∴ $BR=6$ ， $BM=8$ ，"
+    },
+    {
+     "step": 60,
+     "text": "∴ ${\\rm{c}}{\\rm{o}}{\\rm{s}}\\angle MBD=\\frac {2\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 61,
+     "text": "∴ ${\\rm{c}}{\\rm{o}}{\\rm{s}}\\angle CBM=\\frac {2\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 62,
+     "text": "∴ $BC=BR\\cdot {\\rm{c}}{\\rm{o}}{\\rm{s}}\\angle CBM=6\\times \\frac {2\\sqrt {5}}{5}=\\frac {12\\sqrt {5}}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "90°的圆周角所对的弦是直径",
+    "knowledge_points": [
+     "90°的圆周角所对的弦是直径",
+     "勾股定理",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:1c6465c07ec14243a9df061efcde60a0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列图形中，不是轴对称图形的是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "直角三角形$$ABC$$"
+    },
+    {
+     "key": "B",
+     "text": "角$$DOE$$"
+    },
+    {
+     "key": "C",
+     "text": "等边三角形$$FGH$$"
+    },
+    {
+     "key": "D",
+     "text": "线段$$MN$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "角$$DOE$$的对称轴是它的角平分线所在的直线；  等边三角形$$FGH$$的对称轴有三条，它们是三边的垂直平分线；  线段$$MN$$的对称轴是$$MN$$的垂直平分线，  只有直角三角形$$ABC$$不是轴对称图形．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "对称",
+    "knowledge_points": [
+     "对称"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:9e6b3fbf2e5044aaa014e9e0936fa159",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系内，有等腰三角形$$AOB$$，$$O$$是坐标原点，点$$A$$的坐标是$$(a,b)$$，底边$$AB$$的中线在第一、三象限的角平分线上，则点$$B$$的坐标是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$(b,a)$$"
+    },
+    {
+     "key": "B",
+     "text": "$$(-a,-b)$$"
+    },
+    {
+     "key": "C",
+     "text": "$$(a,-b)$$"
+    },
+    {
+     "key": "D",
+     "text": "$$(-a,b)$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$\\triangle OAB$$是等腰三角形，$$O$$为顶点，  所以$$OA=OB$$，又$$AB$$为底边，  所以$$AB$$垂直于中线，即垂直于直线$$y=x$$，  不防设$$a=2$$，$$b=1$$，画图可知$$A(2,1)$$关于$$y=x$$的对称点为$$(1,2)$$．  点$$A(a,b)$$关于$$y=x$$的对称点为$$(b,a)$$，  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "对称",
+    "knowledge_points": [
+     "对称"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:08c82d35fdf4421182401ed85bbae33e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某化学兴趣小组用SDTQ热分析仪对CO还原Fe_{2}O_{3}的反应进行了研究，根据不同温度下所得固体的质量，推导对应的固体成分，结果如图所示。​​​​​​​‌下列说法不正确的是（      ）A．用CO还原Fe_{2}O_{3}获得Fe的温度应不低于800℃B．M点的固体成分为混合物C．图中X为33.6D．N点对应的温度为750℃，发生的化学反应方程式为 ${\\rm 4FeO}\\hspace{-0.5em}\\begin{array}{}{\\underline{{\\underline{~750℃~}}}}\\atop{}\\end{array}\\hspace{-0.5em}{\\rm Fe}$_{3}O_{4}+Fe",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A.从图中可以看出，当温度达到800℃及以上时，固体质量不再变化，且此时固体为铁，所以用CO还原Fe_{2}O_{3}获得Fe的温度应不低于800℃，故正确；"
+    },
+    {
+     "step": 2,
+     "text": "B.M点时固体质量处于变化过程中，说明此时既有反应生成的物质，又有未反应完的物质，所以M点的固体成分为混合物，故正确；"
+    },
+    {
+     "step": 3,
+     "text": "C.根据铁元素守恒，Fe_{2}O_{3}中Fe的质量为 ${\\rm 48g}×\\frac{56×2}{56×2+16×3}×100\\%={\\rm 33.6g}$ ；则最终生成的铁的质量为33.6g，所以图中X为33.6，故正确；"
+    },
+    {
+     "step": 4,
+     "text": "D.N点对应的温度为750℃，发生的化学反应方程式为6FeO+O_{2}$\\hspace{-0.5em}\\begin{array}{}{\\underline{{\\underline{~750℃~}}}}\\atop{}\\end{array}\\hspace{-0.5em}{\\rm 2Fe}$_{3}O_{4}，故错误。"
+    },
+    {
+     "step": 5,
+     "text": "故选：D。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "还原性",
+    "knowledge_points": [
+     "还原性"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2fca6c13578e4562a53ab9e528ad494c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "科学家探索用CO除去 ${\\rm{S}}{\\rm{O}}{{}_{{{2}}}}$ ，该研究涉及的一个反应为： ${\\rm{S}}{\\rm{O}}{{}_{2}}+2{\\rm{C}}{\\rm{O}}\\hspace{-0.​​​​​​​‌5em}\\begin{array}{}{\\underline{{\\underline{~~催化剂~~}}}}\\atop{}\\end{array}\\hspace{-0.5em}2{\\rm{C}}{\\rm{O}}{{}_{2}}+{\\rm{S}}$ ，其中发生还原反应的物质是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "${\\rm{S}}{\\rm{O}}{{}_{{{2}}}}$"
+    },
+    {
+     "key": "B",
+     "text": "CO"
+    },
+    {
+     "key": "D",
+     "text": "S"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "反应后，SO_{2}失去氧变为S，SO_{2}是氧化剂，发生的是还原反应；CO得到氧变为CO_{2}，CO是还原剂，发生的是氧化反应。"
+    },
+    {
+     "step": 2,
+     "text": "故选：A。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "还原性",
+    "knowledge_points": [
+     "还原性"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:07bdeb93b8de402d983ab1c71f3b871f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "今年一季度，我国汽车出口量全球第一，电动汽车贡献非常大。​​​​​​​‌如图所示为某型号电动汽车运动的 $v-t$ 图像，它在第10秒时速度达到 $30{\\rm{m}}{\\rm{/}}{\\rm{s}}$ ，然后以 $30{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度做匀速直线运动。已知该车质量为 $1.2{\\rm{t}}$ ，以 $30{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度运动时所受阻力为该车重力的0.1倍， $g=10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}$ ，不计机械摩擦。（1）已知物体运动的 $v-t$ 图像与时间轴围成的面积大小等于路程的大小。则在 $0\\sim 10{\\rm{s}}$ 内，该车通过的路程与 $150{\\rm{m}}$ 的大小关系为？（2）该汽车以 $30{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度匀速直线行驶了 $10{\\rm{s}}$ ，该过程中加在电动机上的电压为 $500{\\rm{V}}$ ，通过的电流为 $100{\\rm{A}}$ ，求电动机的效率为多少？（3）求该车电动机的线圈电阻是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）大于；（2）72%；（3）1.4Ω",
+    "values": [
+     "（1）大于；（2）72%；（3）1.4Ω"
+    ],
+    "expected": "（1）大于；（2）72%；（3）1.4Ω",
+    "reference": "（1）大于；（2）72%；（3）1.4Ω"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）因为物体运动的 $v-t$ 图像与时间轴围成的面积大小等于路程的大小，由下图可知三角形 $OAB$ 面积为 $S{{}_{△}}{{}_{OAB}}\\mathrm{=}\\frac {1}{2}\\mathrm{×}10\\mathrm{×}30\\mathrm{=}150$ ，该车通过的图形面积大于三角形 $OAB$ 的面积，所以该车通过的路程大于 $150{\\rm{m}}$ 。"
+    },
+    {
+     "step": 3,
+     "text": "（2）根据二力平衡知识，汽车匀速直线运动时受到的牵引力 $F{{}_{牵}}=f=0.1G=0.1mg=0.1\\times 1.2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}=1.2\\times 10{^{3}}{\\rm{N}}$ ，根据 $v=\\frac {s}{t}$ ，汽车再 $30{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 下 $10{\\rm{s}}$ 内行驶的路程 $s=vt=30{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times 10{\\rm{s}}=300{\\rm{m}}$ ，汽车牵引力做功即为有用功 $W{{}_{有}}=W{{}_{牵}}=F{{}_{牵}}s=1.2\\times 10{^{3}}{\\rm{N}}\\times 300{\\rm{m}}=3.6\\times 10{^{5}}{\\rm{J}}$ ，消耗的电能即为总功 $W{{}_{总}}=W{{}_{电}}=UIt=500{\\rm{V}}\\times 100{\\rm{A}}\\times 10{\\rm{s}}=5\\times 10{^{5}}{\\rm{J}}$ ，电动机的效率 $η=\\frac {W{{}_{有}}}{W{{}_{总}}}=\\frac {3.6\\times 10{^{5}}{\\rm{J}}}{5\\times 10{^{5}}{\\rm{J}}}=72\\%$"
+    },
+    {
+     "step": 4,
+     "text": "（3）由题意可知，不计机械摩擦损失，电动机线圈产生的热量即为额外功 $Q=W{{}_{额}}=W{{}_{总}}-W{{}_{有}}=5\\times 10{^{5}}{\\rm{J}}-3.6\\times 10{^{5}}{\\rm{J}}=1.4\\times 10{^{5}}{\\rm{J}}$ ，由焦耳定律 $Q=I{^{2}}Rt$ 得，电动机线圈电阻 $R=\\frac {Q}{I{^{2}}t}=\\frac {1.4\\times 10{^{5}}{\\rm{J}}}{{\\left({100{\\rm{A}}}\\right)^{2}}\\times 10{\\rm{s}}}=1.4Ω$"
+    },
+    {
+     "step": 5,
+     "text": "答：（1）该车通过的路程大于150m；"
+    },
+    {
+     "step": 6,
+     "text": "（2）电动机的效率为72%；"
+    },
+    {
+     "step": 7,
+     "text": "（3）该车电动机的线圈电阻是1.4Ω。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "速度的图像问题",
+    "knowledge_points": [
+     "速度的图像问题",
+     "非纯电阻电路的相关计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9c749e7e4eca4bf7bb59a066e49fa19c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "甲、乙两物体在同一平直的路面上运动，且维持各自运动状态不变，它们的 $s{\\rm{-}}t$ 部分图像如图所示，经过s，甲、乙相距300m。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "10s或50",
+    "expected": "10s或50"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题图可知，甲物体的运动速度为 $v{{}_{甲}}{\\rm{=}}\\frac {s{{}_{甲}}}{t{{}_{甲}}}{\\rm{=}}\\frac {{\\rm{4}}{\\rm{0}}{\\rm{0}}{\\rm{m}}}{{\\rm{4}}{\\rm{0}}{\\rm{s}}}{\\rm{=}}{\\rm{1}}{\\rm{0}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ ，乙物体的运动速度为"
+    },
+    {
+     "step": 2,
+     "text": "$v{{}_{乙}}{\\rm{=}}\\frac {s{{}_{乙}}}{t{{}_{乙}}}{\\rm{=}}\\frac {{\\rm{1}}{\\rm{5}}{\\rm{0}}{\\rm{m}}}{{\\rm{4}}{\\rm{0}}{\\rm{s}}{\\rm{-}}10{\\rm{s}}}{\\rm{=}}{\\rm{5}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ ，①结合图像可知，在10s时，甲物体在300m处，乙物体在0m处，此时甲、乙物体相距300m；②在30s时，甲乙两物体相遇，相距0m；在t秒后，甲、乙物体相距300m，此时应满足 $v{{}_{甲}}t+v{{}_{乙}}t{\\rm{=}}300{\\rm{m}}$ ，即 $10{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times t+5{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times t{\\rm{=}}300{\\rm{m}}$ ，解得t=20s，所以再经过30s+20s=50s后，甲乙两物体相距300m。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "速度的图像问题",
+    "knowledge_points": [
+     "速度的图像问题",
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:478b0533d50742ad862c31ce9594a1e8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "两小车A、B分别在同一直线上的C、D两点（C、D间距为20m），同时相向做直线运动，它们的s—t图像分别如图甲、乙所示。​​​​​​​‌若A、B的速度分别为v_{A}、v_{B}，则：（1）A车做的直线运动（选填“匀速”或“变速”），v_{A}v_{B}（选填“>”、“=”或“<”）；（2）经过6s，两车相距m，A车再运动s到达D点。",
+   "options": [],
+   "answer": {
+    "value": "匀速     <     14     44",
+    "expected": "匀速     <     14     44"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]图甲中，A车的路程和时间成正比，故A做匀速直线运动。"
+    },
+    {
+     "step": 2,
+     "text": "[2]A的速度"
+    },
+    {
+     "step": 3,
+     "text": "$v{{}_{{\\rm{A}}}}=\\frac {s{{}_{{\\rm{A}}}}}{t{{}_{{\\rm{A}}}}}=\\frac {{\\rm{2}}{\\rm{.}}{\\rm{4}}{\\rm{m}}}{{\\rm{6}}{\\rm{s}}}=0.4{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 4,
+     "text": "B的速度"
+    },
+    {
+     "step": 5,
+     "text": "$v{{}_{{\\rm{B}}}}=\\frac {s{{}_{{\\rm{B}}}}}{t{{}_{{\\rm{B}}}}}=\\frac {{\\rm{3}}{\\rm{.}}{\\rm{6}}{\\rm{m}}}{{\\rm{6}}{\\rm{s}}}=0.6{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 6,
+     "text": "所以v_{A}<v_{B}。"
+    },
+    {
+     "step": 7,
+     "text": "（2）[3]由图甲知，经过6s，A走过的路程是s_{A}=2.4m，由图乙知，经过6s，B走过的路程为s_{B}=3.6m，两车相距"
+    },
+    {
+     "step": 8,
+     "text": "Δs-s_{B}-s_{A}=20m-3.6m-2.4m=14m"
+    },
+    {
+     "step": 9,
+     "text": "[4]A到D的距离"
+    },
+    {
+     "step": 10,
+     "text": "s_{AD}=20m-2.4m=17.6m"
+    },
+    {
+     "step": 11,
+     "text": "到达D的时间"
+    },
+    {
+     "step": 12,
+     "text": "$t{{}_{{\\rm{A}}{\\rm{D}}}}=\\frac {s{{}_{{\\rm{A}}{\\rm{D}}}}}{v{{}_{{\\rm{A}}}}}=\\frac {{\\rm{1}}{\\rm{7}}{\\rm{.}}{\\rm{6}}{\\rm{m}}}{{\\rm{0}}{\\rm{.}}{\\rm{4}}{\\rm{m}}{\\rm{/}}{\\rm{s}}}=44{\\rm{s}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "速度的图像问题",
+    "knowledge_points": [
+     "速度的图像问题",
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5d82db1097454c4593a3db0a46919b41",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图甲所示是人们研制的太阳能电动汽车，车辆顶部的太阳能电池板将光能转化为电能储存在蓄电池中，蓄电池再给汽车的电动机供电。​​​​​​​‌小亮设计的调节电动机转速的简化电路如图乙所示，若蓄电池的电压保持不变，调速电阻的最大阻值为100Ω。闭合开关S，当调速电阻的滑片滑到最左端时车速最大，此时电流表的示数为4A，电动机的电功率为1.2kW；当调速电阻的滑片P滑到最右端时车速最小，此时电压表的示数为120 V。求：（1）此蓄电池的电压多大？（2）车速最小时，电流表的示数多大？（3）该电动汽车以最小车速行驶10min，消耗的电能多大？",
+   "options": [],
+   "answer": {
+    "value": "（1）300V；（2）1.8A；（3）3.24×10^{5}J",
+    "values": [
+     "（1）300V；（2）1.8A；（3）3.24×10^{5}J"
+    ],
+    "expected": "（1）300V；（2）1.8A；（3）3.24×10^{5}J",
+    "reference": "（1）300V；（2）1.8A；（3）3.24×10^{5}J"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）当滑片P移至最左端时，调速电阻接入阻值为0，电路中只有电动机工作。由 $P=UI$ 得：此时电动机两端的电压 $U{{}_{机}}=\\frac {P{{}_{大}}}{I{{}_{大}}}=\\frac {1200{\\rm{W}}}{4{\\rm{A}}}=300{\\rm{V}}$ ，蓄电池的电压 $U{{}_{电源}}=U{{}_{机}}=300{\\rm{V}}$"
+    },
+    {
+     "step": 2,
+     "text": "（2）当P在最右端时，调速电阻的阻值 $R{{}_{调}}=R{{}_{大}}=100Ω$ ，电动机与调速电阻串联，电压表测电动机两端的电压 $U{{}_{机}}{^{\\prime }}=U{{}_{电压表}}=120{\\rm{V}}$ ，调速电阻两端电压 $U{{}_{调}}=U{{}_{电源}}-U{{}_{机}}{^{\\prime }}=300{\\rm{V}}-120{\\rm{V}}=180{\\rm{V}}$ ，调速电阻中的电流 $I{{}_{调}}=\\frac {U{{}_{调}}}{R{{}_{调}}}=\\frac {180{\\rm{V}}}{100\\Omega }=1.8{\\rm{A}}$ ，车速最小时，电流表的示数 $I{{}_{小}}=I{{}_{调}}=1.8{\\rm{A}}$"
+    },
+    {
+     "step": 3,
+     "text": "（3）由题意 $t=10{\\rm{m}}{\\rm{i}}{\\rm{n}}=600{\\rm{s}}$ ，该电动汽车以最小车速行驶10min，消耗的电能 $W=U{{}_{电源}}I{{}_{小}}t=300{\\rm{V}}\\times 1.8{\\rm{A}}\\times 600{\\rm{s}}=3.24\\times 10{^{5}}{\\rm{J}}$"
+    },
+    {
+     "step": 4,
+     "text": "答：（1）此蓄电池的电压为300V；"
+    },
+    {
+     "step": 5,
+     "text": "（2）车速最小时，电流表的示数为1.8A；"
+    },
+    {
+     "step": 6,
+     "text": "（3）该电动汽车以最小车速行驶10min，消耗的电能 $3.24\\times 10{^{5}}{\\rm{J}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "非纯电阻电路的相关计算",
+    "knowledge_points": [
+     "非纯电阻电路的相关计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b87b8513d232409ea66c10bc66e2cf65",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "proof",
+   "stem": "如图是电动机和定值电阻R组成的电路，电源电压为U，电动机内阻为r，定值电阻阻值为R，开关S闭合时，电动机正常工作，电流表示数为I，请用以上字母表示：(1)证明定值电阻R将电能全部转化为内能；(2)电动机正常工作的电功率；(3)若电动机卡住，电流表的示数。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析；(2)UI- $\\frac {U{^{2}}}{R}$ ；(3) $\\frac {U\\left ({R+r}\\right )}{rR}$",
+    "values": [
+     "(1)见解析；(2)UI- $\\frac {U{^{2}}}{R}$ ；(3) $\\frac {U\\left ({R+r}\\right )}{rR}$"
+    ],
+    "expected": "(1)见解析；(2)UI- $\\frac {U{^{2}}}{R}$ ；(3) $\\frac {U\\left ({R+r}\\right )}{rR}$",
+    "reference": "(1)见解析；(2)UI- $\\frac {U{^{2}}}{R}$ ；(3) $\\frac {U\\left ({R+r}\\right )}{rR}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)纯电阻电路：电阻 $R$ ，电路两端电压 $U$ ，通过的电流为 $I$ 。电热： $Q=I{^{2}}Rt$ ，电功： $W=UIt$ ，纯电阻电路中 $I=\\frac {U}{R}$ ，则"
+    },
+    {
+     "step": 2,
+     "text": "$Q=I{^{2}}Rt=IR\\times It=UIt=W$"
+    },
+    {
+     "step": 3,
+     "text": "则电热和电功的关系 $Q=W$ ，表明：在纯电阻电路中，电功与电热相等。也就是说电流做功将电能全部转化为内能。"
+    },
+    {
+     "step": 4,
+     "text": "(2)当S闭合时，电动机与 $R$ 并联，通过电阻 $R$ 的电流 $I{{}_{R}}=\\frac {U}{R}$ ，根据并联电路电流的功率可知，通过电动机的电流为"
+    },
+    {
+     "step": 5,
+     "text": "$I{{}_{M}}=I-I{{}_{R}}=I-\\frac {U}{R}$"
+    },
+    {
+     "step": 6,
+     "text": "电动机正常工作的电功率为"
+    },
+    {
+     "step": 7,
+     "text": "$P=UI=U\\times (I-\\frac {U}{R})=UI-\\frac {U{^{2}}}{R}$"
+    },
+    {
+     "step": 8,
+     "text": "(3)若电动机卡住，此电路为纯电阻电路，通过电动机的电流 $I{{}_{M}}=\\frac {U}{r}$ ，根据并联电路电流的规律可知，干路的电流为"
+    },
+    {
+     "step": 9,
+     "text": "$I=I{{}_{M}}+I{{}_{R}}=\\frac {U}{r}+\\frac {U}{R}=\\frac {U(R+r)}{rR}$"
+    },
+    {
+     "step": 10,
+     "text": "即电流表的示数为 $\\frac {U(R+r)}{rR}$ 。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "非纯电阻电路的相关计算",
+    "knowledge_points": [
+     "非纯电阻电路的相关计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1974ec6b296447d0b56fa9f3e60aa2bd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小金对玩具汽车的电动机很感兴趣，他拆下电动机，测得它的内阻为1.​​​​​​​‌5Ω．为测量电动机工作时的电流，利用身边现有器材，设计了如图所示的电路（符号表示数值可读的变阻器）．已知电源电压为12V，当变阻器的阻值为6Ω时，电压表的读数为3V．计算此时：（1）通过电动机的电流；（2）电动机消耗的电功率．",
+   "options": [],
+   "answer": {
+    "value": "（1）1.5A；（2）4.5W．",
+    "values": [
+     "（1）1.5A；（2）4.5W．"
+    ],
+    "expected": "（1）1.5A；（2）4.5W．",
+    "reference": "（1）1.5A；（2）4.5W．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）∵变阻器两端的电压为U变＝U-U机＝12V-3V＝9V,∴电流I＝ $\\frac {U{{}_{变}}}{R{{}_{变}}}＝\\frac {9V}{6Ω}$ ＝1.5A,又∵串联电路电流处处相等，∴通过电动机的电流为1.5A;(2)电动机消耗的电功率P＝U机I＝3V $\\times $ 1.5A＝4.5W."
+    },
+    {
+     "step": 2,
+     "text": "点睛：1.根据串联电路的电压特点可求变阻器的电压，由欧姆定律求出变阻器的电流，即为电动机的电流；2.已知电动机的电压和通过电动机的电流，由P=UI可求电动机消耗的电功率．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "非纯电阻电路的相关计算",
+    "knowledge_points": [
+     "非纯电阻电路的相关计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

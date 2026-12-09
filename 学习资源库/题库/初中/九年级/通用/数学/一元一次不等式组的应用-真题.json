@@ -1,0 +1,443 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:8062ab97926d4a2db75c9af5eae3cb43",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某商店销售5台A型和10台B型电脑的利润为3500元，销售10台A型和10台B型电脑的利润为4500元，（1）求每台A型电脑和B型电脑的销售利润；​​​​​​​‌（2）该商店计划一次购进两种型号的电脑共80台，其中B型电脑的进货量不超过A型电脑的2倍，设购进A型电脑x台，这80台电脑的销售总利润为y元．求该商店购进A型、B型电脑各多少台，才能使销售总利润最大？（3）实际进货时，厂家对A型电脑出厂价下调$m(0<m<100)$ 元，且限定商店销售B型电脑的利润不低于10000元，若商店保持两种电脑的售价不变，请你根据以上信息及（2）中条件，设计出使这80台电脑销售总利润最大的进货方案，直接写出进货方案即可．",
+   "options": [],
+   "answer": {
+    "value": "（1）每台A型电脑销售利润为200元，每台B型电脑的销售利润为250元；（2）商店购进27台A型电脑和53台B型电脑的销售利润最大；（3）当0＜m＜50时，商店购进27台A型电脑和53台B型电脑的销售利润最大；当m＝50时，商店购进A型电脑数量满足26 $\\frac {2}{3}$ ⩽x⩽40的整数时，均获得最大利润；当50＜m＜100时，商店购进40台A型电脑和40台B型电脑的销售利润最大．",
+    "values": [
+     "（1）每台A型电脑销售利润为200元，每台B型电脑的销售利润为250元；（2）商店购进27台A型电脑和53台B型电脑的销售利润最大；（3）当0＜m＜50时，商店购进27台A型电脑和53台B型电脑的销售利润最大；当m＝50时，商店购进A型电脑数量满足26 $\\frac {2}{3}$ ⩽x⩽40的整数时，均获得最大利润；当50＜m＜100时，商店购进40台A型电脑和40台B型电脑的销售利润最大．"
+    ],
+    "expected": "（1）每台A型电脑销售利润为200元，每台B型电脑的销售利润为250元；（2）商店购进27台A型电脑和53台B型电脑的销售利润最大；（3）当0＜m＜50时，商店购进27台A型电脑和53台B型电脑的销售利润最大；当m＝50时，商店购进A型电脑数量满足26 $\\frac {2}{3}$ ⩽x⩽40的整数时，均获得最大利润；当50＜m＜100时，商店购进40台A型电脑和40台B型电脑的销售利润最大．",
+    "reference": "（1）每台A型电脑销售利润为200元，每台B型电脑的销售利润为250元；（2）商店购进27台A型电脑和53台B型电脑的销售利润最大；（3）当0＜m＜50时，商店购进27台A型电脑和53台B型电脑的销售利润最大；当m＝50时，商店购进A型电脑数量满足26 $\\frac {2}{3}$ ⩽x⩽40的整数时，均获得最大利润；当50＜m＜100时，商店购进40台A型电脑和40台B型电脑的销售利润最大．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）设每台A型电脑销售利润为a元，每台B型电脑的销售利润为b元；根据题意得 $\\begin{cases}5a+10b=3500\\\\10a+10b=4500\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $\\begin{cases}a=200\\\\b=250\\end{cases}$"
+    },
+    {
+     "step": 3,
+     "text": "所以，每台A型电脑销售利润为200元，每台B型电脑的销售利润为250元；"
+    },
+    {
+     "step": 4,
+     "text": "（2）据题意得，y＝200x＋250（80−x），即y＝−50x＋20000，"
+    },
+    {
+     "step": 5,
+     "text": "根据不等关系得：80−x⩽2x，解得x⩾26 $\\frac {2}{3}$  ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $26\\frac {2}{3}\\leqslant x<80$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵y＝−50x＋20000，−50＜0，"
+    },
+    {
+     "step": 8,
+     "text": "∴y随x的增大而减小，"
+    },
+    {
+     "step": 9,
+     "text": "又∵x为正整数，"
+    },
+    {
+     "step": 10,
+     "text": "∴当x＝27时，y取最大值，则80−x＝53，"
+    },
+    {
+     "step": 11,
+     "text": "即商店购进27台A型电脑和53台B型电脑的销售利润最大；"
+    },
+    {
+     "step": 12,
+     "text": "（3）根据题意得，y=(200+m)x+250(80-x)，即y=(m-50)x+20000，"
+    },
+    {
+     "step": 13,
+     "text": "由题意得：250(80-x)⩾10000，解得：x⩽40"
+    },
+    {
+     "step": 14,
+     "text": "∴ $26\\frac {2}{3}\\leqslant x\\leqslant 40$"
+    },
+    {
+     "step": 15,
+     "text": "下面就m的取值情况讨论："
+    },
+    {
+     "step": 16,
+     "text": "①当0＜m＜50时，50-m<0，y随x的增大而减小，且x为正整数，所以当x=27时，y取得最大值，此时80-27=53（台），即商店购进27台A型电脑和53台B型电脑的销售利润最大．"
+    },
+    {
+     "step": 17,
+     "text": "②当m＝50时，y=20000，商店购进A型电脑数量满足26 $\\frac {2}{3}$ ⩽x⩽40的整数时，均获得最大利润；"
+    },
+    {
+     "step": 18,
+     "text": "③当50＜m＜100时，50-m>0，y随x的增大而增大，且x为正整数，所以当x=40时，y取得最大值，此时80-40=40（台）即商店购进40台A型电脑和40台B型电脑的销售利润最大．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的应用",
+    "knowledge_points": [
+     "一元一次不等式组的应用",
+     "销售利润问题",
+     "最大利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c05ca1560fcf4b39baebff67590cf933",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某市为创建“全国文明城市”，计划购买甲、乙两种树苗绿化城区，购买50棵甲种树苗和20棵乙种树苗需要5000元，购买30棵甲种树苗和10棵乙种树苗需要2800元．（1）求购买的甲、乙两种树苗每棵各需要多少元．（2）经市绿化部门研究，决定用不超过42000元的费用购买甲、乙两种树苗共500棵，其中乙种树苗的数量不少于甲种树苗数量的 $\\frac {1}{4}$ ，求甲种树苗数量的取值范围．（3）在（2）的条件下，如何购买树苗才能使总费用最低？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）购买的甲种树苗的单价是60元，乙种树苗的单价是100元；（2） $200\\leqslant a\\leqslant 400$ ；（3）购买的甲种树苗400棵，购买乙种树苗100棵，总费用最低",
+    "values": [
+     "（1）购买的甲种树苗的单价是60元，乙种树苗的单价是100元；（2） $200\\leqslant a\\leqslant 400$ ；（3）购买的甲种树苗400棵，购买乙种树苗100棵，总费用最低"
+    ],
+    "expected": "（1）购买的甲种树苗的单价是60元，乙种树苗的单价是100元；（2） $200\\leqslant a\\leqslant 400$ ；（3）购买的甲种树苗400棵，购买乙种树苗100棵，总费用最低",
+    "reference": "（1）购买的甲种树苗的单价是60元，乙种树苗的单价是100元；（2） $200\\leqslant a\\leqslant 400$ ；（3）购买的甲种树苗400棵，购买乙种树苗100棵，总费用最低"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设购买的甲种树苗的单价为 $x$ 元，乙种树苗的单价为 $y$ 元．依题意得："
+    },
+    {
+     "step": 2,
+     "text": "$\\begin{cases}50x+20y=5000\\\\30x+10y=2800\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解这个方程组得： $\\begin{cases}{\\rm{x}}=60\\\\{\\rm{y}}=100\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "答：购买的甲种树苗的单价是60元，乙种树苗的单价是100元；"
+    },
+    {
+     "step": 5,
+     "text": "（2）设购买的甲种树苗 $a$ 棵，则购买乙种树苗 $\\left ({500-a}\\right )$ 棵，由题意得，"
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}60a+100(500-a)\\leqslant 42000\\\\500-a\\geqslant \\frac {1}{4}a\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得， $200\\leqslant a\\leqslant 400$ ．"
+    },
+    {
+     "step": 8,
+     "text": "∴甲种树苗数量 $a$ 的取值范围是 $200\\leqslant a\\leqslant 400$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（3）设购买的甲种树苗 $a$ 棵，则购买乙种树苗 $\\left ({500-a}\\right )$ 棵，总费用为 $W$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ ${\\rm{W}}=60{\\rm{a}}+100(500-{\\rm{a}})=50000-40{\\rm{a}}$ ．"
+    },
+    {
+     "step": 11,
+     "text": "∵ $-40<0$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $W$ 值随 $a$ 值的增大而减小，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $200\\leqslant a\\leqslant 400$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴当 $a=400$ 时， $W$ 取最小值，最小值为 $50000-40\\times 400=34000$ 元．"
+    },
+    {
+     "step": 15,
+     "text": "即购买的甲种树苗400棵，购买乙种树苗100棵，总费用最低．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的应用",
+    "knowledge_points": [
+     "一元一次不等式组的应用",
+     "方案问题",
+     "最大利润问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6f4783f9b0534d93abbcd9689edf9fcf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "把某不等式组中两个不等式的解集表示在数轴上，如图所示，则这个不等式组可能是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\begin{cases}x>4\\\\x\\leqslant -1\\end{cases}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\begin{cases}x\\leqslant 4\\\\x>-1\\end{cases}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\begin{cases}x>4\\\\x>-1\\end{cases}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\begin{cases}x<4\\\\x\\geqslant -1\\end{cases}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由数轴可知， $x<4$ 且 $x\\geqslant -1$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴这个不等式组可能是 $\\begin{cases}x<4\\\\x\\geqslant -1\\end{cases}$"
+    },
+    {
+     "step": 3,
+     "text": "故答案为：D．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的应用",
+    "knowledge_points": [
+     "一元一次不等式组的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9c2849eed9a54833be66713044d4e41d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某快递公司为了加强疫情防控需求，提高工作效率，计划购买A、B两种型号的机器人来搬运货物，已知每台A型机器人比每台B型机器人每天少搬运10吨，且A型机器人每天搬运540吨货物与B型机器人每天搬运600吨货物所需台数相同．(1)求每台A型机器人和每台B型机器人每天分别搬运货物多少吨？(2)每台A型机器人售价1.​​​​​​​‌2万元，每台B型机器人售价2万元，该公司计划采购A、B两种型号的机器人共30台，必须满足每天搬运的货物不低于2830吨，购买金额不超过48万元．请根据以上要求，完成如下问题：①设购买A型机器人 $m$ 台，购买总金额为 $w$ 万元，请写出 $w$ 与 $m$ 的函数关系式；②请你求出最节省的采购方案，购买总金额最低是多少万元？",
+   "options": [],
+   "answer": {
+    "value": "(1)每台A型机器人每天搬运货物90吨，每台B型机器人每天搬运货物为100吨．(2)① $w=-0.8m+60$ ；②当购买A型机器人17台，B型机器人13台时，购买总金额最少，最少金额为46.4万元．",
+    "values": [
+     "(1)每台A型机器人每天搬运货物90吨，每台B型机器人每天搬运货物为100吨．(2)① $w=-0.8m+60$ ；②当购买A型机器人17台，B型机器人13台时，购买总金额最少，最少金额为46.4万元．"
+    ],
+    "expected": "(1)每台A型机器人每天搬运货物90吨，每台B型机器人每天搬运货物为100吨．(2)① $w=-0.8m+60$ ；②当购买A型机器人17台，B型机器人13台时，购买总金额最少，最少金额为46.4万元．",
+    "reference": "(1)每台A型机器人每天搬运货物90吨，每台B型机器人每天搬运货物为100吨．(2)① $w=-0.8m+60$ ；②当购买A型机器人17台，B型机器人13台时，购买总金额最少，最少金额为46.4万元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设每台A型机器人每天搬运货物x吨，则每台B型机器人每天搬运货物为 ${\\rm （\\mathit{x}+10）}$ 吨，由题意得："
+    },
+    {
+     "step": 2,
+     "text": "$\\frac {540}{x}=\\frac {600}{x+10}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x=90$ ；"
+    },
+    {
+     "step": 4,
+     "text": "经检验： $x=90$ 是原方程的解；"
+    },
+    {
+     "step": 5,
+     "text": "答：每台A型机器人每天搬运货物90吨，每台B型机器人每天搬运货物为100吨．"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：①由题意可得：购买B型机器人的台数为 $\\left ({30-m}\\right )$ 台，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $w=1.2m+2\\left ({30-m}\\right )=-0.8m+60$ ；"
+    },
+    {
+     "step": 8,
+     "text": "②由题意得： $\\begin{cases}90m+100\\left ({30-m}\\right )\\geqslant 2830\\\\-0.8m+60\\leqslant 48\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得： $15\\leqslant m\\leqslant 17$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵−0.8＜0，"
+    },
+    {
+     "step": 11,
+     "text": "∴w随m的增大而减小，"
+    },
+    {
+     "step": 12,
+     "text": "∴当m=17时，w有最小值，即为 $w=-0.8\\times 17+60=46.4$ ，"
+    },
+    {
+     "step": 13,
+     "text": "答：当购买A型机器人17台，B型机器人13台时，购买总金额最少，最少金额为46.4万元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的应用",
+    "knowledge_points": [
+     "一元一次不等式组的应用",
+     "解分式方程",
+     "分式方程的实际应用",
+     "一次函数的图象和性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cf4096d9ed654d85a67c71bd403a67b3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若关于 $x$ 的不等式组 $\\begin{cases}\\frac {1}{2}(x+5)\\mathrm{\\geqslant }3\\\\a-x>0\\end{cases}$ 恰有两个整数解，则 $a$ 的取值范围是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2<a\\leqslant 3$"
+    },
+    {
+     "key": "B",
+     "text": "$2<a<3$"
+    },
+    {
+     "key": "C",
+     "text": "$2\\leqslant a<3$"
+    },
+    {
+     "key": "D",
+     "text": "$2\\leqslant a\\leqslant 3$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\begin{cases}\\frac {1}{2}(x+5)\\mathrm{\\geqslant }3①\\\\a-x>0②\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解不等式①，得 $x\\geqslant 1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解不等式②，得x<a，"
+    },
+    {
+     "step": 4,
+     "text": "∵不等式组有解，"
+    },
+    {
+     "step": 5,
+     "text": "∴原不等式组的解集为 $1\\mathrm{\\leqslant }x<a$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵不等式组 $\\begin{cases}\\frac {1}{2}(x+5)\\mathrm{\\geqslant }3\\\\a-x>0\\end{cases}$ 恰有两个整数解，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $2<a\\leqslant 3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故选：A."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元一次不等式组的应用",
+    "knowledge_points": [
+     "一元一次不等式组的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

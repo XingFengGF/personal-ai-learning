@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:eee1d751079941669efdfd8689ebca2c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$\\frac{1}{x}+\\frac{1}{y+z}=\\frac{1}{2}$$，$$\\frac{1}{y}+\\frac{1}{z+x}=\\frac{1}{3}$$，$$\\frac{1}{z}+\\frac{1}{x+y}=\\frac{1}{4}$$，则$$\\frac{2}{x}+\\frac{3}{y}+\\frac{4}{z}$$的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{3}{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{5}{2}$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "法1：由通分然后取倒数得，  $$\\frac{xy+xz}{x+y+z}=2$$，$$\\frac{xy+yz}{x+y+z}=3$$，$$\\frac{zx+yz}{x+y+z}=4$$，  $$\\therefore \\frac{2}{x}+\\frac{3}{y}+\\frac{4}{z}=\\frac{xy+zx}{x+y+z}\\cdot \\frac{1}{x}+\\frac{xy+yz}{x+y+z}\\cdot \\frac{1}{y}+\\frac{zx+zy}{x+y+z}\\cdot \\frac{1}{z}$$  $$=\\frac{x+y+x+z+y+z}{x+y+z}=2$$．  法2：由已知等式得$$\\frac{xy+zx}{x+y+z}=2$$，$$\\frac{yz+xy}{x+y+z}=3$$，$$\\frac{zx+yz}{x+y+z}=4$$，  所以$$\\frac{xy+yz+zx}{x+y+z}=\\frac{9}{2}$$．  于是，$$\\frac{yz}{x+y+z}=\\frac{5}{2}$$，$$\\frac{zx}{x+y+z}=\\frac{3}{2}$$，$$\\frac{xy}{x+y+z}=\\frac{1}{2}$$．  所以$$\\frac{y}{x}=\\frac{5}{3}$$，$$\\frac{z}{y}=3$$，$$\\frac{y}{x}=\\frac{5}{3}$$，  即$$z=3y=5x$$．  代入$$\\frac{1}{x}+\\frac{1}{y+z}=\\frac{1}{2}$$，得$$\\frac{1}{x}+\\frac{1}{\\dfrac{5}{3}x+5x}=\\frac{1}{2}$$，  解得$$x=\\frac{23}{10}$$．  所以$$\\frac{2}{x}+\\frac{3}{y}+\\frac{4}{z}=\\frac{2}{x}+\\frac{3}{\\dfrac{5}{3}x}+\\dfrac{4}{5x}=\\frac{23}{5x}=2$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式化简求值-倒数法化简求值",
+    "knowledge_points": [
+     "分式化简求值-倒数法化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c88ccf49f54c424388fa29365a8bb6ca",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一个三位自然数 $m={\\overline{abc}}$ ，其各位数字互不相等且均不为0，百位数字比个位数字大1，我们称这个三位自然数为“小尾数”，记 $F\\left ({m}\\right )={\\overline{ab}}+c$ ．比如493，各位数字互不相等且均不为0，百位数字4比个位数字3大1，所以493是“小尾数”， $F\\left ({493}\\right )=49+3=52$ ．当“小尾数”m取最小值时， $F\\left ({m}\\right )=$，若一个“小尾数”m，使 $m+F\\left ({m}\\right )-9$ 恰为13的倍数，则满足题意的最大“小尾数”是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$24$ ； $736$",
+    "expected": "$24$ ； $736$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵“小尾数”各位数字互不相同且均不为0，百位数字比个位数字大1，"
+    },
+    {
+     "step": 2,
+     "text": "∴最小的“小尾数” $m=231$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $F\\left ({m}\\right )=23+1=24$ ．"
+    },
+    {
+     "step": 4,
+     "text": "设 $m={\\overline{abc}}$ ，则 $a=c+1$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $F(m)={\\overline{ab}}+c=10a+b+c=11a+b-1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $m+F\\left ({m}\\right )-9=100a+10b+a-1+11a+b-1-9=112a+11b-11$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $m+F\\left ({m}\\right )-9$ 恰为13的倍数， $m+F\\left ({m}\\right )-9=104a+13b-13+8a-2b+2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $8a-2b+2$ 能被13整除，"
+    },
+    {
+     "step": 9,
+     "text": "当 $a=9$ ， $b=7$ 时，此时 $8a-2b+2=60$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 10,
+     "text": "当 $a=9$ ， $b=6$ ，此时 $8a-2b+2=62$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 11,
+     "text": "当 $a=9$ ， $b=5$ ，此时 $8a-2b+2=64$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 12,
+     "text": "当 $a=9$ ， $b=4$ ，此时 $8a-2b+2=66$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 13,
+     "text": "当 $a=9$ ， $b=3$ ，此时 $8a-2b+2=68$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 14,
+     "text": "当 $a=9$ ， $b=2$ ，此时 $8a-2b+2=70$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 15,
+     "text": "当 $a=9$ ， $b=1$ ，此时 $8a-2b+2=72$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 16,
+     "text": "当 $a=8$ ， $b=6$ ，此时 $8a-2b+2=54$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 17,
+     "text": "当 $a=8$ ， $b=5$ ，此时 $8a-2b+2=56$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 18,
+     "text": "当 $a=8$ ， $b=4$ ，此时 $8a-2b+2=58$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 19,
+     "text": "当 $a=8$ ， $b=3$ ，此时 $8a-2b+2=60$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 20,
+     "text": "当 $a=8$ ， $b=2$ ，此时 $8a-2b+2=62$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 21,
+     "text": "当 $a=8$ ， $b=1$ ，此时 $8a-2b+2=64$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 22,
+     "text": "当 $a=7$ ， $b=5$ ，此时 $8a-2b+2=48$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 23,
+     "text": "当 $a=7$ ， $b=4$ ，此时 $8a-2b+2=50$ 不能被13整除，不满足题意，"
+    },
+    {
+     "step": 24,
+     "text": "当 $a=7$ ， $b=3$ ，此时 $8a-2b+2=52$ 能被13整除，不满足题意，"
+    },
+    {
+     "step": 25,
+     "text": "此时， $c=a-1=6$ ，"
+    },
+    {
+     "step": 26,
+     "text": "综上：满足题意的最大“小尾数”为 $736$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4a303a2ba73f4fa7a65ff9d3cd974054",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "用一根绳子留成一个长 $a{\\rm{m}}$ ，宽 $b{\\rm{m}}$ 的长方形：【基础设问】（1）下列说法可以用 $2\\left ({a+b}\\right )$ 表示的是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）C；（2）① $S=ab-\\frac {1}{2}πb{^{2}}$ ，；② $40-8π$ ；（3） $-a+3b+2$ ；（4）96；（5）①455能被7整除；② $10a+b-2m$ ；③见解析",
+    "values": [
+     "（1）C；（2）① $S=ab-\\frac {1}{2}πb{^{2}}$ ，；② $40-8π$ ；（3） $-a+3b+2$ ；（4）96；（5）①455能被7整除；② $10a+b-2m$ ；③见解析"
+    ],
+    "expected": "（1）C；（2）① $S=ab-\\frac {1}{2}πb{^{2}}$ ，；② $40-8π$ ；（3） $-a+3b+2$ ；（4）96；（5）①455能被7整除；② $10a+b-2m$ ；③见解析",
+    "reference": "（1）C；（2）① $S=ab-\\frac {1}{2}πb{^{2}}$ ，；② $40-8π$ ；（3） $-a+3b+2$ ；（4）96；（5）①455能被7整除；② $10a+b-2m$ ；③见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $2\\left ({a+b}\\right )$ 表示的是a与b的和的2倍，"
+    },
+    {
+     "step": 2,
+     "text": "故此题答案为C；"
+    },
+    {
+     "step": 3,
+     "text": "（2）①阴影部分的面积为 $S=ab-2\\times \\frac {1}{4}πb{^{2}}=ab-\\frac {1}{2}πb{^{2}}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "②当 $a=10$ ， $b=4$ 时， $S=10\\times 4-\\frac {1}{2}π\\times 4{^{2}}=40-8π$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（3）∵c为最大的负整数，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $c=-1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "由数轴知： $a1$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $a-b0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\left |{a-b}\\right |+2\\left |{b-c}\\right |$"
+    },
+    {
+     "step": 10,
+     "text": "$=-\\left ({a-b}\\right )+2\\left ({b-c}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "$=-a+b+2b-2\\times \\left ({-1}\\right )$"
+    },
+    {
+     "step": 12,
+     "text": "$=-a+3b+2$"
+    },
+    {
+     "step": 13,
+     "text": "（4）第①个图形中一共有 $5=\\left ({4+1{^{2}}}\\right )$ 个正方形，"
+    },
+    {
+     "step": 14,
+     "text": "第②个图形中一共有 $12=\\left ({4\\times 2+2{^{2}}}\\right )$ 个正方形，"
+    },
+    {
+     "step": 15,
+     "text": "第③个图形中一共有 $21=4\\times 3+3{^{2}}$ 个正方形，"
+    },
+    {
+     "step": 16,
+     "text": "……"
+    },
+    {
+     "step": 17,
+     "text": "第n个图形中一共有 $\\left ({4n+n{^{2}}}\\right )$ 个正方形，"
+    },
+    {
+     "step": 18,
+     "text": "当 $n=8$ 时，第⑧个图形中正方形的个数为 $4\\times 8+8{^{2}}=96$ 个正方形"
+    },
+    {
+     "step": 19,
+     "text": "（5）①对于三位数455，割掉末位数字5得 ${\\rm 45，}45-5\\times 2=35$ ，"
+    },
+    {
+     "step": 20,
+     "text": "因为35是7的倍数，"
+    },
+    {
+     "step": 21,
+     "text": "所以455能被7整除；"
+    },
+    {
+     "step": 22,
+     "text": "②对于三位数 ${\\overline{abm}}=100a+10b+m$ ，割掉末位数字m得 ${\\overline{ab}}=10a+b$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ ${\\overline{ab}}-2m=10a+b-2m$ ；"
+    },
+    {
+     "step": 24,
+     "text": "③ ${\\overline{abm}}=100a+10b+m=10\\left ({10a+b}\\right )+m{\\rm （\\mathit{i}）}$ ．"
+    },
+    {
+     "step": 25,
+     "text": "因为 ${\\overline{ab}}-2m$ 是7的倍数，"
+    },
+    {
+     "step": 26,
+     "text": "设 ${\\overline{ab}}-2m=10a+b-2m=7k$ （k为整数）"
+    },
+    {
+     "step": 27,
+     "text": "所以 $10a+b=7k+2m{\\rm （\\mathit{ii}）}$ ．"
+    },
+    {
+     "step": 28,
+     "text": "把 ${\\rm （\\mathit{ii}）}$ 式变形代入 ${\\rm （\\mathit{i}）}$ 式，"
+    },
+    {
+     "step": 29,
+     "text": "得 $10\\left ({7k+2m}\\right )+m=70k+21m=7\\left ({10k+3m}\\right )$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ ${\\overline{abm}}$ 能被7整除．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数推理",
+    "knowledge_points": [
+     "代数推理",
+     "列代数式",
+     "数字问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b3ccde32b8f246f4b60f9d698f1b048d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列关于 $x$ 的方程中，是一元二次方程的是 $($ 　　 $)$​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$ax{^{2}}+bx+c=0$"
+    },
+    {
+     "key": "B",
+     "text": "$(x+2)(x+3)=x{^{2}}-1$"
+    },
+    {
+     "key": "C",
+     "text": "$x{^{2}}-2x-1=0$"
+    },
+    {
+     "key": "D",
+     "text": "$x{^{2}}-\\frac {2}{x}=3$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A．当 $a=0$ 时， $ax{^{2}}+bx+c=0$ 不是一元二次方程，故本选项不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．方程 $(x+2)(x+3)=x{^{2}}-1$ 整理可得 $5x+7=0$ ，是一元一次方程，故本选项不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．方程 $x{^{2}}-2x-1=0$ 是一元二次方程，故本选项符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．方程 $x{^{2}}-\\frac {2}{x}=3$ 是分式方程，故本选项不符合题意．"
+    },
+    {
+     "step": 5,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程的定义",
+    "knowledge_points": [
+     "一元二次方程的定义"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a684c1f135ef4e3290aa894e580afb65",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知关于x的方程 $\\left ({a{^{2}}-a}\\right )x{^{2}}+ax+a{^{2}}-1=0$ ．(1)当a为何值时，方程是一元一次方程；​​​​​​​‌(2)当a为何值时，方程是一元二次方程；(3)当该方程有两个实根，其中一根为0时，求a的值．",
+   "options": [],
+   "answer": {
+    "value": "(1)1(2) $a\\ne 1$ 且 $a\\ne 0$(3) $-1$",
+    "values": [
+     "(1)1(2) $a\\ne 1$ 且 $a\\ne 0$(3) $-1$"
+    ],
+    "expected": "(1)1(2) $a\\ne 1$ 且 $a\\ne 0$(3) $-1$",
+    "reference": "(1)1(2) $a\\ne 1$ 且 $a\\ne 0$(3) $-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵方程是一元一次方程，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $a{^{2}}-a=0$ 且 $a\\ne 0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $a=1$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：∵方程是一元二次方程，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $a{^{2}}-a\\ne 0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $a\\ne 1$ 且 $a\\ne 0$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（3）解：当 $x=0$ 时，原方程为 $a{^{2}}-1=0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得： $a=\\pm 1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵该方程有两个实根，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $a{^{2}}-a\\ne 0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $a\\ne 1$ 且 $a\\ne 0$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $a=-1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程的定义",
+    "knowledge_points": [
+     "一元二次方程的定义",
+     "一元二次方程的解"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

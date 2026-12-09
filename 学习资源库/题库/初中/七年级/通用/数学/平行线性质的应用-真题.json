@@ -1,0 +1,918 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:51d1db5dfc7347518775ef31464330be",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，把一张长方形纸片 $ABCD$ 沿 $EF$ 折叠后，点 $C，D$ 分别落在 $C^{′}，D^{′}$ 的位置上， $ED^{′}$ 的延长线与 $BC$ 的交点为 $G,$ 若 $\\angle EFG=50{}^\\circ $ ，那么 $\\angle 1=$ （      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$50{^{\\circ }}$"
+    },
+    {
+     "key": "B",
+     "text": "$60{^{\\circ }}$"
+    },
+    {
+     "key": "C",
+     "text": "$70{^{\\circ }}$"
+    },
+    {
+     "key": "D",
+     "text": "$80{^{\\circ }}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵四边形ABCD是矩形，"
+    },
+    {
+     "step": 2,
+     "text": "∴AD∥BC，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠DEF＝∠EFG＝50°，"
+    },
+    {
+     "step": 4,
+     "text": "由折叠得到∠GEF＝∠DEF＝50°，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠GED＝∠GEF＋∠DEF＝100°，"
+    },
+    {
+     "step": 6,
+     "text": "则∠1＝180°−∠GED＝80°．"
+    },
+    {
+     "step": 7,
+     "text": "故此题答案为D．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "平行线性质的应用",
+    "knowledge_points": [
+     "平行线性质的应用",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5490551c8a5d4b868272857c306487ce",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，点 $M\\left ({0,a-3}\\right ),N\\left ({b,0}\\right )$ ，且满足 ${\\left({b-a+8}\\right)^{2}}+\\sqrt {5-a}=0$ ．(1)直接写出 $M，N$ 的坐标： $M$ （0，）， $N$ (，0 )；​​​​​​​‌(2)点 $P$ 以每秒2个单位长度从点 $M$ 向 $y$ 轴负半轴运动，同时，点 $Q$ 以每秒3个单位长度从 $N$ 点向 $x$ 轴正半轴运动，直线 $NP,MQ$ 交于点 $D$ ，设点 $P,Q$ 运动的时间为 $t$ 秒．①当 $1<t<2$ 时，求证： $S{{}_{△MPD}}=S{{}_{△NQD}}$ ；②如图2，当 $\\angle QMN+\\angle PNM=180{}\\degree $ 时，在线段 $MQ$ 上任取一点 $E$ ，连接 $EO$ ．点 $G$ 为 $\\angle OEQ$ 的角平分线上一点，连接 $NG$ ，且满足 $\\angle GNP=\\frac {1}{2}\\angle ONG$ ．请将图2补全，直接写出 $\\angle NOE，\\angle OEG，\\angle NGE$ 之间的数量关系．",
+   "options": [],
+   "answer": {
+    "value": "(1) $2,-3$ ；(2)①见解析；②图形见解析， $\\angle NOE+\\angle OEG=3\\angle NGE$ 或 $\\angle NOE+\\angle NGE=3\\angle OEG$ .",
+    "values": [
+     "(1) $2,-3$ ；(2)①见解析；②图形见解析， $\\angle NOE+\\angle OEG=3\\angle NGE$ 或 $\\angle NOE+\\angle NGE=3\\angle OEG$ ."
+    ],
+    "expected": "(1) $2,-3$ ；(2)①见解析；②图形见解析， $\\angle NOE+\\angle OEG=3\\angle NGE$ 或 $\\angle NOE+\\angle NGE=3\\angle OEG$ .",
+    "reference": "(1) $2,-3$ ；(2)①见解析；②图形见解析， $\\angle NOE+\\angle OEG=3\\angle NGE$ 或 $\\angle NOE+\\angle NGE=3\\angle OEG$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ ${\\left({b-a+8}\\right)^{2}}+\\sqrt {5-a}=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\begin{cases}5-a=0\\\\b-a+8=0\\end{cases}$ ，解得 $\\begin{cases}a=5\\\\b=-3\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $M\\left ({0,2}\\right ),N\\left ({-3,0}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故答案为 $2,-3$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）①当 $1<t<2$ 时，可有 $MP=2t,NQ=3t$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore OP=2t-2$ ， $OQ=3t-3$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $S{{}_{\\mathrm{△}PON}}=\\frac {1}{2}\\times 3\\left ({2t-2}\\right )=3t-3$ ， $S{{}_{\\mathrm{△}MOQ}}=\\frac {1}{2}\\times 2\\left ({3t-3}\\right )=3t-3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore S{{}_{△PON}}=S{{}_{△MOQ}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore S{{}_{△PON}}+S{{}_{四边形POQD}}=S{{}_{△MOQ}}+S{{}_{四边形POQD}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "即 $S{{}_{△NQD}}=S{{}_{△MPD}}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "②根据题意，将图2补全，如下图所示，"
+    },
+    {
+     "step": 13,
+     "text": "设 $\\angle OEG=α$ ， $\\angle GNP=β$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle QMN+\\angle PNM=180{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $MQ{\\rm{/\\mskip-4mu/}}NP$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $EG$ 平分 $\\angle OEQ$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle OEG=\\angle QEG=α$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $\\angle GNP=\\frac {1}{2}\\angle ONG$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle ONG=2β$ ，"
+    },
+    {
+     "step": 20,
+     "text": "可分两种情况讨论，"
+    },
+    {
+     "step": 21,
+     "text": "①如下图，当G点在平行线之间时，过点 $O$ 作 $OB{\\rm{/\\mskip-4mu/}}MQ$ ，过点 $G$ 作 $GC{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $OB{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle BOE=\\angle OEQ=2\\angle QEG=2α$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $MQ{\\rm{/\\mskip-4mu/}}NP$ ， $OB{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $OB{\\rm{/\\mskip-4mu/}}NP$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle BON=\\angle ONP=3β$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle NOE=\\angle BON+\\angle BOE=3β+2α$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $GC{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle CGE=\\angle GEQ=α$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $GC{\\rm{/\\mskip-4mu/}}MQ$ ， $NP{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $GC{\\rm{/\\mskip-4mu/}}NP$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $\\angle CGN=\\angle PNG=β$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle NGE=\\angle CGN+\\angle CGE=β+α$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $\\angle NOE+\\angle OEG=3\\angle GNP+2\\angle QEG+\\angle OEG=3\\angle PNG+3\\angle GEQ=3α+3β$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle NOE+\\angle OEG=3\\angle NGE$ ；"
+    },
+    {
+     "step": 37,
+     "text": "②如下图，当G点在平行线之外时，过点 $O$ 作 $OB{\\rm{/\\mskip-4mu/}}MQ$ ，过点 $G$ 作 $GC{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 39,
+     "text": "则 $\\angle ONP=\\angle ONG-\\angle GNP=β$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵ $OB{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\angle BOE=\\angle OEQ=2α$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∵ $MQ{\\rm{/\\mskip-4mu/}}NP$ ， $OB{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $OB{\\rm{/\\mskip-4mu/}}NP$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\angle BON=\\angle ONP=β$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\angle NOE=\\angle BON+\\angle BOE=β+2α$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∵ $GC{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\angle CGE=\\angle GEQ=α$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∵ $GC{\\rm{/\\mskip-4mu/}}MQ$ ， $NP{\\rm{/\\mskip-4mu/}}MQ$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $GC{\\rm{/\\mskip-4mu/}}NP$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $\\angle CGN=\\angle PNG=β$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∴ $\\angle NGE=\\angle CGE-\\angle CGN=α-β$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∵ $\\angle NOE+\\angle NGE=β+2α+α-β=3α$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $\\angle NOE+\\angle NGE=3\\angle OEG$ ．"
+    },
+    {
+     "step": 54,
+     "text": "综上所述， $\\angle NOE，\\angle OEG，\\angle NGE$ 之间的数量关系为 $\\angle NOE+\\angle OEG=3\\angle NGE$ 或 $\\angle NOE+\\angle NGE=3\\angle OEG$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "平行线性质的应用",
+    "knowledge_points": [
+     "平行线性质的应用",
+     "算术平方根非负性的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7a5922bbc2a448e7a5b0ffedb245e6d6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【综合与实践】在初一数学活动课上，老师带领学生用一副直角三角尺进行“玩转三角尺”的探究活动．把一副三角尺按照如图方式摆放：（1）如图1，两个三角尺的直角边 $OA、OD$ 摆放在同一直线上，把 $\\mathrm{△}OAB$ 以O为中心顺时针旋转，至少旋转°，才能使 $OB$ 落在 $OC$ 上；​​​​​​​‌（2）如图2，如果把图1所示的 $\\mathrm{△}OAB$ 以O为中心顺时针旋转得到 $\\mathrm{△}OA^{′}B^{′}$ ，当 $\\angle COA^{′}=\\frac {1}{3}\\angle DOB^{′}$ 时， $\\angle AOA^{′}$ 为多少度？（3）如图3，两个三角尺的直角边 $OA、OD$ 摆放在同一直线上，另一条直角边 $OB、OC$ 也在同一条直线上，如果把 $\\mathrm{△}OAB$ 以O为中心顺时针旋转一周，直接写出旋转多少度时， $AB$ 所在直线与 $CD$ 所在直线平行或垂直？",
+   "options": [],
+   "answer": {
+    "value": "（1）75（2） $\\angle AOA^{′}=112.5{}\\degree $（3）平行：105度或285度；垂直：15度或195度",
+    "values": [
+     "（1）75（2） $\\angle AOA^{′}=112.5{}\\degree $（3）平行：105度或285度；垂直：15度或195度"
+    ],
+    "expected": "（1）75（2） $\\angle AOA^{′}=112.5{}\\degree $（3）平行：105度或285度；垂直：15度或195度",
+    "reference": "（1）75（2） $\\angle AOA^{′}=112.5{}\\degree $（3）平行：105度或285度；垂直：15度或195度"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由图可知，当 $\\mathrm{△}OAB$ 以O为中心顺时针旋转过 $∠BOC$ ，即可得到 $OB$ 与 $OC$ 重合，"
+    },
+    {
+     "step": 2,
+     "text": "由三角板的性质可知："
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle AOB=45{}\\degree $ ， $\\angle COD=60{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BOC=180{}\\degree -45{}\\degree -60{}\\degree {\\rm{=}}75{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴至少旋转 $75{}\\degree $ ， $OB$ 与 $OC$ 重合．"
+    },
+    {
+     "step": 6,
+     "text": "（2）由旋转的性质得 $\\angle AOA^{′}=\\angle BOB^{′}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "设 $\\angle AOA^{′}=\\angle BOB^{′}=α$ ，"
+    },
+    {
+     "step": 8,
+     "text": "则 $\\angle COA^{′}=180{}\\degree -60{}\\degree -α=120{}\\degree -α$ ， $\\angle DOB^{′}=180{}\\degree -45{}\\degree -α=135{}\\degree -α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $\\angle COA^{′}=\\frac {1}{3}\\angle DOB^{′}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $120{}\\degree -α=\\frac {1}{3}\\left ({135{}\\degree -α}\\right )$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $α=112.5{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle AOA^{′}=α=112.5{}\\degree $ ；"
+    },
+    {
+     "step": 13,
+     "text": "（3）当 $△A^{′}OB^{′}$ 在点O的右侧时，如图："
+    },
+    {
+     "step": 15,
+     "text": "∵ $A^{′}B^{′}{{\\rm{/\\mskip-4mu/}}}CD$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle D=\\angle A^{′}EO=60{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle B^{′}=45{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle EOB^{′}=60{}\\degree -45{}\\degree =15{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle BOB^{′}=90{}\\degree +15{}\\degree =105{}\\degree $ ；"
+    },
+    {
+     "step": 20,
+     "text": "当 $△A^{′}OB^{′}$ 在点O的左侧时，如图："
+    },
+    {
+     "step": 22,
+     "text": "∵ $A^{′}B^{′}{{\\rm{/\\mskip-4mu/}}}CD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle D=\\angle A^{′}FO=60{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle A^{′}OF=180{}\\degree -\\angle A^{′}FO-\\angle A^{′}=75{}\\degree $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴旋转的角度 $=360{}\\degree -75{}\\degree =285{}\\degree $ ，"
+    },
+    {
+     "step": 26,
+     "text": "综上所述：旋转的角度为 $105{}\\degree $ 或 $285{}\\degree $ 时， $AB$ 所在直线与 $CD$ 所在直线平行．"
+    },
+    {
+     "step": 27,
+     "text": "当 $△A^{′}OB^{′}$ 在点O的上侧时，如图，延长 $A^{′}B^{′}$ 交 $CD$ 于点E，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $A^{′}B^{′}{\\bot }CD$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle CEF=90{}\\degree $ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\angle CFE=90{}\\degree -\\angle C=60{}\\degree $ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle BOB^{′}=\\angle CFE-\\angle A^{′}B^{′}O=15{}\\degree $ ．"
+    },
+    {
+     "step": 33,
+     "text": "当 $△A^{′}OB^{′}$ 在点O的下侧时，如图，延长 $B^{′}A^{′},CD$ ，相交于点E，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $A^{′}B^{′}{\\bot }CD$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle DEA^{′}=90{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "∵ $\\angle CDO=60{}\\degree ,\\angle OA^{′}B^{′}=45{}\\degree $ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\angle EDO=120{}\\degree ,\\angle OA^{′}E=135{}\\degree $ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\angle DOA^{′}=360{}\\degree -90{}\\degree -120{}\\degree -135{}\\degree =15{}\\degree $ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle BOB^{′}=\\angle COD+\\angle DOA^{′}+\\angle A^{′}OB^{′}=195{}\\degree $ ．"
+    },
+    {
+     "step": 41,
+     "text": "综上所述：旋转的角度为 $15{}\\degree $ 或 $195{}\\degree $ 时， $AB$ 所在直线与 $CD$ 所在直线垂直．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "平行线性质的应用",
+    "knowledge_points": [
+     "平行线性质的应用",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0b4cd81c2b234280af142ade0131b20c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "已知：直线 $l{{}_{1}}\\mathrm{/\\mskip-4mu/}l{{}_{2}}{\\rm ，\\mathit{A}}$ 为直线 $l{{}_{1}}$ 上的一个定点， $D$ ， $E$ 为直线 $l{{}_{2}}$ 上的两个动点，点 $D$ 在点 $E$ 的左侧，连接 $AD$ ， $AE$ ，满足 $\\angle AED=\\angle DAE$ ．过点 $\\mathrm{A}$ 的直线交 $l{{}_{2}}$ 于点 $B$ ，点 $C$ 在线段 $BA$ 的延长线上．点 $M$ 在 $l{{}_{2}}$ 上，且在点 $B$ 的左侧．（1）如图1，若 $\\angle AED=52{}\\degree $ ， $\\angle ABM=130{}\\degree $ ，则 $∠BAD$ 的度数为；​​​​​​​‌（2）如图2，点 $D$ 、 $E$ 均在点 $B$ 右侧，射线 $AF$ 为 $\\angle CAD$ 的角平分线，用等式表示 $∠EAF$ 与 $∠ABD$ 之间的数量关系，并证明；（3）若点 $D$ 与点 $E$ 在直线 $l{{}_{2}}$ 上运动，且点 $D$ 不与点 $B$ 重合，射线 $AF$ 为 $\\angle CAD$ 的角平分线， $\\angle ABM+\\angle EAF=144{}\\degree $ ，请直接写出 $∠EAF$ 的度数．",
+   "options": [],
+   "answer": {
+    "value": "（1） $26{}\\degree $（2） $\\angle ABD=2\\angle EAF$ ，见详解（3） $\\angle EAF=36{}\\degree $ 或 $108{}\\degree $",
+    "values": [
+     "（1） $26{}\\degree $（2） $\\angle ABD=2\\angle EAF$ ，见详解（3） $\\angle EAF=36{}\\degree $ 或 $108{}\\degree $"
+    ],
+    "expected": "（1） $26{}\\degree $（2） $\\angle ABD=2\\angle EAF$ ，见详解（3） $\\angle EAF=36{}\\degree $ 或 $108{}\\degree $",
+    "reference": "（1） $26{}\\degree $（2） $\\angle ABD=2\\angle EAF$ ，见详解（3） $\\angle EAF=36{}\\degree $ 或 $108{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $  $l{{}_{1}}\\mathrm{/\\mskip-4mu/}l{{}_{2}}$ ， $\\angle AED=52{}\\degree $ ， $\\angle ABM=130{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle BAN=\\angle ABM=130{}\\degree $ ， $\\angle EAN=\\angle AED=52{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $  $\\angle AED=\\angle DAE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $  $∠BAD=\\angle BAN-\\angle DAE-\\angle EAN=26{}\\degree $ ."
+    },
+    {
+     "step": 5,
+     "text": "（2）证明： $\\angle ABD=2\\angle EAF$ ．"
+    },
+    {
+     "step": 6,
+     "text": "$\\because l{{}_{1}}/\\mskip-4mu/l{{}_{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle CAN=\\angle ABD$ ， $\\angle NAE=\\angle AED$ ，"
+    },
+    {
+     "step": 9,
+     "text": "又 $AF$ 平分 $\\angle CAD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle DAF=\\angle CAF=\\frac {1}{2}\\angle CAD$ ．"
+    },
+    {
+     "step": 11,
+     "text": "$\\because \\angle DAE=\\angle AED=\\angle NAE$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle DAE=\\angle NAE=\\frac {1}{2}\\left ({\\angle DAE+\\angle NAE}\\right )=\\frac {1}{2}\\angle DAN$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle EAF=\\angle DAF-\\angle DAE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$=\\frac {1}{2}\\angle CAD-\\frac {1}{2}\\angle DAN$"
+    },
+    {
+     "step": 15,
+     "text": "$=\\frac {1}{2}\\angle CAN=\\frac {1}{2}\\angle ABD$ ，"
+    },
+    {
+     "step": 16,
+     "text": "即 $\\angle ABD=2\\angle EAF$ ．"
+    },
+    {
+     "step": 17,
+     "text": "（3）解： $36{}\\degree $ 或 $108{}\\degree $ ．"
+    },
+    {
+     "step": 18,
+     "text": "①当点 $D$ 在点 $B$ 右侧时，如图．"
+    },
+    {
+     "step": 20,
+     "text": "由（2）得 $\\angle EAF=\\frac {1}{2}\\angle ABD$ ．"
+    },
+    {
+     "step": 21,
+     "text": "$\\because \\angle ABM+\\angle EAF=144{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle ABM+\\frac {1}{2}\\angle ABD=144{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "又 $\\angle ABM+\\angle ABD=180{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore \\frac {1}{2}\\angle ABD=180{}\\degree -144{}\\degree =36{}\\degree $ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\angle EAF=36{}\\degree $ ．"
+    },
+    {
+     "step": 26,
+     "text": "②当点 $D$ 在点 $B$ 左侧，点 $E$ 在点 $B$ 右侧时，如图．"
+    },
+    {
+     "step": 27,
+     "text": "$\\because $  $AF$ 平分 $\\angle CAD$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore \\angle DAF=\\frac {1}{2}\\angle CAD$ ．"
+    },
+    {
+     "step": 29,
+     "text": "$\\because l{{}_{1}}/\\mskip-4mu/l{{}_{2}}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore \\angle AED=\\angle NAE$ ， $∠CAN=∠ABE$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore \\angle DAE=\\angle AED=\\angle NAE$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\angle DAE=\\frac {1}{2}\\left ({\\angle DAE+\\angle NAE}\\right )=\\frac {1}{2}\\angle DAN$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore \\angle EAF=\\angle DAF+\\angle DAE=\\frac {1}{2}\\left ({\\angle CAD+\\angle DAN}\\right )=\\frac {1}{2}\\times \\left ({360{}\\degree -\\angle CAN}\\right )=180{}\\degree -\\frac {1}{2}\\angle ABE$ ．"
+    },
+    {
+     "step": 34,
+     "text": "$\\because \\angle ABE+\\angle ABM=180{}\\degree $ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore \\angle EAF=180{}\\degree -\\frac {1}{2}\\left ({180{}\\degree -\\angle ABM}\\right )=90{}\\degree +\\frac {1}{2}\\angle ABM$ ．"
+    },
+    {
+     "step": 36,
+     "text": "又 $\\angle EAF+\\angle ABM=144{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore \\angle EAF=90{}\\degree +\\frac {1}{2}\\left ({144{}\\degree -\\angle EAF}\\right )=162{}\\degree -\\frac {1}{2}\\angle EAF$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\angle EAF=108{}\\degree $ ．"
+    },
+    {
+     "step": 39,
+     "text": "③当 $D$ 、 $E$ 均在 $B$ 点左侧，如图．"
+    },
+    {
+     "step": 41,
+     "text": "此时， $∠DAE=\\frac {1}{2}∠DAN$ ， $∠DAF=\\frac {1}{2}∠CAD$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore \\angle EAF=\\angle DAE+\\angle DAF$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$=\\frac {1}{2}\\left ({360{}\\degree -\\angle CAN}\\right )=180{}\\degree -\\frac {1}{2}\\angle ABG$"
+    },
+    {
+     "step": 44,
+     "text": "$=180{}\\degree -\\frac {1}{2}\\left ({180{}\\degree -\\angle ABM}\\right )=90{}\\degree +\\frac {1}{2}\\angle ABM$ ．"
+    },
+    {
+     "step": 45,
+     "text": "$\\because \\angle ABM+\\angle EAF=144{}\\degree $ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore \\angle EAF=108{}\\degree $ ．"
+    },
+    {
+     "step": 47,
+     "text": "综上所述： $\\angle EAF=36{}\\degree $ 或 $108{}\\degree $ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "平行线性质的应用",
+    "knowledge_points": [
+     "平行线性质的应用",
+     "角平分线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b8afd5d70d47499e85b4b8a9fd5cf510",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，将长方形纸片 $ABCD$ 折叠，使点D与B点重合，点C落在 $C^{′}$ 点处，折痕为 $EF$ ．若 $\\angle ABE=20{}\\degree $ ，那么 $\\angle EFB$ 的度数为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$45{}\\degree $"
+    },
+    {
+     "key": "B",
+     "text": "$50{}\\degree $"
+    },
+    {
+     "key": "C",
+     "text": "$55{}\\degree $"
+    },
+    {
+     "key": "D",
+     "text": "$60{}\\degree $"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵长方形纸片 $ABCD$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AD{\\rm{/\\mskip-4mu/}}BC$ ， $\\angle ABC=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle EBF=\\angle ABC-\\angle ABE=70{}\\degree $ ， $\\angle AEB=\\angle EBF=70{}\\degree $ ， $\\angle EFB=\\angle DEF$ ，"
+    },
+    {
+     "step": 4,
+     "text": "由折叠可得， $\\angle BEF=\\angle DEF$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle BEF=\\angle DEF=\\frac {180{}\\degree -\\angle AEB}{2}=55{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle EFB=55{}\\degree $"
+    },
+    {
+     "step": 7,
+     "text": "故此题答案为C．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "平行线性质的应用",
+    "knowledge_points": [
+     "平行线性质的应用",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:aed1c8f8b7d94b6aa31e24665f158f74",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图1，在长方形纸片 $ABCD$ 中，线段 $EF$ 交 $AD$ 于点E、交 $BC$ 于点F，设 $\\angle DEF=α$ ， $\\left ({0{}\\degree <α<40{}\\degree }\\right )$（1）将长方形纸片 $ABCD$ 沿直线 $EF$ 折叠成图2，若 $α=25{}\\degree $ ，则 $∠BFC$ 的度数为．（2）再沿折痕 $GF$ 折叠成图3，沿折痕 $HI$ 折叠成图 ${\\rm 4，}HD$ 与 $HF$ 重合，沿折痕 $FI$ 折叠成图5，则 $\\angle DKH$ 的度数为（用 ${\\rm \\mathit{α}}$ 表示）．（说明：各图中阴影部分为纸片的背面，箭头所指为翻折方向）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$130{}\\degree $ /130度； $180{}\\degree -\\frac {9}{2}α$",
+    "expected": "$130{}\\degree $ /130度； $180{}\\degree -\\frac {9}{2}α$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）根据折叠可知： $\\angle DEF=\\angle GEF=α=25{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle AEG=180{}\\degree -25{}\\degree -25{}\\degree =130{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AE{\\rm{/\\mskip-4mu/}}BF$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BGD=\\angle AEG=130{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $CF\\mathrm{/\\mskip-4mu/}DG$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle BFC=\\angle BGD=130{}\\degree $ ."
+    },
+    {
+     "step": 7,
+     "text": "（2）如图2，根据折叠可知： $\\angle GEF=\\angle MEF=α$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $AE{\\rm{/\\mskip-4mu/}}BF$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle BGE=\\angle GEM=\\angle MEF+\\angle GEF=2α$ ， $\\angle GFE=\\angle MEF=α$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle DGF=\\angle BGE=2α$ ，"
+    },
+    {
+     "step": 12,
+     "text": "如图3，根据折叠可知： $\\angle HGF=\\angle DGF=2α$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle DHF$ 为 $△GHF$ 的外角，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle DHF=\\angle HGF+\\angle GFE=3α$ ，"
+    },
+    {
+     "step": 16,
+     "text": "如图4，延长 $GH$ ， $FI$ ， $FI$ ，"
+    },
+    {
+     "step": 18,
+     "text": "根据折叠可知： $\\angle D^{′}HI=\\angle FHI=\\frac {1}{2}\\angle DHF=\\frac {3}{2}α$ ， $\\angle CIP=\\angle C^{′}IP$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $HD^{′}{{\\rm{/\\mskip-4mu/}}}FI$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle C^{′}IP=\\angle D^{′}HI=\\frac {3}{2}α$ ， $\\angle HIF=\\angle D^{′}HI=\\frac {3}{2}α$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle CIC^{′}=2\\angle C^{′}IP=3α$ ，"
+    },
+    {
+     "step": 22,
+     "text": "如图5，根据折叠可知： $\\angle CIC^{′}=\\angle C^{′′}IC^{′}=3α$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle CIK=180{}\\degree -\\angle CIC^{′}-\\angle HIF=180{}\\degree -3a-\\frac {3}{2}α=180{}\\degree -\\frac {9}{2}α$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $FD{\\rm{/\\mskip-4mu/}}CI$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle DKH=\\angle CIK=180{}\\degree -\\frac {9}{2}α$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "平行线性质的应用",
+    "knowledge_points": [
+     "平行线性质的应用",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

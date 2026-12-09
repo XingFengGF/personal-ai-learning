@@ -1,0 +1,521 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:4780cdec272c42c5bfabc49a3a4ed490",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "某品牌酸奶机的部件如图甲所示，工作电路如图乙所示，其中 $R{{}_{1}}$ 与 $R{{}_{2}}$ 为电热丝。​​​​​​​‌接入电路，闭合开关 ${\\rm{S}}{{}_{{\\rm{1}}}}$ 、 ${\\rm{S}}{{}_{2}}$ ，此时酸奶机的功率为20W；当温度达到42℃时，温控开关 ${\\rm{S}}{{}_{2}}$ 自动断开，功率减小到4W，此后设备达到热平衡，温度保持42℃不变（不考虑温度对电热丝阻值的影响）。（1）求该酸奶机电热丝 $R{{}_{2}}$ 的阻值；（2）若加热时的效率为75%，求将240g的混合牛奶（鲜奶和酸奶的混合物）从22℃加热到42℃需要的时间；［混合牛奶的比热容为 $2.5\\times 10{^{3}}{\\rm{J}}{\\rm{/}}\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )$ ］（3）超导体是电阻为零的导体，超导体未来能用来制作电热器吗？为什么？",
+   "options": [],
+   "answer": {
+    "value": "（1） $3025{\\rm{Ω}}{\\rm{ }}$ ；（2） $800{\\rm{s}}$ ；（3）不能；见解析",
+    "values": [
+     "（1） $3025{\\rm{Ω}}{\\rm{ }}$ ；（2） $800{\\rm{s}}$ ；（3）不能；见解析"
+    ],
+    "expected": "（1） $3025{\\rm{Ω}}{\\rm{ }}$ ；（2） $800{\\rm{s}}$ ；（3）不能；见解析",
+    "reference": "（1） $3025{\\rm{Ω}}{\\rm{ }}$ ；（2） $800{\\rm{s}}$ ；（3）不能；见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由电路图可知， ${\\rm{S}}{{}_{{\\rm{1}}}}$ 、 ${\\rm{S}}{{}_{2}}$ 均闭合时为并联电路，电路总电阻较小，由 $P=\\frac {U{^{2}}}{R}$ 可知，电功率较大，为加热挡； ${\\rm{S}}{{}_{{\\rm{1}}}}$ 闭合、 ${\\rm{S}}{{}_{2}}$ 断开时，电路总电阻较大，由 $P=\\frac {U{^{2}}}{R}$ 可知，电功率较小，为保温挡；由并联电路的特点可知， $R{{}_{2}}$ 的功率 $P{{}_{2}}=P{{}_{加热}}-P{{}_{保温}}=20{\\rm{W}}-4{\\rm{W}}=16{\\rm{W}}$ ，由 $P=\\frac {U{^{2}}}{R}$ 可知， $R{{}_{2}}$ 的阻值 $R{{}_{2}}=\\frac {U{^{2}}}{P{{}_{2}}}=\\frac {{\\left({220{\\rm{V}}}\\right)^{2}}}{16{\\rm{W}}}=3025{\\rm{Ω}}$"
+    },
+    {
+     "step": 2,
+     "text": "（2）酸奶吸收的热量 $Q{{}_{吸}}=cm\\left ({t-t{{}_{0}}}\\right )=2.5\\times 10{^{3}}{\\rm{J}}/\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )\\times 240\\times 10{^{-3}}{\\rm{k}}{\\rm{g}}\\times \\left ({42℃-22℃}\\right )=12000{\\rm{J}}$ ，由 $η=\\frac {Q{{}_{吸}}}{W}\\times 100{\\rm{\\%}}$ 可知，酸奶机消耗的电能 $W=\\frac {Q{{}_{吸}}}{η}=\\frac {12000{\\rm{J}}}{75{\\rm{\\%}}}=16000{\\rm{J}}$ ，由 $P=\\frac {W}{t}$ 可知，加热时间 $t=\\frac {W}{P{{}_{高}}}=\\frac {16000{\\rm{J}}}{20{\\rm{W}}}=800{\\rm{s}}$"
+    },
+    {
+     "step": 3,
+     "text": "（3）不能；根据焦耳定律公式 $Q=I{^{2}}Rt$ 分析可知，由于超导体的电阻为零，所以电流通过超导体时不会发热，故超导体不能用来制作电热器。"
+    },
+    {
+     "step": 4,
+     "text": "答：（1）该酸奶机电热丝 $R{{}_{2}}$ 的阻值3025Ω；"
+    },
+    {
+     "step": 5,
+     "text": "（2）将240g的混合牛奶（鲜奶和酸奶的混合物）从22℃加热到42℃需要的时间为800s；"
+    },
+    {
+     "step": 6,
+     "text": "（3）不能；根据焦耳定律公式 $Q=I{^{2}}Rt$ 分析可知，由于超导体的电阻为零，所以电流通过超导体时不会发热，故超导体不能用来制作电热器。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算",
+     "电与热综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fb60d8cbef4640dba4de4dd64a2b2989",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "可燃冰是一种新型能源，主要分布在深海沉积物里或陆地的永久冻土中，可燃冰形似冰块却能燃烧，燃烧后几乎不产生任何残渣，1m^{3}的可燃冰分解后可释放出约0.​​​​​​​‌8m^{3}的水和164m^{3}的天然气，[c_{水}=4.2×10^{3}J（kg·℃），天然气的热值取4.2×10^{7}J/m^{3}](1)体积为5m^{3}的可燃冰分解后，其中的天然气完全燃烧能放出多少热量?(2)在1标准大气压下，以上热量最多可以将多大质量的温度为20℃的水加热至沸腾?",
+   "options": [],
+   "answer": {
+    "value": "(1) ${\\rm 3.444\\times 10{^{10}}{\\rm{J}}}$ ；(2) $1.025\\times 10{^{5}}{\\rm{k}}{\\rm{g}}$",
+    "values": [
+     "(1) ${\\rm 3.444\\times 10{^{10}}{\\rm{J}}}$ ；(2) $1.025\\times 10{^{5}}{\\rm{k}}{\\rm{g}}$"
+    ],
+    "expected": "(1) ${\\rm 3.444\\times 10{^{10}}{\\rm{J}}}$ ；(2) $1.025\\times 10{^{5}}{\\rm{k}}{\\rm{g}}$",
+    "reference": "(1) ${\\rm 3.444\\times 10{^{10}}{\\rm{J}}}$ ；(2) $1.025\\times 10{^{5}}{\\rm{k}}{\\rm{g}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解(1)1m^{3}的可燃冰分解后可释放出约164m^{3}的天然气，则为5m^{3}的可燃冰分解后，其中的天然气为"
+    },
+    {
+     "step": 2,
+     "text": "${\\rm V=5\\times 164{\\rm{m}}{^{{\\rm{3}}}}=820{\\rm{m}}{^{{\\rm{3}}}}}$"
+    },
+    {
+     "step": 3,
+     "text": "由公式 ${\\rm Q{{}_{放}}{\\rm{=}}Vq}$ 可知天然气完全燃烧能放出的热量"
+    },
+    {
+     "step": 4,
+     "text": "${\\rm Q{{}_{放}}{\\rm{=}}Vq=820{\\rm{m}}{^{{\\rm{3}}}}\\times 4.2\\times 10{^{7}}{\\rm{J}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}=3.444\\times 10{^{10}}{\\rm{J}}}$"
+    },
+    {
+     "step": 5,
+     "text": "(2)在1标准大气压下,水的沸点为100℃，分析可知 ${\\rm Q{{}_{吸}}{\\rm{=}}Q{{}_{放}}}$ ，由公式 ${\\rm Q{{}_{吸}}{\\rm{=}}cm{\\rm{Δ}}t}$ 可得"
+    },
+    {
+     "step": 6,
+     "text": "${\\rm m=\\frac {Q{{}_{吸}}}{c{\\rm{Δ}}t}=\\frac {3.444\\times 10{^{10}}{\\rm{J}}}{4.2\\times 10{^{3}}{\\rm{J}}（{\\rm{k}}{\\rm{g}}\\cdot ℃）\\times \\left ({100-20}\\right )℃}=1.025\\times 10{^{5}}{\\rm{k}}{\\rm{g}}}$"
+    },
+    {
+     "step": 7,
+     "text": "答：(1)体积为5m^{3}的可燃冰分解后，其中的天然气完全燃烧能放出 ${\\rm 3.444\\times 10{^{10}}{\\rm{J}}}$ 热量。"
+    },
+    {
+     "step": 8,
+     "text": "(2)在1标准大气压下，以上热量最多可以将 $1.025\\times 10{^{5}}{\\rm{k}}{\\rm{g}}$ 质量的温度为20℃的水加热至沸腾。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算",
+     "热值及相关计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c574535850a8436f9446e1e461f0ad69",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "现有不同材料、等质量的A、B两固体，初温相同。​​​​​​​‌一个能够显示液体温度的保温杯中盛有100℃的开水（与外界的热交换忽略不计），将A固体放入保温杯后盖上盖，当保温杯中水的温度不再变化时，经测量水温为95℃。取出A固体（忽略水的质量变化），再将B固体放入保温杯后盖上盖，当保温杯中水的温度不再变化时，经测量水温为90℃。请你根据上述信息判断A、B两固体材料的比热容大小关系，并说明分析理由。",
+   "options": [],
+   "answer": {
+    "value": "见详解",
+    "values": [
+     "见详解"
+    ],
+    "expected": "见详解",
+    "reference": "见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "第一次水温降低 $100℃-95℃=5℃$"
+    },
+    {
+     "step": 2,
+     "text": "第二次水温降低 $95℃-90℃=5℃$"
+    },
+    {
+     "step": 3,
+     "text": "两次水降低的温度相同，放出的热量相同，则A、B吸收的热量相同；因A、B初温相同，末温分别为95℃和90℃，故A升高的温度大于B升高的温度（ ${\\rm{Δ}}t{{}_{{\\rm{A}}}}>{\\rm{Δ}}t{{}_{{\\rm{B}}}}$ ）；根据 $c=\\frac {Q}{m{\\rm{Δ}}t}$ 可知，质量相同的A、B吸收相同的热量，温度升高较少的B比热容大。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算",
+     "物体的吸放热能力"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bd7ff47628374e47834d3608f631f71a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "2020年是全面建成小康社会目标实现之年，乡亲们淘汰了柴炉，改用了清洁干净的液化天然气炉。​​​​​​​‌(1)将 ${\\rm{2}}{\\rm{k}}{\\rm{g}}$ 初温为 $20℃$ 的一壶水恰好加热到 $100℃$ ，需要吸收多少热量？(2)若液化天然气炉完全燃烧天然气放出的热量有40%被水吸收，烧开这壶水需要燃烧多少立方米天然气？（天然气热值为 ${\\rm 4.2\\times 10{^{7}}{\\rm{J}}/{\\rm{m}}{^{3}}}$ ，水的比热容为 ${\\rm 4.2\\times 10{^{3}}{\\rm{J}}/({\\rm{k}}{\\rm{g}}\\cdot ℃)}$ ）",
+   "options": [],
+   "answer": {
+    "value": "(1)6.72×10^{5}J；(2)0.04m^{3}",
+    "values": [
+     "(1)6.72×10^{5}J；(2)0.04m^{3}"
+    ],
+    "expected": "(1)6.72×10^{5}J；(2)0.04m^{3}",
+    "reference": "(1)6.72×10^{5}J；(2)0.04m^{3}"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)水吸收的热量"
+    },
+    {
+     "step": 2,
+     "text": "Q_{吸}=c_{水}m_{水}(t-t_{0})=4.2×10^{3}J/(kg·℃)×2kg×(100℃-20℃)=6.72×10^{5}J"
+    },
+    {
+     "step": 3,
+     "text": "(2)天然气放出的热量"
+    },
+    {
+     "step": 4,
+     "text": "Q_{放}= ${\\rm \\frac {Q{{}_{吸}}}{η}{\\rm{=}}\\frac {6.72\\times 10{^{5}}{\\rm{J}}}{40{\\rm{\\%}}}}$ =1.68×10^{6}J"
+    },
+    {
+     "step": 5,
+     "text": "需要天然气的体积"
+    },
+    {
+     "step": 6,
+     "text": "${\\rm V=\\frac {Q{{}_{放}}}{q}=\\frac {1.68\\times 10{^{6}}{\\rm{J}}}{4.2\\times 10{^{7}}{\\rm{J}}{\\rm{/}}{\\rm{m}}{^{3}}}}$ =0.04m^{3}"
+    },
+    {
+     "step": 7,
+     "text": "答：(1)水需要吸收6.72×10^{5}J热量；"
+    },
+    {
+     "step": 8,
+     "text": "(2)烧开这壶水需要燃烧0.04m^{3}天然气。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算",
+     "热值及相关计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ab255c8a575d477db394aa2cd922aaa9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "物理学中，把晶体在熔点时变成同温度的液体所吸收的热量与晶体质量的比值，叫做这种晶体的“熔化热”。​​​​​​​‌研究表明：0℃的冰全部变为0℃的水所吸收的热量相当于同质量的水温度升高80℃所吸收的热量，则冰熔化热为。",
+   "options": [],
+   "answer": {
+    "value": "${\\rm{3}}{\\rm{.}}{\\rm{3}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{{\\rm{J}}}/{{\\rm{k}}{\\rm{g}}}$",
+    "expected": "${\\rm{3}}{\\rm{.}}{\\rm{3}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{{\\rm{J}}}/{{\\rm{k}}{\\rm{g}}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设冰的质量为m，则冰的熔化热为"
+    },
+    {
+     "step": 2,
+     "text": "$\\frac {Q{{}_{放}}}{m}=\\frac {Q{{}_{吸}}}{m}=\\frac {cm{\\rm{Δ}}t}{m}=c{\\rm{Δ}}t={\\rm{4}}{\\rm{.}}{\\rm{2}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{3}}}}{\\rm{J}}/\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )\\times {\\rm{8}}{\\rm{0}}℃{\\rm{=}}{\\rm{3}}{\\rm{.}}{\\rm{3}}{\\rm{6}}\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}/{\\rm{k}}{\\rm{g}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5bac99dc10c1421ab07cdb70a1d4095c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "甲、乙两个物体吸收热量，温度升高，下面的说法中正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "若质量相等，比热容大，吸收热量多的物体升高的温度一定多"
+    },
+    {
+     "key": "B",
+     "text": "若质量相等，比热容小，吸收热量多的物体升高的温度一定多"
+    },
+    {
+     "key": "C",
+     "text": "若吸收的热量相等，比热容大，质量大的物体升高的温度一定多"
+    },
+    {
+     "key": "D",
+     "text": "若吸收的热量相等，比热容小，质量大的物体升高的温度一定多"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．根据热量公式Q=cmΔt可得，若质量相等，比热容大，吸收热量多的物体升高的温度可能少，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．根据热量公式Q=cmΔt可得，若质量相等，比热容小，吸收热量多的物体升高的温度一定多，故B正确；"
+    },
+    {
+     "step": 3,
+     "text": "C．根据热量公式Q=cmΔt可得，若吸收的热量相等，比热容大，质量大的物体升高的温度一定少，故C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．根据热量公式Q=cmΔt可得，若吸收的热量相等，比热容小，质量大的物体升高的温度不一定多，故D错误。"
+    },
+    {
+     "step": 5,
+     "text": "故选B。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b9fc0e4255e1498e82338ba979947d09",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "生活中很多现象与物理知识息息相关，下列说法中正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "冰是一种晶体，它在熔化过程中内能不变"
+    },
+    {
+     "key": "B",
+     "text": "发生热传递时，温度总是从高温物体传递给低温物体"
+    },
+    {
+     "key": "C",
+     "text": "比热容是物质自身的特性，与质量、吸收或放出的热量均无关"
+    },
+    {
+     "key": "D",
+     "text": "柴油机的效率比汽油机高，是因为柴油的热值比汽油大"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．晶体熔化时，吸收热量，内能增加，但温度不变，冰是一种晶体，它在熔化过程中内能是增加的，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．热传递过程传递的是热量，而不是温度，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．比热容是物质的一种特性，只与物质的种类和状态有关，与质量、吸收或放出的热量均无关，故C正确；"
+    },
+    {
+     "step": 4,
+     "text": "D．热机的效率是指有用能量跟燃料完全燃烧放出的热量之比，与燃料的热值无关，故D错误。"
+    },
+    {
+     "step": 5,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算",
+     "温度、热量与内能的关系",
+     "热传递及其条件和方向",
+     "热机的效率"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3725b65510044ab4a88cfaf126fb665d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示，“水地暖”是在地面下安装散热管，用燃气壁挂炉加热，水在散热管中循环流动向地面散热，从而使房间暖和起来，这是利用水的较大的特性；用燃气壁挂炉将质量为2kg的水从20℃加热到50℃，水吸收的热量是J。​​​​​​​‌[已知水的比热容为 $4.2\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{3}}}}{\\rm{J}}{\\rm{/}}\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )$ ]",
+   "options": [],
+   "answer": {
+    "value": "比热容； $2.52\\times 10{^{5}}$",
+    "values": [
+     "比热容； $2.52\\times 10{^{5}}$"
+    ],
+    "expected": "比热容； $2.52\\times 10{^{5}}$",
+    "reference": "比热容； $2.52\\times 10{^{5}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为水的比热容较大，和质量相同的其他物质相比，在降低相同温度时，水能放出更多的热量，所以这是利用水的比热容较大的特性。"
+    },
+    {
+     "step": 2,
+     "text": "由题意可知，水的比热容为 $4.2\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{3}}}}{\\rm{J}}{\\rm{/}}\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )$ ，水的质量为2kg，水的温度变化量， $\\Delta t={\\rm{5}}{\\rm{0}}℃-{\\rm{2}}{\\rm{0}}℃={\\rm{3}}{\\rm{0}}℃$"
+    },
+    {
+     "step": 3,
+     "text": "根据比热容公式可知，水吸收的热量， $Q{{}_{吸}}=c{{}_{水}}m{{}_{水}}\\Delta t=4.2\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{3}}}}{\\rm{J}}{\\rm{/}}\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )\\times {\\rm{2}}{\\rm{k}}{\\rm{g}}\\times {\\rm{3}}{\\rm{0}}℃=2.52\\times {\\rm{1}}{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}$ ，水吸收的热量为 $2.52\\times 1{\\rm{0}}{^{{\\rm{5}}}}{\\rm{J}}$ 。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算",
+     "水的比热容的特点及应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fb810509be144b759d00fe4bd1cba0df",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "哈市新建的小区都接入了管道天然气，让很多家庭都用上了天然气。​​​​​​​‌小莉通过燃烧天然气将体积为2L、初温为20°C的水加热到70°C，此过程中的加热效率为60%，水吸收的热量是J，此过程需要消耗的天然气为m^{3}。[已知ρ_{水}=1.0×10^{3}kg/m³，c_{水}=4.2×10^{3}J/（kg·°C），q_{天然气}=3.5×10^{7}J/m^{3}]",
+   "options": [],
+   "answer": {
+    "value": "$4.2\\times 10{^{5}}$ ；0.02",
+    "expected": "$4.2\\times 10{^{5}}$ ；0.02"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由 $ρ=\\frac {m}{V}$ 可得，水的质量 $m=ρ{{}_{水}}V=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{\\rm{³}}\\times 2\\times 10{^{-3}}{\\rm{m}}{\\rm{³}}=2{\\rm{k}}{\\rm{g}}$ ，温度变化 ${\\rm{Δ}}t=70\\degree {\\rm{C}}-20\\degree {\\rm{C}}=50\\degree {\\rm{C}}$ ，水吸收的热量 $Q{{}_{吸}}=c{{}_{水}}m{\\rm{Δ}}t=4.2\\times 10{^{3}}{\\rm{J}}{\\rm{/}}{\\rm{(}}{\\rm{k}}{\\rm{g}}{\\rm{·}}{\\rm{°}}{\\rm{C}}{\\rm{)}}\\times 2{\\rm{k}}{\\rm{g}}\\times 50\\degree {\\rm{C}}=4.2\\times 10{^{5}}{\\rm{J}}$ 。"
+    },
+    {
+     "step": 2,
+     "text": "由 $η=\\frac {Q{{}_{吸}}}{Q{{}_{放}}}\\times 100{\\rm{\\%}}$ 可得天然气完全燃烧放出的热量（效率为60%）为 $Q{{}_{放}}=\\frac {Q{{}_{吸}}}{η}=\\frac {4.2\\times 10{^{5}}{\\rm{J}}}{60\\%}=7\\times 10{^{5}}{\\rm{J}}$ ，所以消耗的天然气的体积为 $V{{}_{天然气}}=\\frac {Q{{}_{放}}}{q{{}_{天然气}}}=\\frac {7\\times 10{^{5}}{\\rm{J}}}{3.5\\times 10{^{7}}{\\rm{J}}{\\rm{/}}{\\rm{m}}{\\rm{³}}}=0.02{\\rm{m}}{\\rm{³}}$ 。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "比热容的概念及其计算",
+    "knowledge_points": [
+     "比热容的概念及其计算",
+     "热值及相关计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

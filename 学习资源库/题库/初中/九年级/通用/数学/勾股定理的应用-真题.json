@@ -1,0 +1,393 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:eee3e17b66744a418d44151fd38bf03e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知两个直角三角形的三边长分别为3，4， $m$ 和6，8， $n$ ，且这两个直角三角形不相似，则 $m+n$ 的值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$10+\\sqrt {7}$ 或 $5+2\\sqrt {7}$"
+    },
+    {
+     "key": "B",
+     "text": "15"
+    },
+    {
+     "key": "D",
+     "text": "$15+3\\sqrt {7}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：在第一个直接三角形中，若m是直角边，则 $m=\\sqrt {4{^{2}}-3{^{2}}}=\\sqrt {7}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "若m是斜边，则 $m=\\sqrt {4{^{2}}+3{^{2}}}=5$ ；"
+    },
+    {
+     "step": 3,
+     "text": "在第二个直接三角形中，若n是直角边，则 $n=\\sqrt {8{^{2}}-6{^{2}}}=\\sqrt {28}=2\\sqrt {7}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "若n是斜边，则 $n=\\sqrt {8{^{2}}+6{^{2}}}=10$ ；"
+    },
+    {
+     "step": 5,
+     "text": "又因为两个直角三角形不相似，故m=5和n=10，m= $\\sqrt {7}$  和n= $2\\sqrt {7}$ 不能同时取，"
+    },
+    {
+     "step": 6,
+     "text": "即当m=5， $n=2\\sqrt {7}$ ， $m+n=5+2\\sqrt {7}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "当 $m=\\sqrt {7}$ ，n=10， $m+n=10+\\sqrt {7}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故选：A．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "勾股定理的应用",
+    "knowledge_points": [
+     "勾股定理的应用",
+     "相似三角形的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:280bcc23e06346e388f1b2cf21dac8b7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $\\vartriangle ABC$ 中， $∠A=90{^{\\circ }}$ ， $AB=7$ ， $AC=24$ ，点 $D$ 为边 $AC$ 上一点，将 $\\vartriangle ABC$ 沿 $BD$ 折叠后，点 $A$ 的对应点 $A^{′}$ 恰好落在 $BC$ 边上，则线段 $AD$ 的长为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {40}{7}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {21}{4}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {168}{25}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {32}{6}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$AB=7$ ， $AC=24$ ， $∠A=90{^{\\circ }}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore BC=\\sqrt {AB{^{2}}+AC{^{2}}}{\\rm{\\;}}{\\rm{=}}{\\rm{2}}{\\rm{5}}$ ,"
+    },
+    {
+     "step": 3,
+     "text": "由折叠得， $AB{\\rm{\\;}}={\\rm{\\;}}BA^{′}={\\rm{7}}，AD={\\rm{\\;}}DA^{′}$ ,"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore CA^{′}=BC-{\\rm{\\;}}BA^{′}=25-7=18$ ，"
+    },
+    {
+     "step": 5,
+     "text": "设 $CD={\\rm{\\;}}x$ ，则 $DA^{′}=AD=24-x$ ,"
+    },
+    {
+     "step": 6,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle CDA^{′}$ 中， $DA^{′}{{^{2}}}+CA^{′}{{^{2}}}=CD{^{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ ${\\left({24-x}\\right)^{2}}+18{^{2}}=x{^{2}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得： $x{\\rm{\\;}}=\\frac {75}{4}$ ,"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AD=24-x=24-\\frac {75}{4}=\\frac {21}{4}$"
+    },
+    {
+     "step": 10,
+     "text": "故此题答案为B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "勾股定理的应用",
+    "knowledge_points": [
+     "勾股定理的应用",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f8f89e3682c44fbca3fccaa0d8623130",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在 $Rt\\Delta ABC$ 中， $\\angle BAC=90{}^\\circ $ ， $AD\\bot BC$ ，垂足为 $D$ ， $E$ 是点 $BC$ 的中点， $AD=ED=4$ ，则 $BC$ 的长为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$4\\sqrt {2}$"
+    },
+    {
+     "key": "B",
+     "text": "$4\\sqrt {3}$"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "$8\\sqrt {2}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $AD\\bot BC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ADE=90{}^\\circ $  ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $AE{^{2}}=AD{^{2}}+DE{^{2}}$  （勾股定理），"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AE=\\sqrt {AD{^{2}}+DE{^{2}}}=\\sqrt {4{^{2}}+4{^{2}}}=4\\sqrt {2}$  ,"
+    },
+    {
+     "step": 5,
+     "text": "又∵ $\\angle BAC=90{}^\\circ $ ， $E$ 是点 $BC$ 的中点，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AE=\\frac {1}{2}BC$  （直角三角形斜边上的中线等于斜边的一半），"
+    },
+    {
+     "step": 7,
+     "text": "∴ $BC=2AE=2\\times 4\\sqrt {2}=8\\sqrt {2}$  ，"
+    },
+    {
+     "step": 8,
+     "text": "故选：D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "勾股定理的应用",
+    "knowledge_points": [
+     "勾股定理的应用",
+     "直角三角形斜边上的中线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:aa8a23076bad4811af2c76a915194a42",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某“项目学习实验”小组开展了测量本校旗杆高度的主题活动，他们制定了测量方案，并利用课余时间完成了实地测量．测量数据如下表（不完整）：成员组长： $XXX$ ，组员 $XXX$ ， $XXX$ ， $XXX$材料准备皮尺、纸、笔等测量示意图测量步骤如图，线段 $AB$ 表示学校旗杆，步骤一：系在旗杆顶端的绳子垂到了地面，并多出了一段，用皮尺测量多出的这段绳子的长度；​​​​​​​‌步骤二：用手握绳梢在地面移动，从旗杆底部起，逐步远离，直到绳子拉直，不能再移动时为止，用皮尺测量此时拉绳子的手到地面的距离 $CD$ 的长度；步骤三：用皮尺测量 $C$ 点与旗杆之间的距离 $CE$ 的长度．测量数据绳子垂到地面，比旗杆多出一段的长度$CD$ 的长度$CE$ 的长度$2$ 米$1$ 米$9$ 米……任务一：请你帮助该小组根据上表中的测量数据，求出学校旗杆 $AB$ 高度；任务二：写出你在活动中的收获、反思或困惑（写出一条即可）．",
+   "options": [],
+   "answer": {
+    "value": "任务一： $13$ ；任务二：答案不唯一，见解析.",
+    "values": [
+     "任务一： $13$ ；任务二：答案不唯一，见解析."
+    ],
+    "expected": "任务一： $13$ ；任务二：答案不唯一，见解析.",
+    "reference": "任务一： $13$ ；任务二：答案不唯一，见解析."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：任务一：由题意可得 $BE=CD=1$ 米，"
+    },
+    {
+     "step": 2,
+     "text": "设 $AB=x{\\rm{m}}$ ，则 $AE=\\left ({x-1}\\right ){\\rm{m}}$ ， $AC=\\left ({x+2}\\right ){\\rm{m}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ACE$ 中， $AC{^{2}}=AE{^{2}}+CE{^{2}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\left({x+2}\\right)^{2}}={\\left({x-1}\\right)^{2}}+9{^{2}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得 $x=13$ ，"
+    },
+    {
+     "step": 6,
+     "text": "答：旗杆 $AB$ 的高度为 $13$ 米；"
+    },
+    {
+     "step": 7,
+     "text": "任务二：测量数据不准确，在测量过程中为了避免误差太大，可以多次测量，取平均值作为最后的测量结果等（答案不唯一）．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "勾股定理的应用",
+    "knowledge_points": [
+     "勾股定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:918708b5d236490a927133a874f5da2b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在每个小正方形的边长为1的网格中， $\\vartriangle ABC$ 的顶点 $A,B,C$ 均在格点上．（Ⅰ） $AB$ 的长等于；​​​​​​​‌（Ⅱ）请用无刻度的直尺，在如图所示的网格中，画出点 $E,F$ ，点E在 $BC$ 上，且 $BE:CE=1:3$ ，点F在 $AB$ 上，使其满足 $\\angle CEA=\\angle BEF$ ，并简要说明点 $E,F$ 的位置是如何找到的（不要求证明）．",
+   "options": [],
+   "answer": {
+    "value": "（Ⅰ） $\\sqrt {13}$ ；（Ⅱ） 取格点 $M,N,$ 且满足 $\\frac {BM}{CN}=\\frac {1}{3},$  连接 $MN$ 交 $BC$ 于 $E.$ 再取 $A$ 关于 $BC$ 对称的格点 $P$ ，满足 $\\angle CEA=\\angle PEC,$  延长 $PE$ 交 $AB$ 于 $F.$",
+    "expected": "（Ⅰ） $\\sqrt {13}$ ；（Ⅱ） 取格点 $M,N,$ 且满足 $\\frac {BM}{CN}=\\frac {1}{3},$  连接 $MN$ 交 $BC$ 于 $E.$ 再取 $A$ 关于 $BC$ 对称的格点 $P$ ，满足 $\\angle CEA=\\angle PEC,$  延长 $PE$ 交 $AB$ 于 $F.$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由勾股定理得： $AB=\\sqrt {2{^{2}}+3{^{2}}}=\\sqrt {13}.$"
+    },
+    {
+     "step": 2,
+     "text": "故答案为： $\\sqrt {13}.$"
+    },
+    {
+     "step": 3,
+     "text": "（2）取格点 $M,N,$ 且满足 $\\frac {BM}{CN}=\\frac {1}{3},$  连接 $MN$ 交 $BC$ 于 $E.$"
+    },
+    {
+     "step": 4,
+     "text": "理由如下：由题意知： $\\vartriangle BEM∽\\vartriangle CEN,$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\frac {BE}{CE}=\\frac {BM}{CN}=\\frac {1}{3}.$"
+    },
+    {
+     "step": 6,
+     "text": "所以点 $E$ 即为所求作的点．"
+    },
+    {
+     "step": 7,
+     "text": "再取 $A$ 关于 $BC$ 对称的格点 $P$ ，满足 $\\angle CEA=\\angle PEC,$  延长 $PE$ 交 $AB$ 于 $F.$"
+    },
+    {
+     "step": 8,
+     "text": "理由如下： $\\because \\angle CEA=\\angle CFP,\\angle CEP=\\angle BEF,$"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle CEA=\\angle BEF.$"
+    },
+    {
+     "step": 10,
+     "text": "所以点 $F$ 即为所求作的点．"
+    },
+    {
+     "step": 12,
+     "text": "故答案为：取格点 $M,N,$ 且满足 $\\frac {BM}{CN}=\\frac {1}{3},$  连接 $MN$ 交 $BC$ 于 $E.$ 再取 $A$ 关于 $BC$ 对称的格点 $P$ ，满足 $\\angle CEA=\\angle PEC,$  延长 $PE$ 交 $AB$ 于 $F.$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "勾股定理的应用",
+    "knowledge_points": [
+     "勾股定理的应用",
+     "轴对称的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

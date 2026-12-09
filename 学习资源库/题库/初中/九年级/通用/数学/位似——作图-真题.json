@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:279ad2c446884fd7a84b8e831d2cc58c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）在正方形方格纸中，我们把顶点均在“格点”上的三角形称为“格点三角形”，如图△ABC是一个格点三角形，点A的坐标为（-2，2）．（1）点B的坐标为，△ABC的面积为；​​​​​​​‌（2）在所给的方格纸中，请你以原点O为位似中心，将△ABC缩小为原来的一半（仅用直尺）；（3）在（2）中，若P（a，b）为线段AC上的任一点，则缩小后点P的对应点P_{1}的坐标为．（4）按要求作图，不要求写作法，但要保留作图痕迹．我们知道，三角形具有性质：三边的垂直平分线相交于同一点，三条角平分线相交于一点，三条中线相交于一点，事实上，三角形还具有性质：三条高所在直线相交于一点．请运用上述性质，只用直尺（不带刻度）作图．①如图2，在平行四边形ABCD中，E为CD的中点，作BC的中点F．②如图3，在由小正方形组成的4×3的网格中，△ABC的顶点都在小正方形的顶点上，作△ABC的高AH．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\left ({2,2}\\right )$ ，4；（2）见解析；（3） $\\left ({\\frac {a}{2},\\frac {b}{2}}\\right )$ ；（4）①见解析，②见解析",
+    "values": [
+     "（1） $\\left ({2,2}\\right )$ ，4；（2）见解析；（3） $\\left ({\\frac {a}{2},\\frac {b}{2}}\\right )$ ；（4）①见解析，②见解析"
+    ],
+    "expected": "（1） $\\left ({2,2}\\right )$ ，4；（2）见解析；（3） $\\left ({\\frac {a}{2},\\frac {b}{2}}\\right )$ ；（4）①见解析，②见解析",
+    "reference": "（1） $\\left ({2,2}\\right )$ ，4；（2）见解析；（3） $\\left ({\\frac {a}{2},\\frac {b}{2}}\\right )$ ；（4）①见解析，②见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）根据图上点B的位置，点B的坐标是 $\\left ({2,2}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$S{{}_{\\vartriangle ABC}}=\\frac {1}{2}\\times 4\\times 2=4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故答案是： $\\left ({2,2}\\right )$ ，4；"
+    },
+    {
+     "step": 4,
+     "text": "（2）如图，连接OA取，OA中点记作点 $A{{}_{1}}$ ，用同样的方法找到点 $B{{}_{1}}$ 和点 $C{{}_{1}}$ ，就得到缩小后的 $△A{{}_{1}}B{{}_{1}}C{{}_{1}}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（3）根据（2）中的做法，点 $P{{}_{1}}$ 就是OP的中点，根据中点坐标公式， $P{{}_{1}}\\left ({\\frac {a}{2},\\frac {b}{2}}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故答案是： $\\left ({\\frac {a}{2},\\frac {b}{2}}\\right )$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（4）①如图，连接AC、BD交于点O，连接EB交AC于点G，连接DG并延长交CB于点F，F即为所求，"
+    },
+    {
+     "step": 9,
+     "text": "根据平行四边形的性质，O是BD中点，"
+    },
+    {
+     "step": 10,
+     "text": "∴CO是 $\\mathrm{△}BCD$ 的中线，"
+    },
+    {
+     "step": 11,
+     "text": "∵E是CD中点，"
+    },
+    {
+     "step": 12,
+     "text": "∴BE也是 $\\mathrm{△}BCD$ 的中线，"
+    },
+    {
+     "step": 13,
+     "text": "根据三条中线交于一点，所以连接DG并延长，得到 $\\mathrm{△}BCD$ 的最后一条中线，则F是BC中点；"
+    },
+    {
+     "step": 15,
+     "text": "②如图，分别过点B、C作 $2\\times 3$ 的矩形对角线BD， $3\\times 1$ 的矩形对角线CE，"
+    },
+    {
+     "step": 16,
+     "text": "$BD\\bot AC$ ， $CE\\bot AB$ ，则直线BD与CE的交点F就是 $\\vartriangle ABC$ 的高所在直线的交点，"
+    },
+    {
+     "step": 17,
+     "text": "连接AF角BC于点H，线段AH就是所求的 $\\vartriangle ABC$ 的高．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "位似——作图",
+    "knowledge_points": [
+     "位似——作图"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

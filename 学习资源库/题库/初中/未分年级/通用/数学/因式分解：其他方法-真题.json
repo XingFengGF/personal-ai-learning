@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:d09535c3de96486e9bd2f65ccac84965",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$4{{x}^{4}}+3{{x}^{3}}-2{{x}^{2}}+3x+4=0$$，则$$x+\\frac{1}{x}$$的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{5}{4}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-2$$或$$\\frac{5}{4}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{3}{4}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-2$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$4{{x}^{4}}+3{{x}^{3}}-2{{x}^{2}}+3x+4={{(1+x)}^{2}}(4{{x}^{2}}-5x+4)=0$$，  ∴$$1+x=0$$或$$4{{x}^{2}}-5x+4=0$$，  当$$1+x=0$$，则$$x=-1$$，∴$$x+\\frac{1}{x}=-2$$．  当$$4{{x}^{2}}-5x+4=0$$，$$\\Delta ={{5}^{2}}-4\\times 4\\times 4=-39\\textless{}0$$，此方程无解．  ∴$$x+\\frac{1}{x}=-2$$．  原方程化为$$4\\left( {{x}^{2}}+\\frac{1}{{{x}^{2}}} \\right)+3\\left( x+\\frac{1}{x} \\right)-2=0$$．  故选$$\\text{D}$$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "因式分解：其他方法",
+    "knowledge_points": [
+     "因式分解：其他方法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

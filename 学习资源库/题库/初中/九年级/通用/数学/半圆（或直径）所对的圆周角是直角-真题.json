@@ -1,0 +1,1231 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:53f703d46c89406283cd0082e063dfb3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $AB$ 为 $\\odot O$ 的直径， $AB=2$ ， $C$ 为 $\\overset{\\frown}{{AB}}$ 的中点，连接 $OC$ ，点 $D$ 在射线 $AC$ 上，连接 $BD$ ，取 $BD$ 的中点 $E$ ，过 $E$ 作 $EF\\bot BD$ 交 $OC$ 于 $F$ ，连接 $CE$ ．下列结论：① $DF\\bot BF$ ；​​​​​​​‌② $EC=EF$ ；③ $∠OFB=∠ADB$ ；④ $DC+\\sqrt {2}CF$ 为定值 $2$ ．其中正确结论的个数为（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "1个"
+    },
+    {
+     "key": "B",
+     "text": "2个"
+    },
+    {
+     "key": "C",
+     "text": "3个"
+    },
+    {
+     "key": "D",
+     "text": "4个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：连接 $AF$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $E$ 是 $BD$ 中点， $EF\\bot BD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $EF$ 垂直平分 $BD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $FB=FD$ ．"
+    },
+    {
+     "step": 6,
+     "text": "∵ $OC$ 是半径， $C$ 为 $\\overset{\\frown}{{AB}}$ 的中点，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $OC\\bot AB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $OA=OC=OB$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $∠BOC=∠AOC=90{}\\degree $ ， $\\vartriangle AOC$ 是等腰直角三角形， $FA=FB=FD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $∠BAC=∠OCA=45{}\\degree $ ，点 $A$ ， $B$ ， $D$ 以 $F$ 为圆心的圆上，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $∠BFD=2∠BAC=90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $DF\\bot BF$ ，①正确．"
+    },
+    {
+     "step": 13,
+     "text": "连接 $BC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $AB$ 是半 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $∠ACB=90{^{\\circ }}=∠BCD=∠BFD,$"
+    },
+    {
+     "step": 17,
+     "text": "∴点 $C$ 和点 $F$ 在以点 $E$ 为圆心的同一个圆上，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $EC=EF$ ，故②正确．"
+    },
+    {
+     "step": 19,
+     "text": "连接 $AF$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴①知点 $A$ ， $B$ ， $D$ 以 $F$ 为圆心的圆上，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $∠ADB=\\frac {1}{2}∠AFB=∠BFO$ ，故③正确．"
+    },
+    {
+     "step": 23,
+     "text": "在直角 $\\vartriangle BDC$ 中，"
+    },
+    {
+     "step": 24,
+     "text": "$DC=BD{\\rm{c}}{\\rm{o}}{\\rm{s}}∠BDC=\\sqrt {2}BF\\cdot {\\rm{c}}{\\rm{o}}{\\rm{s}}∠BEO=\\sqrt {2}BF\\cdot \\frac {BF}{OF}=\\sqrt {2}OF$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $DC+\\sqrt {2}CF=\\sqrt {2}OF+\\sqrt {2}CF=\\sqrt {2}\\left ({OF+CF}\\right )=\\sqrt {2}OC=\\sqrt {2}$ ，故④错误．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "半圆（或直径）所对的圆周角是直角",
+    "knowledge_points": [
+     "半圆（或直径）所对的圆周角是直角",
+     "解直角三角形",
+     "圆周角定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:62a91d1637e14558b223102473f16998",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图1，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $AB=AC{\\rm ，\\mathit{D}}$ 为 $BC$ 边上一点（不与点B，C重合），将线段 $AD$ 绕点A逆时针旋转 $90{}\\degree $ ，得到线段 $AE$ ，连接 $EC$ ， $DE$ ．（1）若 $CD=1$ ， $BD=2$ ，求 $DE$ 的长；​​​​​​​‌（2）如图2，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $AB=AC{\\rm ，\\mathit{D}}$ 为 $\\vartriangle ABC$ 外一点，且 $∠ADC{\\rm{=}}{{4}}{{5}}{}\\degree $ ，线段 $AD,BD,CD$ 之间满足的等量关系又是如何的，请证明你的结论：（3）如图3，已知 $AB$ 是 $\\odot O$ 的直径，点C，D是 $\\odot O$ 上的点，且 $∠ADC{\\rm{=}}{{4}}{{5}}{}\\degree $ ，求证： $AD+BD=\\sqrt {2}CD$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $DE=\\sqrt {5}$（2） $BD{^{2}}=CD{^{2}}+2AD{^{2}}$ ，见详解（3）见详解",
+    "values": [
+     "（1） $DE=\\sqrt {5}$（2） $BD{^{2}}=CD{^{2}}+2AD{^{2}}$ ，见详解（3）见详解"
+    ],
+    "expected": "（1） $DE=\\sqrt {5}$（2） $BD{^{2}}=CD{^{2}}+2AD{^{2}}$ ，见详解（3）见详解",
+    "reference": "（1） $DE=\\sqrt {5}$（2） $BD{^{2}}=CD{^{2}}+2AD{^{2}}$ ，见详解（3）见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由旋转知， $AD=AE$ ， $\\angle DAE=90{}\\degree =\\angle BAC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle BAD=\\angle CAE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB=AC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\vartriangle ABD≌\\vartriangle ACE\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $BD=CE$ ， $\\angle B=\\angle ACE$ ，"
+    },
+    {
+     "step": 6,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $AB=AC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle B=\\angle ACB=45{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle ACE=45{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle DCE=\\angle ACB+\\angle ACE=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "根据勾股定理得， $DE{^{2}}=CD{^{2}}+CE{^{2}}=CD{^{2}}+BD{^{2}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $CD=1$ ， $BD=2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $DE{^{2}}=CD{^{2}}+BD{^{2}}=1+2{^{2}}=5$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $DE=\\sqrt {5}$ ；"
+    },
+    {
+     "step": 14,
+     "text": "（2）解： $BD{^{2}}=CD{^{2}}+2AD{^{2}}$ ，证明如下："
+    },
+    {
+     "step": 15,
+     "text": "如图2，将线段 $AD$ 绕点A逆时针旋转 $90{}\\degree $ ，得到线段 $AE$ ，连接 $EC,DE$ ，"
+    },
+    {
+     "step": 17,
+     "text": "同（1）的方法得， $\\vartriangle ABD≌\\vartriangle ACE\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $BD=CE$ ，"
+    },
+    {
+     "step": 19,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ADE$ 中， $AD=AE$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle ADE=45{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $DE{^{2}}=2AD{^{2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $∠ADC{\\rm{=}}{{4}}{{5}}{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle CDE=\\angle ADC+\\angle ADE=90{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "根据勾股定理得， $CE{^{2}}=CD{^{2}}+DE{^{2}}=CD{^{2}}+2AD{^{2}}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "即 $BD{^{2}}=CD{^{2}}+2AD{^{2}}$ ；"
+    },
+    {
+     "step": 26,
+     "text": "（3）解：如图3，过点 $C$ 作 $CE\\bot CD$ 交 $DA$ 的延长线于 $E$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle DCE=90{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵ $∠ADC{\\rm{=}}{{4}}{{5}}{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle E=90{}\\degree -\\angle ADC=45{}\\degree =\\angle ADC$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $CD=CE$ ，"
+    },
+    {
+     "step": 32,
+     "text": "根据勾股定理得， $DE{^{2}}=CD{^{2}}+CE{^{2}}=2CD{^{2}}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "连接 $AC,BC$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $AB$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\angle ACB=\\angle ADB=90{}\\degree $ ，"
+    },
+    {
+     "step": 36,
+     "text": "∵ $∠ADC{\\rm{=}}{{4}}{{5}}{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle BDC=45{}\\degree =\\angle ADC$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $AC=BC$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∵ $\\angle DCE=\\angle ACB=90{}\\degree $ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle ACE=\\angle BCD$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $AE=BD$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $DE=AD+AE=AD+BD$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∵ $CD=CE$ ， $\\angle DCE=90{}\\degree $ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $DE{^{2}}=CD{^{2}}+CE{^{2}}=2CD{^{2}},$"
+    },
+    {
+     "step": 45,
+     "text": "则 $DE=\\sqrt {2}CD$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $AD+BD=\\sqrt {2}CD$ ，"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "半圆（或直径）所对的圆周角是直角",
+    "knowledge_points": [
+     "半圆（或直径）所对的圆周角是直角",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9914f673166f46e4ac80cdd8aed4112b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "用若干张半径为 $\\sqrt {2}$ 的圆形纸片（ $\\odot O$ ）剪不同的扇形纸片，如图1和图2．操作：当扇形的圆心C在 $\\odot O$ 上时，如图 ${\\rm 1，}AB$ 为 $\\odot O$ 的直径．（1）①尺规作图：作 $AB$ 的垂直平分线交 $\\odot O$ 于C，D两点（点C在点D的上方），连接 $AC，BC$ ，再以点C为圆心， $AC$ 长为半径画劣弧 $\\overset{\\frown}{{AB}}$ ，得到扇形 $CAB$ ；​​​​​​​‌②求出①中所作的扇形 $CAB$ 的面积（结果保留π）；计算：当扇形的圆心C在 $\\odot O$ 内部时，如图2，已知 $AB$ 为扇形 $CAB$ 与 $\\odot O$ 的公共弦， $AB=\\sqrt {6}$ ， $\\angle ACB\\mathrm{=}90{}\\degree $ ．（2）求出点O与点C的距离，并直接写出扇形 $CAB$ 的面积（结果保留π）；探究：（3）在半径为 $\\sqrt {2}$ 的圆形纸片（ $\\odot O$ ）上剪一个圆心角 $\\angle ACB=120\\mathrm{°}$ 的扇形 $CAB$ （点A，B在 $\\odot O$ 上），直接写出所剪的扇形面积S的取值范围（结果保留π）．",
+   "options": [],
+   "answer": {
+    "value": "（1）①见详解；② $π{\\rm ，（2）}$  $\\frac {\\sqrt {6}-\\sqrt {2}}{2}$ ， $S{{}_{扇形CAB}}=\\frac {3}{4}\\mathrm{π}{\\rm ，（3）}$  $\\frac {2}{3}\\mathrm{π}\\leqslant S\\leqslant \\frac {8}{9}\\mathrm{π}$",
+    "values": [
+     "（1）①见详解；② $π{\\rm ，（2）}$  $\\frac {\\sqrt {6}-\\sqrt {2}}{2}$ ， $S{{}_{扇形CAB}}=\\frac {3}{4}\\mathrm{π}{\\rm ，（3）}$  $\\frac {2}{3}\\mathrm{π}\\leqslant S\\leqslant \\frac {8}{9}\\mathrm{π}$"
+    ],
+    "expected": "（1）①见详解；② $π{\\rm ，（2）}$  $\\frac {\\sqrt {6}-\\sqrt {2}}{2}$ ， $S{{}_{扇形CAB}}=\\frac {3}{4}\\mathrm{π}{\\rm ，（3）}$  $\\frac {2}{3}\\mathrm{π}\\leqslant S\\leqslant \\frac {8}{9}\\mathrm{π}$",
+    "reference": "（1）①见详解；② $π{\\rm ，（2）}$  $\\frac {\\sqrt {6}-\\sqrt {2}}{2}$ ， $S{{}_{扇形CAB}}=\\frac {3}{4}\\mathrm{π}{\\rm ，（3）}$  $\\frac {2}{3}\\mathrm{π}\\leqslant S\\leqslant \\frac {8}{9}\\mathrm{π}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）①如图所示，即为所求；"
+    },
+    {
+     "step": 3,
+     "text": "②∵ $CD$ 垂直平分 $AB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴  $CA=CB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AB$ 是直径，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle ACB\\mathrm{=}90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $△ACB$ 是等腰直角三角形，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OC=OA=\\frac {1}{2}AB=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AC=\\sqrt {OA{^{2}}+OC{^{2}}}=2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $S{{}_{扇形ACB}}=\\frac {90π\\times 2{^{2}}}{360}=π$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（2）如图所示，过点C作 $CT\\bot AB$ 于T，连接 $OA，OB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $OA=OB，CA=CB$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $OC$ 垂直平分 $AB$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴O、C、T三点共线，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $AB=\\sqrt {6}$ ， $\\angle ACB\\mathrm{=}90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $CT=AT=BT=\\frac {1}{2}AB=\\frac {\\sqrt {6}}{2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle AOB$ 中，由勾股定理得 $OT=\\sqrt {OA{^{2}}-AT{^{2}}}=\\sqrt {{\\left({\\sqrt {2}}\\right)^{2}}-{\\left({\\frac {\\sqrt {6}}{2}}\\right)^{2}}}=\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $OC=CT-OC=\\frac {\\sqrt {6}-\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴点O与点C的距离为 $\\frac {\\sqrt {6}-\\sqrt {2}}{2}$ ；"
+    },
+    {
+     "step": 20,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中，由勾股定理得 $AB=\\sqrt {AC{^{2}}+BC{^{2}}}=\\sqrt {2}AC=\\sqrt {6}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $AC=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $S{{}_{扇形ACB}}=\\frac {90π\\times {\\left({\\sqrt {3}}\\right)^{2}}}{360}=\\frac {3}{4}π$ ；"
+    },
+    {
+     "step": 24,
+     "text": "（3）∵ $CA=CB，OA=OB$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $OC$ 垂直平分 $AB$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴点C一定在 $\\odot O$ 的某条直径 $EF$ 上运动，"
+    },
+    {
+     "step": 27,
+     "text": "设 $EF，AB$ 交于M，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $∠AMC=90{}\\degree ，∠ACM=60{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $AC=\\frac {AM}{\\sin ∠ACM}=\\frac {2\\sqrt {3}AM}{3}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $AC$ 随着 $AM$ 的增大而增大，即扇形 $CAB$ 的面积随着 $AM$ 的增大而增大"
+    },
+    {
+     "step": 31,
+     "text": "如图所示，当点C与点E重合时，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $OE\\bot AB$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $∠OCA=∠OCB=\\frac {1}{2}∠ACB=60{}\\degree $ ，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $OC=OA$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\mathrm{△}AOC$ 是等边三角形，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $AC=OA=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $S{{}_{扇形ACB}}=\\frac {120π\\times {\\left({\\sqrt {2}}\\right)^{2}}}{360}=\\frac {2}{3}π$ ；"
+    },
+    {
+     "step": 39,
+     "text": "如图所示，当点M恰好与点O重合时，此时 $AC=\\frac {OA}{\\sin ∠ACO}=\\frac {2\\sqrt {6}}{3}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $S{{}_{扇形ACB}}=\\frac {120π\\times {\\left({\\frac {2\\sqrt {6}}{3}}\\right)^{2}}}{360}=\\frac {8}{9}π$"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\frac {2}{3}\\mathrm{π}\\leqslant S\\leqslant \\frac {8}{9}\\mathrm{π}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "半圆（或直径）所对的圆周角是直角",
+    "knowledge_points": [
+     "半圆（或直径）所对的圆周角是直角",
+     "扇形面积的计算",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a960535dba3e4fe8ab07d12a4eb526ff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图 ${\\rm 1，}\\odot O$ 外接于 $\\vartriangle ABC$ ，直径 $BD$ 交 $AC$ 于点E，已知 $AB=BC=2\\sqrt {5}$ ， $AC=4$ ．（1）求 $DE$ 的长；​​​​​​​‌（2）如图2，F是线段 $CE$ 上一点（不与C，E重合）， $BF$ 的延长线交 $\\odot O$ 于点 ${\\rm \\mathit{P}，}FG{\\rm{/\\mskip-4mu/}}AP$ ， $FG\\bot BG$ ．①求证： $△BEG{\\rm{∽}}△BCF$ ；②若 $CF=OE$ ，求证：O，G，A三点共线．",
+   "options": [],
+   "answer": {
+    "value": "（1）1（2）①见详解；②见详解",
+    "values": [
+     "（1）1（2）①见详解；②见详解"
+    ],
+    "expected": "（1）1（2）①见详解；②见详解",
+    "reference": "（1）1（2）①见详解；②见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，连接 $AD$ ， $CD$ ．"
+    },
+    {
+     "step": 3,
+     "text": "∵ $BD$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle BAD=\\angle BCD=90{}\\degree $ ．"
+    },
+    {
+     "step": 5,
+     "text": "∵ $AB=BC$ ， $BD=BD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm{R}}{\\rm{t}}\\vartriangle BAD≌{\\rm{R}}{\\rm{t}}\\vartriangle BCD\\left ({{\\rm{H}}{\\rm{L}}}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AD=CD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $BD$ 垂直平分线段 $AC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AE=CE=\\frac {1}{2}AC=2$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∵ $AB=BC=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $BE=\\sqrt {AB{^{2}}-AE{^{2}}}=\\sqrt {{\\left({2\\sqrt {5}}\\right)^{2}}-2{^{2}}}=4$ ．"
+    },
+    {
+     "step": 12,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle BAD$ 和 ${\\rm{R}}{\\rm{t}}\\vartriangle BEA$ 中， $\\angle BAD=\\angle BEA=90{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ ${\\cos}\\angle ABE=\\frac {BE}{AB}=\\frac {AB}{BD}$ ．"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BD=\\frac {AB{^{2}}}{BE}=5$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∴ $DE=BD-BE=1$ ．"
+    },
+    {
+     "step": 16,
+     "text": "（2）解：①∵ $FG{\\rm{/\\mskip-4mu/}}AP$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle P=\\angle BFG$ ．"
+    },
+    {
+     "step": 18,
+     "text": "又∵ $\\angle P=\\angle C$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle BFG=\\angle C$ ．"
+    },
+    {
+     "step": 20,
+     "text": "∵ $FG\\bot BG$ ， $BE\\bot AC$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle BGF=\\angle BEC=90{}\\degree $ ．"
+    },
+    {
+     "step": 22,
+     "text": "设M为线段 $BF$ 的中点，连接 $ME$ ， $MG$ ．"
+    },
+    {
+     "step": 24,
+     "text": "则 $ME=MG=MB=MF=\\frac {1}{2}BF$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴点B，G，E，F都在 $\\odot M$ 上，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle BFG=\\angle BEG$ ．"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle BEG=\\angle C$ ．"
+    },
+    {
+     "step": 28,
+     "text": "∵ $\\angle GBF+\\angle BFG=\\angle EBC+\\angle C=90{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\angle GBF=\\angle EBC$ ．"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle GBF-\\angle EBF=\\angle EBC-\\angle EBF$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\angle GBE=\\angle FBC$ ．"
+    },
+    {
+     "step": 32,
+     "text": "∴ $△BEG{\\rm{∽}}△BCF$ ．"
+    },
+    {
+     "step": 33,
+     "text": "②如图，连接 $OG$ ， $OA$ ．"
+    },
+    {
+     "step": 35,
+     "text": "∵ $\\angle BAD=90{}\\degree $ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $AD=\\sqrt {BD{^{2}}-AB{^{2}}}=\\sqrt {5}$ ．"
+    },
+    {
+     "step": 37,
+     "text": "∵ $OD=\\frac {1}{2}BD=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $OE=OD-DE=\\frac {3}{2}$ ．"
+    },
+    {
+     "step": 39,
+     "text": "则 $CF=OE=\\frac {3}{2}$ ．"
+    },
+    {
+     "step": 40,
+     "text": "由①知， $△BEG{\\rm{∽}}△BCF$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\frac {BE}{BC}=\\frac {GE}{CF}$ ．"
+    },
+    {
+     "step": 42,
+     "text": "∴ $GE=\\frac {BE\\cdot CF}{BC}=\\frac {3\\sqrt {5}}{5}$ ．"
+    },
+    {
+     "step": 43,
+     "text": "∴ $\\frac {GE}{AD}=\\frac {OE}{OD}=\\frac {3}{5}$ ．"
+    },
+    {
+     "step": 44,
+     "text": "∵ $\\angle D=\\angle C$ ， $\\angle GEB=\\angle C$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\angle GEB=\\angle D$ ．"
+    },
+    {
+     "step": 46,
+     "text": "∴ $△GEO{\\rm{∽}}△ADO$ ．"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\angle GOE=\\angle AOD$ ．"
+    },
+    {
+     "step": 48,
+     "text": "∴O，G，A三点共线．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "半圆（或直径）所对的圆周角是直角",
+    "knowledge_points": [
+     "半圆（或直径）所对的圆周角是直角",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9fe8151826a14e6189ae147856fa761f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $AB$ 为 $\\odot O$ 的直径，点 $C$ 为圆上一点，将劣弧 $AC$ 沿弦 $AC$ 翻折交 $AB$ 于点 $D$ ，连接 $CD$ ，点 $D$ 与圆心 $O$ 不重合， $\\angle BAC=28{^{\\circ }}$ ，则 $\\angle DCA$ 的度数为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$44{^{\\circ }}$"
+    },
+    {
+     "key": "B",
+     "text": "$38{^{\\circ }}$"
+    },
+    {
+     "key": "C",
+     "text": "$34{^{\\circ }}$"
+    },
+    {
+     "key": "D",
+     "text": "$32{^{\\circ }}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，连接 $BC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB$ 是直径，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ACB\\mathrm{=}90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle BAC=28{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle B=90{}\\degree -\\angle BAC=90{}\\degree -28{}\\degree =62{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "根据翻折可得， $\\overset{\\frown}{{CD}}=\\overset{\\frown}{{CB}}$ ， $CD=CB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle B=\\angle CDB=62{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle DCA=\\angle CDB-\\angle BAC=62{}\\degree -28{}\\degree =34{}\\degree $ ．"
+    },
+    {
+     "step": 10,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "半圆（或直径）所对的圆周角是直角",
+    "knowledge_points": [
+     "半圆（或直径）所对的圆周角是直角"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9555b45833294160831777681d8b1eb2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知四边形 $ABCD$ 内接于 $\\mathrm{⊙}O$ ， $AC$ 与直径 $BD$ 交于点 $E$ ， $CA$ 平分 $\\angle BCD$ ．（1）如图1，若 $\\angle AEB=\\angle BDC$ ，求证： $AC=BC$ ；​​​​​​​‌（2）如图2，点 $F$ 在 $CB$ 的延长线上，连接 $AF$ ， $BF=CD=3$ ， $BD=5$ ，求 $AC$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解；（2） $AC=\\frac {7\\sqrt {2}}{2}$ .",
+    "values": [
+     "（1）见详解；（2） $AC=\\frac {7\\sqrt {2}}{2}$ ."
+    ],
+    "expected": "（1）见详解；（2） $AC=\\frac {7\\sqrt {2}}{2}$ .",
+    "reference": "（1）见详解；（2） $AC=\\frac {7\\sqrt {2}}{2}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明： $\\because BD$ 为 $\\mathrm{⊙}O$ 的直径，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle BCD=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because CA$ 平分 $\\angle BCD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle ACB=\\angle ACD=\\frac {1}{2}\\angle BCD=45{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle AEB=\\angle BDC$ ， $\\angle AEB=\\angle CED$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle BDC=\\angle CED=\\frac {180{}\\degree -\\angle ACD}{2}=67.5{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because \\angle BAC$ 和 $\\angle BDC$ 是 $\\overset{\\frown}{{BC}}$ 所对的圆周角，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle BAC=\\angle BDC=67.5{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle ABC=180{}\\degree -\\angle BAC-\\angle ACB=67.5{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle ABC=\\angle BAC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore AC=BC$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2）解： $\\because $ 在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}BCD$ 中， $CD=3$ ， $BD=5$ ， $\\angle BCD=90{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore BC=\\sqrt {BD{^{2}}-CD{^{2}}}=4$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore CF=BF+BC=7$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because CA$ 平分 $\\angle BCD$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle ACB=\\angle ACD$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\overset{\\frown}{{AB}}=\\overset{\\frown}{{AD}}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore AB=AD$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because $ 四边形 $ABCD$ 内接于 $\\mathrm{⊙}O$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle ABC+\\angle ADC=180{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because \\angle ABF+\\angle ABC=180{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle ABF=\\angle ADC$ ，"
+    },
+    {
+     "step": 23,
+     "text": "在 $\\mathrm{△}ABF$ 和 $\\mathrm{△}ADC$ 中，"
+    },
+    {
+     "step": 24,
+     "text": "$\\because AB=AD$ ， $\\angle ABF=\\angle ADC$ ， $BF=CD$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore \\mathrm{△}ABF≌\\mathrm{△}ADC\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore AF=AC$ ， $\\angle BAF=\\angle DAC$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\because BD$ 为 $\\mathrm{⊙}O$ 的直径，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore \\angle BAD=\\angle BAC+\\angle DAC=90{}\\degree $ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore \\angle CAF=\\angle BAC+\\angle BAF=90{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore \\mathrm{△}CAF$ 为等腰直角三角形，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore AC{^{2}}+AF{^{2}}=CF{^{2}}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "即 $2AC{^{2}}=7{^{2}}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "解得 $AC=\\frac {7\\sqrt {2}}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "半圆（或直径）所对的圆周角是直角",
+    "knowledge_points": [
+     "半圆（或直径）所对的圆周角是直角",
+     "圆内接四边形",
+     "同弧或等弧所对的圆周角相等"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:74bc735aad1942fcadab3a035e43e160",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ 为 $\\odot O$ 的直径，弦 $DE\\bot AB$ 于点C（C为线段 $OB$ 上一点），F为 $CD$ 上一点（点C，F均不与端点重合），连接 $BD$ ， $BE$ ，射线 $AF$ 交 $BD$ 于点H，与射线 $EB$ 交于点G，且 $\\angle EAF=\\angle ADE$ ．（1）求证： $AF=EF$ ；​​​​​​​‌（2）若 $AC=4$ ， $CE=3$ ，求 $\\frac {CF}{DF}$ 的值；（3）当点B为 $EG$ 中点时，求 $\\frac {S{{}_{\\mathrm{△}DFH}}}{S{{}_{\\mathrm{△}GBH}}}$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2） $\\frac {CF}{DF}=\\frac {7}{11}$（3） $\\frac {1}{6}$",
+    "values": [
+     "（1）见详解（2） $\\frac {CF}{DF}=\\frac {7}{11}$（3） $\\frac {1}{6}$"
+    ],
+    "expected": "（1）见详解（2） $\\frac {CF}{DF}=\\frac {7}{11}$（3） $\\frac {1}{6}$",
+    "reference": "（1）见详解（2） $\\frac {CF}{DF}=\\frac {7}{11}$（3） $\\frac {1}{6}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵弦 $DE\\bot AB$ 于点C，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $CD=CE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $AB$ 垂直平分 $DE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AD=AE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ADE=\\angle AED$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\angle EAF=\\angle ADE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle EAF=\\angle AED$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AF=EF$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：∵ $CE=3$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $DC=CE=3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "设 $FC=x$ ，则 $AF=FE=FC+CE=x+3$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}AFC$ 中， $AF{^{2}}=FC{^{2}}+AC{^{2}}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ ${\\left({x+3}\\right)^{2}}=x{^{2}}+4{^{2}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $x=\\frac {7}{6}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $FC=\\frac {7}{6}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $DH=DC-FC=3-\\frac {7}{6}=\\frac {11}{6}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {CF}{DF}=\\frac {\\frac {7}{6}}{\\frac {11}{6}}=\\frac {7}{11}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "（3）解：如图所示，连接 $FB$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $AB$ 为 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle AEB=90{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle AEF+\\angle FEB=90{}\\degree $ ， $\\angle FAE+\\angle G=90{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $\\angle FAE=\\angle FEA$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle G=\\angle FEG$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $FG=FE=AF$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵点B为 $EG$ 中点，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $FB$ 是 $\\vartriangle AGE$ 的中位线，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $FB/\\mskip-4mu/AE$ ， $FB=\\frac {1}{2}AE$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\vartriangle FCB∽\\vartriangle ECA$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\frac {FC}{CE}=\\frac {FB}{AE}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴设 $FC=a$ ，则 $DC=CE=2a$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $AF=FE=FC+CE=3a$ ， $DF=DC-FC=a$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $AB\\bot DE$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $AC=\\sqrt {AF{^{2}}-FC{^{2}}}=2\\sqrt {2}a$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ ${\\tan}\\angle CAE=\\frac {CE}{AC}=\\frac {2a}{2\\sqrt {2}a}=\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∵ $\\overset{\\frown}{{BE}}=\\overset{\\frown}{{BE}}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ ${\\tan}\\angle FDB={\\tan}\\angle CAE=\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\frac {CB}{CD}=\\frac {\\sqrt {2}}{2}$ ，即 $\\frac {CB}{2a}=\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $CB=\\sqrt {2}a$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $DB=\\sqrt {DC{^{2}}+CB{^{2}}}=\\sqrt {6}a$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∵ $DB=BE$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\angle BDE=\\angle BED=\\angle G$ ，"
+    },
+    {
+     "step": 43,
+     "text": "又∵ $\\angle DHF=\\angle GHB$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\vartriangle DHF∽\\vartriangle GHB$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\frac {S{{}_{\\vartriangle DFH}}}{S{{}_{\\vartriangle GBH}}}={\\left({\\frac {DF}{GB}}\\right)^{2}}={\\left({\\frac {DF}{BE}}\\right)^{2}}={\\left({\\frac {DF}{BD}}\\right)^{2}}={\\left({\\frac {a}{\\sqrt {6}a}}\\right)^{2}}=\\frac {1}{6}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "半圆（或直径）所对的圆周角是直角",
+    "knowledge_points": [
+     "半圆（或直径）所对的圆周角是直角",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

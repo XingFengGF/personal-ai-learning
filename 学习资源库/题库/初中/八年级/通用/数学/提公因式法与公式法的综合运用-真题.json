@@ -1,0 +1,130 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5fa94239b0b34ca398d9ed043053051d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "因式分解(1) $x{^{2}}\\left ({x-y}\\right )+9\\left ({y-x}\\right )$ ；​​​​​​​‌(2) $-3ma{^{2}}+12ma-12m$ ；",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({x-3}\\right )\\left ({x+3}\\right )\\left ({x-y}\\right )$ ；(2) $-3m{\\left({a-2}\\right)^{2}}$ ．",
+    "values": [
+     "(1) $\\left ({x-3}\\right )\\left ({x+3}\\right )\\left ({x-y}\\right )$ ；(2) $-3m{\\left({a-2}\\right)^{2}}$ ．"
+    ],
+    "expected": "(1) $\\left ({x-3}\\right )\\left ({x+3}\\right )\\left ({x-y}\\right )$ ；(2) $-3m{\\left({a-2}\\right)^{2}}$ ．",
+    "reference": "(1) $\\left ({x-3}\\right )\\left ({x+3}\\right )\\left ({x-y}\\right )$ ；(2) $-3m{\\left({a-2}\\right)^{2}}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：原式 $=x{^{2}}(x-y)-9(x-y)$"
+    },
+    {
+     "step": 2,
+     "text": "$=(x{^{2}}-9)(x-y)$"
+    },
+    {
+     "step": 3,
+     "text": "$=(x-3)(x+3)(x-y)$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：原式 $=-3m(a{^{2}}-4a+4)$"
+    },
+    {
+     "step": 5,
+     "text": "$=-3m(a-2){^{2}}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "提公因式法与公式法的综合运用",
+    "knowledge_points": [
+     "提公因式法与公式法的综合运用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1c0db375354d466683dcdd9f24336c3b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列因式分解结果正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-6a{^{3}}-18a{^{2}}=-a{^{2}}\\left ({6a+18}\\right )$"
+    },
+    {
+     "key": "B",
+     "text": "$a{^{4}}-1=\\left ({a{^{2}}+1}\\right )\\left ({a{^{2}}-1}\\right )$"
+    },
+    {
+     "key": "C",
+     "text": "$a{^{2}}+4a+16={\\left({a+4}\\right)^{2}}$"
+    },
+    {
+     "key": "D",
+     "text": "${\\left({a{^{2}}+b{^{2}}}\\right)^{2}}-4a{^{2}}b{^{2}}={\\left({a+b}\\right)^{2}}{\\left({a-b}\\right)^{2}}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$-6a{^{3}}-18a{^{2}}=-6a{^{2}}(a+3)$ ，则A不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "$a{^{4}}-1=\\left ({a{^{2}}+1}\\right )\\left ({a{^{2}}-1}\\right )$  $=\\left ({a{^{2}}+1}\\right )(a+1)(a-1)$ ，则B不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "$a{^{2}}+4a+16$ 无法因式分解，则C不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "${\\left({a{^{2}}+b{^{2}}}\\right)^{2}}-4a{^{2}}b{^{2}}$  $=\\left ({a{^{2}}+b{^{2}}+2ab}\\right )\\left ({a{^{2}}+b{^{2}}-2ab}\\right )$  $=(a+b){^{2}}(a-b){^{2}}$ ，则D符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "提公因式法与公式法的综合运用",
+    "knowledge_points": [
+     "提公因式法与公式法的综合运用",
+     "提公因式法分解因式",
+     "运用平方差公式分解因式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

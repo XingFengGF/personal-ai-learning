@@ -73,6 +73,7 @@ class QuestionOut(BaseModel):
     error_taxonomy: list[Any]
     knowledge_point_ids: list[UUID]
     difficulty: float | None
+    statistical_difficulty: float | None = None
     quality_grade: str
     status: str
     version: int

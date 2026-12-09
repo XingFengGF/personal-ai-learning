@@ -1,0 +1,111 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:21780e29abe3403ca42501e5b0f23d6e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，点A在反比例函数 $y=\\frac {2}{x}\\left ({x>0}\\right )$ 的图像上，以 $OA$ 为一边作等腰直角三角形 $OAB$ ，其中∠ $OAB$ =90°， $AO=AB$ ，则线段 $OB$ 长的最小值是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "C",
+     "text": "$2\\sqrt {2}$"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，过 $A$ 作 $AM{\\rm{/\\mskip-4mu/}}x$ 轴，交y轴于M，过 $B$ 作 $BD\\bot x$ 轴，垂足为D，交MA于H，则 $\\angle OMA=\\angle AHB=90{}^\\circ ,$"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle MOA+\\angle MAO=90{}^\\circ ,$"
+    },
+    {
+     "step": 3,
+     "text": "$\\because AO=AB,AO\\bot AB,$"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle MAO+\\angle BAH=90{}^\\circ ,$"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle MOA=\\angle BAH,$"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\vartriangle AOM≌\\vartriangle BAH,$"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore OM=AH,AM=BH,$"
+    },
+    {
+     "step": 8,
+     "text": "设 $A\\left ({m,\\frac {2}{m}}\\right ),$  则 $AM=m,OM=\\frac {2}{m},MH=m+\\frac {2}{m},BD=\\frac {2}{m}-m,$"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $   $B\\left ({m+\\frac {2}{m},\\frac {2}{m}-m}\\right ),$"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore OB=\\sqrt {{\\left({m+\\frac {2}{m}}\\right)^{2}}+{\\left({\\frac {2}{m}-m}\\right)^{2}}}=\\sqrt {2m{^{2}}+\\frac {8}{m{^{2}}}},$"
+    },
+    {
+     "step": 11,
+     "text": "$\\because m>0,$  而当 $a>0,b>0$ 时，则 $a+b\\geqslant 2\\sqrt {ab},$"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore 2m{^{2}}+\\frac {8}{m{^{2}}}\\geqslant 2\\sqrt {2m{^{2}}\\times \\frac {8}{m{^{2}}}}=8,$"
+    },
+    {
+     "step": 13,
+     "text": "∴ $2m{^{2}}+\\frac {8}{m{^{2}}}$ 的最小值是8，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $OB$ 的最小值是 $\\sqrt {8}=2\\sqrt {2}.$"
+    },
+    {
+     "step": 15,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次根式的性质和化简",
+    "knowledge_points": [
+     "二次根式的性质和化简",
+     "反比例函数系数k的几何意义及应用",
+     "等腰三角形的性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

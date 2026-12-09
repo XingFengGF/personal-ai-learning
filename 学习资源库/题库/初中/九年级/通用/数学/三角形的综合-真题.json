@@ -1,0 +1,1103 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a414f7bd21624309b00c563b45663aea",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在△ABC中， $AC=\\sqrt {10}$ ，tanA=3，∠ABC=45°，射线BD从与射线BA重合的位置开始，绕点B按顺时针方向旋转，与射线BC重合时就停止旋转，射线BD与线段AC相交于点D，点M是线段BD的中点．（1）求线段BC的长；​​​​​​​‌（2）①当点D与点A、点C不重合时，过点D作DE⊥AB于点E，DF⊥BC于点F，连接ME，MF，在射线BD旋转的过程中，∠EMF的大小是否发生变化？若不变，求∠EMF的度数；若变化，请说明理由．②在①的条件下，连接EF，直接写出△EFM面积的最小值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $3\\sqrt {2}$ ；（2）不变，90°；（3） $\\frac {9}{5}$ ．",
+    "values": [
+     "（1） $3\\sqrt {2}$ ；（2）不变，90°；（3） $\\frac {9}{5}$ ．"
+    ],
+    "expected": "（1） $3\\sqrt {2}$ ；（2）不变，90°；（3） $\\frac {9}{5}$ ．",
+    "reference": "（1） $3\\sqrt {2}$ ；（2）不变，90°；（3） $\\frac {9}{5}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图1中，作 $CH\\bot AB$ 于 $H$ ．"
+    },
+    {
+     "step": 3,
+     "text": "在 ${\\rm{R}}{\\rm{t}}Δ{\\rm{A}}{\\rm{C}}{\\rm{H}}$ 中， $\\because \\angle AHC=90{}^\\circ $ ， $AC=\\sqrt {10}$ ， ${\\tan}A=\\frac {CH}{AH}=3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AH=1$ ， $CH=3$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle CBH=45{}^\\circ $ ， $\\angle CHB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle HCB=\\angle CBH=45{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore CH=BH=3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore BC=\\sqrt {2}CH=3\\sqrt {2}$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（2）①结论： $\\angle EMF=90{}^\\circ $ 不变．"
+    },
+    {
+     "step": 11,
+     "text": "理由：如图2中， $\\mathrm{∵}DE\\mathrm{⊥}AB$ ， $DF\\bot BC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle DEB=\\angle DFB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because DM=MB$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore ME=\\frac {1}{2}BD$ ， $MF=\\frac {1}{2}BD$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore ME=MF=BM$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle MBE=\\angle MEB$ ， $\\angle MBF=\\angle MFB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because \\angle DME=\\angle MEB+\\angle MBE$ ， $\\angle DMF=\\angle MFB+\\angle MBF$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle EMF=\\angle DME+\\angle DMF=2(\\angle MBE+\\angle MBF)=90{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "②如图2中，作 $CH\\bot AB$ 于 $H$ ，由①可知 $ΔMEF$ 是等腰直角三角形，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $ 当 $ME$ 的值最小时， $ΔMEF$ 的面积最小，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because ME=\\frac {1}{2}BD$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 当 $BD\\bot AC$ 时， $ME$ 的值最小，此时 $BD=\\frac {AB\\centerdot CH}{AC}=\\frac {3\\times 4}{\\sqrt {10}}=\\frac {6\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore EM$ 的最小值 $=\\frac {3\\sqrt {10}}{5}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore ΔMEF$ 的面积的最小值 $=\\frac {1}{2}\\times \\frac {3\\sqrt {10}}{5}\\times \\frac {3\\sqrt {10}}{5}=\\frac {9}{5}$ ．"
+    },
+    {
+     "step": 25,
+     "text": "故答案为 $\\frac {9}{5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的综合",
+    "knowledge_points": [
+     "三角形的综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a67793ee8d764216841689b4f478e4db",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在Rt△ABC中，∠ACB＝90°，AC＝6，BC＝8，⊙O与AC、AB都相切，其半径为若在三角线内部沿边AB顺时针方向滚动到与BC相切，则点O运动的路经长是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "5",
+    "expected": "5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：当与AC，AB都相切时，切点分别是P，M，此时，点O在位置，当与BA，BC都相切时，切点分别是N，Q，此时，点O在位置，连接，，，，，作射线交BC于点D，作射线交AC于点E，过点E作于点G，过点D作于点H，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "则，"
+    },
+    {
+     "step": 4,
+     "text": "根据切线的性质可得：，，，，"
+    },
+    {
+     "step": 5,
+     "text": "∴，"
+    },
+    {
+     "step": 6,
+     "text": "∴，"
+    },
+    {
+     "step": 7,
+     "text": "∵，"
+    },
+    {
+     "step": 8,
+     "text": "∴四边形是平行四边形，"
+    },
+    {
+     "step": 9,
+     "text": "∴，"
+    },
+    {
+     "step": 10,
+     "text": "∵，，"
+    },
+    {
+     "step": 11,
+     "text": "∴在的角平分线上，在的角平分线上，"
+    },
+    {
+     "step": 12,
+     "text": "∴AD平分，BE平分，"
+    },
+    {
+     "step": 13,
+     "text": "∴，，"
+    },
+    {
+     "step": 14,
+     "text": "∵，"
+    },
+    {
+     "step": 15,
+     "text": "∴，，"
+    },
+    {
+     "step": 16,
+     "text": "∵，，"
+    },
+    {
+     "step": 17,
+     "text": "∴，，"
+    },
+    {
+     "step": 18,
+     "text": "在中，，，，"
+    },
+    {
+     "step": 19,
+     "text": "∴，"
+    },
+    {
+     "step": 20,
+     "text": "设，则，"
+    },
+    {
+     "step": 21,
+     "text": "∵，"
+    },
+    {
+     "step": 22,
+     "text": "，"
+    },
+    {
+     "step": 23,
+     "text": "∴，"
+    },
+    {
+     "step": 24,
+     "text": "∴，即，"
+    },
+    {
+     "step": 25,
+     "text": "解得：，"
+    },
+    {
+     "step": 26,
+     "text": "∴，"
+    },
+    {
+     "step": 27,
+     "text": "∵，"
+    },
+    {
+     "step": 28,
+     "text": "，"
+    },
+    {
+     "step": 29,
+     "text": "∴，"
+    },
+    {
+     "step": 30,
+     "text": "∴，即，"
+    },
+    {
+     "step": 31,
+     "text": "∴，"
+    },
+    {
+     "step": 32,
+     "text": "设，则，"
+    },
+    {
+     "step": 33,
+     "text": "∵，"
+    },
+    {
+     "step": 34,
+     "text": "，"
+    },
+    {
+     "step": 35,
+     "text": "∴，"
+    },
+    {
+     "step": 36,
+     "text": "∴，即，"
+    },
+    {
+     "step": 37,
+     "text": "解得：，"
+    },
+    {
+     "step": 38,
+     "text": "∴，"
+    },
+    {
+     "step": 39,
+     "text": "∵，"
+    },
+    {
+     "step": 40,
+     "text": "，"
+    },
+    {
+     "step": 41,
+     "text": "∴，"
+    },
+    {
+     "step": 42,
+     "text": "∴，即，"
+    },
+    {
+     "step": 43,
+     "text": "∴，"
+    },
+    {
+     "step": 44,
+     "text": "∴，"
+    },
+    {
+     "step": 45,
+     "text": "∴，"
+    },
+    {
+     "step": 46,
+     "text": "∴点O的运动路径长为5，"
+    },
+    {
+     "step": 47,
+     "text": "故答案为：5．"
+    },
+    {
+     "step": 48,
+     "text": "【点睛】题目主要考查圆与三角形综合问题，包括切线的性质，相似三角形的判定和性质，角平分线的判定和性质，勾股定理解三角形，理解题意，作出相应辅助线，综合运用这些知识点是解题关键．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的综合",
+    "knowledge_points": [
+     "三角形的综合",
+     "角平分线的性质",
+     "切线的性质定理",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6594ccfc5b98436eaa3b4dde45c948a8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle ABC=90{}^\\circ $ ，过B点作 $BE\\bot AC$ 于点E，点D为线段 $AC$ 的中点，连接 $BD$ ．(1)如图1， $AB=2{\\rm{，}}AC=6$ ，求 $ED$ 的长度；​​​​​​​‌(2)如图2，将线段 $DB$ 绕着点D逆时针旋转 $45{}^\\circ $ 得到线段 $DG$ ，此时 $DG\\bot AC$ ，连接 $BG$ ，点F为 $BG$ 的中点，连接 $EF$ ，求证： $BC=2EF$ ；(3)如图3， $\\angle ACB=30{}^\\circ {\\rm{，}}AB=3$ ，点P是线段 $BD$ 上一点，连接 $AP$ ，将 $△APB$ 沿 $AP$ 翻折到同一平面内得到 $\\vartriangle APB^{′}$ ，连接 $CB^{′}$ ，将线段绕点 $CB^{′}$ 顺时针旋转 $60{}^\\circ $ 得线段 $CQ$ ，连接 $BQ$ ，当 $BQ$ 最小时，直接写出 $\\mathrm{△}BCQ$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {7}{3}$(2)见解析(3) $9\\sqrt {3}-\\frac {9\\sqrt {21}}{7}$",
+    "values": [
+     "(1) $\\frac {7}{3}$(2)见解析(3) $9\\sqrt {3}-\\frac {9\\sqrt {21}}{7}$"
+    ],
+    "expected": "(1) $\\frac {7}{3}$(2)见解析(3) $9\\sqrt {3}-\\frac {9\\sqrt {21}}{7}$",
+    "reference": "(1) $\\frac {7}{3}$(2)见解析(3) $9\\sqrt {3}-\\frac {9\\sqrt {21}}{7}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $BE\\bot AC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle AEB=\\angle CEB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle A=\\angle A，\\angle AEB=\\angle ABC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\vartriangle ABE∽\\vartriangle ACB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\frac {AB}{AE}=\\frac {AC}{AB}$ ，即 $\\frac {2}{AE}=\\frac {6}{2}$"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AE=\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵点D为线段 $AC$ 的中点，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AD=DC=\\frac {1}{2}AC=3$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $DE=AD-AE=\\frac {7}{3}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）证明：过点D作 $DH\\bot BC$ 于点H，过点F作 $FJ\\bot AC$ 于点J．连接 $FD$ ．"
+    },
+    {
+     "step": 12,
+     "text": "∵ $BE\\bot AC，FJ\\bot AC，DG\\bot AC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $BE/\\mskip-4mu/FJ/\\mskip-4mu/GD$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $BF=FG$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $EJ=JD$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $FE=DF$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle BDG=45{}^\\circ ，\\angle ADG=90{}^\\circ $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle EDB=45{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $\\angle ABC=90{}^\\circ ，AD=DC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $BD=AD=DC$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\angle ADB=\\angle DBC+\\angle DCB=45{}^\\circ $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle DBC=\\angle DCB=22.5{}^\\circ $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $DB=DG，DF\\bot BG$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle BDF=\\angle GDF=22.5{}^\\circ $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle DBH=\\angle BDF=22.5{}^\\circ $ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $BD=DB，\\angle BFD=\\angle BHD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\vartriangle BFD≌\\vartriangle DHB\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $DF=BH$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $BH=EF$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∵ $DB=DC，DH\\bot BC$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴B$H=HC$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $BC=2EF$ ；"
+    },
+    {
+     "step": 33,
+     "text": "（3）解：如图3中，以 $AC$ 为边向上作等边三角形 $ACK$ ，连接．"
+    },
+    {
+     "step": 35,
+     "text": "∵ $\\angle B^{′}CQ=\\angle ACK=60{}^\\circ $ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle ACB^{′}=\\angle KCQ$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∵ $CA=CK，CB^{′}=CQ$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\vartriangle ACB^{′}≌\\vartriangle KCQ\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $AB^{′}=QK$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵ $AB=AB{{}^{\\prime }}=3$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $QK=3$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∵ $\\angle ABC=90{}^\\circ ，\\angle ACB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $AC=CK=2AB=6，BC=\\sqrt {3}AB=3\\sqrt {3}，\\angle BCK=90{}^\\circ $ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $BK=\\sqrt {CK{{}^{2}}+BC{{}^{2}}}=3\\sqrt {7}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∵ $BQ\\geqslant BK-QK=3\\sqrt {7}-3$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $BQ$ 的最小值为 $3\\sqrt {7}-3$ ，此时B．Q．K共线，"
+    },
+    {
+     "step": 47,
+     "text": "作 $CJ\\bot BK$ 于点J，"
+    },
+    {
+     "step": 48,
+     "text": "∵ $\\frac {1}{2}\\cdot CB\\cdot CK=\\frac {1}{2}\\cdot BK\\cdot CJ$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $CJ=\\frac {3\\sqrt {3}\\times 6}{3\\sqrt {7}}=\\frac {6\\sqrt {21}}{7}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴此时 $\\mathrm{△}BCQ$ 的面积 $=\\frac {1}{2}\\times \\left ({3\\sqrt {7}-3}\\right )\\times \\frac {6\\sqrt {21}}{7}=9\\sqrt {3}-\\frac {9\\sqrt {21}}{7}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的综合",
+    "knowledge_points": [
+     "三角形的综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0a94ef1849394245beb8a40d131780bb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，在四边形ABCD中， $\\angle ABC=\\angle BCD$ ，点E在边BC上，且 $AE//CD$ ， $DE//AB$ ，作 $\\mathrm{C}\\mathrm{F}\\mathrm{/}\\mathrm{/}\\mathrm{A}\\mathrm{D}$ 交线段AE于点F，连接BF．（1）求证： $△ABF≌△EAD$ ；​​​​​​​‌（2）如图2，若 $AB=9$ ， $CD=5$ ， $\\angle ECF=\\angle AED$ ，求BE的长；（3）如图3，若BF的延长线经过AD的中点M，求 $\\frac {BE}{EC}$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）6；（3） $1+\\sqrt {2}$",
+    "values": [
+     "（1）见解析；（2）6；（3） $1+\\sqrt {2}$"
+    ],
+    "expected": "（1）见解析；（2）6；（3） $1+\\sqrt {2}$",
+    "reference": "（1）见解析；（2）6；（3） $1+\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明： $\\because AE//CD$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle AEB=\\angle DCE$ ；"
+    },
+    {
+     "step": 3,
+     "text": "$\\because DE//AB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle ABE=\\angle DEC$ ， $\\angle 1=\\angle 2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle ABC=\\angle BCD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle ABE=\\angle AEB$ ， $\\angle DCE=\\angle DEC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\mathrm{∴}AB=AE$ ， $DE=DC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\because AF//CD$ ， $AD//CF$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $ 四边形AFCD是平行四边形"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore AF=CD$"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore AF=DE$"
+    },
+    {
+     "step": 12,
+     "text": "在 $\\vartriangle ABF$ 与 $\\vartriangle EAD$ 中．"
+    },
+    {
+     "step": 13,
+     "text": "$\\begin{cases}AB=EA\\\\\\angle 1=\\angle 2\\\\AF=ED\\end{cases}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore △ABF≌△EAD(SAS)$"
+    },
+    {
+     "step": 16,
+     "text": "（2） $\\because \\mathrm{△}ABF≌\\mathrm{△}EAD$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore BF=AD$ ，"
+    },
+    {
+     "step": 18,
+     "text": "在 $□AFCD$ 中， $AD=CF$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore BF=CF$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle FBC=\\angle FCB$ ，"
+    },
+    {
+     "step": 21,
+     "text": "又 $\\because \\angle FCB=\\angle 2$ ， $\\angle 2=\\angle 1$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle FBC=\\angle 1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "在 $\\mathrm{△}EBF$ 与 $\\vartriangle EAB$ 中．"
+    },
+    {
+     "step": 24,
+     "text": "$\\begin{cases}\\angle EBF=\\angle 1\\\\\\angle BEF=\\angle AEB\\end{cases}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore △EBF∽△EAB$ ；"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\frac {EB}{EA}=\\frac {EF}{EB}$ ；"
+    },
+    {
+     "step": 27,
+     "text": "$\\because AB=9$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore AE=9$ ；"
+    },
+    {
+     "step": 29,
+     "text": "$\\because CD=5$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore AF=5$ ；"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore EF=4$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\frac {EB}{9}=\\frac {4}{EB}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore BE=6$ 或 $-6$ （舍）；"
+    },
+    {
+     "step": 34,
+     "text": "（3）延长BM、ED交于点G．"
+    },
+    {
+     "step": 36,
+     "text": "$\\because \\vartriangle ABE$ 与 $\\vartriangle DCE$ 均为等腰三角形， $\\angle ABC=\\angle DCE$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore △ABE∽△DCE$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\frac {AB}{DC}=\\frac {AE}{DE}=\\frac {BE}{CE}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "设 $CE=1$ ， $BE=x$ ， $DC=DE=a$ ，"
+    },
+    {
+     "step": 40,
+     "text": "则 $AB=AE=ax$ ， $AF=CD=a$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore EF=a(x-1)$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\because AB//DG$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore \\angle 3=\\angle G$ ；"
+    },
+    {
+     "step": 44,
+     "text": "在 $△MAB$ 与 $\\vartriangle MDG$ 中，"
+    },
+    {
+     "step": 45,
+     "text": "$\\begin{cases}\\angle 3=\\angle G\\\\\\angle 4=\\angle 5\\\\MA=MD\\end{cases}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore △MAB≌△MDG(AAS)$ ；"
+    },
+    {
+     "step": 47,
+     "text": "$\\therefore DG=AB=ax$ ．"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore EG=a(x+1)$ ；"
+    },
+    {
+     "step": 49,
+     "text": "$\\because AB//EG$ ，"
+    },
+    {
+     "step": 50,
+     "text": "$\\therefore △FAB∽△FEG$ ，"
+    },
+    {
+     "step": 51,
+     "text": "$\\therefore \\frac {FA}{FE}=\\frac {AB}{EG}$ ，"
+    },
+    {
+     "step": 52,
+     "text": "$\\therefore \\frac {a}{a(x-1)}=\\frac {ax}{a(x+1)}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore x(x-1)=x+1$ ，"
+    },
+    {
+     "step": 54,
+     "text": "$\\therefore x{^{2}}-2x-1=0$ ，"
+    },
+    {
+     "step": 55,
+     "text": "$\\therefore (x-1){^{2}}=2$ ，"
+    },
+    {
+     "step": 56,
+     "text": "$\\therefore x=1\\pm \\sqrt {2}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "$\\therefore x{{}_{1}}=1-\\sqrt {2}$ （舍）， $x{{}_{2}}=1+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 58,
+     "text": "$\\therefore \\frac {BE}{EC}=1+\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的综合",
+    "knowledge_points": [
+     "三角形的综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9e8fc1b81bc944b882128a17a8be8604",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）如图1，在△ABC的外部，分别以AC，BC为边，作等边三角形△ACE和等边三角形△BCD，连接AD，BE，相交于点F．①求证：△ACD≌△ECB；​​​​​​​‌②求∠AFB的度数；（2）如图2，在 $\\vartriangle ABC$ 中， $\\angle ACB=90{^{\\circ }}$ ，在 $\\mathrm{△}ACB$ 的外部以BC为边，作等边三角形△BCD，连接AD，当AB＝8，请直接写出AD长的最大值为；（3）如图3，在△ABC中，当AB＝8，AC＝3BC时，请直接写出 $\\vartriangle ABC$ 面积的最大值为．",
+   "options": [],
+   "answer": {
+    "value": "（1）①见详解；②120°；（2）4＋4 $\\sqrt {3}$ ；（3）12",
+    "values": [
+     "（1）①见详解；②120°；（2）4＋4 $\\sqrt {3}$ ；（3）12"
+    ],
+    "expected": "（1）①见详解；②120°；（2）4＋4 $\\sqrt {3}$ ；（3）12",
+    "reference": "（1）①见详解；②120°；（2）4＋4 $\\sqrt {3}$ ；（3）12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）①∵△ACE和△BCD都是等边三角形，"
+    },
+    {
+     "step": 2,
+     "text": "∴AC＝CE，CD＝BC，∠ACE＝∠BCD＝60°，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠ACE＋∠ACB＝∠BCD＋∠ACB，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠ACD＝∠ECB，"
+    },
+    {
+     "step": 5,
+     "text": "在△ACD和△ECB中，"
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}AC=CE\\\\\\angle ACD=\\angle ECB\\\\CD=BC\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴△ACD≌△ECB（SAS）；"
+    },
+    {
+     "step": 8,
+     "text": "②∵△ACE是等边三角形，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠AEC＝∠EAC＝60°，"
+    },
+    {
+     "step": 10,
+     "text": "由①知，△ACD≌△ECB，"
+    },
+    {
+     "step": 11,
+     "text": "∴∠CAD＝∠CEB，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠AFB＝∠AEF＋∠EAF＝∠AEF＋∠CAD＋∠EAC＝∠AEF＋∠CEB＋∠EAC＝∠AEC＋∠EAC＝120°；"
+    },
+    {
+     "step": 13,
+     "text": "（2）如图2，过点D作DG⊥AC交AC的延长线于G，"
+    },
+    {
+     "step": 15,
+     "text": "∵△BCD时等边三角形，"
+    },
+    {
+     "step": 16,
+     "text": "∴BC＝CD，∠BCD＝60°，"
+    },
+    {
+     "step": 17,
+     "text": "∵∠ACB＝90°，"
+    },
+    {
+     "step": 18,
+     "text": "∴∠DCG＝180°−∠BCD−∠ACB＝30°，"
+    },
+    {
+     "step": 19,
+     "text": "设DG＝x，则BC＝CD=2x，CG＝ $\\sqrt {3}$x，"
+    },
+    {
+     "step": 20,
+     "text": "设AC＝2y，"
+    },
+    {
+     "step": 21,
+     "text": "∴AG＝AC＋CG＝2y＋ $\\sqrt {3}$x，"
+    },
+    {
+     "step": 22,
+     "text": "在Rt△ADG中，AD^{2}＝AG^{2}＋DG^{2}＝（2y＋ $\\sqrt {3}$x）^{2}＋x^{2}＝4x^{2}＋4y^{2}＋4 $\\sqrt {3}$xy，"
+    },
+    {
+     "step": 23,
+     "text": "在Rt△ABC中，AB＝8，"
+    },
+    {
+     "step": 24,
+     "text": "根据勾股定理得出，BC^{2}＋AC^{2}＝64，"
+    },
+    {
+     "step": 25,
+     "text": "∴4x^{2}＋4y^{2}＝64，"
+    },
+    {
+     "step": 26,
+     "text": "∴AD^{2}＝64＋4 $\\sqrt {3}$xy，"
+    },
+    {
+     "step": 27,
+     "text": "设点C到AB的距离为h，"
+    },
+    {
+     "step": 28,
+     "text": "∴S_{△}_{ABC}= $\\frac {1}{2}$AB•h＝ $\\frac {1}{2}$BC•AC，"
+    },
+    {
+     "step": 29,
+     "text": "∴8h＝2x•2y，"
+    },
+    {
+     "step": 30,
+     "text": "∴xy＝2h，"
+    },
+    {
+     "step": 31,
+     "text": "∴AD^{2}＝64＋8 $\\sqrt {3}$h，"
+    },
+    {
+     "step": 32,
+     "text": "∴要AD最大，则h最大，"
+    },
+    {
+     "step": 33,
+     "text": "∵∠ACB＝90°，"
+    },
+    {
+     "step": 34,
+     "text": "∴点C是以AB为直径的圆上，"
+    },
+    {
+     "step": 35,
+     "text": "∴h最大为 $\\frac {1}{2}$AB＝4，"
+    },
+    {
+     "step": 36,
+     "text": "∴AD^{2}最大＝64＋8 $\\sqrt {3}$ ×4＝（4＋4 $\\sqrt {3}$ ）^{2}，"
+    },
+    {
+     "step": 37,
+     "text": "∴AD最大＝4＋4 $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "故答案为4＋4 $\\sqrt {3}$ ；"
+    },
+    {
+     "step": 39,
+     "text": "（3）如图3，过点C作CH⊥BC于H，"
+    },
+    {
+     "step": 41,
+     "text": "∵AB＝8，"
+    },
+    {
+     "step": 42,
+     "text": "∴S_{△}_{ABC}＝ $\\frac {1}{2}$AB•CH＝4CH，"
+    },
+    {
+     "step": 43,
+     "text": "要△ABC的面积最大，则CH最大，"
+    },
+    {
+     "step": 44,
+     "text": "设BH＝a，则AH＝8−a，"
+    },
+    {
+     "step": 45,
+     "text": "设BC＝b，则AC＝3b，"
+    },
+    {
+     "step": 46,
+     "text": "在Rt△BCH中，CH2＝BC^{2}−BH^{2}＝b^{2}−a^{2}，"
+    },
+    {
+     "step": 47,
+     "text": "在Rt△ACH中，CH^{2}＝AC^{2}−AH^{2}＝9b^{2}−（8−a）^{2}，"
+    },
+    {
+     "step": 48,
+     "text": "∴b^{2}−a^{2}＝9b^{2}−（8−a）^{2}，"
+    },
+    {
+     "step": 49,
+     "text": "∴a＝4− $\\frac {1}{2}$b^{2}，"
+    },
+    {
+     "step": 50,
+     "text": "∴CH^{2}＝b^{2}−a^{2}＝b^{2}−（4− $\\frac {1}{2}$b^{2}）^{2}＝− $\\frac {1}{4}$b^{4}＋5b^{2}−16＝− $\\frac {1}{4}$ （b^{2}−10）^{2}＋9，"
+    },
+    {
+     "step": 51,
+     "text": "∵BC＝b，AC＝3b，AB＝8，"
+    },
+    {
+     "step": 52,
+     "text": "∴2＜b＜4，"
+    },
+    {
+     "step": 53,
+     "text": "∴4＜b^{2}＜16，"
+    },
+    {
+     "step": 54,
+     "text": "∴当b= $\\sqrt {10}$ 时，CH^{2}最大＝9，"
+    },
+    {
+     "step": 55,
+     "text": "∴CH_{最大}＝3，"
+    },
+    {
+     "step": 56,
+     "text": "∴S_{△}_{AB}C最大＝4CH_{最大}＝4×3＝12，"
+    },
+    {
+     "step": 57,
+     "text": "故答案为12．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的综合",
+    "knowledge_points": [
+     "三角形的综合",
+     "二次函数的综合",
+     "圆的综合问题",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

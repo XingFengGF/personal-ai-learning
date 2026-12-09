@@ -1,0 +1,124 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:dd20c3f3d4324a42b6d494a6534925dd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，A、B分别为两种不同材料制成的电阻丝，长度均为L，将A、B两根电阻丝分别接入同一电源两端时，通过的电流分别为I和2I。​​​​​​​‌现将两根电阻丝各截取一段，串接起来组成长度为L的C电阻丝（图中未展示），将电阻丝C接入同一电源两端时，通过电阻丝的电流为 $1.6I$ ，已知电阻丝的电阻值与长度成正比，则截取的电阻丝A长度是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {1}{2}L$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {1}{3}L$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {1}{4}L$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {1}{5}L$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设B电阻丝的电阻为R。根据欧姆定律有"
+    },
+    {
+     "step": 2,
+     "text": "U＝IR"
+    },
+    {
+     "step": 3,
+     "text": "可知，在电压一定时，电流与通过导体的电流成反比，已知将A、B两根电阻丝分别接入同一电源两端时，通过的电流分别为I和2I，故A电阻丝的电阻为2R。设截取的电阻丝A长度为 $L^{′}$ ，由已知条件，B截取的长度为"
+    },
+    {
+     "step": 4,
+     "text": "$L-L^{′}$"
+    },
+    {
+     "step": 5,
+     "text": "已知电阻丝的电阻值与长度成正比，故A截取的电阻大小为"
+    },
+    {
+     "step": 6,
+     "text": "$R{{}_{{\\rm A}}}=\\frac {L^{′}}{L}\\times 2R$"
+    },
+    {
+     "step": 7,
+     "text": "B截取的电阻大小为"
+    },
+    {
+     "step": 8,
+     "text": "$R{{}_{{\\rm{B}}}}=\\frac {L-L^{′}}{L}\\times R$"
+    },
+    {
+     "step": 9,
+     "text": "因将电阻丝C接入同一电源两端时，通过电阻丝的电流为 $1.6I$ ，由电压不变时，电流与电阻成反比，故"
+    },
+    {
+     "step": 10,
+     "text": "$R{{}_{{\\rm{C}}}}=\\frac {2}{1.6}\\times R=1.25R$"
+    },
+    {
+     "step": 11,
+     "text": "由串联电阻的规律，由题意可知"
+    },
+    {
+     "step": 12,
+     "text": "$R{{}_{{\\rm A}}}+R{{}_{{\\rm{B}}}}=R{{}_{{\\rm{C}}}}$"
+    },
+    {
+     "step": 13,
+     "text": "即"
+    },
+    {
+     "step": 14,
+     "text": "$\\frac {L^{′}}{L}\\times 2R+$  $\\frac {L-L^{′}}{L}\\times R$  $=1.25R$"
+    },
+    {
+     "step": 15,
+     "text": "解之，可得出截取的电阻丝A长度"
+    },
+    {
+     "step": 16,
+     "text": "$L^{′}=\\frac {1}{4}L$"
+    },
+    {
+     "step": 17,
+     "text": "故C符合题意，ABD不符合题意。"
+    },
+    {
+     "step": 18,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电阻的串联",
+    "knowledge_points": [
+     "电阻的串联"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

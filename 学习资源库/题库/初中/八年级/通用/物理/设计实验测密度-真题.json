@@ -1,0 +1,128 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:51d8a7fe22b844eca1d4b7492c8795d8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "小崔同学在实验室发现了一块正方体实心金属块（估测其重量约为10N左右），为了鉴别金属的种类小崔决定测量金属块的密度。​​​​​​​‌她又找到了如下器材：长度为50cm左右的粗细和质地都均匀的细木棒（估测其重量约为4N左右）；量程为0~5N的弹簧测力计；量程合适的刻度尺；细线若干。请你利用现有器材帮她设计测量这块金属块密度的方案。（要求：①写出主要实验步骤和需测量的物理量；②写出金属块密度的数学表达式（用测量量表示））",
+   "options": [],
+   "answer": {
+    "value": "见解析",
+    "values": [
+     "见解析"
+    ],
+    "expected": "见解析",
+    "reference": "见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "第一步：用弹簧测力计测出木棒的重记为G，用刻度尺测量金属块的边长记为L，金属块的体积为 $V=L{^{3}}$"
+    },
+    {
+     "step": 2,
+     "text": "第二步：将用细线系好的金属块系在木棒左侧，将另一细线的一端系成绳环套在木棒上，用手提细线另一端，并调整绳环位置，直至其水平平衡；"
+    },
+    {
+     "step": 3,
+     "text": "第三步：用刻度尺分别测出绳环到系金属块那端的长度记为L_{1}，和到木棒中点的长度记为L_{2}，根据杠杆平衡的条件可得，金属块的重力为 $G{{}_{金}}=\\frac {L{{}_{2}}G}{L{{}_{1}}}$"
+    },
+    {
+     "step": 4,
+     "text": "金属块的质量为 $m=\\frac {G{{}_{金}}}{g}=\\frac {L{{}_{2}}G}{gL{{}_{1}}}$"
+    },
+    {
+     "step": 5,
+     "text": "金属块密度的表达式为 $ρ=\\frac {m}{V}=\\frac {\\frac {L{{}_{2}}G}{gL{{}_{1}}}}{L{^{3}}}=\\frac {L{{}_{2}}G}{gL{{}_{1}}L{^{3}}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "设计实验测密度",
+    "knowledge_points": [
+     "设计实验测密度"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:44f0214242a746c99f460fa90a376543",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小东洗绿豆时发现绿豆是沉在水底的。​​​​​​​‌他想测量一下绿豆的密度，于是找来以下实验器材：电子秤一台，小的空矿泉水瓶一个，一次性纸杯一个，足量的绿豆和水（已知水的密度为ρ_{水}），请你协助小东设计较为精确的实验方案来测量绿豆密度，要求：（1）写出主要实验步骤和需测量的物理量；（2）写出绿豆密度的数学表达式（用已知量和测量量表示）。",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析（2） $ρ=\\frac {m}{m{{}_{2}}-m{{}_{1}}+m}ρ{{}_{{\\rm{\\;}}水}}$",
+    "values": [
+     "（1）见解析（2） $ρ=\\frac {m}{m{{}_{2}}-m{{}_{1}}+m}ρ{{}_{{\\rm{\\;}}水}}$"
+    ],
+    "expected": "（1）见解析（2） $ρ=\\frac {m}{m{{}_{2}}-m{{}_{1}}+m}ρ{{}_{{\\rm{\\;}}水}}$",
+    "reference": "（1）见解析（2） $ρ=\\frac {m}{m{{}_{2}}-m{{}_{1}}+m}ρ{{}_{{\\rm{\\;}}水}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）实验步骤：①用天平测量一定数量的绿豆的质量m；"
+    },
+    {
+     "step": 2,
+     "text": "②把绿豆放在一次性纸杯中，并往纸杯中加入适量的水，并做好标记，用天平测量出纸杯、绿豆和水的总质量m_{1}；"
+    },
+    {
+     "step": 3,
+     "text": "③取出纸杯中的绿豆，将矿泉水瓶中的水加入纸杯到标记处，用天平测出纸杯和水的质量m_{2}。"
+    },
+    {
+     "step": 4,
+     "text": "（2）把绿豆放在一次性纸杯中，并往纸杯中加入适量的水，并做好标记，此时纸杯和纸杯中水的质量m_{水}_{1}=m_{1}-m"
+    },
+    {
+     "step": 5,
+     "text": "取出纸杯中的绿豆，将矿泉水瓶中的水加入纸杯到标记处，此时水的质量比绿豆没有取出时水的质量增加了Δm=m_{2}-（m_{1}-m）=m_{2}-m_{1}+m"
+    },
+    {
+     "step": 6,
+     "text": "增加水的体积 ${\\rm{Δ}}V=\\frac {{\\rm{Δ}}m}{ρ{{}_{水}}}=\\frac {m{{}_{2}}-m{{}_{1}}+m}{ρ{{}_{水}}}$"
+    },
+    {
+     "step": 7,
+     "text": "绿豆的体积等于增加水的体积，即 $V={\\rm{Δ}}V=\\frac {{\\rm{Δ}}m}{ρ{{}_{水}}}=\\frac {m{{}_{2}}-m{{}_{1}}+m}{ρ{{}_{水}}}$"
+    },
+    {
+     "step": 8,
+     "text": "绿豆的密度 $ρ=\\frac {m}{V}=\\frac {m}{\\frac {m{{}_{2}}-m{{}_{1}}+m}{ρ{{}_{水}}}}=\\frac {m}{m{{}_{2}}-m{{}_{1}}+m}ρ{{}_{水}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "设计实验测密度",
+    "knowledge_points": [
+     "设计实验测密度"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

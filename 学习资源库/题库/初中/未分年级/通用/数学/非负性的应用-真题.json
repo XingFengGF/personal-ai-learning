@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:eb2e48c768ee4ababc569070373ab54e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若实数$$x$$，$$y$$，$$z$$满足$$\\left\\textbar{} x+z \\right\\textbar+{{(x-y)}^{2}}=0$$，则$${{\\left( \\frac{x}{z} \\right)}^{2}}+{{\\left( \\frac{y}{x} \\right)}^{2}}$$的值为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$0$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由绝对值得非负性及完全平方的非负性，  可知$$x+z=0$$，$$x-y=0$$，  ∴$$\\frac{x}{z}=-1$$，$$\\frac{y}{x}=1$$，  ∴$${{\\left( \\frac{x}{z} \\right)}^{2}}+{{\\left( \\frac{y}{x} \\right)}^{2}}=1+1=2$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "非负性的应用",
+    "knowledge_points": [
+     "非负性的应用"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cnmath:cnm_174_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "直角边 6、8，斜边多长？（直角三角形，结果为整数）",
+   "options": [],
+   "answer": {
+    "value": "10",
+    "expected": "10"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "斜边=√(6²+8²)=√100=10。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_174_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "直角三角形的斜边长 13，一条直角边长 5，求另一条直角边的长。",
+   "options": [],
+   "answer": {
+    "value": "12",
+    "expected": "12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "另一条直角边=√(13²-5²)=√144=12。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_174_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "在 Rt△ABC 中，∠C=90°，AB=17，AC=8，求 △ABC 的面积。",
+   "options": [],
+   "answer": {
+    "value": "60",
+    "expected": "60"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "BC=√(17²-8²)=15，面积=(1/2)×8×15=60。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_174_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "直角三角形的两边长分别为 3 和 4，求第三边长的平方的所有可能值，从小到大依次作答，用逗号隔开。",
+   "options": [],
+   "answer": {
+    "value": "7，25",
+    "expected": "7，25"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "若 4 是斜边，第三边平方=16-9=7；若 3、4 都是直角边，第三边（斜边）平方=9+16=25。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_175_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "弦图中大正方形边长 c，四个直角边为 a、b 的直角三角形围成小正方形，如何得到 a²+b²=c²？（设 b>a，选出推导正确的一项）",
+   "options": [
+    {
+     "key": "A",
+     "text": "c²=4×ab+(b-a)²，化简得 a²+b²=c²"
+    },
+    {
+     "key": "B",
+     "text": "c²=4×(ab/2)+(a+b)²，化简得 a²+b²=c²"
+    },
+    {
+     "key": "C",
+     "text": "c²=4×(ab/2)+(b-a)²，化简得 a²+b²=c²"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "大正方形面积 =4 个三角形面积+中间小正方形面积（边长 b-a）：c²=2ab+b²-2ab+a²=a²+b²。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理的证明"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_175_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "弦图中，四个直角三角形的直角边分别为 3 和 4，求大正方形（边长为斜边 c）的面积。（用 4 个三角形面积加中间小正方形面积计算）",
+   "options": [],
+   "answer": {
+    "value": "25",
+    "expected": "25"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "4×(3×4/2)=24，中间小正方形边长 4-3=1，面积 1，合计 25（即 c²=25）。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理的证明"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_175_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "边长为 (a+b) 的大正方形，由 4 个直角边为 a、b、斜边为 c 的直角三角形和中间一个边长为 c 的小正方形拼成，则面积关系式为",
+   "options": [
+    {
+     "key": "A",
+     "text": "(a+b)²=4×(ab/2)+c²"
+    },
+    {
+     "key": "B",
+     "text": "(a+b)²=ab+c²"
+    },
+    {
+     "key": "C",
+     "text": "(a+b)²=4ab+c²"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "大正方形面积 (a+b)² 等于 4 个三角形面积 4×(ab/2) 加小正方形面积 c²。展开得 a²+2ab+b²=2ab+c²，即 a²+b²=c²。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理的证明"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_175_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "在用 (a+b)² 的拼图证明勾股定理时，若 a+b=7，ab=12，则 c²=a²+b² 的值是多少？",
+   "options": [],
+   "answer": {
+    "value": "25",
+    "expected": "25"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "a²+b²=(a+b)²-2ab=49-24=25，即 c²=25。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理的证明"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_176_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "13 m 长梯子斜靠墙，底端离墙 5 m，顶端离地多高？（单位：m）",
+   "options": [],
+   "answer": {
+    "value": "12",
+    "expected": "12"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "梯子、墙、地面构成直角三角形，高=√(13²-5²)=12。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理的应用"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_176_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "长方形的长为 12 cm，宽为 5 cm，对角线长是多少？（单位：cm）",
+   "options": [],
+   "answer": {
+    "value": "13",
+    "expected": "13"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "对角线是以长、宽为直角边的直角三角形的斜边：√(12²+5²)=13。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理的应用"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_176_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "一架 25 m 长的梯子斜靠在竖直的墙上，梯子顶端离地面 24 m。若梯子顶端下滑 4 m，则梯子底端在水平方向向外滑动多少米？（单位：m）",
+   "options": [],
+   "answer": {
+    "value": "8",
+    "expected": "8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "开始时底端离墙 √(25²-24²)=7；下滑后顶端高 20，底端离墙 √(25²-20²)=15；滑动 15-7=8。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理的应用"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_176_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "长方形纸片 ABCD 中，AB=8，BC=10（顶点依次为 A、B、C、D）。沿 AE 折叠，使点 D 恰好落在 BC 边上的点 F 处，点 E 在 CD 上，求 CE 的长。",
+   "options": [],
+   "answer": {
+    "value": "3",
+    "expected": "3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "AF=AD=10，BF=√(10²-8²)=6，FC=4。设 CE=x，则 EF=DE=8-x，在 Rt△ECF 中 x²+4²=(8-x)²，解得 x=3。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "勾股定理的应用"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_179_q1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "怎样在数轴上作出表示 √5 的点？（选出正确的作法）",
+   "options": [
+    {
+     "key": "A",
+     "text": "作直角边为 2 与 1 的直角三角形，以原点为圆心、斜边长为半径画弧交数轴正半轴"
+    },
+    {
+     "key": "B",
+     "text": "作直角边为 1 与 1 的直角三角形，以原点为圆心、斜边长为半径画弧交数轴正半轴"
+    },
+    {
+     "key": "C",
+     "text": "作直角边为 2 与 3 的直角三角形，以原点为圆心、斜边长为半径画弧交数轴正半轴"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "2²+1²=5，斜边长为 √5，以原点为圆心画弧交数轴正半轴即得 √5 对应的点。直角边 1、1 得 √2，直角边 2、3 得 √13。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "用勾股定理在数轴上表示无理数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_179_q2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "在数轴上作表示无理数的点：作两直角边分别为 1 和 3 的直角三角形，以原点为圆心、斜边长为半径画弧交正半轴于点 P，则 OP 的平方是多少？",
+   "options": [],
+   "answer": {
+    "value": "10",
+    "expected": "10"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "OP 等于斜边长，OP²=1²+3²=10，所以点 P 表示 √10。"
+    }
+   ],
+   "difficulty": 0.25,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "用勾股定理在数轴上表示无理数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_179_q3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "数轴上，点 O 表示 0，点 A 表示 3。过 A 作数轴的垂线，在垂线上取点 B，使 AB=2，以 O 为圆心、OB 长为半径画弧交数轴正半轴于点 P。点 P 表示的数位于哪两个相邻整数之间？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 和 3"
+    },
+    {
+     "key": "B",
+     "text": "3 和 4"
+    },
+    {
+     "key": "C",
+     "text": "4 和 5"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "OB²=3²+2²=13，OP=OB=√13；因 3²=9<13<16=4²，所以 3<√13<4。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "用勾股定理在数轴上表示无理数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  },
+  {
+   "idempotency_key": "cnmath:cnm_179_q4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "simple_calc",
+   "stem": "数轴上点 A 表示 -2。作两直角边分别为 1 和 3 的直角三角形，以点 A 为圆心、斜边长为半径画弧交数轴右侧于点 P，则点 P 表示的数约是多少？（保留一位小数）",
+   "options": [],
+   "answer": {
+    "value": "1.2",
+    "expected": "1.2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "斜边=√10≈3.162，点 P 表示的数为 -2+√10≈1.162，保留一位小数为 1.2。"
+    }
+   ],
+   "difficulty": 0.85,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "cn-math-taxonomy",
+    "source_type": "curriculum_bank",
+    "grade": "八年级",
+    "semester": "下",
+    "edition": "人教版",
+    "chapter": "八下 第二十章 勾股定理 20.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "用勾股定理在数轴上表示无理数"
+    ],
+    "license": "CC-BY-NC-4.0",
+    "homepage": "https://github.com/xiaoyang111222/cn-math-taxonomy"
+   }
+  }
+ ]
+}

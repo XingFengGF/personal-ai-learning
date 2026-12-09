@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:1875d515f00c4e1e9cb4ccc865a1612b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果$$a=-2+\\sqrt{2}$$，那么$$1+\\frac{1}{2+\\dfrac{1}{3+a}}$$的值为（~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-\\sqrt{2}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\sqrt{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2\\sqrt{2}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$1+\\frac{1}{2+\\dfrac{1}{3+a}}=1+\\frac{1}{2+\\dfrac{1}{1+\\sqrt{2}}}$$  $$=1+\\frac{1}{2+\\sqrt{2}-1}=1+\\frac{1}{\\sqrt{2}+1}=1+\\sqrt{2}-1=\\sqrt{2}$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的四则混合运算",
+    "knowledge_points": [
+     "二次根式的四则混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:19d3f2be250940fd9fc1b77ea8707f71",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a$$、$$b$$、$$c$$、为有理数，且等式$$a+b\\sqrt{2}+c\\sqrt{3}=\\sqrt{5+2\\sqrt{6}}$$成立，则$$2a+999b+1001c$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1999$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2000$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2001$$"
+    },
+    {
+     "key": "D",
+     "text": "不能确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题需要比较等式两边的各项，利用有理数部分等于理数部分，无理数部分等于无理数部分来求$$a$$、$$b$$、$$c$$的值，由于：  $$5+2\\sqrt{6}={{\\left( \\sqrt{3}+\\sqrt{2} \\right)}^{2}}$$．  所以：$$a+b\\sqrt{2}+c\\sqrt{3}=\\sqrt{2}+\\sqrt{3}$$．  则$$a=0$$，$$b=1$$，$$c=1$$，∴$$2a+999b+1001c=2000$$．  所以选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的四则混合运算",
+    "knowledge_points": [
+     "二次根式的四则混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:50253947a24b46819967d229c250678a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$0\\textless{}a\\textless{}1$$，则$$\\sqrt{{{a}^{2}}+\\frac{1}{{{a}^{2}}}-2}\\div \\left( 1+\\frac{1}{a} \\right)\\times \\frac{1}{1+a}$$可化简为（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1-a}{1+a}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{a-1}{a+1}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1-{{a}^{2}}$$"
+    },
+    {
+     "key": "D",
+     "text": "$${{a}^{2}}-1$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$0\\textless{}a\\textless{}1$$，∴$$a-\\frac{1}{a}\\textless{}0$$，  ∴原式$$=\\sqrt{{{\\left( a-\\frac{1}{a} \\right)}^{2}}}\\div \\left( \\frac{a+1}{a} \\right)\\times \\frac{1}{1+a}$$  $$=\\left( \\frac{1}{a}-a \\right)\\times \\frac{a}{a+1}\\times \\frac{1}{1+a}$$  $$=\\frac{\\left( 1+a \\right)\\left( 1-a \\right)}{a}\\times \\frac{a}{a+1}\\times \\frac{1}{1+a}$$  $$=\\frac{1-a}{1+a}$$，  故答案为$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的四则混合运算",
+    "knowledge_points": [
+     "二次根式的四则混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

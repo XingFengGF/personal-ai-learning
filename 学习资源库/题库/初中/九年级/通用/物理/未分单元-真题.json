@@ -1,0 +1,2348 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1d0b6fbe0cc74df79d9a81476d9f160c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "下列关于生活环境中的一些常见温度的说法中，你认为最符合实际的是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．一个标准大气压下，水的凝固点为0℃，冰箱冷冻室的温度低于0℃，故A不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．人体正常体温在37℃左右，洗澡水的温度应该略高于体温，约为40℃，故B不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．人体正常体温在37℃左右，40℃人处于发烧状态，故C不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．济宁处于内陆地区，夏季天气炎热，夏季中午室外温度可达30℃，故D符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3b851b2191854b43859370c4caa49dc5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "关于家庭电路和安全用电，下列说法中正确的是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "A",
+    "values": [
+     "A"
+    ],
+    "expected": "A",
+    "reference": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．用电器金属外壳接地，人接触漏电的金属外壳用电器时，人被连接大地的导线短路，没有电流从人体通过，不会发生触电事故，故正确；"
+    },
+    {
+     "step": 2,
+     "text": "B．超导材料没有电阻，输电过程中不会发热，没有损耗适合做输电线，故错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．使用测电笔辨别火线和零线时，用手接触笔尾金属体，笔尖接触电线，氖管发光，表明检测的是火线，故错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．空气开关跳闸，可能是由于电路总功率过大或电路短路造成的，故错误。"
+    },
+    {
+     "step": 5,
+     "text": "故选A。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6da76f547bba42488d670f4d8132d94c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "图所示的电路中，R_{1}=R_{2}=10Ω，电源电压恒定。​​​​​​​‌闭合开关S，电路正常工作，两表指针均有明显偏转。以下说法不正确的是（      ）",
+   "options": [],
+   "answer": {
+    "value": "C",
+    "values": [
+     "C"
+    ],
+    "expected": "C",
+    "reference": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由电路图可知，该电路为R_{1}、R_{2}的串联电路，电流表测该电路的电流，电压表测R_{1}两端的电压。"
+    },
+    {
+     "step": 2,
+     "text": "A．若R_{2}断路，此时电路处于断路状态，电流表为0，电压表左侧电路断开，电压表的示数为0。故A正确，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "B．若R_{1}断路，此时电路处于断路状态，电流表为0，电压表测量电源电压，指针有明显偏转。故B正确，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "C．若R_{1}被短接，则此时电压表测导线的电压，示数会变为0，根据串联电路的电阻特点可知，电路的总电阻变小，由 $I=\\frac {U}{R}$ 可知，电路的电流变大，即电流表示数变大。故C错误，符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "D．若R_{2}被短接，此时电路为R_{1}的简单电路，根据串联电路的电阻特点可知，电路的总电阻变小，由 $I=\\frac {U}{R}$ 可知，电路的电流变大，即电流表示数变大。由于短接R_{2}后电路中只有一个R_{1}，其两端的电压等于电源电压，所以短接R_{2}后电压表的示数会变大。故D正确，不符合题意。"
+    },
+    {
+     "step": 6,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d207b03802f14818a2367c37325d5143",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电路总电压不变．当只闭合开关S_{1}、S_{3}，滑动变阻器的滑片P滑至最左端时，电路消耗的总功率为10W，电流表A的示数为I_{1}，电压表的示数为U_{1}；​​​​​​​‌当只断开开关S_{1}，滑片P滑至最右端时，电流表A的示数为I_{2}，电压表的示数为U_{2}：当只闭合开关S_{1}，滑片P仍在最右端时，电流表A_{1}的示数为I_{3}，电压表的示数为U_{3}．若I_{1}：I_{2}=5：3，U_{2}：U_{3}=3：5．则下列结论错误的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "I_{2}：I_{3}=3：2"
+    },
+    {
+     "key": "B",
+     "text": "U_{1}：U_{3}=4：3"
+    },
+    {
+     "key": "C",
+     "text": "电路的最大功率与最小功率之比为5：2"
+    },
+    {
+     "key": "D",
+     "text": "该电路的最小功率为4W"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由电路图可知：只闭合开关S_{1}、S_{3}，滑动变阻器的滑片P在最左端时，只有R_{1}接入电路，等效电路图如图1所示；"
+    },
+    {
+     "step": 3,
+     "text": "则  ${\\rm I_{1}=}\\frac {U}{R{{}_{1}}}$     U_{1}=U"
+    },
+    {
+     "step": 4,
+     "text": "只断开开关S_{1}，滑片P移至最右端时，R_{1}和R_{2}串联接入电路，等效电路图如图2所示；"
+    },
+    {
+     "step": 6,
+     "text": "则 ${\\rm I_{2}=}\\frac {U}{R{{}_{1}}+R{{}_{2}}}$       ${\\rm U_{2}=}\\frac {R{{}_{2}}}{R{{}_{1}}+R{{}_{2}}}\\times U$"
+    },
+    {
+     "step": 7,
+     "text": "只闭合开关S_{1}，滑片P仍在最右端时，R_{1}、R_{2}和R_{3}串联接入电路，等效电路图如图3所示；"
+    },
+    {
+     "step": 9,
+     "text": "则 ${\\rm I_{3}=}\\frac {U}{R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}$     ${\\rm U_{3}=}\\frac {R{{}_{1}}+R{{}_{2}}}{R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}\\times U$     I_{1}：I_{2}=5：3   即  $\\frac {\\frac {U}{R{{}_{1}}}}{\\frac {U}{R{{}_{1}}+R{{}_{2}}}}=\\frac {5}{3}$  解得 ${\\rm R_{2}=}\\frac {2}{3}{\\rm R_{1}}$  ----①"
+    },
+    {
+     "step": 10,
+     "text": "U_{2}：U_{3}=3：5 即 $\\frac {\\frac {R{{}_{2}}}{R{{}_{1}}+R{{}_{2}}}\\times U}{\\frac {R{{}_{1}}+R{{}_{2}}}{R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}\\times U}=\\frac {3}{5}$ ————②    由①②得， ${\\rm R_{3}=}\\frac {5}{6}{\\rm R_{1}}$ ;"
+    },
+    {
+     "step": 11,
+     "text": "A. $\\frac {I{{}_{2}}}{I{{}_{3}}}=\\frac {\\frac {U}{R{{}_{1}}+R{{}_{2}}}}{\\frac {U}{R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}}=\\frac {R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}{R{{}_{1}}+R{{}_{2}}}=\\frac {\\frac {15R{{}_{1}}}{6}}{\\frac {5}{3}R{{}_{1}}}=\\frac {3}{2}$   故A 正确；B. $\\frac {U{{}_{1}}}{U{{}_{3}}}=\\frac {U}{\\frac {R{{}_{1}}+R{{}_{2}}}{R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}\\times U}=\\frac {R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}{R{{}_{1}}+R{{}_{2}}}=\\frac {\\frac {15R{{}_{1}}}{6}}{\\frac {5}{3}R{{}_{1}}}=\\frac {3}{2}$  , 故B错误；C.电路的最大功率为 ${\\rm P_{1}=}\\frac {U{^{2}}}{R{{}_{1}}}$ 电路的最小功率为 ${\\rm P_{3}=}\\frac {U{^{2}}}{R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}$      $\\frac {P{{}_{1}}}{P{{}_{3}}}=\\frac {\\frac {U{^{2}}}{R{{}_{1}}}}{\\frac {U{^{2}}}{R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}}=\\frac {R{{}_{1}}+R{{}_{2}}+R{{}_{3}}}{R{{}_{1}}}=\\frac {\\frac {15R{{}_{1}}}{6}}{R{{}_{1}}}=\\frac {5}{2}$   , 故C 正确；D.P_{1}=10W 由C可知 ${\\rm P_{3}=}\\frac {2}{5}{\\rm P_{1}=4W}$  即该电路的最小功率为4W ，故D 正确。"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7749ed8a75fb4054909a5ab199ceb690",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图是我国古代人民的智慧成果——舂米工具的示意图，杆AB可绕O点转动，脚踏B端可以使A端的石球升高，抬起脚，石球会落下击打稻谷。​​​​​​​‌若石球的体积为 $2\\times 10{^{3}}{\\rm{c}}{\\rm{m}}{^{3}}$ 、密度为 $2.5\\times 10{^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{^{3}}$ ，不计杆的自重和摩擦。g取 $10{\\rm{N}}/{\\rm{k}}{\\rm{g}}$ ，则下列说法正确的是（      ）",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．从图中可以看到，脚踏B端，脚对B端竖直向下的力为动力，石球对A端的拉力为阻力，动力臂为L_{1}=1m"
+    },
+    {
+     "step": 2,
+     "text": "阻力臂为L_{2}=0.4m"
+    },
+    {
+     "step": 3,
+     "text": "动力臂大于阻力臂，这杠杆为省力杠杆。杠杆是一种机械，使用任何机械都不省功，故A错误；"
+    },
+    {
+     "step": 4,
+     "text": "B．由题意可知，该石球的体积为"
+    },
+    {
+     "step": 5,
+     "text": "V=2×10^{3}cm^{3}=2×10^{-3}m^{3}"
+    },
+    {
+     "step": 6,
+     "text": "密度为ρ=2.5×10^{3}kg/m^{3}"
+    },
+    {
+     "step": 7,
+     "text": "则由 $ρ=\\frac {m}{V}$ 可得，该石球的质量为"
+    },
+    {
+     "step": 8,
+     "text": "$m=ρV=2.5\\times 10{^{3}}kg/{\\rm{m}}{^{3}}\\times 2\\times 10{^{-3}}{\\rm{m}}{^{3}}=5kg$"
+    },
+    {
+     "step": 9,
+     "text": "由 $G=mg$ 可得，石球受到的重力为"
+    },
+    {
+     "step": 10,
+     "text": "$G=mg=5kg\\times 10{\\rm{N}}/kg=50{\\rm{N}}$"
+    },
+    {
+     "step": 11,
+     "text": "将石球抬起，可把石球的运动状态看作平衡状态，杠杆对石球的拉力为50N，石球对杠杆的拉力也为50N，为阻力，F1为动力，根据杠杆的平衡条件，可得"
+    },
+    {
+     "step": 12,
+     "text": "F_{1}L_{1}=F_{2}L_{2}"
+    },
+    {
+     "step": 13,
+     "text": "代入数据可得 $F{{}_{1}}\\times 1{\\rm{m}}=50{\\rm{N}}\\times 0.4{\\rm{m}}$"
+    },
+    {
+     "step": 14,
+     "text": "解得F_{1}=20N"
+    },
+    {
+     "step": 15,
+     "text": "故BC错误；"
+    },
+    {
+     "step": 16,
+     "text": "D．由图可知，杆的重心与脚的位置在支点的同一侧，如果考虑杆重的话，根据杠杆的平衡条件可知"
+    },
+    {
+     "step": 17,
+     "text": "F_{1}L_{1}+G_{杆}×L_{杆}=F_{2}L_{2}则脚会更省力，故D正确。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_274804",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示是小明家卧室的一个插座\n家庭电路中，零线与火线之间的电压为______；\n他用试电笔测试插座的$$A$$孔，氖管发光，则$$A$$孔接的是______($$选填“火”或“零”$$)线。",
+   "options": [],
+   "answer": {
+    "value": "220V；；火。",
+    "values": [
+     "220V；",
+     "火。"
+    ],
+    "expected": "220V；；火。",
+    "reference": "220V；；火。"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_283479",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示电路，电源电压保持不变，$$R$$为定值电阻。闭合开关$$S$$，调节滑动变阻器$$R'$$，电流表示数从$$0.1A$$变为$$0.4A$$，电压表示数从$$8V$$变为$$2V$$。请回答：\n定值电阻$$R$$为______$$Ω$$\n滑动变阻器$$R'$$的电功率最大值为______$$W$$。",
+   "options": [],
+   "answer": {
+    "value": "20；1.25",
+    "values": [
+     "20",
+     "1.25"
+    ],
+    "expected": "20；1.25",
+    "reference": "20；1.25"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_29",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示的电路，闭合开关$$S$$，灯$$L_{1}$$不发光，灯$$L_{2}$$发光，电流表无示数，电压表有示数$$.$$则电路故障可能是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$L_{1}$$被短路"
+    },
+    {
+     "key": "B",
+     "text": "$$L_{1}$$断路"
+    },
+    {
+     "key": "C",
+     "text": "$$L_{2}$$被短路"
+    },
+    {
+     "key": "D",
+     "text": "$$L_{2}$$断路"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A、如果$$L_{1}$$被短路不能发光，电源也会短路，会烧坏电源$$.$$不符合题意；B、如果$$L_{1}$$断路不能发光，电流表也断路无示数；$$L_{2}$$支路不受影响，$$L_{2}$$正常发光，电压表测量电源电压示数不变$$.$$符合题意；C、如果$$L_{2}$$被短路不能发光，电源也会短路，会烧坏电源$$.$$不符合题意；D、如果$$L_{2}$$断路不能发光$$.$$不符合题意．故选B．由图知，两只灯泡并联，电压表测量电源电压，电流表测量$$L_{1}$$支路电流．此题考查的是电路故障的判断，将每个选项代入题干，只要有一条与已知矛盾，此选项就是错误的．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_128",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示的电路中，闭合开关$$S_{1}$$、$$S_{2}$$，电流表、灯泡$$L_{1}$$和$$L_{2}$$均能正常工作。则下列说法正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "开关$$S_{1}$$、$$S_{2}$$都闭合，灯泡$$L_{1}$$和$$L_{2}$$并联"
+    },
+    {
+     "key": "B",
+     "text": "开关$$S_{1}$$闭合，$$S_{2}$$断开，电源外部电流流向为$$a→b→c→d$$"
+    },
+    {
+     "key": "C",
+     "text": "开关$$S_{1}$$、$$S_{2}$$都闭合，通过灯泡$$L_{1}$$的电流一定大于通过灯泡$$L_{2}$$的电流"
+    },
+    {
+     "key": "D",
+     "text": "闭合$$S_{1}$$、$$S_{2}$$中任意一个开关，都会有灯泡发光"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A、由电路图可知，开关$$S_{1}$$、$$S_{2}$$都闭合时，$$L_{1}$$与$$L_{2}$$首首相连、尾尾相连，则两灯是并联的，故A正确；B、由电路图可知，开关$$S_{1}$$闭合，$$S_{2}$$断开，电源外部电流流向为$$d→c→b→a$$，故B错误；C、开关$$S_{1}$$、$$S_{2}$$都闭合，$$L_{1}$$与$$L_{2}$$并联，由于不知道两灯泡的规格，所以不能判断通过灯泡$$L_{1}$$的电流与通过灯泡$$L_{2}$$电流的关系，故C错误；D、由图知，开关$$S_{1}$$在干路上，控制两盏灯，开关$$S_{2}$$控制灯泡$$L_{1}$$；只闭合$$S_{1}$$，灯泡$$L_{2}$$发光，$$S_{1}$$、$$S_{2}$$都闭合，两灯泡都发光，只闭合$$S_{2}$$时两灯泡都不发光，故D错误。故选：$$A$$。(1)把几个用电器首尾相接，连入电路是串联，串联电路中电流处处相等；把几个用电器首首相接、尾尾相接，再连入电路，就是并联，并联电路中，干路电流等于各支路电流之和；(2)在电源的外部，电流的方向是从电源的正极经过用电器回到负极；(3)串联电路电流处处相等，并联电路干路电流等于各支路电流的和；(4)并联电路干路开关控制所有用电器，支路开关控制本支路。本题考查了电路连接方式的判断，解决此类问题要结合串联电路和并联电路的特点选择合适的开关组合。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_289",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示是课本中的四个实验，关于其对应的实验结论，下列说法中正确的是($$　　$$)$$①$$甲图说明大气压强的存在$$②$$乙图说明重力势能可以转化为机械能$$③$$丙图说明通电导体在磁场受到力的作用$$④$$丁图说明电动机的工作原理",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$①③$$"
+    },
+    {
+     "key": "B",
+     "text": "$$②④$$"
+    },
+    {
+     "key": "C",
+     "text": "$$①②$$"
+    },
+    {
+     "key": "D",
+     "text": "只有$$③$$正确"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：$$①$$纸托住杯中的水，说明了大气压的存在；$$②$$滚摆是重力势能和动能相互转化的机械，通过实验可知重力势能和动能可以相互转化；$$③$$此装置有电源，是研究通电导体在磁场中受力的实验；$$④$$探究电磁感应现象时，将一个金属杆、开关和灵敏电流表连起来，让金属杆放在蹄形磁体的磁场中向各个方向运动，观察电流的指针偏转情况，看能否产生感应电流，这种现象叫电磁感应现象，发电机是利用电磁感应的原理。综上所述：$$①③$$正确，$$②④$$错误。故选：$$A$$。(1)生活中证明大气压的实例是非常多的，如：钢笔吸墨水、吸管吸饮料、纸托住杯中的水、吸盘吸在墙壁上等；(2)物体由于运动而具有的能叫动能，质量越大，速度越大，动能就越大；物体由于被举高而具有的能叫重力势能，质量越大，高度越高，重力势能就越大。(3)电流在磁场中会受到力的作用，因此通电导体会在磁场中发生运动，故可以利用该原理制成电动机，将电能转化为机械能。(4)闭合电路中的一部分导体在磁场中做切割磁感线运动时，导体中就会产生感应电流。物理学是以观察和实验为主的学科，很多的物理知识都来源于实验，在学习中应重视实验的学习，要牢记一些重要实验装置图。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_362",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图是探究电流通过导体时产生热量的多少与哪些因素有关的实验装置。两个透明容器中密封着等量的空气，下列说法错误的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "通电后透明容器中电阻丝的内能增大是通过做功方式改变的"
+    },
+    {
+     "key": "B",
+     "text": "$$U$$形管液面高度变化是因为透明容器中空气的温度发生了变化"
+    },
+    {
+     "key": "C",
+     "text": "只闭合开关$$S_{1}$$，该装置可以用来探究电流通过导体产生的热量跟电阻大小的关系"
+    },
+    {
+     "key": "D",
+     "text": "闭合开关$$S_{1}$$和$$S_{2}$$，该装置可以用来探究电流通过电阻产生的热量跟电流大小的关系"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A、电流通过电阻丝时，电流会做功，电能转化为内能，使得电阻丝的内能变大，故A正确；B、电流通过导体产生热量的多少不能直接观察，但容器中空气的温度变化导致容器中空气体积的变化，即可以通过液面高度差的变化来反映，这种研究方法叫转换法，故B正确；C、只闭合开关$$S_{1}$$时，容器中的电阻丝串联起来接到电源两端，通过他们的电流$$I$$与通电时间$$t$$相同，左边容器中的电阻小于右边容器中的电阻，即这是探究电流产生的热量与电阻大小的关系，故C正确；D、闭合开关$$S_{1}$$和$$S_{2}$$，右边的两个电阻并联后，又与左边的电阻串联，根据串、并联电路的电流特点可知，通过$$R_{1}$$和$$R_{2}$$的电流是不同的，由于它们的电阻不同，所以无法探究电阻产生的热量跟电流大小的关系，故D错误。故选：$$D$$。(1)改变内能的方法有两个：做功和热传递；(2)电流通过导体产生热量的多少不能直接观察，但气体温度的变化可以通过液面高度差的变化来反映，这种研究方法叫转换法；(3)只闭合开关$$S_{1}$$时该电路为串联电路，据此分析；(4)闭合开关$$S_{1}$$和$$S_{2}$$，该电路中通过两个电阻的电流是不同的，据此分析。此题主要考查的是学生对“电流通过导体产生的热量与电阻、电流的关系”实验的理解，注意控制变量法和转换法的运用是解决该题的关键。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_374",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "某同学在做“调节灯泡亮度”的电学实验时，电路如图所示，电源电压恒为$$4.5V$$，电压表量程“$$0～3V$$”，滑动变阻器规格“$$20Ω$$$$lA$$”，灯泡$$L$$标有“$$2.5V$$$$1.25W$$”字样($$忽略灯丝电阻变化$$)，在不损坏电路元件的情况下，下列判断不正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "电路中电流变化的范围是$$0.3A～0.5A$$"
+    },
+    {
+     "key": "B",
+     "text": "滑动变阻器阻值变化的范围是$$4Ω～10Ω$$"
+    },
+    {
+     "key": "C",
+     "text": "灯泡的最小功率是$$0.162W$$"
+    },
+    {
+     "key": "D",
+     "text": "该电路的最大功率是$$2.25W$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由电路图可知，灯泡$$L$$与滑动变阻器串联，电压表测滑动变阻器两端的电压。(1)灯泡正常发光时的电压为$$2.5V$$，功率为$$1.25W$$，由$$P=UI$$可得，灯泡正常发光时电路中的电流：$$I=I_{L}=\\dfrac{P_{L}}{U_{L}}=\\dfrac{1.25W}{2.5V}=0.5A$$，因串联电路中各处的电流相等，且滑动变阻器允许通过的最大电流为$$1A$$，所以，电路中的最大电流$$I_{大}=0.5A$$，此时电路的总功率最大，滑动变阻器接入电路中的电阻最小，则电路的最大电功率：$$P_{大}=UI_{大}=4.5V0.5A=2.25W$$，故D正确；由$$I=\\dfrac{U}{R}$$可得，灯泡的电阻和电路的总电阻分别为：$$R_{L}=\\dfrac{U_{L}}{I_{L}}=\\dfrac{2.5V}{0.5A}=5Ω$$，$$R=\\dfrac{U}{I_{{大}}}=\\dfrac{4.5V}{0.5A}=9Ω$$，因串联电路中总电阻等于各分电阻之和，所以，滑动变阻器接入电路的最小电阻：$$R_{滑小}=R-R_{L}=9Ω-5Ω=4Ω$$；(2)当电压表的示数$$U_{滑}=3V$$时，滑动变阻器接入电路中的电阻最大，电路中的电流最小，灯泡的功率最小，因串联电路中总电压等于各分电压之和，所以，此时灯泡两端的电压：$$U_{L}′=U-U_{滑大}=4.5V-3V=1.5V$$，电路中的最小电流：$$I_{小}=\\dfrac{U_{L}′}{R_{L}}=\\dfrac{1.5V}{5\\Omega}=0.3A$$，所以电路中电流变化的范围是$$0.3A～0.5A$$，故A正确；灯泡的最小功率：$$P_{L}′=U_{L}′I_{小}=1.5V0.3A=0.45W$$，故C错误；滑动变阻器接入电路中的最大阻值：$$R_{滑大}=\\dfrac{U_{{滑大}}}{I_{{小}}}=\\dfrac{3V}{0.3A}=10Ω$$，则滑动变阻器阻值变化的范围是$$4Ω～10Ω$$，故B正确。故选C。由电路图可知，灯泡与滑动变阻器串联，电压表测滑动变阻器两端的电压。(1)灯泡正常发光时的电压和额定电压相等，根据$$P=UI$$求出灯泡正常发光时的电流，根据串联电路的电流特点结合滑动变阻器允许通过的最大电流确定电路中的最大电流，此时电路的总功率最大，滑动变阻器接入电路中的电阻最小，根据$$P=UI$$求出电路的最大电功率，根据欧姆定律求出灯泡的电阻和电路中的总电阻，利用电阻的串联求出滑动变阻器接入电路中的最小阻值；(2)当电压表的示数最大时，电路中的电流最小，灯泡的功率最小，滑动变阻器接入电路中的电阻最大，利用欧姆定律求出灯泡的电阻，利用串联电路的电压特点求出灯泡两端的电压，利用欧姆定律求出电路中的电流，进一步求出电路中电流变化的范围，根据$$P=UI$$求出灯泡的最小功率，最后根据欧姆定律求出滑动变阻器接入电路中的最大阻值即可得出滑动变阻器阻值变化的范围。本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，关键是根据灯泡的额定电流确定电路中的最大电流和电压表的最大示数确定电路中的最小电流，并且要知道灯泡正常发光时的电压和额定电压相等。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_477",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "实验室常用电流表的结构如图所示，线圈与接线柱相连。当通以图示方向的电流时，线圈带动指针向右偏转。下列说法中正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "此电流表是根据电磁感应现象制成的"
+    },
+    {
+     "key": "B",
+     "text": "此电流表工作时将机械能转化为电能"
+    },
+    {
+     "key": "C",
+     "text": "当通以相反方向的电流时，电流表指针仍向右偏转"
+    },
+    {
+     "key": "D",
+     "text": "此电流表是利用通电线圈在磁场中受力转动的原理工作"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：A、电流表是利用通电线圈在磁场中受力转动的原理制成，不是利用了电磁感应现象，故A错误；B、电流表的原理与电动机相似，在工作过程中是将电能转化为机械能，故B错误；C、改变线圈中的电流方向，线圈转动方向会发生改变，当通以相反方向电流时，电流表指针将向左偏转，故C错误；D、电流表是利用通电线圈在磁场中受力转动的原理制成，线圈转动时带动指针转动，从而产生示数，故D正确。故选：$$D$$。首先利用图示的装置分析出其制成原理，即通电线圈在磁场中受力转动，线圈的转动可以带动指针的偏转，线圈受力方向与电流方向有关，这一过程中，将电能转化为机械能。在学过的测量工具或设备中，每个工具或设备都有自己的制成原理；对不同测量工具的制成原理，是一个热点题型，需要重点掌握。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_487",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小灯泡$$L$$的额定电压为$$3V$$，它的$$I-U$$图象如图甲所示。把小灯泡接入如图乙所示的电路中，先将滑动变阻器的滑片$$P$$移至$$B$$端，闭合开关$$S$$，电压表示数为$$1.5V$$；再将滑片$$P$$向左移动直到电压表示数为$$3V.$$已知电源电压恒定，滑动变阻器的铭牌标有“$$10Ω$$$$2A$$”。下列说法中错误的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "电源电压为$$4.5V$$"
+    },
+    {
+     "key": "B",
+     "text": "电路中消耗的最大功率为$$1.35W$$"
+    },
+    {
+     "key": "C",
+     "text": "小灯泡的额定功率为$$1.5W$$"
+    },
+    {
+     "key": "D",
+     "text": "小灯泡正常发光时，滑动变阻器消耗的电功率为$$0.75W$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由电路图可知，灯泡$$L$$与滑动变阻器串联，电压表测$$L$$两端的电压。(1)当滑动变阻器的滑片$$P$$移至$$B$$端时，滑动变阻器接入电路中的电阻最大，由图象可知，当电压表示数为$$1.5V$$时，电路中的电流$$I=0.3A$$，由$$I=\\dfrac{U}{R}$$可得，滑动变阻器两端的电压：$$U_{滑}=IR_{滑}=0.3A10Ω=3V$$，因串联电路中总电压等于各分电压之和，所以，电源的电压：$$U=U_{L}+U_{滑}=1.5V+3V=4.5V$$，故A正确；(2)由图象可知，灯泡两端的电压为$$3V$$时，电路中的电流$$I′=0.5A$$，因额定电压下灯泡的实际功率和额定功率相等，所以，灯泡的额定功率：$$P_{L额}=U_{L额}I′=3V0.5A=1.5W$$，故C正确；此时滑动变阻器两端的电压：$$U_{滑}′=U-U_{L额}=4.5V-3V=1.5V$$，滑动变阻器消耗的电功率：$$P_{滑}′=U_{滑}′I′=1.5V0.5A=0.75W$$，故D正确；此时电路中的电流最大，则电路中消耗的最大功率：$$P=UI′=4.5V0.5A=2.25W$$，故B错误。故选：$$B$$。由电路图可知，灯泡$$L$$与滑动变阻器串联，电压表测$$L$$两端的电压。(1)当滑动变阻器的滑片$$P$$移至$$B$$端时，滑动变阻器的最大阻值和灯泡串联，根据图象读出电路中的电流，根据欧姆定律求出滑动变阻器两端的电压，根据串联电路的电压特点求出电源的电压；(2)由图象可知电压表的示数为$$3V$$时对应的电流，根据$$P=UI$$求出灯泡的额定功率，根据串联电路的电压特点求出滑动变阻器两端的电压，根据$$P=UI$$求出此时滑动变阻器消耗的电功率，此时电路中的电流最大，再根据$$P=UI$$求出电路中消耗的最大功率。本题考查了串联电路的特点和欧姆定律、电功率公式的应用，从图象中获取有用的信息是关键。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_507",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图是研究巨磁电阻特性的原理示意图，实验发现，在闭合开$$S1$$、$$S2$$且滑片$$P$$向右滑动的过程中，指示灯明显变暗，这说明()",
+   "options": [
+    {
+     "key": "A",
+     "text": "电磁铁的磁性增强，电压表示数增大"
+    },
+    {
+     "key": "B",
+     "text": "流过灯泡的电流增大，电压表示数减小"
+    },
+    {
+     "key": "C",
+     "text": "电磁铁周围的磁场与条形磁铁的磁场相似"
+    },
+    {
+     "key": "D",
+     "text": "巨磁电阻的阻值随磁场的增强而减小"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】(1)电磁铁磁性强弱影响因素：电流大小、线圈匝数多少、有无铁芯$$.$$在电流和铁芯一定时，线圈的匝数越多，电磁铁磁性越强；在线圈和铁芯一定时，电流越大，电磁铁磁性越强；(2)滑片向右滑动过程中判断电流大小，判断电磁铁磁性强弱；指示灯变暗，判断右边电路电流大小，判断巨磁电阻阻值变化。本题由滑动变阻器滑片变化，判断电磁铁磁性变化；由指示灯亮度变化判断电流的变化，判断巨磁电阻阻值的变化；然后建立两者之间的关系是本题的重点。【解答】滑片$$P$$向右滑动过程中，滑动变阻器连入电路电阻增大，电磁铁电路电流变小，线圈和铁芯一定，电磁铁磁性越弱；右侧电路指示灯变暗，电流中的电流变小，电路电阻变大，所以巨磁电阻阻值变大，故巨磁电阻的阻值随磁场的减弱而增大，巨磁电阻的阻值随磁场的增强而减小；根据$$U=IR$$可知，灯泡两端的电压变小，巨磁电阻两端的电压变大，但不能说明故通电螺线管的磁场与条形磁铁的磁场相似D正确，ABC错误。故选D。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_535",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电源电压保持$$6V$$不变，电流表的量程为$$0-0.6A$$，电压表的量程为$$0-3V$$，定值电阻$$R_{1}$$的规格为“$$10Ω$$$$0.5A$$“，滑动变阻器$$R_{2}$$的规格为“$$20Ω$$$$1A$$”。现闭合开关$$S$$，为了保证电路及仪器的安全，在变阻器的滑片$$P$$移动的过程中，下列说法中正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "电流表示数允许的电流变化范围为$$0.2A-0.5A$$"
+    },
+    {
+     "key": "B",
+     "text": "电阻$$R_{1}$$消耗功率允许的变化范围为$$0.4W-0.9W$$"
+    },
+    {
+     "key": "C",
+     "text": "变阻器$$R_{2}$$接入电路的阻值允许变化范围为$$2Ω-20Ω$$"
+    },
+    {
+     "key": "D",
+     "text": "电路消耗总功率允许的变化范围为$$1.2W-3W$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：电源两端电压为$$6V$$保持不变，定值电阻为$$10Ω$$；由题意知，当电压表的最大测量值为$$3V$$时，此时定值电阻$$R_{1}$$两端的电压$$U_{1}=3V$$，电路中的电流$$I_{1}=I=I_{2}=\\dfrac{U_{1}}{R_{1}}=\\dfrac{3V}{10\\Omega}=0.3A0.6A$$，因此电路中的最大电流为$$0.3A$$；故滑动变阻器接入电路中的最小电阻$$R_{2}=\\dfrac{6V-3V}{0.3A}=10Ω$$；电路消耗的最大功率$$P=UI=6V0.3A=1.8W$$；电阻$$R_{1}$$消耗功率最大功率：$$P=UI=3V0.3A=0.9W.$$故ACD错误；当滑动变阻器接入电路中的电阻最大时，电路中的电流最小，即$$I_{1}′=\\dfrac{6V}{10\\Omega+20\\Omega}=0.2A$$，电阻$$R_{1}$$电路消耗的最小功率：$$P′=(I_{1}′)^{2}R_{1}=(0.2A)^{2}10Ω=0.4W$$。则电阻$$R_{1}$$消耗功率允许的变化范围为$$0.4W～0.9W$$；故B选项正确。故选：$$B$$。滑动变阻器$$R_{2}$$与定值电阻$$R_{1}$$串联，电压表测量定值电阻两端的电压，根据串联电路的分压原理($$电阻越大，电阻两端的电压越高$$)，当电压表的示数最小时，变阻器接入电路的电阻最大；当电流表的示数达到最大值时，变阻器接入电路的电阻最小；根据欧姆定律的应用可分别电路中的总电阻和滑动变阻器接入电路中的电阻值，同时可以确定电压表示数、电流表示数以及电路中总功率的变化。本题考查串联电路中电压、电流以及功率、滑动变阻器接入电路电阻的计算，注意求阻值范围时，根据电流表和电压表的最大值进行计算，并且会灵活运用欧姆定律。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_593",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示的实验或机器均改变了物体的内能，其中改变内能方法相同的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$A$$$$B$$$$C$$"
+    },
+    {
+     "key": "B",
+     "text": "$$B$$$$A$$$$D$$"
+    },
+    {
+     "key": "C",
+     "text": "$$B$$$$C$$$$D$$"
+    },
+    {
+     "key": "D",
+     "text": "$$A$$$$C$$$$D$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：$$A$$图中：观察水的沸腾，利用酒精灯加热，是通过热传递改变内能的过程；$$B$$图中：空气膨胀做功，推动塞子，空气的内能减少，是通过做功的方法使内能转化为机械能；$$C$$图中：用力将活塞迅速压下，压缩空气做功，是机械能转化为内能的过程；$$D$$图中：是内燃机压缩冲程，是活塞压缩工作物质做功，改变物质内能；综合上述$$BCD$$三实验改变内能方法相同．故选C．改变物体内能的两种方式：做功和热传递，做功是能量的转化，热传递是能量的转移$$.$$据此分析选择．本题从实验入手，考查改变物体内能的两种方式，注重了物理知识与生活的联系．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_616",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图甲所示电路，闭合开关后，两电流表指针偏转如图乙、丙所示，则电阻$$R_{1}$$、$$R_{2}$$之比为($$$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1∶2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2∶1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3∶1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$1∶3$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】由电路图可知，两电阻并联，电流表$$A_{1}$$测干路电流，$$A_{2}$$测$$R_{1}$$支路的电流，根据并联电路的电流特点确定两电流表的量程，并根据分度值读出其大小和求出通过$$R_{2}$$的电流，利用并联电路的电压特点和欧姆定律求出两电阻的阻值之比。本题考查了并联电路的特点和欧姆定律的应用，分清电路的连接方式和电流表量程的判读是解决本题的关键。【解答】由电路图可知，两电阻并联，电流表$$A_{1}$$测干路电流，$$A_{2}$$测$$R_{1}$$支路的电流，因为并联电路干路电流大于各支路电流之和，$$A_{1}$$指针比$$A_{2}$$指针偏转角度小，所以$$A_{1}$$的量程为$$0～3A$$，分度值为$$0.1A$$，干路电流$$I=1.5A$$，$$A_{2}$$的量程为$$0～0.6A$$，分度值为$$0.02A$$，通过$$R_{2}$$支路的电流$$I_{1}=0.5A$$，通过$$R_{2}$$的电流$$I_{2}=I-I_{1}=1.5A-0.5A=1A$$，因并联电路中各支路两端的电压相等，由$$I=\\dfrac{U}{R}$$可得：$$\\dfrac{{R}_{1}}{{R}_{2}}=\\dfrac{\\dfrac{U}{{I}_{1}}\\;}{\\dfrac{U}{{I}_{2}}\\;}=\\dfrac{{I}_{2}}{{I}_{1}}=\\dfrac{1A}{0.5A}=\\dfrac{2}{1}$$。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_733",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示电路的电源电压不变，当滑动变阻器的滑片$$P$$向右移动的过程中，下列说法正确的是(\\quad)",
+   "options": [
+    {
+     "key": "A",
+     "text": "电流表的示数变小"
+    },
+    {
+     "key": "B",
+     "text": "电压表的示数变大"
+    },
+    {
+     "key": "C",
+     "text": "灯泡变亮"
+    },
+    {
+     "key": "D",
+     "text": "电路的总功率变小"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由电路图可知，灯$$L$$和滑动变阻器并联，电压表测电源电压，电流表测通过灯$$L$$的电流，所以当滑动变阻器的滑片$$P$$向右移动时，电流表的示数不变，电压表的示数不变，灯泡的亮度不变，故$$A$$、$$B$$和$$C$$均错误；滑片$$P$$向右移动时，滑动变阻器接入电路的阻值变大，通过滑动变阻器的电流变小，所以干路电流变小，由$$P=UI$$可知，电路的总功率变小，故$$D$$正确。故选：$$D$$。由电路图可知，灯泡$$L$$与滑动变阻器$$R$$并联，电压表测电源的电压，电流表测通过$$L$$的电流，根据电源的电压可知滑片移动时电压表示数的变化，根据并联电路中各支路独立工作、互不影响可知通过$$L$$电流的变化；根据$$P=UI$$判定总功率的变化。本题考查了电路的动态分析，涉及到并联电路的特点的应用，分清电路的连接方式和电表所测的电路元件是关键。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_756",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "某同学将两个小灯泡按图的方式连入$$3V$$的电路中，闭合开关后，发现两灯都不亮，他猜想可能是开关接触不良$$.$$用电压表对电路进行了正确检测后，他判断出确实是开关$$S$$接触不良$$.$$在他的检测中，以下情况不可能出现的是($$设故障只有一处$$)($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "测量$$a$$、$$b$$间的电压是$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "测量$$c$$、$$d$$间的电压是$$3V$$"
+    },
+    {
+     "key": "C",
+     "text": "测量$$b$$、$$e$$间的电压是$$0$$"
+    },
+    {
+     "key": "D",
+     "text": "测量$$d$$、$$e$$间的电压是$$0$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：$$A$$、因为$$a$$、$$b$$之间是完好的，所以电压表并联在$$a$$、$$b$$两点时，电压表示数为$$0$$，不符合题意；B、因为$$c$$、$$d$$之间为电源，电源电压为$$3V$$，所以电压表接$$c$$、$$d$$两点时，示数为$$3V$$，不符合题意；C、因为$$b$$、$$e$$之间是完好的，所以电压表并联在$$b$$、$$e$$两点时，电压表示数为$$0$$，不符合题意；D、由于$$d$$、$$e$$之间是断路，当电压表并联在$$d$$、$$e$$两点时，电压表示数应该是$$3V$$而不是$$0$$，符合题意．故选D．由题意可知，电路中只有一处故障，是开关$$S$$接触不良，即开关处断路$$.$$那么用电压表检测时，如果电压表示数为$$0$$，说明电压表所测范围之内是完好的；如果电压表示数等于电源电压，则电压表所测范围之内是断路．在用电压表判断电路故障时，如果电压表示数为$$0$$，则电压表所测范围之内可能是短路或所测范围之外出现断路；如果电压表示数等于或接近电源电压，则电压表所测范围之内是断路或所测范围之外出现短路．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_869",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，$$S$$闭合时，电流表测量的是(\\quad)",
+   "options": [
+    {
+     "key": "A",
+     "text": "干路中的电流"
+    },
+    {
+     "key": "B",
+     "text": "$$L_{1}$$中的电流"
+    },
+    {
+     "key": "C",
+     "text": "$$L_{2}$$中的电流"
+    },
+    {
+     "key": "D",
+     "text": "以上说法都不对"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由电路图可知$$L_{1}$$与$$L_{2}$$并联，电流表串联在$$L_{2}$$的支路中，所以测量$$L_{2}$$的电流。故选：$$C$$。知道电流表与哪一个用电器串联，测量的就是通过哪一个用电器的电流，据此分析。此题主要考查电流表的使用，关键是知道电流表与哪一个用电器串联，则就是测量哪一个用电器的电流。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_1323",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示是小明同学设计的厨房天然气安全监控的电路图。电源电压不变，$$L$$为指示灯，$$R$$是用半导体材料制成的气敏电阻，其阻值随着天然气浓度的增大而减小。当厨房天然气浓度升高时，($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "指示灯变亮"
+    },
+    {
+     "key": "B",
+     "text": "指示灯变暗"
+    },
+    {
+     "key": "C",
+     "text": "电流表示数变大"
+    },
+    {
+     "key": "D",
+     "text": "电流表示数变小"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由电路图可知，指示灯与气敏电阻并联，并联电路互不影响，所以气敏电阻的变化对指示灯的亮度没有影响，亮度不变，故AB错误；气敏电阻的阻值会随天然气浓度的升高而减小，在厨房天然气浓度逐渐升高的过程中，气敏电阻的阻值逐渐减小，电源电压不变，由$$I=\\dfrac{U}{R}$$可知，气敏电阻所在支路的电流逐渐增大，即电流表示数变大，故C正确，D错误。故选：$$C$$。由电路图可知，指示灯与气敏电阻并联，电流表测气敏电阻中的电流。根据题意可知天然气浓度升高时气敏电阻阻值的变化，根据欧姆定律可知电路中电流的变化。本题考查了电路的动态分析，涉及到并联电路的特点和欧姆定律的应用，利用好“气敏电阻的阻值会随天然气浓度的升高而变小”是关键。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_1390",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，从甲地通过两条输电线向乙地用电户供电，若甲地电源电压恒为$$U$$，输电线的总电阻为$$r$$，当乙地用户用电时，下列说法正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "当用户使用的用电器增多时，用电器两端的电压升高"
+    },
+    {
+     "key": "B",
+     "text": "当用户使用的用电器增多时，输电线上因发热而损失的功率增大"
+    },
+    {
+     "key": "C",
+     "text": "用户使用的用电器两端电压为$$U$$"
+    },
+    {
+     "key": "D",
+     "text": "输电线上消耗的电功率为$$\\dfrac{U^{2}}{r}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：$$AB.$$当用户使用的用电器增多时，干路中的电流变大，根据$$U=IR$$可知，导线分担的电压变大，根据串联电路的电压规律可知，用电器两端的电压减小；干路中的电流变大，根据公式$$P=I^{2}R$$可知，输电线上因发热而损失的功率增大，故A错误、B正确；C.由于导线有一定的电阻，根据$$U=IR$$可知，导线会分担一定的电压，所以用户使用的用电器两端电压要小于电源电压$$U$$，故C错误；D.由于导线的电阻较小，其分担的电压$$U_{r}$$要远小于电源电压$$U$$，输电线上消耗的电功率为$$\\dfrac{U_{r}^{2}}{r}$$，故D错误．故选B．(1)当用户使用的用电器增多时，干路中的电流变大，根据欧姆定律可知导线分得的电压变化，根据串联电路的电压特点可知用电器两端的电压变化，根据$$P=I^{2}R$$判断输电线上因发热而损失的功率变化；(2)根据串联电路的电压规律分析用户使用的用电器两端电压的大小；(3)根据公式$$P=\\dfrac{U^{2}}{R}$$分析输电线上消耗的电功率的大小．本题主要考查串联电路特点的理解以及对于电功率公式和焦耳定律公式的理解和掌握，注意导线与用电器之间是串联的，本题将知识应用实际生活中是能力的体现．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_1448",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示电路中，电源电压保持不变，$$R$$为定值电阻，当开关闭合时，标有“$$6V$$，$$2W$$”的小灯泡$$L$$刚好正常发光；若保持$$R$$不变，将$$L$$换成另一只标有“$$6V$$，$$3W$$”的小灯泡，闭合开关后，小灯泡消耗的实际功率为($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "大于$$3W$$"
+    },
+    {
+     "key": "B",
+     "text": "等于$$3W$$"
+    },
+    {
+     "key": "C",
+     "text": "小于$$3W$$"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据公式$$R=\\dfrac{U^{2}}{P}$$可知，当电压相同时，电功率越大，电阻越小；所以“$$6V3W$$”的灯泡电阻比“$$6V2W$$”灯泡电阻小；根据串联电路电阻的分压特点可知，改接后，灯泡两端的电压变小，小于$$6V$$，所以这只灯泡消耗的功率小于$$3W$$．故选C．灯泡的实际功率是由灯泡两端的实际电压决定的，根据公式$$R=\\dfrac{U^{2}}{P}$$可知两灯泡电阻的大小；根据电阻的串联可知电路中总电阻的变化，根据串联电路电阻的分压特点可知灯泡两端电压的变化，进而得出答案．本题考查电功率的计算，串联电路的电压规律，欧姆定律的应用，解决本题的关键是判断定值电阻的电压变化．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_1630",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小高同学在做电学实验时，按如图所示电路图连接电路，电源电压不变，闭合开关$$S$$后，灯$$L_{1}$$、$$L_{2}$$都发光，一段时间后。其中一盏灯突然熄灭，而电流表、电压表的示数都不变．产生这一现象的原因是(\\quad)",
+   "options": [
+    {
+     "key": "A",
+     "text": "灯$$L_{1}$$短路"
+    },
+    {
+     "key": "B",
+     "text": "灯$$L_{2}$$短路"
+    },
+    {
+     "key": "C",
+     "text": "灯$$L_{1}$$断路"
+    },
+    {
+     "key": "D",
+     "text": "灯$$L_{2}$$断路"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】电流表测量$$L_{2}$$的电流，电压表可测电源电压，若一灯灭了，而两个电表示数不变，则是$$L_{1}$$断路了。本题考查了电路故障的判断．在判断故障时，电压表的示数的变化很关键，若电压表有示数，说明电压表与电源能相通，若无示数，说明电压表与电源不能相通。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_1727",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示是小刚同学测定小灯泡电功率的电路图，当闭合开关时，发现灯$$L$$不亮，电流表有明显示数，电压表示数为零，若故障只出现在灯$$L$$和变阻器$$R$$中的一处，则下列判断正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "灯$$L$$断路"
+    },
+    {
+     "key": "B",
+     "text": "灯$$L$$短路"
+    },
+    {
+     "key": "C",
+     "text": "变阻器$$R$$断路"
+    },
+    {
+     "key": "D",
+     "text": "变阻器$$R$$短路"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：小灯泡不发光说明灯泡短路或灯泡断路或滑动变阻器断路，电流表有示数，安说明电路不可能是断路，是短路，滑动变阻器短路时，灯泡会发光，故电路中存在的故障可能是小灯泡短路，电压表测量的是一段导线两端的电压，电压为$$0$$，故B正确。故选：$$B$$。小灯泡不发光说明灯泡短路或电路中电流过小或电路某处断路。本题利用了串联电路的电流特点分析电路故障，属于基础知识。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_1832",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电源电压为$$6V$$，$$R_{1}=3Ω$$，$$R_{2}=6Ω.$$闭合开关$$S$$，下列说法正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "通过$$R_{1}$$的电流为$$1A$$"
+    },
+    {
+     "key": "B",
+     "text": "干路中的电流为$$3A$$"
+    },
+    {
+     "key": "C",
+     "text": "$$R_{1}$$两端的电压为$$2V$$"
+    },
+    {
+     "key": "D",
+     "text": "电路的总电阻为$$9Ω$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由电路图可知，$$R_{1}$$与$$R_{2}$$并联，电流表测干路电流，因并联电路中各支路两端的电压，所以，$$R_{1}$$两端的电压：$$U_{1}=U_{2}=U=6V$$，故C错误；通过两电阻的电流分别为：$$I_{1}=\\dfrac{U_{1}}{R_{1}}=\\dfrac{6V}{3\\Omega}=2A$$，$$I_{2}=\\dfrac{U_{2}}{R_{2}}=\\dfrac{6V}{6\\Omega}=1A$$，故A错误；因并联电路中干路电流等于各支路电流之和，所以，干路中的电流：$$I=I_{1}+I_{2}=2A+1A=3A$$，故B正确；电路的总电阻：$$R=\\dfrac{U}{I}=\\dfrac{6V}{3A}=2Ω$$，故D错误。故选：$$B$$。由电路图可知，$$R_{1}$$与$$R_{2}$$并联，电流表测干路电流，根据并联电路的电压特点可知两电阻两端的电压，根据欧姆定律求出通过两电阻的电流，利用并联电路的电流特点求出干路电流，再根据欧姆定律求出电路的总电阻。本题考查了并联电路的特点和欧姆定律的应用，是一道较为简答的应用题。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_2021",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示的电路中电源两极间电压不变．闭合开关，滑片$$P$$向$$b$$端滑动的过程中，观察到的现象是(\\quad)",
+   "options": [
+    {
+     "key": "A",
+     "text": "电流表、电压表示数均减小"
+    },
+    {
+     "key": "B",
+     "text": "电流表、电压表示数均增大"
+    },
+    {
+     "key": "C",
+     "text": "电流表示数增大，电压表示数减小"
+    },
+    {
+     "key": "D",
+     "text": "电流表示数减小，电压表示数增大"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】电压表测滑动变阻器的电压，滑动变阻器与电阻是串联，当滑片向$$b$$移动时，电阻变大，电流变小，由串联电路特点可得出电表的示数的变化。本题利用了串联电路的电流、电压特点和欧姆定律分析动态电路问题。串联电路中总电压等于各个用电器的电压之和，当一个电压变小时，另一个用电器的电压要变大。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_71346",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示电路，电源电压不变，小灯泡标有“$$6V3W$$”字样，闭合开关后，当滑片$$P$$移至某一位置时，小灯泡恰好正常发光，此时滑动变阻器消耗的功率为$$P_{1}$$；当滑片$$P$$移至某一端点时，电流表示数为$$0.3A$$，电压表示数变化了$$3V$$。此时滑动变阻器消耗的功率为$$P_{2}$$，且$$P_{1}$$：$$P_{2}=5$$：$$6$$，则：\n前后两次电流大小之比为______；\n电源电压的大小为______；\n滑动变阻器消耗的功率由$$P_{1}$$变为$$P_{2}$$的过程中，小灯泡消耗的功率变化了______$$W$$。（$$灯泡电阻随温度变化而变化的$$）",
+   "options": [],
+   "answer": {
+    "value": "5:3；39V；2.1",
+    "values": [
+     "5:3",
+     "39V",
+     "2.1"
+    ],
+    "expected": "5:3；39V；2.1",
+    "reference": "5:3；39V；2.1"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_130590",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图（甲）所示是测量定值电阻Rx阻值的实验电路。请回答：\n连好电路后闭合开关，发现电流表无示数、电压表有示数，则电路的故障可能是______。\n排除故障后，移动滑动变阻器的滑片，当电压表的示数为2.4V时，电流表的示数如图（乙）所示，则通过电阻Rx的电流为______A，Rx的阻值为______Ω。\n另有同学们设计了下列二种测量方案，方案中定值电阻的阻值为R0。①方案一的电路中，闭合开关S，如果电压表V1和V2的读数分别为U1和U2，则电阻Rx的阻值表达式为Rx=______；②方案二的电路中，将S接到a时，读出电流表的示数I1；再将S接到b，读出电流表的示数I2；由I2Rx=I1R0可得Rx=I1R0/I2．你认为二种方案中可行的为______（填①或②），理由为______。",
+   "options": [],
+   "answer": {
+    "value": "Rx断路；0.24；10；$$\\frac{U_{2}R_{0}}{U_{1}}$$；①；由于方案②中，开关由a改接到b过程中，电路电流发生变化，滑动变阻器两端电压变化，定值电阻与待测电阻两端电压不相等。",
+    "values": [
+     "Rx断路",
+     "0.24；10",
+     "$$\\frac{U_{2}R_{0}}{U_{1}}$$；①；由于方案②中，开关由a改接到b过程中，电路电流发生变化，滑动变阻器两端电压变化，定值电阻与待测电阻两端电压不相等。"
+    ],
+    "expected": "Rx断路；0.24；10；$$\\frac{U_{2}R_{0}}{U_{1}}$$；①；由于方案②中，开关由a改接到b过程中，电路电流发生变化，滑动变阻器两端电压变化，定值电阻与待测电阻两端电压不相等。",
+    "reference": "Rx断路；0.24；10；$$\\frac{U_{2}R_{0}}{U_{1}}$$；①；由于方案②中，开关由a改接到b过程中，电路电流发生变化，滑动变阻器两端电压变化，定值电阻与待测电阻两端电压不相等。"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_130073",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图甲所示的电路，滑动变阻器铭牌上标有“？1A”，电流表所用的量程为0～3A，两个电压表的量程均为0～15V.当只闭合开关S时，滑动变阻器滑片在最右端时，滑动变阻器的功率为P1，向左端逐渐调节滑片直至灯泡正常发光，此时滑动变阻器接入阻值为最大阻值的0.2倍，滑动变阻器的功率为P2，P1：P2=64：45，电流表与两电压表示数变化如图乙所示，\n则灯泡的额定功率为______W，\n闭合三个开关，将滑动变阻器滑片调至最右端后，电流表示数为0.9A.若任意闭合开关，保证电路中有电流且电路安全，则整个电路最大功率与最小功率的比值为______。",
+   "options": [],
+   "answer": {
+    "value": "310W；3",
+    "values": [
+     "310W",
+     "3"
+    ],
+    "expected": "310W；3",
+    "reference": "310W；3"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_168",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示电路，电源两端的电压为$$12V$$，且保持不变$$.$$滑动变阻器$${R}_{1}$$的最大阻值为$$10$$$$Ω$$，电流表量程为$$0-0.6A$$，电压表的量程为$$0-3V$$闭合开关$$S$$，为保证两块电表均不超量程工作，定值电阻$${R}_{2}$$的阻值至少为",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$40$$$$Ω$$"
+    },
+    {
+     "key": "B",
+     "text": "$$30$$$$Ω$$"
+    },
+    {
+     "key": "C",
+     "text": "$$20$$$$Ω$$"
+    },
+    {
+     "key": "D",
+     "text": "$$10$$$$Ω$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】根据电压表量程和电流表的量程确定电路中的最大电流；然后结合串联电路的特点和欧姆定律的应用计算定值电阻$$R_{2}$$的最小阻值。本题考查了串联电路的特点和欧姆定律的计算，关键是根据电流表和电压表的最大值计算电路能正常工作时电路中的最大电流。【解答】当滑动变阻器接入电路的阻值为$$10Ω$$，电压表的示数为$$3V$$时，电路中的最大电流$$I=\\dfrac{U}{R}=\\dfrac{3V}{10Ω}=0.3A0.6A$$，所以电路中的最大电流为$$0.3A$$；根据公式$$I=\\dfrac{U}{R}$$，并且串联电路中，串联电路两端电压等于各部分电压之和，则定值电阻$$R_{2}$$的最小阻值$${R}_{2}=\\dfrac{{U}_{2}}{I}=\\dfrac{12V-3V}{0.3A}=30Ω$$。故选B。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_839",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电路的电源电压不变，闭合开关$$S$$，电路正常工作，一段时间后，发现两个电压表的示数相同，则()",
+   "options": [
+    {
+     "key": "A",
+     "text": "灯$$L$$可能变亮"
+    },
+    {
+     "key": "B",
+     "text": "灯$$L$$一定熄灭"
+    },
+    {
+     "key": "C",
+     "text": "电阻$$R$$一定断路"
+    },
+    {
+     "key": "D",
+     "text": "电阻$$R$$可能短路"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】分析电路图，电阻和灯泡串联，电压表$$V_{2}$$测量的是串联电路两端的总电压($$电源电压$$)，电压表$$V_{1}$$测量的是电阻两端的电压；电压表$$V_{2}$$测量的是串联电路两端的总电压($$电源电压$$)，无论灯和电阻发生什么故障，其示数不变；电路工作一段时间后，两表示数相同，说明电压表$$V_{1}$$两接线柱与电源两极相连；然后根据短路和断路故障进行分析。电路故障在灯或电阻上，了解各元件现象的变化、短路或断路对电路的影响是本题的关键。【解答】电压表$$V_{2}$$测量的是串联电路两端的总电压($$电源电压$$)，无论灯和电阻发生什么故障，其示数不变；电路工作一段时间后，两表示数相同，说明电压表$$V_{1}$$两接线柱与电源两极相连；因此故障可能为灯泡$$L$$短路或电阻$$R$$断路，即灯泡一定熄灭。故选B。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_1790",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示的电路中，电源电压保持不变。闭合开关$$S$$，移动滑片，使电压表$$V_{1}$$示数与电压表$$V_{2}$$示数之比为$$2$$：$$1$$，此时$$R_{2}$$的功率为$$P1$$；再次移动滑片，使电压表$$V_{1}$$示数与电压表$$V_{2}$$示数之比为$$1$$：$$2$$，此时$$R_{2}$$的功率为$$P_{2}$$，则$$P_{1}$$：$$P_{2}$$为($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$：$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$：$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$：$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4$$：$$1$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：在第$$1$$种情况下，$$R_{2}$$两端的电压$$U_{21}=\\dfrac{1}{2+1}U=\\dfrac{U}{3}$$，$$R_{1}$$两端的电压为$$U_{11}=U-\\dfrac{U}{3}=\\dfrac{2U}{3}$$；在第$$2$$种情况下，$$R_{2}$$两端的电压$$U_{22}=\\dfrac{2}{1+2}U=\\dfrac{2U}{3}$$，$$R_{1}$$的电压为$$U_{12}=U-\\dfrac{2U}{3}=\\dfrac{U}{3}$$，根据电阻不变时，通过的电流与电压成正比，所以，两种情况下通过$$R_{1}$$的电流之比$$\\dfrac{I_{11}}{I_{12}}=\\dfrac{U_{11}}{U_{12}}=\\dfrac{2}{1}$$，即两种情况下通过$$R_{2}$$的电流之比；$$\\dfrac{P_{1}}{P_{2}}=\\dfrac{U_{21}I_{11}}{U_{22}\\timesI_{12}}=\\dfrac{1}{2}\\dfrac{2}{1}=\\dfrac{1}{1}$$。故选：$$C$$。首先求出两种情况下$$R_{2}$$的电压之比，根据串联电路电压的特点，求出$$R_{1}$$的电压之比，即可求出通过定值电阻$$R1$$的电流之比，即通过$$R_{2}$$的电流之比，根据$$P=UI$$可求两种情况下$$R_{2}$$的电功率之比。本题关键是正确选择电功率的计算公式求比例，并要熟练运用串联电路电压的特点和电流的特点及在电阻不变时，电流与电压的关系即可迅速得出正确答案。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_29b2cdfaa6c7e8173211bb907df1d047",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电源电压为4.5V保持不变，电压表的量程为0~3V，电流表的量程为0~0.6V，滑动变阻器R的规格是“25Ω  1A”，灯泡L上标有“2.5V  1.25W”的字样。若闭合开关S，在保证电路安全的情况下，忽略温度对灯丝电阻的影响，则下列说法正确的是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小灯泡的电阻为 $2 \\Omega$"
+    },
+    {
+     "key": "B",
+     "text": "电流表的示数变化范围是 $0.15 \\sim 0.5 \\mathrm{~A}$"
+    },
+    {
+     "key": "C",
+     "text": "滑动变阻器允许调节的阻值范围是 $5 \\sim 25 \\Omega$"
+    },
+    {
+     "key": "D",
+     "text": "电路消耗的最大总功率为 $2.7 \\mathrm{~W}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解析】\n【详解】如图所示电路, 灯泡和滑动变阻器串联, 电压表测量灯泡的电压, 电流表测量串联电路中的电流;\nA. 灯泡标有 “ $2.5 \\mathrm{~V} 1.25 \\mathrm{~W}$ ” 字样, 则灯泡的电阻为\n$$\nR_{\\mathrm{L}}=\\frac{U^2}{P_{\\text {额 }}}=\\frac{(2.5 \\mathrm{~V})^2}{1.25 \\mathrm{~W}}=5 \\Omega\n$$\n故 A 错误;\nB. 当滑动变阻器接入阻值最大时, 电路中电流最小, 此时电路中的最大电阻为\n$$\nR_{\\text {最大 }}=R_{\\text {骴大 }}+R_{\\mathrm{L}}=25 \\Omega+5 \\Omega=30 \\Omega\n$$\n此时电路中的最小电流为:\n$$\nI_{\\text {小 }}=\\frac{U}{R_{\\text {最大 }}}=\\frac{4.5 \\mathrm{~V}}{30 \\Omega}=0.15 \\mathrm{~A}\n$$\n在保证电路安全的情况下, 灯泡两端的电压不能超过额定电压, 此时电路中的电流最大, 最大电流为\n$$\nI_{\\mathrm{L}}=\\frac{P}{U}=\\frac{1.25 \\mathrm{~W}}{2.5 \\mathrm{~V}}=0.5 \\mathrm{~A}\n$$\n电流表的示数变化范围是 $0.15 \\sim 0.5 \\mathrm{~A}$, 故 B 正确;\nC. 当滑动变阻器接入阻值最大时, 电路中电流最小, 滑动变阻器允许调节的最大阻值为 $25 \\Omega$; 电路中电流 最大时, 滑动变阻器的最小值\n$$\nR_{\\text {最小 }}=\\frac{U-U_{\\mathrm{L}}}{I_{\\mathrm{L}}}=\\frac{4.5 \\mathrm{~V}-2.5 \\mathrm{~V}}{0.5 \\mathrm{~A}}=4 \\Omega\n$$\n滑动变阻器允许调节的阻值范围是 $4 \\sim 25 \\Omega$, 故 C 错误。\nD . 电源电压不变, 电路中电流最大时, 电路消耗的总功率最大, 最大功率为\n$$\nP_{\\text {大 }}=U I_{\\mathrm{L}}=4.5 \\mathrm{~V} \\times 0.5 \\mathrm{~A}=2.25 \\mathrm{~W}\n$$\n故 D 错误。\n故选 B。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_54b4464648f797d05c151c8d68861763",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小明同学在“制作、研究电磁铁”的过程中，使用两个相同的大铁钉绕制成电磁铁进行实验，如图所示，下列说法正确的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "电磁铁能吸引的大头针越多，表明它的磁性越强"
+    },
+    {
+     "key": "B",
+     "text": "B线圈的匝数多，通过B线圈的电流小于通过A线圈的电流"
+    },
+    {
+     "key": "C",
+     "text": "要使电磁铁磁性增强，应将滑动变阻器的滑片尸向右移动"
+    },
+    {
+     "key": "D",
+     "text": "若将两电磁铁上部靠近，会相互吸引"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_e0b4c563c3976542a69d3dffa8bd2872",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在如图所示的电路中，两只电流表的规格相同，电流表有两个量程$(0 \\sim 0.6 \\mathrm{~A}$ 以及 $0 \\sim 3 \\mathrm{~A})$. 闭合开关 $\\mathrm{S}$, 电阻 $\\mathrm{R}_{1}$ 与 $\\mathrm{R}_{2}$ 均有电流流过，两只电流表的指针偏转角度相同，则 $\\mathrm{R}_{1}$ 与 $\\mathrm{R}_{2}$ 的比值为（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$1: 5$"
+    },
+    {
+     "key": "B",
+     "text": "$5: 1$"
+    },
+    {
+     "key": "C",
+     "text": "$1: 4$"
+    },
+    {
+     "key": "D",
+     "text": "$4: 1$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_35bd83afe538ad85e5b2d623a80441d0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电源两端电压保持不变，闭合开关S，将滑动变阻器的滑片适当左移，下列说法正确的是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "电流表A1示数不变、电流表A2示数变小"
+    },
+    {
+     "key": "B",
+     "text": "电流表A1示数变大、电压表V示数不变"
+    },
+    {
+     "key": "C",
+     "text": "电流表A2示数变大、电压表V示数变小"
+    },
+    {
+     "key": "D",
+     "text": "电流表A2示数变大、电压表V示数不变"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解析】\n【详解】如图，小灯泡与滑动变阻器并联，电流表A1测量通过小灯泡的电流，电流表A2测量干路电流；在滑动变阻器的滑片向左移动的过程中，小灯泡所在的支路两端的电压为电源电压保持不变（并联电路各支路两端的电压均等于电源电压），故通过小灯泡的电流不变，即电流表A1的示数不变；滑动变阻器所在的支路电阻变小，电流变大，故干路的电流变大（并联电路中干路电流等于各支路电流之和），即电流表A2的示数变大；电压表V测量电源电压保持不变。\n故选D。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_66e93991a88050560f1216374add6351",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "10．下图为田湾核电站发电流程图。在核电站的发电过程中，核能的获取途径及能量转化顺序正确的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "聚变；核能→内能→化学能→电能"
+    },
+    {
+     "key": "B",
+     "text": "聚变；核能→内能→机械能→电能"
+    },
+    {
+     "key": "C",
+     "text": "裂变；核能→内能→机械能→电能"
+    },
+    {
+     "key": "D",
+     "text": "裂变；核能→内能→化学能→电能"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_e22ad4e0a298998fc8219399c95a1bff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示的电路中, 电源电压 $U$ 保持不变。\n①只闭合开关 $\\mathrm{S}$ 和 $\\mathrm{S}_3$, 调节滑动变阻器的滑片, 当电流表的示数为 $0.2 \\mathrm{~A}$ 时, 电压表 $\\mathrm{V}_2$ 的示数为 $1 \\mathrm{~V}$;\n嗯嗯只闭合开关 $\\mathrm{S}$ 和 $\\mathrm{S}_2$, 电压表 $\\mathrm{V}_1$ 和 $\\mathrm{V}_2$ 的示数分别为 $U_1$ 和 $U_2$, 电流表的示数为 $I_1$;\n③只闭合开关 $\\mathrm{S} 、 \\mathrm{~S}_1$ 和 $\\mathrm{S}_3$, 将滑片移动到最左端时, 电流表的示数为 $I_2$, 此时电路的功率为 $P_1$; 保持滑片 位置不变, 再闭合开关 $\\mathrm{S}_2$, 电流表的示数变化了 $0.2 \\mathrm{~A}$ 。此时电路的功率为 $P_2$;\n已知 $I_1: I_2=1: 9, U_1: U_2=1: 2$, 下列说法正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$U=6 \\mathrm{~V}$"
+    },
+    {
+     "key": "B",
+     "text": "$I_1=0.1 \\mathrm{~A}$"
+    },
+    {
+     "key": "C",
+     "text": "$R_2=10 \\Omega$"
+    },
+    {
+     "key": "D",
+     "text": "$P_1: P_2=7: 9$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解析】\n【详解】只闭合开关 $\\mathrm{S}$ 和 $\\mathrm{S}_3$ 时, $R_1$ 与滑动变阻器串联, 此时滑动变阻器接入电路电阻\n$$\nR=\\frac{U_P}{I}=\\frac{1 \\mathrm{~V}}{0.2 \\mathrm{~A}}=5 \\Omega\n$$\n电源电压\n$$\nU=I \\times\\left(R_1+R\\right)=0.2 \\mathrm{~A} \\times\\left(R_1+5 \\Omega\\right)\n$$\n只闭合开关 $\\mathrm{S}$ 和 $\\mathrm{S}_2, R_1 、 R_2 、 R_3$ 串联, 电压表 $\\mathrm{V}_1$ 测量 $R_1$ 两端电压, $\\mathrm{V}_2$ 测量 $R_2$ 和 $R_3$ 的电压, 则\n$$\n\\begin{gathered}\nU_1=I_1 R_1 \\\\\nU_2=I_1 \\times\\left(R_2+R_3\\right)\n\\end{gathered}\n$$\n因为 $U_1: U_2=1: 2$, 则\n$$\n\\begin{gathered}\n2 R_1=R_2+R_3 \\cdots \\cdots② \\\\\nI_1=\\frac{U}{R_1+R_2+R_3} \\cdots \\cdots③\n\\end{gathered}\n$$\n只闭合开关 $\\mathrm{S} 、 \\mathrm{~S}_1$ 和 $\\mathrm{S}_3$, 将滑片移动到最左端时, $R_1$ 与 $R_2$ 并联则\n$$\nI_2=\\frac{U}{R_1}+\\frac{U}{R_2} \\cdots \\cdots④\n$$\n因为 $I_1: I_2=1: 9$ 则\n$$\n\\frac{U}{R_1+R_2+R_3}:\\left(\\frac{U}{R 1}+\\frac{U}{R 2}\\right)=1: 9\n$$\n化简可得\n$$\n\\frac{R_1 R_2}{\\left(R_1+R_2+R_3\\right) \\times\\left(R_1+R_2\\right)}=\\frac{1}{9} \\cdots \\cdots \\text { (5) }\n$$\n联立①⑤可得\n$$\nR_1=2 R_2, \\quad R_3=3 R_2\n$$\n则\n$$\nR_3=\\frac{3}{2} R_1\n$$\n保持滑片位置不变, 再闭合开关 $\\mathrm{S}_2, R_1 、 R_2 、 R_3$ 并联则通过 $R_3$ 的电流为 $0.2 \\mathrm{~A}$, 则\n$$\nU=0.2 \\mathrm{~A} \\times R_3=0.2 \\mathrm{~A} \\times \\frac{3}{2} R_1 \\cdots \\cdots⑥\n$$\n由①⑥联立可得\n$$\nU=3 \\mathrm{~V} ; \\quad R_1=10 \\Omega\n$$\n则\n$$\n\\begin{gathered}\nR_2=\\frac{1}{2} R_1=5 \\Omega ; \\quad R_3=\\frac{3}{2} R_1=15 \\Omega \\\\\nI_1=\\frac{U}{R_1+R_2+R_3}=\\frac{3 \\mathrm{~V}}{10 \\Omega+5 \\Omega+15 \\Omega}=0.1 \\mathrm{~A} \\\\\nI_2=\\frac{U}{R_1}+\\frac{U}{R_2}=\\frac{3 \\mathrm{~V}}{10 \\Omega}+\\frac{3 \\mathrm{~V}}{5 \\Omega}=0.9 \\mathrm{~A} \\\\\nP_1: P_2=U I_1: U I_2=I_1: I_2=0.1 \\mathrm{~A}: 0.9 \\mathrm{~A}=1: 9\n\\end{gathered}\n$$\n故选 B。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_c72086a1259f61722d90ca17f3d08de6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图 10 所示电路, 电阻 $\\mathrm{R}_{1}$ 标有 “ $6 \\Omega \\quad 1 \\mathrm{~A}$ ”, $\\mathrm{R}_{2}$ 标有 “ $3 \\Omega$ 1. $2 \\mathrm{~A}$ ”, 电流 表 $\\mathrm{A}_{1} 、 \\mathrm{~A}_{2}$ 的量程均为 $0 \\sim 3 \\mathrm{~A}$, 电压表量程 $0 \\sim 15 \\mathrm{~V}$, 在 $\\mathrm{a} 、 \\mathrm{~b}$ 间接入电压可调的直 流电源. 闭合开关 $\\mathrm{S}$ 后, 为保证 $\\mathrm{R}_{1} 、 \\mathrm{R}_{2}$ 均不损坏, 则允许加的电源电压和通过 电流表 $\\mathrm{A}_{1}$ 的电流不得超过（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$9 \\mathrm{~V} 1 \\mathrm{~A}$"
+    },
+    {
+     "key": "B",
+     "text": "$36 \\mathrm{~V}$ $18 \\mathrm{~A}$"
+    },
+    {
+     "key": "C",
+     "text": "$9.6 \\mathrm{~V} \\quad 1 \\mathrm{~A}$"
+    },
+    {
+     "key": "D",
+     "text": "$3.6 \\mathrm{~V}$ $0.6 \\mathrm{~A}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_dfb49b1b44890ad953539f4b657fb0de",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在图 3 所示的电路中, 闭合开关 $\\mathrm{S}$, 能用电压表测量 $\\mathrm{L}_{1}$ 两端电压的正确电路是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "(A)"
+    },
+    {
+     "key": "B",
+     "text": "(B)"
+    },
+    {
+     "key": "C",
+     "text": "(C)"
+    },
+    {
+     "key": "D",
+     "text": "(D)"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_937701d7ac0fb4120667a4fa5b906c0d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "用图示装置探究导体在磁场中运动时产生感应电流的条件, 实验时蹄形磁体保持静止, 导体棒 $a b$ 处在 坚直向下的磁场中。下列操作中能使灵敏电流计的指针发生偏转的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "导体棒 $a b$ 保持静止"
+    },
+    {
+     "key": "B",
+     "text": "导体棒 $a b$ 向左运动"
+    },
+    {
+     "key": "C",
+     "text": "导体棒 $a b$ 坚直向下运动"
+    },
+    {
+     "key": "D",
+     "text": "导体棒 $a b$ 坚直向上运动"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【详解】A. 导体棒 $a b$ 保持静止, 没有切割磁感线, 故不会产生感应电流, 故 A 不符合题意;\nB. 导体棒 $a b$ 向左运动, 切割了磁感线会产生感应电流, 故 B 符合题意;\nC. 导体棒 $a b$ 坚直向下运动, 没有切割磁感线, 故不会产生感应电流, 故 C 不符合题意;\nD. 导体棒 $a b$ 坚直向上运动, 没有切割磁感线, 故不会产生感应电流, 故D 不符合题意。\n故选 B。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_c4fa158e07931db8bc6f49077005a1ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "3．把两种不同的金属片插入柠檬，制成“水果电池”．用电压表测量水果电池的电压，如图2所示．下列说法正确的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "金属片B是水果电池的正极"
+    },
+    {
+     "key": "B",
+     "text": "水果电池把化学能转化为电能"
+    },
+    {
+     "key": "C",
+     "text": "水果电池把内能转化为电能"
+    },
+    {
+     "key": "D",
+     "text": "水果电池把电能转化为化学能"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_382",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示的电路中，$$S_{1}$$闭合$$S_{2}$$断开时，甲、乙是电流表，$$I_{甲}︰I_{乙}=1︰4$$，此时电路的总功率为$$P_{1}$$；当$$S_{1}$$、$$S_{2}$$都闭合时，甲、乙是电压表，此时电路的总功率为$$P_{2}$$，则下列说法正确的是($$$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "电阻大小之比$$R_{1}︰R_{2}=3︰1$$"
+    },
+    {
+     "key": "B",
+     "text": "当$$S_{1}$$闭合、$$S_{2}$$断开时，通过$$R_{1}$$和$$R_{2}$$电流之比为$$I_{1}︰I_{2}=3︰1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$S_{1}$$、$$S_{2}$$闭合时，甲乙电压表示数之比$$U_{甲}︰U_{乙}=3︰1$$"
+    },
+    {
+     "key": "D",
+     "text": "总功率之比$$P_{1}︰P_{2}=16︰3$$"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】(1)当$$S_{1}$$闭合$$S_{2}$$断开时，$$R_{1}$$、$$R_{2}$$并联，甲测$$R_{2}$$支路电流，乙测干路电流，已知甲、乙两电流表的示数之比，根据并联电路电流特点求出通过$$R_{1}$$和$$R_{2}$$的电流之比，根据欧姆定律求出电阻之比．(2)当$$S_{1}$$、$$S_{2}$$都闭合时，甲、乙都是电压表，$$R_{1}$$、$$R_{2}$$串联，甲电压表测电源的电压，乙电压表测$$R_{2}$$两端的电压，根据串联电路电流特点和欧姆定律求出两电表示数之比；(3)根据$$P=\\dfrac{\\;{U}^{_{2}}}{R}$$求出总功率之比。本题考查了串联电路和并联电路的特点，以及欧姆定律的灵活运用，关键是开关闭合和断开时电路串并联的判断。【解答】(1)当$$S_{1}$$闭合$$S_{2}$$断开时，$$R_{1}$$、$$R_{2}$$并联，甲测$$R_{2}$$支路电流，乙测干路电流，则$$I_{甲}=I_{2}$$，$$I_{乙}=I_{1}+I_{2}$$，$$\\because I_{甲}$$：$$I_{乙}=1$$：$$4$$，$$\\therefore I_{2}$$：(I_{1}+I_{2})=1$$：$$4$$，$$\\therefore I_{1}$$：$$I_{2}=3$$：$$1$$，故B正确；$$\\because U_{1}=U_{2}$$，$$\\therefore $$由欧姆定律得：$${R}_{1}：{R}_{2}=\\dfrac{\\;{U}_{1}}{{I}_{1}}：\\dfrac{{U}_{2}}{\\;{I}_{2}\\;}={I}_{2}：{I}_{1}=1：3$$，故A错误；(2)当$$S_{1}$$、$$S_{2}$$都闭合时，甲、乙都是电压表，$$R_{1}$$、$$R_{2}$$串联，甲电压表测电源的电压，乙电压表测$$R_{2}$$两端的电压，$$\\because $$串联电路中电流处处相等，$$\\therefore $$根据欧姆定律得：甲电压表示数$$U_{甲}′=I(R_{1}+R_{2})，乙电压表示数$$U_{乙}′=IR_{2}$$，$$\\therefore U_{甲}′$$：$$U_{乙}′=I(R_{1}+R_{2})：$$IR_{2}=(R_{1}+R_{2})：$$R_{2}=(1+3)：$$3=4$$：$$3$$，故C错误；(3)\\because {P}_{1}=\\dfrac{\\;{U}^{_{2}}}{\\;{R}_{1}}+\\dfrac{{U}^{_{2}}\\;}{{R}_{2}}$$，$${P}_{2}=\\dfrac{{U}^{_{2}}}{{R}_{1}+{R}_{2}}\\;$$，$$\\therefore \\dfrac{{P}_{1}}{{P}_{2}}=\\dfrac{\\dfrac{{U}^{2}}{{R}_{1}}+\\dfrac{{U}^{2}}{{R}_{2}}}{\\dfrac{{U}^{2}}{{R}_{1}+{R}_{2}}}=\\dfrac{({R}_{1}+{R}_{2}{)}^{2}}{{R}_{1}{R}_{2}}=\\dfrac{(1+3{)}^{2}}{13}=\\dfrac{16}{3}$$。故选BD。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_1958",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，是某家庭电路的一部分，下列说法正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "电冰箱接入三孔插座后电灯与电冰箱是串联"
+    },
+    {
+     "key": "B",
+     "text": "电冰箱的三脚插头接入电路能保证其外壳接地"
+    },
+    {
+     "key": "C",
+     "text": "为用电安全，应在甲处安装电灯，乙处安装开关"
+    },
+    {
+     "key": "D",
+     "text": "站在地上的人若用手直接接触$$A$$点，会有触电危险"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：$$A$$、由于并联电路中的各个用电器是互不影响的，所以电冰箱接入三孔插座后电灯与电冰箱是并联的，故A错误；B、电冰箱接入三孔插座能使电冰箱金属外壳接地，防止由于冰箱的外壳带电而使得人发生触电事故，故B正确；C、在家庭电路中，为了安全，一般把开关接在火线和用电器之间，故甲处接开关，乙处接灯，故C错误；D、站在地上的人接触$$A$$点($$火线$$)是会触电的，故D正确；故选：$$BD$$。根据家庭电路的各设备安装顺序、开关、电灯、插座的正确安装方法等知识逐个分析判断即可解决。知道并理解家庭电路的组成是解决该题的关键。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  },
+  {
+   "idempotency_key": "cmmu:physics_2119",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，电源两端电压保持$$12V$$不变，小灯泡$$L$$上标有“$$6V3W$$”字样，滑动变阻器最大电阻值$$R=60Ω$$，不考虑灯丝电阻随温度的变化，下列说法正确的是($$　　$$)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$S$$闭合后，使电压表的示数减小$$1V$$，小灯泡$$L$$两端的电压就增加$$1V$$"
+    },
+    {
+     "key": "B",
+     "text": "小灯泡$$L$$正常发光时，变阻器$$R$$消耗的电功率为$$3W$$"
+    },
+    {
+     "key": "C",
+     "text": "$$S$$闭合后，小灯泡$$L$$的最小实际电功率为$$1W$$"
+    },
+    {
+     "key": "D",
+     "text": "开关$$S$$断开时，电压表的示数为$$12V$$"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)S$$闭合后，滑动变阻器与灯泡串联，电压表测灯泡$$L$$两端的电压。$$①$$当电压表的示数减少$$1V$$，则小灯泡$$L$$两端的电压就减小$$1V$$，故A错误；$$②$$灯泡正常发光时的电压$$U_{L}=6V$$，功率$$P_{L}=3W$$，因串联电路中各处的电流相等，所以，由$$P=UI$$可得，电路中的电流：$$I=I_{L}=\\dfrac{P_{L}}{U_{L}}=\\dfrac{3W}{6V}=0.5A$$，由$$I=\\dfrac{U}{R}$$可得，灯泡的电阻：$$R_{L}=\\dfrac{U_{L}}{I_{L}}=\\dfrac{6V}{0.5A}=12Ω$$，因串联电路中总电压等于各分电压之和，所以，滑动变阻器两端的电压：$$U_{R}=U-U_{L}=12V-6V=6V$$，变阻器$$R$$消耗的电功率：$$P_{R}=U_{R}I=6V0.5A=3W$$，故B正确；$$③$$当滑动变阻器接入电路中的电阻最大时，灯泡的实际功率最小，因串联电路中总电阻等于各分电阻之和，所以，电路中的最小电流：$$I_{min}=\\dfrac{U}{R_{L}+R_{max}}=\\dfrac{12V}{12\\Omega+60\\Omega}=\\dfrac{1}{6}A$$，灯泡的最小电功率：$$P_{Lmin}=(I_{min})^{2}R_{L}=(\\dfrac{1}{6}A)^{2}12Ω≈0.33W$$，故C错误；(2)开关$$S$$断开时，电压表测电源的电压，则电压表的示数为$$12V$$，故D正确。故选：$$BD$$。(1)当$$S$$闭合后，滑动变阻器与灯泡串联，电压表测灯泡两端的电压：$$①$$电压表示数的变化和灯泡两端的电压变化相同；$$②$$灯泡正常发光时的电压和额定电压相等，根据串联电路的电流特点和$$P=UI$$求出电路中的电流，利用欧姆定律求出灯泡的电阻，根据串联电路的电压特点求出变阻器两端的电压，利用$$P=UI$$求出变阻器$$R$$消耗的电功率；$$③$$当滑动变阻器接入电路中的电阻最大时，灯泡的实际功率最小，根据电阻的串联和欧姆定律求出电路中的电流，再根据$$P=I^{2}R$$求出灯泡的最小实际电功率；(2)当开关$$S$$断开时，电路断路，电压表测电源的电压。本题考查了串联电路的特点和欧姆定律、电功率公式的灵活应用，知道灯泡正常发光时的电压和额定电压相等以及滑动变阻器接入电路中的电阻最大时灯泡的实际功率最小是关键。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMMU",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "未分单元",
+    "grade_inferred": true,
+    "image_required": true,
+    "license": "Apache-2.0",
+    "homepage": "https://huggingface.co/datasets/BAAI/CMMU"
+   }
+  }
+ ]
+}

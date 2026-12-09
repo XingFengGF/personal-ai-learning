@@ -1,0 +1,1240 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:743972f4ac3d4cf9b359279aba13cbc0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某校了解学生午餐排队情况，发现学生排队累计的人数 $y$ （人）随时间 $x$ （分钟）的变化情况满足关系式 $y=ax{^{2}}+bx$ ，其中 $0\\leqslant x\\leqslant 15$ ． $y$ 与 $x$ 的部分对应值如下表：时间 $x$ （分钟）012…累计人数 $y$ （人）058112…（1）求 $y$ 与 $x$ 之间的函数解析式；​​​​​​​‌（2）若食堂就餐排队窗口每分钟可减少排队人数32人，求排队等待的学生人数最多时有多少人？（排队等待的学生人数＝排队累计的人数减少的排队人数）（3）排队等待5分钟后，为减少排队等候时间，食堂临时增加就餐排队窗口，现每分钟可减少排队人数48人，再过分钟后刚好不再出现排队等待的情况．",
+   "options": [],
+   "answer": {
+    "value": "（1）y=-2x^{2}+60x；（2）98人；（3）5",
+    "values": [
+     "（1）y=-2x^{2}+60x；（2）98人；（3）5"
+    ],
+    "expected": "（1）y=-2x^{2}+60x；（2）98人；（3）5",
+    "reference": "（1）y=-2x^{2}+60x；（2）98人；（3）5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由题意得 $\\begin{cases}a+b=58\\\\4a+2b=112\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得： $\\begin{cases}a=-2\\\\b=60\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴y与x之间的函数解析式为y=-2x^{2}+60x；"
+    },
+    {
+     "step": 4,
+     "text": "（2）设第x分钟时排队等待的学生人数为z人，由题意得："
+    },
+    {
+     "step": 5,
+     "text": "z=y-32x"
+    },
+    {
+     "step": 6,
+     "text": "=-2x^{2}+60x-32x"
+    },
+    {
+     "step": 7,
+     "text": "=-2x^{2}+28x"
+    },
+    {
+     "step": 8,
+     "text": "=-2（x-7）^{2}+98，"
+    },
+    {
+     "step": 9,
+     "text": "∵-2＜0，"
+    },
+    {
+     "step": 10,
+     "text": "∴当x=7时，z的最大值为98，"
+    },
+    {
+     "step": 11,
+     "text": "∴排队等待的学生人数最多时有98人；"
+    },
+    {
+     "step": 12,
+     "text": "（3）由题意得："
+    },
+    {
+     "step": 13,
+     "text": "y=-2x^{2}+60x-32×5-48（x-5）"
+    },
+    {
+     "step": 14,
+     "text": "=-2x^{2}+60x-160-48x+240"
+    },
+    {
+     "step": 15,
+     "text": "=-2x^{2}+12x+80"
+    },
+    {
+     "step": 16,
+     "text": "=-2（x-3）^{2}+98，其中5⩽x⩽15，"
+    },
+    {
+     "step": 17,
+     "text": "当y=0时，-2（x-3）^{2}+98=0，"
+    },
+    {
+     "step": 18,
+     "text": "解得x_{1}=10，x_{2}=-4（不合题意，舍去），"
+    },
+    {
+     "step": 19,
+     "text": "10-5=5（分钟），"
+    },
+    {
+     "step": 20,
+     "text": "故答案为：5．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "其他问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a0a1c95912aa485698dcdedf9beaf323",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一个农民想要沿着围墙的一侧围出一块矩形的土地，而栅栏构成另外三边．农民将把75段4米长的直栅栏拼在一起来建造，每段栅栏不可分割，且所有栅栏全部用完．设这个矩形地块的 $BC$ 长为 $x$ 米，矩形面积为 $y$ 平方米．(1)求 $y$ 关于 $x$ 的函数表达式；​​​​​​​‌(2)考虑到围出矩形的每段栅栏不可分割，当 $x$ 取何值时，所围矩形土地的面积最大．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-\\frac {1}{2}x{^{2}}+150x$(2) $x=148$ 或 $x=152$",
+    "values": [
+     "(1) $y=-\\frac {1}{2}x{^{2}}+150x$(2) $x=148$ 或 $x=152$"
+    ],
+    "expected": "(1) $y=-\\frac {1}{2}x{^{2}}+150x$(2) $x=148$ 或 $x=152$",
+    "reference": "(1) $y=-\\frac {1}{2}x{^{2}}+150x$(2) $x=148$ 或 $x=152$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设这个矩形地块的 $BC$ 长为 $x$ 米，矩形面积为 $y$ 平方米．则 $AB=\\frac {75\\times 4-x}{2}$ 米，根据题意可得，"
+    },
+    {
+     "step": 2,
+     "text": "$y=x\\cdot \\frac {75\\times 4-x}{2}=-\\frac {1}{2}x{^{2}}+150x$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB=\\frac {75\\times 4-x}{2}>0$ 且 $x>0$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $0<x<300$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $y$ 关于 $x$ 的函数表达式为 $y=-\\frac {1}{2}x{^{2}}+150x\\left ({0<x<300}\\right )$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2） $y=-\\frac {1}{2}x{^{2}}+150x=-\\frac {1}{2}{\\left({x-150}\\right)^{2}}+11250$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $-\\frac {1}{2}<0$ ，每段栅栏不可分割，"
+    },
+    {
+     "step": 8,
+     "text": "∴当 $x=37\\times 4=148$ 或 $x=38\\times 4=152$ 时，y有最大值，最大值为 $y=-\\frac {1}{2}\\times 4+11250=11248$ ，"
+    },
+    {
+     "step": 9,
+     "text": "答：当 $x=148$ 或 $x=152$ 时，所围矩形土地的面积最大．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "图形问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cbc861c2db4f4cb3a3a622c54c1eed08",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "对于二次函数 $y=a{\\left({x-1}\\right)^{2}}-a-3\\left ({a>0}\\right )$ ．(1)若二次函数的图象经过了 $\\left ({2,-5}\\right )$ ， $\\left ({1,-4}\\right )$ ， $\\left ({-1,-6}\\right )$ 三点中的某一个点．①判定该二次函数的图象应经过上述三点中的哪一个点，并说明理由．②当 $x\\geqslant m$ 时，该函数的最小值是 $-3$ ，求m的值．(2)若二次函数的图象经过点 $\\left ({n,p}\\right )$ ， $\\left ({n+3,q}\\right )$ ，求当 $p<q$ 时，n的取值范围．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)① $\\left ({1,-4}\\right )$ ，见解析；② $m=2$(2) $n>-0.5$",
+    "values": [
+     "(1)① $\\left ({1,-4}\\right )$ ，见解析；② $m=2$(2) $n>-0.5$"
+    ],
+    "expected": "(1)① $\\left ({1,-4}\\right )$ ，见解析；② $m=2$(2) $n>-0.5$",
+    "reference": "(1)① $\\left ({1,-4}\\right )$ ，见解析；② $m=2$(2) $n>-0.5$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①当 $x=2$ 时， $y=a-a-3=-3\\ne -5$ ，不合题意，舍去；"
+    },
+    {
+     "step": 2,
+     "text": "当 $x=1$ 时， $-a-3=-4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $a=1$ ，符合题意，"
+    },
+    {
+     "step": 4,
+     "text": "这时二次函数的表达式是 $y{\\rm{=}}x{^{{{2}}}}-{{2}}x-{{3}}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "当 $x=-1$ 时， $y=4a-a-3=3a-3=-6$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $a=-1<0$ ，不合题意，舍去；"
+    },
+    {
+     "step": 7,
+     "text": "∴二次函数的图象应经过 $\\left ({1,-4}\\right )$ ；"
+    },
+    {
+     "step": 8,
+     "text": "②∵二次函数 $y{\\rm{=}}x{^{{{2}}}}-{{2}}x-{{3}}$ 的图象开口向上，对称轴是直线 $x=1$ ，与y轴交于点 $\\left ({0,-3}\\right )$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴当 $x>1$ 时，y随x的增大而增大，点 $\\left ({0,-3}\\right )$ 关于直线 $x=1$ 的对称点为 $\\left ({2,-3}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵当 $x\\geqslant m$ 时，该函数的最小值是 $-3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $m=2$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2）解：当 $x=n$ 时代入： $p=an{^{2}}-2an-3$ ，"
+    },
+    {
+     "step": 13,
+     "text": "当 $x=n+3$ 时代入： $q=a{\\left({n+3}\\right)^{2}}-2a\\left ({n+3}\\right )-3$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $q=an{^{2}}+4an+3a-3$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $p-q=-6an-3a=-3a\\left ({2n+1}\\right )<0$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $a>0$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $2n+1>0$ 即 $n>-0.5$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "二次函数的综合"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:346ca07a112f44a2a3f919d9506a3147",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，学校要在校园内建一个矩形的开心农场，其中一边 $AD$ 是围墙，且 $AD$ 的长不能超过 $28{\\rm{m}}$ ，其余三边 $AB$ ， $BC$ ， $CD$ 用 $60{\\rm{m}}$ 长的铁质栅栏．有下列结论：① $AB$ 的长可以为 $15{\\rm{m}}$ ；​​​​​​​‌②当农场 $ABCD$ 面积为 $200{\\rm{m}}{^{2}}$ 时，满足条件的 $AB$ 的长只有一个值；③农场 $ABCD$ 面积的最大值为 $450{\\rm{m}}{^{2}}$ ；④若把农场的形状改成半圆形，且直径一侧利用已有围墙，则农场的面积可以超过 $560{\\rm{m}}{^{2}}$ ．其中，正确结论的是．(只需填序号)",
+   "options": [],
+   "answer": {
+    "value": "②④/④②",
+    "expected": "②④/④②"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设 $AD$ 边长为 $x$   $m,$ 则 $AB$ 边长为长为 $\\frac {60-x}{2}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "当 $AB=15$ 时， $\\frac {60-x}{2}=15$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $x=30$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because AD$ 的长不能超过 $28{\\rm{m}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore x\\leqslant 28$ ，"
+    },
+    {
+     "step": 6,
+     "text": "故①不正确．"
+    },
+    {
+     "step": 7,
+     "text": "$\\because $ 菜园 $ABCD$ 面积为 $200{\\rm{m}}{^{2}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore x\\cdot \\frac {60-x}{2}=200$ ．"
+    },
+    {
+     "step": 9,
+     "text": "解得： $x=30\\pm 10\\sqrt {5}$ ．"
+    },
+    {
+     "step": 10,
+     "text": "又 $x\\leqslant 28$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $  $x=30-10\\sqrt {5}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 满足条件的 $AB$ 的长只有一个值，故②正确．"
+    },
+    {
+     "step": 13,
+     "text": "由题意，设矩形菜园的面积为 $y{\\rm{\\;}}{\\rm{m}}{^{2}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "根据题意得： $y=x\\cdot \\frac {60-x}{2}=-\\frac {1}{2}{\\left({x-30}\\right)^{2}}+450$"
+    },
+    {
+     "step": 15,
+     "text": "$\\because -\\frac {1}{2}<0$ ， $x\\leqslant 28$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 当 $x=28$ 时， $y$ 有最大值，最大值为 $448{\\rm{m}}{^{2}}$ 不可能为 $450{\\rm{m}}{^{2}}$ ．"
+    },
+    {
+     "step": 17,
+     "text": "故③不正确．"
+    },
+    {
+     "step": 18,
+     "text": "$\\because $ 直径一侧是围墙，当直径取最大值 $28$ 时，半圆的弧长为 $\\frac {1}{2}π\\times 28<60$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $ 设沿 $AD$ 方向栅栏延伸 $a$ 米，则 $\\frac {1}{2}π\\left ({28+a}\\right )=60-a$"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore a\\approx 10.2$ ．"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $ 农场的最大面积为 $\\frac {1}{2}π{\\left({28+a}\\right)^{2}}\\approx 573>560$ ．"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 农场的面积可以超过 $560{\\rm{m}}{^{2}}$"
+    },
+    {
+     "step": 23,
+     "text": "故④正确．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "因式分解法解一元二次方程",
+     "图形问题",
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f1db98f4eb0b45eaa46c9b4c45802431",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "一大型商场经营某种品牌商品，该商品的进价为每件3元，根据市场调查发现销售量y（件）与售价 $x$ （元/件）（ $x$ 为正整数）之间满足一次函数关系：$x$ （元/件）456$y$ （件）1000095009000（1）求 $y$ 与 $x$ 的函数关系式（不求自变量的取值范围）；​​​​​​​‌（2）在销售过程中要求销售单价不低于成本价，且不高于15元/件．若某一周该商品的销售量不少于6000件，求这一周该商场销售这种商品获得的最大利润及此时的销售单价分别为多少元？",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=-500x+12000$ ；（2）一周该商场销售这种商品获得的最大利润为54000元，销售单价分别为12元",
+    "values": [
+     "（1） $y=-500x+12000$ ；（2）一周该商场销售这种商品获得的最大利润为54000元，销售单价分别为12元"
+    ],
+    "expected": "（1） $y=-500x+12000$ ；（2）一周该商场销售这种商品获得的最大利润为54000元，销售单价分别为12元",
+    "reference": "（1） $y=-500x+12000$ ；（2）一周该商场销售这种商品获得的最大利润为54000元，销售单价分别为12元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设 $y$ 和 $x$ 的函数表达式为 $y=kx+b$ ，"
+    },
+    {
+     "step": 2,
+     "text": "则 $\\begin{cases}10000=4k+b\\\\9500=5k+b\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $\\begin{cases}k=-500\\\\b=12000\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故 $y$ 和 $x$ 的函数表达式为 $y=-500x+12000$ ；．"
+    },
+    {
+     "step": 5,
+     "text": "（2）设这一周该商场销售这种商品的利润为 $w$ 元，"
+    },
+    {
+     "step": 6,
+     "text": "由题意得： $\\begin{cases}3\\leqslant x\\leqslant 15\\\\-500x+120000\\geqslant 6000\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $3\\leqslant x\\leqslant 12$ ，"
+    },
+    {
+     "step": 8,
+     "text": "这一周该商场销售这种商品获得利润： $w=y\\left ({x-3}\\right )=\\left ({-500x+12000}\\right )\\left ({x-3}\\right )=-500x{^{2}}+13500x-36000$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $w=-500{\\left({x-\\frac {27}{2}}\\right)^{2}}+55125\\leqslant 55125$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $3\\leqslant x\\leqslant 12$ ，"
+    },
+    {
+     "step": 11,
+     "text": "故 $x=12$ 时， $w$ 有最大值为54000，"
+    },
+    {
+     "step": 12,
+     "text": "答：一周该商场销售这种商品获得的最大利润为54000元，销售单价为12元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "销售问题",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7259835dd5bd49d48330be2852f31d46",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，用一段长为 $46{\\rm{m}}$ 的篱笆围成一个一边靠墙的矩形菜园，墙长为 $28{\\rm{m}}$ ．设矩形菜园的边 $AB$ 的长为 $x{\\rm{m}}$ ，面积为 $S{\\rm{m}}{^{2}}$ ．(1)用含有 $x$ 的代数式表示 $BC$ 为m，x的取值范围为；​​​​​​​‌(2)当该矩形菜园的面积为 $84{\\rm{m}}{^{2}}$ 时，求边 $AB$ 的长；(3)当边 $AB$ 的长为多少时，该矩形菜园的面积最大？最大面积是多少？",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({46-2x}\\right )$ ， $9\\leqslant x<23$ ;(2) $AB=21{\\rm{m}}$ ;(3)当边 $AB$ 为 $11.5{\\rm{m}}$ 时，该矩形菜园的面积最大，最大面积是 $264.5{\\rm{m}}{^{2}}$ .",
+    "values": [
+     "(1) $\\left ({46-2x}\\right )$ ， $9\\leqslant x<23$ ;(2) $AB=21{\\rm{m}}$ ;(3)当边 $AB$ 为 $11.5{\\rm{m}}$ 时，该矩形菜园的面积最大，最大面积是 $264.5{\\rm{m}}{^{2}}$ ."
+    ],
+    "expected": "(1) $\\left ({46-2x}\\right )$ ， $9\\leqslant x<23$ ;(2) $AB=21{\\rm{m}}$ ;(3)当边 $AB$ 为 $11.5{\\rm{m}}$ 时，该矩形菜园的面积最大，最大面积是 $264.5{\\rm{m}}{^{2}}$ .",
+    "reference": "(1) $\\left ({46-2x}\\right )$ ， $9\\leqslant x<23$ ;(2) $AB=21{\\rm{m}}$ ;(3)当边 $AB$ 为 $11.5{\\rm{m}}$ 时，该矩形菜园的面积最大，最大面积是 $264.5{\\rm{m}}{^{2}}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵用一段长为 $46{\\rm{m}}$ 的篱笆围成一个一边靠墙的矩形菜园，且设矩形菜园的边 $AB$ 的长为 $x{\\rm{m}}$ ，面积为 $S{\\rm{m}}{^{2}}$ ．"
+    },
+    {
+     "step": 2,
+     "text": "∴ $BC$ 为 $\\left ({46-2x}\\right ){\\rm{m}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $0<46-2x\\leqslant 28$"
+    },
+    {
+     "step": 4,
+     "text": "∴ $9\\leqslant x<23$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：根据题意列方程 $\\left ({46-2x}\\right )x=84$ ，"
+    },
+    {
+     "step": 6,
+     "text": "整理得 $-2x{^{2}}+46x=84$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $x=2$ 或 $x=21$ ．"
+    },
+    {
+     "step": 8,
+     "text": "当 $x=2$ 时， $46-2x=42>28$ ，故舍去，"
+    },
+    {
+     "step": 9,
+     "text": "∴x取21，即 $AB=21{\\rm{m}}$ ."
+    },
+    {
+     "step": 10,
+     "text": "（3）解：由已知得， $S=-2x{^{2}}+46x=-2{\\left({x-11.5}\\right)^{2}}+264.5$ ．"
+    },
+    {
+     "step": 11,
+     "text": "∵ $-2<0$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴S有最大值．"
+    },
+    {
+     "step": 13,
+     "text": "当 $x=11.5$ 时， $46-2x=23<28$ ，"
+    },
+    {
+     "step": 14,
+     "text": "S最大值为264.5．"
+    },
+    {
+     "step": 15,
+     "text": "即当边 $AB$ 为 $11.5{\\rm{m}}$ 时，该矩形菜园的面积最大，最大面积是 $264.5{\\rm{m}}{^{2}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "图形问题",
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bc3d31c3d3d84182a20da4229f93765b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "平面直角坐标系 $xOy$ 中，抛物线 $y=x{^{2}}-2bx$ ．(1)当抛物线过点 $B\\left ({4,0}\\right )$ 时，求抛物线的解析式；​​​​​​​‌(2)如图，在（1）条件下，抛物线顶点为 $C$ ，点 $\\mathrm{A}$ 坐标为 $\\left ({0,3}\\right )$ ，动点 $P$ 从点 $O$ 开始沿边 $O\\to A\\to B$ 以 $\\frac {3}{2}{\\rm{c}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度移动，动点 $Q$ 从点 $O$ 开始沿边 $O\\to B$ 以 $1{\\rm{c}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度移动 ${\\rm ．}P$ ， $Q$ 两点同时出发，经 $t$ 秒后，其中一点先到达终点，另一点也随之停止运动．连接 $PQ$ ， $OC$ ， $CQ$ ，记四边形 $OPQC$ 的面积为 $\\mathrm{S}$ ，当 $t$ 为何值时， $\\mathrm{S}$ 为最大值？并求出此时点 $P$ 的坐标．(3)若抛物线上存在两点 $A\\left ({x{{}_{1}},y{{}_{1}}}\\right )$ 和 $B\\left ({x{{}_{2}},y{{}_{2}}}\\right )$ ，若对于 $1\\leqslant x{{}_{1}}\\leqslant 2$ ， $x{{}_{2}}=b+2$ ，都有 $y{{}_{1}}\\cdot y{{}_{2}}<0$ ，直接写出 $b$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=x{^{2}}-4x$(2) $t=4$ 时，S有最大值，点 $P$ 的坐标为 $\\left ({\\frac {12}{5}，\\frac {6}{5}}\\right )$ ．(3) $b<-2$ 或 $1<b<2$",
+    "values": [
+     "(1) $y=x{^{2}}-4x$(2) $t=4$ 时，S有最大值，点 $P$ 的坐标为 $\\left ({\\frac {12}{5}，\\frac {6}{5}}\\right )$ ．(3) $b<-2$ 或 $1<b<2$"
+    ],
+    "expected": "(1) $y=x{^{2}}-4x$(2) $t=4$ 时，S有最大值，点 $P$ 的坐标为 $\\left ({\\frac {12}{5}，\\frac {6}{5}}\\right )$ ．(3) $b<-2$ 或 $1<b<2$",
+    "reference": "(1) $y=x{^{2}}-4x$(2) $t=4$ 时，S有最大值，点 $P$ 的坐标为 $\\left ({\\frac {12}{5}，\\frac {6}{5}}\\right )$ ．(3) $b<-2$ 或 $1<b<2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $B\\left ({4,0}\\right )$ 在抛物线上，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $16-8b=0$ ， $b=2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴抛物线的解析式为 $y=x{^{2}}-4x$ ．"
+    },
+    {
+     "step": 4,
+     "text": "（2）∵ $A\\left ({0,3}\\right )$ ， $B\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $OA=3$ ， $OB=4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AB=5$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $OA+AB=8$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴点 $P$ 运动到点B的时间为 $8\\div \\frac {3}{2}=\\frac {16}{3}{\\rm{s}}$ ，点Q运动到点B的时间为 $4\\div 1=4{\\rm{s}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $0<t\\leqslant 4$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵抛物线的解析式为 $y=x{^{2}}-4x={\\left({x-2}\\right)^{2}}-4$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴点C的坐标为 $\\left ({2，-4}\\right )$ ，则点C到 $OB$ 的距离为4，"
+    },
+    {
+     "step": 12,
+     "text": "①当 $0<t\\leqslant 2$ 时，"
+    },
+    {
+     "step": 13,
+     "text": "$S=S{{}_{△OPQ}}+S{{}_{△OQC}}$"
+    },
+    {
+     "step": 14,
+     "text": "$=\\frac {1}{2}OQ\\cdot OP+\\frac {1}{2}OQ\\cdot 4$"
+    },
+    {
+     "step": 15,
+     "text": "$=\\frac {1}{2}t\\cdot \\frac {3}{2}t+2t$"
+    },
+    {
+     "step": 16,
+     "text": "$=\\frac {3}{4}t{^{2}}+2t$"
+    },
+    {
+     "step": 17,
+     "text": "$=\\frac {3}{4}{\\left({t+\\frac {4}{3}}\\right)^{2}}-\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $t=2$ 为何值时，S有最大值 $S{{}_{1}}=\\frac {3}{4}{\\left({2+\\frac {4}{3}}\\right)^{2}}-\\frac {4}{3}=7$ ．"
+    },
+    {
+     "step": 19,
+     "text": "②当 $2<t\\leqslant 4$ 时， $PB=8-\\frac {3}{2}t$ ，"
+    },
+    {
+     "step": 20,
+     "text": "过点P作 $PE\\bot OB$ ，垂足为点E，"
+    },
+    {
+     "step": 22,
+     "text": "则 $△PBE∽△ABO$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {PB}{AB}=\\frac {PE}{OA}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\frac {8-\\frac {3}{2}t}{5}=\\frac {PE}{3}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $PE=\\frac {24}{5}-\\frac {9}{10}t$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$S=S{{}_{△OPQ}}+S{{}_{△OQC}}$"
+    },
+    {
+     "step": 27,
+     "text": "$=\\frac {1}{2}OQ\\cdot OP+\\frac {1}{2}OQ\\cdot 4$"
+    },
+    {
+     "step": 28,
+     "text": "$=\\frac {1}{2}t\\cdot \\left ({\\frac {24}{5}-\\frac {9}{10}t}\\right )+\\frac {1}{2}t\\times 4$"
+    },
+    {
+     "step": 29,
+     "text": "$=-\\frac {9}{20}{\\left({t-\\frac {44}{9}}\\right)^{2}}+\\frac {484}{45}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $t=4$ 时，S有最大值 $S{{}_{1}}==-\\frac {9}{20}{\\left({4-\\frac {44}{9}}\\right)^{2}}+\\frac {484}{45}=\\frac {52}{5}$ ．"
+    },
+    {
+     "step": 31,
+     "text": "综上所述，当 $t=4$ 时，S为最大值，"
+    },
+    {
+     "step": 32,
+     "text": "此时 $PE=\\frac {24}{5}-\\frac {9}{10}t=\\frac {24}{5}-\\frac {9}{10}\\times 4=\\frac {6}{5}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$PB=8-\\frac {3}{2}t=2$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $△PBE∽△ABO$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\frac {PB}{AB}=\\frac {BE}{OB}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\frac {2}{5}=\\frac {BE}{4}$ ， $BE=\\frac {8}{5}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $OE=OB-BE=4-\\frac {8}{5}=\\frac {12}{5}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "点 $P$ 的坐标为 $\\left ({\\frac {12}{5}，\\frac {6}{5}}\\right )$ ．"
+    },
+    {
+     "step": 39,
+     "text": "（3）由题可知，抛物线的对称轴为： $x=-\\frac {-2b}{2\\times 1}=b$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵抛物线经过点 $\\left ({0,0}\\right )$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴抛物线与x轴的另一个交点坐标为 $\\left ({2b，0}\\right )$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∵ $1\\leqslant x{{}_{1}}\\leqslant 2$ ， $x{{}_{2}}=b+2$ ，都有 $y{{}_{1}}\\cdot y{{}_{2}}<0$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴当对称轴在y轴左侧，即 $b<0$ 时，"
+    },
+    {
+     "step": 44,
+     "text": "$b+2<0$ ，"
+    },
+    {
+     "step": 45,
+     "text": "解得 $b<-2$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $b<-2$ ，"
+    },
+    {
+     "step": 47,
+     "text": "当对称轴在y轴右侧，即 $b>0$ 时，"
+    },
+    {
+     "step": 48,
+     "text": "$\\begin{cases}22b\\end{cases}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "解得 $1<b<2$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $1<b<2$ ，"
+    },
+    {
+     "step": 51,
+     "text": "当 $b=0$ 时，"
+    },
+    {
+     "step": 52,
+     "text": "抛物线的对称轴为y轴，"
+    },
+    {
+     "step": 53,
+     "text": "∵抛物线开口向上，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $1\\leqslant x{{}_{1}}\\leqslant 2$ ， $x{{}_{2}}=b+2$ ，则 $y{{}_{1}}>0$ ， $y{{}_{2}}>0$ ，"
+    },
+    {
+     "step": 55,
+     "text": "显然不符合题意，"
+    },
+    {
+     "step": 56,
+     "text": "综上所述，b的取值范围是： $b<-2$ 或 $1<b<2$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "二次函数的综合",
+     "相似三角形的判定与性质综合",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3a4b05d5f43040a98ac6b523bc30fe2f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知实数 $x$ ， $y$ 满足 $x{^{2}}+3x+y-3=0$ ，则 $x+y$ 的最大值为.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "4",
+    "expected": "4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because x{^{2}}+3x+y-3=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore y=-x{^{2}}-3x+3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore x+y=-x{^{2}}-2x+3=-(x+1){^{2}}+4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 当 $x=-1$ 时， $x+y$ 有最大值4."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4bf79468361a423f848e9bd26056cde6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $\\vartriangle ABC$ 中， $\\angle ACB=90{}^\\circ $ ， $BC=2$ ， $AC=4$ ，点D为射线 $BC$ 上的动点，连接 $AD$ 并作如下变换，将 $AD$ 绕点D逆时针旋转 $90{}^\\circ $ 到 $DE$ ，且始终保持 $\\frac {DE}{AD}=\\frac {1}{2}$ ，过B作 $BF{\\rm{/\\mskip-4mu/}}DE$ 交直线 $AC$ 于点F，连接 $EF$ ．(1)如图1，求证 $△ADC{\\rm{∽}}△BFC$ ；​​​​​​​‌(2)当点D在射线 $BC$ 上从点B向上运动时，四边形 $BDEF$ 的面积如何变化，请说明理由；(3)设四边形 $BDEF$ 面积为 $S(S\\ne 0)$ ，若仅存在两个不同的点D，使得S相等，设这两个不同的点D之间的距离为d，求d的值．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)四边形 $BDEF$ 的面积先增大到 $\\frac {1}{2}$ ，再减小到0，再增大(3) $\\sqrt {2}$",
+    "values": [
+     "(1)见解析(2)四边形 $BDEF$ 的面积先增大到 $\\frac {1}{2}$ ，再减小到0，再增大(3) $\\sqrt {2}$"
+    ],
+    "expected": "(1)见解析(2)四边形 $BDEF$ 的面积先增大到 $\\frac {1}{2}$ ，再减小到0，再增大(3) $\\sqrt {2}$",
+    "reference": "(1)见解析(2)四边形 $BDEF$ 的面积先增大到 $\\frac {1}{2}$ ，再减小到0，再增大(3) $\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明： $\\because $  $AD$ 绕点D逆时针旋转 $90{}^\\circ $ 到 $DE$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle ADE=90{}^\\circ =\\angle ADC+\\angle CDE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $  $BF{\\rm{/\\mskip-4mu/}}DE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle CBF=\\angle CDE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle BCF=90{}^\\circ $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle ACB=\\angle BCF$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $\\angle CBF+\\angle BFC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle ADC=\\angle BFC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $  $△ADC{\\rm{∽}}△BFC$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（2）解：由（1）知 $△ADC{\\rm{∽}}△BFC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\frac {BF}{AD}=\\frac {BC}{AC}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because $  $BC=2$ ， $AC=4$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\frac {BF}{AD}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because $  $\\frac {DE}{AD}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore BF=DE$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because $  $BF{\\rm{/\\mskip-4mu/}}DE$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $ 四边形 $BDEF$ 是平行四边形，"
+    },
+    {
+     "step": 19,
+     "text": "如图，当点D在 $BC$ 上时，过点D作 $BF$ 的垂线，垂足为 $H$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$S{{}_{▱BDEF}}=DE\\cdot DH=\\frac {1}{2}AD\\cdot BD\\cdot DH=\\frac {1}{2}AD\\cdot BD\\cdot {\\sin}\\angle HBD$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because \\angle HBD=\\angle CAD$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $  $S{{}_{▱BDEF}}=\\frac {1}{2}AD\\cdot {\\sin}\\angle CAD=\\frac {1}{2}AD\\cdot BD\\cdot \\frac {CD}{AD}=\\frac {1}{2}BD\\cdot CD$ ，"
+    },
+    {
+     "step": 23,
+     "text": "设 $BD=a$ ，则 $CD=BC-BD=2-a$"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore $  $S{{}_{▱BDEF}}=\\frac {1}{2}a\\left ({2-a}\\right )=a-\\frac {1}{2}a{^{2}}=-\\frac {1}{2}{\\left({a-1}\\right)^{2}}+\\frac {1}{2}\\left ({0<a\\leqslant 2}\\right )$ ，"
+    },
+    {
+     "step": 25,
+     "text": "当 $a=1$ 时， $S{{}_{▱BDEF}}$ 有最大值 $\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 26,
+     "text": "当 $0<a<1$ 时， $S{{}_{▱BDEF}}$ 随 $a$ 的增大而增大，"
+    },
+    {
+     "step": 27,
+     "text": "当 $a=1$ 时， $S{{}_{▱BDEF}}$ 有最大值 $\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "当 $1<a\\leqslant 2$ 时， $S{{}_{▱BDEF}}$ 随 $a$ 的增大而减小， $a=2$ 时，即点D与点C重合， $S{{}_{▱BDEF}}=0$ ；"
+    },
+    {
+     "step": 29,
+     "text": "如图，当点D在 $BC$ 延长线上时，过点D作 $BF$ 的垂线，垂足为 $H$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$S{{}_{▱BDEF}}=DE\\cdot DH=\\frac {1}{2}AD\\cdot BD\\cdot DH=\\frac {1}{2}AD\\cdot BD\\cdot {\\sin}\\angle HED$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\because $ 四边形 $BDEF$ 是平行四边形， $\\angle HBD=\\angle CAD$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\angle HBD=\\angle HED$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore \\angle HED=\\angle CAD$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore $  $S{{}_{▱BDEF}}=\\frac {1}{2}AD\\cdot BD\\cdot {\\sin}\\angle HBD$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore $  $S{{}_{▱BDEF}}=\\frac {1}{2}BD\\cdot CD=\\frac {1}{2}a\\left ({a-2}\\right )=\\frac {1}{2}a{^{2}}-a=\\frac {1}{2}{\\left({a-1}\\right)^{2}}-\\frac {1}{2}\\left ({a>2}\\right )$ ，"
+    },
+    {
+     "step": 36,
+     "text": "此时， $S{{}_{▱BDEF}}$ 随 $a$ 的增大而增大；"
+    },
+    {
+     "step": 37,
+     "text": "综上，点D在射线 $BC$ 上从点B向上运动时，四边形 $BDEF$ 的面积先增大到 $\\frac {1}{2}$ ，再减小到0，再增大；"
+    },
+    {
+     "step": 38,
+     "text": "（3）解：设 $BD=a$ ，由（2）知："
+    },
+    {
+     "step": 39,
+     "text": "点D在 $BC$ 上时， $S=a-\\frac {1}{2}a{^{2}}\\left ({0<a\\leqslant 2}\\right )$ ，"
+    },
+    {
+     "step": 40,
+     "text": "点D在 $BC$ 延长线上， $S=\\frac {1}{2}a{^{2}}-a\\left ({a>2}\\right )$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\because $  $S(S\\ne 0)$ ，若仅存在两个不同的点D，使得S相等，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore $ 当 $a=1$ 时， $S=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore $ 当 $a>2$ ，另 $S=\\frac {1}{2}$ 时，"
+    },
+    {
+     "step": 44,
+     "text": "即 $\\frac {1}{2}a{^{2}}-a=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "解得： $a=1+\\sqrt {2}$ （负值舍去），"
+    },
+    {
+     "step": 46,
+     "text": "$\\therefore d=1+\\sqrt {2}-1=\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "几何变换——旋转综合题",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2a37685c2f7f4f0681cb8216c3532c41",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，已知点 $A\\left ({1,2}\\right )，B\\left ({2,3}\\right )，C\\left ({2,1}\\right )$ ，直线 $y=x+m$ 经过点 $A$ ，抛物线 $y=ax{^{2}}+bx+1$ 恰好经过 $A，B，C$ 三点中的两点．（1）判断点 $B$ 是否在直线 $y=x+m$ 上，并说明理由；​​​​​​​‌（2）求 $a,b$ 的值；（3）平移抛物线 $y=ax{^{2}}+bx+1$ ，使其顶点仍在直线 $y=x+m$ 上，求平移后所得抛物线与 $y$ 轴交点纵坐标的最大值．",
+   "options": [],
+   "answer": {
+    "value": "（1）点 $B$ 在直线 $y=x+m$ 上，理由见详解；（2） $a=-1$ ， $b=2$ ；（3） $\\frac {5}{4}$",
+    "values": [
+     "（1）点 $B$ 在直线 $y=x+m$ 上，理由见详解；（2） $a=-1$ ， $b=2$ ；（3） $\\frac {5}{4}$"
+    ],
+    "expected": "（1）点 $B$ 在直线 $y=x+m$ 上，理由见详解；（2） $a=-1$ ， $b=2$ ；（3） $\\frac {5}{4}$",
+    "reference": "（1）点 $B$ 在直线 $y=x+m$ 上，理由见详解；（2） $a=-1$ ， $b=2$ ；（3） $\\frac {5}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）点 $B$ 在直线 $y=x+m$ 上，理由如下："
+    },
+    {
+     "step": 2,
+     "text": "将 $A\\left ({1,2}\\right )$ 代入 $y=x+m$ 得 ${{2}}={{1}}+m$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得m=1，"
+    },
+    {
+     "step": 4,
+     "text": "∴直线解析式为 $y=x+{{1}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "将 $B\\left ({2,3}\\right )$ 代入 $y=x+{{1}}$ ，式子成立，"
+    },
+    {
+     "step": 6,
+     "text": "∴点 $B$ 在直线 $y=x+m$ 上；"
+    },
+    {
+     "step": 7,
+     "text": "（2）∵抛物线 $y=ax{^{2}}+bx+1$ 与直线AB都经过 $\\left ({0,1}\\right )$ 点，且B，C两点的横坐标相同，"
+    },
+    {
+     "step": 8,
+     "text": "∴抛物线只能经过A，C两点，"
+    },
+    {
+     "step": 9,
+     "text": "将A，C两点坐标代入 $y=ax{^{2}}+bx+1$ 得 $\\begin{cases}a+b+1=2\\\\4a+2b+1=1\\end{cases}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "解得 $a=-1$ ， $b=2$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（3）设平移后所得抛物线的对应表达式为 $y=-（x-h）{^{2}}+k$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵顶点在直线 $y=x+{{1}}$ 上，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $k=h+1$ ，"
+    },
+    {
+     "step": 14,
+     "text": "令x=0，得到平移后抛物线与y轴交点的纵坐标为 $-h{^{2}}+h+1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $-h{^{2}}+h+1=-（h-\\frac {1}{2}）{^{2}}+\\frac {5}{4}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴当 $h=\\frac {1}{2}$ 时，此抛物线与 $y$ 轴交点的纵坐标取得最大值 $\\frac {5}{4}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "二次函数的最值",
+    "knowledge_points": [
+     "二次函数的最值",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

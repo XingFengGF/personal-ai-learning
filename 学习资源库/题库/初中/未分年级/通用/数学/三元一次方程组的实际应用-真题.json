@@ -1,0 +1,110 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:5de0df3b26874de591aa3f675e42bbc5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "三种图书的单价分别为$$10$$元、$$15$$元和$$20$$元，某学校计划恰好用$$500$$元购买上述图书$$30$$本，那么不同的购书方案有种．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$9$$"
+    },
+    {
+     "key": "B",
+     "text": "$$10$$"
+    },
+    {
+     "key": "C",
+     "text": "$$11$$"
+    },
+    {
+     "key": "D",
+     "text": "$$12$$"
+    },
+    {
+     "key": "E",
+     "text": "$$13$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设购买三种图书的数量分别为$$x$$，$$y$$，$$z$$，  则$$\\left { \\begin{array}{*{35}{l}} x+y+z=30    10x+15y+20z=500   \\end{array} \\right.$$，  即$$\\begin{cases}y+z=30-x    3y+4z=100-2x \\end{cases}$$，  解得$$\\begin{cases}y=20-2x    z=10+x \\end{cases}$$，  依题意得，$$x$$，$$y$$，$$z$$，为自然数（非负整数），  故$$0\\leqslant x\\leqslant 10$$，$$x$$有$$11$$种可能的取值（分别为$$0$$，$$1$$，$$2$$，$$3$$，$$\\cdots $$，$$10$$），  对于每一个$$x$$值，$$y$$和$$z$$都有唯一的值（自然数）相对应，  即不同的购书方案共有$$11$$种．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的实际应用",
+    "knowledge_points": [
+     "三元一次方程组的实际应用"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:21e74ef77ad348b58ed4a87a0797d24b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有铅笔、练习本、圆珠笔三种学习用品．若购铅笔$$3$$支，练习本$$7$$本，圆珠笔$$1$$支共需$$3.15$$元；若购铅笔$$4$$支，练习本$$10$$本，圆珠笔$$1$$支共需$$4.2$$元．现购铅笔，练习本，圆珠笔各$$1$$个，共需．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1.2$$元"
+    },
+    {
+     "key": "B",
+     "text": "$$1.05$$元"
+    },
+    {
+     "key": "C",
+     "text": "$$0.95$$元"
+    },
+    {
+     "key": "D",
+     "text": "$$0.9$$元"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设一支铅笔、一本练习本和一支圆珠笔的单价分别为$$x$$、$$y$$和$$z$$元，  根据题意得：$$\\begin{cases}3x+7y+z=3.15①    4x+10y+z=4.2 ②\\end{cases}$$，  $$3\\times$$①$$-$$$$2\\times$$②可得：$$x+y+z=1.05$$．  故选：$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的实际应用",
+    "knowledge_points": [
+     "三元一次方程组的实际应用"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

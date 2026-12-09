@@ -1,0 +1,544 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:a569429b7e954aa8b0eb04226860d1fc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "为了将放置在水平地面上质量为10kg的建筑材料提升到高处。​​​​​​​‌小王同学设计了图甲所示的滑轮组装置.当小明用图乙所示随时间变化的竖直向下拉力拉绳时，重物的速度和上升的高度随时间变化的关系图像分别如图丙和丁所示.不计摩擦，绳对滑轮的拉力方向均可看成在竖直方向。求：（1）在1～2s内拉力做的功。（2）在2～3s内拉力的功率。（3）在2～3s内滑轮组的机械效率（精确到0.1%）。",
+   "options": [],
+   "answer": {
+    "value": "（1）187.5J；（2）300W；（3）83.3%",
+    "values": [
+     "（1）187.5J；（2）300W；（3）83.3%"
+    ],
+    "expected": "（1）187.5J；（2）300W；（3）83.3%",
+    "reference": "（1）187.5J；（2）300W；（3）83.3%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由图乙知道，在1～2s内，拉力F′=50N，由图丁知道，重物上升高度h′=1.25m，由图甲知道，承担物重的绳子股数，n=3，则拉力F的作用点下降的距离"
+    },
+    {
+     "step": 2,
+     "text": "s=nh=3×1.25m=3.75m"
+    },
+    {
+     "step": 3,
+     "text": "拉力做的功"
+    },
+    {
+     "step": 4,
+     "text": "W=Fs=50N×3.75m=187.5J"
+    },
+    {
+     "step": 5,
+     "text": "（2）由图丙知道，在2～3s内，重物做匀速运动，由图乙知道，此时拉力F′=40N，由图丁知道，重物升高的高度"
+    },
+    {
+     "step": 6,
+     "text": "h′=3.75m-1.25m=2.5m"
+    },
+    {
+     "step": 7,
+     "text": "在2～3s内拉力做的功"
+    },
+    {
+     "step": 8,
+     "text": "W_{总}=F′s′=40N×3×2.5m=300J"
+    },
+    {
+     "step": 9,
+     "text": "在2～3s内拉力的功率"
+    },
+    {
+     "step": 10,
+     "text": "$P=\\frac {W{{}_{总}}}{t}=\\frac {300{\\rm{J}}}{{\\rm{1}}{\\rm{s}}}=300{\\rm{W}}$"
+    },
+    {
+     "step": 11,
+     "text": "（3）建筑材料的重力"
+    },
+    {
+     "step": 12,
+     "text": "G=mg=10kg×10N/kg=100N"
+    },
+    {
+     "step": 13,
+     "text": "在2～3s内，拉力做的有用功"
+    },
+    {
+     "step": 14,
+     "text": "W_{有用}=G h′=100N×2.5m=250J"
+    },
+    {
+     "step": 15,
+     "text": "滑轮组的机械效率"
+    },
+    {
+     "step": 16,
+     "text": "$η=\\frac {W{{}_{有用}}}{W{{}_{总}}}\\times 100{\\rm{\\%}}{\\rm{=}}\\frac {250{\\rm{J}}}{300{\\rm{J}}}\\times 100{\\rm{\\%}}\\approx 83.3\\%$"
+    },
+    {
+     "step": 17,
+     "text": "答：（1）在1～2s内拉力做的功187.5J；"
+    },
+    {
+     "step": 18,
+     "text": "（2）在2～3s内拉力的功率300W；"
+    },
+    {
+     "step": 19,
+     "text": "（3）在2～3s内滑轮组的机械效率83.3%。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:84a07ff648f74030aa77a8b13361203f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "使用如图所示的滑轮组，沿水平方向匀速拉动质量为300kg的物体，弹簧测力计的示数为200N，物体在10s内移动1m。​​​​​​​‌物体所受的摩擦力为物重的0.1倍。不计绳重和滑轮组内的摩擦，下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "滑轮组的机械效率为50%"
+    },
+    {
+     "key": "B",
+     "text": "动滑轮重为100N"
+    },
+    {
+     "key": "C",
+     "text": "绳子自由端拉力的功率为20W"
+    },
+    {
+     "key": "D",
+     "text": "增大物重机械效率不变"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．物体的重力"
+    },
+    {
+     "step": 2,
+     "text": "G=mg=300kg×10N/kg=3000N"
+    },
+    {
+     "step": 3,
+     "text": "物体受到的摩擦力"
+    },
+    {
+     "step": 4,
+     "text": "f=0.1G=0.1×3000N=300N"
+    },
+    {
+     "step": 5,
+     "text": "则拉力F克服物体摩擦力做的有用功"
+    },
+    {
+     "step": 6,
+     "text": "W有=fL=300N×1m=300J"
+    },
+    {
+     "step": 7,
+     "text": "由图可知，动滑轮用2段绳子拉物体，且弹簧测力计的示数为200N，则拉力F=200N，绳子自由端移动的距离s=2m，拉力做的总功"
+    },
+    {
+     "step": 8,
+     "text": "W总=Fs=200N×2m=400J"
+    },
+    {
+     "step": 9,
+     "text": "滑轮组的效率"
+    },
+    {
+     "step": 10,
+     "text": "$η=\\frac {W{{}_{有}}}{W{{}_{总}}}=\\frac {300{\\rm{J}}}{400{\\rm{J}}}\\times 100{\\rm{\\%}}=75{\\rm{\\%}}$"
+    },
+    {
+     "step": 11,
+     "text": "故A错误；"
+    },
+    {
+     "step": 12,
+     "text": "B．由 $F=\\frac {1}{n}\\left ({f+G{{}_{动}}}\\right )$ 可知，动滑轮重"
+    },
+    {
+     "step": 13,
+     "text": "G动=nF-f=2×200N-300N=100N"
+    },
+    {
+     "step": 14,
+     "text": "故B正确；"
+    },
+    {
+     "step": 15,
+     "text": "C．拉力的功率"
+    },
+    {
+     "step": 16,
+     "text": "$P=\\frac {W{{}_{总}}}{t}=\\frac {400{\\rm{J}}}{10{\\rm{s}}}=40{\\rm{W}}$"
+    },
+    {
+     "step": 17,
+     "text": "故C错误；"
+    },
+    {
+     "step": 18,
+     "text": "D．若增大物重，则物体受到的摩擦力变大，物体移动相同的距离，滑轮组所做的有用功变大，而额外功不变，有用功在总功中所占的比例变大，因此机械效率会变大，故D错误。"
+    },
+    {
+     "step": 19,
+     "text": "故选B。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算",
+     "滑轮组及其工作特点"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2a30597dae854887ac86939a2702a5d5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图，杠杆在水平位置平衡，物体M_{1}重为500N，OA：OB=2：3，每个滑轮重为20N，滑轮组的机械效率为80%，在拉力F的作用下，物体M_{2}以0.​​​​​​​‌5m/速度匀速上升了5m．（杠杆与绳的自重摩擦均不计）求：（1）物体M_{2}的重力；（2）拉力F的功率；（3）物体M_{1}对水平面的压力．",
+   "options": [],
+   "answer": {
+    "value": "（1）物体M_{2}的重力为80N；（2）拉力F的功率为50W；（3）物体M_{1}对水平面的压力为245N．",
+    "values": [
+     "（1）物体M_{2}的重力为80N；（2）拉力F的功率为50W；（3）物体M_{1}对水平面的压力为245N．"
+    ],
+    "expected": "（1）物体M_{2}的重力为80N；（2）拉力F的功率为50W；（3）物体M_{1}对水平面的压力为245N．",
+    "reference": "（1）物体M_{2}的重力为80N；（2）拉力F的功率为50W；（3）物体M_{1}对水平面的压力为245N．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）因杠杆与绳的自重、摩擦均不计，故克服动滑轮重力做的功为额外功，"
+    },
+    {
+     "step": 2,
+     "text": "则滑轮组的机械效率： $η{\\rm{=}}\\frac {W{{}_{有}}}{W{{}_{总}}}{\\rm{=}}\\frac {Gh}{Gh{{+}}G{{}_{动}}h}{\\rm{=}}\\frac {G}{G{{+}}G{{}_{动}}}$ 即 $80\\%=\\frac {G}{G+20N}$"
+    },
+    {
+     "step": 3,
+     "text": "解得物体M_{2}的重力：G＝80N；"
+    },
+    {
+     "step": 4,
+     "text": "（2）由图知，绳子的有效段数为2，绳的自重、摩擦均不计，则作用在绳子自由端的拉力： $F{\\rm{=}}\\frac {G{{+}}G{{}_{动}}}{2}=\\frac {80{\\rm{N}}+20{\\rm{N}}}{2}=50{\\rm{N}}$ ，物体M_{2}以0.5m/s速度匀速上升了h，绳子自由端移动的距离为：s＝2h，由 $v=\\frac {s}{t}$ 可得绳子自由端的速度为：v绳＝2v＝2×0.5m/s＝1m/s；拉力F的功率："
+    },
+    {
+     "step": 5,
+     "text": "$P=\\frac {W}{t}=\\frac {Fs}{t}=Fv{{}_{绳}}=50{\\rm{N}}\\times 1{\\rm{m}}/{\\rm{s}}=50{\\rm{W}}$"
+    },
+    {
+     "step": 6,
+     "text": "（3）由力的平衡条件可得，B端对定滑轮向上的拉力：F′B＝3F+G定＝3×50N+20N＝170N，"
+    },
+    {
+     "step": 7,
+     "text": "根据力的作用是相互的，则定滑轮对杠杆B端的拉力为：FB＝F′B＝170N，根据杠杆的平衡条件可得：FA×OA＝FB×OB，故绳子对杠杆A端的拉力为： $F{{}_{A}}=\\frac {OB}{OA}×F{{}_{B}}=\\frac {3}{2}\\times 170{\\rm{N}}=255{\\rm{N}}$ ，力的作用是相互的，则绳子对M_{1}向上的拉力为FA′＝FA＝255N，根据力的平衡，地面对M_{1}的支持力：F支＝G1﹣FA′＝500N﹣255N＝245N；由力的相互性可知，物体M_{1}对水平面的压力：F压＝F支＝245N．"
+    },
+    {
+     "step": 8,
+     "text": "【点睛】本题考查有关滑轮的知识，力的平衡和相互性及杠杆的平衡条件、机械效率公式的运用，综合性强．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算",
+     "杠杆平衡条件的应用",
+     "滑轮组及其工作特点",
+     "滑轮（组）的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:069885be79c14a0184aafba515f9369a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图，在10s内，小明用绳a把质量为10kg的物体甲从A点竖直向上匀速拉至B点；小红用绳b以平行于斜面的拉力把质量也为10kg的物体乙沿斜面从C点匀速拉至D点。​​​​​​​‌此过程中，斜面的机械效率为40%，A、B之间的高度差和C、D之间的距离都为2m，g=10N/kg。（1）甲的重力为N，此过程绳a对甲做的功W_{AB}=J；（2）此过程中，绳b对乙做的功为W_{CD}，请分析W_{AB}和W_{CD}的大小关系；()（3）此过程绳b对乙做功的功率P_{乙}=W。分析用该斜面拉物体乙能否省力。()",
+   "options": [],
+   "answer": {
+    "value": "100；200；WAB<WCD；25；不能",
+    "expected": "100；200；WAB<WCD；25；不能"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）[1]由题知，m_{甲}=10kg，由G=mg得甲的重力为"
+    },
+    {
+     "step": 2,
+     "text": "G_{甲}=m_{甲}g=10kg×10N/kg=100N"
+    },
+    {
+     "step": 3,
+     "text": "即甲的重力为100N。"
+    },
+    {
+     "step": 4,
+     "text": "[2]把物体甲从A点竖直向上匀速拉至B点，F_{a}=G_{甲}，物体上升的高度H=2m，绳a对甲做的功"
+    },
+    {
+     "step": 5,
+     "text": "WAB=F_{a}H=G_{甲}H=100N×2m=200J"
+    },
+    {
+     "step": 6,
+     "text": "即绳a对甲做的功为200J。"
+    },
+    {
+     "step": 7,
+     "text": "（2）[3]用绳b以平行于斜面的拉力把质量也为10kg的物体乙沿斜面从C点匀速拉至D点，物体乙上升的高度"
+    },
+    {
+     "step": 8,
+     "text": "h=s_{CD}×sin30°=2m× $\\frac {1}{2}$ =1m"
+    },
+    {
+     "step": 9,
+     "text": "则绳b对乙做的有用功"
+    },
+    {
+     "step": 10,
+     "text": "W_{有用}=G_{乙}h=100N×1m=100J"
+    },
+    {
+     "step": 11,
+     "text": "据η=40%，则绳b对乙做的总功"
+    },
+    {
+     "step": 12,
+     "text": "WCD= $\\frac {W{{}_{有用}}}{40{\\rm{\\%}}}$ = $\\frac {100{\\rm{J}}}{40{\\rm{\\%}}}$ =250J"
+    },
+    {
+     "step": 13,
+     "text": "故WAB和WCD的大小关系为：WAB<WCD。"
+    },
+    {
+     "step": 14,
+     "text": "（3）[4]此过程绳b对乙做功的功率"
+    },
+    {
+     "step": 15,
+     "text": "P= $\\frac {W{{}_{CD}}}{t}$ = $\\frac {250{\\rm{J}}}{10{\\rm{s}}}$ =25W"
+    },
+    {
+     "step": 16,
+     "text": "绳b对乙做功的功率为25W。"
+    },
+    {
+     "step": 17,
+     "text": "[5]用该斜面拉物体乙的拉力"
+    },
+    {
+     "step": 18,
+     "text": "F_{b}= $\\frac {W{{}_{CD}}}{s{{}_{CD}}}$ = $\\frac {250{\\rm{J}}}{2{\\rm{m}}}$ =125N"
+    },
+    {
+     "step": 19,
+     "text": "因此F_{b}>F_{a}，即不用该斜面拉物体乙不省力。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算",
+     "有用功、额外功和总功的计算",
+     "斜面的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b8431270ac48466c8e4e94288f4d5af1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "电梯是高层住宅必备的工具。​​​​​​​‌如图所示是某种升降电梯的工作原理图，它由轿厢M、配重m、电动机、钢丝绳、定滑轮 $AB$ 、动滑轮C等部件连接组成，电梯的最大载重量指的是除开箱体质量外能承载的最大质量。配重的质量 $m=1200{\\rm{k}}{\\rm{g}}$ （配重看作整个系统动力的一部分），电梯箱体的质量为 ${\\rm 1000}{\\rm{k}}{\\rm{g}}$ ，动滑轮C质量为 ${\\rm 100}{\\rm{k}}{\\rm{g}}$ ，电动机的最大功率为43. ${\\rm 5}{\\rm{k}}{\\rm{W}}$ ，电梯在运行过程中总是以1. ${\\rm 5}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度做匀速直线运动。此时电梯向上运动，载入后总质量为 ${\\rm 3900kg}$ 。不计一切摩擦和绳重， $g=10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}$ ，以下结论不正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "电动机此时的拉力大小为 $1.4\\times 10{^{4}}{\\rm{N}}$"
+    },
+    {
+     "key": "B",
+     "text": "电动机此时的功率为 $4.2\\times 10{^{4}}{\\rm{W}}$"
+    },
+    {
+     "key": "C",
+     "text": "该电梯的最大载重量为 ${\\rm 3000}{\\rm{k}}{\\rm{g}}$"
+    },
+    {
+     "key": "D",
+     "text": "该电梯最大的机械效率为72.5％"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．整个装置中，配重拉着动滑轮的轴，与动滑轮同步运动，有三段绳子承担动滑轮与轿厢及载重的总重，则有 $2F{{}_{拉}}+G{{}_{配}}=G{{}_{总}}$"
+    },
+    {
+     "step": 2,
+     "text": "电动机此时的拉力大小为 $F{{}_{拉}}=\\frac {G{{}_{总}}-G{{}_{配}}}{2}=\\frac {\\left ({3900{\\rm{k}}{\\rm{g}}+100{\\rm{k}}{\\rm{g}}}\\right )\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}-1200{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}{2}=1.4\\times 10{^{4}}{\\rm{N}}$ ，故A正确，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "B．由图可知电动机所拉绳子移动距离s与轿厢上升高度h的关系为 $s=2h$"
+    },
+    {
+     "step": 4,
+     "text": "所以电动机所拉绳子移动速度v_{绳}与轿厢上升速度v_{厢}的关系为 $v{{}_{绳}}=2v{{}_{厢}}=2\\times 1.5{\\rm{m}}{\\rm{/}}{\\rm{s}}=3{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    },
+    {
+     "step": 5,
+     "text": "电动机此时的功率为 $P=F{{}_{拉}}v{{}_{绳}}{\\rm{=}}1{{.}}4\\times 10{^{4}}{\\rm{N}}\\times 3{\\rm{m}}{\\rm{/}}{\\rm{s}}=4.2\\times 10{^{4}}{\\rm{W}}$ ，故B正确，不符合题意；"
+    },
+    {
+     "step": 6,
+     "text": "C．电动机的最大功率为43.5kW，电动机所拉绳子移动速度一定，为3m/s，则电动机对绳子的最大拉力为 $F{{}_{大}}=\\frac {P{{}_{大}}}{v{{}_{绳}}}=\\frac {43.5\\times 10{^{3}}{\\rm{W}}}{3{\\rm{m}}{\\rm{/}}{\\rm{s}}}=1.45\\times 10{^{4}}{\\rm{N}}$"
+    },
+    {
+     "step": 7,
+     "text": "能提升的最大总重为 $G{{}_{总}}\\mathrm{′}=2F{{}_{大}}+G{{}_{配}}=2\\times 1.45\\times 10{^{4}}{\\rm{N}}+1200{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}=4.1\\times 10{^{4}}{\\rm{N}}$"
+    },
+    {
+     "step": 8,
+     "text": "该电梯的最大载重量为 $\\frac {G{{}_{总}}\\mathrm{′}-G{{}_{厢}}-G{{}_{动}}}{g}=\\frac {G{{}_{总}}\\mathrm{′}}{g}-m{{}_{厢}}-m{{}_{动}}=\\frac {4{{.}}1\\times 10{^{4}}{\\rm{N}}}{10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}-1000{\\rm{k}}{\\rm{g}}-100{\\rm{k}}{\\rm{g}}=3000{\\rm{k}}{\\rm{g}}$ ，故C正确，不符合题意；"
+    },
+    {
+     "step": 9,
+     "text": "D．该电梯最大的机械效率为 $η=\\frac {W{{}_{有}}}{W{{}_{总}}}=\\frac {3000{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times h}{1200{\\rm{k}}{\\rm{g}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times h+1.45\\times 10{^{4}}{\\rm{N}}\\times 2h}\\approx 73.2{\\rm{\\%}}$ ，故D错误，符合题意。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算",
+     "动滑轮拉力的计算",
+     "滑轮组绳子拉力的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0bc371711f7e4b929d17e453015565f5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "工人借助如图所示的装置，在20s时间内将700N重的货物匀速提升了4m，已知他对绳子的拉力为500N。​​​​​​​‌该工程中，工人所用装置的机械效率为，工人对绳子的拉力的功率为W。",
+   "options": [],
+   "answer": {
+    "value": "70%；200",
+    "expected": "70%；200"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "有两段绳子承担总重，绳子自由端移动的距离 $S=2h=2\\times 4{\\rm{m}}=8{\\rm{m}}$ ，工人所用装置的机械效率 $η{\\rm{=}}\\frac {W{{}_{有}}}{W{{}_{总}}}\\times {{1}}{{0}}{{0}}{\\rm{\\%}}{\\rm{=}}\\frac {Gh}{Fs}\\times {{1}}{{0}}{{0}}{\\rm{\\%}}{\\rm{=}}\\frac {700{\\rm{N}}\\times 4{\\rm{m}}}{500{\\rm{N}}\\times 8{\\rm{m}}}\\times {{1}}{{0}}{{0}}{\\rm{\\%}}{\\rm{=}}70\\%$ ；根据功率的公式可知，工人对绳子的拉力的功率 $P=\\frac {W}{t}{\\rm{=}}\\frac {500{\\rm{N}}\\times 8{\\rm{m}}}{20{\\rm{s}}}{\\rm{=}}200{\\rm{W}}$ 。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "功、功率、机械效率的综合计算",
+    "knowledge_points": [
+     "功、功率、机械效率的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

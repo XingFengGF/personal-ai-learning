@@ -1,0 +1,973 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:23427",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将一张长方形纸片沿 $E F$ 折叠, 折叠后的位置如图所示, 若 $\\angle E F B=65^{\\circ}$, 则 $\\angle A E D^{\\prime}$ 等于( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$70^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$65^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$50^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$25^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】C\n\n【解析】解: $\\because$ 四边形 $A B C D$ 是矩形,\n\n$\\therefore A D / / B C$,\n\n$\\therefore \\angle D E F=\\angle E F B=65^{\\circ}$,\n\n由翻折不变性可知: $\\angle D E F=\\angle F E D^{\\prime}=65^{\\circ}$,\n\n$\\therefore \\angle D E D^{\\prime}=130^{\\circ}$,\n\n$\\therefore \\angle A E D^{\\prime}=180^{\\circ}-130^{\\circ}=50^{\\circ}$,\n\n故选: $C$.\n\n利用平行线的性质以及翻折不变性解决问题即可.\n\n本题考查平行线的性质, 矩形的性质, 翻折变换等知识, 解题的关键是熟练掌握基本知识, 属于中考常考题型."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23429",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 将三角形 $A B C$ 沿射线 $A B$ 平移到三角形 $D E F$ 的位置, 则以下说法不正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$A C / / D F$."
+    },
+    {
+     "key": "B",
+     "text": "$\\angle C=\\angle F$."
+    },
+    {
+     "key": "C",
+     "text": "$A C=D B$."
+    },
+    {
+     "key": "D",
+     "text": "$A D=B E$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n解: $A$. 因为 $\\angle A=\\angle F D E$, 所以 $A C / / D F$, 故 $A$ 正确;\n\nB. B 正确;\n\n$C . A C \\neq D B$, 故 $C$ 错误;\n\n$D$. 因为 $A B=D E$, 所以 $A D=B E$. 所以 $D$ 正确.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23431",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 将三角形 $A B C$ 沿水平方向向右平移到三角形 $D E F$ 的位置. 已知点 $A, D$ 之间的距离为 $1, C E=2$, 则 $B F$ 的长为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "2 ."
+    },
+    {
+     "key": "B",
+     "text": "3 ."
+    },
+    {
+     "key": "C",
+     "text": "4 ."
+    },
+    {
+     "key": "D",
+     "text": "5 ."
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解【答案】 $C$\n\n【解析】解: $\\because$ 三角形 $A B C$ 沿水平方向向右平移到三角形 $D E F$,\n\n$\\therefore B E=C F=A D=1$,\n\n$\\therefore B F=B E+C E+C F=1+2+1=4$.\n\n根据平移的性质得到 $B E=C F=A D=1$, 然后计算 $B E+C E+C F$ 即可.\n\n本题考查了平移的性质."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23432",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以下现象中, 属于平移的是( )\n(1)在荡秋千的小朋友;\n(2)电梯上升过程;\n\n(3)宇宙中行星的运动; (4)生产过程中传送带上的电视机的移动过程.",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)"
+    },
+    {
+     "key": "B",
+     "text": "(2)(4)"
+    },
+    {
+     "key": "C",
+     "text": "(2)(3)"
+    },
+    {
+     "key": "D",
+     "text": "(3)(4)"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n解: (1)在荡秋千的小朋友是旋转运动, 不是平移;\n\n(2)电梯上升过程是平移;\n\n(3)宇宙中行星的运动不是平移;\n\n(4)生产过程中传送带上的电视机的移动过程是平移;\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23475",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在 $\\triangle A B C$ 中, $\\angle B A C=90^{\\circ}, A B=3, A C=4$, $B C=5$, 将 $\\triangle A B C$ 沿直线 $B C$ 向右平移 2 个单位得到 $\\triangle D E F$, 连接 $A D$, 则下列结论: (1) $A C / / D F, A C=$\n\n\n$D F$ (2) $E D \\perp D F$ (3)四边形 $A B F D$ 的周长是16 (4)点 $B$ 到线段 $D F$ 的距离是4.2其中正确的个数有 $($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n解: $\\because \\triangle A B C$ 沿直线 $B C$ 向右平移 2 个单位得到 $\\triangle D E F$,\n\n$\\therefore A C / / D F, A C=D F=4$, 所以(1)正确;\n\n$\\angle E D F=\\angle B A C=90^{\\circ}$,\n\n$\\therefore D E \\perp D F$, 所以(2)正确;\n\n$\\because \\triangle A B C$ 沿直线 $B C$ 向右平移 2 个单位得到 $\\triangle D E F$,\n\n$\\therefore A D=B E=2, E F=B C=5$,\n\n$\\therefore$ 四边形 $A B F D$ 的周长 $=A B+B E+E F+D F+A D=3+2+5+4+2=16$, 所以(3)正\n\n确,\n\n延长 $B A$ 交 $F D$ 的延长线于 $H$, 如图,\n\n\n\n$\\because A C / / D F, A B \\perp A C$,\n\n$\\therefore B H \\perp C H$,\n\n$\\because A D / / B F$,\n\n$\\therefore \\triangle H A D \\sim \\triangle H B F$,\n\n$\\therefore \\frac{A H}{B H}=\\frac{A D}{B F}$, 即 $\\frac{A H}{A H+3}=\\frac{2}{2+5}$, 解得 $A H=1.2$,\n\n$\\therefore B H=B A+A H=3+1.2=4.2$,\n\n即点 $B$ 到线段 $D F$ 的距离是 4.2 , 所以(4)正确.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23843",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 已知直线 $E F \\perp M N$, 垂足为 $F$, 且 $\\angle 1=140^{\\circ}$,若要使 $A B / / C D$, 则 $\\angle 2$ 应等于 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$30^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$40^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$50^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$60^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n【解析】\n\n【分析】\n\n本题主要考查了平行线的判定. 同位角 $\\angle 3=\\angle 4$, 可推得两直线 $A B / / C D$; 然后根据平角的定义、 垂直的性质以及等量代换求得 $\\angle 2=50^{\\circ}$, 据此作出正确的选择.\n\n【解答】\n\n解: 如图, 当 $\\angle 3=\\angle 4$ 时, $A B / / C D$,\n\n\n\n又 $\\because \\angle 1+\\angle 3=180^{\\circ}, \\angle 1=140^{\\circ}$,\n\n$\\therefore \\angle 3=\\angle 4=40^{\\circ}$;\n\n$\\because E F \\perp M N$,\n\n$\\therefore \\angle 2+\\angle 4=90^{\\circ}$,\n\n$\\therefore \\angle 2=50^{\\circ}$;\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23868",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图所示为叠放在一起的两张长方形卡片, 则图中相等的角是( ).",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle 1$ 与 $\\angle 2$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle 2$ 与 $\\angle 3$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle 1$ 与 $\\angle 3$"
+    },
+    {
+     "key": "D",
+     "text": "$\\angle 1, \\angle 2$ 与 $\\angle 3$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n【解析】\n\n【分析】\n\n本题考查的是平行线的性质, 熟知长方形的两边互相平行,且四个角均为直角是解答此题的关键.\n\n连接 $G H$, 根据直角三角形的性质可知 $\\angle C G E=\\angle D E F$, $\\angle A G H=\\angle B K H$, 再根据两角互补的性质即可得出结论.\n\n\n\n【解答】\n\n解: $\\because$ 两张长方形卡片叠在一起,\n$\\therefore \\angle C=\\angle D=\\angle A=\\angle B=\\angle A E F$,\n\n$\\because \\angle C E G+\\angle D E F=90^{\\circ}, \\angle C E G+\\angle C G E=90^{\\circ}$,\n\n$\\therefore \\angle C G E=\\angle D E F$,\n\n$\\because \\angle 3+\\angle C G E=180^{\\circ}, \\angle 1+\\angle D F E=180^{\\circ}$,\n\n$\\therefore \\angle 1$ 与 $\\angle 3$ 的大小无法判定;\n\n$\\because \\angle A H G=\\angle B H K, \\angle A G H+\\angle A H G=90^{\\circ}, \\angle B H K+\\angle B K H=90^{\\circ}$,\n\n$\\therefore \\angle A G H=\\angle B K H$,\n\n$\\because \\angle 3+\\angle A G H=180^{\\circ}, \\angle 2+\\angle B K H=180^{\\circ}$,\n\n$\\therefore \\angle 2=\\angle 3$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23928",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 在 $R t \\triangle A B C$ 中, $\\angle B A C=90^{\\circ}, A B=3 \\mathrm{~cm}, A C=4 \\mathrm{~cm}$, 把 $\\triangle A B C$ 沿着直线 $B C$的方向平移 $2.5 \\mathrm{~cm}$ 后得到 $\\triangle D E F$, 连结 $A E, A D$. 有以下结论: (1) $A C / / D F$; (2) $A D / /$ $B E$; (3) $C F=2.5 \\mathrm{~cm}$; (4) $D E \\perp A C$, 其中正确的结论有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "1 个"
+    },
+    {
+     "key": "B",
+     "text": "2 个"
+    },
+    {
+     "key": "C",
+     "text": "3 个"
+    },
+    {
+     "key": "D",
+     "text": "4 个"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n【解析】\n\n【分析】\n\n本题主要考查了平移的基本性质, 平行线的性质, 解答本题的关键是掌握利用平移的性质解决线段之间的数量关系和位置关系的思路与方法; 根据平移的基本性质和平行线的性质逐个结论进行分析, 即可求解.\n\n【解答】\n\n解: 根据平移的基本性质可知: $A C / / D F, A D / / B E, A B / / D E, B C=E F$,\n\n$\\therefore$ 结论(1)(2)正确;\n\n根据题意可知: $B E=2.5 \\mathrm{~cm}$,\n\n$\\because E F=B C$,\n\n$\\therefore E C+C F=E C+B E$,\n\n$\\therefore C F=B E=2.5 \\mathrm{~cm}$,\n\n$\\therefore$ 结论(3)正确;\n\n$\\because \\angle B A C=90^{\\circ}$,\n\n$\\therefore A C \\perp A B$,\n\n又 $\\because A B / / D E$,\n\n$\\therefore A C \\perp D E$,\n\n$\\therefore$ 结论(4)正确;\n\n综上所述, 正确的结论有 4 个."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23949",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在 $5 \\times 5$ 方格纸中, 将图(1)中的图形 $N$ 平移后的位置如图(2)中所示, 那么正确的平移方法是 ( ).\n\n\n\n(1)\n\n\n\n(2)",
+   "options": [
+    {
+     "key": "A",
+     "text": "先向下移动1格, 再向左移动1格"
+    },
+    {
+     "key": "B",
+     "text": "先向下移动1格, 再向左移动 2 格"
+    },
+    {
+     "key": "C",
+     "text": "先向下移动2格, 再向左移动1格"
+    },
+    {
+     "key": "D",
+     "text": "先向下移动2格, 再向左移动2格"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n【解析】略"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1931",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "等边 $\\triangle \\mathrm{ABC}$ 在数轴上的位置如图所示, 点 $A 、 C$ 对应的数分别为 0 和 -1 , 若 $\\triangle \\mathrm{ABC}$ 绕着顶点顺时针方向在数轴上连续翻转, 翻转 1 次后, 点 $B$ 所对应的数为 1 ; 则翻转 2018 次后, 点 $B$ 所",
+   "options": [
+    {
+     "key": "A",
+     "text": "2017"
+    },
+    {
+     "key": "B",
+     "text": "2016.5"
+    },
+    {
+     "key": "C",
+     "text": "2015.5"
+    },
+    {
+     "key": "D",
+     "text": "2015"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题考查了数轴, 根据翻转的变化规律确定出每 3 次翻转为一个循环组依次循环是解题的关键. 作出草图, 不难发现, 每 3 次翻转为一个循环组依次循环, 2018除以 3 余数为 2 , 根据余数可知点 $B$ 在数轴上, 然后进行计算即可得解.\n\n## 【解答】\n\n解: 如图,\n\n![](本地图片-"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1986",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "等边三角形 $A B C$ 在数轴上的位置如图所示, 点 $A 、 C$ 对应的数分别是 $0 、-1$, 若三角形 $A B C$绕顶点沿顺时针方向连续翻转, 第一次翻转后点 $B$ 所对应的数为 1 , 则翻转 2022 次后点 $C$ 所对应的数为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "不对应任何数"
+    },
+    {
+     "key": "B",
+     "text": "2020"
+    },
+    {
+     "key": "C",
+     "text": "2021"
+    },
+    {
+     "key": "D",
+     "text": "2022"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】\n\n## 【分析】\n\n本题考查了学生对于图形规律题的探索能力, 表示出前几次翻转后点所对应的数, 则能发现其中蕴含的规律是解决此题的关键.\n\n此题是图形规律题, 表示出前几次翻转, 则能发现 $C$ 点翻转是每三次向正方向移动 3 个单位的规律,据此可算出第 2022 次翻转点 $C$ 移动的距离, 则可算出此时点 $C$ 对应的数.\n\n## 【解答】\n\n解: 由图可知, 第一次翻转后点 $C$ 不在数轴上, 第二次翻转点 $C$ 对应数字 2 , 第三次翻转点 $C$ 不动,由此可知, 每三次翻转点 $C$ 沿数轴正方向移动 3 个单位,\n\n$\\because 2022$ 刚好能被 3 整除,\n\n$\\therefore$ 在翻转 2022 次后, 点 $C$ 沿数轴正方向移动了 2022 个单位, 即点 $C$ 对应数为 $-1+2022=2021$.\n\n故选: $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2032",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 圆的直径为 1 个单位长度, 该圆上的点 $A$ 与数轴上表示 -1 的点重合. 将圆沿数轴滚动1周, 点 $A$ 到达点 $B$ 的位置, 则点 $B$ 表示的数是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\pi-1$"
+    },
+    {
+     "key": "B",
+     "text": "$-\\pi-1$"
+    },
+    {
+     "key": "C",
+     "text": "$-\\pi+1$"
+    },
+    {
+     "key": "D",
+     "text": "$\\pi-1$ 或 $-\\pi-1$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】\n\n## 【分析】\n\n本题考查实数与数轴的特点, 熟练掌握实数与数轴上的点是一一对应关系是解答本题的关键.先求出圆的周长, 再根据数轴的定义进行解答即可.\n\n## 【解答】\n\n解: $\\because$ 圆的直径为 1 个单位长度,\n\n$\\therefore$ 该圆的周长为 $\\pi$,\n\n$\\therefore$ 当圆沿数轴向左滚动 1 周时, 点 $B$ 表示的数是 $-\\pi-1$;\n\n将圆沿数轴向右滚动 1 周时, 点 $B$ 表示的数是 $\\pi-1$.\n\n故选: $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2232",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "正方形 $A B C D$ 的轨道上有两个点甲与乙, 开始时甲在 $A$ 处, 乙在 $C$ 处, 它们沿着正方形轨道顺时针同时出发, 甲的速度为每秒 $1 \\mathrm{~cm}$, 乙的速度为每秒 $5 \\mathrm{~cm}$, 已知正方形轨道 $A B C D$ 的边长为 $2 \\mathrm{~cm}$, 则乙在第 2018 次追上甲时的位置 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$A B$ 上"
+    },
+    {
+     "key": "B",
+     "text": "$B C$ 上"
+    },
+    {
+     "key": "C",
+     "text": "$C D$ 上"
+    },
+    {
+     "key": "D",
+     "text": "$A D$ 上"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题考查数式规律问题, 一元一次方程的应用, 解答本题的关键是明确题意, 找出题目中的变化规律. 根据题意可以得到前几次相遇的地点, 从而可以发现其中的规律, 进而求得第2018次相遇的地点, 本题得以解决.\n\n## 【解答】\n\n解：设乙走 $x$ 秒第一次追上甲.\n\n根据题意, 得 $5 x-x=4$,\n\n解得 $x=1$.\n\n$\\therefore$ 乙走1秒第一次追上甲，则乙在第 1 次追上甲时的位置是 $A B$ 上;\n\n设乙再走 $y$ 秒第二次追上甲.\n\n根据题意, 得 $5 y-y=8$, 解得 $y=2$.\n$\\therefore$ 乙再走 2 秒第二次追上甲，则乙在第 2 次追上甲时的位置是 $B C$ 上;\n\n同理, 乙再走 2 秒第三次追上甲, 则乙在第 3 次追上甲时的位置是 $C D$ 上;\n\n$\\therefore$ 乙再走2秒第四次追上甲，则乙在第4次追上甲时的位置是 $D A$ 上;\n\n乙在第 5 次追上甲时的位置又回到 $A B$ 上; \\$ \\qquad \\$\n每四次一个循环,\n\n$\\because 2018 \\div 4=504 \\ldots 2$,\n\n$\\therefore$ 乙在第2018次追上甲时的位置在 $B C$ 上,\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2569",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021 春・海淀区校级期末）下列结论正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "不相交的两条直线叫做平行线"
+    },
+    {
+     "key": "B",
+     "text": "两条直线被第三条直线所截, 同位角相等"
+    },
+    {
+     "key": "C",
+     "text": "相等的角是对顶角"
+    },
+    {
+     "key": "D",
+     "text": "平行于同一条直线的两条直线互相平行"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据平行线的判定定理, 对顶角的性质, 平行线的定义判断即可.\n\n【答案】解: A. 同一平面内, 不相交的两条直线叫做平行线, 故本选项不符合题意;\n\nB. 两条平行线被第三条直线所截, 同位角相等, 故本选项不符合题意;\n\nC. 相等的角不一定是对顶角, 故本选项不符合题意;\n\nD. 平行于同一条直线的两条直线互相平行, 故本选项符合题意; 故选: D.\n\n【点睛】本题考查了平行线的判定定理, 对顶角的性质, 平行线的定义, 熟练掌握各定理和性质是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2587",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2021・济南模拟) 如图, $\\triangle A B C$ 沿 $B C$ 所在直线向右平移得到 $\\triangle D E F$, 已知 $E C=2, B F=8$, 则平移的距离为",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "4"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "利用平移的性质解决问题即可.\n\n【答案】解：由平移的性质可知, $B E=C F$,\n\n$\\because B F=8, E C=2, \\quad \\therefore B E+C F=8-2=6$,\n\n$\\therefore B E=C F=3, \\therefore$ 平移的距离为 3 , 故选: $A$.\n\n【点睛】本题考查平移的性质, 解题的关键是熟练掌握平移变换的性质，属于中考常考题型."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2594",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021春・黄石期末）如图, 在下列给出的条件中, 不能判定 $A B / / D F$ 的是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle A=\\angle 3$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle A+\\angle 2=180^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle 1=\\angle 4$"
+    },
+    {
+     "key": "D",
+     "text": "$\\angle 1=\\angle A$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "利用平行线的判定定理, 逐一判断, 容易得出结论.\n\n【答案】解: $A$ 、因为 $\\angle A=\\angle 3$, 所以 $A B / / D F$ (同位角相等, 两直线平行), 故本选项不符合题意.\n\n$B 、$ 因为 $\\angle A+\\angle 2=180$, 所以 $A B / / D F$ （同旁内角互补，两直线平行）, 故本选项不符合题意.\n\n$C 、$ 因为 $\\angle 1=\\angle 4$, 所以 $A B / / D F$ (内错角相等，两直线平行）, 故本选项不符合题意.\n\n$D$ 、因为 $\\angle 1=\\angle A$, 所以 $A C / / D E$ (同位角相等, 两直线平行), 不能证出 $A B / / D F$, 故本选项符合题意.\n\n故选: $D$.\n\n【点睛】本题考查了平行线的判定; 正确识别 “三线八角” 中的同位角、内错角、同旁内角是正确答题的关键, 只有同位角相等、内错角相等、同旁内角互补, 才能推出两被截直线平行."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2599",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2021 秋 - 长春期末) 如图, 将一张长方形纸带沿 $E F$ 折叠, 点 $C 、 D$ 的对应点分别为 $C^{\\prime} 、 D^{\\prime}$. 若 $\\angle D E F$ $=\\alpha$, 用含 $\\alpha$ 的式子可以将 $\\angle C^{\\prime} F G$ 表示为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2 \\alpha$"
+    },
+    {
+     "key": "B",
+     "text": "$90^{\\circ}+\\alpha$"
+    },
+    {
+     "key": "C",
+     "text": "$180^{\\circ}-\\alpha$"
+    },
+    {
+     "key": "D",
+     "text": "$180^{\\circ}-2 \\alpha$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由折叠的性质可得: $\\angle D E G=2 \\alpha, C^{\\prime} F / / D^{\\prime} E$, 由 $A D / / B C$ 可得 $\\angle D^{\\prime} G F=\\angle D E G=2 \\alpha$, 从而有 $\\angle C^{\\prime} F G=180^{\\circ}-\\angle D^{\\prime} G F$, 即可得出结果.\n\n【答案】解: 由长方形纸带 $A B C D$ 及折叠性质可得: $\\angle D^{\\prime} E F=\\angle D E F=\\alpha, C^{\\prime} F / / D^{\\prime} E$,\n\n$\\therefore \\angle D E G=2 \\angle D E F=2 \\alpha, \\angle C^{\\prime} F G=180^{\\circ}-\\angle D^{\\prime} G F$,\n\n$\\because A D / / B C, \\therefore \\angle D^{\\prime} G F=\\angle D E G=2 \\alpha, \\therefore \\angle C^{\\prime} F G=180^{\\circ}-2 \\alpha$. 故选: $D$.\n\n【点睛】本题主要考查平行线的性质, 折叠的性质, 解答的关键是熟记折叠的性质."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2732",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 直线 $c$ 与直线 $a$ 相交于点 $A$, 与直线 $b$ 相交于点 $B, \\angle 1=130^{\\circ}, \\angle 2=60^{\\circ}$, 若要使直线 $a \\| b$,则将直线 $a$ 绕点 $A$ 按如图所示的方向至少旋转 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$10^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$20^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$60^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$130^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解:\n\n$\\therefore$ 若要使直线 $a \\| b$, 则 $\\angle 3$ 应该为 $60^{\\circ}$,\n\n$\\therefore \\angle 3=50^{\\circ}$,\n\n方向至少旋转: $60^{\\circ}-50^{\\circ}=10^{\\circ}$,\n\n\n\n$\\because \\angle 2=60^{\\circ}$,\n\n又 $\\because \\angle 1=130^{\\circ}$,\n\n$\\therefore$ 直线 $a$ 绕点 $A$ 按顺时针"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2622",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021 秋 - 重庆期末）如图, 阴影部分是边长为 $a$ 的大正方形中剪去一个边长为 $b$ 的小正方形后所得到的图形, 将阴影部分通过割、拼的方式形成新的图形, 给出四种割拼方法, 其中能够验证平方差公式的有 $(\\quad)$ 个.\n\n\n\n图(1)\n\n\n图(3)\n\n\n图(2)\n\n\n\n图(4)",
+   "options": [
+    {
+     "key": "A",
+     "text": "1"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据每个图所反映的拼接方法, 用不同的方法表示阴影部分的面积后再进行判断即可.\n\n【答案】解：图(1)中, 拼接前阴影部分的面积为 $a^{2}-b^{2}$, 拼接后是一个长为 $(a+b)$, 宽为 $(a-b)$的长方形, 因此面积为 $(a+b)(a-b)$,\n\n所以有 $a^{2}-b^{2}=(a+b)(a-b)$, 因此可以验证平方差公式;\n\n图(2)中, 拼接前阴影部分的面积为 $a^{2}-b^{2}$, 拼接后是一个底为 $(a+b)$, 高为 $(a-b)$ 的平行四边形,因此面积为 $(a+b)(a-b)$ ，所以有 $a^{2}-b^{2}=(a+b)(a-b)$ ，因此可以验证平方差公式;图(3)中, 拼接前阴影部分的面积为 $a^{2}-b^{2}$, 拼接后是一个长为 $(a+b)$, 宽为 $(a-b)$ 的长方形, 因此面积为 $(a+b)(a-b)$, 所以有 $a^{2}-b^{2}=(a+b)(a-b)$, 因此可以验证平方差公式;图(4)中, 拼接前阴影部分的面积为 $a^{2}-b^{2}$, 拼接后是一个底为 $(a+b)$, 高为 $(a-b)$ 的平行四边形,\n因此面积 $(a+b)(a-b)$, 所以有 $a^{2}-b^{2}=(a+b)(a-b)$, 因此可以验证平方差公式; 故选: $D$.\n\n【点睛】本题考查平方差公式的几何背景, 用代数式拼接前后的阴影部分面积是得出结论的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "变换几何",
+    "knowledge_points": [
+     "变换几何"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

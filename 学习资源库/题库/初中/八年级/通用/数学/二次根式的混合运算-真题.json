@@ -1,0 +1,422 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c5544399288948fe841d38e88968e263",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "计算 $\\sqrt {27}-\\sqrt {8}\\times \\sqrt {\\frac {3}{2}}$ 的结果是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sqrt {3}$"
+    },
+    {
+     "key": "B",
+     "text": "$-\\sqrt {3}$"
+    },
+    {
+     "key": "C",
+     "text": "$2\\sqrt {3}$"
+    },
+    {
+     "key": "D",
+     "text": "$5\\sqrt {3}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式=3 $\\sqrt {3}$ - $\\sqrt {8\\times \\frac {3}{2}}$"
+    },
+    {
+     "step": 2,
+     "text": "=3 $\\sqrt {3}$ -2 $\\sqrt {3}$"
+    },
+    {
+     "step": 3,
+     "text": "= $\\sqrt {3}$ ．"
+    },
+    {
+     "step": 4,
+     "text": "故此题答案为A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式的混合运算",
+    "knowledge_points": [
+     "二次根式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c24c7bffc324486f9e25420189d3588f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "计算题（1） $\\sqrt {32}\\div \\sqrt {2}-\\sqrt {\\frac {1}{3}}\\times \\sqrt {18}+\\sqrt {54}$ ；​​​​​​​‌（2） $2{\\cos}60{}\\degree +{\\left({2-\\sqrt {2}}\\right)^{0}}-{\\left({\\frac {1}{3}}\\right)^{-1}}$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $4+2\\sqrt {6}$（2） $-1$",
+    "values": [
+     "（1） $4+2\\sqrt {6}$（2） $-1$"
+    ],
+    "expected": "（1） $4+2\\sqrt {6}$（2） $-1$",
+    "reference": "（1） $4+2\\sqrt {6}$（2） $-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\sqrt {32}\\div \\sqrt {2}-\\sqrt {\\frac {1}{3}}\\times \\sqrt {18}+\\sqrt {54}$"
+    },
+    {
+     "step": 2,
+     "text": "$=4\\sqrt {2}\\div \\sqrt {2}-\\frac {\\sqrt {3}}{3}\\times 3\\sqrt {2}+3\\sqrt {6}$"
+    },
+    {
+     "step": 3,
+     "text": "$=4-\\sqrt {6}+3\\sqrt {6}$"
+    },
+    {
+     "step": 4,
+     "text": "$=4+2\\sqrt {6}$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解： $2{\\cos}60{}\\degree +{\\left({2-\\sqrt {2}}\\right)^{0}}-{\\left({\\frac {1}{3}}\\right)^{-1}}$"
+    },
+    {
+     "step": 6,
+     "text": "$=2\\times \\frac {1}{2}+1-3$"
+    },
+    {
+     "step": 7,
+     "text": "$=1+1-3$"
+    },
+    {
+     "step": 8,
+     "text": "$=-1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式的混合运算",
+    "knowledge_points": [
+     "二次根式的混合运算",
+     "零指数幂",
+     "负整数指数幂",
+     "特殊角的三角函数值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e0a76d998e31460ead25454bc9ea53c7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "背景知识：宽与长的比等于 $\\frac {\\sqrt {5}-1}{2}$ （约为0.​​​​​​​‌618）的矩形称为黄金矩形．黄金矩形给我们以协调、匀称的美感．世界上很多著名建筑，为了取得最佳的视觉效果，都采用了黄金矩形的设计，如希腊帕特农神庙等．（1）如图，经测量，帕特农神庙的面宽约为31米，那么它的高度大约是米．（结果取整数）实验操作：折一个黄金矩形第一步，在矩形纸片的一端利用图1的方法折出一个正方形 $MNCB$ ，然后把纸片展平；第二步：如图2，将正方形折成两个相等的矩形，再将其展平；第三步：折出内侧矩形的对角线 $AB$ ，并将 $AB$ 折到图3所示的 $AD$ 处；第四步，展平纸片，按照所得的点 $D$ 折出 $DF$ ，矩形 $BCDF$ 就是黄金矩形（如图4）．问题思考：（2）图4中是否还存在其它黄金矩形，请判断并说明理由；（3）以图3中的折痕 $AQ$ 为边，构造黄金矩形，若 $MN=2$ ，则这个矩形的面积是（直接写出结果）．",
+   "options": [],
+   "answer": {
+    "value": "（1）19；（2）存在，见解析；（3） $4\\sqrt {5}$ 或 $10+6\\sqrt {5}$",
+    "values": [
+     "（1）19；（2）存在，见解析；（3） $4\\sqrt {5}$ 或 $10+6\\sqrt {5}$"
+    ],
+    "expected": "（1）19；（2）存在，见解析；（3） $4\\sqrt {5}$ 或 $10+6\\sqrt {5}$",
+    "reference": "（1）19；（2）存在，见解析；（3） $4\\sqrt {5}$ 或 $10+6\\sqrt {5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由题意，得：帕特农神庙的高度与面宽的比约为 $0.618$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴帕特农神庙的高度 $\\approx 31\\times 0.618\\approx 19$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（2）存在，理由如下："
+    },
+    {
+     "step": 4,
+     "text": "设 $MN=2a$ ，则： $BC=MB=MN=2a$ ，"
+    },
+    {
+     "step": 5,
+     "text": "由折叠可知"
+    },
+    {
+     "step": 6,
+     "text": "$ME=BE=a$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵矩形 $BCDF$ 就是黄金矩形，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\frac {BF}{BC}=\\frac {\\sqrt {5}-1}{2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $BF=\\left ({\\sqrt {5}-1}\\right )a$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $MF=MB+BF=\\left ({\\sqrt {5}+1}\\right )a$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {MN}{MF}=\\frac {2a}{\\left ({\\sqrt {5}+1}\\right )a}=\\frac {\\sqrt {5}-1}{2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴矩形 $MNDF$ 为黄金矩形；"
+    },
+    {
+     "step": 13,
+     "text": "（3）∵ $MN=2$ ，则： $MB=MN=AE=2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $BE=\\frac {1}{2}MB=1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $AB=\\sqrt {AE{^{2}}+BE{^{2}}}=\\sqrt {5}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵折叠，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle BAQ=\\angle QAD$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵矩形纸片，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $MQ\\mathrm{/\\mskip-4mu/}DN$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle BQA=\\angle QAD=\\angle BAQ$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $BQ=AB=\\sqrt {5}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $EQ=BE+BQ=\\sqrt {5}+1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $AQ=\\sqrt {EQ{^{2}}+AE{^{2}}}=\\sqrt {10+2\\sqrt {5}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "当 $AQ$ 为黄金矩形的长时，则宽为 $\\frac {\\sqrt {5}-1}{2}AQ$ ，"
+    },
+    {
+     "step": 25,
+     "text": "则矩形的面积为： $\\frac {\\sqrt {5}-1}{2}AQ{^{2}}=\\frac {\\sqrt {5}-1}{2}\\times \\left ({10+2\\sqrt {5}}\\right )=4\\sqrt {5}$ ；"
+    },
+    {
+     "step": 26,
+     "text": "当 $AQ$ 为黄金矩形的宽时，则长为 $\\frac {2}{\\sqrt {5}-1}AQ=\\frac {\\sqrt {5}+1}{2}AQ$ ，"
+    },
+    {
+     "step": 27,
+     "text": "则矩形的面积为： $\\frac {\\sqrt {5}+1}{2}AQ{^{2}}=\\frac {\\sqrt {5}+1}{2}\\times \\left ({10+2\\sqrt {5}}\\right )=6\\sqrt {5}+10$ ；"
+    },
+    {
+     "step": 28,
+     "text": "综上：矩形的面积为 $10+6\\sqrt {5}$ 或 $4\\sqrt {5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式的混合运算",
+    "knowledge_points": [
+     "二次根式的混合运算",
+     "矩形的性质",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2f7bc175b435478baa1a8dcb6b9b8ea4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "计算：（1） $\\sqrt {18}-\\sqrt {8}+(\\sqrt {3}+1)(\\sqrt {3}-1)$ ；​​​​​​​‌（2） $(\\sqrt {12}+\\sqrt {3})\\times \\sqrt {6}-2\\sqrt {\\frac {1}{2}}$ ．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\sqrt {2}+{\\rm 2}$ ；（2） $8\\sqrt {2}$ ．",
+    "values": [
+     "（1） $\\sqrt {2}+{\\rm 2}$ ；（2） $8\\sqrt {2}$ ．"
+    ],
+    "expected": "（1） $\\sqrt {2}+{\\rm 2}$ ；（2） $8\\sqrt {2}$ ．",
+    "reference": "（1） $\\sqrt {2}+{\\rm 2}$ ；（2） $8\\sqrt {2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：原式 $=3\\sqrt {2}-2\\sqrt {2}+3-1$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\sqrt {2}+2$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（2）原式 $=(2\\sqrt {3}+\\sqrt {3})\\times \\sqrt {6}-\\sqrt {2}$"
+    },
+    {
+     "step": 4,
+     "text": "$=3\\sqrt {3}\\times \\sqrt {6}-\\sqrt {2}$"
+    },
+    {
+     "step": 5,
+     "text": "$=9\\sqrt {2}-\\sqrt {2}$"
+    },
+    {
+     "step": 6,
+     "text": "$=8\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式的混合运算",
+    "knowledge_points": [
+     "二次根式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b8b8e380014a47d0951131e69587d43f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读下列材料，然后解答下列问题：$\\frac {1}{\\sqrt {2}+1}=\\frac {1\\times \\left ({\\sqrt {2}-1}\\right )}{\\left ({\\sqrt {2}-1}\\right )\\left ({\\sqrt {2}+1}\\right )}=\\sqrt {2}-1$ ；​​​​​​​‌$\\frac {1}{\\sqrt {3}+\\sqrt {2}}=\\frac {1\\times \\left ({\\sqrt {3}-\\sqrt {2}}\\right )}{\\left ({\\sqrt {3}+\\sqrt {2}}\\right )\\left ({\\sqrt {3}-\\sqrt {2}}\\right )}=\\sqrt {3}-\\sqrt {2}$ ；以上这种化简的方法叫分母有理化．（1） $\\frac {1}{\\sqrt {7}+\\sqrt {6}}$．（2） $\\frac {1}{\\sqrt {n}+\\sqrt {n-1}}$ （ $n$ 为正整数）=．（3）化简： $\\frac {1}{\\sqrt {2}+1}+\\frac {1}{\\sqrt {3}+\\sqrt {2}}+\\frac {1}{2+\\sqrt {3}}+\\cdots +\\frac {1}{\\sqrt {2025}+\\sqrt {2024}}=$．（4）化简下列式子的值： $\\frac {1}{\\sqrt {3}+1}+\\frac {1}{\\sqrt {5}+\\sqrt {3}}+\\frac {1}{\\sqrt {7}+\\sqrt {5}}+\\cdots +\\frac {1}{\\sqrt {2025}+\\sqrt {2023}}$",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\sqrt {7}-\\sqrt {6}$（2） $\\sqrt {n}-\\sqrt {n-1}$（3）44（4）22",
+    "values": [
+     "（1） $\\sqrt {7}-\\sqrt {6}$（2） $\\sqrt {n}-\\sqrt {n-1}$（3）44（4）22"
+    ],
+    "expected": "（1） $\\sqrt {7}-\\sqrt {6}$（2） $\\sqrt {n}-\\sqrt {n-1}$（3）44（4）22",
+    "reference": "（1） $\\sqrt {7}-\\sqrt {6}$（2） $\\sqrt {n}-\\sqrt {n-1}$（3）44（4）22"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\frac {1}{\\sqrt {7}+\\sqrt {6}}=\\frac {\\sqrt {7}-\\sqrt {6}}{\\left ({\\sqrt {7}+\\sqrt {6}}\\right )\\left ({\\sqrt {7}-\\sqrt {6}}\\right )}=\\sqrt {7}-\\sqrt {6}$ ."
+    },
+    {
+     "step": 2,
+     "text": "（2）解： $\\frac {1}{\\sqrt {n}+\\sqrt {n-1}}=\\frac {\\sqrt {n}-\\sqrt {n-1}}{\\left ({\\sqrt {n}+\\sqrt {n-1}}\\right )\\left ({\\sqrt {n}-\\sqrt {n-1}}\\right )}=\\sqrt {n}-\\sqrt {n-1}$ ."
+    },
+    {
+     "step": 3,
+     "text": "（3）解：原式 $=\\sqrt {2}-1+\\sqrt {3}-\\sqrt {2}+\\sqrt {4}-\\sqrt {3}+\\cdots +\\sqrt {2025}-\\sqrt {2024}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\sqrt {2025}-1$"
+    },
+    {
+     "step": 5,
+     "text": "$=44$ ."
+    },
+    {
+     "step": 6,
+     "text": "（4）解：原式 $=\\frac {\\sqrt {3}-1}{\\left ({\\sqrt {3}+1}\\right )\\left ({\\sqrt {3}-1}\\right )}+\\frac {\\sqrt {5}-\\sqrt {3}}{\\left ({\\sqrt {5}+\\sqrt {3}}\\right )\\left ({\\sqrt {5}-\\sqrt {3}}\\right )}+\\frac {\\sqrt {7}-\\sqrt {5}}{\\left ({\\sqrt {7}+\\sqrt {5}}\\right )\\left ({\\sqrt {7}-\\sqrt {5}}\\right )}+\\cdots +\\frac {\\sqrt {2025}-\\sqrt {2023}}{\\left ({\\sqrt {2025}+\\sqrt {2023}}\\right )\\left ({\\sqrt {2025}-\\sqrt {2023}}\\right )}$"
+    },
+    {
+     "step": 7,
+     "text": "$=\\frac {\\sqrt {3}-1}{2}+\\frac {\\sqrt {5}-\\sqrt {3}}{2}+\\frac {\\sqrt {7}-\\sqrt {5}}{2}+\\cdots +\\frac {\\sqrt {2025}-\\sqrt {2023}}{2}$"
+    },
+    {
+     "step": 8,
+     "text": "$=\\frac {\\sqrt {2025}-1}{2}$"
+    },
+    {
+     "step": 9,
+     "text": "$=22$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "二次根式的混合运算",
+    "knowledge_points": [
+     "二次根式的混合运算",
+     "分母有理化"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

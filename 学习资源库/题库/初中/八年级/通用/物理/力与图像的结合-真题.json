@@ -1,0 +1,198 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:17560b2e7f944c0ea2c3ac6498a31ad0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小张同学用如图甲所示装置将重18N的空吊篮A提升到一定高度，绳子C能承受的最大拉力为40N，施加的拉力F随时间t变化关系如图乙所示，A上升的速度v随时间t变化关系如图丙所示，忽略绳重及摩擦。​​​​​​​‌求：（1）动滑轮的重力；（2）第2s内拉力F的功率；（3）该装置提升重物时的最大机械效率。",
+   "options": [],
+   "answer": {
+    "value": "（1）2N；（2）20W；（3）97.5%",
+    "values": [
+     "（1）2N；（2）20W；（3）97.5%"
+    ],
+    "expected": "（1）2N；（2）20W；（3）97.5%",
+    "reference": "（1）2N；（2）20W；（3）97.5%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由图甲、乙、丙三图知，1~2s内，吊篮A匀速直线运动，其速度为2m/s，绳子C的拉力为10N，滑轮组承重绳子的根数为2，忽略绳重及摩擦时，有"
+    },
+    {
+     "step": 2,
+     "text": "G_{动}=2F-G_{A}=2×10N-18N=2N"
+    },
+    {
+     "step": 3,
+     "text": "（2）第2s内拉力F的功率"
+    },
+    {
+     "step": 4,
+     "text": "P=Fv=10N×2m/s=20W"
+    },
+    {
+     "step": 5,
+     "text": "（3）由题意知，绳子C的最大拉力"
+    },
+    {
+     "step": 6,
+     "text": "F_{1}=40N"
+    },
+    {
+     "step": 7,
+     "text": "则此滑轮组能提升的最大物重"
+    },
+    {
+     "step": 8,
+     "text": "G_{1}=2F_{1}-G_{动}=2×40N-2N=78N"
+    },
+    {
+     "step": 9,
+     "text": "那么最大机械效率"
+    },
+    {
+     "step": 10,
+     "text": "$η=\\frac {W{{}_{有}}}{W{{}_{总}}}=\\frac {G{{}_{1}}h}{Fs}=\\frac {G{{}_{1}}}{2F}=\\frac {78N}{2\\times 40N}=97.5\\%$"
+    },
+    {
+     "step": 11,
+     "text": "答：（1）动滑轮的重力为2N；"
+    },
+    {
+     "step": 12,
+     "text": "（2）第2s内拉力F的功率为20W；"
+    },
+    {
+     "step": 13,
+     "text": "（3）该装置提升重物时的最大机械效率为97.5%。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "力与图像的结合",
+    "knowledge_points": [
+     "力与图像的结合",
+     "速度的图像问题",
+     "功率的计算和估算",
+     "滑轮组绳子拉力的计算",
+     "滑轮（组）的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6282bfa6c5684c158031e9716f471dc5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图甲所示，一轻质钢丝固定在正方体木块的中央，木块浸入水的过程中，钢丝对木块在竖直方向的作用力F与木块下表面到水面距离h的关系如图乙所示，ρ_{木块}=0.7×10^{3}kg/m^{3}。​​​​​​​‌下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "木块的重力为10N"
+    },
+    {
+     "key": "B",
+     "text": "木块的边长为7cm"
+    },
+    {
+     "key": "C",
+     "text": "当F=6N时，木块排开水的体积为0.1m^{3}"
+    },
+    {
+     "key": "D",
+     "text": "木块全部浸没在水中受到的浮力为10N"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．如图乙所示，当木块距离下表面为0时，钢丝绳上的拉力竖直向上，且大小等于木块的重力，木块的重力为7N，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．根据图乙可知，早用在钢丝绳上的力为0时，木块下表面距离水面的高度为7cm，并且木块处于漂浮状态，则浮力等于重力，即F_{浮}=G，根据ρ_{水}gV_{排}=ρ_{物}gV_{木}，可知ρ_{水}Sh=ρ_{物}Sa，则正方形木块的边长为"
+    },
+    {
+     "step": 3,
+     "text": "$a=\\frac {ρ{{}_{水}}h}{ρ{{}_{物}}}=\\frac {1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}\\times 0.07{\\rm{m}}}{0.7\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}}={\\rm{0}}{\\rm{.}}{\\rm{1}}{\\rm{m}}{\\rm{=}}{\\rm{1}}{\\rm{0}}{\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "step": 4,
+     "text": "故B错误；"
+    },
+    {
+     "step": 5,
+     "text": "C．当钢丝对木块在竖直方向的作用力F=6N时，正方体在水中受到的浮力为"
+    },
+    {
+     "step": 6,
+     "text": "F_{浮}=G-F=7N-6N=1N"
+    },
+    {
+     "step": 7,
+     "text": "由公式F_{浮}=ρ_{液}gV_{排}可得，木块排开水的体积为"
+    },
+    {
+     "step": 8,
+     "text": "$V{{}_{排}}{\\rm{=}}\\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=\\frac {1{\\rm{N}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=10{^{-4}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 9,
+     "text": "故C错误；"
+    },
+    {
+     "step": 10,
+     "text": "D．木块全部浸没在水中受到的浮力为"
+    },
+    {
+     "step": 11,
+     "text": "$F{{}_{浮1}}{\\rm{=}}ρ{{}_{水}}gV{{}_{排1}}{\\rm{=}}ρ{{}_{水}}ga{^{3}}=1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times (0.1{\\rm{m}}){^{3}}={\\rm{1}}{\\rm{0}}{\\rm{N}}$"
+    },
+    {
+     "step": 12,
+     "text": "故D正确。"
+    },
+    {
+     "step": 13,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "力与图像的结合",
+    "knowledge_points": [
+     "力与图像的结合",
+     "浮力大小的计算",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

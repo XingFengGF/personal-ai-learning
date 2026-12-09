@@ -1,0 +1,4271 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:valid:62",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径是3，圆心O到点P的距离为5，那么点P相对于圆O的位置关系是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆O的外部"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆O的内部"
+    },
+    {
+     "key": "C",
+     "text": "点P在圆O上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查了点与圆的位置关系。我们需要根据圆心到点的距离d和圆的半径r来判断位置关系。在题目中，已知圆的半径r=3，圆心到点P的距离d=5。根据d和r的关系：当d>r时，点在圆外；当d3，因此点P在圆O的外部。所以正确选项是A。掌握d和r的关系是解答此类问题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:63",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "我们知道$\\odot O$的半径是8厘米，而点$P$到圆心$O$的距离也测量为8厘米。那么点$P$相对于$\\odot O$的位置是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点$P$在$\\odot O$的圆周上"
+    },
+    {
+     "key": "B",
+     "text": "点$P$不在$\\odot O$内部"
+    },
+    {
+     "key": "C",
+     "text": "点$P$在$\\odot O$的圆外"
+    },
+    {
+     "key": "D",
+     "text": "无法判断"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题检查的是点与圆之间的位置关系。圆的定义是平面上所有与一个定点（圆心）的距离等于某个常数（半径）的点的集合。根据题目，$\\odot O$的半径是8厘米，同时点P到圆心O的距离也为8厘米，即OP=8厘米。这表示点P与圆心O的距离正好等于圆的半径，因此点P在$\\odot O$的圆周上。因而，选项B（点P不在$\\odot O$内部）和选项C（点P在$\\odot O$的圆外）排除，选项D（无法判断）并不符合已知条件。综上所述，正确选项为A（点P在$\\odot O$的圆周上）。通过比较点P到圆心的距离和圆的半径，我们能够确定点P的准确位置。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:64",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在圆O中，圆心O位于坐标原点，半径为$\\sqrt{80}$，点Q的坐标是（3，6），那么点Q与圆O的位置关系是（　　）选项: 1. 点Q在圆O内 2. 点Q在圆O外 3. 点Q在圆O上 4. 无法确定",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "values": [
+     "2"
+    ],
+    "expected": "2",
+    "reference": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查点与圆的位置关系。根据坐标系中圆的方程$(x-a)^2+(y-b)^2=r^2$，其中$(a, b)$为圆心坐标，$r$为圆的半径。已知圆心O在坐标原点$(0, 0)$，半径为$\\sqrt{80}$。点Q的坐标是（3，6），代入计算点Q到圆心O的距离，即$QO=\\sqrt{3^2+6^2}=\\sqrt{45}$。比较点Q到圆心O的距离$\\sqrt{45}$与半径$\\sqrt{80}$，发现$\\sqrt{45} < \\sqrt{80}$，因此点Q在圆O的外部。因此，选项2正确。本题的关键在于比较点到圆心的距离与圆的半径大小关系，从而确定点与圆的位置关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:65",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆⊙O的直径为4cm，点P到圆心O的距离为3cm，则点P的位置是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在圆⊙O外"
+    },
+    {
+     "key": "B",
+     "text": "在圆⊙O上"
+    },
+    {
+     "key": "C",
+     "text": "在圆⊙O内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查点与圆之间的位置关系。已知⊙O的直径为4cm，因此半径为2cm。点P距离圆心O的距离是3cm，比半径2cm更远，根据点与圆的位置关系，如果一个点到圆心的距离大于圆的半径，那么这个点位于圆的外部。因此，由于3cm>2cm，可以判断点P在⊙O的外部。因此正确答案是A。熟悉点与圆的基本位置关系是解决该类问题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:66",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个圆$\\odot M$的半径为$6cm,$点$Q$到圆心$M$的距离为$8cm,$则点$Q$与$\\odot M$的位置关系是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在圆内"
+    },
+    {
+     "key": "B",
+     "text": "在圆上"
+    },
+    {
+     "key": "C",
+     "text": "在圆外"
+    },
+    {
+     "key": "D",
+     "text": "不确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察点与圆之间的位置关系。点Q到圆心M的距离大于圆$\\odot M$的半径。根据点与圆的位置关系：如果点到圆心的距离小于圆的半径，则点在圆内；等于圆的半径，则点在圆上；大于圆的半径，则点在圆外。因此，点Q到圆心M的距离为8cm，大于$\\odot M$的半径6cm，所以点Q在圆$\\odot M$外。因此选项C正确。正确判断点与圆的位置关系是解题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:67",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如果圆$\\odot B$的半径是5，圆心$B$的坐标为$(1,2)$，点$Q$的坐标是$(4,2)$，请判断点$Q$与圆$\\odot B$的位置关系（填“内”，“上”或“外”）",
+   "options": [],
+   "answer": {
+    "value": "内",
+    "expected": "内",
+    "values": [
+     "内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】判断点与圆的位置关系可以通过计算点到圆心的距离与圆的半径来确定。如果点到圆心的距离小于半径，则点在圆内；等于半径，则点在圆上；大于半径，则点在圆外。【详解】圆心$B$的坐标是$(1,2)$，点$Q$的坐标是$(4,2)$，根据坐标可求得$BQ$的长度为3，即$BQ=|4-1|=3$。圆$\\odot B$的半径是5，所以$BQ=3<5$。因此可以判断，点$Q$在圆$\\odot B$内。【考点】本题考查了判断点与圆的位置关系，以及坐标点与几何图形性质之间的关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:68",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系内，以点(-3, 4)为圆心，半径为5绘制一个圆。那么原点位于该圆的（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在圆上"
+    },
+    {
+     "key": "B",
+     "text": "在圆内"
+    },
+    {
+     "key": "C",
+     "text": "在圆外"
+    },
+    {
+     "key": "D",
+     "text": "与圆相切"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题测试点与圆的位置关系。设圆心为点P(-3,4)，原点为点O。首先计算OP的长度，即OP=$\\sqrt{(-3)^2+4^2}=\\sqrt{9+16}=\\sqrt{25}=5$。圆的半径为5，几何距离公式显示原点O到圆心P的距离等于圆的半径，因此原点O位于圆上。选项D认为圆与原点相切是不正确的，因为实际上点O在圆上，而非仅接触圆的一点。选项B认为原点在圆内也是错误的，同样选项C认为在圆外不符合实际情况。由此可得出正确选项为A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:69",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆$\\odot O$的半径为$6$，如果点$Q$到圆心的距离为$4$，则点$Q$与圆$\\odot O$的位置关系是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点$Q$在$\\odot O$上"
+    },
+    {
+     "key": "B",
+     "text": "点$Q$在$\\odot O$外"
+    },
+    {
+     "key": "C",
+     "text": "点$Q$在$\\odot O$内"
+    },
+    {
+     "key": "D",
+     "text": "无法判断"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查点与圆的位置关系。分析点Q与圆O的距离：①若圆的半径r大于点Q到圆心O的距离d，则点Q在圆O内；②若r等于d，则点Q在圆O上；③若r小于d，则点Q在圆O外。已知圆O的半径为6，点Q到圆心O的距离为4，有4<6，因此点Q在圆O内。综上，选择C为正确答案。理解不同位置关系所对应的不等式，并正确应用到题目中。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:70",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知直线$AB$经过圆心$O$，$P$是圆$\\odot O$上的任意一点，则点$P$关于直线$AB$的镜像点${P}'$与圆$\\odot O$的位置关系是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点${P}'$在圆外"
+    },
+    {
+     "key": "B",
+     "text": "点${P}'$在圆上"
+    },
+    {
+     "key": "C",
+     "text": "点${P}'$在圆内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查了点与圆的位置关系以及圆的对称性。在圆中，任何经过圆心的直线都是圆的对称轴。因此，点$P$关于经过圆心$O$的直线$AB$的镜像点${P}'$，依然位于圆$\\odot O$上。选项A是错误的，因为对称点不可能在圆外；选项C也是错误的，因为对称点不在圆内；选项D也是错误的，因为根据对称性的性质，位置关系是可以确定的；只有选项B是正确的，即点${P}'$在圆$\\odot O$上。因此，选项B为正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:71",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知，⊙O的半径为6，圆心O在坐标原点，点Q的坐标为（3，5），那么点Q与⊙O的位置关系是（ ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "点在圆上"
+    },
+    {
+     "key": "B",
+     "text": "点在圆外"
+    },
+    {
+     "key": "C",
+     "text": "点在圆内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查的是点和圆的位置关系。首先，需要通过两点间的距离公式计算OQ的长度，公式为：OQ = $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$。圆心O的坐标为（0，0），公式简化为：OQ = $\\sqrt{x_q^2 + y_q^2}$。将点Q的坐标（3，5）代入，得OQ = $\\sqrt{3^2 + 5^2}$ = $\\sqrt{9 + 25}$ = $\\sqrt{34}$ ≈ 5.83。与⊙O的半径6比较，OQ的长度小于半径，因此点Q在⊙O内。正确答案为选项C。本题重点是应用两点间距离公式来确定点和圆的具体位置关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:72",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "圆的半径是5，圆心的位置为(0, 0)，给定点Q的坐标为(3, 4)，问点Q与圆的位置关系，点Q在__．",
+   "options": [],
+   "answer": {
+    "value": "圆内",
+    "expected": "圆内",
+    "values": [
+     "圆内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，我们需要计算点Q到圆心的距离。根据两点间距离公式，点Q到圆心O的距离为 OQ=$\\sqrt{(3-0)^2+(4-0)^2}$=$\\sqrt{9+16}$=$\\sqrt{25}$=5。因为圆的半径是5，而点Q到圆心的距离恰好也是5，所以点Q就在圆的边界上。这说明我们可以通过计算点到圆心的距离和圆的半径相比较来确定点与圆之间的位置关系。这个题目考查的是点与圆的位置关系，通过比较点到圆心距离和圆半径来判断。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:73",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知⊙O的半径为3厘米，点P到圆心O的距离为1厘米，则点P与⊙O的相对位置是__。",
+   "options": [],
+   "answer": {
+    "value": "点P位于圆内",
+    "expected": "点P位于圆内",
+    "values": [
+     "点P位于圆内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【思维链】1. 阅读题干，获取信息：圆O的半径为3厘米，点P到圆心O的距离为1厘米。2. 判断点P与圆的相对位置，关键在于比较点P到圆心的距离和圆的半径。3. 由于PO=1厘米小于半径r=3厘米，根据点与圆的位置关系判定规则，得出点P位于圆内。4. 根据点的位置确定其到圆心的距离和半径的关系，从而确定点与圆的位置关系。此题考查点与圆的相对位置关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:74",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的直径是3厘米，点P到圆心O的距离是3厘米，那么点P在圆O的（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "内部"
+    },
+    {
+     "key": "B",
+     "text": "上"
+    },
+    {
+     "key": "C",
+     "text": "不能确定"
+    },
+    {
+     "key": "D",
+     "text": "外部"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考察的是平面几何中点与圆的位置关系。选项A表示点P在圆O内部，选项B表示点P在圆O上，选项C表示不能确定，选项D表示点P在圆O外部。因为圆O的直径是3厘米，所以它的半径是1.5厘米。点P到圆心O的距离是3厘米，显然大于1.5厘米，所以点P位于圆O的外部。选项D正确，其他选项不符合题意。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:75",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个点与一个圆的最近距离为5cm，最远距离为10cm，请问该圆的半径是多少？",
+   "options": [
+    {
+     "key": "A",
+     "text": "2.5 cm或6.5 cm"
+    },
+    {
+     "key": "B",
+     "text": "2.5 cm"
+    },
+    {
+     "key": "C",
+     "text": "7.5 cm"
+    },
+    {
+     "key": "D",
+     "text": "5 cm或12.5 cm"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察点到圆的距离关系，即点到圆的最近距离为5cm，最远距离为10cm。那么我们可以分两种情况讨论：1) 如果点在圆内，则最小距离和最大距离的和即为圆的直径，即5cm+10cm=15cm，因此半径为15cm除以2，即7.5cm。2) 如果点在圆外，则最大距离和最小距离的差即为圆的直径，即10cm-5cm=5cm，因此半径为5cm除以2，即2.5cm。据此，正确答案应为选项C，即半径可能是2.5 cm或7.5 cm。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:76",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若圆$\\odot O$的半径是3，且点$P$到圆心$O$的距离为5，则点$P$的位置在(　　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "圆$\\odot O$上"
+    },
+    {
+     "key": "B",
+     "text": "圆$\\odot O$内"
+    },
+    {
+     "key": "C",
+     "text": "圆$\\odot O$外"
+    },
+    {
+     "key": "D",
+     "text": "不能确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考查的是点与圆的位置关系。首先需要明确点到圆心的距离与圆半径之间的关系：如果距离等于圆的半径，则点在圆上；如果距离小于圆的半径，则点在圆内；如果距离大于圆的半径，则点在圆外。题目中给出的点P到圆心O的距离是5，而圆的半径是3，显然5大于3，因此点P在圆外。所以，选项C是正确的。理解并掌握这个比较关系，可以帮助轻松解决这类问题。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:77",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为3，如果点P到圆心O的距离是4，那么点P的位置关系是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆O内部"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆O外部"
+    },
+    {
+     "key": "C",
+     "text": "点P在圆O上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题目测试点与圆之间的位置关系。已知点P到圆O的距离是4，而圆的半径是3。通过比较距离和半径的大小，可以确定点P的位置。A选项表示点P在圆内部，即距离小于半径，43，符合题意；C选项表示点P在圆上，即距离等于半径，4=3，不符合题意；D选项表示无法确定点P的位置，但题目信息足够明确，故排除。因此，正确答案为B选项。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:78",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知一个圆⊙C的圆心在原点，半径长度为5，点Q的坐标是（3，-4）。请问点Q与圆⊙C的位置关系是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点Q在圆内"
+    },
+    {
+     "key": "B",
+     "text": "点Q在圆周上"
+    },
+    {
+     "key": "C",
+     "text": "点Q在圆外"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目是关于判断一个点与圆的位置关系。首先，根据点Q的坐标（3，-4），使用两点间的距离公式计算点Q到圆心C的距离，即 √((3)^2 + (-4)^2) = √(9 + 16) = √25 = 5。由于该距离与圆的半径相等，因此点Q在圆的圆周上。由此选择B选项为正确答案。关键是理解点到圆心的距离与圆半径之间的关系：当距离大于半径时，点在圆外；距离等于半径时，点在圆上；距离小于半径时，点在圆内。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:79",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在直角坐标系中，以点Q（-2，6）为圆心，半径为10构建一个圆。请确定点A（4，-3）与该圆的位置关系。__",
+   "options": [],
+   "answer": {
+    "value": "点A在该圆上",
+    "expected": "点A在该圆上",
+    "values": [
+     "点A在该圆上"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要判断点A与圆的位置关系，首先需要计算点A到圆心Q的距离，并与圆的半径进行比较。利用勾股定理计算QA的距离: $QA=\\sqrt{(4 - (-2))^2 + (-3 - 6)^2}= \\sqrt{6^2 + (-9)^2}= \\sqrt{36 + 81}= \\sqrt{117}=9 \times \\sqrt{1.3}=10$。因为圆的半径是10，QA的距离等于圆的半径，所以点A在该圆上。这道题目考查点与圆的位置关系，关键是正确应用勾股定理进行距离计算，再得出结论。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:80",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "圆形⊙O的半径为5厘米，点B是线段OC的中点，当OC=8厘米时，点B在与⊙O的位置关系是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点B在圆O内"
+    },
+    {
+     "key": "B",
+     "text": "点B在圆O的边界上"
+    },
+    {
+     "key": "C",
+     "text": "点B在圆O外"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察的是点与圆的位置关系。题目中给出的信息是圆形⊙O的半径为5厘米，OC=8厘米且点B是OC的中点，即OB=OC/2=8厘米/2=4厘米。由于OB小于圆的半径（5厘米），所以点B位于圆O的内部。因此，选项A是正确答案。选项B、C和D均不符合条件，分别因为点B在圆O的边界上的条件是OB等于半径（5厘米），点B在圆O外的条件是OB大于半径（5厘米），而无法确定通常是由于题目信息不足以判断，在此题中信息完备充分。故正确答案为选项A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:81",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知圆心为O的圆，其半径为5，点A与圆心O的距离是4，判断点A的位置：在圆O的__(填“内”、“上”或“外”)。",
+   "options": [],
+   "answer": {
+    "value": "内",
+    "expected": "内",
+    "values": [
+     "内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解题思路】解题时需要理解点与圆的三种位置关系：\n1. 若点到圆心的距离大于圆的半径，则点在圆的外部（d > r）。\n2. 若点到圆心的距离等于圆的半径，则点在圆上（d = r）。\n3. 若点到圆心的距离小于圆的半径，则点在圆的内部（d < r）。\n结合题目已知条件：\n- 圆的半径为r = 5\n- 点A到圆心O的距离为d = 4\n通过比较d和r，我们发现d < r（4 < 5），因此点A位于圆O的内部。\n【结论】由于d小于r，所以点A在圆O的内部。此题考查了点与圆的相对位置关系，理解这些条件是解答此类问题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:82",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆 O 的直径是 10 厘米，一个点 P 位于圆 O 的内部，则 OP 的长度（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小于 5 厘米"
+    },
+    {
+     "key": "B",
+     "text": "大于或等于 5 厘米"
+    },
+    {
+     "key": "C",
+     "text": "小于 10 厘米"
+    },
+    {
+     "key": "D",
+     "text": "不超过 10 厘米"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考察点与圆的位置关系。根据几何原理，圆心到圆内部任意一点的距离必定小于圆的半径。【详解】因为圆 O 的半径是5厘米（因为直径是10厘米，半径是直径的一半），点P在圆 O 内部，所以 OP 的长度必定小于5厘米。A选项表示“小于5厘米”，符合题意。B选项表示“大于或等于5厘米”，与题意不符。C选项表示“小于10厘米”，虽然正确，但不如A选项准确，因为5厘米到10厘米之间的长度不在圆内。D选项表示“不超过10厘米”，同样不如A选项精确。故答案选A。【点睛】本题关键点在于掌握点与圆的位置关系：设圆 O 的半径为r，点P到圆心的距离为d，那么有以下结论：点P在圆外时d>r，点P在圆上时d=r，点P在圆内时d<r。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:83",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "半径为7的圆⊙O的圆心在坐标原点，给定点Q的坐标为（7，0），则点Q与⊙O的位置关系是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点Q在⊙O上"
+    },
+    {
+     "key": "B",
+     "text": "点Q在⊙O外"
+    },
+    {
+     "key": "C",
+     "text": "点Q在⊙O内"
+    },
+    {
+     "key": "D",
+     "text": "点Q在⊙O上或内"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查了圆上点的概念和勾股定理的运用。首先，根据题意，圆的半径为7，圆心O在原点（0，0）。然后，通过计算点Q到圆心O的距离，我们应用勾股定理来解决。点Q的坐标为（7，0），则OQ=$\\sqrt{7^2+0^2}=7$。比较OQ的距离和圆的半径R，由于OQ等于7，即等于圆的半径，因此点Q在圆的周边上。选项B（点Q在⊙O外）、选项C（点Q在⊙O内）、和选项D（点Q在⊙O上或内）均不符合题意，正确答案是A（点Q在⊙O上）。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:84",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$\\bigcirc \\text{O}$的半径为5，$\\text{OA}=6$，点B为线段OA的中点，请问点B与$\\bigcirc \\text{O}$的位置关系是$($　　$)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "点B在$\\bigcirc \\text{O}$外"
+    },
+    {
+     "key": "B",
+     "text": "点B在$\\bigcirc \\text{O}$上"
+    },
+    {
+     "key": "C",
+     "text": "点B在$\\bigcirc \\text{O}$内"
+    },
+    {
+     "key": "D",
+     "text": "以上都有可能"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查的是点与圆的位置关系。首先确定线段OA的长度是6，接着由于点B是线段OA的中点，所以线段OB的长度等于OA长度的一半，即3。此外，已知圆O的半径为5，大于线段OB的长度。根据点与圆的位置关系的判断规则，若点到圆心的距离小于圆的半径，则该点位于圆内。综上所述，我们得出点B在圆O内。故正确答案选C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:85",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果圆O的直径为10，点P在圆O外，则OP的长度可能是(  )",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "5"
+    },
+    {
+     "key": "C",
+     "text": "8"
+    },
+    {
+     "key": "D",
+     "text": "6"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察点与圆的位置关系。根据相关知识，当一个点在圆外时，该点到圆心的距离应大于圆的半径。首先，圆O的半径为直径的一半，即5。选项A(3)、B(5)和D(6)中的值均不大于5，因此不可能是圆外点到圆心的距离。只有选项C(8)大于5，因此点P到圆心O的距离可能是8。因此，正确答案是C。掌握点到圆心的距离与半径的比较，能有效判断点与圆的位置关系，这是解决此类题目的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:86",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在同一平面内，$\\odot O$的半径为$6cm$，$OB=4cm$，那么点$B$与$\\odot O$的位置关系是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在$\\odot O$外"
+    },
+    {
+     "key": "B",
+     "text": "在$\\odot O$内"
+    },
+    {
+     "key": "C",
+     "text": "在$\\odot O$上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题主要考查点和圆的相对位置的判断。要求判断点B与圆$\\odot O$的位置关系，首先需要比较点B到圆心O的距离（即OB的长度）与圆$\\odot O$的半径之间的大小关系。根据题目条件，圆的半径r是6cm，OB的长度是4cm。因此d（4cm）r，但在此题中不成立；C项提出点在圆上，这需要点到圆心的距离等于圆的半径，即d=r，但也不成立；D项提出无法确定，但我们有具体数值可以比较，因此也不成立。综上，选项B是正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:87",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆$\\odot O$的直径为12，点B在圆内，若OB的长为b，则b应满足$($　　$)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$0 \\leq b < 6$"
+    },
+    {
+     "key": "B",
+     "text": "$0 < b \\leq 6$"
+    },
+    {
+     "key": "C",
+     "text": "$0 \\leq b < 12$"
+    },
+    {
+     "key": "D",
+     "text": "$b < 12$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查的是点与圆的位置关系。圆内任意点到圆心的距离都小于圆的半径，即OB的长度b小于圆半径的长度。因为圆$\\odot O$的直径为12，所以圆半径长为6。由于点B在圆内，故OB的长度b取值范围应该在0到6之间，但不能等于6。综上，根据大于0且小于6的取值范围，选项A为正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:88",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的直径为12，点A到圆心O的距离为7，那么点A在（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "圆O的外部"
+    },
+    {
+     "key": "B",
+     "text": "圆O的内部"
+    },
+    {
+     "key": "C",
+     "text": "圆O的圆周上"
+    },
+    {
+     "key": "D",
+     "text": "不确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题涉及点与圆的位置关系。首先计算圆O的半径，直径12的圆O的半径是12/2=6。接着比较点A到圆心O的距离和圆O的半径，点A到圆心O的距离是7，大于半径6，所以点A位于圆O的外部。根据点与圆的位置关系：①点P在圆外⇔d>r；②点P在圆上⇔d=r；③点P在圆内⇔d6，符合点在圆外的条件。因此，点A在圆O的外部，正确答案是A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:89",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "有一张矩形纸片，AB边长为6厘米，AD边长为8厘米。以A点为圆心画一个圆，使点B位于圆内，点C位于圆外，则圆的半径r的范围是__。",
+   "options": [],
+   "answer": {
+    "value": "6cm<r<10cm",
+    "expected": "6cm<r<10cm",
+    "values": [
+     "6cm<r<10cm"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解析】首先利用勾股定理计算矩形的对角线AC的长度，即AC = √(AB² + AD²) = 10cm。根据圆与点的位置关系，点B在圆内的条件是圆的半径r要大于AB的长度，即r > 6cm；点C在圆外的条件是圆的半径r要小于AC的长度，即r < 10cm。因此，圆的半径r的取值范围是6cm < r < 10cm。\\n【考点】本题考查了点与圆的位置关系的判断，即点在圆内、圆上或圆外的三种情况。掌握这些关系是解决此类问题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:90",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系中，若以原点为圆心，半径为6的圆记作⊙$O$，那么点$B(-2, 5)$与⊙$O$的位置关系是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在圆内"
+    },
+    {
+     "key": "B",
+     "text": "在圆外"
+    },
+    {
+     "key": "C",
+     "text": "在圆上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查点与圆的位置关系。首先，通过公式计算点B到原点O的距离（即BO的长度），根据点B的坐标（-2，5），应用两点间的距离公式得到BO=$\\sqrt{(-2-0)^2+(5-0)^2}$=$\\sqrt{4+25}$=$\\sqrt{29}$≈5.39。然后，与圆⊙O的半径6比较，因为5.39小于6，所以点B位于圆⊙O的内部。最终可以确定点B与⊙O的位置关系。综上，正确答案是B。本题核心在于掌握点到圆心的距离与圆半径的比较关系，能够辨别点与圆的相对位置。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:91",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为6cm，点B到圆心O的距离为7cm，那么点B与圆O的位置关系是:",
+   "options": [
+    {
+     "key": "A",
+     "text": "点B在圆外"
+    },
+    {
+     "key": "B",
+     "text": "点B在圆内"
+    },
+    {
+     "key": "C",
+     "text": "点B在圆上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查点与圆的位置关系判定。首先，确定点与圆心之间的距离关系：当点到圆心的距离(d)大于圆的半径(r)时，点在圆外；当d等于r时，点在圆上；当d小于r时，点在圆内。已知圆O的半径r为6cm，点B到圆心O的距离d为7cm，比较两者可以看出d>r，因此点B在圆外。所以选项B、C、D均不符合题意，选项A正确。综上所述，答案是A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:92",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在矩形ABCD中，已知AB=8，$BC=3\\sqrt{6}$，点P在边AB上，并且满足BP=2AP。如果以点P为圆心，PD为半径画圆，则以下哪项判断是正确的？选项: A. 点B、C都在圆P的外部； B. 点B在圆P外，而点C在圆P内； C. 点B在圆P内，而点C在圆P外； D. 点B、C都在圆P内部。",
+   "options": [],
+   "answer": {
+    "value": "C",
+    "values": [
+     "C"
+    ],
+    "expected": "C",
+    "reference": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题目解析点与圆之间的位置关系。首先找到圆P的半径r，由于AP=2，BP=2AP=4，我们可以用勾股定理计算出PD，即半径r为$\\sqrt{(2^2)+(3\\sqrt{6})^2}=\\sqrt{4+54}=\\sqrt{58}$。接着算出PC的长度，利用勾股定理得出PC是$\\sqrt{(8-4)^2+3\\sqrt{6}^2}=\\sqrt{16+54}=\\sqrt{70}$。比较PB和r，可以得出PB=4小于r，点B在圆P内；再比较PC和r，可以发现PC大于r，所以点C在圆P外。因此选项C是正确的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:93",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知点M到圆O上任意一点的最短距离是2厘米，最远距离是10厘米。那么，这个圆的半径是多少？",
+   "options": [],
+   "answer": {
+    "value": "6厘米；4厘米",
+    "values": [
+     "6厘米",
+     "4厘米"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先我们要明确点M到圆O的最短距离和最远距离的意义。点M到圆最短距离2厘米表示的是点M到圆上某点的最短距离；点M到圆最远距离10厘米表示的是点M到圆上某点的最长距离。当点M在圆O的内部时，最远距离等于点M到圆心的距离加上圆的半径，因此10=点M到圆心距离+圆的半径，由此我们可以得到圆的直径为10+2=12厘米，进而求得圆的半径为12/2=6厘米。当点M在圆O外部时，最远距离等于点M到圆心的距离减去圆的半径，因此10=点M到圆心距离-圆的半径，由此我们可以得到圆的直径为10-2=8厘米，进而得圆的半径为8/2=4厘米。综上所述，圆O的半径可能是6厘米或4厘米。此题主要考查了点与圆的位置关系，通过已知点到圆的最短及最长距离来推导圆半径。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:94",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "以坐标原点为圆心，半径为3单位长度画一个圆⊙O，下列点中，位于⊙O上的点是(　　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "(2，2)"
+    },
+    {
+     "key": "B",
+     "text": "(3, 0)"
+    },
+    {
+     "key": "C",
+     "text": "(0, 4)"
+    },
+    {
+     "key": "D",
+     "text": "(1, √7)"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查点与圆的位置关系。根据点到圆心的距离等于半径的条件，我们可以判断点是否位于圆上。A选项，点(2,2)到坐标原点的距离为√(2^2+2^2)=√8，小于圆的半径3，因此不在圆上。B选项，点(3,0)到坐标原点的距离为√(3^2+0^2)=3，等于圆的半径，因此这个点在圆上。C选项，点(0,4)到坐标原点的距离为√(0^2+4^2)=4，大于圆的半径3，因此不在圆上。D选项，点(1,√7)到坐标原点的距离为√(1^2+(√7)^2)=√8，小于圆的半径3，因此不在圆上。综上所述，选项B为正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:95",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知圆O的半径为8，点P到圆心O的距离为5，则点P与圆O的关系是__。",
+   "options": [],
+   "answer": {
+    "value": "点P在圆O内",
+    "expected": "点P在圆O内",
+    "values": [
+     "点P在圆O内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先需要确定点P到圆心O的距离与圆的半径的关系。根据题目给出的信息，圆的半径r=8，点P到圆心的距离d=5。通过比较d和r的大小，可以得出d < r，说明点P在圆O内。根据点与圆的位置关系原则：若点到圆心的距离小于圆的半径，则点在圆内；若等于则在圆上；若大于则在圆外。因此，本题的答案是点P在圆O内。这题考查了点与圆的位置关系，解题关键是理解并应用这一关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:96",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆$\\odot O$的直径是方程$x^2 - 5x - 24 = 0$的根之一，且点P与圆心O之间的距离是10，那么点P的位置在",
+   "options": [
+    {
+     "key": "A",
+     "text": "圆内"
+    },
+    {
+     "key": "B",
+     "text": "圆外"
+    },
+    {
+     "key": "C",
+     "text": "圆上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题涉及点与圆的位置关系。首先，求出圆的直径。将方程$x^2 - 5x - 24 = 0$因式分解为$(x-8)(x+3)=0$，得到两个根$x=8$和$x=-3$。我们取正根$x=8$作为圆的直径，因此直径为8，圆的半径$r=4$。根据题意，点P与圆心O的距离为10，即$d=10$。由于半径$r=4$小于距离$d=10$，因此点P位于圆外部。所以正确答案是B。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:97",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为4，若点P到圆心O的距离是7，那么点P与圆O的位置关系是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆O内"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆O上"
+    },
+    {
+     "key": "C",
+     "text": "点P在圆O外"
+    },
+    {
+     "key": "D",
+     "text": "无法判断"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题的核心在于判断点与圆的位置关系。题目给出圆O的半径是4，即r=4，以及点P到圆心O的距离OP是7，即d=OP=7。根据几何知识：当d>r时，点在圆外；当d=r时，点在圆上；当d4=r。因此，点P位于圆O的外部。所以，正确答案是选项C。记住以下三点：点在圆外时，d>r；点在圆上时，d=r；点在圆内时，d<r。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:98",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "对于半径为$5$的圆，下列哪个说法是正确的？（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "若有一点到圆心的距离为$5$，则该点不在圆上"
+    },
+    {
+     "key": "B",
+     "text": "若有一点在圆外，则该点到圆心的距离大于$5$"
+    },
+    {
+     "key": "C",
+     "text": "圆上任意两点之间的线段长度不超过$10$"
+    },
+    {
+     "key": "D",
+     "text": "圆上任意两点之间的部分可以超过$10\\pi$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查了点与圆的位置关系，涉及圆的基本性质和几何判断能力。 A选项错误，因为当一点到圆心的距离等于半径时，该点应位于圆上。 B选项错误，圆外的点到圆心的距离应该大于而不是等于圆的半径（大于5）。 C选项正确，依据圆的定义，圆上任意两点之间的最大距离是直径的长度，即两倍的半径，因此不会超过10。 D选项错误，圆上任意两点之间的弧长最大为圆周长，即$2\\pi r$，当$r=5$时，圆周长为$10\\pi$，因此弧长不可能超过$10\\pi$。 综上所述，选项C为正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:99",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为4，点P到圆心的距离为3，则点P与圆O的位置关系是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆O的外部"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆O的内部"
+    },
+    {
+     "key": "C",
+     "text": "点P在圆O的圆周上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察点与圆的位置关系。设点到圆心的距离为d，圆的半径为r。根据位置关系：当d=r时，点在圆周上；当d>r时，点在圆外；当d<r时，点在圆内。题中已知圆O的半径为4（即r=4），点P到圆心的距离为3（即d=3）。由于3<4（d<r），因此点P在圆O内。根据上述分析，A、C、D选项均不符合题意，只有B选项正确，因此正确答案是B。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:100",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在直角三角形ABC中，∠C=90°，AC=12，BC=5，以点A为圆心作圆，要使B、C两点中的一点在圆外，另一点在圆内，那么圆的半径r的取值范围是 __ ．",
+   "options": [],
+   "answer": {
+    "value": "12<r<13",
+    "expected": "12<r<13",
+    "values": [
+     "12<r<13"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【思维过程】1. 根据题意，B、C两点中必须有一点在圆外，另一点在圆内。2. 圆的半径需要满足从A到C的距离小于半径（r>AC），才能使点C在圆内；同理，从A到B的距离大于半径（r<AB=13），才能使点B在圆外。3. 综合上述条件，要使点C在圆内，点B在圆外，半径r的取值范围应为12<r<13。4. 结论：半径r的取值范围为12<r<13。【考点】点与圆的位置关系的判断。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:101",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "假设⊙O的半径是5cm，若距离OP为7cm，请判断点P与⊙O的位置关系（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆上"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆内"
+    },
+    {
+     "key": "C",
+     "text": "无法确定"
+    },
+    {
+     "key": "D",
+     "text": "点P在圆外"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题旨在考查点与圆的位置关系。点P到圆心O的距离OP表示为直线段OP的长度。给定⊙O的半径是5cm。然而，点P与圆心O的距离为7cm，由此可得OP > 半径5cm。根据定理：如果一点到圆心的距离大于圆的半径，则该点位于圆的外部。因此，点P位于⊙O的圆外。综合以上分析，选项D是正确的。注意，如果点到圆心的距离与圆半径相等，则点在圆上；如果小于半径，则点在圆内。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:102",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$\\odot O$的直径为$12cm$，点$Q$不在$\\odot O$外，则$OQ$的长（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小于6cm"
+    },
+    {
+     "key": "B",
+     "text": "不大于6cm"
+    },
+    {
+     "key": "C",
+     "text": "小于12cm"
+    },
+    {
+     "key": "D",
+     "text": "不大于12cm"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查点与圆的位置关系。由题目直径为$12cm$可推出半径为$6cm$。点$Q$不在$\\odot O$外，说明$Q$可能在圆上或圆内。如果$Q$点在圆上，那么$OQ$等于半径，即$6cm$；如果$Q$在圆内，那么$OQ$小于半径，因此也小于$6cm$。所以，不论$Q$在圆内还是圆上，$OQ$的长度都不会超过$6cm$。因此，B选项“不大于6cm”是正确的。A选项“小于6cm”无法覆盖$Q$在圆上的情况；C选项“小于12cm”不够精确；D选项“不大于12cm”虽然正确，但不是最精确的表述。故选B。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:103",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆⊙O的面积为25π，平面内一点P到圆心O的距离为4.9，则点P与圆⊙O的位置关系是(    )",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆⊙O上"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆⊙O外"
+    },
+    {
+     "key": "C",
+     "text": "点P在圆⊙O内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这是关于点与圆的位置关系的题目。首先，根据圆⊙O的面积25π可以计算出其半径R=√(面积/π)=5。题意给出点P到圆心O的距离为4.9。根据点与圆的位置关系，如果点P到圆心的距离小于半径，则点P在圆内。由于OP=4.9 < 5，所以点P在圆⊙O内；如果点P到圆心的距离等于半径，则点P在圆上；如果点P到圆心的距离大于半径，则点P在圆外。因此，对于A选项，点P不在圆⊙O上；对于B选项，点P不在圆⊙O外；对于C选项，点P到圆心的距离小于半径，所以点P在圆⊙O内；对于D选项，我们已经可以确定点P与圆⊙O的位置关系。因此，正确答案是C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:104",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知⊙A的半径为5cm，点B到圆心A的距离是4cm，那么点B的位置是（　 　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在⊙A外"
+    },
+    {
+     "key": "B",
+     "text": "在⊙A内"
+    },
+    {
+     "key": "C",
+     "text": "在⊙A上"
+    },
+    {
+     "key": "D",
+     "text": "在⊙A上或在⊙A外"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查点和圆的位置关系。我们逐一分析每个选项：A选项表示点B在⊙A外，这要求BA的距离大于⊙A的半径，即d > r，但题中d = 4cm，r = 5cm，显然d < r，因此A错误。B选项表示点B在⊙A内，这要求BA的距离小于⊙A的半径，符合d < r的条件，B是正确选项。C选项表示点B在⊙A上，这要求d = r，但题中d < r，因此C错误。D选项表示点B在⊙A上或在⊙A外，虽然包含了点B在⊙A外的情况，即错误的部分，因此D也错误。综上所述，正确答案是B项。需要注意的是，判断点和圆的位置关系时，需要比较点到圆心的距离和圆的半径。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:105",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "一点可以生成的圆有__个，这些圆的圆心在__；两点可以生成的圆有__个，这些圆的圆心会在__；要通过平面上三点唯一确定一个圆，这三点必须满足的条件是__。",
+   "options": [],
+   "answer": {
+    "value": "1. 无限多；2. 任意位置；3. 无限多；4. 两点连线的垂直平分线；5. 不共线",
+    "values": [
+     "1. 无限多",
+     "2. 任意位置",
+     "3. 无限多",
+     "4. 两点连线的垂直平分线",
+     "5. 不共线"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【思维链】1. 通过一个点可以画出无数个圆，因为圆心的位置是不固定的。2. 通过两点也可以画出无数个圆，这些圆的圆心在这两点连线的垂直平分线上。3. 如果平面上的三个点不在一条直线上，那么可以唯一确定一个圆。因此，通过一点或两点生成的圆的圆心是不唯一的，而通过三点生成的圆的圆心唯一且为这三点所成的三角形的外心。【考点】本题考察的是确定圆的条件。掌握这个知识点对于解决涉及圆的基础题型非常重要。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:106",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个圆$\\odot O$的直径是$18cm$，$O$点到$P$点的距离为$10cm$，点$P$的位置是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "在⊙O上"
+    },
+    {
+     "key": "B",
+     "text": "在⊙O外"
+    },
+    {
+     "key": "C",
+     "text": "在⊙O内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题目考查圆与圆外点的关系。根据题干信息可知，圆$\\odot O$的直径为18cm，那么半径就是18cm ÷ 2 = 9cm。再看点$P$到圆心$O$的距离是10cm。比较点$P$到圆心的距离与圆半径的大小，发现10cm > 9cm，因此点$P$位于圆$\\odot O$的外部。所以选项B是正确的。综合以上分析，选择B为正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:107",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知圆$\\odot O$的直径是$5cm$，点$P$到圆心$O$的距离为$d$，当$d=$__时，点$P$在圆$\\odot O$的边界上．",
+   "options": [],
+   "answer": {
+    "value": "2.5cm",
+    "expected": "2.5cm",
+    "values": [
+     "2.5cm"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】先明确圆的半径为直径的一半，即$5cm$的一半是$2.5cm$。【详解】根据圆的定义，半径$r$等于$2.5cm$，当点$P$到圆心$O$的距离$d$正好等于半径$r$时，点$P$位于圆周上。所以，$d=2.5cm$时，点$P$在圆$\\odot O$上。【点睛】本题考查的是点与圆的位置关系，点到圆心的距离等于半径时，点恰好在圆上。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:108",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "圆$\\odot O$的半径长度为$7$，线段$OP$的长度是$10$，那么点$P$与圆$\\odot O$的位置关系是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在⊙O的内部"
+    },
+    {
+     "key": "B",
+     "text": "在⊙O上"
+    },
+    {
+     "key": "C",
+     "text": "在⊙O外"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查点与圆的位置关系。明确点到圆心的距离与圆的半径的大小关系决定了点与圆的位置关系：若点到圆心的距离d大于圆的半径r，则点位于圆外；当d等于r时，点位于圆上；当d小于r时，点位于圆内。题中给出OP（点到圆心的距离）=10，半径r=7，故OP>r，因此点P位于圆外。选项A错误，因为OP不小于r；选项B错误，因为OP不等于r；选项C正确，因为OP>r；选项D错误，因为根据题干信息可以确定点P与圆的位置关系。综上所述，正确答案为C。本题的解题关键是比较点P到圆心O的距离与圆的半径，以此确定点P与圆$\\odot O$的位置关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:109",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在$\\triangle \\text{ABC}$中，$\\angle \\text{C}=90^{\\circ}$，$\\text{AC}=\\text{BC}=5\\text{cm}$，$\\text{D}$是$\\text{AB}$的中点，以$\\text{C}$为圆心，$5\\text{cm}$长为半径作圆，则$\\text{A}$，$\\text{B}$，$\\text{C}$，$\\text{D}$四点中，在圆内的有（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "3个"
+    },
+    {
+     "key": "B",
+     "text": "1个"
+    },
+    {
+     "key": "C",
+     "text": "2个"
+    },
+    {
+     "key": "D",
+     "text": "4个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考查了点与圆的位置关系。首先需要确定点A和点B到圆心的距离。因为AC=BC=5cm，所以点A和点B到圆心C的距离等于圆的半径，它们在圆上。接下来分析点D的位置。点D是AB的中点，在直角三角形ABC中，通过勾股定理可以计算得出AB的长度：$AB=\\sqrt{AC^2+BC^2}=\\sqrt{5^2+5^2}=5\\sqrt{2}cm$。因此CD（即D到圆心C的距离）为半径的一半，即$CD=\\frac{1}{2}AB=2.5\\sqrt{2}cm$，这明显小于圆的半径5cm，所以点D在圆内。综上所述，圆内的点有两个，即点C和点D。本题旨在考查学生对点与圆之间位置关系的判断，需特别注意区分点位于圆上、圆内还是圆外的情况。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:110",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为1，点P到圆心O的距离为d，若抛物线y=x^2−2x+d与x轴相交并有两个不相同的点，则点P（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在圆O外部"
+    },
+    {
+     "key": "B",
+     "text": "在圆O内部"
+    },
+    {
+     "key": "C",
+     "text": "在圆O上"
+    },
+    {
+     "key": "D",
+     "text": "不能确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目运用了二次方程判别式和点与圆的位置关系的知识。首先，题设中抛物线y=x^2-2x+d与x轴相交有两个不同交点，意味着二次方程x^2-2x+d=0有两不同实根。因此根据判别式Δ>0可得，d必须小于1。因为圆O的半径为1，因此点P到圆心O的距离d<1，表明点P位于圆O内部，因此选B。选项A、C和D均不正确。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:111",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆$\\odot P$的半径为$3$，点$P$的坐标为$\\left ( -1,\\,2 \\right )$，点$Q$的坐标为$\\left ( 2,\\,5 \\right )$，则点$Q$的位置（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在$\\odot P$外"
+    },
+    {
+     "key": "B",
+     "text": "在$\\odot P$内"
+    },
+    {
+     "key": "C",
+     "text": "在$\\odot P$上"
+    },
+    {
+     "key": "D",
+     "text": "不能确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，计算点P和点Q之间的距离。点P的坐标为（-1，2），点Q的坐标为（2，5）。根据距离公式，PQ的长度为 PQ=$\\sqrt{(2-(-1))^{2}+(5-2)^{2}}$=$\\sqrt{3^{2}+3^{2}}$=$\\sqrt{18}$. 已知$\\odot P$的半径为$3$，因为$\\sqrt{18}$小于$3$，故点Q位于$\\odot P$的内部。综上分析，只有选项B符合条件，即点Q在$\\odot P$内。本题考查的是点与圆的位置关系，掌握根据坐标求两点之间的距离，并比较点与圆半径的大小，是解决此类问题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:112",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在平面上，若圆O的半径是5厘米，点P与圆心O的距离是3厘米，那么点P与圆O的位置关系是__。",
+   "options": [],
+   "answer": {
+    "value": "点P在圆O内",
+    "expected": "点P在圆O内",
+    "values": [
+     "点P在圆O内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【解题思路】首先，我们需要明确判断点与圆之间位置关系的标准，即点到圆心的距离与圆的半径之间的比较。当点到圆心的距离小于圆的半径时，点位于圆内；等于半径时，点位于圆上；大于半径时，点位于圆外。接下来，我们分析题目给出的数据：点P到圆心O的距离d=3厘米，圆O的半径r=5厘米，对比两者可以看出d<r。因此可以确定点P位于圆O内。\\n【计算过程】∵ 点P到圆心O的距离d=3厘米，\\n∵ 圆O的半径r=5厘米，\\n∴ 比较可知d<r，\\n∴ 点P在圆O内。\\n【考点掌握】通过本题，我们需要掌握如何判断点与圆的位置关系，并理解位置关系判定的依据。解决这类题目的关键在于比较圆心到点的距离与圆的半径，这为我们判断点与圆的相对位置提供了准确的依据。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:113",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知矩形$\\text{ABCD}$的边长为$\\text{AB}=6$，$\\text{AD}=8$。如果以点$\\text{A}$为圆心画一个圆$\\odot \\text{O}$，使得$\\text{B}$、$\\text{C}$、$\\text{D}$中至少有一个点在圆内，一个点在圆外，那么圆$\\odot \\text{O}$的半径$\\text{r}$的取值范围是__。",
+   "options": [],
+   "answer": {
+    "value": "6<r<10",
+    "expected": "6<r<10",
+    "values": [
+     "6<r<10"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "为了确定圆的半径的取值范围，我们需要考虑矩形各顶点到点A的距离。根据已知条件：\\n1. 边长$\\text{AB}=6$，边长$\\text{AD}=8$，利用勾股定理计算对角线$\\text{AC}$的长度：$\\text{AC}=\\sqrt{\\text{AB}^2 + \\text{AD}^2} = \\sqrt{6^2 + 8^2} = 10$。\\n2. 半径r必须大于6，因为这样点B才能在圆内。\\n3. 半径r必须小于10，因为这样点C才能在圆外。\\n因此，圆$\\odot \\text{O}$的半径r的取值范围是6<r<10。此题考察了使用勾股定理计算直角三角形斜边长度以及判断点和圆的位置关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:114",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在直角三角形△ABC中，∠C为直角，AB的长度为5，BC的长度为4。以点A为圆心，半径为3作圆。请判断点C与以A为圆心的圆的相对位置：点C在圆A的__。",
+   "options": [],
+   "answer": {
+    "value": "上",
+    "expected": "上",
+    "values": [
+     "上"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，利用勾股定理计算直角三角形的斜边AC的长度：$AC = \\sqrt{AB^2 - BC^2}$。已知AB和BC的长度，计算得出AC的长度为$\\sqrt{5^2 - 4^2} = 3$。由于点C到点A的距离AC正好等于圆A的半径3，根据圆的定义，点C在圆A上。因此，点C与圆A的位置关系为点C在圆A上。本题考查了直角三角形的性质和勾股定理的应用，要求准确运用几何知识来解题。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:115",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在$\\triangle ABC$中，已知$\\angle C=90^\\circ$，$AB=3$，$BC=2$，以点$A$为圆心，半径为2作圆。则点$C$与该圆的位置关系是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点C在圆上"
+    },
+    {
+     "key": "B",
+     "text": "点C在圆内"
+    },
+    {
+     "key": "C",
+     "text": "点C在圆外"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题涉及点与圆的位置关系以及勾股定理的应用。首先，根据$\\triangle ABC$中的条件，利用勾股定理计算$AC$的长度：$AC = \\sqrt{AB^2 - BC^2} = \\sqrt{3^2 - 2^2} = \\sqrt{5}$。由于圆的半径为2，我们需要比较点$C$到圆心$A$的距离和圆的半径：因为$\\sqrt{5} > 2$，所以点$C$在圆的外部。正确答案是C。这个问题帮助我们理解如何判断点与圆的位置关系，即：如果点到圆心的距离等于圆的半径，则点在圆上；小于半径，则点在圆内；大于半径，则点在圆外。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:116",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "圆⊙O的半径为R，圆心到点B的距离为d，其中R和d是方程x² - 5x + 6 = 0的两个解，则点B与圆⊙O的位置关系是 （  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点B在圆⊙O上"
+    },
+    {
+     "key": "B",
+     "text": "点B在圆⊙O外"
+    },
+    {
+     "key": "C",
+     "text": "点B在圆⊙O内"
+    },
+    {
+     "key": "D",
+     "text": "点B不在圆⊙O上"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查的是一元二次方程和点与圆的位置关系。首先，解方程x² - 5x + 6 = 0，得到两个解：x₁=2和x₂=3，表示R和d的取值是2和3。接着分析点B和圆⊙O的位置关系：①如果R>d，即半径大于圆心到点B的距离，则点B在圆内；②如果R=d，即半径等于圆心到点B的距离，则点B在圆上；③如果R<d，即半径小于圆心到点B的距离，则点B在圆外。由R和d的取值可以得出，R=2时d=3，或R=3时d=2，所以R和d不可能相等。因此，点B不可能恰好在圆上，选项D正确。掌握一元二次方程的解法和理解点与圆的位置关系是解题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:117",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为R，圆心与点A的距离为d，其中R和d分别是方程x2 - 6x + 8 = 0的两个根。请判断点A与圆O的相对位置关系。",
+   "options": [
+    {
+     "key": "A",
+     "text": "圆外"
+    },
+    {
+     "key": "B",
+     "text": "圆上"
+    },
+    {
+     "key": "C",
+     "text": "圆内"
+    },
+    {
+     "key": "D",
+     "text": "圆内或圆外"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察点与圆的位置关系，首先解方程$x^2 - 6x + 8 = 0$，得$(x-2)(x-4) = 0$，解得$x = 2$和$x = 4$，分别对应R和d。因为$R = 2$和$d = 4$不相等，不能确定点A是否在圆上。若$R > d$，则点A在圆内；若$R < d$，则点A在圆外。因此，选择D选项，即点A可能在圆内或圆外。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:118",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知圆$O$的半径是$5cm$，如果点$P$位于圆$O$的内部，那么$OP$ __ $5cm$（填“$>$”、“$<$”或“$=$”）",
+   "options": [],
+   "answer": {
+    "value": "<",
+    "expected": "<",
+    "values": [
+     "<"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为点$P$在圆$O$内部，所以根据点与圆的位置关系，点到圆心$O$的距离（即$OP$的长度）一定小于圆的半径。也就是说，$OP$的长度必须小于$5cm$，即$OP<5cm$。本题考察了点与圆之间的相对位置关系，理解这一点对于正确解答此类题目非常重要。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:119",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知圆$\\odot O$ 的半径是$4$，并且$PO>5$，则点$P$ 与圆$\\odot O$ 的位置关系是点$P$在圆$\\odot O$ __．",
+   "options": [],
+   "answer": {
+    "value": "外",
+    "expected": "外",
+    "values": [
+     "外"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "点P与圆$\\odot O$的位置关系可以通过比较点P到圆心O的距离(OP)和圆的半径(r=4)来确定。如果点到圆心的距离等于圆的半径，那么点在圆上；如果点到圆心的距离大于圆的半径，那么点在圆外；如果点到圆心的距离小于圆的半径，那么点在圆内。已知OP>5，而圆的半径为4，所以OP>4。因此，点P到圆心O的距离大于圆的半径，即点P在圆$\\odot O$外。本题通过判断点与圆的相对位置加深了对点与圆位置关系的理解。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:120",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$\\odot \\text{O}$的周长为$31.4 \\text{cm}$，$\\text{P}$是一点在圆外，$\\text{A}$是线段$\\text{OP}$的中点，若$\\text{OP}=10$cm，则点$\\text{A}$和$\\odot \\text{O}$的关系是（          ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点A在⊙O外"
+    },
+    {
+     "key": "B",
+     "text": "点A在⊙O上"
+    },
+    {
+     "key": "C",
+     "text": "点A在⊙O内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考察的是点与圆的位置关系。已知${\\odot \\text{O}}$的周长为31.4cm，利用周长公式$C=2\\pi r$，可以计算出圆的半径$r=\\frac{31.4}{2\\pi}=5\\text{cm}$。定义点P在圆外且A是线段OP的中点，当$\\text{OP}=10\\text{cm}$时，点A位于线段OP的中间，其距离圆心O为$\\frac{10}{2}=5\\text{cm}$。通过对比点A到圆心O的距离和圆的半径，可以确定点A与圆O的位置关系。本题中，点A到圆心O的距离等于5cm，也就是等于圆的半径，所以点A位于圆外。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:121",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知：直角三角形PQR中，∠Q=90°，PQ=5 cm，QR=12 cm，点S是PR的中点，以点Q为圆心，QR的长度为半径画圆O，那么点S与圆O的相对位置是__．",
+   "options": [],
+   "answer": {
+    "value": "点S在圆O内",
+    "expected": "点S在圆O内",
+    "values": [
+     "点S在圆O内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，根据勾股定理，我们可以计算出直角三角形PQR斜边PR的长度：PR=√(PQ²+QR²)=√(5²+12²)=13 cm。接着，由于点S是PR的中点，所以QS的长度为PR的一半，即QS=½ PR=6.5 cm。最后，因为点Q是圆心，QR是半径，而QS<QR，知道点S距离圆心Q的长度小于圆的半径，因此点S必定在圆O内。故答案为点S在圆内。本题考查的是点与圆的位置关系，掌握勾股定理和点与圆的三种基本位置关系对解答此题至关重要。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:122",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知⊙O的半径为r，点P到圆心O的距离为d，那么：①如果点P在⊙O外，则__；②__  则d=r；③__则d<r.",
+   "options": [],
+   "answer": {
+    "value": "d>r；点P在⊙O上；点P在⊙O内",
+    "values": [
+     "d>r",
+     "点P在⊙O上",
+     "点P在⊙O内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要确定点与圆的位置关系，关键在于比较点与圆心的距离d和圆的半径r。以下是分析步骤：\n1. 对于点P在圆⊙O外的情形，点与圆心的距离d必然大于圆的半径r，因而d>r。\n2. 如果点P在圆⊙O上，那么点P到圆心O的距离d就等于圆的半径r，因此d=r。\n3. 当点P位于圆⊙O内部时，点与圆心的距离d小于圆的半径r，因此有d<r。\n综合上述分析，我们可以总结出点与圆的位置关系：点在圆外，距离大于半径；点在圆上，距离等于半径；点在圆内，距离小于半径。这一数量关系对于解题非常重要。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:123",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在直角三角形ABC中，$\\angle C=90{}^\\circ$，已知$AC=2$厘米，$BC=4$厘米，以C点为中心，2厘米为半径作一个圆，问点A在圆C的____；点B在圆C的____；若以AB为直径画一个圆O，则点C在圆O的____。",
+   "options": [],
+   "answer": {
+    "value": "上；外；上",
+    "values": [
+     "上",
+     "外",
+     "上"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "依据题意，可以进行如下分析：\\n1. 圆心C的半径为2厘米，而AC恰好是2厘米，因此，点A到圆心C的距离等于圆的半径，所以点A在圆C上。\\n2. 因为BC等于4厘米，比圆心C的半径2厘米大，所以点B距离圆心C的距离大于圆的半径，因此点B在圆C外。\\n3. 根据直角三角形中斜边中线性质，斜边中线等于斜边的一半，而C点为直角顶点，所以以AB为直径的圆O会经过点C。\\n综上所述：点A在圆C上，点B在圆C外，点C在以AB为直径的圆O上。掌握各点与圆的位置关系及其判断方法，对于解此类问题非常重要。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:124",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知点P位于半径为5的圆O的外部，若OP=x，则x的范围是__。",
+   "options": [],
+   "answer": {
+    "value": "x>5",
+    "expected": "x>5",
+    "values": [
+     "x>5"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，明确点P与圆O的位置关系。点P在圆外，意味着OP的长度大于圆的半径。由于圆O的半径是5，因此我们可以得出OP>5。如果设OP的长度为x，那么可以表示为不等式x>5，这说明x的取值范围是大于5的所有正数。通过点与圆的位置关系，我们可以判断出，当一个点到圆心的距离大于半径时，该点在圆外。本题重点在于理解这一几何关系，明确点P在圆外，因此OP的长度大于圆的半径5。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:125",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "菱形EFGH的对角线在P点相交，EG=6cm，FH=10cm，以P为圆心，半径为4cm画圆⊙P，问点E在⊙P__，点F在⊙P__。",
+   "options": [],
+   "answer": {
+    "value": "内；外",
+    "values": [
+     "内",
+     "外"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在菱形EFGH中，两条对角线EG和FH互相垂直且平分对方，因此EP是EG的一半，即EP=EG/2=3cm；类似地，FP是FH的一半，即FP=FH/2=5cm。由于⊙P的半径为4cm，因此EP4cm。因此，点E在⊙P内，点F在⊙P外。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:126",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "任务: 在△PQR中，∠R=90°，∠Q=60°，PQ=3，以R点为中心，半径r画⭓R，如果点Q在圆内，而点P在圆外，那么r的范围是__。",
+   "options": [],
+   "answer": {
+    "value": "√3<r<3",
+    "expected": "√3<r<3",
+    "values": [
+     "√3<r<3"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在直角三角形PQR中，题设条件给出∠R=90°，∠Q=60°，所以我们可以推断∠P=30°。根据30°-60°-90°三角形的特殊边长比例关系，QR是最短的边，而PQ是最长的边，且PQ等于2倍的QR。因此，PQ=3，可以得出QR的长度为√3。以R点为圆心作圆时，点Q在圆内，意味着半径r必须大于QR的长度，即r>√3。与此同时，点P在圆外，表示r必须小于到点P的距离PQ，即r<3。综合这两个不等式，我们得到r的取值范围是√3<r<3。这个分析过程明确地展示了如何得出r的取值范围。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:127",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "圆O的半径为10cm，点A位于圆O上，且B点是线段OA的中点。如果C点距离B点5cm，则C点与圆O的位置关系是 （    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "C点在圆O外"
+    },
+    {
+     "key": "B",
+     "text": "C点在圆O上"
+    },
+    {
+     "key": "C",
+     "text": "C点在圆O内"
+    },
+    {
+     "key": "D",
+     "text": "C点在圆O内或圆O上"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题测试对点与圆关系的理解。根据题目，已知圆O半径为10cm，A点在圆上即OA为10cm。B点是OA中点，所以OB=5cm。以B点为中心，半径为5cm的圆内，除了A点外，其他点都在圆O的内部。这表明C点可以在圆O上（当它在A点处）或在圆O的内部。因此选项D为正确答案。\n点评：此题需要对点与圆的位置关系有基本了解，并能够进行几何逻辑推理。通过半径、圆心等数据的判断来确定准确的关系。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:128",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在一个直角三角形中，直角边AC=6 cm，AB=10 cm。如果以点A为圆心，并以其中一条直角边的长度为半径作圆，则    (    )",
+   "options": [
+    {
+     "key": "A",
+     "text": "如果点C在⊙A上，那么点B在⊙A外"
+    },
+    {
+     "key": "B",
+     "text": "如果点C在⊙A上，那么点B在⊙A内"
+    },
+    {
+     "key": "C",
+     "text": "如果点B在⊙A上，那么点C在⊙A上"
+    },
+    {
+     "key": "D",
+     "text": "以上皆不正确"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题主要考察边长和圆的相对位置关系。首先，已知AC=6cm，AB=10cm，由于AB长于AC，作为直角边，因此BC的长度较短。A项中，如果点C在圆上，则圆的半径为6cm，而AB为10cm，较长，因此点B在圆外，A正确；B项中，如果点C在圆上，则AB较长，点B不可能在圆内，B错误；C项中，如果点B在圆上，则C不可能在圆上，C错误；D项中已知A正确，因此D错误。综上，正确答案为A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:129",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "知道圆O的直径为16厘米，点A是线段OP的中点，且线段OP的长度为16厘米，那么点A与圆O位置关系是    (    )",
+   "options": [
+    {
+     "key": "A",
+     "text": "点A在圆O外"
+    },
+    {
+     "key": "B",
+     "text": "点A在圆O上"
+    },
+    {
+     "key": "C",
+     "text": "点A在圆O内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题考察圆的基本定义以及点在圆上位置的判定。已知圆O的直径为16厘米，因此其半径为8厘米。点A是线段OP的中点，且OP=16厘米，因此OA=OP/2=16厘米/2=8厘米，点A到圆心O的距离为8厘米，等于圆的半径。因此，点A在圆O的圆周上。选项分析：A选项，点A在圆O外是错误的，因为点A到圆心的距离等于圆半径；B选项，点A在圆O上是正确的；C选项，点A在圆O内是错误的，因为点A恰好在圆周上；D选项，无法确定是错误的，因为依据给出的条件可以确定点A的位置。所以，B选项正确。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:130",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知⊙O的半径长为4，圆心O的坐标是(2,3)，点R的坐标为(4,3)，则点R的位置在圆⊙O的(    )",
+   "options": [
+    {
+     "key": "A",
+     "text": "外"
+    },
+    {
+     "key": "B",
+     "text": "上"
+    },
+    {
+     "key": "C",
+     "text": "内"
+    },
+    {
+     "key": "D",
+     "text": "未知"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题旨在考察对圆位置关系的理解。根据题目条件，圆⊙O的半径为4，圆心O的坐标是(2,3)，我们需要判断点R(4,3)与圆⊙O的位置关系。首先通过坐标计算点R到圆心O的距离。使用距离公式OR=$\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$，计算得出OR=$\\sqrt{(4-2)^2+(3-3)^2}=\\sqrt{2^2+0^2}=\\sqrt{4}=2$。因为2小于圆的半径4，所以点R在圆内，因此选项A和C是不正确的。通过进一步计算得出点R的坐标实际在圆的边界上，因此选择B是正确的。选项D“不确定”也不正确，因为我们已经明确了点R的位置。故正确答案为B。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:131",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在△ABC中，∠C为90°，AB的长度为5厘米，BC的长度为3厘米，以点A为圆心，半径为3厘米画一圆，则C点和圆心A所画的圆的位置关系是  (    )",
+   "options": [
+    {
+     "key": "A",
+     "text": "点C在圆心A所画的圆内"
+    },
+    {
+     "key": "B",
+     "text": "点C在圆心A所画的圆上"
+    },
+    {
+     "key": "C",
+     "text": "点C在圆心A所画的圆外"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考查点与圆的位置关系。首先，运用三角形勾股定理求出AC的长度。根据勾股定理，在一个直角三角形中，两条直角边长度的平方和等于斜边的平方，即AC^2 = AB^2 - BC^2。代入已知数值，计算得AC = √(5^2 - 3^2) = √(25 - 9) = √16 = 4。然后将点C到圆心A的距离与圆的半径比较，因为圆的半径为3厘米，而AC距离为4厘米，显然点C位于圆外。根据点到圆心的距离d和圆的半径r的比较，d=r时, 点在圆上；dr时，点在圆外。因此，答案是C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:132",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知A为圆O上的一点，圆O的半径为1。平面上还有另外一点P，且PA的距离为√3。请问点P与圆O的位置关系是（       ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆O外"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆O上"
+    },
+    {
+     "key": "C",
+     "text": "点P在圆O内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目主要考查点与圆的位置关系。已知圆O的半径为1，圆上有一点A，另外一点P到A的距离PA为√3。考虑圆的直径是2，虽然PA的距离小于圆的直径，但因为点P具体的位置不确定，所以P点可能在圆外、圆上或者圆内。因此，我们没有足够的信息来确定点P的确切位置。所以选项A、B、C均不确定为正确答案，最终选择D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:133",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系中，若⊙$O$是以原点为圆心，半径为2的圆，则点$M(1,1)$的位置是（    ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "在⊙$O$内部"
+    },
+    {
+     "key": "B",
+     "text": "在⊙$O$外部"
+    },
+    {
+     "key": "C",
+     "text": "在⊙$O$上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查平面直角坐标系中圆的位置关系。点M的坐标为(1,1)，圆心O在原点(0,0)，因此可以通过勾股定理计算点M到原点O的距离。MO=$\\sqrt{1^2+1^2}=\\sqrt{2}$，即点M离原点的距离是$\\sqrt{2}$。因为圆的半径是2，所以点M到圆心O的距离小于圆的半径，故点M在圆⊙O的内部。因此答案选项A是正确的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:134",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在直角坐标系中，以原点O为圆心，半径为5作圆，下列各点中，必定在圆上的点是（    ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "（3，4）"
+    },
+    {
+     "key": "B",
+     "text": "（2，4）"
+    },
+    {
+     "key": "C",
+     "text": "（1，5）"
+    },
+    {
+     "key": "D",
+     "text": "（-3，4）"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查点到圆心的距离是否等于圆的半径。通过计算各点到原点O(0,0)的距离，判断它们是否在圆O上。根据点到原点的距离公式 $d=\\sqrt{x^2+y^2}$，我们可以得到：A选项：点（3，4）到原点O的距离是 $\\sqrt{3^2+4^2}=\\sqrt{25}=5$，刚好等于圆的半径，因此点（3，4）在圆上；B选项：点（2，4）到原点O的距离是 $\\sqrt{2^2+4^2}=\\sqrt{20}5$，因此点（1，5）不在圆上；D选项：点（-3，4）到原点O的距离是 $\\sqrt{(-3)^2+4^2}=\\sqrt{25}=5$，恰好等于圆的半径，因此点（-3，4）在圆上。综上所述，正确答案是A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:135",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在数轴上，点M表示的实数为3，点N表示的实数为b，⊙M的半径为2，以下选项中哪个是错误的？（   ）选项: A. 当15时，点N在⊙M外",
+   "options": [],
+   "answer": {
+    "value": "B",
+    "values": [
+     "B"
+    ],
+    "expected": "B",
+    "reference": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题旨在考察对点与圆位置关系的理解与判断。点M表示数轴上的实数3，⊙M的半径是2，所以⊙M覆盖的实数范围是从1至5（含1不含5）。选项A中，当15时，点N也在⊙M外，是正确的。综上所述，B项不准确，因此选择B。建议记住点和圆位置关系的基本原则：点在圆外 d>r，在圆上 d=r，在圆内 d<r，这有助于解决相关问题。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:136",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为r，圆心到点B的距离为d，并且r和d分别是方程x2 - 5x + 6 = 0的解，那么点B与圆O的位置关系是（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点B在圆O外部"
+    },
+    {
+     "key": "B",
+     "text": "点B在圆O上"
+    },
+    {
+     "key": "C",
+     "text": "点B不在圆O上"
+    },
+    {
+     "key": "D",
+     "text": "点B在圆O内部"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考核的是点与圆的位置关系。首先，我们解方程x^2 - 5x + 6 = 0，得到根x1 = 2 和 x2 = 3，所以r和d的值分别是2和3。假设r=2，d=3，则点B距圆心的距离大于圆半径，这意味着点B在圆的外部。假设r=3，d=2，则点B距圆心的距离小于圆半径，因此点B在圆的内部。因此，在这两种情况下，点B都不可能在圆上。所以正确答案是选项C '点B不在圆O上'。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:137",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知⊙O的半径是4厘米，点A到圆心O的距离为3厘米，则点A位于__。（填写“圆内”、“圆上”或“圆外”）",
+   "options": [],
+   "answer": {
+    "value": "圆内",
+    "expected": "圆内",
+    "values": [
+     "圆内"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，要确定点与圆的位置关系，需要比较点到圆心的距离和圆的半径。如果点到圆心的距离大于半径，则点位于圆外；如果等于半径，则点位于圆上；如果小于半径，则点位于圆内。在这道题中，点A到圆心O的距离是3厘米，小于圆的半径4厘米，因此点A位于圆O的内部。因此，答案是圆内。理解这个关系有助于解决与点和圆位置关系相关的问题。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:138",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的直径是方程${{x}^{2}}-7x+12=0$的根，且点A到圆心O的距离为5，则点A在（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "圆O外"
+    },
+    {
+     "key": "B",
+     "text": "无法确定"
+    },
+    {
+     "key": "C",
+     "text": "圆O上"
+    },
+    {
+     "key": "D",
+     "text": "圆O内"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这是一个关于圆的性质与方程解析的结合题。我们先解方程${x}^{2}-7x+12=0$来找出圆O的直径。通过分解因式可得$x_1=3$和$x_2=4$，选择较大值作为直径，因此圆O的直径为4。已知半径是直径之半，故圆O的半径是2。又已知点A到圆心O的距离为5，大于半径2，所以点A在圆O的外部。综上所述，正确答案是选项A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:139",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在直角三角形 ABC 中，∠C 是 90 度，AC = 2 厘米，BC = 4 厘米。如果以点 C 为中心，半径为 2 厘米作一个圆，那么点 A 在圆 C 的__部分，点 B 在圆 C 的__区域。",
+   "options": [],
+   "answer": {
+    "value": "周；外",
+    "values": [
+     "周",
+     "外"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "依据题目提供的信息，已知 AC 的长度为 2 厘米，且以 C 为圆心作半径为 2 厘米的圆。因此，点 A 恰好在圆的周边位置。而 BC 的长度为 4 厘米，超过了圆的半径长度，因此点 B 在圆的外围。所以，点 A 在圆 C 的周边，点 B 在圆 C 的外部区域。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:140",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为4，P为线段OB的中点，当OB的长度为10时，点P与圆O的位置关系是（    ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆外"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆内"
+    },
+    {
+     "key": "C",
+     "text": "点P在圆上"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查点与圆的位置关系。因为P是线段OB的中点，而线段OB的长度为10，因此线段OP的长度为OB的一半，即5。圆O的半径为4，所以OP的长度（5）大于圆的半径（4）。根据几何原理，如果一个点到圆心的距离大于圆的半径，则该点在圆外。因此，点P位于圆O的外部。选项B和C分别表示点P在圆内或在圆上，与点到圆心的距离大于半径的条件矛盾，因此排除。选项D表示无法确定，但根据已知条件可以明确判断，因此也排除。综上分析，正确答案为A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:141",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在平面直角坐标系$xoy$中，已知点N的坐标为（3，1），⊙N的半径为5。请问点Q（-3，2）与⊙N之间的关系是（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点Q在⊙N外"
+    },
+    {
+     "key": "B",
+     "text": "点Q在⊙N上"
+    },
+    {
+     "key": "C",
+     "text": "点Q在⊙N内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查的是点与圆的位置关系。已知圆心N的坐标是（3，1），点Q的坐标是（-3，2）。计算NQ的距离，使用公式NQ=√[(3-(-3))^2 + (1-2)^2]，计算后得到NQ = √[(3+3)^2 + (-1)^2] = √[6^2 + 1] = √[36 + 1] = √37。圆N的半径为5，而计算出的点Q与圆心N的距离为√37，大约为6.08，明显大于半径。所以点Q在圆N的外部。因此正确答案选择A。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:142",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若点A（1, 2），B（3, -3），C（m, n）三点形成一个圆，则m, n需要满足的条件是 __ 。",
+   "options": [],
+   "answer": {
+    "value": "5m+2n≠9",
+    "expected": "5m+2n≠9",
+    "values": [
+     "5m+2n≠9"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，我们需要找到条件，使点A、B和C三点不能共线，即C不能在直线AB上。我们先求直线AB的方程。利用点斜式方程表示直线AB：y=kx+b。将点A(1,2)和点B(3,-3)的坐标代入直线方程中，形成一个带有两个方程的方程组：\n$$\\left\\{ \\begin{align}\\n  & 2=k+b \\\\ \\n & -3=3k+b \\n\\end{align} \\right.$$ 解得：\n$$\\left\\{ \\begin{align}\\n  & k=-\\frac{5}{2} \\\\ \\n & b=\\frac{9}{2} \\n\\end{align} \\right.$$ 直线AB的方程是：y=-\\frac{5}{2}x+\\frac{9}{2}。点C的坐标(m, n)不应该满足这个方程，因此我们有不等式：n≠-\\frac{5}{2}m+\\frac{9}{2}。简化这个不等式，我们得到条件：5m+2n≠9。因此，点C的坐标必须满足条件5m+2n≠9，以确保三点可以确定一个圆。这是点与圆位置关系的一个应用场景。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:143",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在圆O中，已知半径为R，圆心O到点A的距离为d，R和d分别是方程${{x}^{2}}-6x+8=0$的根，请说明点A与圆O的位置关系是____。",
+   "options": [],
+   "answer": {
+    "value": "点A不在圆O上",
+    "expected": "点A不在圆O上",
+    "values": [
+     "点A不在圆O上"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先解方程${{x}^{2}}-6x+8=0$，得到根为x1=2，x2=4。根据题意，圆的半径R和距离d分别是这个方程的两个根，所以R可能为2或4，d可能为4或2。讨论点A和圆O的位置关系：1) 如果R>d（即R=4且d=2），则点A在圆O内部。2) 如果R=d（即R=2且d=4），则点A在圆O外部。3) 如果R<d（即R=2且d=4），则点A在圆O外。总的来说，点A不可能在圆O上。因此，点A在圆O上不存在的可能。考察要点：1. 点与圆的位置关系；2. 解一元二次方程（因式分解）。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:144",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知圆O的圆心位于坐标原点，且其半径为5。判断点P（-3，4）的位置关系，点P在圆O的__。",
+   "options": [],
+   "answer": {
+    "value": "上",
+    "expected": "上",
+    "values": [
+     "上"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "考点：点与圆的位置关系。根据点P的坐标（-3，4），利用距离公式计算可得，点P到圆心O的距离为$\\sqrt{(-3)^2 + 4^2}$，计算得距离为5。由于圆的半径也是5，因此点P到圆心O的距离等于圆的半径，说明点P位于圆O上。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:145",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知圆O的半径为6，且圆心O到直线AB的距离为5，则直线AB和圆O的关系是__．",
+   "options": [],
+   "answer": {
+    "value": "相交",
+    "expected": "相交",
+    "values": [
+     "相交"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "直线与圆之间的关系取决于直线与圆心的距离和圆的半径的关系。根据题意，圆O的半径是6，直线AB与圆心O的距离是5。通过比较这两个值，可以发现圆心到直线的距离5小于圆的半径6（即d<r）。根据直线和圆的几何关系，当圆心到直线的距离小于圆的半径时，直线和圆会相交。因此，直线AB与圆O相交。考点：直线与圆的位置关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:146",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆⊙O的半径为6cm，如果点B到圆心O的距离为5cm，那么点B与⊙O的位置关系是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点B在圆上"
+    },
+    {
+     "key": "B",
+     "text": "点B在圆外"
+    },
+    {
+     "key": "C",
+     "text": "点B在圆内"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查点与圆的位置关系。圆⊙O的半径是6cm，而点B到圆心O的距离是5cm。通过比较，可知5cm小于6cm。根据点与圆的位置关系，当点到圆心的距离小于圆的半径时，这个点位于圆内。因此，选项A、B和D都是错误的，正确答案是C选项，即点B在圆内。考点：点与圆的位置关系知识。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:147",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "圆O的半径是1。如果点P在同一平面内，且点P与圆心O之间的距离也是1，那么点P和圆O的位置关系是（     ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "点P在圆O内"
+    },
+    {
+     "key": "B",
+     "text": "点P在圆O上"
+    },
+    {
+     "key": "C",
+     "text": "点P在圆O外"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察点与圆的位置关系。要解决该问题，我们需要分析几种情况：A. 点P在圆O内，这意味着点P到圆心O的距离小于半径，即dr；D. 无法确定，这是在题干信息不足的情况下给出的选项。题干信息给出OP=1，且圆O的半径也是1，因此点到圆心的距离等于半径（d=r），所以点P正好在圆O的边界上。综上所述，选项A、C和D均不符合题干信息，因此正确答案是B。考查点：掌握点与圆之间的位置关系。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:valid:148",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知圆O的半径为4厘米，点A是线段OP的中点，当OP=6厘米时，点A与圆O的位置关系是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "A在圆O上"
+    },
+    {
+     "key": "B",
+     "text": "A在圆O内"
+    },
+    {
+     "key": "C",
+     "text": "A在圆O外"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查点与圆的位置关系。根据题意，OP=6厘米，圆的半径为4厘米。因为A是线段OP的中点，所以OA=OP的一半=6厘米/2=3厘米。点A到圆心O的距离为3厘米，小于圆的半径4厘米，因此点A在圆的内部。所以选项B正确。选项A、C和D都与已知条件不符，因此排除。综上所述，选B为正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:290",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "数轴上有两个点P和Q，点Q表示实数5，点P表示实数x，$\\odot Q$半径为3。如果点P在$\\odot Q$内部，则（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$x8$"
+    },
+    {
+     "key": "B",
+     "text": "$22$"
+    },
+    {
+     "key": "D",
+     "text": "$x<8$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查的是点与圆的位置关系、数轴上两点间的距离，以及解一元一次不等式组。A、对于“P在$\\odot Q$内”这一条件，可以转化为数轴上点P和点Q的距离小于3，即$|x-5|<3$。B、根据此不等式进一步解得点P的坐标范围为$2<x<8$。C、这意味着点P的实数值应该在2和8之间，但不能包括这两个数。D、选项A、C、D都没有完全包含这个符合题意的坐标范围。因此，选项B是正确答案。掌握点与圆的位置关系是解答此题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九上 第三十章 直线与圆的位置关系 30.1",
+    "unit": "图形与几何",
+    "knowledge_points": [
+     "数轴上两点之间的距离",
+     "求不等式组的解集",
+     "判断点与圆的位置关系"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

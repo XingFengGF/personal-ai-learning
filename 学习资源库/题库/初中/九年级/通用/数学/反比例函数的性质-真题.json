@@ -1,0 +1,1140 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:87f434952c8b4da68c6ffbdb35ffa6c6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，一次函数 $y=kx+b$ 的图象与反比例函数 $y=\\frac {m}{x}$ 的图象交于点 $A\\left ({-2,3}\\right ),B\\left ({3,n}\\right )$ ．点P是y轴上的点，若 $\\vartriangle ABP$ 的面积是10，则点P的坐标是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({0,5}\\right )$ 或 $\\left ({0,-3}\\right )$",
+    "expected": "$\\left ({0,5}\\right )$ 或 $\\left ({0,-3}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵一次函数 $y=kx+b$ 的图象与反比例函数 $y=\\frac {m}{x}$ 的图象交于点 $A(-2,3),B(3,n)$ ．"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore m=-2\\times 3=3n$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore m=-6,n=-2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore A(-2,3),B(3,-2)$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵一次函数 $y=kx+b$ 的图象过 $AB$ 两点，"
+    },
+    {
+     "step": 6,
+     "text": "$\\begin{cases}-2k+b=3\\\\3k+b=-2\\end{cases}$ ，解得 $\\begin{cases}k=-1\\\\b=1\\end{cases}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "直线 $AB$ 解析式为： $y=-x+1$ ，"
+    },
+    {
+     "step": 8,
+     "text": "设直线 $AB$ 与 $y$ 轴交于点 $C$ ，则 $C(0,1)$ ，"
+    },
+    {
+     "step": 9,
+     "text": "设点 $P$ 坐标为 $(0,m)$ ，则有： $\\frac {1}{2}\\times |m-1|\\times 2+\\frac {1}{2}\\times |m-1|\\times 3=10$ ，"
+    },
+    {
+     "step": 10,
+     "text": "即 $|m-1|=4$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得 $m=5$ 或 $m=-3$ ．"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore P(0,5)$ 或 $(0,-3)$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的性质",
+    "knowledge_points": [
+     "反比例函数的性质",
+     "反比例函数解析式",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:112f1279cb054e50bdb632605fa3fc86",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图（1），平面直角坐标系 $xOy$ 中，已知点 $A\\left ({4,3}\\right )$ ，反比例函数 $y=\\frac {k}{x}\\left ({k>0}\\right )$ 的图象分别交矩形 $ABOC$ 的两边 $AC$ ， $AB$ 于 $E$ 、 $F$ 两点（ $E$ 、 $F$ 不与 $A$ 重合），沿着 $EF$ 将矩形 $ABOC$ 折叠使 $A$ 、 $D$ 两点重合．(1) $AE=$（用含有 $k$ 的代数式表示）；​​​​​​​‌(2)如图（2），当点 $D$ 恰好落在矩形 $ABOC$ 的对角线 $BC$ 上时．①证明： $EF{\\rm{/\\mskip-4mu/}}BC$②计算： $CE$ 的长度(3)若折叠后，连接 $AD$ ， $\\mathrm{△}ABD$ 是等腰三角形，求此时点 $D$ 的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1) $4-\\frac {k}{3}$(2)①见详解；②2(3) $\\left ({\\frac {23}{8},\\frac {3}{2}}\\right )$ 或 $\\left ({\\frac {11}{5},\\frac {3}{5}}\\right )$",
+    "values": [
+     "(1) $4-\\frac {k}{3}$(2)①见详解；②2(3) $\\left ({\\frac {23}{8},\\frac {3}{2}}\\right )$ 或 $\\left ({\\frac {11}{5},\\frac {3}{5}}\\right )$"
+    ],
+    "expected": "(1) $4-\\frac {k}{3}$(2)①见详解；②2(3) $\\left ({\\frac {23}{8},\\frac {3}{2}}\\right )$ 或 $\\left ({\\frac {11}{5},\\frac {3}{5}}\\right )$",
+    "reference": "(1) $4-\\frac {k}{3}$(2)①见详解；②2(3) $\\left ({\\frac {23}{8},\\frac {3}{2}}\\right )$ 或 $\\left ({\\frac {11}{5},\\frac {3}{5}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵四边形 $ABOC$ 是矩形，且 $A(4,3)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AC=4,OC=3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵点 $E$ 在反比例函数 $y=\\frac {k}{x}$ 上，点 $E$ 的纵坐标为 3 ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore E\\left ({\\frac {k}{3},3}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore CE=\\frac {k}{3}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore AE=4-\\frac {k}{3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故答案为： $4-\\frac {k}{3}$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）①证明：∵ $A(4,3)$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AC=4,AB=3$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\frac {AC}{AB}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because $ 点 $F$ 在 $y=\\frac {k}{x}$ 上，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore F\\left ({4,\\frac {k}{4}}\\right )$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\frac {AE}{AF}=\\frac {4-\\frac {k}{3}}{3-\\frac {k}{4}}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\frac {AE}{AF}=\\frac {AC}{AB}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "又 $\\because \\angle A=\\angle A$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\vartriangle AEF∽\\vartriangle ACB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\angle AEF=\\angle ACB$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore EF{\\rm{/\\mskip-4mu/}}BC$ ．"
+    },
+    {
+     "step": 19,
+     "text": "② $\\because EF{\\rm{/\\mskip-4mu/}}BC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle FED=\\angle CDE$ ，"
+    },
+    {
+     "step": 21,
+     "text": "根据折叠可得 $\\vartriangle AEF≌\\vartriangle DEF$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\angle AEF=\\angle DEF,AE=DE$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle FED=\\angle CDE=\\angle AEF=\\angle ACB$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore CE=DE=AE=\\frac {1}{2}AC=2$ ．"
+    },
+    {
+     "step": 25,
+     "text": "（3）解：连接 $AD$ 交 $EF$ 于 $M$ ，过 $D$ 点作 $DN\\bot AB$ 于 $N$ ，"
+    },
+    {
+     "step": 26,
+     "text": "由折叠的性质得 $AD\\bot EF$ ，"
+    },
+    {
+     "step": 28,
+     "text": "当 $BD=AD$ 时，如图3，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because \\angle AND=90{}\\degree $ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore AN=BN=\\frac {1}{2}AB=\\frac {3}{2},\\angle DAN+\\angle ADN=90{}\\degree $ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\because \\angle DAN+\\angle AFM=90{}\\degree $ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore \\angle ADN=\\angle AFM$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore {\\tan}\\angle ADN={\\tan}\\angle AFM=\\frac {AE}{AF}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore \\frac {AN}{DN}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\because AN=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore DN=\\frac {9}{8}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\because 4-\\frac {9}{8}=\\frac {23}{8}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore D\\left ({\\frac {23}{8},\\frac {3}{2}}\\right )$ ．"
+    },
+    {
+     "step": 39,
+     "text": "②当 $AB=AD=3$ 时，如图4，"
+    },
+    {
+     "step": 41,
+     "text": "在 $Rt\\vartriangle ADN$ 中， ${\\tan}\\angle ADN={\\tan}\\angle AFM=\\frac {AE}{AF}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore \\frac {AN}{DN}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore \\frac {AN}{AD}=\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore AN=\\frac {4}{5}AD=\\frac {4}{5}\\times 3=\\frac {12}{5}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "$\\therefore BN=3-AN=3-\\frac {12}{5}=\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "$\\because DN=\\frac {3}{4}AN=\\frac {3}{4}\\times \\frac {12}{5}=\\frac {9}{5}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "$\\because 4-\\frac {9}{5}=\\frac {11}{5}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "$\\therefore D\\left ({\\frac {11}{5},\\frac {3}{5}}\\right )$ ．"
+    },
+    {
+     "step": 49,
+     "text": "③当 $AB=BD$ 时，"
+    },
+    {
+     "step": 50,
+     "text": "$\\because \\vartriangle AEF≌\\vartriangle DEF$ ，"
+    },
+    {
+     "step": 51,
+     "text": "$\\therefore DF=AF$ ，"
+    },
+    {
+     "step": 52,
+     "text": "$\\therefore DF+BF=AF+BF$ ，即 $DF+BF=AB$ ，"
+    },
+    {
+     "step": 53,
+     "text": "$\\therefore DF+BF=BD$ ，"
+    },
+    {
+     "step": 54,
+     "text": "此时 $D,F,B$ 三点共线且 $F$ 点与 $B$ 点重合，不符合题意，舍去，"
+    },
+    {
+     "step": 55,
+     "text": "$\\therefore AB\\ne BD$ ，"
+    },
+    {
+     "step": 56,
+     "text": "综上所述，所求 $D$ 点坐标为 $\\left ({\\frac {23}{8},\\frac {3}{2}}\\right )$ 或 $\\left ({\\frac {11}{5},\\frac {3}{5}}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的性质",
+    "knowledge_points": [
+     "反比例函数的性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3e87357e266a4c7280c103bfeb2027b5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， ${\\rm{R}}{\\rm{t}}\\Delta AOB$ 的直角顶点 $O$ 为坐标原点， $\\angle OAB=30{}^\\circ $ ，点 $A$ 在反比例函数 $y=\\frac {\\sqrt {3}}{x}$  $(x>0)$ 的图象上，点 $B$ 在反比例函数 $y=\\frac {k}{x}$  $(x<0)$ 的图象上， $AB$ 交 $y$ 轴于点 $C$ ， $C$ 为 $AB$ 中点．（1）求点 $A$ 的坐标；​​​​​​​‌（2）求 $\\Delta ACO$ 的面积；（3）求 $k$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）点 $A$ 的坐标为 $(1,\\sqrt {3})$ ；（2） $\\frac {\\sqrt {3}}{3}$ ；（3） $-\\frac {\\sqrt {3}}{3}$ ；",
+    "values": [
+     "（1）点 $A$ 的坐标为 $(1,\\sqrt {3})$ ；（2） $\\frac {\\sqrt {3}}{3}$ ；（3） $-\\frac {\\sqrt {3}}{3}$ ；"
+    ],
+    "expected": "（1）点 $A$ 的坐标为 $(1,\\sqrt {3})$ ；（2） $\\frac {\\sqrt {3}}{3}$ ；（3） $-\\frac {\\sqrt {3}}{3}$ ；",
+    "reference": "（1）点 $A$ 的坐标为 $(1,\\sqrt {3})$ ；（2） $\\frac {\\sqrt {3}}{3}$ ；（3） $-\\frac {\\sqrt {3}}{3}$ ；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在 ${\\rm{R}}{\\rm{t}}\\Delta ABO$ 中， $C$ 为 $AB$ 的中点"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC=OC$"
+    },
+    {
+     "step": 3,
+     "text": "又 $\\angle OAB=30{}^\\circ $"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle AOC=30{}^\\circ $"
+    },
+    {
+     "step": 5,
+     "text": "设点 $A$ 的坐标为 $(x,\\sqrt {3}x)$ ，将其代入 $y=\\frac {\\sqrt {3}}{x}$"
+    },
+    {
+     "step": 6,
+     "text": "解得 $x{{}_{1}}=1$ ， $x{{}_{2}}=-1$ （舍）"
+    },
+    {
+     "step": 7,
+     "text": "∴点 $A$ 的坐标为 $(1,\\sqrt {3})$"
+    },
+    {
+     "step": 8,
+     "text": "故答案为： $(1,\\sqrt {3})$"
+    },
+    {
+     "step": 9,
+     "text": "（2）∵点 $A$ 的坐标为 $(1,\\sqrt {3})$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $AO=2$"
+    },
+    {
+     "step": 11,
+     "text": "∴ $OB=OA\\cdot {\\tan}30{}^\\circ =\\frac {2\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $ΔAOB$ 的面积为 $\\frac {1}{2}OB\\cdot OA=\\frac {1}{2}\\times \\frac {2\\sqrt {3}}{3}\\times 2=\\frac {2\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 13,
+     "text": "又 $C$ 为 $AB$ 中点"
+    },
+    {
+     "step": 14,
+     "text": "∴ $S{{}_{\\Delta ACO}}=\\frac {1}{2}S{{}_{\\Delta AOB}}=\\frac {\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 15,
+     "text": "故答案为： $\\frac {\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 16,
+     "text": "（3）如图，过点 $B$ 作 $BM\\bot x$ 轴于点 $M$ ，过点 $A$ 作 $AN\\bot x$ 轴于点 $N$ ．"
+    },
+    {
+     "step": 17,
+     "text": "∵ $\\angle BOA=90{}^\\circ $"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle BOM+\\angle AON=90{}^\\circ $"
+    },
+    {
+     "step": 19,
+     "text": "∵ $\\angle AON+\\angle OAN=90{}^\\circ $"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle BOM=\\angle OAN$"
+    },
+    {
+     "step": 21,
+     "text": "又 $\\angle BMO=\\angle ANO=90{}^\\circ $"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\Delta BMO∽\\Delta ONA$"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle AOC=\\angle OAN=\\angle BOM=30{}^\\circ $"
+    },
+    {
+     "step": 24,
+     "text": "∴ ${\\tan}\\angle BAO=\\frac {BO}{AO}={\\tan}30{}^\\circ =\\frac {\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {S{{}_{\\Delta BMO}}}{S{{}_{\\Delta OAN}}}={\\left({\\frac {OB}{OA}}\\right)^{2}}=\\frac {1}{3}$"
+    },
+    {
+     "step": 26,
+     "text": "∵ $S{{}_{\\Delta AON}}=\\frac {1}{2}\\times 1\\times \\sqrt {3}=\\frac {\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 27,
+     "text": "∴ $S{{}_{ΔBOM}}=\\frac {\\sqrt {3}}{6}$"
+    },
+    {
+     "step": 28,
+     "text": "∴ $k=-2S{{}_{\\Delta BOM}}=-\\frac {\\sqrt {3}}{3}$"
+    },
+    {
+     "step": 30,
+     "text": "故答案为： $-\\frac {\\sqrt {3}}{3}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的性质",
+    "knowledge_points": [
+     "反比例函数的性质",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f64911fa27c74b7da4c0bf5bfd974e1a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知反比例函数 $y=-\\frac {3}{x}$ ，当 $-3<x<-1$ 时， $y$ 的取值范围是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-3<y<-1$"
+    },
+    {
+     "key": "B",
+     "text": "$y>-3$"
+    },
+    {
+     "key": "C",
+     "text": "$1<y<3$"
+    },
+    {
+     "key": "D",
+     "text": "$y>-1$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵在 $y=-\\frac {3}{x}$ 中，k=-3＜0，"
+    },
+    {
+     "step": 2,
+     "text": "∴函数图象在第二、四象限，且在每个象限内y随x的增大而增大，"
+    },
+    {
+     "step": 3,
+     "text": "∴当-3＜x＜-2时，函数图象在第二象限内，y随x增大而增大，"
+    },
+    {
+     "step": 4,
+     "text": "当x=-3时，y=1，当x=-1时，y=3，"
+    },
+    {
+     "step": 5,
+     "text": "∴1＜y＜3，"
+    },
+    {
+     "step": 6,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的性质",
+    "knowledge_points": [
+     "反比例函数的性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:95fb074f027a4b32bfbd247eaf4d3183",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系中，一次函数 $y{{}_{1}}=kx+b$ （ $k\\ne 0$ ）图象与反比例函数 $y{{}_{2}}=\\frac {m}{x}$ （ $m\\ne 0$ ）图象交于A，B两点，与y轴交于点C，已知点 $A\\left ({8,2}\\right )$ ，点B的横坐标为 $-4$ ．（1）求一次函数与反比例函数的解析式；​​​​​​​‌（2）当 $y{{}_{1}}>y{{}_{2}}$ 时，直接写出自变量x的取值范围；（3）若点D是y轴上的一点，且 $S{{}_{△ABD}}=24$ ，求点D坐标．",
+   "options": [],
+   "answer": {
+    "value": "（1）反比例函数的解析式为 $y=\\frac {16}{x}$ ，一次函数的解析式为 $y=\\frac {1}{2}x-2$（2） $-48$（3） ${\\rm \\mathit{D}}\\left ({0,2}\\right )$ 或 ${\\rm \\mathit{D}}(0,-6)$",
+    "values": [
+     "（1）反比例函数的解析式为 $y=\\frac {16}{x}$ ，一次函数的解析式为 $y=\\frac {1}{2}x-2$（2） $-48$（3） ${\\rm \\mathit{D}}\\left ({0,2}\\right )$ 或 ${\\rm \\mathit{D}}(0,-6)$"
+    ],
+    "expected": "（1）反比例函数的解析式为 $y=\\frac {16}{x}$ ，一次函数的解析式为 $y=\\frac {1}{2}x-2$（2） $-48$（3） ${\\rm \\mathit{D}}\\left ({0,2}\\right )$ 或 ${\\rm \\mathit{D}}(0,-6)$",
+    "reference": "（1）反比例函数的解析式为 $y=\\frac {16}{x}$ ，一次函数的解析式为 $y=\\frac {1}{2}x-2$（2） $-48$（3） ${\\rm \\mathit{D}}\\left ({0,2}\\right )$ 或 ${\\rm \\mathit{D}}(0,-6)$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵反比例函数 $y{{}_{2}}=\\frac {m}{x}$ （ $m\\ne 0$ ）过点 $A\\left ({8,2}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $m=8\\times 2=16$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴反比例函数的解析式为 $y=\\frac {16}{x}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵点B的横坐标为 $-4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $y{{}_{B}}=\\frac {16}{-4}=-4$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $B\\left ({-4,-4}\\right )$ ，把 $A\\left ({8,2}\\right )$ ， $B\\left ({-4,-4}\\right )$ 代入 $y{{}_{1}}=kx+b$ （ $k\\ne 0$ ），"
+    },
+    {
+     "step": 7,
+     "text": "得 $\\begin{cases}8k+b=2\\\\-4k+b=-4\\end{cases}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $\\begin{cases}k=\\frac {1}{2}\\\\b=-2\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴一次函数的解析式为 $y=\\frac {1}{2}x-2$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（2）解：由图象可知，当 $y{{}_{1}}>y{{}_{2}}$ 时，自变量x的取值范围是 $-48$ ．"
+    },
+    {
+     "step": 11,
+     "text": "（3）解：对于一次函数 $y=\\frac {1}{2}x-2$ ，令 $x=0$ ，可得 $y=-2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $C\\left ({0,-2}\\right )$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵点D是y轴上一点，且 $S{{}_{\\vartriangle ABD}}=24$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $S{{}_{△ABD}}=S{{}_{△ACD}}+S{{}_{△BCD}}=\\frac {1}{2}CD\\cdot 8+\\frac {1}{2}CD\\cdot 4=24$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $CD=4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $D\\left ({0,2}\\right )$ 或 $D\\left ({0,-6}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的性质",
+    "knowledge_points": [
+     "反比例函数的性质",
+     "反比例函数综合",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a898baa9db6d4d02b04a92088e60b43d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，已知反比例函数 ${\\rm \\mathit{y}＝}\\frac {k}{x}$ 的图象经过点A(1， $\\sqrt {3}$ )．(1)试确定此反比例函数的解析式；​​​​​​​‌(2)点O是坐标原点，将线OA绕O点顺时针旋转30°得到线段OB，判断点B是否在此反比例函数的图象上，并说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） ${\\rm y＝}\\frac {\\sqrt {3}}{x}$ ；（2）在，理由见解析",
+    "values": [
+     "（1） ${\\rm y＝}\\frac {\\sqrt {3}}{x}$ ；（2）在，理由见解析"
+    ],
+    "expected": "（1） ${\\rm y＝}\\frac {\\sqrt {3}}{x}$ ；（2）在，理由见解析",
+    "reference": "（1） ${\\rm y＝}\\frac {\\sqrt {3}}{x}$ ；（2）在，理由见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)把A(1， $\\sqrt{3}$ )代入 ${\\rm \\mathit{y}＝}\\frac{\\mathrm{k}}{\\mathrm{x}}$ ，得 ${\\rm \\mathit{k}＝1×}\\sqrt{3}{\\rm ＝}$  $\\sqrt{3}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴反比例函数的解析式为 ${\\rm \\mathit{y}＝}\\frac {\\sqrt {3}}{{\\rm{x}}}$ ."
+    },
+    {
+     "step": 3,
+     "text": "(2)过点A作x轴的垂线交x轴于点C."
+    },
+    {
+     "step": 5,
+     "text": "在Rt△AOC中， ${\\rm \\mathit{OC}＝1，\\mathit{AC}＝}\\sqrt{3}$ ."
+    },
+    {
+     "step": 6,
+     "text": "由勾股定理，得 ${\\rm \\mathit{OA}＝}\\sqrt {{\\rm{O}}{\\rm{C}}{^{2}}+{\\rm{A}}{\\rm{C}}{^{2}}}{\\rm ＝2}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ ${\\rm ∠\\mathit{OAC}=30°，∠\\mathit{AOC}＝60°}$ ."
+    },
+    {
+     "step": 8,
+     "text": "过点B作x轴的垂线交x轴于点D."
+    },
+    {
+     "step": 9,
+     "text": "由题意，∠AOB＝30°，OB＝OA＝2，"
+    },
+    {
+     "step": 10,
+     "text": "∴ ${\\rm ∠\\mathit{BOD}＝30°}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "在Rt△BOD中，得 ${\\rm \\mathit{BD}＝1，\\mathit{OD}＝}\\sqrt{3}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴B点坐标为( $\\sqrt{3}$ ，1)．"
+    },
+    {
+     "step": 13,
+     "text": "将 ${\\rm \\mathit{x}＝}\\sqrt{3}$ 代入 ${\\rm \\mathit{y}＝}\\frac {\\sqrt {3}}{{\\rm{x}}}$ 中，得y＝1，"
+    },
+    {
+     "step": 14,
+     "text": "∴点B( $\\sqrt{3}$ ，1)在反比例函数 ${\\rm \\mathit{y}＝}\\frac {\\sqrt {3}}{{\\rm{x}}}$ 的图象上."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的性质",
+    "knowledge_points": [
+     "反比例函数的性质",
+     "反比例函数解析式",
+     "含30度角的直角三角形"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:95be8cf25941420c9408b520483b51ec",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，一次函数 $y=kx+b$ 与反比例函数 $y=$  $\\frac {m}{x}$ 的图象相交于 $A\\left ({2,3}\\right )$ ， $B\\left ({-3,n}\\right )$ 两点．过点 $B$ 作 $BC\\bot x$ 轴，垂足为 $C$ ，(1)求一次函数与反比例函数的解析式；​​​​​​​‌(2)根据所给条件，请直接写出不等式 $kx+b>$  $\\frac {m}{x}$ 的解集；(3)一次函数 $y=kx+b$ 的图像上是否存在一点 $P$ ，使得求 $S{{}_{\\mathrm{△}BCP}}=2S{{}_{\\mathrm{△}ABC}}$ ．若存在，求出 $P$ 点坐标，若不存在说明理由．",
+   "options": [],
+   "answer": {
+    "value": "(1)一次函数的解析式为 $y=x+1$ ，反比例函数的解析式为 $y=\\frac {6}{x}$(2) $-32$(3) $\\left ({-13，-12}\\right )$ 或 $\\left ({7,8}\\right )$",
+    "values": [
+     "(1)一次函数的解析式为 $y=x+1$ ，反比例函数的解析式为 $y=\\frac {6}{x}$(2) $-32$(3) $\\left ({-13，-12}\\right )$ 或 $\\left ({7,8}\\right )$"
+    ],
+    "expected": "(1)一次函数的解析式为 $y=x+1$ ，反比例函数的解析式为 $y=\\frac {6}{x}$(2) $-32$(3) $\\left ({-13，-12}\\right )$ 或 $\\left ({7,8}\\right )$",
+    "reference": "(1)一次函数的解析式为 $y=x+1$ ，反比例函数的解析式为 $y=\\frac {6}{x}$(2) $-32$(3) $\\left ({-13，-12}\\right )$ 或 $\\left ({7,8}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵点 $A\\left ({2,3}\\right )$ 在反比例函数 $y=\\frac {m}{x}$ 图象上，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $3=\\frac {m}{2}$ ，得 $m=6$ ，"
+    },
+    {
+     "step": 3,
+     "text": "即 $y=\\frac {6}{x}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "把 $B\\left ({-3,n}\\right )$ 代入 $y=\\frac {6}{x}$ 得，"
+    },
+    {
+     "step": 5,
+     "text": "$n=\\frac {6}{-3}=-2$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $B\\left ({-3,-2}\\right )$ ；"
+    },
+    {
+     "step": 7,
+     "text": "把 $A\\left ({2,3}\\right )$ 、 $B\\left ({-3,-2}\\right )$ 代入 $y=kx+b$ 中得"
+    },
+    {
+     "step": 8,
+     "text": "$\\begin{cases}3=2k+b\\\\-2=-3k+b\\end{cases}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得： $\\begin{cases}k=1\\\\b=1\\end{cases}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "∴一次函数的解析式为 $y=x+1$ ，反比例函数的解析式为 $y=\\frac {6}{x}$ ；"
+    },
+    {
+     "step": 11,
+     "text": "（2）根据函数图象可得：不等式 $kx+b>\\frac {m}{x}$ 的解集是： $-32$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（3）设直线 $AB$ 与 $x$ 轴交于点 $D$ ，"
+    },
+    {
+     "step": 14,
+     "text": "把 $y=0$ 代入 $y=x+1$ 可得： $x=$  $\\mathbf{-}$  $1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "即 $D\\left ({-1,0}\\right )$ ；"
+    },
+    {
+     "step": 16,
+     "text": "$\\because B\\left ({-3,-2}\\right )$ ， $BC\\bot x$ 轴，垂足为 $C$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  $C\\left ({-3,0}\\right )$"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $CD=2$ ， $BC=2$  $,$"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $  $S{{}_{\\vartriangle ABC}}=\\frac {1}{2}CD\\times \\left |{y{{}_{A}}-y{{}_{B}}}\\right |=5$"
+    },
+    {
+     "step": 20,
+     "text": "设点 $P$ 坐标为 $(a,a+1)$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\because $  $S{{}_{\\mathrm{△}BCP}}=2S{{}_{\\mathrm{△}ABC}}$"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $  $S{{}_{\\vartriangle BCP}}=\\frac {1}{2}\\times BC\\times \\left |{x{{}_{P}}-x{{}_{C}}}\\right |=10$"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $  $\\left |{a+3}\\right |=10$"
+    },
+    {
+     "step": 24,
+     "text": "解得： $a=-13$ 或 $a=7$ ；"
+    },
+    {
+     "step": 25,
+     "text": "因此，存在在点 $P$ 使得 $S{{}_{\\mathrm{△}BCP}}=2S{{}_{\\mathrm{△}ABC}}$ ，点 $P$ 的坐标为 $\\left ({-13，-12}\\right )$ 或 $\\left ({7,8}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的性质",
+    "knowledge_points": [
+     "反比例函数的性质",
+     "反比例函数解析式",
+     "反比例函数综合",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4a442b3a6bb741eca54c32f5e8c2db79",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，在平面直角坐标系 $xOy$ 中， $\\vartriangle AOB$ 为直角三角形， $AB\\bot OB$ ，点A在第一象限，点B在x轴上，C为斜边 $OA$ 上一点且 $OB=BC$ ，过点C作 $DC\\bot BC$ （点D在直线 $AB$ 的右侧），已知 $AB=CD$ ，点D在反比例函数 $y=\\frac {2}{x}$ 的图象上，反比例函数 $y=\\frac {k}{x}$ 的图象过点A．(1)证明：四边形 $AOBD$ 是平行四边形；​​​​​​​‌(2)求k的值；(3)取 $BD$ 的中点E，证明：直线 $AE$ 与反比例函数 $y=\\frac {k}{x}$ 的图象仅有一个交点A．",
+   "options": [],
+   "answer": {
+    "value": "(1)见详解(2) $k=1$(3)见详解",
+    "values": [
+     "(1)见详解(2) $k=1$(3)见详解"
+    ],
+    "expected": "(1)见详解(2) $k=1$(3)见详解",
+    "reference": "(1)见详解(2) $k=1$(3)见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $AB\\bot OB$ ， $DC\\bot BC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle OBA=\\angle BCD=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $OB=BC$ ， $AB=CD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\vartriangle OBA≌\\vartriangle BCD\\left ({SAS}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $OA=BD$ ， $\\angle AOB=\\angle DBC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $OB=BC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle AOB=\\angle OCB$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle DBC=\\angle OCB$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $OA\\mathrm{/\\mskip-4mu/}BD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $OA=BD$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴四边形 $AOBD$ 是平行四边形；"
+    },
+    {
+     "step": 12,
+     "text": "（2）解：∵四边形 $AOBD$ 是平行四边形；"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AD=OB,AD\\parallel OB$ ，"
+    },
+    {
+     "step": 14,
+     "text": "延长 $DA$ 交 $y$ 轴于一点 $E$ ，过点 $D$ 作 $DF\\bot x$ 轴，如图所示："
+    },
+    {
+     "step": 16,
+     "text": "∵ $AD\\mathrm{/\\mskip-4mu/}OB$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle OED=180{}\\degree -\\angle FOE=90{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $DF\\bot x$ 轴， $\\angle FOE=90{}\\degree $ ， $\\angle OED=90{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴四边形 $OFDE$ 是矩形，"
+    },
+    {
+     "step": 20,
+     "text": "同理，得证四边形 $OBAE$ 是矩形，"
+    },
+    {
+     "step": 21,
+     "text": "∵点D在反比例函数 $y=\\frac {2}{x}$ 的图象上，"
+    },
+    {
+     "step": 22,
+     "text": "∴矩形 $OFDE$ 的面积是2，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $ED=OF$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵ $AD=OB$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AE=BF$ ，"
+    },
+    {
+     "step": 26,
+     "text": "即 $OB=BF$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴矩形 $OBAE$ 的面积是1；"
+    },
+    {
+     "step": 28,
+     "text": "∵反比例函数 $y=\\frac {k}{x}$ 的图象过点A．"
+    },
+    {
+     "step": 29,
+     "text": "∴ $k=1$ ；"
+    },
+    {
+     "step": 30,
+     "text": "（3）解：依题意，反比例函数 $y=\\frac {1}{x}$ 的图象过点A．"
+    },
+    {
+     "step": 31,
+     "text": "设 $A\\left ({a,\\frac {1}{a}}\\right )$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $B\\left ({a,0}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵四边形 $AOBD$ 是平行四边形；"
+    },
+    {
+     "step": 34,
+     "text": "∴ $AD=OB,AD\\parallel OB$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴点D的纵坐标为 $\\frac {1}{a}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∵点D在反比例函数 $y=\\frac {2}{x}$ 的图象上，"
+    },
+    {
+     "step": 37,
+     "text": "把 $y=\\frac {1}{a}$ 代入 $y=\\frac {2}{x}$ ，得 $\\frac {1}{a}=\\frac {2}{x}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "解得 $x=2a$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $D\\left ({2a,\\frac {1}{a}}\\right )$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∵点E是 $BD$ 的中点，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $E\\left ({\\frac {3}{2}a,\\frac {1}{2a}}\\right )$ ，"
+    },
+    {
+     "step": 42,
+     "text": "设直线 $AE$ 的解析式为 $y=kx+b\\left ({k\\ne 0}\\right )$ ，"
+    },
+    {
+     "step": 43,
+     "text": "把 $E\\left ({\\frac {3}{2}a,\\frac {1}{2a}}\\right )$ ， $A\\left ({a,\\frac {1}{a}}\\right )$ 分别代入 $y=kx+b$ ，"
+    },
+    {
+     "step": 44,
+     "text": "得 $\\begin{cases}\\frac {1}{2a}=\\frac {3}{2}ak+b\\\\\\frac {1}{a}=ak+b\\end{cases}$"
+    },
+    {
+     "step": 45,
+     "text": "解得 $\\begin{cases}k=-\\frac {1}{a{^{2}}}\\\\b=\\frac {2}{a}\\end{cases}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴直线 $AE$ 解析式为 $y=-\\frac {1}{a{^{2}}}x+\\frac {2}{a}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "依题意，得 $\\begin{cases}y=\\frac {1}{x}\\\\y=-\\frac {1}{a{^{2}}}x+\\frac {2}{a}\\end{cases}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $\\frac {1}{x}=-\\frac {1}{a{^{2}}}x+\\frac {2}{a}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "整理得 $\\frac {1}{a{^{2}}}x{^{2}}-\\frac {2}{a}x+1=0$"
+    },
+    {
+     "step": 50,
+     "text": "∴ ${\\rm{Δ}}=b{^{2}}-4ac={\\left({-\\frac {2}{a}}\\right)^{2}}-4\\times \\frac {1}{a{^{2}}}\\times 1=0$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∴直线 $AE$ 与反比例函数 $y=\\frac {k}{x}$ 的图象仅有一个交点"
+    },
+    {
+     "step": 52,
+     "text": "∵反比例函数 $y=\\frac {1}{x}$ 的图象过点A．"
+    },
+    {
+     "step": 53,
+     "text": "∴直线 $AE$ 与反比例函数 $y=\\frac {k}{x}$ 的图象仅有一个交点A．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的性质",
+    "knowledge_points": [
+     "反比例函数的性质",
+     "反比例函数系数k的几何意义及应用",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

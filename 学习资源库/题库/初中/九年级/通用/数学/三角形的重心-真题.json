@@ -1,0 +1,284 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:e75c440001f44dcb800835a9aabf0f1c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图（1），点 $P$ 是等边三角形 $ABC$ 内的任意一点，过点 $P$ 向三边作垂线，垂足分别为 $D$ ， $E$ ， $F$ ．试探究 $AF+BD+CE$ 与 $\\vartriangle ABC$ 周长的关系．记 $l=AF+BD+CE$ ， $c=\\vartriangle ABC$ 的周长．（1）从特殊情形入手：①若点 $P$ 在 $\\vartriangle ABC$ 的重心，如图（2），此时 $l$ 与 $c$ 的关系为；​​​​​​​‌②若点 $P$ 在 $\\vartriangle ABC$ 的一条高 $AG$ 上，如图（3），此时（1）中的结论还成立吗？请说明理由．（2）若点 $P$ 不在 $\\vartriangle ABC$ 的高上，如图（4），研究发现可以转化为上述特殊情形进行解决．请写出解决过程．",
+   "options": [],
+   "answer": {
+    "value": "（1）① $l=\\frac {1}{2}c$ ；②成立，理由见详解（2）见详解",
+    "values": [
+     "（1）① $l=\\frac {1}{2}c$ ；②成立，理由见详解（2）见详解"
+    ],
+    "expected": "（1）① $l=\\frac {1}{2}c$ ；②成立，理由见详解（2）见详解",
+    "reference": "（1）① $l=\\frac {1}{2}c$ ；②成立，理由见详解（2）见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①∵点 $P$ 在 $\\vartriangle ABC$ 的重心，"
+    },
+    {
+     "step": 2,
+     "text": "∴点 $P$ 为三角形三条中线的交点，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $AF=\\frac {1}{2}AB$ ， $BD=\\frac {1}{2}BC$ ， $CE=\\frac {1}{2}AC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $l=AF+BD+CE=\\frac {1}{2}AB+\\frac {1}{2}BC+\\frac {1}{2}AC=\\frac {1}{2}\\left ({AB+BC+AC}\\right )=\\frac {1}{2}c$ ；"
+    },
+    {
+     "step": 5,
+     "text": "②成立，理由如下："
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\vartriangle ABC$ 为等边三角形， $AG$ 是 $\\vartriangle ABC$ 的高，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle FAD=\\angle EAD$ ， $BD=CD$ ， $AB=AC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $PF\\bot AB$ ， $PE\\bot AC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle AFP=\\angle AEP=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $AP=AP$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\vartriangle AFP≌\\vartriangle AEP\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AF=AE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AB-AF=AC-AE$ ，即 $BF=CE$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $l=AF+BD+CE=\\frac {1}{2}c$ ；"
+    },
+    {
+     "step": 15,
+     "text": "（2）解：如图，过点 $A$ 作  $AG\\bot BC$ 于 $G$ ，交 $PE$ 于点 $H$ ，过点 $H$ 作 $HK\\bot AB$ 于 $K$ ，过点 $P$ 分别作 $PN\\bot HK$ 于点 $N$ ， $PM\\bot AG$ 于点 $M$ ，"
+    },
+    {
+     "step": 17,
+     "text": "由（1）可得 $AK+BG+CE=\\frac {1}{2}c$ ，"
+    },
+    {
+     "step": 18,
+     "text": "由图可得四边形 $KNPF$ 和四边形 $PMGD$ 是矩形，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle FPN=\\angle MPD=90{}\\degree $ ， $FK=PN$ ， $PM=DG$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $\\vartriangle ABC$ 为等边三角形，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle BAC=\\angle C=60{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle FPE=\\angle EPD=120{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle HPN=\\angle MPH=30{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\vartriangle PNH≌\\vartriangle PMH\\left ({{\\rm{A}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $PM=PN$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $FK=DG$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $AF+BD=AK+FK+BD=AK+DG+BD=AK+BG$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $l=AF+BD+CE=AK+BG+CE=\\frac {1}{2}c$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的重心",
+    "knowledge_points": [
+     "三角形的重心",
+     "等边三角形的性质",
+     "矩形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f07d1d26fe2c4663b121ef9be641ab08",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图 $\\vartriangle ABC$ 中， $\\angle ACB=90{}^\\circ ,AB=4,AC=x,\\angle BAC=α$ ， $O$ 为 $AB$ 中点，若点 $D$ 为直线 $BC$ 下方一点，且 $\\mathrm{△}BCD$ 与 $\\vartriangle ABC$ 相似，则下列结论：①若 $α=45{}^\\circ $ ， $BC$ 与 $OD$ 相交于 $E$ ，则点 $E$ 不一定是 $\\mathrm{△}ABD$ 的重心；​​​​​​​‌②若 $α=60{}^\\circ $ ，则 $AD$ 的最大值为 $2\\sqrt {7}$ ；③若 $α=60{}^\\circ ,\\vartriangle ABC∽\\vartriangle CBD$ ，则 $OD$ 的长为 $2\\sqrt {3}$ ；④若 $\\mathrm{△}ABC∽\\mathrm{△}BCD$ ，则当 $x=2$ 时， $AC+CD$ 取得最大值．其中正确的为（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "①④"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①有3种情况，如图 $1$ ， $BC$ 和 $OD$ 都是中线，点 $E$ 是重心；"
+    },
+    {
+     "step": 2,
+     "text": "如图 $2$ ，四边形 $ABDC$ 是平行四边形， $F$ 是 $AD$ 中点，点 $E$ 是重心；"
+    },
+    {
+     "step": 3,
+     "text": "如图 $3$ ，点 $F$ 不是 $AD$ 中点，所以点 $E$ 不是重心；"
+    },
+    {
+     "step": 4,
+     "text": "①正确"
+    },
+    {
+     "step": 6,
+     "text": "②当 $α=60{}^\\circ $ ，如图 $4$ 时 $AD$ 最大， $AB=4$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $  $AC=BE=2$ ， $BC=AE=2\\sqrt {3}$ ， $BD=\\sqrt {3}BC=6$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $DE=8$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $  $AD=2\\sqrt {19}\\ne 2\\sqrt {7}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore $ ②错误；"
+    },
+    {
+     "step": 12,
+     "text": "③如图5，若 $α=60{}^\\circ $ ， $\\mathrm{△}ABC{\\rm{∽}}\\mathrm{△}CBD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle BCD=60{}^\\circ $ ， $\\angle CDB=90{}^\\circ $ ， $AB=4$ ， $AC=2$ ， $BC=2\\sqrt {3}$ ， $OE=\\sqrt {3}$ ， $CE=1$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $CD=\\sqrt {3}$ ， $GE=DF=\\frac {\\sqrt {3}}{2}$ ， $CF=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $EF=DG=\\frac {5}{2}$ ， $OG=\\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $OD=\\sqrt {7}\\ne 2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴③错误；"
+    },
+    {
+     "step": 18,
+     "text": "④如图6， $\\mathrm{△}ABC{\\rm{∽}}\\mathrm{△}BCD$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\frac {CD}{BC}=\\frac {BC}{AB}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "即 $CD=\\frac {1}{4}BC{^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $BC{^{2}}=16-x{^{2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $CD=\\frac {1}{4}\\left ({16-x{^{2}}}\\right )=-\\frac {1}{4}x{^{2}}+4$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $AC+CD=x-\\frac {1}{4}x{^{2}}+4=-\\frac {1}{4}(x-2){^{2}}+5$ ，"
+    },
+    {
+     "step": 24,
+     "text": "当 $x=2$ 时， $AC+CD$ 最大为5，"
+    },
+    {
+     "step": 25,
+     "text": "∴④正确．"
+    },
+    {
+     "step": 26,
+     "text": "故此题答案为A．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的重心",
+    "knowledge_points": [
+     "三角形的重心",
+     "二次函数的最值",
+     "相似三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

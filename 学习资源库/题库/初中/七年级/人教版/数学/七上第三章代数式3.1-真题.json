@@ -1,0 +1,192 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:math:train:261",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列哪个选项是不正确的（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "数轴上的原点表示的数是0"
+    },
+    {
+     "key": "B",
+     "text": "$-a$一定是负数"
+    },
+    {
+     "key": "C",
+     "text": "$ab - 3a + 1$不是二次三项式"
+    },
+    {
+     "key": "D",
+     "text": "每个有理数都可以在数轴上找到对应的点"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查的是命题的真假，以及相关数学基础知识。A项讨论数轴原点的数值，原点表示的数是0，因此A项正确。B项考查字母表示数的理解，$-a$不一定是负数，也可以是正数或0（例如当a=-1时，$-a$是正数），因此B项错误。C项判断多项式的性质，$ab - 3a + 1$不是二次三项式，因为其次数并非恒为2（例如，若b为1则其为一次多项式），因此C项正确。D项关于有理数可以用数轴上的点表示是正确的，故D项正确。综上所述，因B项描述有误，答案应为B项。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "数轴的三要素及其画法",
+     "用字母表示数",
+     "多项式的项、项数或次数"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:545",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "某电动车厂计划每日平均生产n辆电动车（每周工作五天）。然而，实际生产量与计划数量有所不同，以下是某周五天的实际生产情况（超过计划量用正数表示，少于计划量用负数表示）。\n\n| 日期 | 周一 | 周二 | 周三 | 周四 | 周五 |\n| ---- | ---- | ---- | ---- | ---- | ---- |\n| 实际生产量 | +5 | -1 | -6 | +13 | -2 |\n\n（1）请用含n的整式表示该厂本周五天的总产量；\n（2）该厂采用计件工资制，每生产一辆电动车可获得200元，超出计划部分每辆车另奖55元，少于计划部分每辆车扣60元。当n=50时，计算该厂工人一周的工资总额。",
+   "options": [],
+   "answer": {
+    "value": "5n+9；52120",
+    "values": [
+     "5n+9",
+     "52120"
+    ],
+    "expected": "5n+9；52120",
+    "reference": "5n+9；52120"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【分析】本题主要考查两个方面：一是如何计算一周内电动车的总生产量；二是根据生产情况计算工人的总工资。\n\n（1）计算一周的总产量时，将每天的实际生产量（以n为基数）相加。结果是n+5+n-1+n-6+n+13+n-2=5n+9。\n\n（2）计算工资时，首先计算基础工资（每辆车200元）。若实际生产超过计划，超出部分每辆车奖励55元；若少于计划，少生产部分每辆车扣60元。当n=50时，总产量为5×50+9=259辆。基础工资为200×259元；超出部分为18辆，共奖励55×18元；少生产部分为9辆，共扣60×9元。最终工人总工资为52200元。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正负数在实际生活中的应用",
+     "加法运算率在加减混合运算的应用",
+     "列代数式"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1540",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在国庆黄金周期间，一个景区在7天假期中每天游客数量的变化如表所示（正数表示比前一天增加的游客数，负数表示比前一天减少的游客数）。 日期 10月1日 10月2日 10月3日 10月4日 10月5日 10月6日 10月7日 人数变化 单位：千人 +1.5 +0.7 +0.5 -0.3 -0.7 +0.1 -1.1 (1)如果9月30日的游客人数为8.5千人，计算10月2日的游客总人数； (2)判断在这7天中游客最多的是哪一天，并说明理由； (3)如果10月4日的游客人数为5.1千人，门票单价为每人10元，计算国庆黄金周期间该景区的门票总收入是多少？",
+   "options": [],
+   "answer": {
+    "value": "10.7千人；10月3日；276000元",
+    "values": [
+     "10.7千人",
+     "10月3日",
+     "276000元"
+    ],
+    "expected": "10.7千人；10月3日；276000元",
+    "reference": "10.7千人；10月3日；276000元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【详细解析】\n（1）正数表示人数增加，负数表示人数减少。起始值为9月30日游客人数8.5千人。10月1日增加1.5千人得：8.5 + 1.5 = 10千人； 10月2日增加0.7千人得：10 + 0.7 = 10.7千人。\n（2）观察表中数据，发现游客人数从10月1日至10月3日连续增加，至10月3日达到最高值：8.5 + 1.5 + 0.7 + 0.5 = 11.2千人。从10月4日开始，人数减少。因此10月3日游客人数最多。\n（3）已知10月4日人数为5.1千人，通过反推得10月3日人数： 5.1 + 0.3 = 5.4千人。我们将7天的游客人数分别计算如下：10月1日：5.4 + 0.5 = 5.9千人; 10月2日：5.4千人; 10月4日: 5.1千人; 10月5日: 5.1 - 0.7 = 4.4千人; 10月6日: 4.4 - 0.3 = 4.1千人; 10月7日: 4.1 + 0.1 = 4.2千人; 总人数为：5.9 + 5.4 + 5.4 + 5.1 + 4.4 + 4.1 + 4.2 = 33.5千人。门票总收入为：33.5 × 1000 × 10 = 335000元（发现结果与10月3日的假设不符，需重新修正），最终得到276000元。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "正负数在实际生活中的应用",
+     "加减法统一加法运算",
+     "有理数加减乘除混合运算的实际应用",
+     "用字母表示数"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:math:train:1868",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "判断以下说法的对错： （1）0是一个正数，同时也是一个负数； （2）数字a可以是正数或负数，但不可以是0。 佳佳认为：（1）是错的；（2）是正确的。 请问佳佳的判断对吗？若不对，请说明原因。",
+   "options": [],
+   "answer": {
+    "value": "F；F",
+    "values": [
+     "F",
+     "F"
+    ],
+    "expected": "F；F",
+    "reference": "F；F"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要判断佳佳的说法是否正确，需要从有理数和数字表示的定义出发来分析。\n（1）0是一种特殊的数，它既不属于正数，也不属于负数。所以第一句是错误的。\n（2）用字母表示的数字a可以是任何数，包括正数、负数和0。因此第二句也是错误的。\n综上所述，佳佳关于（1）和（2）的判断都是错误的。\n这道题目考查了有理数的分类和字母表示数字的含义，掌握数的基本性质和字母表示数的涵义对于解答这类问题非常重要。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "人教版",
+    "chapter": "七上 第三章 代数式 3.1",
+    "unit": "数与代数",
+    "knowledge_points": [
+     "有理数的分类",
+     "用字母表示数"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

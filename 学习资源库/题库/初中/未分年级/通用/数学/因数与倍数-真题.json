@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:5f8619b1ddd14a099cd09493185758d8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "两个正整数的和是$$60$$，它们的最小公倍数是$$273$$，则它们的乘积是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$273$$"
+    },
+    {
+     "key": "B",
+     "text": "$$819$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1911$$"
+    },
+    {
+     "key": "D",
+     "text": "$$3549$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "两个正整数为$$a$$与$$b$$，  则$$a+b=60={{2}^{2}}\\times 3\\times 5$$，  $$[a,b]=273=3\\times 7\\times 13$$，  显然$$a$$，$$b$$的最大公约数是$$1$$或$$3$$，  如果$$(a,b)=1$$，则$$[a,b]=a\\times b$$，  $$a$$，$$b$$只能取$$(21,13)$$，$$(7,39)$$，$$(1,273)$$，$$(3,91)$$，其和均不为$$60$$，  因此$$(a,b)=3$$，  于是$$a=3\\times 7$$，$$b=3\\times 13$$，  所以$$a\\times b=\\left( 3\\times 7 \\right)\\times \\left( 3\\times 13 \\right)=819$$，  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "因数与倍数",
+    "knowledge_points": [
+     "因数与倍数"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

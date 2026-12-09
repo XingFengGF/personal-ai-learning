@@ -1,0 +1,671 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ca2ce48fd98d4a88b4238a3aad37590f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，AB是⊙O的直径，⊙O过AC的中点D，DE切⊙O于点D，交BC于E．（1）求证DE⊥BC；​​​​​​​‌（2）若⊙O的半径为5，BE＝2，求DE的长度．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2）DE＝4",
+    "values": [
+     "（1）证明见解析；（2）DE＝4"
+    ],
+    "expected": "（1）证明见解析；（2）DE＝4",
+    "reference": "（1）证明见解析；（2）DE＝4"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明（1）连接OD"
+    },
+    {
+     "step": 3,
+     "text": "∵DE切⊙O于点D"
+    },
+    {
+     "step": 4,
+     "text": "∴OD⊥DE"
+    },
+    {
+     "step": 5,
+     "text": "∴∠ODE＝90°"
+    },
+    {
+     "step": 6,
+     "text": "∵D是AC的中点，O是AB的中点"
+    },
+    {
+     "step": 7,
+     "text": "∴OD是△ABCD的中位线"
+    },
+    {
+     "step": 8,
+     "text": "∴OD∥BC"
+    },
+    {
+     "step": 9,
+     "text": "∴∠DEC＝90°"
+    },
+    {
+     "step": 10,
+     "text": "∴DE⊥BC"
+    },
+    {
+     "step": 11,
+     "text": "（2）过B作BF⊥OD"
+    },
+    {
+     "step": 13,
+     "text": "∵BF⊥OD"
+    },
+    {
+     "step": 14,
+     "text": "∴∠DFB＝90°"
+    },
+    {
+     "step": 15,
+     "text": "∴∠DFB＝∠DEB＝∠ODE＝90°"
+    },
+    {
+     "step": 16,
+     "text": "∴四边形DFBE为矩形"
+    },
+    {
+     "step": 17,
+     "text": "∴DF＝BE＝2"
+    },
+    {
+     "step": 18,
+     "text": "∴OF＝OD－DF＝5－2＝3"
+    },
+    {
+     "step": 19,
+     "text": "∴DE＝BF＝4"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线",
+     "直角三角形的性质",
+     "勾股定理",
+     "矩形的判定与性质综合",
+     "切线的性质和判定的综合应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1b077edd87b74dcc82fb6eb009feeeb9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在平行四边形 $ABCD$ 中， $AD=6,BD=8,AD\\bot DB$ ，点 $M、N$ 分别是边 $AB、BC$ 上的动点（不与 $A、B、C$ 重合），点 $E、F$ 分别为 $DN、MN$ 的中点，连接 $EF$ ，则 $EF$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2.4$",
+    "expected": "$2.4$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：连接 $DM$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵点 $E、F$ 分别为 $DN、MN$ 的中点，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $EF=\\frac {1}{2}DM$ ，"
+    },
+    {
+     "step": 5,
+     "text": "当 $DM⊥AB$ 时， $DM$ 最小，则 $EF$ 最小，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $AD=6,BD=8,AD\\bot DB$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AB=\\sqrt {AD{^{2}}+BD{^{2}}}=10$ ，"
+    },
+    {
+     "step": 8,
+     "text": "设 $\\mathrm{△}ABD$ 中 $AB$ 边上高为h，"
+    },
+    {
+     "step": 9,
+     "text": "则 $S{{}_{\\vartriangle ABD}}=\\frac {1}{2}AD\\cdot BD=\\frac {1}{2}AB\\cdot h$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {1}{2}\\times 6\\times 8=\\frac {1}{2}\\times 10h$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $h=4.8$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $DM$ 最小值为 $4.8$ ，则 $EF$ 最小值为 $\\frac {1}{2}\\times 4.8=2.4$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线",
+     "勾股定理",
+     "平行四边形的对边平行且相等"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:35e46686653e42cb93d8e15796d51382",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "小明学习了图形的旋转之后，积极思考，利用两个大小不同的直角三角形与同学做起了数学探究活动．如图1，在 $\\vartriangle ABC$ 与 $\\vartriangle DEF$ 中， $AC=BC=a$ ， $\\angle C=90{}^\\circ $ ， $DF=EF=b$ ， $(a>b)$ ， $\\angle F=90{}^\\circ $ ．(1)【探索发现】将两个三角形顶点 $C$ 与顶点 $F$ 重合，如图2，将 $\\vartriangle DEF$ 绕点 $C$ 旋转，他发现 $BE$ 与 $AD$ 的数量关系一直不变，则线段 $BE$ 与 $AD$ 具有怎样的数量关系，请说明理由；​​​​​​​‌(2)【深入思考】将两个三角形的顶点 $C$ 与顶点 $D$ 重合，如图3所示将 $\\vartriangle DEF$ 绕点 $C$ 旋转．①当 $B$ 、 $F$ 、 $E$ 三点共线时，连接 $BF$ 、 $AE$ ，线段 $BF$ 、 $CF$ 、 $AE$ 之间的数量关系为；②如图4所示，连接 $AF$ 、 $AE$ ，若线段 $AC$ 、 $EF$ 交于点 $O$ ，试探究四边形 $AECF$ 能否为平行四边形？如果能，求出 $a$ 、 $b$ 之间的数量关系，如果不能，试说明理由．(3)【拓展延伸】如图5，将 $\\vartriangle DEF$ 绕点 $C$ 旋转，连接 $AF$ ，取 $AF$ 的中点 $M$ ，连接 $EM$ ，则 $EM$ 的取值范围为（用含 $a$ 、 $b$ 的不等式表示）．",
+   "options": [],
+   "answer": {
+    "value": "(1) $BE=AD$ ，理由见解析(2)① $BF=AE+CF$ ；②能， $a=\\sqrt {5}b$(3) $\\frac {\\left |{a-\\sqrt {5}b}\\right |}{2}\\mathrm{\\leqslant }EM\\mathrm{\\leqslant }\\frac {a+\\sqrt {5}b}{2}$",
+    "values": [
+     "(1) $BE=AD$ ，理由见解析(2)① $BF=AE+CF$ ；②能， $a=\\sqrt {5}b$(3) $\\frac {\\left |{a-\\sqrt {5}b}\\right |}{2}\\mathrm{\\leqslant }EM\\mathrm{\\leqslant }\\frac {a+\\sqrt {5}b}{2}$"
+    ],
+    "expected": "(1) $BE=AD$ ，理由见解析(2)① $BF=AE+CF$ ；②能， $a=\\sqrt {5}b$(3) $\\frac {\\left |{a-\\sqrt {5}b}\\right |}{2}\\mathrm{\\leqslant }EM\\mathrm{\\leqslant }\\frac {a+\\sqrt {5}b}{2}$",
+    "reference": "(1) $BE=AD$ ，理由见解析(2)① $BF=AE+CF$ ；②能， $a=\\sqrt {5}b$(3) $\\frac {\\left |{a-\\sqrt {5}b}\\right |}{2}\\mathrm{\\leqslant }EM\\mathrm{\\leqslant }\\frac {a+\\sqrt {5}b}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $BE=AD$ ，理由如下："
+    },
+    {
+     "step": 3,
+     "text": "$\\because \\angle ACB=\\angle EFD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle ACB-\\angle ACE=\\angle EFD-\\angle ACE$ ，即 $\\angle BCE=\\angle AFD$ ，"
+    },
+    {
+     "step": 5,
+     "text": "在 $\\vartriangle BCE$ 和 $\\mathrm{△}AFD$ 中， $\\begin{cases}BC=AC\\\\\\angle BCE=\\angle AFD\\\\CE=FD\\end{cases}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\vartriangle BCE≌\\vartriangle AFD({\\rm{S}}{\\rm{A}}{\\rm{S}})$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore BE=AD$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）① $BF=AE+CF$ ，理由如下："
+    },
+    {
+     "step": 9,
+     "text": "如图2，在 $FB$ 上截取 $FG=EF$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore CF=FG=EF$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\mathrm{△}CGF$ 是等腰直角三角形，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\vartriangle GCE$ 也为等腰直角三角形．"
+    },
+    {
+     "step": 14,
+     "text": "∴由（1）同理可证 $BG=AE$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore BF=BG+GF=AE+CF$ ．"
+    },
+    {
+     "step": 16,
+     "text": "故此题答案为： $BF=AE+CF$ ；"
+    },
+    {
+     "step": 17,
+     "text": "②四边形 $AECF$ 可以为平行四边形，此时 $OF=OE=\\frac {1}{2}b$ ， $OC=OA=\\frac {1}{2}a$ ．"
+    },
+    {
+     "step": 18,
+     "text": "$\\because \\angle CFO=90{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore OC{^{2}}=CF{^{2}}+OF{^{2}}=b{^{2}}+(\\frac {1}{2}b){^{2}}=\\frac {5}{4}b{^{2}}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $  $\\frac {1}{4}a{^{2}}=\\frac {5}{4}b{^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore a=\\sqrt {5}b$ ；"
+    },
+    {
+     "step": 22,
+     "text": "（3）如图3，延长 $FE$ 至 $O$ ，使 $EO=EF$ ，连接 $OA$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore EM=\\frac {1}{2}AO$ ．"
+    },
+    {
+     "step": 25,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}COF$ 中， $OF=2EF=2b$ ， $CF=b$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore OC=\\sqrt {5}b$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $ 点 $O$ 在以 $C$ 为圆心， $\\sqrt {5}b$ 的圆上运动，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore $ 当点 $O$ 在 $AC$ 的延长线上时， $AO$ 最大，最大值为： $a+\\sqrt {5}b$ ，"
+    },
+    {
+     "step": 29,
+     "text": "当点 $O$ 在射线 $CA$ 上时， $AO$ 最小，最小值为 $\\left |{a-\\sqrt {5}b}\\right |$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore EM{{}_{{\\rm \\max }}}=\\frac {a+\\sqrt {5}b}{2}$ ， $EM{{}_{{\\rm \\min }}}=\\frac {\\left |{a-\\sqrt {5}b}\\right |}{2}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "故此题答案为： $\\frac {\\left |{a-\\sqrt {5}b}\\right |}{2}\\leqslant EM\\leqslant \\frac {a+\\sqrt {5}b}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线",
+     "平行四边形的判定与性质",
+     "几何变换——旋转综合题",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0245205e4f69412197bbe83ebdf335bf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $M$ 是 $\\vartriangle ABC$ 的边 $BC$ 的中点， $AN$ 平分 $\\angle BAC$ ， $BN\\bot AN$ 于点 $N$ ，且 $AB=8$ ， $MN=3$ ．则 $AC$ 的长为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$10$"
+    },
+    {
+     "key": "B",
+     "text": "$12$"
+    },
+    {
+     "key": "C",
+     "text": "$14$"
+    },
+    {
+     "key": "D",
+     "text": "$16$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "延长BN交AC于D，"
+    },
+    {
+     "step": 2,
+     "text": "在 $\\vartriangle ANB$ 和 $\\mathrm{△}AND$ 中 ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\begin{cases}\\angle NAB=\\angle NAD\\\\AN=AN\\\\\\angle ANB=\\angle AND=90^\\circ \\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\vartriangle ANB$ ≌ $\\mathrm{△}AND$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴AD=AB=8，BN=ND，"
+    },
+    {
+     "step": 6,
+     "text": "∵M是 $\\vartriangle ABC$ 的边BC的中点，"
+    },
+    {
+     "step": 7,
+     "text": "∴DC=2MN=6，"
+    },
+    {
+     "step": 8,
+     "text": "∴AC=AD+CD=14，"
+    },
+    {
+     "step": 9,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线",
+     "角边角(ASA)",
+     "角角边(AAS)"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:605be6e476774354818d9530b8038d86",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $DE$ 为 $\\vartriangle ABC$ 的中位线，点 $F$ 在 $DE$ 上，且 $\\angle AFB$ 为直角．若 $AB=3$ ， $BC=4$ ，则 $EF$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "0.5",
+    "expected": "0.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵DE为 ${\\rm △\\mathit{ABC}}$ 的中位线，"
+    },
+    {
+     "step": 2,
+     "text": "∴ ${\\rm \\mathit{DE}=}\\frac {1}{2}{\\rm \\mathit{BC}=}$  $\\frac {1}{2}{\\rm ×4=2}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ ${\\rm ∠\\mathit{AFB}=90°，\\mathit{D}}$ 是AB的中点，"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\rm \\mathit{DF}=}\\frac {1}{2}{\\rm \\mathit{AB}=}$  $\\frac {1}{2}$   ${\\rm ×3=}\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴EF=DE-DF=0.5"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线",
+     "直角三角形斜边上的中线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:19d79d021f5c4eebbaaf8802aa44d17a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，为测量位于一水塘旁的两点 $\\mathrm{A}$ ， $B$ 间的距离，在地面上确定点 $O$ ，分别取 $OA$ ， $OB$ 的中点 $C$ ， $D$ ，量得 $CD=6$ ，则 $\\mathrm{A}$ ， $B$ 之间的距离是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$6$"
+    },
+    {
+     "key": "B",
+     "text": "$8$"
+    },
+    {
+     "key": "C",
+     "text": "$10$"
+    },
+    {
+     "key": "D",
+     "text": "$12$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $C$ ， $D$ 分别是 $OA$ ， $OB$ 的中点，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $CD$ 是 $\\vartriangle ABC$ 的中位线，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $AB=2CD=2\\times 6=12$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\mathrm{A}$ ， $B$ 之间的距离是 $12$ ，"
+    },
+    {
+     "step": 5,
+     "text": "故此题答案为 ${\\rm{D}}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dd18d199870042e485a54f9d93ea4644",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，点 $E$ 为正方形 $ABCD$ 的边 $BC$ 的中点，连接 $AE$ ，点 $F$ ， $G$ ，分别为 $AB$ ， $CD$ ，上的点，连接 $FG$ ， $CF$ ，取 $CG$ ， $CF$ ，的中点 $M$ ， $N$ ，连接 $MN$ ，已知正方形的边长为4，若 $FG\\bot AE$ ，则 $MN$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\sqrt {5}$",
+    "expected": "$\\sqrt {5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点 $G$ 作 $GH\\bot AB$ 于点 $H$ ，如图："
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB=AD$ ， $\\angle ABC=\\angle BAD=\\angle ADC=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $GH\\bot AB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle GHA=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形 $ADGH$ 为矩形，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AD=GH$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $GH=AB$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $FG\\bot AE$ ， $GH\\bot AB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $\\angle AFG=\\angle AFG$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle BAE=180{}\\degree -90{}\\degree -\\angle AFG$ ， $\\angle HGF=180{}\\degree -90{}\\degree -\\angle AFG$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle BAE=\\angle HGF$ ，"
+    },
+    {
+     "step": 14,
+     "text": "在 $\\vartriangle ABE$ 和 $△GHF$ 中，"
+    },
+    {
+     "step": 15,
+     "text": "$\\begin{cases}\\angle ABC=\\angle FHG=90{}\\degree \\\\AB=GH\\\\\\angle BAE=\\angle HGF\\end{cases}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\mathrm{△}ABE≌\\mathrm{△}GHF$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $GF=AE$ ，"
+    },
+    {
+     "step": 18,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△ABE$ 中， $AE=\\sqrt {AB{^{2}}+BE{^{2}}}=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $GF=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵点 $M$ ， $N$ 分别是线段 $CG$ ， $CF$ 的中点，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $MN$ 是 $\\mathrm{△}CGF$ 的中位线，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $MN=\\frac {1}{2}FG$ ，"
+    },
+    {
+     "step": 23,
+     "text": "即 $MN=\\frac {1}{2}\\times 2\\sqrt {5}=\\sqrt {5}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形中位线",
+    "knowledge_points": [
+     "三角形中位线",
+     "矩形的判定与性质综合",
+     "正方形的性质",
+     "全等三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

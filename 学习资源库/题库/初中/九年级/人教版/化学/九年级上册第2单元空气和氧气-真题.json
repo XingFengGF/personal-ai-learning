@@ -1,0 +1,2310 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:chemistry:valid:16",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某实验小组取了一定量的高氯酸钾和二氧化锰的混合物共计36g，通过加热至没有质量变化后，冷却并称量剩余固体重为24.5g。将剩余固体溶入充足的水中，经过充分搅拌和过滤后（忽略过滤过程中溶液的损耗），获得了78.0g的溶液。请计算该溶液中溶质的质量百分比（保留结果至小数点后两位）。",
+   "options": [],
+   "answer": {
+    "value": "20.51%",
+    "values": [
+     "20.51%"
+    ],
+    "expected": "20.51%",
+    "reference": "20.51%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，高氯酸钾在高温下分解，生成氧气和氯化钾，而二氧化锰作为催化剂，其质量在反应前后保持不变。通过固体总质量的减少，即从36g减少到24.5g，可以得知生成的氧气质量为36g - 24.5g = 11.5g。 接下来，根据化学反应的质量关系式4KClO3（MnO2, Δ）→ 4KCl + 6O2↑，可推算出生成的氯化钾KCl的质量。已知生成的氧气质量为11.5g，通过比例关系计算得到KCl的质量为18.1g。然后将固体混入水中，KCl全部溶解，经搅拌和过滤后，得到了78.0g的溶液，由此可以计算出KCl溶液中溶质的质量分数为18.1g / 78.0g * 100% = 20.51%。保留两位小数。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "氯酸钾制取氧气",
+     "溶质质量分数结合化学方程式的计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:valid:24",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "工业上通过分离液态空气来获取氧气。现采用工业方法获得200L的氧气。请回答下列问题：\n（1）至少需要消耗多少升空气？\n（2）生成的氧气质量是多少克？（已知氧气的密度为1.429g/L）",
+   "options": [],
+   "answer": {
+    "value": "952.4L；285.8g",
+    "values": [
+     "952.4L",
+     "285.8g"
+    ],
+    "expected": "952.4L；285.8g",
+    "reference": "952.4L；285.8g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据氧气在空气中的体积分数（21%），可以得出为了生产200L的氧气，需要的空气体积为200L ÷ 21%，结果约为952.4L。\n（2）已知氧气的密度为1.429g/L，因此生产200L氧气的质量可通过公式m=ρV计算，结果为1.429g/L × 200L，得到285.8g。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:valid:27",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "实验中使用碳酸钙和稀盐酸来生成二氧化碳气体。经过研究，生成的二氧化碳质量约为碳酸钙质量的44%。\n(1)现有碳酸钙120g，能大约生成二氧化碳气体的质量是多少？\n(2)这些二氧化碳气体的体积是多少？(在给定条件下，二氧化碳气体的密度是1.977g/L，密度=质量/体积)。",
+   "options": [],
+   "answer": {
+    "value": "52.8g；26.7L",
+    "values": [
+     "52.8g",
+     "26.7L"
+    ],
+    "expected": "52.8g；26.7L",
+    "reference": "52.8g；26.7L"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 根据问题条件，二氧化碳的质量是碳酸钙质量的44%。因此，二氧化碳的质量可以通过碳酸钙的质量乘以44%来计算。即：二氧化碳的质量 = 120g × 44% = 52.8g。\n(2) 根据密度的公式，密度=质量/体积，所以，体积=质量/密度。已知二氧化碳的密度为1.977g/L，已知二氧化碳的质量为52.8g，因此可以计算出其体积：体积 = 52.8g ÷ 1.977g/L ≈ 26.7L。\n通过这两步，完成了对二氧化碳气体质量和体积的计算。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:valid:28",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "实验室使用氯酸钾来制取氧气。经过研究，产生的氧气质量约为氯酸钾质量的八分之一。\n（1）如果有22.864克氯酸钾，能产生多少氧气？\n（2）若将这些氧气储存在容积为100毫升的集气瓶中，最多能装满多少瓶？（已知在此条件下氧气的密度为1.429克/升）。",
+   "options": [],
+   "answer": {
+    "value": "2.858克；20瓶",
+    "values": [
+     "2.858克",
+     "20瓶"
+    ],
+    "expected": "2.858克；20瓶",
+    "reference": "2.858克；20瓶"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据题目信息，生成的氧气质量是氯酸钾质量的八分之一。计算过程为：22.864克 × 1/8 = 2.858克；\n（2）已知氧气的质量后，可以使用公式v = m/ρ计算氧气的体积：2.858克 ÷ 1.429克/升 = 2升；再根据集气瓶的容积，计算可以装满的瓶数：2升 × 1000毫升/升 ÷ 100毫升/瓶 = 20瓶。本题主要考察学生对质量、体积与密度公式的理解和应用。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:valid:29",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "将28.5g的氯酸钾与二氧化锰混合粉末加热至不再释放氧气，生成的固体残留物质量为18.9g。将残留物完全溶解于134.1g水中，过滤去除不溶物二氧化锰，得到滤液(滤液损失忽略不计)。\n(1)生成氧气的化学方程式是什么？\n(2)生成的氧气质量是多少克？\n(3)根据氧气质量写出求氯化钾质量(x)的比例式。\n(4)最终滤液中溶质氯化钾的质量分数是多少？",
+   "options": [],
+   "answer": {
+    "value": "2KClO3(MnO2)热→2KCl+3O2↑；9.6；x/9.6g=149g/96g；10%",
+    "values": [
+     "2KClO3(MnO2)热→2KCl+3O2↑",
+     "9.6",
+     "x/9.6g=149g/96g",
+     "10%"
+    ],
+    "expected": "2KClO3(MnO2)热→2KCl+3O2↑；9.6；x/9.6g=149g/96g；10%",
+    "reference": "2KClO3(MnO2)热→2KCl+3O2↑；9.6；x/9.6g=149g/96g；10%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）观察题目提供的数据，28.5g的混合粉末减去18.9g剩余固体的质量，得到氧气的质量。首先应写出氯酸钾在二氧化锰催化下分解生成氯化钾和氧气的化学方程式：2KClO3(MnO2)热→2KCl+3O2↑；\n（2）根据质量守恒定律，生成氧气的质量=28.5g(混合粉末) - 18.9g(固体残留物) = 9.6g；\n（3）按照氯酸钾与氧气的物质的量比（2:3）列出氯化钾的质量(x)与氧气质量(9.6g)间的比例关系：\n2KClO3⇒2KCl+3O2↑对应物质的量之比为2:3，对应质量比为2×(39+35.5+48)g:3×32g即149g:96g，则有x:9.6g=149g:96g；\n（4）根据比例式x/9.6g=149g/96g计算得到氯化钾质量x=14.9g；氯化钾质量分数=氯化钾质量/(氯化钾质量+水的质量)×100%=14.9g/(14.9g+134.1g)×100%=10%。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "氯酸钾制取氧气",
+     "溶质质量分数结合化学方程式的计算"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:171",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下关于空气的陈述错误的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "在工业中可以通过分离液态空气来生产氧气"
+    },
+    {
+     "key": "B",
+     "text": "稀有气体广泛应用于各种电光源"
+    },
+    {
+     "key": "C",
+     "text": "CO2是导致温室效应的主要气体，不归类为空气污染物"
+    },
+    {
+     "key": "D",
+     "text": "空气中按体积计，氧气大约占21%"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题考察的是对空气相关知识点的理解。A选项：在工业上确实使用分离液态空气的方法来获得氧气，因为液态氮和液态氧的沸点不同，通过加热可以首先蒸发液态氮，得到氧气，因此A选项正确。B选项：稀有气体在通电情况下会发光，因此常被用于制作各种电光源，B选项正确。C选项：虽然二氧化碳（CO2）是造成温室效应的主要气体，但它通常不被视为传统意义上的空气污染物，所以C选项正确。D选项：空气的成分按体积计算，氧气约占21%，而不是按质量计算，因此D选项错误。综上所述，正确答案是D。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "空气各成分及其体积分数",
+     "空气中各成分的用途",
+     "空气质量报告",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:245",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下变化中，与其他不同的是哪个？",
+   "options": [
+    {
+     "key": "A",
+     "text": "碘与淀粉反应呈现蓝色"
+    },
+    {
+     "key": "B",
+     "text": "干冰升华形成白色烟雾"
+    },
+    {
+     "key": "C",
+     "text": "活性炭去除空气中的毒素"
+    },
+    {
+     "key": "D",
+     "text": "工业上利用液态空气分离得到氧气"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题旨在区分物理变化和化学变化。化学变化指物质转化为其他物质的过程，通常伴随新物质的生成。物理变化则不产生新物质，仅涉及形态或状态的改变。选项A中，碘与淀粉溶液发生反应，生成了碘淀粉复合物，属于化学变化。选项B中，干冰升华为二氧化碳，并凝结空气中的水蒸气形成白雾，没有新物质生成，属于物理变化。选项C，活性炭吸附空气中的有毒物质，未生成新物质，是物理过程。选项D中，通过不同气体沸点分离液态空气得到氧气，没有新物质形成，是物理变化。因此，选项A是化学变化，而BCD为物理变化，正确答案为A。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:385",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "小华原本准备用加热氯酸钾的方法制造氧气，但误将高锰酸钾误认为二氧化锰添加到氯酸钾中。与单独加热等量氯酸钾相比，下列描述正确的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "反应速度相同，产出的氧气量不变"
+    },
+    {
+     "key": "B",
+     "text": "反应速度加快，产出的氧气量增加"
+    },
+    {
+     "key": "C",
+     "text": "反应速度加快，产出的氧气量不变"
+    },
+    {
+     "key": "D",
+     "text": "反应速度不变，产出的氧气量增加"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察的是氯酸钾加热制氧过程中的反应物控制和产物判断。首先分析选项：选项A中，由于高锰酸钾在加热后会分解产生二氧化锰和氧气，而二氧化锰是氯酸钾分解时的催化剂，因此反应速率会增加，但氧气的质量也会相应增加，因此A错误。选项B正确，因为二氧化锰会催化氯酸钾的分解反应，加速反应速率，由于有额外的高锰酸钾分解生成的氧气，氧气的总质量会增加。选项C错在高锰酸钾增加了氧气的产量，所以氧气量不变是不正确的。选项D也是错误的，因为加入高锰酸钾会加速反应速率，而反应速度不变是错的。综上所述，选项B是唯一符合实际情况的正确选项。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "催化作用",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:745",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "氧气是维持人类生命活动必不可少的物质。\n（1）在某些工业生产过程中需要大量氧气，一般采用工业制氧，其方法是__，由此制得的氧气属于__（填“纯净物”或“混合物”）；某科学家用制氧机通过分子筛直接将氮气和氧气分离，该过程属于__（填“化学”或“物理”）变化。\n（2）电影《攀登者》生动地讲述了1960年中国登山队首次从珠峰北坡登顶的故事。氧气瓶是其中必不可少的装备，因为氧气能__，该过程属于__反应（填“化合”或“氧化”）。\n（3）在使用氧气瓶、制氧机时应远离易燃易爆物质，其原因是__。",
+   "options": [],
+   "answer": {
+    "value": "分离液态空气；混合物；物理；供给呼吸；氧化；氧气具有助燃性",
+    "values": [
+     "分离液态空气",
+     "混合物",
+     "物理",
+     "供给呼吸",
+     "氧化",
+     "氧气具有助燃性"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）工业生产中常通过分离液态空气来制备大量氧气。这是因为液态氧和液态氮的沸点不同，氮气先蒸发，剩下的液态氧中含有少量其他气体，所以制得的氧气是混合物。利用分子筛分离氮气和氧气的过程没有新物质生成，是物理变化。\n（2）电影《攀登者》中提到的氧气瓶在高海拔缺氧环境中为登山者提供氧气，供给呼吸。呼吸过程中，葡萄糖与氧气反应生成二氧化碳和水，属于氧化反应。\n（3）在使用氧气瓶或制氧机时，应远离易燃物和易爆物质，因为氧气能加速燃烧，具有助燃性，增加了事故风险。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "氧化反应概念及判断",
+     "氧气助燃性及实验",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:861",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "分离液态空气是依据__不同的原理将氮气和氧气分离的。这一过程__（填“属于”或“不属于”）分解反应。这种变化属于__变化。",
+   "options": [],
+   "answer": {
+    "value": "1. 液态氮和液态氧的沸点；2. 不属于；3. 物理",
+    "values": [
+     "1. 液态氮和液态氧的沸点",
+     "2. 不属于",
+     "3. 物理"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，在分离液态空气的过程中，空气在低温条件下被液化，然后通过升温使不同气体逐渐蒸发。这一过程是基于液态氮和液态氧沸点的不同。其次，我们要了解分解反应的定义，即一种物质分解生成两种或更多的新物质。在液态空气分离过程中，没有新物质生成，因此不属于分解反应。最后，由于整个过程中只发生物质状态的改变，没有生成新物质，所以这个过程属于物理变化，而不是化学变化。因此，正确填空内容为：1. 液态氮和液态氧的沸点 2. 不属于 3. 物理变化。物理变化是指没有新物质生成的变化。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "化学反应现象和结论具体含义和区别",
+     "分解反应",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:934",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "将24.5克氯酸钾和8克二氧化锰加热共热，反应完全后得到22.9克残渣，残渣中含有二氧化锰__克。二氧化锰在反应中起到了__作用。该反应的化学方程式为：__，此反应属于__类型。",
+   "options": [],
+   "answer": {
+    "value": "8；催化；2KClO3🔼MnO2→2KCl+3O2↑；分解反应",
+    "values": [
+     "8",
+     "催化",
+     "2KClO3🔼MnO2→2KCl+3O2↑",
+     "分解反应"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，根据题意二氧化锰作为催化剂参与反应，由于催化剂在化学反应前后质量不变，所以残渣中含有8克二氧化锰，这解释了它在反应中起催化作用；接着，氯酸钾在催化剂的作用下加热分解，产生氧气，相应的化学方程式为 2KClO3🔼MnO2→2KCl+3O2↑ ；最后，分析反应方程式，可以看出这是一个典型的分解反应，符合“一种物质分解成多种物质”的特点，因此反应类型是分解反应。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "分解反应",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:960",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "要从加热氯酸钾和二氧化锰后的残渣中回收二氧化锰，步骤如下：①过滤，②溶解，③洗涤，④干燥。请按正确的操作顺序排列__；在用氯酸钾和二氧化锰加热制取氧气的实验中，二氧化锰的作用是__。",
+   "options": [],
+   "answer": {
+    "value": "②①③④；催化剂",
+    "values": [
+     "②①③④",
+     "催化剂"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在实验中，加热氯酸钾和二氧化锰后，产生的混合物含有氯化钾和未反应的二氧化锰。由于氯化钾易溶于水而二氧化锰难溶，因此可以先加水溶解氯化钾，接着通过过滤将二氧化锰与氯化钾溶液分开。然后，用水洗涤过滤后的固体以去除残余氯化钾，最后干燥以得到纯净的二氧化锰。因此，正确的操作顺序是溶解(②)、过滤(①)、洗涤(③)、干燥(④)。在这反应中，二氧化锰作为催化剂，加速了氯酸钾分解产生氧气的过程，但自身并不被消耗。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化作用",
+     "氯酸钾制取氧气",
+     "过滤"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:980",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在工业生产中，通常采用__的方法来获取氧气，这一过程属于__变化;在实验室中，常在二氧化锰的催化下加热__生成氧气，这一变化属于__变化，其化学反应的文字表达式是__;在该实验中，二氧化锰的作用是__。",
+   "options": [],
+   "answer": {
+    "value": "分离液态空气；物理；氯酸钾；化学；氯酸钾\\underset{加热}{\\overset{二氧化锰}{\\mathop{\\to }}}\\,氯化钾+氧气；催化剂",
+    "values": [
+     "分离液态空气",
+     "物理",
+     "氯酸钾",
+     "化学",
+     "氯酸钾\\underset{加热}{\\overset{二氧化锰}{\\mathop{\\to }}}\\,氯化钾+氧气",
+     "催化剂"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在工业中，获取氧气的方法是通过分离液态空气，这一过程没有产生新的物质，因此它是一种物理变化。而在实验室中，通常通过在二氧化锰的催化作用下加热氯酸钾来制备氧气，因为这个过程生成了新物质，所以属于化学变化。该过程的化学方程式是：氯酸钾\\underset{加热}{\\overset{二氧化锰}{\\mathop{\\to }}}\\,氯化钾+氧气。在这个反应中，二氧化锰作为催化剂，起到了加速反应的作用而本身没有被消耗。因此，不同的条件下可以通过不同的方法制得氧气。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "工业制取氧气",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:981",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "使用氯酸钾和二氧化锰的混合物来制备氧气，反应的化学方程式为__；加热40g氯酸钾和二氧化锰的混合物，测得反应前后固体中锰元素的质量分数之比为5:6，则生成氧气的质量为__。",
+   "options": [],
+   "answer": {
+    "value": "2KClO3$\\begin{matrix} \\underline{\\underline{\\text{Mn}{{\\text{O}}_{\\text{2}}}}} \\\\ \\text{ }\\!\\!\\Delta\\!\\!\\text{ } \\\\ \\end{matrix}$2KCl+3O2↑；12g",
+    "values": [
+     "2KClO3$\\begin{matrix} \\underline{\\underline{\\text{Mn}{{\\text{O}}_{\\text{2}}}}} \\\\ \\text{ }\\!\\!\\Delta\\!\\!\\text{ } \\\\ \\end{matrix}$2KCl+3O2↑",
+     "12g"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "题目要求写出化学反应式并计算生成氧气的质量。首先明确氯酸钾在二氧化锰催化和加热条件下分解的反应方程式为2KClO3$\\begin{matrix} \\underline{\\underline{\\text{Mn}{{\\text{O}}_{\\text{2}}}}} \\\\ \\text{ }\\!\\!\\Delta\\!\\!\\text{ } \\\\ \\end{matrix}$2KCl+3O2↑。然后，根据题目中锰元素质量分数之比的变化来计算生成氧气的质量。用m表示二氧化锰的质量，x表示氧气的质量。在反应之前二氧化锰的质量占比是$\\frac{\\text{m}}{\\text{40g}}$×100%，反应后是$\\frac{\\text{m}}{\\text{40g}-x}$×100%。由于比值是5:6，列方程($\\frac{\\text{m}}{\\text{40g}}$×100%):($\\frac{\\text{m}}{\\text{40g}-x}$×100%) = 5:6，解方程得到氧气的质量x=12g。所以生成氧气的质量是12g。考点：化学反应方程式的书写；反应前后物质质量分数的计算。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "有关质量守恒定律的计算",
+     "化学方程式的书写",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1041",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "将0.4克二氧化锰与一定量的氯酸钾加热直到固体质量不再减少，称得残留物的质量为12.8克。计算：\n(1)生成的氧气质量是多少? \n(2)氯酸钾在混合物中的质量百分比是多少?",
+   "options": [],
+   "answer": {
+    "value": "8.0g；98.4%",
+    "values": [
+     "8.0g",
+     "98.4%"
+    ],
+    "expected": "8.0g；98.4%",
+    "reference": "8.0g；98.4%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，计算出氯化钾的质量，即残渣质量减去二氧化锰的质量，得 12.8g - 0.4g = 12.4g。根据化学反应方程式的质量关系，我们设置生成氧气质量为m，氯酸钾质量为n。\n进行如下计算：\n根据方程式：\n2KClO3(245g) 热分解生成 2KCl(149g) + 3O2(96g)\n由此我们得到以下比例关系：\n对于KCl和O2：\n以KCl和KClO3的质量比245/149计算，得到：\nn/12.4g = 245/149\n解得：\nn = (245/149) * 12.4g\n对于O2和KCl：\n以O2和KCl的质量比149/96计算，得到：\n12.4g/m = 149/96\n解得：\nm = (96/149) * 12.4g\n于是，解得氯酸钾质量n为20.4g，生成氧气质量m为8.0g。\n接着计算氯酸钾在混合物中的质量分数：\n质量分数 = (氯酸钾的质量 / 混合物总质量) * 100% = (20.4g / (20.4g + 0.4g)) * 100% = 98.4%\n答案应为：（1）生成氧气的质量为8.0g；（2）氯酸钾在混合物中的质量分数是98.4%。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "有关质量守恒定律的计算",
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1107",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下关于大小关系的判断正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "钠离子<钠原子的电子数"
+    },
+    {
+     "key": "B",
+     "text": "分子间距离：水蒸气<水"
+    },
+    {
+     "key": "C",
+     "text": "催化剂在反应前后的质量相同"
+    },
+    {
+     "key": "D",
+     "text": "沸点比较：氮气<氧气"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考察学生对化学概念的理解以及对物理性质的比较分析能力。选项A中，钠原子拥有11个电子，而钠离子由于失去了一个电子，只有10个电子，因此A选项正确。选项B中，水分子之间的间隔较小，而水蒸气由于分子之间距离增大，所以水蒸气的分子间距离比水大，因此选项B错误。选项C中，催化剂在化学反应中不被消耗，其质量在反应前后不变，因此C选项正确。选项D中，液态氧的沸点为-183℃，液态氮的沸点为-196℃，表明氧气的沸点高于氮气，D选项错误。由此可见，正确答案为AC。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "微粒的观点解释某些常见现象",
+     "同一元素的离子与原子相互转化",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1135",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "一个学生在加热氯酸钾制取氧气时，将高锰酸钾误认为是二氧化锰并加入到氯酸钾里。以下说法不正确的是",
+   "options": [
+    {
+     "key": "A",
+     "text": "反应的速率会提高"
+    },
+    {
+     "key": "B",
+     "text": "氧气的质量不会增加"
+    },
+    {
+     "key": "C",
+     "text": "生成的氧气总质量增加"
+    },
+    {
+     "key": "D",
+     "text": "高锰酸钾在反应中也起催化作用"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查对化学反应及催化剂功能的理解。A项不对，因为虽然高锰酸钾最终会生成二氧化锰并起催化作用，但起初它并非催化剂，故不能直接加快氯酸钾的分解速度，需先生成二氧化锰才有效。B项正确，氧气的最终质量取决于反应物氯酸钾的量，与催化剂无关。C项错误，高锰酸钾参与反应会生成额外的氧气，从而增加氧气的总质量。D项正确，高锰酸钾可以生成二氧化锰，而二氧化锰对氯酸钾的分解反应具有催化作用。故错误选项为B和C。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "高锰酸钾制取氧气实验",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1138",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "某学生在加热氯酸钾以制氧气的过程中，不小心将高锰酸钾误认为二氧化锰掺入氯酸钾溶液。以下说法正确的是哪些？",
+   "options": [
+    {
+     "key": "A",
+     "text": "高锰酸钾是氯酸钾分解反应的催化剂"
+    },
+    {
+     "key": "B",
+     "text": "反应速度保持不变"
+    },
+    {
+     "key": "C",
+     "text": "反应速率增加，产出的氧气质量增多"
+    },
+    {
+     "key": "D",
+     "text": "加热一段时间后，试管中的残余固体种类可能为4种"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察的是氯酸钾和高锰酸钾分解反应的相关知识。选项A中提到高锰酸钾是氯酸钾分解的催化剂是不正确的，实际上是二氧化锰作为催化剂。选项B认为反应速度不变也是错误的，因为高锰酸钾在分解时会生成二氧化锰，而二氧化锰能加速氯酸钾的分解反应，进而加快氧气的生成。选项C指出反应速率增加且生成的氧气质量增加，这是正确的，因为高锰酸钾自身分解时也放出氧气。选项D认为加热一段时间后，试管内剩余固体可能有4种，这同样是正确的，因为可能生成氯化钾、锰酸钾以及在反应过程中产生的二氧化锰和未反应的高锰酸钾。根据上述分析，正确答案是C和D。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "高锰酸钾制取氧气实验",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1145",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "木炭常用于烧烤，试写出木炭完全燃烧生成的产物的化学方程式__。木炭在纯氧气和空气中的燃烧反应激烈程度不同，原因是__。工业生产中常通过分离液态空气获得大量氧气，这一过程利用了氮气和氧气的__差异，该过程属于__（填写“物理变化”或“化学变化”）。",
+   "options": [],
+   "answer": {
+    "value": "C+O_2 \\to^{点燃}{CO}_2；氧气浓度不同；沸点；物理变化",
+    "values": [
+     "C+O_2 \\to^{点燃}{CO}_2",
+     "氧气浓度不同",
+     "沸点",
+     "物理变化"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1. 木炭完全燃烧时，碳和氧气反应生成二氧化碳，化学方程式为：C+O_2 \\to^{点燃}{CO}_2。此反应需要点燃，属于放热反应。2. 木炭在空气和纯氧中燃烧的剧烈程度不同是因为氧气浓度的差异。在空气中，氧气浓度较低，燃烧较缓慢；而在纯氧中，氧气浓度高，燃烧非常剧烈。3. 工业上通过分离液态空气的方法来获得氧气，依据的是氮气和氧气沸点不同。氮气的沸点较低，在分离过程中会先蒸发。4. 在分离液态空气过程中，由于仅涉及物质状态的变化而无新物质生成，因此属于物理变化。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "木炭在氧气中燃烧及其实验",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1166",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "下表展示了不同质量比的二氧化锰和一定质量氯酸钾混合后，生成氧气的反应速率实验数据：\n二氧化锰与氯酸钾的质量比\n1:40\n1:20\n1:10\n1:5\n1:3\n1:2\n2:3\n1:1\n2:1\n生成1L氧气所需的时间(s)\n124\n79\n50\n54\n75\n93\n106\n153\n240\n(1)从表中可以看出，当二氧化锰与氯酸钾的质量比为__时，反应速率最快。\n(2)根据分析，在化学反应中，催化剂的用量__越多越好。(填“是”或“不是”)",
+   "options": [],
+   "answer": {
+    "value": "1:10；不是",
+    "values": [
+     "1:10",
+     "不是"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 通过实验数据可知，当二氧化锰与氯酸钾的质量比为1:10时，生成1L氧气的时间最短，仅需50秒，表明此时反应速率最快；\n(2) 对于催化剂二氧化锰，当其与氯酸钾的质量比超过1:10后，反应速率不再增加，反而减慢，这说明催化剂用量过多反而影响反应效率。因此，催化剂的用量不是越多越好，而是应控制在最佳比例以达到最快反应速率。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1187",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "空气是一种重要的资源。\n①在空气成分中，能使澄清石灰水变浑浊并参与植物光合作用的是__，可用于制作霓虹灯等电光源的气体是__；\n②氮气在特定条件下可与氢气反应生成氨气（NH3）。请写出该反应的文字表达式：__；\n③为了保护空气，我国新颁布了《环境空气质量标准》。下列行为中，不会增加空气中PM2.5含量的是__（填写字母序号）。\nA露天焚烧垃圾   B燃煤火力发电   C治理工业扬尘   D太阳能发电\n④工业上通过分离液态空气制取氧气，利用的是液态氧和液态氮的__不同，这个过程属于__变化。",
+   "options": [],
+   "answer": {
+    "value": "1. 二氧化碳 2. 稀有气体 3. 氮气+氢气$\\begin{array}{一定条件}_\\\\to \\\\end{array}$氨气 4. CD 5. 沸点 6. 物理",
+    "expected": "1. 二氧化碳 2. 稀有气体 3. 氮气+氢气$\\begin{array}{一定条件}_\\\\to \\\\end{array}$氨气 4. CD 5. 沸点 6. 物理",
+    "values": [
+     "1. 二氧化碳 2. 稀有气体 3. 氮气+氢气$\\begin{array}{一定条件}_\\\\to \\\\end{array}$氨气 4. CD 5. 沸点 6. 物理"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "①二氧化碳是空气中的一种成分，能使澄清石灰水变浑浊，并且是植物进行光合作用的必需原料。稀有气体在通电时可以发出不同颜色的光，因此常用于制作电光源如霓虹灯。②氮气与氢气在特定条件下生成氨气，这是一个化学反应。③根据PM2.5的定义，治理工业扬尘和太阳能发电不会增加空气中PM2.5的含量。④液态氧和液态氮的沸点不同，这一物理性质允许工业上通过分离液态空气的方法制取氧气，因为这一过程中没有新物质生成，属于物理变化。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "空气中各成分的用途",
+     "空气的污染与防治",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1207",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "将ag氯酸钾和bg二氧化锰混合加热，直至反应完全停止并且不再释放气体，剩余固体质量为cg。请问剩余固体中包含哪些物质？它们的质量分别是多少？",
+   "options": [],
+   "answer": {
+    "value": "二氧化锰和氯化钾;bg、(c-b)g",
+    "expected": "二氧化锰和氯化钾;bg、(c-b)g",
+    "values": [
+     "二氧化锰和氯化钾;bg、(c-b)g"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，需要明确氯酸钾的分解反应方程式为2KClO3 → 2KCl + 3O2。在这一反应中，二氧化锰作为催化剂参与并加速反应，但其质量在反应过程中不发生变化，因此二氧化锰的质量仍为bg。氯酸钾分解后生成氯化钾和氧气，放出的气体为氧气。当反应停止时，意味着所有的氯酸钾已经完全分解，生成的氯化钾以固体形式残留。根据质量守恒定律，氯酸钾分解后减少的质量等于逸出的氧气质量，因此剩余固体中氯化钾的质量为原氯酸钾的质量减去逸出氧气的质量，即(c-b)g。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1218",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "小刚和小李两位同学各自用100g氯酸钾来制取氧气。小刚同学在氯酸钾中加入2.5g的二氧化锰，而小李同学则加入了2.5g的高锰酸钾。反应完全后，以下对两位同学实验的分析中不正确的是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "小李实验反应速率相较于单独加热氯酸钾更快"
+    },
+    {
+     "key": "B",
+     "text": "两位同学收集到的氧气质量相同"
+    },
+    {
+     "key": "C",
+     "text": "小李实验中高锰酸钾作为催化剂"
+    },
+    {
+     "key": "D",
+     "text": "小刚实验产氧的质量比小李少"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查化学反应中的实验操作和催化剂知识。A选项正确，因为高锰酸钾受热会分解生成二氧化锰，二氧化锰是一种催化剂，能加速氯酸钾加热分解产生氧气的反应速率。B选项错误，是因为小李实验中加入的高锰酸钾也分解产生了氧气，所以小李收集到的氧气质量应该比小刚多。C选项错误，因为实验中高锰酸钾发生了反应生成了二氧化锰和氧气，因此高锰酸钾在此反应中不属于催化剂。D选项正确，从B选项的分析中可知，小刚实验生成的氧气质量确实比小李少。所以最终答案为BC。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "高锰酸钾制取氧气实验",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1246",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在 X、Y、Z 三个试管中，各加入粉末状的氯酸钾2克。然后，向 X 试管加入 1 克二氧化锰(MnO2)，向 Y 试管加入 1 克高锰酸钾(KMnO4)，Z 试管中不加入任何额外物质。用酒精灯分别加热这三支试管，回答下面的问题，用 X、Y、Z 作答：\n（1）反应速率最慢的是：__；\n（2）完全反应后生成氧气最多的是：__；\n（3）完全反应后生成等量氧气的是：__.",
+   "options": [],
+   "answer": {
+    "value": "Z；Y；X 和 Z",
+    "values": [
+     "Z",
+     "Y",
+     "X 和 Z"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "通过考虑三个试管中的不同反应物和实验条件，可以得出以下结论：\n \n（1）Z 试管不含任何催化剂，氯酸钾的分解反应速率最慢。\n（2）Y 试管中的高锰酸钾 (KMnO4) 在加热时分解产生氧气，并生成二氧化锰 (MnO2) 作为催化剂，从而加速氯酸钾的分解，因此产生的氧气总量最多。\n（3）X 和 Z 试管中，仅氯酸钾分解产生氧气，总量相等，因为在 X 试管中催化剂 (二氧化锰) 仅仅加速反应，并不增加生成物的量。\n\n催化剂能加速或抑制化学反应速率，但本身的质量和化学性质不发生变化，并且不能增加反应生成物的量。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "高锰酸钾制取氧气实验",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1296",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下说法中正确的是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "在过氧化氢分解反应中，二氧化锰充当催化剂"
+    },
+    {
+     "key": "B",
+     "text": "氧气具有较高的化学活性，能在常温下与所有物质发生反应"
+    },
+    {
+     "key": "C",
+     "text": "工业上通过分离液态空气来制取氧气的过程属于物理变化"
+    },
+    {
+     "key": "D",
+     "text": "如果没有二氧化锰作催化剂，过氧化氢溶液不会产生氧气"
+    }
+   ],
+   "answer": {
+    "value": "AC",
+    "values": [
+     "A",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查对氧气性质及化学反应类型的理解。A选项描述了过氧化氢分解的反应，其中二氧化锰作为催化剂，这一说法正确。B选项声称氧气能与所有物质发生反应，这是不准确的，氧气虽然活泼，但不是与所有物质都能反应，故B错误。C选项提到的通过分离液态空气来制取氧气的过程，属于物理变化，因为该过程中没有新物质生成，所以C正确。D选项错误，虽然过氧化氢在没有催化剂的情况下也能分解，但反应速度较慢，因此D错误。综上所述，正确选项为A和C。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1336",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "根据相关资料，制备氧气的方法有多种。其中一种方法是将氧化铜与氯酸钾混合加热，也会产生氧气。现将3.0g氧化铜与26.0g氯酸钾的混合物充分加热，冷却后残余固体质量为18.6g。将这些固体溶入60.0g水中，搅拌充分后过滤，得到滤液和黑色滤渣。滤渣经洗涤、烘干后，称得质量为3.0g。（假设实验过程中无物质损失，计算结果保留一位小数）\n（1）该反应中氧化铜的作用是什么？\n（2）生成的氧气质量是多少？\n（3）求滤液中溶质的质量分数是多少？（需要用化学方程式计算，结果保留一位小数）",
+   "options": [],
+   "answer": {
+    "value": "催化；10.4；18.9%",
+    "values": [
+     "催化",
+     "10.4",
+     "18.9%"
+    ],
+    "expected": "催化；10.4；18.9%",
+    "reference": "催化；10.4；18.9%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在整个反应过程中，氧化铜的质量未发生变化，因为它没有参与真正的化学反应，而是加速了氧气的生成速度，因此在该反应中氧化铜起催化作用。\n（2）氧气的质量可以通过反应前后固体质量的差值来计算，即混合物的初始质量减去反应后剩余固体的质量。计算过程如下：3.0g（氧化铜）+26.0g（氯酸钾）-18.6g=10.4g。因此生成的氧气质量为10.4g。\n（3）滤液中的溶质是氯化钾，其质量为冷却后固体的质量减去滤渣的质量，即15.6g（18.6g-3.0g）。滤液的总质量为溶质质量加水的质量，等于15.6g+60.0g=75.6g。计算滤液中溶质的质量分数为：$\\frac{\\text{15.6g}}{\\text{75.6g}}$×100%=18.9%。\n考点：催化剂的作用；质量守恒定律的应用；溶液的质量分数计算。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1394",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "化学是一门实用的基础科学。以下说法中不正确的是：",
+   "options": [
+    {
+     "key": "A",
+     "text": "火箭使用的液氧来源于液态空气分离"
+    },
+    {
+     "key": "B",
+     "text": "西瓜榨汁、干冰升华都是物理变化"
+    },
+    {
+     "key": "C",
+     "text": "混合碘化钾溶液和硝酸银溶液，会生成黄色沉淀"
+    },
+    {
+     "key": "D",
+     "text": "使用高锰酸钾制取氧气后，试管应立即趁热清洗"
+    }
+   ],
+   "answer": {
+    "value": "BD",
+    "values": [
+     "B",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "化学作为一门实用的基础科学，在此题中，我们需要识别哪些说法是不正确的。A选项中提到的液氧确实来源于液态空气的分离过程，这是工业制氧的基本原理，所以A是正确的；B选项中西瓜榨汁和干冰升华都不涉及化学反应，没有生成新物质，因此都是物理变化，这也是正确的；C选项正确地指出碘化钾与硝酸银溶液反应生成黄色沉淀，所以C是正确的；D选项中提到高锰酸钾制氧后，试管应趁热清洗，这种做法是不安全的，因为温度急剧变化可能导致试管破裂，因此D是错误的。综合以上分析，不正确的选项是B和D。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学变化与物理变化的概念及判断",
+     "复分解反应的实质与应用",
+     "工业制取氧气",
+     "仪器的洗涤"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1425",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "实验室中常用三种方法制备氧气：①加热高锰酸钾获得氧气；②加热氯酸钾与二氧化锰的混合物生成氧气；③将二氧化锰加入到双氧水生成氧气。\n（1）二氧化锰在方法②和③中的作用是相同的，都是__剂；请写出一种在加热条件下制备氧气的化学反应方程式__。\n（2）使用方法③制备氧气时，添加双氧水所需的玻璃仪器是__。\n（3）某工厂需要120 kg氧气，如果使用双氧水制备氧气的话，按照化学方程式计算，至少需要多少质量的过氧化氢？",
+   "options": [],
+   "answer": {
+    "value": "催化；2H2O2(过氧化氢) --MnO2--> 2H2O(氧化) + O2(氧气)；分液漏斗；255 kg",
+    "values": [
+     "催化",
+     "2H2O2(过氧化氢) --MnO2--> 2H2O(氧化) + O2(氧气)",
+     "分液漏斗",
+     "255 kg"
+    ],
+    "expected": "催化；2H2O2(过氧化氢) --MnO2--> 2H2O(氧化) + O2(氧气)；分液漏斗；255 kg",
+    "reference": "催化；2H2O2(过氧化氢) --MnO2--> 2H2O(氧化) + O2(氧气)；分液漏斗；255 kg"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 二氧化锰在方法②和③中都作为催化剂。在方法②中，它与氯酸钾反应并加速氧气的生成；在方法③中，它催化分解双氧水生成氧气。化学反应方程式可以选择以下之一：2H2O2 --MnO2--> 2H2O + O2。\n（2）在方法③中，添加双氧水的玻璃仪器称为分液漏斗。\n（3）根据化学方程式2H2O2 --MnO2--> 2H2O + O2，2摩尔的过氧化氢会生成1摩尔的氧气。利用质量比68:32，通过比例计算，总需要过氧化氢的量：\n\\( \\frac{68}{32} = \\frac{x}{120kg} \\)，得出\\( x = 255kg \\)，因此至少需要255 kg的过氧化氢。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "过氧化氢制取氧气实验",
+     "高锰酸钾制取氧气实验",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1448",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "在实验室中，一名学生在用氯酸钾加热制取氧气时，误将高锰酸钾当作二氧化锰加入氯酸钾中，这会导致的实验结果是",
+   "options": [
+    {
+     "key": "A",
+     "text": "反应速率不变"
+    },
+    {
+     "key": "B",
+     "text": "生成的氧气量增加"
+    },
+    {
+     "key": "C",
+     "text": "反应速率加快"
+    },
+    {
+     "key": "D",
+     "text": "生成的氧气量不变"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "选项A和D是错误的，因为高锰酸钾在加热时分解产生二氧化锰，这会加速氯酸钾的分解反应，因此反应速率会加快，选项A不对；此外，高锰酸钾本身的分解也会产生氧气，导致生成的氧气量增加，而非不变，所以选项D也不正确。选项B正确，因为生成的氧气量确实增加了。选项C正确，因为二氧化锰作为催化剂，加快了反应速率。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "高锰酸钾制取氧气实验",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1455",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "以下哪几项描述是正确的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "工业上通过分离液态空气来获得氧气的过程属于物理变化"
+    },
+    {
+     "key": "B",
+     "text": "过氧化氢溶液在没有二氧化锰催化剂的情况下也能分解出氧气"
+    },
+    {
+     "key": "C",
+     "text": "常温下，氧气能够与所有物质发生反应"
+    },
+    {
+     "key": "D",
+     "text": "二氧化碳在空气中的增加会导致温室效应，是一种空气污染物"
+    }
+   ],
+   "answer": {
+    "value": "AB",
+    "values": [
+     "A",
+     "B"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查空气中成分的特性以及相关过程的理解。A选项正确，分离液态空气通过物理方法如分馏来获取氧气，过程中未生成新物质，属于物理变化。B选项正确，尽管反应速率较慢，过氧化氢也能在没有催化剂的情况下分解出氧气。C选项错误，氧气虽然是一种活泼的非金属，但并非在常温下能与所有物质反应，如碳就不直接反应。D选项也错误，尽管二氧化碳增多会引起温室效应，但它正常存在于大气中，只有浓度异常增加时才可视为污染物。因此正确答案是A和B。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "空气的污染与防治",
+     "物质与氧气反应的共性分析",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1460",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "下列说法中哪些是不正确的?",
+   "options": [
+    {
+     "key": "A",
+     "text": "在过氧化氢溶液分解过程中，二氧化锰起到催化剂的作用"
+    },
+    {
+     "key": "B",
+     "text": "化学变化的本质是生成了新物质"
+    },
+    {
+     "key": "C",
+     "text": "物质和氧气发生的反应即是氧化反应"
+    },
+    {
+     "key": "D",
+     "text": "工业上从空气中提取氧气的过程是一种化学变化"
+    }
+   ],
+   "answer": {
+    "value": "CD",
+    "values": [
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "该题考查化学反应的特征和类型。A选项正确，二氧化锰确实在过氧化氢溶液分解时作为催化剂起作用。B选项正确，化学变化的本质特点是生成了新物质。C选项不完全正确，因为氧化反应不仅涉及物质与氧气的反应，还包括物质失去电子的过程，因此不只是与氧气相关。D选项错误，从空气中提取氧气是一种物理变化，因为没有新物质生成，只是进行了物质的分离。因此，正确答案为CD。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "催化剂的概念、性质与用途",
+     "氧化反应",
+     "工业制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1464",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "现有一混合物，包含氯酸钾与二氧化锰固体共重16g。加热直到固体总质量不再减少，冷却后称得剩余固体质量为11.2g。请计算：\n（1）生成氧气的质量；\n（2）原固体混合物中氯酸钾的质量分数。（结果精确至0.1%）",
+   "options": [],
+   "answer": {
+    "value": "4.8g；78.1%",
+    "values": [
+     "4.8g",
+     "78.1%"
+    ],
+    "expected": "4.8g；78.1%",
+    "reference": "4.8g；78.1%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据质量守恒定律，固体减少的质量即为生成氧气的质量。因此生成氧气的质量=16g-11.2g=4.8g。\n（2）氯酸钾分解生成氧气的反应方程式为2KClO3 (MnO2催化) ⟶ 2KCl + 3O2↑。根据质量关系，可以将实验数据与化学方程式中的质量比例联系起来。通过比例计算：\n245g KClO3 ------ 96g O2（化学方程式中的比例）\nx g KClO3 ------ 4.8g O2（实验得到的氧气质量）\n得出x = 12.25g是原固体混合物中氯酸钾的质量。那么，氯酸钾的质量分数=12.5g/16g×100%≈78.1%"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1510",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "为了获得24克的氧气，需要消耗多少克的氯酸钾？__",
+   "options": [],
+   "answer": {
+    "value": "61.2g",
+    "values": [
+     "61.2g"
+    ],
+    "expected": "61.2g",
+    "reference": "61.2g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，根据氧气与氯酸钾的质量关系式，列出算式。\\n$\\text{2KClO}_3 \\xrightarrow{\\text{MnO}_2,\\Delta} \\text{2KCl} + \\text{3O}_2$\\n根据化学方程式的系数比，2摩尔的$\\text{KClO}_3$生成3摩尔的$\\text{O}_2$。\\n由于$\\text{KClO}_3$的摩尔质量为122.5g/mol，$\\text{O}_2$的摩尔质量为16g/mol，则2摩尔的$\\text{KClO}_3$质量为$2 \\times 122.5\\text{g}= 245\\text{g}$。\\n同理，3摩尔的$\\text{O}_2$质量为$3 \\times 16\\text{g}= 48\\text{g}$。\\n所以依据比例得出方程式：\\n$\\frac{245\\text{g}}{48\\text{g}} = \\frac{x}{24\\text{g}}$\\n解此方程可以找到x的值。\\n算得$x \\approx 61.2\\text{g}$。\\n所以需要消耗的氯酸钾质量为61.2g。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1568",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在实验室中加热30g混有二氧化锰的氯酸钾固体混合物来生成氧气，完全反应后剩余固体质量为18.4g。请计算：反应前固体混合物中氯酸钾的质量分数。",
+   "options": [],
+   "answer": {
+    "value": "96%",
+    "values": [
+     "96%"
+    ],
+    "expected": "96%",
+    "reference": "96%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题目提供的信息，混合物的初始质量为30g，反应后剩余固体的质量为18.4g。按照质量守恒定律，生成的氧气的质量为混合物质量减去剩余固体的质量，即30g - 18.4g = 11.6g。由化学反应方程式2KClO3 -> 2KCl + 3O2，可知245g氯酸钾生成96g氧气。借助比例关系，可计算生成11.6g氧气所需的氯酸钾质量为(x/245) = (11.6/96)，解得x ≈ 29.58g。氯酸钾的质量百分比为(29.58/30) ≈ 0.986，即98.6%。因四舍五入取整数为98%。最终得出结论，反应前固体混合物中氯酸钾的质量分数为98%"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1569",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在实验室里使用氯酸钾分解来制取氧气，如果需要得到24.0g的氧气，计算需要多少氯酸钾？同时生成的氯化钾的质量是多少？(结果精确到0.1)",
+   "options": [],
+   "answer": {
+    "value": "61.3g；37.3g",
+    "values": [
+     "61.3g",
+     "37.3g"
+    ],
+    "expected": "61.3g；37.3g",
+    "reference": "61.3g；37.3g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，根据题意及化学反应方程式2KClO3 -热-> 2KCl + 3O2↑，我们可以使用化学守恒定律来解题。\\n1. 氯酸钾的摩尔质量M(KClO3) = 122.5 g/mol，氧气的摩尔质量M(O2) = 32 g/mol；\\n2. 根据氧气的质量计算其物质的量n(O2) = 24.0 g / 32 g/mol = 0.75 mol；\\n3. 根据化学方程式的系数比，计算氯酸钾的物质的量n(KClO3) = 2/3 * n(O2) = 0.5 mol；\\n4. 进一步计算氯酸钾的质量m(KClO3) = n(KClO3) * M(KClO3) = 0.5 mol * 122.5 g/mol = 61.3 g；\\n5. 同样按化学方程式，生成的氯化钾KCl与氯酸钾KClO3物质的量比为1:1，即它们的物质的量相等，因此氯化钾的物质的量n(KCl) = n(KClO3)；\\n6. 计算氯化钾的质量m(KCl) = n(KCl) * M(KCl) = 0.5 mol * 74.5 g/mol = 37.3 g。\\n点睛：注意在题目中要求结果精确到0.1，计算时应保留一位小数。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1640",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "一位学生通过加热氯酸钾和二氧化锰的混合物生成氧气，相关数据如下表：\n反应前试管内物质的总质量/g\n反应后试管内剩余物质的总质量/g\n24\n19.5\n请计算：\n（1）根据质量守恒定律，该学生制得氧气的质量为__g。\n（2）参加反应的氯酸钾的质量是多少？（请写出完整计算过程）",
+   "options": [],
+   "answer": {
+    "value": "4.5g；11.22g",
+    "values": [
+     "4.5g",
+     "11.22g"
+    ],
+    "expected": "4.5g；11.22g",
+    "reference": "4.5g；11.22g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）我们可以通过反应前后试管内物质的总质量变化来计算生成氧气的质量。根据质量守恒定律，反应前后物质的总质量是不变的。反应前试管内物质总质量是24g，反应后是19.5g，其质量之差即为氧气的质量，计算如下：24g - 19.5g = 4.5g，因此制得的氧气质量为4.5g。\n（2）考虑到氯酸钾参与反应生成了氧气和氯化钾，可以通过化学方程式的质量关系来计算参与反应的氯酸钾的质量。根据题目中给出的生成的氧气质量和化学方程式的物质的量关系，我们有：\n\n2KClO3                      MnO2\n      Δ\n2KCl                      3O2 ↑\n245g/mol                      96g/mol\n x                          4.5g\n\n比例关系是245g : 96g = x : 4.5g。根据此比例，解算得到参与反应的氯酸钾的质量为x = (245/96) * 4.5g = 11.22g。综上所述，计算过程是先找到化学方程式的物质的质量关系，然后通过等比计算找到未知数。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1681",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "某化学小组在实验室通过加热氯酸钾和二氧化锰的混合物来制备氧气。现取25克固体混合物进行加热，记录剩余固体质量与加热时间的关系如下表所示：\n加热时间/min\nt0\nt1\nt2\nt3\nt4\nt5\nt6\n剩余固体质量/g\n25\n25\n23.0\n21.0\n19.0\n17.0\n17.0\n（1）在t0至t1时间段内，固体质量未发生变化的原因是什么？\n（2）反应过程中生成的氧气质量是多少？\n（3）计算原混合物中氯酸钾的质量分数。（请提供计算过程，结果保留到0.1%）",
+   "options": [],
+   "answer": {
+    "value": "此时氯酸钾尚未开始分解；8g；78.4%",
+    "values": [
+     "此时氯酸钾尚未开始分解",
+     "8g",
+     "78.4%"
+    ],
+    "expected": "此时氯酸钾尚未开始分解；8g；78.4%",
+    "reference": "此时氯酸钾尚未开始分解；8g；78.4%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据题设，在t0至t1时间段内，固体质量没有变化，说明反应物还未发生化学反应，因此，氯酸钾尚未开始分解。\n（2）根据质量守恒定律，反应前后的总质量不变，反应过程中减少的固体质量即为生成的氧气质量。实验记录表明，最终固体质量保持不变时为17g，与初始质量25g相比减少了8g，即反应中生成的氧气质量为8g。\n（3）根据物质的量关系，氯酸钾分解生成氧气的化学方程式为2KClO3(M=245)→2KCl+3O2(M=96)，且氧气的质量为8g。从化学方程式可知，245g氯酸钾能产生96g氧气。设原混合物中氯酸钾的质量为x，则有比例关系245:96=x:8，解得x=20.4g。最后计算氯酸钾的质量分数：(20.4g/25g)×100%≈78.4%，所以原混合物中氯酸钾的质量分数约为78.4%。\n考点：化学反应前后的质量守恒；物质的量的计算；质量分数的计算。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "有关质量守恒定律的计算",
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1755",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "essay",
+   "stem": "在混合了30g氯酸钾（KClO3）和二氧化锰（MnO2）的样品中，进行加热直至不再生成气体后，将残留的固体冷却并称重，结果得到20.4g的剩余固体。（提示：该反应的化学方程式是2KClO3$\\begin{matrix}\n   \\underline{\\underline{\\text{Mn}{{\\text{O}}_{\\text{2}}}}}  \\\\\n   \\text{ }\\!\\!\\Delta\\!\\!\\text{ }  \\\\\n\\end{matrix}$2KCl+3O2↑）请回答下列问题：\n（1）氯酸钾中钾、氯、氧三种元素的最简质量比是多少？\n（2）在该反应中生成的氧气质量是多少？（以g为单位）\n（3）计算原混合物中氯酸钾的质量（需要列出计算过程）",
+   "options": [],
+   "answer": {
+    "value": "78∶71∶96；9.6g；24.5g",
+    "values": [
+     "78∶71∶96",
+     "9.6g",
+     "24.5g"
+    ],
+    "expected": "78∶71∶96；9.6g；24.5g",
+    "reference": "78∶71∶96；9.6g；24.5g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据KClO3的分子式：钾的相对原子质量为39，氯的相对原子质量为35.5，氧的相对原子质量为16（一个分子中含有三个氧原子）。由此计算KClO3中钾、氯、氧三种元素的质量比为39∶35.5∶48，如果化简为最简比，则为78∶71∶96。\n（2）根据质量守恒定律，反应前后的总质量不变。已知反应前的混合物质量为30g，反应后剩余固体质量为20.4g，因此生成的氧气质量为30g-20.4g=9.6g。\n（3）根据反应方程式中的物质的量关系，KClO3和O2的物质的量之比为2∶3。KClO3的相对分子质量为245，O2的为32×3=96。已知生成的氧气质量为9.6g，基于质量比245∶96，我们可以计算出氯酸钾的质量：\\frac{245}{96} = \\frac{x}{9.6g}，解得x = 24.5g。因此，原混合物中含有24.5g的氯酸钾。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "根据化学式计算组成化合物各元素的质量比",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1785",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "小明同学取氯酸钾490克，然后加入40克的二氧化锰混合后，用来制取氧气，反应的化学方程式：$\\text{2KCl}{{\\text{O}}_{\\text{3}}}\\begin{matrix}\n  \\underline{\\underline{\\text{MnO}_{\\text{2}}}}  \\\\\n  \\text{ }\\Delta  \\\\\n\\end{matrix}\\text{2KCl+3}{{\\text{O}}_{\\text{2}}}\\uparrow $。完全反应后，请回答下列问题：\n（1）二氧化锰的相对分子质量是多少？\n（2）制得氧气的质量是多少？\n（3）完全反应后剩余固体中二氧化锰的质量分数是多少？",
+   "options": [],
+   "answer": {
+    "value": "87；192g；15.3%",
+    "values": [
+     "87",
+     "192g",
+     "15.3%"
+    ],
+    "expected": "87；192g；15.3%",
+    "reference": "87；192g；15.3%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1）依照化学式中的元素相对原子质量之和计算相对分子质量。Mn的相对原子质量为55，O的相对原子质量为16，所以MnO2的相对分子质量=55+16*2=87。\\n(2）通过化学方程式可得出氯酸钾与氧气质量的比例关系，进而计算氧气的质量。KClO3与O2的质量比是245g : 96g。已知490g氯酸钾，按照比例可计算出生成的氧气为192g。\\n(3）完全反应后，剩余固体质量是初始总质量减去生成的氧气质量。氯酸钾490g加上二氧化锰40g，总质量为530g，减去192g氧气，剩余固体为338g。随后，计算二氧化锰在剩余固体中的质量分数，即40g MnO2占338g剩余固体的比例，结果是40g/338g*100%，约为15.3%。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1804",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某化学实验小组的学生在实验室取出一份氯酸钾和二氧化锰的混合物共7.00g，在试管中充分加热后，反应剩余固体的质量为5.10g。请计算：\n(1) 生成的氧气的质量。\n(2) 原混合物中氯酸钾的质量。\n(3) 原混合物中氧元素的质量分数(精确到0.1%)",
+   "options": [],
+   "answer": {
+    "value": "1.90g；5.25g；40.0%",
+    "values": [
+     "1.90g",
+     "5.25g",
+     "40.0%"
+    ],
+    "expected": "1.90g；5.25g；40.0%",
+    "reference": "1.90g；5.25g；40.0%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 根据质量守恒定律，生成的氧气质量等于反应前后质量的差值。\n生成的氧气的质量 = 反应前混合物质量 - 反应后剩余固体质量 = 7.00g - 5.10g = 1.90g。因此，生成的氧气质量为1.90g。\n(2) 考虑到氯酸钾分解反应的化学方程式为：\n2KClO3 (热分解)→ 2KCl + 3O2↑。\n已知反应中氧气的产生质量，可以根据产物与反应物的质量比，利用比例关系计算反应前氯酸钾的质量。\n设原混合物中氯酸钾的质量为x，则根据化学反应的比例关系：\n245g KClO3 → 96g O2\nx → 1.90g O2\n解得 x = 5.25g。因此，原混合物中氯酸钾的质量为5.25g。\n(3) 要计算氧元素的总质量，需要考虑氯酸钾中的氧元素质量以及剩余固体中二氧化锰中的氧元素质量。\n原混合物中氯酸钾中的氧元素质量 = 5.25g × (16 × 3 / 122.5)。\n反应后剩余的混合物是KCl和未反应的MnO2，其中MnO2中的氧元素质量 = (混合物总质量 - 氯酸钾质量) × (16 × 2 / 87)。\n合并上述两部分，得到氧元素的总质量。再根据质量分数的定义计算氧元素的质量分数。\n原混合物中氧元素的总质量 = 5.25g × (16 × 3 / 122.5) + (7.00g - 5.25g) × (16 × 2 / 87) = 2.80g。\n氧元素的质量分数 = (氧元素的总质量 / 混合物的总质量) × 100% = (2.80g / 7.00g) × 100% ≈ 40.0%。\n考点：此题考查了热分解反应的质量守恒，反应物与生成物之间的质量关系计算，以及复杂混合物中特定元素质量分数的计算方法。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "有关质量守恒定律的计算",
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1858",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "某校的科学兴趣小组在实验室进行氧气制备实验，他们将6.0g氯酸钾和二氧化锰的混合物放入试管中加热，并在不同时间点测量试管内剩余固体的质量，结果如下表所示：\n反应时间/min\n1.0\n1.5\n2.0\n2.5\n3.0\n3.5\n剩余固体质量/g\n5.2\n4.6\n4.3\n4.10\n4.10\n4.10\n根据表中数据，回答以下问题：\n（1）生成氧气的质量为多少g？\n（2）原混合物中氯酸钾的质量是多少？",
+   "options": [],
+   "answer": {
+    "value": "1.90g；4.85g",
+    "values": [
+     "1.90g",
+     "4.85g"
+    ],
+    "expected": "1.90g；4.85g",
+    "reference": "1.90g；4.85g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 根据表中数据，当反应时间从2.5分钟增加到3.5分钟时，剩余固体质量保持不变，这表明氯酸钾已完全反应。反应前混合物总质量为6.0g，反应后剩余固体质量为4.10g，因此生成氧气的质量为6.0g - 4.10g = 1.90g。\n(2) 根据化学方程式，氯酸钾（KClO3）在二氧化锰（MnO2）催化下分解成氯化钾（KCl）和氧气（O2），方程式为2KClO3 → 2KCl + 3O2。已知1.90g氧气对应的氯酸钾的质量，可以用比例关系计算：245g KClO3 → 96g O2，那么x g KClO3 → 1.90g O2，解这个比例方程得到原混合物中氯酸钾的质量x = (1.90g * 245g) / 96g = 4.85g。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1866",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "为了测定氯酸钾样品在实验中的质量分数，将5克氯酸钾与1克二氧化锰混合并进行加热。分别在t1、t2、t3和t4时间后，冷却并称量剩余固体的质量，记录相关数据如下表（样品中的杂质不发生化学反应）\n加热时间(分钟)\nt1\nt2\nt3\nt4\n剩余固体质量(克)\n4.32\n4.20\n4.08\n4.08\n(1)加热到哪个时间点时，氯酸钾完全反应？\n(2)计算样品中氯酸钾的质量分数（请写出计算过程）？",
+   "options": [],
+   "answer": {
+    "value": "t3；98%",
+    "values": [
+     "t3",
+     "98%"
+    ],
+    "expected": "t3；98%",
+    "reference": "t3；98%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 在有二氧化锰作为催化剂的条件下，加热氯酸钾会释放氧气并生成氯化钾，所以质量会随反应进行逐步减少。从表格数据来看，t3和t4的剩余固体质量相同，说明在t3时反应已经完全进行完毕，因此t3是反应完成的时间。\\n (2) 根据题目提供的数据，通过初始质量减去t3时的剩余固体质量，得出生成氧气的质量为1克 + 5克 - 4.08克 = 1.92克。根据氯酸钾分解放氧的化学方程式，可以通过氧气的质量推算出氯酸钾的质量。\\n 化学反应方程式：2KClO3 (热解) → 2KCl + 3O2↑，相对分子质量(M)关系为2 × M(KClO3) : 3 × M(O2) = 2 × 122.5 : 3 × 32 = 245 : 96。\\n 通过比例关系，得到：245/96 = x/1.92克，解得x即为氯酸钾的质量，x = 4.9克。最终计算氯酸钾的质量分数为：4.9克/5.0克 × 100% = 98%，样品中氯酸钾的质量分数为98%。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1873",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "将氯酸钾和二氧化锰的混合物总计为18g，在加热后完全反应并冷却后称得固体质量为13.8g，计算原混合物中氯酸钾的质量是多少？",
+   "options": [],
+   "answer": {
+    "value": "11.025g",
+    "values": [
+     "11.025g"
+    ],
+    "expected": "11.025g",
+    "reference": "11.025g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题目提供的信息，在反应过程中，氯酸钾会产生氧气。氧气的质量是初始混合物的质量减去反应后固体的质量，即4.2g。根据化学方程式 $2KClO_3 \\xrightarrow[{}]{\\Delta} 2KCl + 3O_2$，245g 的氯酸钾可以分解产生96g 的氧气。我们可以用比例关系计算氯酸钾的质量：质量比为$\\frac{245}{96} = \\frac{x}{4.2}$，解得 x = 11.025g，这便是原混合物中氯酸钾的质量。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "有关质量守恒定律的计算",
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1876",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "小明在实验室进行制取氧气的实验，他称取了一定质量的高氯酸钾和二氧化锰，放入大试管中加热，反应前后的质量变化如下表所示：\n实验前\n实验后\n高氯酸钾/g\n二氧化锰/g\n剩余的固体混合物/g\n20g\n8g\n21.6g\n请计算：\n(1)生成氧气的质量是__g。\n(2)求参加反应的高氯酸钾的质量(写出计算过程)。",
+   "options": [],
+   "answer": {
+    "value": "6.4g；16.33g",
+    "values": [
+     "6.4g",
+     "16.33g"
+    ],
+    "expected": "6.4g；16.33g",
+    "reference": "6.4g；16.33g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据质量守恒定律，我们可以计算出生成氧气的质量。实验前高氯酸钾和二氧化锰的总质量是20g+8g=28g，实验后剩余的固体混合物质量是21.6g。由此，氧气的质量等于实验前总质量减去实验后剩余混合物的质量，即28g−21.6g=6.4g。\n（2）高氯酸钾参与反应的化学方程式为2KClO3 (245g) 热分解产生2KCl和3O2 (96g)。生成的6.4g氧气对应的高氯酸钾质量，可以通过化学计量关系求得。245g高氯酸钾会产生96g氧气，那么产生6.4g氧气的高氯酸钾质量可以通过比例计算得到：(245/96)g = x g/6.4g，解这个比例后得到x=16.33g。所以参与反应的高氯酸钾质量为16.33g。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "有关质量守恒定律的计算",
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1879",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "在学生进行氯酸钾分解制氧的实验后，老师发现实验结束后试管内剩余固体。经过称重，实验小组测得剩余固体的质量为9.19 g。将这些固体溶解、过滤、洗涤并烘干后，获得1.74 g的黑色固体。\n（1）请写出黑色固体的化学式。\n（2）计算生成的氧气的质量，并写出计算过程。",
+   "options": [],
+   "answer": {
+    "value": "MnO2；4.8g",
+    "values": [
+     "MnO2",
+     "4.8g"
+    ],
+    "expected": "MnO2；4.8g",
+    "reference": "MnO2；4.8g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）实验中使用的催化剂是二氧化锰（MnO2），不溶于水，因此洗涤和烘干后得到的黑色固体就是催化剂MnO2。\n（2）在实验中，氯酸钾（KClO3）在催化剂MnO2的作用下被加热分解，生成氯化钾（KCl）和氧气（O2）。反应的化学方程式为：2KClO3 --MnO2--> 2KCl + 3O2↑。根据质量守恒定律，反应前的氯酸钾的总质量等于反应后生成的氯化钾和氧气的总质量。氯酸钾的初始质量为9.19g，减去剩余的MnO2质量1.74g，得到氯化钾的质量为7.45g。通过化学方程式的物质的量比：2 mol KClO3 生成 2 mol KCl 和 3 mol O2，根据摩尔质量计算，149g KClO3生成96g O2。设生成的氧气质量为x，比例关系为149/96 = 7.45/x，解得x = 4.8g。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:1910",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "fill",
+   "stem": "将10gKClO3与MnO2的固体混合物放入大试管中加热，直至反应完全发生，冷却后，称量试管内剩余固体的质量为6.8g。请分析并计算：\n（1）完全反应后生成的O2质量为__g。\n（2）原始混合物中MnO2的重量为多少克。",
+   "options": [],
+   "answer": {
+    "value": "3.2；1.8g",
+    "values": [
+     "3.2",
+     "1.8g"
+    ],
+    "expected": "3.2；1.8g",
+    "reference": "3.2；1.8g"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）依据质量守恒定律，固体减少的重量对应生成的氧气重量。气体生成后试管内固体质量减少，因此氧气的质量=初始混合物质量-反应后的剩余固体质量=10g-6.8g=3.2g。\n（2）根据生成的氧气重量，我们使用化学方程式来计算反应所需的KClO3质量。知道2分子KClO3生成3分子O2，即245g KClO3能生成96g O2，由此按比例计算生成3.2g O2所需的KClO3重量。使用比例关系：245g KClO3 / 96g O2 = x g KClO3 / 3.2g O2，计算得出x=8.17g。因此，初始混合物中MnO2重量=初始混合物质量-反应所需的KClO3重量=10g-8.17g=1.83g。答案是初始混合物中MnO2重量为1.83g。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "化学方程式有关计算",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2033",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "选择题：以下哪些反应同时属于化合反应和氧化反应？",
+   "options": [
+    {
+     "key": "A",
+     "text": "白磷在空气中燃烧"
+    },
+    {
+     "key": "B",
+     "text": "蜡烛燃烧"
+    },
+    {
+     "key": "C",
+     "text": "加热氯酸钾与二氧化锰的混合物"
+    },
+    {
+     "key": "D",
+     "text": "镁在空气中燃烧"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查化合反应和氧化反应的概念。化合反应是指两种或多种物质反应生成一种新物质，特点是“多变一”。氧化反应指物质与氧气反应。选项A中，白磷与氧气反应生成五氧化二磷，符合化合反应和氧化反应的定义，正确；选项B中，蜡烛燃烧生成二氧化碳和水，生成多种产物，不符合化合反应特征，错误；选项C中，加热氯酸钾和二氧化锰的混合物是分解反应，不是化合反应，错误；选项D中，镁与氧气反应生成氧化镁，属于化合反应和氧化反应，正确。综上所述，正确答案为AD。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "氧化反应概念及判断",
+     "氧气的性质",
+     "氯酸钾制取氧气"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:chemistry:train:2198",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "chemistry",
+   "question_type": "choice",
+   "stem": "化学实验在学习化学过程中起着关键作用。以下有关实验设计的叙述中，哪个是错误的？",
+   "options": [
+    {
+     "key": "A",
+     "text": "通过稀盐酸对锌、铁和铜三种金属进行反应性测试"
+    },
+    {
+     "key": "B",
+     "text": "利用木条燃烧的状态来区别氧气、氢气和二氧化碳这三种无色气体"
+    },
+    {
+     "key": "C",
+     "text": "检验长时间暴露在空气中的NaOH溶液是否变质，通过加入酚酞试液"
+    },
+    {
+     "key": "D",
+     "text": "在除去KCl固体中混有的少量KClO3时，加入少量MnO2后再进行加热"
+    }
+   ],
+   "answer": {
+    "value": "AD",
+    "values": [
+     "A",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查学生对化学实验设计正确性的理解和分析能力。A选项：通过稀盐酸测试金属活动性是可行的，因为锌和铁能与稀盐酸反应产生氢气，而铜不能反应，因此这一设计是正确的。B选项：利用燃烧木条可以区分氧气（助燃）、氢气（淡蓝色火焰）和二氧化碳（灭火），所以这种方法有效且正确。C选项：虽然NaOH暴露在空气中可能吸收二氧化碳形成碳酸钠，但酚酞在NaOH和碳酸钠溶液中都会呈红色，无法区分是否变质，因此不能检验其是否变质，这个设计有问题。D选项：用MnO2帮助KClO3分解同时可能引入MnO2杂质，因此也是不恰当的。由此可知，A和D选项是错误的。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九年级上册 第2单元 空气和氧气",
+    "unit": "物质的性质与应用",
+    "knowledge_points": [
+     "证明空气及各成分的存在及性质",
+     "氯酸钾制取氧气",
+     "金属活动性强弱的探究",
+     "碳酸根离子的验证"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

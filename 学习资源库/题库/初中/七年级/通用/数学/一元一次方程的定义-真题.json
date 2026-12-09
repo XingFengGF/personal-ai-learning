@@ -1,0 +1,72 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3b9bf8fff2b94d979fb544210dd89507",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知方程 $(m+2)x{^{n{^{2}}+1}}+6=0$ 是关于x的一元一次方程，若此方程的解为正整数，且m为整数，则 $2m{^{2}}=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "18或32或50或128",
+    "expected": "18或32或50或128"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵方程（m+2）xn^{2}^{+1}+6=0是关于x的一元一次方程，"
+    },
+    {
+     "step": 2,
+     "text": "∴m+2≠0，n^{2}+1=1，"
+    },
+    {
+     "step": 3,
+     "text": "∴m≠-2，n=0，"
+    },
+    {
+     "step": 4,
+     "text": "∴方程为 $(m+2)x+6=0$"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x=-\\frac {6}{m+2}$"
+    },
+    {
+     "step": 6,
+     "text": "∵此方程的解为正整数，且m为整数，"
+    },
+    {
+     "step": 7,
+     "text": "∴m=-3或-4或-5或-8，"
+    },
+    {
+     "step": 8,
+     "text": "∴2m^{2}=18或32或50或128．"
+    },
+    {
+     "step": 9,
+     "text": "故答案为：18或32或50或128．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "一元一次方程的定义",
+    "knowledge_points": [
+     "一元一次方程的定义"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

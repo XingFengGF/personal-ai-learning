@@ -1,0 +1,231 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:3e3ce19588464c4ba999c36e15ef471d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "正方形 $A{{}_{1}}B{{}_{1}}C{{}_{1}}O$ ， $A{{}_{2}}B{{}_{2}}C{{}_{2}}C{{}_{1}}$ ， $A{{}_{3}}B{{}_{3}}C{{}_{3}}C{{}_{2}}$ ，…按如图所示的方式放置，点 $A{{}_{1}}$ ， $A{{}_{2}}$ ， $A{{}_{3}}$ ，…和点 $C{{}_{1}}$ ， $C{{}_{2}}$ ， $C{{}_{3}}$ ，…分别在直线 $y=kx+b\\left ({k>0}\\right )$ 和 $x$ 轴上，已知点 $B{{}_{1}}\\left ({1,1}\\right )$ ， $B{{}_{2}}\\left ({3,2}\\right )$ ，则 $B{{}_{2020}}$ 的坐标是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({2{^{2020}}-1,2{^{2019}}}\\right )$",
+    "expected": "$\\left ({2{^{2020}}-1,2{^{2019}}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\because B{{}_{1}}\\left ({1,1}\\right )$ ， $B{{}_{2}}\\left ({3,2}\\right )$"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore OA{{}_{1}}=OC{{}_{1}}=1,A{{}_{2}}C{{}_{1}}=B{{}_{2}}C{{}_{2}}=2,OC{{}_{2}}=3$"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $  $A{{}_{1}}(0,1),A{{}_{2}}(1,2)$ ，点 $A{{}_{3}}$ 的横坐标为3"
+    },
+    {
+     "step": 4,
+     "text": "将 $A{{}_{1}}(0,1),A{{}_{2}}(1,2)$ 代入 $y=kx+b$ 得 $\\begin{cases}b=1\\\\k+b=2\\end{cases}$ ，解得 $\\begin{cases}k=1\\\\b=1\\end{cases}$"
+    },
+    {
+     "step": 5,
+     "text": "则直线 $y=kx+b$ 的解析式为 $y=x+1$"
+    },
+    {
+     "step": 6,
+     "text": "令 $x=3$ 得 $y=3+1=4$"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore A{{}_{3}}(3,4)$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $ 点 $B{{}_{3}}$ 的横坐标为 $3+4=7$ ，纵坐标为4，即 $B{{}_{3}}(7,4)$"
+    },
+    {
+     "step": 9,
+     "text": "观察可知， $B{{}_{1}}\\left ({1,1}\\right )$ 可化为 $B{{}_{1}}\\left ({2{^{1}}-1,2{^{0}}}\\right )$"
+    },
+    {
+     "step": 10,
+     "text": "$B{{}_{2}}\\left ({3,2}\\right )$ 可化为 $B{{}_{2}}\\left ({2{^{2}}-1,2{^{1}}}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "$B{{}_{3}}(7,4)$ 可化为 $B{{}_{3}}(2{^{3}}-1,2{^{2}})$"
+    },
+    {
+     "step": 12,
+     "text": "归纳类推得：点 $B{{}_{n}}$ 的坐标为 $B{{}_{n}}(2{^{n}}-1,2{^{n-1}})$ ，其中n为正整数"
+    },
+    {
+     "step": 13,
+     "text": "则点 $B{{}_{2020}}$ 的坐标为 $(2{^{2020}}-1,2{^{2019}})$"
+    },
+    {
+     "step": 14,
+     "text": "故答案为： $(2{^{2020}}-1,2{^{2019}})$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "归纳与类比",
+    "knowledge_points": [
+     "归纳与类比",
+     "规律型：图形的变化类",
+     "正方形的性质",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:04821666d0df4126893c9c04c7db9eeb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在8个格子中依次放着分别写有字母a～h的小球．甲、乙两人轮流从中取走小球，规则如下：①每人首次取球时，只能取走2个或3个球；​​​​​​​‌后续每次可取走1个，2个或3个球；②取走2个或3个球时，必须从相邻的格子中取走；③最后一个将球取完的人获胜．（1）若甲首次取走写有b，c，d的3个球，接着乙首次也取走3个球，则（填“甲”或“乙”）一定获胜；（2）若甲首次取走写有a，b的2个球，乙想要一定获胜，则乙首次取球的方案是．",
+   "options": [],
+   "answer": {
+    "value": "乙e，f．",
+    "expected": "乙e，f．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵甲首次取走写有b，c，d的3个球，"
+    },
+    {
+     "step": 2,
+     "text": "∴还剩下a， $\\cdots $ ，e，f，g，h，"
+    },
+    {
+     "step": 3,
+     "text": "又∵乙首次也取走3个球，但必须相邻，"
+    },
+    {
+     "step": 4,
+     "text": "∴乙可以取e，f，g或f，g，h，"
+    },
+    {
+     "step": 5,
+     "text": "若乙取e，f，g，只剩下a， $\\cdots $ ，h，"
+    },
+    {
+     "step": 6,
+     "text": "∵它们不相邻，"
+    },
+    {
+     "step": 7,
+     "text": "∴甲只能拿走一个，故乙拿走最后一个，故乙胜；"
+    },
+    {
+     "step": 8,
+     "text": "同理，若乙取f，g，h，只剩下a， $\\cdots $ ，e，"
+    },
+    {
+     "step": 9,
+     "text": "∵它们不相邻，"
+    },
+    {
+     "step": 10,
+     "text": "∴甲只能拿走一个，故乙拿走最后一个，故乙胜；"
+    },
+    {
+     "step": 11,
+     "text": "枚答案为：乙；"
+    },
+    {
+     "step": 12,
+     "text": "（2）∵甲首次取走a，b二个球，还剩下c，d，e，f，g，h，"
+    },
+    {
+     "step": 13,
+     "text": "①若乙取三个球:"
+    },
+    {
+     "step": 14,
+     "text": "若乙取c，d，e或f，g，h，那么剩下的球是连着的，故若甲取走剩下的三个，则甲胜；"
+    },
+    {
+     "step": 15,
+     "text": "若乙取d，e，f，此时甲取g，则c，h，不相邻，则甲胜；"
+    },
+    {
+     "step": 16,
+     "text": "若乙取e，f，g，此时甲取d，则c，h，不相邻，则甲胜；"
+    },
+    {
+     "step": 17,
+     "text": "②若乙取二个球:"
+    },
+    {
+     "step": 18,
+     "text": "若乙取c，d，此时甲取f，g，那么剩下e，h，不相邻，则甲胜；"
+    },
+    {
+     "step": 19,
+     "text": "若乙取d，e，此时甲取f，g，则c，h，不相邻，则甲胜；"
+    },
+    {
+     "step": 20,
+     "text": "若乙取e，f，"
+    },
+    {
+     "step": 21,
+     "text": "此时甲取c，d或g，h，则乙胜；"
+    },
+    {
+     "step": 22,
+     "text": "若甲取c或d，那么乙取g或h，则乙胜；"
+    },
+    {
+     "step": 23,
+     "text": "若甲取g或h，那么乙取c或d，那么剩下2个球不相邻，则乙胜；"
+    },
+    {
+     "step": 24,
+     "text": "因此，乙一定要获胜，那么它首次取e，f，"
+    },
+    {
+     "step": 25,
+     "text": "故答案为：e，f．"
+    },
+    {
+     "step": 26,
+     "text": "【点睛】本题考查了逻辑推理，关键是明确最后一个将球取完的人获胜．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "归纳与类比",
+    "knowledge_points": [
+     "归纳与类比"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

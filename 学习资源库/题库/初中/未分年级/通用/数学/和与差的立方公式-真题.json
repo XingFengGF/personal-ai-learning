@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:1b9fc74388bb4cfabf154c72482adb77",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$p=\\sqrt[3]{7a+1}+\\sqrt[3]{7b+1}+\\sqrt[3]{7c+1}+\\sqrt[3]{7d+1}$$，其中$$a$$、$$b$$、$$c$$、$$d$$是正实数，并且$$a+b+c+d=1$$，则（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$p\\textgreater5$$"
+    },
+    {
+     "key": "B",
+     "text": "$$p\\textless{}5$$"
+    },
+    {
+     "key": "C",
+     "text": "$$p\\textless{}4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$p=5$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$a$$、$$b$$、$$c$$、$$d$$是正实数，且$$a+b+c+d=1$$，  ∴$$0\\textless{}a\\textless{}1$$，  ∴$$a\\textgreater{{a}^{2}}\\textgreater{{a}^{3}}$$，  ∴$$7a+1=a+3a+3a+1\\textgreater{{a}^{3}}+3{{a}^{2}}+3a+1={{(a+1)}^{3}}$$，  ∴$$\\sqrt[3]{7a+1}\\textgreater\\sqrt[3]{{{(a+1)}^{3}}}=a+1$$，  同理$$\\sqrt[3]{7b+1}\\textgreater b+1\\sqrt[3]{7c+1}\\textgreater c+1\\sqrt[3]{7d+1}\\textgreater d+1$$，  ∴$$p=\\sqrt[3]{7a+1}+\\sqrt[3]{7b+1}+\\sqrt[3]{7c+1}+\\sqrt[3]{7d+1}$$，  $$\\textgreater a+1+b+1+c+1+d+1$$，  $$=a+b+c+d+4=5$$，  ∴$$p\\textgreater5$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "和与差的立方公式",
+    "knowledge_points": [
+     "和与差的立方公式"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

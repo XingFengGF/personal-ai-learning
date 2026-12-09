@@ -1,0 +1,1783 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:59d4be7466fe4eb2b1036e9ca92fd7cb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在四边形 $ABCD$ 中， $AB//CD$ ， $\\angle ACB=90{}^\\circ $ ， $AB=10cm$ ， $BC=8cm$ ， $OD$ 垂直平分 $AC$ ．点 $P$ 从点 $B$ 出发，沿 $BA$ 方向匀速运动，速度为 $1cm/s$ ；​​​​​​​‌同时，点 $Q$ 从点 $D$ 出发，沿 $DC$ 方向匀速运动，速度为 $1cm/s$ ．当一个点停止运动，另一个点也停止运动，过点 $P$ 作 $PE\\bot AB$ ，交 $BC$ 于点 $E$ ，过点 $Q$ 作 $QF//AC$ ，分别交 $AD$ ， $OD$ 于点 $F$ ， $G$ ，连接 $OP$ ， $EG$ ．设运动时间为 $t$ （单位： $s$ ） $\\left ({0<t<5}\\right )$ ．解答下列问题：（1）当 $t$ 为何值时，点 $E$ 在 $\\angle BAC$ 的平分线上？（2）设四边形 $PEGO$ 的面积为 $S$ （单位： $cm{^{2}}$ ），求 $S$ 与 $t$ 的函数关系式；（3）在运动过程中，是否存在某一时刻 $t$ ，四边形 $PEGO$ 的面积最大？若存在，求出 $t$ 的值；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）t=4；（2） $S=-\\frac {3}{8}t{^{2}}+\\frac {15}{8}t+6$  $(0<t<5)$ ；（3）存在， $t=\\frac {5}{2}$",
+    "values": [
+     "（1）t=4；（2） $S=-\\frac {3}{8}t{^{2}}+\\frac {15}{8}t+6$  $(0<t<5)$ ；（3）存在， $t=\\frac {5}{2}$"
+    ],
+    "expected": "（1）t=4；（2） $S=-\\frac {3}{8}t{^{2}}+\\frac {15}{8}t+6$  $(0<t<5)$ ；（3）存在， $t=\\frac {5}{2}$",
+    "reference": "（1）t=4；（2） $S=-\\frac {3}{8}t{^{2}}+\\frac {15}{8}t+6$  $(0<t<5)$ ；（3）存在， $t=\\frac {5}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）在 $ΔABC$ 中， $AB=10cm$ ， $BC=8cm$ ， $\\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AC=\\sqrt {AB{^{2}}-BC{^{2}}}=\\sqrt {10{^{2}}-8{^{2}}}=6cm$ ．"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\tan}B=\\frac {PE}{PB}=\\frac {AC}{BC}$ ， ${\\cos}B=\\frac {BP}{BE}=\\frac {BC}{BA}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "即 $\\frac {PE}{t}=\\frac {6}{8}$ ， $\\frac {t}{BE}=\\frac {8}{10}$ ．"
+    },
+    {
+     "step": 5,
+     "text": "∴ $PE=\\frac {3}{4}tcm$ ， $BE=\\frac {5}{4}tcm$"
+    },
+    {
+     "step": 6,
+     "text": "∴ $EC=BC-BE=\\left ({8-\\frac {5}{4}t}\\right )cm$"
+    },
+    {
+     "step": 7,
+     "text": "当点 $E$ 在 $\\angle BAC$ 的平分线上时，则有 $PE=CE$ ．"
+    },
+    {
+     "step": 8,
+     "text": "即 $\\frac {3}{4}t=8-\\frac {5}{4}t$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得 $t=4$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∴当 $t=4$ 时，点 $E$ 在 $\\angle BAC$ 的平分线上．"
+    },
+    {
+     "step": 11,
+     "text": "故答案为： $t=4$"
+    },
+    {
+     "step": 12,
+     "text": "（2）过点 $P$ 作 $PH\\bot AC$ 于点 $H$ ，"
+    },
+    {
+     "step": 14,
+     "text": "则 $\\angle AHP=\\angle ACB=90{}^\\circ $ ， $\\angle PAH=\\angle BAC$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\Delta APH\\sim \\Delta ABC$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\frac {AP}{AB}=\\frac {PH}{BC}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "即 $\\frac {10-t}{10}=\\frac {PH}{8}$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $PH=\\frac {40-4t}{5}cm$"
+    },
+    {
+     "step": 19,
+     "text": "∵ $AB//CD$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle DCO=\\angle BAC$ ．"
+    },
+    {
+     "step": 21,
+     "text": "∵ $OD$ 垂直平分 $AC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $AO=CO=\\frac {1}{2}AC=\\frac {1}{2}\\times 6=3cm$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\angle DOC=\\angle BCA=90{}^\\circ $"
+    },
+    {
+     "step": 24,
+     "text": "∴ $ΔCOD\\sim ΔACB$ ．"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {OD}{CB}=\\frac {OC}{CA}=\\frac {CD}{AB}$ ，即 $\\frac {OD}{8}=\\frac {3}{6}=\\frac {CD}{10}$ ．"
+    },
+    {
+     "step": 26,
+     "text": "∴ $OD=4cm$ ， $CD=5cm$ ．"
+    },
+    {
+     "step": 27,
+     "text": "∵ $QF//AC$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle DGQ=\\angle DOC=90{}^\\circ $"
+    },
+    {
+     "step": 29,
+     "text": "∴ ${\\sin}\\angle GDQ=\\frac {GQ}{DQ}=\\frac {OC}{DC}$ ， ${\\cos}\\angle GDQ=\\frac {DG}{DQ}=\\frac {OD}{DC}$"
+    },
+    {
+     "step": 30,
+     "text": "即 $\\frac {GQ}{t}=\\frac {3}{5}$ ， $\\frac {DG}{t}=\\frac {4}{5}$"
+    },
+    {
+     "step": 31,
+     "text": "∴ $GQ=\\frac {3}{5}tcm$ ， $DG=\\frac {4}{5}tcm$ ．"
+    },
+    {
+     "step": 32,
+     "text": "∴ $S=S{{}_{ΔABC}}+S{{}_{ΔACD}}-S{{}_{ΔAOP}}-S{{}_{ΔAOD}}-S{{}_{ΔBEP}}-S{{}_{四边形{\\rm{\\;}}CDGE}}$"
+    },
+    {
+     "step": 33,
+     "text": "$=\\frac {1}{2}\\times 6\\times 8+\\frac {1}{2}\\times 6\\times 4-\\frac {1}{2}\\times 3\\times \\left ({8-\\frac {4}{5}t}\\right )-\\frac {1}{2}\\times 3\\times 4-\\frac {1}{2}t\\cdot \\frac {3}{4}t-\\frac {1}{2}\\times \\left ({\\frac {4}{5}t+8-\\frac {5}{4}t}\\right )\\times 3$"
+    },
+    {
+     "step": 34,
+     "text": "$=-\\frac {3}{8}t{^{2}}+\\frac {15}{8}t+6$"
+    },
+    {
+     "step": 35,
+     "text": "∴ $S$ 与 $t$ 的函数关系式为 $S=-\\frac {3}{8}t{^{2}}+\\frac {15}{8}t+6$  $(0<t<5)$ ．"
+    },
+    {
+     "step": 36,
+     "text": "故答案为： $S=-\\frac {3}{8}t{^{2}}+\\frac {15}{8}t+6$  $(0<t<5)$"
+    },
+    {
+     "step": 37,
+     "text": "（3）存在．由（2），"
+    },
+    {
+     "step": 38,
+     "text": "得 $S=-\\frac {3}{8}t{^{2}}+\\frac {15}{8}t+6=-\\frac {3}{8}{\\left({t-\\frac {5}{2}}\\right)^{2}}+\\frac {267}{32}$"
+    },
+    {
+     "step": 39,
+     "text": "∵ $-\\frac {3}{8}<0$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴抛物线开口向下"
+    },
+    {
+     "step": 41,
+     "text": "又 $0<t<5$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴当 $t=\\frac {5}{2}$ 时， $S$ 有最大值 $\\frac {267}{32}$ ．"
+    },
+    {
+     "step": 43,
+     "text": "故答案为：存在， $t=\\frac {5}{2}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "角平分线的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5919389de5df47ddabdf138eb845644f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，锐角 $ΔABC$ 中， $BC=6$ ， $S{{}_{\\Delta ABC}}=12$ ，两动点 $M$ 、 $\\mathbf{N}$ 分别在边 $AB$ 、 $AC$ 上滑动，且 $MN//{\\rm BC}$ ，以 $MN$ 为边向作正方形 $MPQN$ ，设其边长为 $x$ ，正方形 $MPQN$ 与 $ΔABC$ 公共部分的面积为 $y$ ，则 $y$ 与 $x$ 的函数图象大致是（      ）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "D",
+    "values": [
+     "D"
+    ],
+    "expected": "D",
+    "reference": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，过点 $A$ 作 $AD⊥BC$ 于点 $D$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because BC=6$ ， $S{{}_{\\Delta ABC}}=12$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\frac {1}{2}BC\\cdot AD=12$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得 $AD=4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "方法一：当 $PQ$ 在 $BC$ 边上时，则 $\\vartriangle AMN$ 的 $MN$ 边上的高为 $4-x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because MN{\\rm{/}}{\\rm{/}}BC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\frac {MN}{BC}=\\frac {4-x}{AD}$ ，即 $\\frac {x}{6}=\\frac {4-x}{4}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $x=2.4$ ，"
+    },
+    {
+     "step": 9,
+     "text": "由题意，分以下两种情况："
+    },
+    {
+     "step": 10,
+     "text": "①当公共部分全在 $\\vartriangle ABC$ 内，即 $0<x\\leqslant 2.4$ 时，"
+    },
+    {
+     "step": 11,
+     "text": "则 $y=x{^{2}}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "②当公共部分的一部分在 $\\vartriangle ABC$ 内，另一部分在 $\\vartriangle ABC$ 外，即 $2.4<x\\leqslant 6$ 时，"
+    },
+    {
+     "step": 13,
+     "text": "如图，设 $AD$ 交 $MN$ 于 $E$ 点，且 $DE=a$ ，则 $AE=4-a$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because MN{\\rm{/}}{\\rm{/}}BC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\frac {MN}{BC}=\\frac {AE}{AD}$ ，即 $\\frac {x}{6}=\\frac {4-a}{4}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "解得 $a=4-\\frac {2x}{3}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "则 $y=ax=(4-\\frac {2x}{3})x=-\\frac {2}{3}x{^{2}}+4x$ ，"
+    },
+    {
+     "step": 18,
+     "text": "由此可知， $y$ 与 $x$ 的函数图象大致是选项 $D$ 的图象；"
+    },
+    {
+     "step": 19,
+     "text": "方法二：当 $PQ$ 在 $BC$ 边上时，则 $\\vartriangle AMN$ 的 $MN$ 边上的高为 $4-x$ ， $BP+CQ=BC-PQ=6-x$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\because S{{}_{\\vartriangle AMN}}+S{{}_{\\vartriangle BMP}}+S{{}_{\\vartriangle CNQ}}+S{{}_{\\square MPQN}}=S{{}_{\\vartriangle ABC}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\frac {1}{2}(4-x)\\cdot MN+\\frac {1}{2}x\\cdot BP+\\frac {1}{2}x\\cdot CQ+x{^{2}}=12$ ，"
+    },
+    {
+     "step": 22,
+     "text": "即 $\\frac {1}{2}x(4-x)+\\frac {1}{2}x(6-x)+x{^{2}}=12$ ，"
+    },
+    {
+     "step": 23,
+     "text": "解得 $x=2.4$ ，"
+    },
+    {
+     "step": 24,
+     "text": "由题意，分以下两种情况："
+    },
+    {
+     "step": 25,
+     "text": "①当公共部分全在 $\\vartriangle ABC$ 内，即 $0<x\\leqslant 2.4$ 时，"
+    },
+    {
+     "step": 26,
+     "text": "则 $y=x{^{2}}$ ；"
+    },
+    {
+     "step": 27,
+     "text": "②当公共部分的一部分在 $\\vartriangle ABC$ 内，另一部分在 $\\vartriangle ABC$ 外，即 $2.4<x\\leqslant 6$ 时，"
+    },
+    {
+     "step": 28,
+     "text": "如图，设 $AD$ 交 $MN$ 于 $E$ 点，且 $DE=a$ ，则 $AE=4-a$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\because S{{}_{\\vartriangle AMN}}+S{{}_{\\vartriangle BMP}}+S{{}_{\\vartriangle CNQ}}+S{{}_{\\square MPQN}}=S{{}_{\\vartriangle ABC}}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore \\frac {1}{2}x(4-a)+\\frac {1}{2}a(6-x)+ax=12$ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得 $a=4-\\frac {2x}{3}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "则 $y=ax=(4-\\frac {2x}{3})x=-\\frac {2}{3}x{^{2}}+4x$ ，"
+    },
+    {
+     "step": 33,
+     "text": "由此可知， $y$ 与 $x$ 的函数图象大致是选项 $D$ 的图象；"
+    },
+    {
+     "step": 34,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "平行线分线段成比例定理"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5b206ad23a6d4c89932e333ca67ab70a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $\\mathrm{△}ABC$ 中， $AB=AC=10$ ，点D是边 $BC$ 上一动点（不与B，C重合）， $\\angle ADE=\\angle B=α$ ， $DE$ 交线段 $AC$ 于点E，且 ${\\rm{c}}{\\rm{o}}{\\rm{s}}α=\\frac {4}{5}$ ．（1）若 $BD=8$ ，则 $CE$ 的长度是；​​​​​​​‌（2）线段 $CE$ 的取值范围是．",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {32}{5}$ ； $0<CE\\leqslant \\frac {32}{5}$ .",
+    "expected": "$\\frac {32}{5}$ ； $0<CE\\leqslant \\frac {32}{5}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）作 $AG\\bot BC$ 于 $G$ ，如图，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because AB=AC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore BG=CG$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because \\angle ADE=\\angle B=α$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore {\\cos}B={\\cos}α=\\frac {BG}{AB}=\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore BG=\\frac {4}{5}\\times 10=8$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore BC=2BG=16$ ，"
+    },
+    {
+     "step": 8,
+     "text": "设 $BD=x$ ，则 $CD=16-x$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because \\angle ADC=\\angle B+\\angle BAD$ ，即 $α+\\angle CDE=\\angle B+\\angle BAD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle CDE=\\angle BAD$ ，"
+    },
+    {
+     "step": 11,
+     "text": "而 $\\angle B=\\angle C$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\mathrm{△}ABD∽\\mathrm{△}DCE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $  $\\frac {AB}{CD}=\\frac {BD}{CE}$ ，即 $\\frac {10}{16-x}=\\frac {x}{CE}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore CE=-\\frac {1}{10}x{^{2}}+\\frac {8}{5}x$ ，"
+    },
+    {
+     "step": 15,
+     "text": "当 $x=8$ 时， $CE=\\frac {32}{5}$ ；"
+    },
+    {
+     "step": 16,
+     "text": "（2） $CE=-\\frac {1}{10}x{^{2}}+\\frac {8}{5}x$  $=-\\frac {1}{10}(x-8){^{2}}+6.4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "故当 $x=8$ 时， $CE$ 最大，最大值为6.4，"
+    },
+    {
+     "step": 18,
+     "text": "当 $x=0$ 时， $CE=0$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because $ 点D是边 $BC$ 上一动点（不与B，C重合），"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore 0<CE\\leqslant \\frac {32}{5}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:09d948703bce4b509cc4a04ec34583b6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $ΔABC$ 中， $\\angle B=90{}^\\circ $ ， $AB=12$  ${\\rm{m}}{\\rm{m}}$ ， $BC=24$  ${\\rm{m}}{\\rm{m}}$ ，动点 $P$ 从点 $A$ 开始沿边 $AB$ 向 $B$ 以2 ${\\rm{m}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度移动（不与点 $B$ 重合），动点 $Q$ 从点 $B$ 开始沿边 $BC$ 向 $C$ 以4 ${\\rm{m}}{\\rm{m}}{\\rm{/}}{\\rm{s}}$ 的速度移动（不与点 $C$ 重合）.​​​​​​​‌如果 $P$ 、 $Q$ 分别从 $A$ 、 $B$ 同时出发，那么经过秒，四边形 $APQC$ 的面积最小.",
+   "options": [],
+   "answer": {
+    "value": "3",
+    "expected": "3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设P、Q同时出发后经过的时间为ts，四边形APQC的面积为Scm^{2}，则有："
+    },
+    {
+     "step": 2,
+     "text": "S=S△_{ABC}-S△_{PBQ}= $\\frac {1}{2}$ ×12×6- $\\frac {1}{2}$ （6-t）×2t"
+    },
+    {
+     "step": 3,
+     "text": "=t^{2}-6t+36"
+    },
+    {
+     "step": 4,
+     "text": "=（t-3）^{2}+27．"
+    },
+    {
+     "step": 5,
+     "text": "∴当t=3s时，S取得最小值．"
+    },
+    {
+     "step": 6,
+     "text": "故填：3．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:17f749099480449e80df184ed2d48b91",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中， $O$ 为原点，有一张直角三角形纸片 $\\mathrm{△}OAB$ 和一张等边三角形纸片 $\\vartriangle OCD$ ，其中 $A\\left ({3\\sqrt {3},0}\\right )$ ， $B\\left ({3\\sqrt {3},3}\\right )$ ， $D\\left ({-2\\sqrt {3},0}\\right )$ ，点 $C$ 在第二象限．（1）填空：如图①， $\\angle BOA$ 的度数为_，点 $C$ 的坐标为_；​​​​​​​‌（2）将等边三角形纸片 $\\vartriangle OCD$ 沿 $x$ 轴向右平移，得到 $\\vartriangle O{^{\\prime }}C{^{\\prime }}D{^{\\prime }}$ ，点 $O，C，D$ 的对应点分别为 $O^{′}，C^{′}，D^{′}$ ．设 $OO^{′}=t$ ，等边三角形纸片 $O^{′}C^{′}D^{′}$ 与 $\\mathrm{△}OAB$ 重叠部分的面积为 $\\mathrm{S}$ ．①如图②， $C{^{\\prime }}D{^{\\prime }}$ 与 $OB$ 边交于点 $E$ ， $C^{′}O^{′}$ 与 $OB$ 边交于点 $F$ ，当等边三角形 $O^{′}C^{′}D^{′}$ 与 $\\mathrm{△}OAB$ 重叠部分为四边形时，试用含有 $t$ 的式子表示 $\\mathrm{S}$ ，并直接写出 $t$ 的取值范围；②当 $2\\leqslant t\\leqslant \\frac {9\\sqrt {3}}{2}$ 时，求 $\\mathrm{S}$ 的取值范围（直接写出结果即可）．",
+   "options": [],
+   "answer": {
+    "value": "（1） $30{}\\degree $ ； $\\left ({-\\sqrt {3},3}\\right )$（2）① $S=-\\frac {\\sqrt {3}}{8}t{^{2}}+3t-3\\sqrt {3}$ ， $t$ 的取值范围是 $2\\sqrt {3}<t\\leqslant 3\\sqrt {3}$ ；② $\\frac {3\\sqrt {3}}{8}\\leqslant s\\leqslant \\frac {27\\sqrt {3}}{10}$",
+    "values": [
+     "（1） $30{}\\degree $ ； $\\left ({-\\sqrt {3},3}\\right )$（2）① $S=-\\frac {\\sqrt {3}}{8}t{^{2}}+3t-3\\sqrt {3}$ ， $t$ 的取值范围是 $2\\sqrt {3}<t\\leqslant 3\\sqrt {3}$ ；② $\\frac {3\\sqrt {3}}{8}\\leqslant s\\leqslant \\frac {27\\sqrt {3}}{10}$"
+    ],
+    "expected": "（1） $30{}\\degree $ ； $\\left ({-\\sqrt {3},3}\\right )$（2）① $S=-\\frac {\\sqrt {3}}{8}t{^{2}}+3t-3\\sqrt {3}$ ， $t$ 的取值范围是 $2\\sqrt {3}<t\\leqslant 3\\sqrt {3}$ ；② $\\frac {3\\sqrt {3}}{8}\\leqslant s\\leqslant \\frac {27\\sqrt {3}}{10}$",
+    "reference": "（1） $30{}\\degree $ ； $\\left ({-\\sqrt {3},3}\\right )$（2）① $S=-\\frac {\\sqrt {3}}{8}t{^{2}}+3t-3\\sqrt {3}$ ， $t$ 的取值范围是 $2\\sqrt {3}<t\\leqslant 3\\sqrt {3}$ ；② $\\frac {3\\sqrt {3}}{8}\\leqslant s\\leqslant \\frac {27\\sqrt {3}}{10}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $A\\left ({3\\sqrt {3},0}\\right )$ ， $B\\left ({3\\sqrt {3},3}\\right )$ ， $D\\left ({-2\\sqrt {3},0}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $OA=3\\sqrt {3}，AB=3，OD=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵直角三角形纸片 $\\mathrm{△}OAB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ ${\\tan}\\angle BOA=\\frac {AB}{OA}=\\frac {3}{3\\sqrt {3}}=\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle BOA=30{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "过点 $C$ 作 $CE\\bot x$ 轴，"
+    },
+    {
+     "step": 8,
+     "text": "∵等边三角形纸片 $\\vartriangle OCD$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $OC=OD=2\\sqrt {3}$ ， $OE=DE=\\frac {1}{2}OD=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $CE=\\sqrt {OC{^{2}}-OE{^{2}}}=3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $C\\left ({-\\sqrt {3},3}\\right )$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2）①∵等边三角形纸片 $\\vartriangle OCD$ ，平移，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle O^{′}D^{′}C^{′}=\\angle C^{′}O^{′}D^{′}=60{}\\degree ，O^{′}D^{′}=OD=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle BOA=30{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle OED^{′}=\\angle C^{′}D^{′}O^{′}-\\angle AOB=30{}\\degree =\\angle AOB$ ， $\\angle O^{′}FO=180{}\\degree -\\angle OO^{′}F-\\angle AOB=90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $OD^{′}=D^{′}E$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $OO^{′}=t$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $OD^{′}=t-2\\sqrt {3}=D^{′}E$ ，"
+    },
+    {
+     "step": 19,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle OFO^{′}$ 中， $OO^{′}=t$ ， $\\angle BOA=30{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $O^{′}F=\\frac {1}{2}OO^{′}=\\frac {1}{2}t，OF=\\frac {O^{′}F}{{\\tan}30{}\\degree }=\\sqrt {3}O^{′}F=\\frac {\\sqrt {3}}{2}t$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $S{{}_{\\vartriangle OO^{′}F}}=\\frac {1}{2}\\cdot \\frac {1}{2}t\\cdot \\frac {\\sqrt {3}}{2}t=\\frac {\\sqrt {3}}{8}t{^{2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "作 $EG\\bot OA$ ，则： $EG=D^{′}E\\cdot \\sin 60{}\\degree =\\left ({t-2\\sqrt {3}}\\right )\\cdot \\frac {\\sqrt {3}}{2}=\\frac {\\sqrt {3}}{2}t-3$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $S{{}_{\\vartriangle OD^{′}E}}=\\frac {1}{2}\\left ({t-2\\sqrt {3}}\\right )\\left ({\\frac {\\sqrt {3}}{2}t-3}\\right )=\\frac {\\sqrt {3}}{4}t{^{2}}-3t+3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $S=S{{}_{\\vartriangle OO^{′}F}}-S{{}_{\\vartriangle OD^{′}E}}=\\frac {\\sqrt {3}}{8}t{^{2}}-\\frac {\\sqrt {3}}{4}t{^{2}}+3t-3\\sqrt {3}=-\\frac {\\sqrt {3}}{8}t{^{2}}+3t-3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "由题意可知：当点 $D$ 与点 $O$ 重合开始（不包括点 $O$ ），到 $O^{′}$ 与点 $\\mathrm{A}$ 重合时，等边三角形 $O^{′}C^{′}D^{′}$ 与 $\\mathrm{△}OAB$ 重叠部分为四边形，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $2\\sqrt {3}<t\\leqslant 3\\sqrt {3}$ ；"
+    },
+    {
+     "step": 28,
+     "text": "综上： $S=-\\frac {\\sqrt {3}}{8}t{^{2}}+3t-3\\sqrt {3}$ ， $t$ 的取值范围是 $2\\sqrt {3}<t\\leqslant 3\\sqrt {3}$ ；"
+    },
+    {
+     "step": 29,
+     "text": "②当 $2\\leqslant t\\leqslant 2\\sqrt {3}$ 时，如图，"
+    },
+    {
+     "step": 31,
+     "text": "同①可知： $\\vartriangle OO^{′}F$ 为直角三角形， $O^{′}F=\\frac {1}{2}OO^{′}=\\frac {1}{2}t，OF=\\frac {O^{′}F}{{\\tan}30{}\\degree }=\\sqrt {3}O^{′}F=\\frac {\\sqrt {3}}{2}t$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $S=S{{}_{\\vartriangle OO^{′}F}}=\\frac {1}{2}\\cdot \\frac {1}{2}t\\cdot \\frac {\\sqrt {3}}{2}t=\\frac {\\sqrt {3}}{8}t{^{2}}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $2\\leqslant t\\leqslant 2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\frac {\\sqrt {3}}{8}\\times 2{^{2}}\\leqslant S\\leqslant \\frac {\\sqrt {3}}{8}\\times {\\left({2\\sqrt {3}}\\right)^{2}}$ ，即： $\\frac {\\sqrt {3}}{2}\\leqslant S\\leqslant \\frac {3\\sqrt {3}}{2}$ ；"
+    },
+    {
+     "step": 35,
+     "text": "当 $2\\sqrt {3}<t\\leqslant 3\\sqrt {3}$ 时，如图，由①知："
+    },
+    {
+     "step": 37,
+     "text": "$S=-\\frac {\\sqrt {3}}{8}t{^{2}}+3t-3\\sqrt {3}=-\\frac {\\sqrt {3}}{8}{\\left({t-4\\sqrt {3}}\\right)^{2}}+3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "那么其对称轴为 $t=4\\sqrt {3}$ ，开口向下，"
+    },
+    {
+     "step": 39,
+     "text": "∴当 $t=2\\sqrt {3}$ 时， $\\mathrm{S}$ 有最小值， $S=-\\frac {\\sqrt {3}}{8}{\\left({2\\sqrt {3}-4\\sqrt {3}}\\right)^{2}}+3\\sqrt {3}=\\frac {3\\sqrt {3}}{2}$ ；"
+    },
+    {
+     "step": 40,
+     "text": "当 $t=3\\sqrt {3}$ 时， $\\mathrm{S}$ 有最大值， $S=-\\frac {\\sqrt {3}}{8}{\\left({3\\sqrt {3}-4\\sqrt {3}}\\right)^{2}}+3\\sqrt {3}=\\frac {21\\sqrt {3}}{8}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\frac {3\\sqrt {3}}{2}<S\\leqslant \\frac {21\\sqrt {3}}{8}$ ；"
+    },
+    {
+     "step": 42,
+     "text": "当 $3\\sqrt {3}<t<4\\sqrt {3}$ 时，如图："
+    },
+    {
+     "step": 44,
+     "text": "同①可知： $S{{}_{\\vartriangle OD^{′}E}}=\\frac {1}{2}\\left ({t-2\\sqrt {3}}\\right )\\left ({\\frac {\\sqrt {3}}{2}t-3}\\right )=\\frac {\\sqrt {3}}{4}t{^{2}}-3t+3\\sqrt {3}$ ， $S{{}_{\\vartriangle OO^{′}F}}=\\frac {1}{2}\\cdot \\frac {1}{2}t\\cdot \\frac {\\sqrt {3}}{2}t=\\frac {\\sqrt {3}}{8}t{^{2}}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "由题意，得： $O^{′}A=OO^{′}-OA=t-3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $AM=O^{′}A\\cdot {\\tan}60{}\\degree =\\left ({t-3\\sqrt {3}}\\right )\\cdot \\sqrt {3}=\\sqrt {3}t-9$ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $S{{}_{\\vartriangle O^{′}AM}}=\\frac {1}{2}\\left ({t-3\\sqrt {3}}\\right )\\left ({\\sqrt {3}t-9}\\right )=\\frac {\\sqrt {3}}{2}t{^{2}}-9t+\\frac {27\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $S=-\\frac {\\sqrt {3}}{8}t{^{2}}+3t-3\\sqrt {3}-\\frac {\\sqrt {3}}{2}t{^{2}}+9t-\\frac {27\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 49,
+     "text": "$=-\\frac {5\\sqrt {3}}{8}t{^{2}}+12t-\\frac {33\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 50,
+     "text": "$=-\\frac {5\\sqrt {3}}{8}{\\left({t-\\frac {16\\sqrt {3}}{5}}\\right)^{2}}+\\frac {27\\sqrt {3}}{10}$ ，"
+    },
+    {
+     "step": 51,
+     "text": "那么其对称轴为 $t=\\frac {16\\sqrt {3}}{5}$ ，开口向下，"
+    },
+    {
+     "step": 52,
+     "text": "∴当 $t=\\frac {16\\sqrt {3}}{5}$ 时， $\\mathrm{S}$ 最大为 $\\frac {27\\sqrt {3}}{10}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "当 $t=4\\sqrt {3}$ 时， $\\mathrm{S}$ 最小为： $-\\frac {5\\sqrt {3}}{8}\\times {\\left({4\\sqrt {3}-\\frac {16\\sqrt {3}}{5}}\\right)^{2}}+\\frac {27\\sqrt {3}}{10}=\\frac {3\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $\\frac {3\\sqrt {3}}{2}<S\\leqslant \\frac {27\\sqrt {3}}{10}$ ；"
+    },
+    {
+     "step": 55,
+     "text": "当 $4\\sqrt {3}\\leqslant t\\leqslant \\frac {9\\sqrt {3}}{2}$ 时，如图："
+    },
+    {
+     "step": 57,
+     "text": "$AD^{′}=OA-\\left ({OO^{′}-O^{′}D^{′}}\\right )=5\\sqrt {3}-t$ ，"
+    },
+    {
+     "step": 58,
+     "text": "∴ $AM=AD^{′}{\\cdot }{\\tan}60{}\\degree =\\sqrt {3}\\left ({5\\sqrt {3}-t}\\right )=15-\\sqrt {3}t$ ，"
+    },
+    {
+     "step": 59,
+     "text": "∴ $S=\\frac {1}{2}\\left ({5\\sqrt {3}-t}\\right )\\left ({15-\\sqrt {3}t}\\right )=\\frac {\\sqrt {3}t{^{2}}}{2}-15t+\\frac {75\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 60,
+     "text": "$=\\frac {\\sqrt {3}}{2}{\\left({t-5\\sqrt {3}}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 61,
+     "text": "那么其开口向上，对称轴为 $t=5\\sqrt {3}$ ，"
+    },
+    {
+     "step": 62,
+     "text": "∴当 $t=4\\sqrt {3}$ 时， $\\mathrm{S}$ 有最大值，此时 $S=\\frac {3\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 63,
+     "text": "当 $t=\\frac {9\\sqrt {3}}{2}$ 时， $\\mathrm{S}$ 有最小值，此时 $S=\\frac {3\\sqrt {3}}{8}$ ，"
+    },
+    {
+     "step": 64,
+     "text": "∴ $\\frac {3}{8}\\sqrt {3}\\leqslant S\\leqslant \\frac {3\\sqrt {3}}{2}$ ；"
+    },
+    {
+     "step": 65,
+     "text": "综上： $\\frac {3\\sqrt {3}}{8}\\leqslant S\\leqslant \\frac {27\\sqrt {3}}{10}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "平移的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e5213d96aa694677bb2e56348edc2817",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "定义：若一个三角形存在两个内角之差是第三个内角的两倍，则称这个三角形为关于第三个内角的“差倍角三角形”．例如，在 $ΔABC$ 中， $\\angle A=100{}^\\circ $ ， $\\angle B=60{}^\\circ $ ， $\\angle C=20{}^\\circ $ ，满足 $\\angle A-\\angle B=2\\angle C$ ，所以 $ΔABC$ 是关于 $\\angle C$ 的“差倍角三角形”．（1）若等腰 $ΔABC$ 是“差倍角三角形”，求等腰三角形的顶角 $\\angle A$ 的度数；​​​​​​​‌（2）如图1， $ΔABC$ 中， $AB=3$ ， $AC=8$ ， $BC=9$ ，小明发现这个 $ΔABC$ 是关于 $\\angle C$ 的“差倍角三角形”．他的证明方法如下：证明：在 $BC$ 上取点 $D$ ，使得 $BD=1$ ，连结 $AD$ ，（请你完成接下去的证明）（3）如图2，五边形 $ABCDE$ 内接于圆，连结 $AC$ ， $AD$ 与 $BE$ 相交于点 $F$ ， $G$ ， $\\overset ⌢{{AB}}=\\overset ⌢{{BC}}=\\overset ⌢{{DE}}$ ， $\\Delta ABE$ 是关于 $\\angle AEB$ 的“差倍角三角形”．①求证：四边形 $CDEF$ 是平行四边形；②若 $BF=1$ ，设 $AB=x$ ， $y=\\frac {S{{}_{四边形CDEF}}}{S{{}_{ΔAEG}}}$ ，求 $y$ 关于 $x$ 的函数关系式．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\angle A=108{}^\\circ $ ；（2）见解析；（3）①见解析；② $y=\\frac {4x{^{2}}-2}{x{^{2}}-1}$",
+    "values": [
+     "（1） $\\angle A=108{}^\\circ $ ；（2）见解析；（3）①见解析；② $y=\\frac {4x{^{2}}-2}{x{^{2}}-1}$"
+    ],
+    "expected": "（1） $\\angle A=108{}^\\circ $ ；（2）见解析；（3）①见解析；② $y=\\frac {4x{^{2}}-2}{x{^{2}}-1}$",
+    "reference": "（1） $\\angle A=108{}^\\circ $ ；（2）见解析；（3）①见解析；② $y=\\frac {4x{^{2}}-2}{x{^{2}}-1}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设等腰三角形的顶角∠A为2x，则等腰三角形的底角为90°-x，"
+    },
+    {
+     "step": 2,
+     "text": "∵等腰△ABC是“差倍角三角形”，"
+    },
+    {
+     "step": 3,
+     "text": "∴90°-x-2x=2×2x，"
+    },
+    {
+     "step": 4,
+     "text": "∠A=2x=108°，"
+    },
+    {
+     "step": 5,
+     "text": "∴顶角∠A的度数为108°；"
+    },
+    {
+     "step": 6,
+     "text": "（2）∵ $AB=3$ ， $BD=1$ ， $BC=9$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\frac {AB}{BC}=\\frac {BD}{AB}$ ．"
+    },
+    {
+     "step": 8,
+     "text": "又∵ $\\angle B=\\angle B$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\Delta BAD∽\\Delta BCA$ ．"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle BAD=\\angle C$ ．"
+    },
+    {
+     "step": 11,
+     "text": "设 $\\angle BAD=\\angle C=α$ ．"
+    },
+    {
+     "step": 12,
+     "text": "∵ $CA=CD=8$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle DAC=\\angle ADC=90{}^\\circ -\\frac {1}{2}α$ ．"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle B=90{}^\\circ -\\frac {3}{2}α$ ， $\\angle BAC=90{}^\\circ +\\frac {1}{2}α$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\angle BAC-\\angle B=2\\angle C$ ．"
+    },
+    {
+     "step": 16,
+     "text": "∴ $ΔABC$ 是差倍角三角形．"
+    },
+    {
+     "step": 17,
+     "text": "（3）①证明：连结 $CE$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∵ $\\overset ⌢{{BC}}=\\overset ⌢{{DE}}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle ECD=\\angle BEC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $BE\\mathrm{/\\mskip-4mu/}CD$ ．"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\overset ⌢{{AB}}=\\overset ⌢{{BC}}=\\overset ⌢{{DE}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle AEB=\\angle BAC=\\angle DAE$ ．"
+    },
+    {
+     "step": 23,
+     "text": "∵ $\\Delta ABE$ 是关于 $\\angle AEB$ 的差倍角三角形，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle FAG=\\angle BAE-\\angle BAC-\\angle DAE=\\angle BAE-2\\angle AEB=\\angle ABE$ ．"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle FAG=\\angle ABE=\\angle ADE$ ．"
+    },
+    {
+     "step": 26,
+     "text": "∴ $AC//DE$ ．"
+    },
+    {
+     "step": 27,
+     "text": "∴四边形 $CDEF$ 是平行四边形"
+    },
+    {
+     "step": 28,
+     "text": "②∵∠BAF=∠AEB，∠ABF=∠EBA，"
+    },
+    {
+     "step": 29,
+     "text": "∴△ABF∽△EBA，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\frac {AB}{BE}=\\frac {BF}{AB}=\\frac {AF}{AE}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $BE=\\frac {AB{^{2}}}{BF}=\\frac {x{^{2}}}{1}=x{^{2}}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴EF=BE-BF=x^{2}-1，"
+    },
+    {
+     "step": 33,
+     "text": "∵四边形CDEF是平行四边形，"
+    },
+    {
+     "step": 34,
+     "text": "∴CD=EF=x^{2}-1，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $\\overset ⌢{{AE}}=\\overset ⌢{{CD}}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴AE=CD=x^{2}-1，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $AF=\\frac {AB\\cdot AE}{BE}=\\frac {x(x{^{2}}-1)}{x{^{2}}}=\\frac {x{^{2}}-1}{x}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "过点B作BM⊥AC于M，EN⊥AC于N，"
+    },
+    {
+     "step": 40,
+     "text": "∴BM∥EN，"
+    },
+    {
+     "step": 41,
+     "text": "∴△BFM∽△EFN，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $\\frac {BM}{EN}=\\frac {BF}{EF}=\\frac {1}{x{^{2}}-1}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $BM=\\frac {1}{x{^{2}}-1}EN$"
+    },
+    {
+     "step": 44,
+     "text": "过点G作GH⊥AE于H，"
+    },
+    {
+     "step": 45,
+     "text": "∵∠BAC=ACB=∠AEG=∠EAG，"
+    },
+    {
+     "step": 46,
+     "text": "∴△ABC∽△AGE，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\frac {BM}{GH}=\\frac {AC}{AE}$ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $\\frac {\\frac {1}{x{^{2}}-1}EN}{GH}=\\frac {x{^{2}}-1}{GH}=\\frac {2x{^{2}}-1}{x{^{2}}-1}=\\frac {x}{x(x{^{2}}-1)}$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $\\frac {EN}{GH}=\\frac {2x{^{2}}-1}{x}$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $y=\\frac {S{{}_{四边形}}{{}_{CDEF}}}{S{{}_{ΔAEG}}}=\\frac {DE\\cdot EN}{\\frac {1}{2}AE\\cdot GH}=\\frac {2DE}{AE}\\cdot \\frac {EN}{GH}=\\frac {2x}{x{^{2}}-1}\\cdot \\frac {2x{^{2}}-1}{x}=\\frac {4x{^{2}}-2}{x{^{2}}-1}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "平行四边形的判定与性质",
+     "圆的综合问题",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3b52e5171aba47b799fb5a156e07f37e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "将一个平行四边形纸片 $OABC$ 放置在平面直角坐标系中，点 $O\\left ({0,0}\\right )$ ，点 $A\\left ({3,0}\\right )$ ，点 $B,C$ 在第一象限，且 $OC=2,∠AOC=60{^{\\circ }}$ ．(1)填空：如图①，点 $C$ 的坐标为，点 $B$ 的坐标为；​​​​​​​‌(2)若 $P$ 为 $x$ 轴的正半轴上一动点，过点 $P$ 作直线 $l\\bot x$ 轴，沿直线 $l$ 折叠该纸片，折叠后点 $O$ 的对应点 $O^{′}$ 落在 $x$ 轴的正半轴上，点 $C$ 的对应点为 $C^{′}$ ．设 $OP=t$ ．①如图②，若直线 $l$ 与边 $CB$ 相交于点 $Q$ ，当折叠后四边形 $PO^{′}C^{′}Q$ 与 $▱OABC$ 重叠部分为五边形时， $O^{′}C^{′}$ 与 $AB$ 相交于点 $E$ ．试用含有 $t$ 的式子表示线段 $BE$ 的长，并直接写出 $t$ 的取值范围；②设折叠后重叠部分的面积为 $S$ ，当 $\\frac {2}{3}\\leqslant t\\leqslant \\frac {11}{4}$ 时，求 $S$ 的取值范围（直接写出结果即可）．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({1,\\sqrt {3}}\\right ),\\left ({4,\\sqrt {3}}\\right )$ ；(2)① $\\frac {3}{2}<t<\\frac {5}{2}$ ；② $\\frac {2\\sqrt {3}}{9}\\leqslant S\\leqslant \\frac {5\\sqrt {3}}{4}$",
+    "values": [
+     "(1) $\\left ({1,\\sqrt {3}}\\right ),\\left ({4,\\sqrt {3}}\\right )$ ；(2)① $\\frac {3}{2}<t<\\frac {5}{2}$ ；② $\\frac {2\\sqrt {3}}{9}\\leqslant S\\leqslant \\frac {5\\sqrt {3}}{4}$"
+    ],
+    "expected": "(1) $\\left ({1,\\sqrt {3}}\\right ),\\left ({4,\\sqrt {3}}\\right )$ ；(2)① $\\frac {3}{2}<t<\\frac {5}{2}$ ；② $\\frac {2\\sqrt {3}}{9}\\leqslant S\\leqslant \\frac {5\\sqrt {3}}{4}$",
+    "reference": "(1) $\\left ({1,\\sqrt {3}}\\right ),\\left ({4,\\sqrt {3}}\\right )$ ；(2)① $\\frac {3}{2}<t<\\frac {5}{2}$ ；② $\\frac {2\\sqrt {3}}{9}\\leqslant S\\leqslant \\frac {5\\sqrt {3}}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图：过点 ${\\rm \\mathit{C}}$ 作 $CH\\bot OA$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵四边形 $OABC$ 是平行四边形， $OC=2,∠AOC=60{^{\\circ }}$ ， $A\\left ({3,0}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OC=AB=2，CB=OA=3，\\angle B=\\angle AOC=60{}^\\circ ，$"
+    },
+    {
+     "step": 5,
+     "text": "∵ $CH\\bot OA$ ，∴ $\\angle OCH=30{}^\\circ $ ，∴ $OH=\\frac {1}{2}OC=1$ ，∴ $CH=\\sqrt {OC{^{2}}-CH{^{2}}}=\\sqrt {3}$ ，∴ $C\\left ({1，\\sqrt {3}}\\right )$ ；"
+    },
+    {
+     "step": 6,
+     "text": "∵ $CB=OA=3$ ，∴ $1+3=4$ ，∴ $B\\left ({4，\\sqrt {3}}\\right )$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：①∵过点 $P$ 作直线 $l\\bot x$ 轴，沿直线 $l$ 折叠该纸片，折叠后点 $O$ 的对应点 $O^{′}$ 落在 $x$ 轴的正半轴上，∴ $\\angle OO^{′}C^{′}=\\angle AOC=60{}^\\circ $ ， $O^{′}P=OP$ ，∴ $OO^{′}=2OP=2t$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $A\\left ({3,0}\\right )$ ，∴ $OA=3$ ，∴ $AO^{′}=OO^{′}-OA=2t-3$ ."
+    },
+    {
+     "step": 9,
+     "text": "∵四边形 $OABC$ 为平行四边形，∴ $AB=OC=2$ ， $AB\\mathrm{/\\mskip-4mu/}OC$ ， $\\angle O^{′}AB=\\angle AOC=60{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\vartriangle EO^{′}A$ 是等边三角形，∴ $AE=AO^{′}=2t-3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $BE=AB-AE$ ，∴ $BE=AB-AE=2-\\left ({2t-3}\\right )=5-2t$ ，∴ $BE=-2t+5$ ；"
+    },
+    {
+     "step": 12,
+     "text": "当 $O^{′}$ 与点 $A$ 重合时，"
+    },
+    {
+     "step": 14,
+     "text": "此时 $AB$ 与 $C^{′}O^{′}$ 的交点为 ${\\rm \\mathit{E}}$ 与 ${\\rm \\mathit{A}}$ 重合， $OP=\\frac {1}{2}OA=\\frac {3}{2}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "如图：当 $C^{′}$ 与点 ${\\rm \\mathit{B}}$ 重合时，"
+    },
+    {
+     "step": 17,
+     "text": "此时 $AB$ 与 $C^{′}O^{′}$ 的交点为 ${\\rm \\mathit{E}}$ 与 ${\\rm \\mathit{B}}$ 重合， $OP=\\frac {CB+1}{2}=\\frac {5}{2}$ ，∴ $t$ 的取值范围为 $\\frac {3}{2}<t<\\frac {5}{2}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "②如图：过点 ${\\rm \\mathit{C}}$ 作 $CH\\bot OA$ ，"
+    },
+    {
+     "step": 20,
+     "text": "由（1）得出 $C\\left ({1，\\sqrt {3}}\\right )$ ， $\\angle COA=60{}^\\circ $ ，∴ ${\\tan}60{}^\\circ =\\frac {MP}{OP}$ ， $\\sqrt {3}=\\frac {MP}{t}$ ，∴ $MP=\\sqrt {3}t$ ，"
+    },
+    {
+     "step": 21,
+     "text": "当 $\\frac {2}{3}\\leqslant t<1$ 时， $S=\\frac {1}{2}O^{′}P=\\frac {1}{2}OP\\times MP=\\frac {1}{2}t\\times \\sqrt {3}t=\\frac {\\sqrt {3}}{2}t{^{2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\frac {\\sqrt {3}}{2}>0$ ，开口向上，对称轴直线 $t=0$ ，∴在 $\\frac {2}{3}\\leqslant t<1$ 时， $S=\\frac {\\sqrt {3}}{2}t{^{2}}$ 随着 $t$ 的增大而增大，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {2\\sqrt {3}}{9}\\leqslant S<\\frac {\\sqrt {3}}{2}$ ；"
+    },
+    {
+     "step": 24,
+     "text": "当 $1\\leqslant t\\leqslant \\frac {3}{2}$ 时，如图："
+    },
+    {
+     "step": 25,
+     "text": "$S=\\frac {1}{2}\\left ({O^{′}P+MC^{′}}\\right )\\times MP=\\frac {1}{2}\\left ({OP+CM}\\right )\\times MP=\\frac {1}{2}\\left ({t+t-1}\\right )\\times \\sqrt {3}=\\frac {\\sqrt {3}}{2}\\left ({2t-1}\\right )=\\sqrt {3}t-\\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\sqrt {3}>0$ ， $S$ 随着 $t$ 的增大而增大，"
+    },
+    {
+     "step": 27,
+     "text": "∴在 $t=\\frac {3}{2}$ 时 $S=\\sqrt {3}\\times \\frac {3}{2}-\\frac {\\sqrt {3}}{2}=\\frac {3\\sqrt {3}}{2}-\\frac {\\sqrt {3}}{2}=\\sqrt {3}$ ；在 $t=1$ 时 $S=\\sqrt {3}\\times 1-\\frac {\\sqrt {3}}{2}=\\frac {\\sqrt {3}}{2}$ ；"
+    },
+    {
+     "step": 28,
+     "text": "∴当 $1\\leqslant t\\leqslant \\frac {3}{2}$ 时， $\\frac {\\sqrt {3}}{2}\\leqslant S\\leqslant \\sqrt {3}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∵当 $\\frac {3}{2}<t<\\frac {5}{2}$ 时，过点 ${\\rm \\mathit{E}}$ 作，如图："
+    },
+    {
+     "step": 31,
+     "text": "∵由①得出 $\\vartriangle EO^{′}A$ 是等边三角形， $EN\\bot AO$ ，∴ $AN=\\frac {1}{2}AO^{′}=\\frac {1}{2}\\left ({2t-3}\\right )=t-\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ ${\\tan}\\angle EAO^{′}=\\sqrt {3}$ ， $\\sqrt {3}=\\frac {EN}{AN}$ ，∴ $EN=\\sqrt {3}\\left ({t-\\frac {3}{2}}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$S=\\sqrt {3}t-\\frac {\\sqrt {3}}{2}-\\frac {1}{2}\\times AO^{′}{\\times }EN$  $=\\sqrt {3}t-\\frac {\\sqrt {3}}{2}-\\frac {1}{2}\\left [\\left ({2t-3}\\right )\\times \\sqrt {3}\\left ({t-\\frac {3}{2}}\\right )\\right ]$  $=-\\sqrt {3}t{^{2}}+4\\sqrt {3}t-\\frac {11\\sqrt {3}}{4}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $-\\sqrt {3}<0$ ，∴开口向下，在 $t=-\\frac {4\\sqrt {3}}{2\\times \\left ({-\\sqrt {3}}\\right )}=2$ 时， $S$ 有最大值，"
+    },
+    {
+     "step": 35,
+     "text": "∴在 $\\frac {3}{2}<t<\\frac {5}{2}$ 时， $\\left |{2-\\frac {3}{2}}\\right |=\\left |{2-\\frac {5}{2}}\\right |$ ，∴ $S=-\\sqrt {3}\\times {\\left({\\frac {3}{2}}\\right)^{2}}+4\\sqrt {3}\\times \\frac {3}{2}-\\frac {11\\sqrt {3}}{4}=\\sqrt {3}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "则在 $\\frac {3}{2}<t<\\frac {5}{2}$ 时， $\\sqrt {3}<S\\leqslant \\frac {5\\sqrt {3}}{4}$ ；当 $\\frac {5}{2}\\leqslant t\\leqslant \\frac {11}{4}$ 时，如图，"
+    },
+    {
+     "step": 37,
+     "text": "$S=\\sqrt {3}t-\\frac {\\sqrt {3}}{2}-\\frac {1}{2}\\times \\left ({AO^{′}+BC^{′}}\\right )\\times MP=\\sqrt {3}t-\\frac {\\sqrt {3}}{2}-\\frac {1}{2}\\times \\left ({2t-3+2t-5}\\right )\\times \\sqrt {3}=-\\sqrt {3}t+\\frac {7\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $-\\sqrt {3}<0$ ， $S$ 随着 $t$ 的增大而减小，"
+    },
+    {
+     "step": 39,
+     "text": "∴在 $\\frac {5}{2}\\leqslant t\\leqslant \\frac {11}{4}$ 时，则把 $t=\\frac {5}{2}，t=\\frac {11}{4}$ 分别代入 $S=-\\sqrt {3}t+\\frac {7\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "得出 $S=-\\sqrt {3}\\times \\frac {5}{2}+\\frac {7\\sqrt {3}}{2}=\\sqrt {3}$ ， $S=-\\sqrt {3}\\times \\frac {11}{4}+\\frac {7\\sqrt {3}}{2}=\\frac {3\\sqrt {3}}{4}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴在 $\\frac {5}{2}\\leqslant t\\leqslant \\frac {11}{4}$ 时， $\\frac {3\\sqrt {3}}{4}\\leqslant S\\leqslant \\sqrt {3}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "综上 $\\frac {2\\sqrt {3}}{9}\\leqslant S\\leqslant \\frac {5\\sqrt {3}}{4}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "平行四边形的性质",
+     "解直角三角形",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:650f92132a5b4982890e70720f5d37fa",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图①~⑧是课本上的折纸活动．【重温旧知】上述活动，有的是为了折出特殊图形，如图①、③和⑧；​​​​​​​‌有的是为了发现或证明定理，如图④和⑦；有的是计算角度，如图②；有的是计算长度，如图⑤和⑥．（1）图③中的 $\\vartriangle ABC$ 的形状是；图④的活动发现了定理“”（注：填写定理完整的表述）；图⑤中的 $BF$ 的长是；【继续探索】（2）如图，将一个边长为4的正方形纸片 $ABCD$ 折叠，使点A落在边 $BC$ 上的点E处，点E不与B、C重合， $MN$ 为折痕．折叠后的梯形 $MNFE$ 的面积是否存在最小值？若存在，请求出最小值；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）等腰三角形，直角三角形斜边上的中线等于斜边的一半， $\\frac {25}{4}$（2）存在最小值，最小值为6",
+    "values": [
+     "（1）等腰三角形，直角三角形斜边上的中线等于斜边的一半， $\\frac {25}{4}$（2）存在最小值，最小值为6"
+    ],
+    "expected": "（1）等腰三角形，直角三角形斜边上的中线等于斜边的一半， $\\frac {25}{4}$（2）存在最小值，最小值为6",
+    "reference": "（1）等腰三角形，直角三角形斜边上的中线等于斜边的一半， $\\frac {25}{4}$（2）存在最小值，最小值为6"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图③ $\\because $ 四边形 $EFGH$ 是矩形，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore EH/\\mskip-4mu/FG$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle CBA=\\angle GAB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "由折叠得 $\\angle CAB=\\angle GAB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle CBA=\\angle CAB$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore AC=BC$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\vartriangle ABC$ 是等腰三角形，"
+    },
+    {
+     "step": 9,
+     "text": "如图④， $\\because \\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle B+\\angle A=90{}^\\circ $ ， $\\angle DCB+\\angle DCA=90{}^\\circ $ ，"
+    },
+    {
+     "step": 12,
+     "text": "由折叠得 $CD=AD$ ， $\\angle A=\\angle DCA$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore ∠B=∠DCB$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore CD=BD$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore CD=AD=BD=\\frac {1}{2}AB$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 直角三角形斜边上的中线等于斜边的一半"
+    },
+    {
+     "step": 17,
+     "text": "如图⑤， $\\because $ 四边形 $ABCD$ 是矩形， $AD=8$ ， $CD=6$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore BC=AD=8$ ， $BC/\\mskip-4mu/AD$ ， $\\angle C=90{}^\\circ $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\angle CBD=\\angle ADB$ ，"
+    },
+    {
+     "step": 20,
+     "text": "由折叠得 $\\angle EDB=\\angle ADB$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\angle CBD=\\angle EDB$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore DF=BF$ ，"
+    },
+    {
+     "step": 23,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle DCF$ 中， $\\because CF{^{2}}+CD{^{2}}=DF{^{2}}$ ， $CF=8-BF$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore (8-BF){^{2}}+6{^{2}}=BF{^{2}}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "解得 $BF=\\frac {25}{4}$"
+    },
+    {
+     "step": 26,
+     "text": "（2）存在最小值，连接 $AE$ ，过点N作 $NG\\bot AB$ 于点G，即 $\\angle NGM=90{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵正方形 $ABCD$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $AB/\\mskip-4mu/DC,\\angle B=90{}^\\circ ,AD\\bot DC,AD=AB$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $NG=AD$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $NG=AB$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∵翻折，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $AE\\bot MN$ ， $AM=ME$ ， $DN=FN$ ，"
+    },
+    {
+     "step": 34,
+     "text": "即 $\\angle 2=\\angle 3=90{}^\\circ $ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\angle GNM+\\angle GMN=90{}^\\circ =\\angle GMN+\\angle BAE$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle BAE=\\angle GNM$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∵ $NG=AB$ ， $\\angle NGM=\\angle B=90{}^\\circ $ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $△NGM≌△ABE$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $GM=BE$ ，"
+    },
+    {
+     "step": 40,
+     "text": "设 $BE=x$ ，则在 ${\\rm{R}}{\\rm{t}}\\vartriangle MBE$ 中，由勾股定理得： ${\\left({4-ME}\\right)^{2}}+x{^{2}}=ME{^{2}}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "则 $ME=AM=\\frac {16+x{^{2}}}{8}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $DN=AG=AM-GM=\\frac {16+x{^{2}}}{8}-x=\\frac {16+x{^{2}}-8x}{8}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $S{{}_{四边形MNFE}}=S{{}_{四边形MNDA}}=\\frac {1}{2}\\left ({DN+AM}\\right )\\cdot AB=\\frac {1}{2}\\left ({\\frac {16+x{^{2}}-8x}{8}+\\frac {16+x{^{2}}}{8}}\\right )\\times 4$"
+    },
+    {
+     "step": 44,
+     "text": "$=\\frac {x{^{2}}-4x+16}{2}=\\frac {{\\left({x-2}\\right)^{2}}+12}{2}\\geqslant 6$ ，当 $x=2$ 时，最小值为6．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "矩形的性质",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a82358a00d23478fa3cf6d3bedbaaa89",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中， $O$ 为原点， $\\vartriangle OAB$ 是等腰直角三角形， $\\angle OBA=90{}^\\circ $ ，点 $A\\left ({5,0}\\right )$ ，点 $B$ 在第一象限，点 $P$ 在边 $OA$ 上（点 $P$ 不与点 $O$ ， $A$ 重合），过点 $P$ 作 $PQ\\bot OA$ ，交 $\\vartriangle OAB$ 的直角边于点 $Q$ ，将线段 $QP$ 绕点 $Q$ 逆时针旋转 $90{}^\\circ $ 得到线段 $QM$ ，点 $P$ 的对应点为 $M$ ，连接 $PM$ ．(1)如图①，若点 $M$ 落在 $AB$ 上，点 $B$ 的坐标是，点 $M$ 的坐标是；​​​​​​​‌(2)设 $\\vartriangle PQM$ 与 $\\vartriangle OAB$ 重合部分面积为 $S$ ， $OP=t$ ．①如图②，若重合部分为四边形 $PQEF$ ，与边 $AB$ 交于点 $E$ ， $F$ ，试用含 $t$ 的式子表示 $S$ ，并直接写出 $t$ 的取值范围；②当 $1\\leqslant t\\leqslant 4$ 时，求 $S$ 的取值范围（请直接写出结果即可）．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\left ({\\frac {5}{2},\\frac {5}{2}}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {5}{3}}\\right )$(2)① $S=-\\frac {7}{4}t{^{2}}+\\frac {15}{2}t-\\frac {25}{4}\\left ({\\frac {5}{3}<t<\\frac {5}{2}}\\right )$ ②当 $1\\leqslant t\\leqslant 4$ 时， $S$ 的取值范围为 $\\frac {1}{4}\\leqslant t\\leqslant \\frac {25}{14}$ ．",
+    "values": [
+     "(1) $\\left ({\\frac {5}{2},\\frac {5}{2}}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {5}{3}}\\right )$(2)① $S=-\\frac {7}{4}t{^{2}}+\\frac {15}{2}t-\\frac {25}{4}\\left ({\\frac {5}{3}<t<\\frac {5}{2}}\\right )$ ②当 $1\\leqslant t\\leqslant 4$ 时， $S$ 的取值范围为 $\\frac {1}{4}\\leqslant t\\leqslant \\frac {25}{14}$ ．"
+    ],
+    "expected": "(1) $\\left ({\\frac {5}{2},\\frac {5}{2}}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {5}{3}}\\right )$(2)① $S=-\\frac {7}{4}t{^{2}}+\\frac {15}{2}t-\\frac {25}{4}\\left ({\\frac {5}{3}<t<\\frac {5}{2}}\\right )$ ②当 $1\\leqslant t\\leqslant 4$ 时， $S$ 的取值范围为 $\\frac {1}{4}\\leqslant t\\leqslant \\frac {25}{14}$ ．",
+    "reference": "(1) $\\left ({\\frac {5}{2},\\frac {5}{2}}\\right )$ ， $\\left ({\\frac {10}{3},\\frac {5}{3}}\\right )$(2)① $S=-\\frac {7}{4}t{^{2}}+\\frac {15}{2}t-\\frac {25}{4}\\left ({\\frac {5}{3}<t<\\frac {5}{2}}\\right )$ ②当 $1\\leqslant t\\leqslant 4$ 时， $S$ 的取值范围为 $\\frac {1}{4}\\leqslant t\\leqslant \\frac {25}{14}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $\\vartriangle OAB$ 是等腰直角三角形， $A\\left ({5,0}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $OA=5$ ， $\\angle BOA=\\angle BAO=45{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $PQ\\bot OA$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $△OPQ$ 是等腰直角三角形，"
+    },
+    {
+     "step": 5,
+     "text": "∵将线段 $QP$ 绕点 $Q$ 逆时针旋转 $90{}^\\circ $ 得到线段 $QM$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\vartriangle PQM$ 是等腰直角三角形，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $OP=PQ=QM$ ， $\\angle OQP=\\angle QPM=45{}^\\circ $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $PM{\\rm{/\\mskip-4mu/}}OB$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle MPA=45{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $△PAM$ 是等腰直角三角形，"
+    },
+    {
+     "step": 11,
+     "text": "作 $BC\\bot OA$ 于点 $C$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ ${\\rm{△}}OBC$ 和 $\\vartriangle BCA$ 都是等腰直角三角形，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $OC=BC=\\frac {1}{2}OA=\\frac {5}{2}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴点 $B$ 的坐标是 $\\left ({\\frac {5}{2},\\frac {5}{2}}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "设 $OP=t$ ，则 $OP=PQ=QM=t$ ， $PM=\\sqrt {t{^{2}}+t{^{2}}}=\\sqrt {2}t$ ，"
+    },
+    {
+     "step": 17,
+     "text": "点 $M$ 落在 $AB$ 上时， $PA=5-t$ ， $PM=AM=\\sqrt {2}t$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $PA=\\sqrt {2}PM$ ，即 $5-t=\\sqrt {2}\\cdot \\sqrt {2}t$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $t=\\frac {5}{3}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴点 $M$ 的坐标是 $\\left ({\\frac {10}{3},\\frac {5}{3}}\\right )$ ；"
+    },
+    {
+     "step": 21,
+     "text": "（2）解：①作 $ED\\bot OA$ 于点 $D$ ，"
+    },
+    {
+     "step": 22,
+     "text": "同（1） $△OPQ$ 、 $\\vartriangle PQM$ 、 $\\vartriangle PFA$ 和 $\\vartriangle EDA$ 都是等腰直角三角形，四边形 $PQED$ 为矩形，"
+    },
+    {
+     "step": 24,
+     "text": "由（1） $OP=PQ=ED=DA=t$ ， $PA=5-t$ ， $QE=PD=5-2t$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $PF=AF=\\frac {\\sqrt {2}}{2}\\left ({5-t}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴四边形 $PQEF$ 的面积 $S=S{{}_{梯形\\vartriangle PQEA}}-S{{}_{\\vartriangle PFA}}=\\frac {1}{2}\\left ({5-2t+5-t}\\right )t-\\frac {1}{2}\\left [\\frac {\\sqrt {2}}{2}\\left ({5-t}\\right )\\right ]{^{2}}$"
+    },
+    {
+     "step": 27,
+     "text": "$=-\\frac {7}{4}t{^{2}}+\\frac {15}{2}t-\\frac {25}{4}\\left ({\\frac {5}{3}<t<\\frac {5}{2}}\\right )$ ；"
+    },
+    {
+     "step": 28,
+     "text": "②当 $1\\leqslant t\\leqslant 4$ 时，"
+    },
+    {
+     "step": 29,
+     "text": "当 $t=1$ 时， $S=\\frac {1}{2}\\times 1\\times 1=\\frac {1}{2}$ ；"
+    },
+    {
+     "step": 30,
+     "text": "当 $t=\\frac {5}{3}$ 时， $S\\mathrm{=}\\frac {1}{2}\\times \\frac {5}{3}\\times \\frac {5}{3}\\mathrm{=}\\frac {25}{18}$ ；"
+    },
+    {
+     "step": 31,
+     "text": "当 $\\frac {5}{3}<t<\\frac {5}{2}$ 时，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $-\\frac {7}{4}<0$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴当 $t=-\\frac {\\frac {15}{2}}{2\\times \\left ({-\\frac {7}{4}}\\right )}=\\frac {15}{7}$ 时， $S$ 有最大值，最大值为 $\\frac {25}{14}$ ；"
+    },
+    {
+     "step": 34,
+     "text": "当 $t=4$ 时，如图，同理 $PA=PQ=1$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $S=\\frac {1}{2}\\times \\frac {1}{2}\\times 1\\times 1=\\frac {1}{4}$ ；"
+    },
+    {
+     "step": 37,
+     "text": "综上，当 $1\\leqslant t\\leqslant 4$ 时， $S$ 的取值范围为 $\\frac {1}{4}\\leqslant t\\leqslant \\frac {25}{14}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "旋转的性质",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c22432ad43e44fcfbd6e42b0f50c67c7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，四边形 $ABCD$ 为一个矩形纸片， $AB=3$ ， $BC=2$ ．动点 $P$ 自 $D$ 点出发沿 $DC$ 方向运动至 $C$ 点后停止， $ΔADP$ 以直线 $AP$ 为轴翻折，点 $D$ 落在点 $D{{}_{1}}$ 的位置．设 $DP=x$ ， $\\Delta AD{{}_{1}}P$ 与原纸片重叠部分的面积为 $y$ ．（1）当 $x$ 为何值时，直线 $AD{{}_{1}}$ 过点 $C$ ；​​​​​​​‌（2）当 $x$ 为何值时，直线 $AD{{}_{1}}$ 过 $BC$ 的中点 $E$ ；（3）求出 $y$ 与 $x$ 的函数表达式．",
+   "options": [],
+   "answer": {
+    "value": "（1）当 $x=\\frac {2\\sqrt {13}-4}{3}$ 时，直线 $AD{{}_{1}}$ 过点 $C$ ；（2）当 $x=\\frac {2\\sqrt {10}-2}{3}$ 时，直线 $AD{{}_{1}}$ 过 $BC$ 的中点 $E$ ；（3）当 $0<x\\leqslant 2$ 时， $y=x$ ；当 $2<x\\leqslant 3$ 时， $y=\\frac {x{^{2}}+4}{2x}$",
+    "values": [
+     "（1）当 $x=\\frac {2\\sqrt {13}-4}{3}$ 时，直线 $AD{{}_{1}}$ 过点 $C$ ；（2）当 $x=\\frac {2\\sqrt {10}-2}{3}$ 时，直线 $AD{{}_{1}}$ 过 $BC$ 的中点 $E$ ；（3）当 $0<x\\leqslant 2$ 时， $y=x$ ；当 $2<x\\leqslant 3$ 时， $y=\\frac {x{^{2}}+4}{2x}$"
+    ],
+    "expected": "（1）当 $x=\\frac {2\\sqrt {13}-4}{3}$ 时，直线 $AD{{}_{1}}$ 过点 $C$ ；（2）当 $x=\\frac {2\\sqrt {10}-2}{3}$ 时，直线 $AD{{}_{1}}$ 过 $BC$ 的中点 $E$ ；（3）当 $0<x\\leqslant 2$ 时， $y=x$ ；当 $2<x\\leqslant 3$ 时， $y=\\frac {x{^{2}}+4}{2x}$",
+    "reference": "（1）当 $x=\\frac {2\\sqrt {13}-4}{3}$ 时，直线 $AD{{}_{1}}$ 过点 $C$ ；（2）当 $x=\\frac {2\\sqrt {10}-2}{3}$ 时，直线 $AD{{}_{1}}$ 过 $BC$ 的中点 $E$ ；（3）当 $0<x\\leqslant 2$ 时， $y=x$ ；当 $2<x\\leqslant 3$ 时， $y=\\frac {x{^{2}}+4}{2x}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由题意得 $\\Delta ADP\\mathrm{≌}\\Delta AD{{}_{1}}P$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AD=AD{{}_{1}}=2$ ， $PD=PD{{}_{1}}=x$ ， $\\angle D=\\angle AD{{}_{1}}P=90{}^\\circ $ ．"
+    },
+    {
+     "step": 3,
+     "text": "∵直线 $AD{{}_{1}}$ 过 $C$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $PD{{}_{1}}\\bot AC$ ．"
+    },
+    {
+     "step": 5,
+     "text": "在 $Rt\\Delta ABC$ 中， $AC=\\sqrt {2{^{2}}+3{^{2}}}=\\sqrt {13}$ ， $CD{{}_{1}}=\\sqrt {13}-2$ ．"
+    },
+    {
+     "step": 6,
+     "text": "在 $Rt\\Delta PCD{{}_{1}}$ ，中， $PC{^{2}}=PD{{}_{1}^{2}}+CD{{}_{1}^{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "即 $(3-x){^{2}}=x{^{2}}+(\\sqrt {13}-2){^{2}}$ ，解得 $x=\\frac {2\\sqrt {13}-4}{3}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴当 $x=\\frac {2\\sqrt {13}-4}{3}$ 时，直线 $AD{{}_{1}}$ 过点 $C$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（2）如图，连接 $PE$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $E$ 为 $BC$ 的中点，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $BE=CE=1$ ．"
+    },
+    {
+     "step": 13,
+     "text": "在 $Rt\\Delta ABE$ 中， $AE=\\sqrt {AB{^{2}}+BE{^{2}}}=\\sqrt {10}$ ．"
+    },
+    {
+     "step": 14,
+     "text": "∵ $AD{{}_{1}}=AD=2$ ， $PD=PD{{}_{1}}=x$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $D{{}_{1}}E=\\sqrt {10}-2$ ， $PC=3-x$ ．"
+    },
+    {
+     "step": 16,
+     "text": "在 $Rt\\Delta PD{{}_{1}}E$ 和 $Rt\\Delta PCE$ 中，"
+    },
+    {
+     "step": 17,
+     "text": "$x{^{2}}+(\\sqrt {10}-2){^{2}}=(3-x){^{2}}+1{^{2}}$ ，解得 $x=\\frac {2\\sqrt {10}-2}{3}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴当 $x=\\frac {2\\sqrt {10}-2}{3}$ 时，直线 $AD{{}_{1}}$ 过 $BC$ 的中点 $E$ ．"
+    },
+    {
+     "step": 19,
+     "text": "（3）如图3，当 $0<x\\leqslant 2$ 时， $y=x$ ，"
+    },
+    {
+     "step": 21,
+     "text": "如图4，当 $2<x\\leqslant 3$ 时，点 $D{{}_{1}}$ 在矩形 $ABCD$ 的外部， $PD{{}_{1}}$ 交 $AB$ 于 $F$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵AB∥CD，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle 1=\\angle 2$ ．"
+    },
+    {
+     "step": 25,
+     "text": "∵ $\\angle 1=\\angle 3$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $∠2=∠3$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $AF=PE$ ．"
+    },
+    {
+     "step": 28,
+     "text": "作 $PG\\bot AB$ 于 $G$ ，设 $PF=AF=a$ ，"
+    },
+    {
+     "step": 29,
+     "text": "由题意得 $AG=DP=x$ ， $FG=x-a$ ，"
+    },
+    {
+     "step": 30,
+     "text": "在 $Rt\\Delta PFG$ 中， ${\\left({x-a}\\right)^{2}}+2{^{2}}=a{^{2}}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得 $a=\\frac {4+x{^{2}}}{2x}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $y=\\frac {1}{2}\\times 2\\times \\frac {4+x{^{2}}}{2x}=\\frac {x{^{2}}+4}{2x}$ ．"
+    },
+    {
+     "step": 33,
+     "text": "综合所述，当 $0<x\\leqslant 2$ 时， $y=x$ ；当 $2<x\\leqslant 3$ 时， $y=\\frac {x{^{2}}+4}{2x}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "图形问题",
+    "knowledge_points": [
+     "图形问题",
+     "矩形的判定与性质综合",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

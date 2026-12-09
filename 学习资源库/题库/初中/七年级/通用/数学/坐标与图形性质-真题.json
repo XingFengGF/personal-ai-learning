@@ -1,0 +1,372 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b14669b8ae2e4fddbe429bfb37c60aeb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，平面直角坐标系中，已知 $A(0,a)$ 、 $B(b,0)$ 、 $C(2,c)$ ，且 $\\left |{a-2}\\right |+{\\left({b-3}\\right)^{2}}+\\sqrt {c-4}=0$ ．(1)则 $a=$， $b=$， $c=$；​​​​​​​‌(2)求四边形AOBC的面积；(3)点p在y轴上，且 $S{{}_{△BOP}}=S{{}_{四边形OACB}}$ 求点p的坐标．",
+   "options": [],
+   "answer": {
+    "value": "(1)2，3，4(2)8(3) $(0,\\frac {16}{3})$ 或 $(0,-\\frac {16}{3})$",
+    "values": [
+     "(1)2，3，4(2)8(3) $(0,\\frac {16}{3})$ 或 $(0,-\\frac {16}{3})$"
+    ],
+    "expected": "(1)2，3，4(2)8(3) $(0,\\frac {16}{3})$ 或 $(0,-\\frac {16}{3})$",
+    "reference": "(1)2，3，4(2)8(3) $(0,\\frac {16}{3})$ 或 $(0,-\\frac {16}{3})$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $\\left |{a-2}\\right |+{\\left({b-3}\\right)^{2}}+\\sqrt {c-4}=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore a-2=0$ ， $b-3=0$ ， $c-4=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $a=2$ ， $b=3$ ， $c=4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故答案为：2，3，4．"
+    },
+    {
+     "step": 5,
+     "text": "（2）过点C作 $CD\\bot OB$ 交 $OB$ 于D，如图所示："
+    },
+    {
+     "step": 7,
+     "text": "由（1）可知， $A(0,2)$ ， $B(3,0)$ ， $C(2,4)$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore OA=2$ ， $OD=x{{}_{c}}=2$ ， $CD=x{{}_{y}}=4$ ， $BD=OB-OD=1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore S{{}_{四边形AOBC}}=\\frac {1}{2}(2+4)\\times 2+\\frac {1}{2}\\times 1\\times 4=8$ ．"
+    },
+    {
+     "step": 10,
+     "text": "（3）设点P的坐标为： $(0,y)$ ，由  $S{{}_{△BOP}}=S{{}_{四边形OACB}}$ 得："
+    },
+    {
+     "step": 11,
+     "text": "$\\frac {1}{2}OB\\cdot \\left |{y}\\right |=8$ ，即： $\\frac {1}{2}\\times 3\\cdot \\left |{y}\\right |=8$ ，"
+    },
+    {
+     "step": 12,
+     "text": "解得： $y=\\pm \\frac {16}{3}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore $ 点P的坐标为： $(0,\\frac {16}{3})$ 或 $(0,-\\frac {16}{3})$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形性质",
+    "knowledge_points": [
+     "坐标与图形性质",
+     "绝对值非负性的应用",
+     "算术平方根非负性的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0fedf8570c8a4ef4a5ff2f632f598ad9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知 $AB{\\rm{/\\mskip-4mu/}}x$ 轴，A的坐标为 $\\left ({1,6}\\right )$ ， $AB=4$ ，则点B的坐标是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({-3,6}\\right )$ 或 $\\left ({5,6}\\right )$ /(5，6)或(-3，6)",
+    "expected": "$\\left ({-3,6}\\right )$ 或 $\\left ({5,6}\\right )$ /(5，6)或(-3，6)"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $AB{\\rm{/\\mskip-4mu/}}x$ 轴，点A的坐标为 $\\left ({1,6}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴A、B两点纵坐标都是6，"
+    },
+    {
+     "step": 3,
+     "text": "又∵ $AB=4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴当B点在A点左边时，B的坐标为 $\\left ({-3,6}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "当B点在A点右边时，B的坐标为 $\\left ({5,6}\\right )$ ．"
+    },
+    {
+     "step": 6,
+     "text": "故此题答案为： $\\left ({-3,6}\\right )$ 或 $\\left ({5,6}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形性质",
+    "knowledge_points": [
+     "坐标与图形性质"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:68e2b768d96147aca849117836f850dc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知点 $A\\left ({a,0}\\right )$ ，点 $B\\left ({0,b}\\right )$ ，且 ${\\rm \\mathit{a}}$ 、 ${\\rm \\mathit{b}}$ 满足 $\\sqrt {2a-b-6}+{\\left({a-2b}\\right)^{2}}=0$ ．(1)直接写出点 ${\\rm \\mathit{A}，\\mathit{B}}$ 的坐标；​​​​​​​‌(2)已知点 $P\\left ({m,n}\\right )$ 满足 $2m+n=0$ ，且三角形 $PAB$ 面积为5（即 $S{{}_{\\vartriangle PAB}}=5$ ），求点 ${\\rm \\mathit{P}}$ 坐标；(3)点 $M\\left ({x,y}\\right )$ 为线段 $AB$ 上一点．①求 $x+2y$ 的值；②若 $Q\\left ({4,4}\\right )$ ，三角形 $MOQ$ 面积为 ${\\rm \\mathit{S}}$ ，若关于 $t$ 的不等式 $t\\leqslant S$ 有4个正整数解，请直接写出 ${\\rm \\mathit{x}}$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $A\\left ({4,0}\\right )$ ， $B\\left ({0,2}\\right )$(2) $\\left ({\\frac {1}{3},-\\frac {2}{3}}\\right )$ 或 $\\left ({-3,6}\\right )$(3)①4；② $\\frac {8}{3}\\leqslant x<3$ 或 $x=0$",
+    "values": [
+     "(1) $A\\left ({4,0}\\right )$ ， $B\\left ({0,2}\\right )$(2) $\\left ({\\frac {1}{3},-\\frac {2}{3}}\\right )$ 或 $\\left ({-3,6}\\right )$(3)①4；② $\\frac {8}{3}\\leqslant x<3$ 或 $x=0$"
+    ],
+    "expected": "(1) $A\\left ({4,0}\\right )$ ， $B\\left ({0,2}\\right )$(2) $\\left ({\\frac {1}{3},-\\frac {2}{3}}\\right )$ 或 $\\left ({-3,6}\\right )$(3)①4；② $\\frac {8}{3}\\leqslant x<3$ 或 $x=0$",
+    "reference": "(1) $A\\left ({4,0}\\right )$ ， $B\\left ({0,2}\\right )$(2) $\\left ({\\frac {1}{3},-\\frac {2}{3}}\\right )$ 或 $\\left ({-3,6}\\right )$(3)①4；② $\\frac {8}{3}\\leqslant x<3$ 或 $x=0$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ ${\\rm \\mathit{a}}$ 、 ${\\rm \\mathit{b}}$ 满足 $\\sqrt {2a-b-6}+{\\left({a-2b}\\right)^{2}}=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\begin{cases}2a-b-6=0\\\\a-2b=0\\end{cases}$ ，解得 $\\begin{cases}a=4\\\\b=2\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $A\\left ({4,0}\\right )$ ， $B\\left ({0,2}\\right )$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：∵点 $P\\left ({m,n}\\right )$ 满足 $2m+n=0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $P\\left ({m,-2m}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "设直线 $AB$ 的表达式为 $y=kx+2$ ，"
+    },
+    {
+     "step": 8,
+     "text": "将 $A\\left ({4,0}\\right )$ 代入，得 $4k+2=0$ ，则 $k=-\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴直线 $AB$ 的表达式为 $y=-\\frac {1}{2}x+2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "过点 ${\\rm \\mathit{P}}$ 作 $PE/\\mskip-4mu/y$ 轴交直线 $AB$ 于点 ${\\rm \\mathit{E}，}E\\left ({m,-\\frac {1}{2}m+2}\\right )$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $EP=\\left |{-\\frac {1}{2}m+2-\\left ({-2m}\\right )}\\right |=\\left |{\\frac {3}{2}m+2}\\right |$ ，"
+    },
+    {
+     "step": 12,
+     "text": "由 $S{{}_{\\vartriangle PAB}}=\\frac {1}{2}\\times \\left |{\\frac {3}{2}m+2}\\right |\\times 4=5$ 得 $m=\\frac {1}{3}$ 或 $m=-3$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴满足条件的点 ${\\rm \\mathit{P}}$ 坐标为 $\\left ({\\frac {1}{3},-\\frac {2}{3}}\\right )$ 或 $\\left ({-3,6}\\right )$ ；"
+    },
+    {
+     "step": 14,
+     "text": "（3）解：①∵点 $M\\left ({x，y}\\right )$ 为线段 $AB$ 上一点，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $y=-\\frac {1}{2}x+2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $x+2y=4$ ；"
+    },
+    {
+     "step": 17,
+     "text": "②当点 ${\\rm \\mathit{M}}$ 在 $OQ$ 上方时，如图，"
+    },
+    {
+     "step": 19,
+     "text": "∵ $Q\\left ({4,4}\\right )$ ， $A\\left ({4,0}\\right )$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $AQ{\\rm{/\\mskip-4mu/}}y$ 轴，则 $AQ=4$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $S=S{{}_{\\vartriangle OAM}}+S{{}_{\\vartriangle MAQ}}-S{{}_{\\vartriangle OAQ}}$"
+    },
+    {
+     "step": 22,
+     "text": "$=\\frac {1}{2}\\times 4\\times \\left ({-\\frac {1}{2}x+2}\\right )+\\frac {1}{2}\\times 4\\times \\left ({4-x}\\right )-\\frac {1}{2}\\times 4\\times 4$"
+    },
+    {
+     "step": 23,
+     "text": "$=-3x+4$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵关于 $t$ 的不等式 $t\\leqslant S$ ，即 $t\\leqslant -3x+4$ 有4个正整数解，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $4\\leqslant -3x+4<5$ ，"
+    },
+    {
+     "step": 26,
+     "text": "解得 $-\\frac {1}{3}<x\\leqslant 0$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∵点 $M\\left ({x,y}\\right )$ 为线段 $AB$ 上一点，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $0\\leqslant x\\leqslant 4$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $-\\frac {1}{3}<x<0$ 不合题意，舍去,"
+    },
+    {
+     "step": 30,
+     "text": "∴ $x=0$ ；"
+    },
+    {
+     "step": 31,
+     "text": "当点 ${\\rm \\mathit{M}}$ 在 $OQ$ 下方时，如图，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $S=S{{}_{\\vartriangle OAQ}}-S{{}_{\\vartriangle OAM}}-S{{}_{\\vartriangle MAQ}}$"
+    },
+    {
+     "step": 34,
+     "text": "$=\\frac {1}{2}\\times 4\\times 4-\\frac {1}{2}\\times 4\\times \\left ({-\\frac {1}{2}x+2}\\right )-\\frac {1}{2}\\times 4\\times \\left ({4-x}\\right )$"
+    },
+    {
+     "step": 35,
+     "text": "$=3x-4$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∵关于 $t$ 的不等式 $t\\leqslant S$ 即 $t\\leqslant 3x-4$ 有4个正整数解，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $4\\leqslant 3x-4<5$ ，"
+    },
+    {
+     "step": 38,
+     "text": "解得 $\\frac {8}{3}\\leqslant x<3$ ，"
+    },
+    {
+     "step": 39,
+     "text": "综上，满足题意的 ${\\rm \\mathit{x}}$ 的取值范围为 $\\frac {8}{3}\\leqslant x<3$ 或 $x=0$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形性质",
+    "knowledge_points": [
+     "坐标与图形性质",
+     "待定系数法求一次函数解析式",
+     "算术平方根非负性的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:556b39789ee0451c80b2cd6e01975baf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，B所表示的点为 $\\left ({2,2}\\right ){\\rm ，\\mathit{C}}$ 表示的点为 $\\left ({5,2}\\right )$ ，并且长方形的面积为6，则点D可以表示为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({5,4}\\right )$",
+    "expected": "$\\left ({5,4}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据题意，得 $BC=5-2=3$ ，由长方形的面积为6，得到 $AB\\cdot BC=6$ ，"
+    },
+    {
+     "step": 2,
+     "text": "得到 $AB=CD=2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故 $D\\left ({5,4}\\right )$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "坐标与图形性质",
+    "knowledge_points": [
+     "坐标与图形性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

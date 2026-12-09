@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d9539f1014d9b60d5570a3c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a\\textless{}0$$，$$b\\textgreater0$$，且$$\\left\\textbar{} a \\right\\textbar\\textless{}\\left\\textbar{} b \\right\\textbar$$，那么下列式子中结果是正数的是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$(a-b)(ab+a)$$"
+    },
+    {
+     "key": "B",
+     "text": "$$(a+b)(a-b)$$"
+    },
+    {
+     "key": "C",
+     "text": "$$(a+b)(ab+a)$$"
+    },
+    {
+     "key": "D",
+     "text": "$$(ab-b)(a+b)$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$a\\textless{}0$$，$$b\\textgreater0$$．所以$$\\left\\textbar{} a \\right\\textbar=-a$$，$$\\left\\textbar{} b \\right\\textbar=b$$．  由于$$\\left\\textbar{} a \\right\\textbar\\textless{}\\left\\textbar{} b \\right\\textbar$$得$$-a\\textless{}b$$，因此$$a+b\\textgreater0$$，$$a-b\\textless{}0$$．  $$ab+a\\textless{}0$$，$$ab-b\\textless{}0$$．  所以应有$$(a-b)(ab+a)\\textgreater0$$成立，选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数的乘法法则",
+    "knowledge_points": [
+     "有理数的乘法法则"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

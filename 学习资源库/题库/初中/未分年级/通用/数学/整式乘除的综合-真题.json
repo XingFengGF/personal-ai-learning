@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:b5181e9882f64a25811910d66f3ba4fb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有如下四个叙述：  ①当$$0\\textless{}x\\textless{}1$$时，$$\\frac{1}{1+x}\\textless{}1-x+{{x}^{2}}$$；  ②当$$0\\textless{}x\\textless{}1$$时，$$\\frac{1}{1+x}\\textgreater1-x+{{x}^{2}}$$；  ③当$$-1\\textless{}x\\textless{}0$$时，$$\\frac{1}{1+x}\\textless{}1-x+{{x}^{2}}$$；  ④当$$-1\\textless{}x\\textless{}0$$时，$$\\frac{1}{1+x}\\textgreater1-x+{{x}^{2}}$$，  其中正确的叙述是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "①③"
+    },
+    {
+     "key": "B",
+     "text": "②④"
+    },
+    {
+     "key": "C",
+     "text": "①④"
+    },
+    {
+     "key": "D",
+     "text": "②③"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$0\\textless{}x\\textless{}1$$或$$-1\\textless{}x\\textless{}0$$时，$$\\frac{1}{1+x}$$和$$1-x+{{x}^{2}}$$都大于$$0$$，所以两式的比值大于$$0$$，  又$$(1-x+{{x}^{2}})\\div \\frac{1}{1+x}=(1-x+{{x}^{2}})(1+x)=1+{{x}^{3}}$$，  当$$0\\textless{}x\\textless{}1$$时，$$1+{{x}^{3}}\\textgreater1$$，所以①正确；②不正确；  当$$-1\\textless{}x\\textless{}0$$时，$$1+{{x}^{3}}\\textless{}1$$，所以③不正确，④正确．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整式乘除的综合",
+    "knowledge_points": [
+     "整式乘除的综合"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ef6a1786d2c2461d90d25e54af9f71e9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "计算$${{(2a-3b)}^{2}}-(2a+3b)(2a-3b)$$的结果是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$18{{b}^{2}}-12ab$$"
+    },
+    {
+     "key": "B",
+     "text": "$$18{{b}^{2}}+12ab$$"
+    },
+    {
+     "key": "C",
+     "text": "$$9{{b}^{2}}-6ab$$"
+    },
+    {
+     "key": "D",
+     "text": "$$9{{b}^{2}}+6ab$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$18{{b}^{2}}-12ab$$．  $${{(2a-3b)}^{2}}-(2a+3b)(2a-3b)$$，  $$=4{{a}^{2}}-12ab+9{{b}^{2}}-(4{{a}^{2}}-9{{b}^{2}})$$，  $$=4{{a}^{2}}-12ab+9{{b}^{2}}-4{{a}^{2}}+9{{b}^{2}}$$，  $$=18{{b}^{2}}-12ab$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整式乘除的综合",
+    "knowledge_points": [
+     "整式乘除的综合"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

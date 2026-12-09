@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:3ac721d239474c32b0950caab657b93d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a$$，$$b$$，$$c$$的平均数为$$M$$，$$a$$与$$b$$的平均数为$$N$$，$$N$$与$$c$$的平均数为$$P$$，若$$a\\textgreater b\\textgreater c$$，则$$M$$与$$P$$的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$M=P$$"
+    },
+    {
+     "key": "B",
+     "text": "$$M\\textgreater P$$"
+    },
+    {
+     "key": "C",
+     "text": "$$M \\textless{} P$$"
+    },
+    {
+     "key": "D",
+     "text": "不确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得：$$a+b+c=3M$$，  $$a+b=2N$$，$$N+c=2P$$，  ∴$$M=\\frac{a+b+c}{3}$$，  $$P=\\frac{N+c}{2}$$，  $$N=\\frac{a+b}{2}$$，  ∴将$$N$$代入$$P$$可得：  $$P=\\frac{a+b+2c}{4}$$，  $$M-P=\\frac{a+b-2c}{12}$$，  又∵$$a\\textgreater b\\textgreater c$$，  ∴$$a++c\\textgreater3c$$，  ∴$$M-P\\textgreater0$$，  ∴$$M\\textgreater P$$．  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小-作差法",
+    "knowledge_points": [
+     "有理数比较大小-作差法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

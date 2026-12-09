@@ -1,0 +1,320 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:bfbcac9f2b6c42289d838e1cdf6bc4c5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，已知 $M\\left ({0,4}\\right )$ ， $N\\left ({3,2}\\right )$ ，线段 $MN$ 平移得到线段 $PQ$ ，使点M对应点为P，点N对应点为Q，若点P的坐标为 $\\left ({-2,-1}\\right )$ ，点Q的坐标为 $\\left ({a,b}\\right )$ ．(1) $a=$， $b=$；​​​​​​​‌(2)将线段 $MN$ 向下平移得到线段 $AB$ ，使得点N的对应点B落在x轴上，点M的对应点A落在y轴上，动点C从点B出发，以每秒钟移动3个单位长度的速度沿x轴向左运动，动点D从点A出发，以每秒钟移动2个单位长度的速度沿y轴向下运动，直线 $BD$ 与直线 $AC$ 交于点F，设点F的坐标为 $\\left ({m,n}\\right )$ ，动点C和动点D同时出发且它们的运动时间为t秒．①在 $0<t<1$ 时，试探究 $\\mathrm{△}ADF$ 与 $\\mathrm{△}BCF$ 的面积关系，并说明理由；②若在点C、D的运动过程中， $\\mathrm{△}ABF$ 的面积为7，求出m的值．",
+   "options": [],
+   "answer": {
+    "value": "(1)1； $-3$(2)① $S{{}_{△ADF}}=S{{}_{△BCF}}$ ，理由见解析；② $-2$ 或 $5$",
+    "values": [
+     "(1)1； $-3$(2)① $S{{}_{△ADF}}=S{{}_{△BCF}}$ ，理由见解析；② $-2$ 或 $5$"
+    ],
+    "expected": "(1)1； $-3$(2)① $S{{}_{△ADF}}=S{{}_{△BCF}}$ ，理由见解析；② $-2$ 或 $5$",
+    "reference": "(1)1； $-3$(2)① $S{{}_{△ADF}}=S{{}_{△BCF}}$ ，理由见解析；② $-2$ 或 $5$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $M\\left ({0,4}\\right )$ 经过平移得到到 $P\\left ({-2,-1}\\right ),$"
+    },
+    {
+     "step": 2,
+     "text": "∴ $N\\left ({3,2}\\right )$ 向左平移2个单位长度，向下平移5个单位长度得到 $Q\\left ({a,b}\\right ),$"
+    },
+    {
+     "step": 3,
+     "text": "∴ $a=3-2=1，b=2-5=-3$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故答案为：1； $-3$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：① $S{{}_{△ADF}}=S{{}_{△BCF}}$ ，理由如下："
+    },
+    {
+     "step": 6,
+     "text": "当 $0<t<1$ 时，如图，"
+    },
+    {
+     "step": 8,
+     "text": "由题意可得： $A\\left ({0,2}\\right ),B\\left ({3,0}\\right ),$   $AD=2t,BC=3t,OD=2-2t,OC=3-3t$"
+    },
+    {
+     "step": 9,
+     "text": "记四边形 $OCFD$ 的面积为a，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore S{{}_{\\vartriangle ADF}}=S{{}_{\\vartriangle AOC}}-m=\\frac {1}{2}\\times 2\\times \\left ({3-3t}\\right )-a=3-3t-a$"
+    },
+    {
+     "step": 11,
+     "text": "$S{{}_{\\vartriangle BCF}}=S{{}_{\\vartriangle BOD}}-m=\\frac {1}{2}\\times 3\\times \\left ({2-2t}\\right )-a=3-3t-a$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $S{{}_{\\vartriangle ADF}}=S{{}_{\\vartriangle BCF}}$"
+    },
+    {
+     "step": 13,
+     "text": "② $\\because S{{}_{\\vartriangle ABF}}=7,$"
+    },
+    {
+     "step": 14,
+     "text": "∴ $C,D$ 都在负半轴上，当交点F在第三象限，如图，"
+    },
+    {
+     "step": 16,
+     "text": "同理可得： $S{{}_{\\vartriangle ADF}}=S{{}_{\\vartriangle BCF}},$  而 $F\\left ({m,n}\\right )$"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\frac {1}{2}\\times 2t\\cdot \\left ({-m}\\right )=\\frac {1}{2}\\times 3t\\cdot \\left ({-n}\\right )$"
+    },
+    {
+     "step": 18,
+     "text": "解得： $n=\\frac {2}{3}m,$  即 $F\\left ({m,\\frac {2}{3}m}\\right )$"
+    },
+    {
+     "step": 19,
+     "text": "$\\because S{{}_{\\vartriangle ABF}}=7$ ， 作A，F作x轴的平行线，过F，B作y轴的平行线，交点分别即为L，P，Q，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\left ({3-m}\\right )\\left ({2-\\frac {2}{3}m}\\right )-\\frac {1}{2}\\times 2\\times 3-\\frac {1}{2}\\times \\left ({-m}\\right )\\times \\left ({2-\\frac {2}{3}m}\\right )-\\frac {1}{2}\\times \\left ({-\\frac {2}{3}m}\\right )\\times \\left ({3-m}\\right )=7$"
+    },
+    {
+     "step": 21,
+     "text": "解得："
+    },
+    {
+     "step": 22,
+     "text": "如图，当交点F在第一象限，"
+    },
+    {
+     "step": 24,
+     "text": "同理可得： $m\\cdot \\frac {2}{3}m-\\frac {1}{2}m\\left ({\\frac {2}{3}m-2}\\right )-\\frac {1}{2}\\times 2\\times 3-\\frac {1}{2}\\times \\frac {2}{3}m\\left ({m-3}\\right )=7$"
+    },
+    {
+     "step": 25,
+     "text": "解得： $m=5$"
+    },
+    {
+     "step": 26,
+     "text": "综上：m的值为 $-2$ 或 $5$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "几何变换——平移综合题",
+    "knowledge_points": [
+     "几何变换——平移综合题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4b63220476f841ce90ff824bc521a05f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系 $xOy$ 中，点 $M\\left ({a,b}\\right )$ ，对于点 $P\\left ({x,y}\\right )$ 给出如下定义：将点 $P$ 向右（ $a\\geqslant 0$ 时）或向左（ $a<0$ 时）平移 $\\left |{a}\\right |$ 个单位长度，再向上（ $b\\geqslant 0$ 时）或向下（ $b<0$ 时）平移 $\\left |{b}\\right |$ 个单位长度，得到点 $P^{′}{\\left ({x^{′},y^{′}}\\right )}$ ，再计算得到点 $Q\\left ({3-x^{′},3-y^{′}}\\right )$ ，我们称点 $Q$ 是点 $P$ 的“广称点”．（1） $M\\left ({2,-1}\\right )$ ，则点 $A\\left ({-2,-3}\\right )$ 的广称点坐标是；​​​​​​​‌（2） $M\\left ({1,2}\\right )$ ，点 $B\\left ({0,m}\\right )$ ，点 $B$ 的广称点是 $C$ ，当 $S{{}_{\\vartriangle BOC}}=2$ ，求点 $B$ 的坐标；（3） $M\\left ({t,2t}\\right )$ ，点 $C\\left ({-1,0}\\right )$ ， $D\\left ({-2,1}\\right )$ ，点 $E$ 是线段 $CD$ 上一点，对于在以 $O$ 为中心，四边垂直或平行于坐标轴，边长为 $4\\sqrt {3}$ 的正方形边上存在点 $E$ 的广称点，直接写出 $t$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1）点 $A\\left ({-2,-3}\\right )$ 的广称点坐标是 $\\left ({3,7}\\right )$ ；（2） $\\left ({0,2}\\right )$ 或 $\\left ({0,-2}\\right )$ ；（3） $4-2\\sqrt {3}\\leqslant t\\leqslant 5-2\\sqrt {3}$ ， $\\sqrt {3}+1\\leqslant t\\leqslant \\frac {2\\sqrt {3}+3}{2}$ ．",
+    "values": [
+     "（1）点 $A\\left ({-2,-3}\\right )$ 的广称点坐标是 $\\left ({3,7}\\right )$ ；（2） $\\left ({0,2}\\right )$ 或 $\\left ({0,-2}\\right )$ ；（3） $4-2\\sqrt {3}\\leqslant t\\leqslant 5-2\\sqrt {3}$ ， $\\sqrt {3}+1\\leqslant t\\leqslant \\frac {2\\sqrt {3}+3}{2}$ ．"
+    ],
+    "expected": "（1）点 $A\\left ({-2,-3}\\right )$ 的广称点坐标是 $\\left ({3,7}\\right )$ ；（2） $\\left ({0,2}\\right )$ 或 $\\left ({0,-2}\\right )$ ；（3） $4-2\\sqrt {3}\\leqslant t\\leqslant 5-2\\sqrt {3}$ ， $\\sqrt {3}+1\\leqslant t\\leqslant \\frac {2\\sqrt {3}+3}{2}$ ．",
+    "reference": "（1）点 $A\\left ({-2,-3}\\right )$ 的广称点坐标是 $\\left ({3,7}\\right )$ ；（2） $\\left ({0,2}\\right )$ 或 $\\left ({0,-2}\\right )$ ；（3） $4-2\\sqrt {3}\\leqslant t\\leqslant 5-2\\sqrt {3}$ ， $\\sqrt {3}+1\\leqslant t\\leqslant \\frac {2\\sqrt {3}+3}{2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据题意，得 $M\\left ({2,-1}\\right )$ ，这里 $a=2{\\rm{>}}0,b=-1{\\rm{<}}{{0}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∵ $A\\left ({-2,-3}\\right )$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $A^{′}{\\left ({-2+2,-3-1}\\right )}$ 即 $A^{′}{\\left ({0,-4}\\right )}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $Q\\left ({3-0,3+4}\\right )$ 即 $Q\\left ({3,7}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴点 $A\\left ({-2,-3}\\right )$ 的广称点坐标是 $Q\\left ({3,7}\\right )$ ."
+    },
+    {
+     "step": 6,
+     "text": "（2）解：根据题意，得 $M\\left ({1,2}\\right )$ ，这里 $a=1{\\rm{>}}0,b=2{\\rm{>}}{{0}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵点 $B\\left ({0,m}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $OB=\\left |{m}\\right |$ ， $B^{′}{\\left ({1,m+2}\\right )}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $C\\left ({3-1,3-m-2}\\right )$ 即 $C\\left ({2,1-m}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $S{{}_{\\vartriangle BOC}}=2$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {1}{2}OB·\\left |{x{{}_{C}}}\\right |=2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\frac {1}{2}\\times 2\\times \\left |{m}\\right |=2$ 即 $\\left |{m}\\right |=2$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得 $m=2$ 或 $m=\\mathrm{-}2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴点 $B$ 的坐标为 $\\left ({0,2}\\right )$ 或 $\\left ({0,-2}\\right )$ ．"
+    },
+    {
+     "step": 15,
+     "text": "（3）解：∵点 $C(-1,0)$ ， $D(-2,1)$ ，"
+    },
+    {
+     "step": 16,
+     "text": "设 $CD$ 解析式为 $y=kx+b$ ，"
+    },
+    {
+     "step": 17,
+     "text": "根据题意，得 $\\begin{cases}-k+b=0\\\\-2k+b=1\\end{cases}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "解得 $\\begin{cases}\\begin{matrix}k=-1\\\\b=-1\\end{matrix}\\end{cases}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $y{\\rm{=}}-x-{{1}}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵点 $E$ 是线段 $CD$ 上一点，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $E\\left ({k,-k-1}\\right )$ ，且 $-2\\leqslant k\\leqslant -1,0\\leqslant -k-1\\leqslant 1$"
+    },
+    {
+     "step": 22,
+     "text": "∴ $-2\\leqslant k\\leqslant -1,0\\leqslant -k-1\\leqslant 1$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵以 $O$ 为中心，四边垂直或平行于坐标轴，边长为 $4\\sqrt {3}$ 的正方形 $NFGH$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $N\\left ({-2\\sqrt {3},2\\sqrt {3}}\\right )$ ， $F\\left ({-2\\sqrt {3},-2\\sqrt {3}}\\right )$ ， $G\\left ({2\\sqrt {3},-2\\sqrt {3}}\\right )$ ， $H\\left ({2\\sqrt {3},2\\sqrt {3}}\\right )$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∵ $M\\left ({t,2t}\\right )$ ，"
+    },
+    {
+     "step": 27,
+     "text": "当 ${\\rm{t}}\\geqslant 0$ 时，这里 $a=t,b=2{\\rm{t}}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵点 $E\\left ({k,-k-1}\\right )$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $E^{′}{\\left ({k+t,-k-1+2t}\\right )}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $Q\\left ({3-k-t,4+k-2t}\\right )$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $4+k-2t=-2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $k=-4-2\\sqrt {3}+2t$"
+    },
+    {
+     "step": 33,
+     "text": "∴ $-2\\leqslant -4-2\\sqrt {3}+2t\\leqslant -1$"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\sqrt {3}+1\\leqslant t\\leqslant \\frac {2\\sqrt {3}+3}{2}$ ；"
+    },
+    {
+     "step": 35,
+     "text": "∵ $3-k-t=2\\sqrt {3}$"
+    },
+    {
+     "step": 36,
+     "text": "∴ $k=3-2\\sqrt {3}-t$"
+    },
+    {
+     "step": 37,
+     "text": "∴ $-2\\leqslant 3-2\\sqrt {3}-t\\leqslant -1$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $4-2\\sqrt {3}\\leqslant t\\leqslant 5-2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "综上所述， $t$ 的取值范围为 $4-2\\sqrt {3}\\leqslant t\\leqslant 5-2\\sqrt {3}$ 或 $\\sqrt {3}+1\\leqslant t\\leqslant \\frac {2\\sqrt {3}+3}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "几何变换——平移综合题",
+    "knowledge_points": [
+     "几何变换——平移综合题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

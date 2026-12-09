@@ -1,0 +1,129 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b27794796ebd4d7ea6236aef82c8394d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $▱ABCD$ 中，点 $E$ 、 $F$ 分别在边 $AD$ 、 $BC$ 上，且 $\\angle ABE=\\angle CDF$ ．（1）探究四边形 $BEDF$ 的形状，并说明理由；​​​​​​​‌（2）连接 $AC$ ，分别交 $BE$ 、 $DF$ 于点 $G$ 、 $H$ ，连接 $BD$ 交 $AC$ 于点 $O$ ．若 $\\frac {AG}{OG}=\\frac {2}{3}$ ， $AE=4$ ，求 $BC$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）平行四边形，见解析；（2）16",
+    "values": [
+     "（1）平行四边形，见解析；（2）16"
+    ],
+    "expected": "（1）平行四边形，见解析；（2）16",
+    "reference": "（1）平行四边形，见解析；（2）16"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）四边形 $BEDF$ 为平行四边形．"
+    },
+    {
+     "step": 3,
+     "text": "理由如下："
+    },
+    {
+     "step": 4,
+     "text": "∵四边形 $ABCD$ 为平行四边形"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ABC=\\angle ADC$"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\angle ABE=\\angle CDF$"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle EBF=\\angle EDF$"
+    },
+    {
+     "step": 8,
+     "text": "∵四边形 $ABCD$ 为平行四边形"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AD//BC$"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle EDF=\\angle DFC=\\angle EBF$"
+    },
+    {
+     "step": 11,
+     "text": "∴ $BE//DF$"
+    },
+    {
+     "step": 12,
+     "text": "∵ $AD//BC$"
+    },
+    {
+     "step": 13,
+     "text": "∴四边形 $BEDF$ 为平行四边形"
+    },
+    {
+     "step": 14,
+     "text": "（2）设 $AG=2a$ ，∵ $\\frac {AG}{OG}=\\frac {2}{3}$"
+    },
+    {
+     "step": 15,
+     "text": "∴ $OG=3a$ ， $AO=5a$"
+    },
+    {
+     "step": 16,
+     "text": "∵四边形 $ABCD$ 为平行四边形"
+    },
+    {
+     "step": 17,
+     "text": "∴ $AO=CO=5a$ ， $AC=10a$ ， $CG=8a$"
+    },
+    {
+     "step": 18,
+     "text": "∵ $AD//BC$"
+    },
+    {
+     "step": 19,
+     "text": "$\\angle AGE=\\angle CGB,\\angle AEG=\\angle CBG,\\angle EAG=\\angle BCG$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $ΔAGE∽ΔCGB$"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\frac {AE}{BC}=\\frac {AG}{GC}=\\frac {1}{4}$"
+    },
+    {
+     "step": 22,
+     "text": "∵ $AE=4$"
+    },
+    {
+     "step": 23,
+     "text": "∴ $BC=16$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两组对角分别相等的四边形是平行四边形",
+    "knowledge_points": [
+     "两组对角分别相等的四边形是平行四边形",
+     "相似三角形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

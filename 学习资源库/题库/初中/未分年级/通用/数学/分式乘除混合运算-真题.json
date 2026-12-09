@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d95366b014d988f71d213cf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$${{a}^{2}}-a=7$$，则代数式$$\\frac{a-1}{a+2}\\centerdot \\frac{{{a}^{2}}-4}{{{a}^{2}}-2a+1}\\div \\frac{1}{{{a}^{2}}-1}$$的值是（~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{7}{2}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$\\frac{a-1}{a+2}\\cdot \\frac{{{a}^{2}}-4}{{{a}^{2}}-2a+1}\\div \\frac{1}{{{a}^{2}}-1}$$  $$=\\frac{a-1}{a+2}\\cdot \\frac{(a+2)(a-2)}{{{(a-1)}^{2}}}\\cdot (a+1)(a-1)$$  $$=(a+1)(a-2)$$  $$={{a}^{2}}-a-2$$  $$=7-2$$  $$=5$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式乘除混合运算",
+    "knowledge_points": [
+     "分式乘除混合运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

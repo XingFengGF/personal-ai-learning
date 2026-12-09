@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:a55bcf568aeb4c4d9268840b08447d01",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$${{m}^{2}}+m-1=0$$，那么代数式$${{m}^{3}}+2{{m}^{2}}-1997$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1997$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-1997$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1996$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-1996$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$${{m}^{2}}+m-1=0$$，  所以$${{m}^{2}}+m=1$$，  所以$${{m}^{3}}+2{{m}^{2}}-1997$$$$=m({{m}^{2}}+m)+{{m}^{2}}-1997$$$$=m+{{m}^{2}}-1997$$$$=1-1997$$$$=-1996$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整式乘除化简求值-整体代入化简求值",
+    "knowledge_points": [
+     "整式乘除化简求值-整体代入化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b0bce0ae6539425da7a3187b448e9adb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$x+y=-1$$，则$${{x}^{4}}+5{{x}^{3}}y+{{x}^{2}}y+8{{x}^{2}}{{y}^{2}}+x{{y}^{2}}+5x{{y}^{3}}+{{y}^{4}}$$的值等于（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$3$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$${{x}^{4}}+5{{x}^{3}}y+{{x}^{2}}y+8{{x}^{2}}{{y}^{2}}+x{{y}^{2}}+5x{{y}^{3}}+{{y}^{4}}$$  $$=({{x}^{4}}+2{{x}^{2}}{{y}^{2}}+{{y}^{4}})+(5{{x}^{3}}y+5x{{y}^{3}})+6{{x}^{2}}{{y}^{2}}+{{x}^{2}}y+x{{y}^{2}}$$  $$={{({{x}^{2}}+{{y}^{2}})}^{2}}+5xy({{x}^{2}}+{{y}^{2}})+6{{x}^{2}}{{y}^{2}}+{{x}^{2}}y+x{{y}^{2}}$$  $$=({{x}^{2}}+{{y}^{2}}+2xy)({{x}^{2}}+{{y}^{2}}+3xy)+xy(x+y)$$  $$={{(x+y)}^{2}}({{x}^{2}}+{{y}^{2}}+3xy)+xy(x+y)$$  $$={{x}^{2}}+{{y}^{2}}+3xy-xy$$  $$={{x}^{2}}+{{y}^{2}}+2xy$$  $$={{(x+y)}^{2}}=1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "整式乘除化简求值-整体代入化简求值",
+    "knowledge_points": [
+     "整式乘除化简求值-整体代入化简求值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

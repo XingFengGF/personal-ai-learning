@@ -1,0 +1,463 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac50a74ed448af014efdff86131c36",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知有如下一组$$x$$，$$y$$和$$z$$的单项式：  $$7{{x}^{3}}{{z}^{2}}$$，$$8{{x}^{3}}y$$，$$\\frac{1}{2}{{x}^{2}}yz$$，$$-3x{{y}^{2}}z$$，$$9{{x}^{4}}yz$$，$$z{{y}^{2}}$$，$$-\\frac{1}{5}xyz$$，$$9{{y}^{3}}z$$，$$x{{z}^{2}}y$$，$$0.3{{z}^{3}}$$  我们用下面的方法确定它们的先后次序：对任意两个单项式，先看$$x$$的幂次，规定$$x$$的幂次高的单项式排在$$x$$的幂次低的单项式的前面；再看$$y$$的幂次．规定$$y$$的幂次高的排在$$y$$的幂次低的前面；再看$$z$$的幂次，规定$$z$$的幂次高的排在$$z$$的幂次低的前面．将这组单项式按上述法则排序，那么$$9{{y}^{3}}z$$应排在（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "第$$2$$位"
+    },
+    {
+     "key": "B",
+     "text": "第$$4$$位"
+    },
+    {
+     "key": "C",
+     "text": "第$$6$$位"
+    },
+    {
+     "key": "D",
+     "text": "第$$8$$位"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "按照题意把这几个单项式排列如下：  $$9{{x}^{4}}zy$$，$$8{{x}^{3}}y$$，$$7{{x}^{3}}{{z}^{2}}$$，$$\\frac{1}{2}{{x}^{2}}yz$$，$$-3x{{y}^{2}}z$$，$$-\\frac{1}{5}xyz$$，$$x{{z}^{2}}y$$，$$9{{y}^{3}}z$$，$$z{{y}^{2}}$$，$$3{{z}^{3}}$$，$$0$$．  ∴$$9{{y}^{3}}z$$应排在第$$8$$位．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814db3e529014dd125654f5317",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一次函数$$y=({{m}^{2}}-4)x+(1-m)$$和$$y=(m+2)x+({{m}^{2}}-3)$$的图象分别与$$y$$轴交于点$$P$$和$$Q$$，这两点关于$$x$$轴对称，则$$m$$的值是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$或$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$或$$-1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-1$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "一次函数$$y=({{m}^{2}}-4)x+(1-m)$$的图象与$$y$$轴的交点$$P$$为$$(0,1-m)$$，  一次函数$$y=(m+2)x+({{m}^{2}}-3)$$的图象与$$y$$轴的交点$$Q$$为$$(0,{{m}^{2}}-3)$$，  因为$$P$$和$$Q$$关于$$x$$轴对称，  所以$$1-m+{{m}^{2}}-3=0$$，  解得$${{m}_{1}}=2$$，$${{m}_{2}}=-1$$．  又因为两个函数都是一次函数，  所以$${{m}^{2}}-4\\ne 0$$且$$m+2\\ne 0$$，  所以$$m=2$$不合题意，舍去，  所以$$m=-1$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:0465e7938e634c3f87d9dd27426112c5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$a$$，$$b$$，$$c$$是非零有理数，且$$a+b+c=0$$，那么$$\\frac{a}{\\textbar a\\textbar}+\\frac{b}{\\textbar b\\textbar}+\\frac{c}{\\textbar c\\textbar}+\\frac{abc}{\\textbar abc\\textbar}$$的所有可能的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$或$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$或$$-2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$0$$或$$-2$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$a+b+c=0$$且$$a$$、$$b$$、$$c$$均$$\\ne 0$$，  ∴$$a$$、$$b$$、$$c$$三数符号为两正一负或两负一正，  不妨设，  ①$$a$$，$$b$$为正，$$c$$为负，此时$$abc$$为负：  $$\\frac{a}{\\left\\textbar{} a \\right\\textbar}+\\frac{b}{\\left\\textbar{} b \\right\\textbar}+\\frac{c}{\\left\\textbar{} c \\right\\textbar}+\\frac{abc}{\\left\\textbar{} abc \\right\\textbar}$$  $$=1+1+(-1)+(-1)$$  $$=0$$．  ②$$a$$，$$b$$为负，$$c$$为正，此时$$abc$$为正，  $$\\frac{a}{\\left\\textbar{} a \\right\\textbar}+\\frac{b}{\\left\\textbar{} b \\right\\textbar}+\\frac{c}{\\left\\textbar{} c \\right\\textbar}+\\frac{abc}{\\left\\textbar{} abc \\right\\textbar}$$  $$=-1+(-1)+1+1$$  $$=0$$．  综上原式$$=0$$，故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:4f0830a901d84618a08517b3535cf5e7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$p=\\sqrt[3]{7a+1}+\\sqrt[3]{7b+1}+\\sqrt[3]{7c+1}+\\sqrt[3]{7d+1}$$，其中$$a$$、$$b$$、$$c$$、$$d$$是正实数，且$$a+b+c+d=1$$，则．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$p\\textgreater5$$"
+    },
+    {
+     "key": "B",
+     "text": "$$p\\textless{}5$$"
+    },
+    {
+     "key": "C",
+     "text": "$$p\\textless{}4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$p=5$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$a$$、$$b$$、$$c$$、$$d$$是正实数，且$$a+b+c+d=1$$，  ∴$$0\\textless{}a\\textless{}1$$，  ∴$$a\\textgreater{{a}^{2}}\\textgreater{{a}^{3}}$$，  ∴$$7a+1=a+3a+3a+1\\textgreater{{a}^{3}}+3{{a}^{2}}+3a+1={{(a+1)}^{3}}$$，  ∴$$\\sqrt[3]{7a+1}\\textgreater\\sqrt[3]{{{(a+1)}^{3}}}=a+1$$，  同理$$\\sqrt[3]{7b+1}\\textgreater b+1\\sqrt[3]{7c+1}\\textgreater c+1\\sqrt[3]{7d+1}\\textgreater d+1$$，  ∴$$p=\\sqrt[3]{7a+1}+\\sqrt[3]{7b+1}+\\sqrt[3]{7c+1}+\\sqrt[3]{7d+1}$$，  $$\\textgreater a+1+b+1+c+1+d+1$$，  $$=a+b+c+d+4=5$$，  ∴$$p\\textgreater5$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b0060b5d894f42f392614af886ad7646",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "凸$$n$$边形（$$n\\geqslant 4$$）中，不算两个最大的内角，其余内角的和为$$1100{}^{}\\circ $$，则$$n$$等于．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$12$$"
+    },
+    {
+     "key": "B",
+     "text": "$$11$$"
+    },
+    {
+     "key": "C",
+     "text": "$$10$$或$$9$$"
+    },
+    {
+     "key": "D",
+     "text": "$$10$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为，在四边形中，两个最大的内角的和大于等于$$180{}^{}\\circ $$，  所以，凸$$n$$边形（$$n\\geqslant 4$$）中，两个最大的内角和也大于等于$$180{}^{}\\circ $$，同时小于$$360{}^{}\\circ $$，  设两个最大的内角的和为$$k{}^{}\\circ $$，则$$1100+180\\leqslant 1100+k=(n-2)\\times 180 ~\\textless{} ~1100+360$$，  所以$$7\\frac{1}{9}\\leqslant n-2 ~\\textless{} ~8\\frac{1}{9}$$，$$9\\frac{1}{9}\\leqslant n ~\\textless{} ~10\\frac{1}{9}$$，$$n=10$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:45401202750b4d4b8a3a2a44553606ae",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若非零自然数$$a$$，$$b$$的最大公约数与最小公倍数之和恰等于$$a$$，$$b$$的乘积，则$${{\\left( \\frac{{{a}^{2}}{{b}^{2}}}{{{a}^{2}}+{{b}^{2}}} \\right)}^{10}}=$$（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1024$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2104$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2016$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$a$$，$$b$$的最大公约数是$$c$$，  则它们的最小公倍数为$$c\\cdot \\frac{a}{c}\\cdot \\frac{b}{c}=\\frac{ab}{c}$$，  由题意，得$$c+\\frac{ab}{c}=ab$$，  ∴$$ab=\\frac{{{c}^{2}}}{c-1}$$．  若$$c$$为奇数，则$${{c}^{2}}$$为奇数，$$c-1$$为偶数，$$\\frac{{{c}^{2}}}{c-1}$$不是整数，舍去．  若$$c$$为偶数，则$${{c}^{2}}$$为偶数，$$c-1$$为奇数，当且仅当$$c=2$$时，$$\\frac{{{c}^{2}}}{c-1}$$为整数．  ∴$$ab=\\frac{{{2}^{2}}}{2-1}=4$$．  又∵$$a$$，$$b$$均为正整数，且它们的最大公约数为$$2$$，  ∴$$a=b=2$$，  ∴$${{\\left( \\frac{{{a}^{2}}{{b}^{2}}}{{{a}^{2}}+{{b}^{2}}} \\right)}^{10}}={{\\left( \\frac{16}{8} \\right)}^{10}}={{2}^{10}}=1024$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:88fabe6565814b01ad8464e9ae5e0538",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个正方形纸片，用剪刀沿一条不过任何顶点的直线将其剪成两部分，拿出其中一部分，再沿一条不过任何顶点的直线将其剪成两部分．又从得到的三部分中拿出其中之一，还是沿一条不过任何顶点的直线将其剪成两部分\\ldots\\ldots 如此下去，最后得到了$$34$$个六十二边形和一些多边形纸片，则至少要剪的刀数是（  ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2004$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2005$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2006$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2007$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意，用剪刀沿不过顶点的直线剪成两部分时，每剪开一次，使得各部分的内角和增加$$360{}^{}\\circ $$．于是，剪过$$k$$次后，可得$$\\left( k+1 \\right)$$个多边形，这些多边形的内角和为$$\\left( k+1 \\right)\\times 360{}^{}\\circ $$．  ∵这$$\\left( k+1 \\right)$$个多边形中有$$34$$个六十二边形，它们的内角和为$$34\\times \\left( 62-2 \\right)\\times 180{}^{}\\circ =34\\times 60\\times 180{}^{}\\circ $$，其余多边形有$$\\left( k+1 \\right)-34=k-33$$（个），而这些多边形的内角和不少于$$\\left( k-33 \\right)\\times 180{}^{}\\circ $$，  ∴$$\\left( k+1 \\right)\\times 360{}^{}\\circ \\geqslant 34\\times 60\\times 180{}^{}\\circ +\\left( k-33 \\right)\\times 180{}^{}\\circ $$，  解得$$k\\geqslant 2005$$．  当我们按如下的方式剪$$2005$$刀时，可以得到符合条件的结论．先从正方形上剪下$$1$$个三角形，得到$$1$$个三角形和$$1$$个五边形；再在五边形上剪下$$1$$个三角形，得到$$2$$个三角形和$$1$$个六边形\\ldots\\ldots 如此下去，剪了$$58$$刀后，得到$$58$$个三角形和$$1$$个六十二边形．再取出$$33$$个三角形，在每个三角形上剪一刀，又可得到$$33$$个三角形和$$33$$个四边形，对这$$33$$个四边形，按上述正方形的剪法，再各剪$$58$$刀，便得到$$33$$个六十二边形和$$33\\times 58$$个三角形．于是共剪了$$55+33+33\\times 58=2005$$（刀）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:cd83f936829647f4b3ac78d69e8eaaad",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一三角形的三边长分别是$$a$$，$$b$$，$$c$$（$$a$$，$$b$$，$$c$$都是质数）且$$a+b+c=16$$，则此三角形是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "直角三角形"
+    },
+    {
+     "key": "B",
+     "text": "等腰三角形"
+    },
+    {
+     "key": "C",
+     "text": "等边三角形"
+    },
+    {
+     "key": "D",
+     "text": "直角三角形或等腰三角形"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$a$$，$$b$$，$$c$$均为质数且$$a+b+c=16$$，所以$$a$$，$$b$$，$$c$$中有一数为$$2$$，设$$a=2$$，则$$b+c=14$$，  所以$$\\textbar b-c\\textbar\\textless{}2$$．从而有$$\\textbar b-c\\textbar=0$$或$$\\textbar b-c\\textbar=1$$．当$$\\textbar b-c\\textbar=1$$时，$$b$$，$$c$$均不是整数，不合题意．因  此，只有$$\\textbar b-c\\textbar=0$$，即$$a=2$$，$$b=c=7$$，所以三角形是等腰三角形．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac50a751148307015114e61a5503ff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将$$n$$个球放在$$100$$个箱子中（箱子里可以不放球）．若无论怎样放都有$$4$$个箱子里的球的个数相同，则$$n$$的最大值是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$1616$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1689$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2689$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2616$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "假设可以使得每$$4$$个箱子里的球个数完全相同，那么此时最少有$$3\\times (0+1+2+\\cdots +32)+33=1617$$个球，于是所求的$$n$$的最大值为$$1616$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "推理论证能力",
+    "knowledge_points": [
+     "推理论证能力"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

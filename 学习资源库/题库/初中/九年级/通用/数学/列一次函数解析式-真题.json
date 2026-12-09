@@ -1,0 +1,738 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f81acccce96744aeb8a5c414531f05ff",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图①，直线y=﹣ $\\sqrt {3}$ x+8 $\\sqrt {3}$ 与x轴交于点A，与直线y= $\\sqrt {3}$ x交于点B，点P为AB边的中点，作PC⊥OB与点C，PD⊥OA于点D．（1）填空：点A坐标为，点B的坐标为，∠CPD度数为；​​​​​​​‌（2）如图②，若点M为线段OB上的一动点，将直线PM绕点P按逆时针方向旋转，旋转角与∠AOB相等，旋转后的直线与x轴交于点N，试求MB•AN的值；（3）在（2）的条件下，当MB＜2时（如图③），试证明：MN=DN﹣MC；（4）在（3）的条件下，设MB=t，MN=s，直接写出s与t的函数表达式．",
+   "options": [],
+   "answer": {
+    "value": "（1）（8，0），（4，4 $\\sqrt {3}$ ），120°．（2）16；（3）证明见解析；（4）S= $\\frac {16}{t}$ +t﹣4（0＜t＜2）．",
+    "values": [
+     "（1）（8，0），（4，4 $\\sqrt {3}$ ），120°．（2）16；（3）证明见解析；（4）S= $\\frac {16}{t}$ +t﹣4（0＜t＜2）．"
+    ],
+    "expected": "（1）（8，0），（4，4 $\\sqrt {3}$ ），120°．（2）16；（3）证明见解析；（4）S= $\\frac {16}{t}$ +t﹣4（0＜t＜2）．",
+    "reference": "（1）（8，0），（4，4 $\\sqrt {3}$ ），120°．（2）16；（3）证明见解析；（4）S= $\\frac {16}{t}$ +t﹣4（0＜t＜2）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）如图①中，"
+    },
+    {
+     "step": 3,
+     "text": "对于直线y=﹣ $\\sqrt {3}$ x+8 $\\sqrt {3}$ ，令y=0，解得x=8，可得A（8，0），"
+    },
+    {
+     "step": 4,
+     "text": "由 $\\begin{cases}y=-\\sqrt {3}x+8\\sqrt {3}\\\\y=\\sqrt {3}x\\end{cases}$ ，解得 $\\begin{cases}x=4\\\\y=4\\sqrt {3}\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴B（4，4 $\\sqrt {3}$ ），"
+    },
+    {
+     "step": 6,
+     "text": "∴tan∠BOA= $\\frac {4\\sqrt {3}}{4}{\\rm{=}}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠BOA=60°，"
+    },
+    {
+     "step": 8,
+     "text": "∵PC⊥OB与点C，PD⊥OA于点D，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠PCO=∠PDO=90°，"
+    },
+    {
+     "step": 10,
+     "text": "∴∠CPD=120°，"
+    },
+    {
+     "step": 11,
+     "text": "故答案为（8，0），（4，4 $\\sqrt {3}$ ），120°．"
+    },
+    {
+     "step": 12,
+     "text": "（2）如图②中，"
+    },
+    {
+     "step": 14,
+     "text": "∵OA=OB=8，∠AOB=60°，"
+    },
+    {
+     "step": 15,
+     "text": "∴△AOB是等边三角形，"
+    },
+    {
+     "step": 16,
+     "text": "∴AB=OA=OB=8，∠OBA=∠OAB=60°，"
+    },
+    {
+     "step": 17,
+     "text": "∴PA=PB=4，"
+    },
+    {
+     "step": 18,
+     "text": "∵∠APM=∠APN+∠MPN=∠PMB+∠PBM，"
+    },
+    {
+     "step": 19,
+     "text": "∵∠MPN=∠PBM=60°，"
+    },
+    {
+     "step": 20,
+     "text": "∴∠APN=∠PMB，"
+    },
+    {
+     "step": 21,
+     "text": "∴△PAN∽△MBP，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\frac {AN}{BP}=\\frac {PA}{BM}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴MB•AN=4×4=16．"
+    },
+    {
+     "step": 24,
+     "text": "（3）如图③中，在DO上截取DK=MC，连接OP．"
+    },
+    {
+     "step": 26,
+     "text": "∵OB=OA，PB=PA，"
+    },
+    {
+     "step": 27,
+     "text": "∴∠POB=∠POA，"
+    },
+    {
+     "step": 28,
+     "text": "∵PC⊥OB与点C，PD⊥OA于点D，"
+    },
+    {
+     "step": 29,
+     "text": "∴PC=PD，∵∠PCM=∠PDK=90°，MC=DK，"
+    },
+    {
+     "step": 30,
+     "text": "∴△PCM≌△PDK，"
+    },
+    {
+     "step": 31,
+     "text": "∴PM=PK，∠CPM=∠DPK，"
+    },
+    {
+     "step": 32,
+     "text": "∴∠MPK=∠CPD=120°，"
+    },
+    {
+     "step": 33,
+     "text": "∵∠MPN=60°，"
+    },
+    {
+     "step": 34,
+     "text": "∴∠MPN=∠KPN=60°，∵PN=PN，"
+    },
+    {
+     "step": 35,
+     "text": "∴△PNM≌△PNK，"
+    },
+    {
+     "step": 36,
+     "text": "∴MN=KN=DN﹣DK=DN﹣CM．"
+    },
+    {
+     "step": 37,
+     "text": "（4）如图③中，由（2）可知：AN= $\\frac {16}{t}$ ，易知BC=AD=2，"
+    },
+    {
+     "step": 38,
+     "text": "∵MN=DN﹣CM，"
+    },
+    {
+     "step": 39,
+     "text": "∴MN=（AN﹣AD）﹣（BC﹣BM），"
+    },
+    {
+     "step": 40,
+     "text": "∴S= $\\frac {16}{t}$ ﹣2﹣（2﹣t）= $\\frac {16}{t}$ +t﹣4（0＜t＜2）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列一次函数解析式",
+    "knowledge_points": [
+     "列一次函数解析式",
+     "相似三角形的判定与性质综合",
+     "相似三角形的综合问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8ac47790dcef43bf8888e4ca5abb2c2f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，已知，在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABC$ 中， $\\angle C=90{}\\degree ,AC=4,BC=3$ ，点D在AB上，且 $BD=\\frac {15}{4}$ ，点P，Q分别从点D，B出发沿线段 $DB,BC$ 向终点B，C匀速移动，P，Q两点同时出发，同时到达终点．设 $BQ=x,AP=y$ ．(1)求 $AD$ 的值．(2)求y关于x的函数表达式．(3)如图2，过点P作 $PE\\bot AC$ 于点E，连结PQ，EQ．①当 $PQ\\bot EQ$ 时，求x的值．②过D作 $DF\\bot BC$ 于点F，作点F关于 $EQ$ 的对称点 $F^{′}$ ，当点 $F^{′}$ 落在 $\\mathrm{△}PQB$ 的内部（不包括边界）时，则x的取值范围为（请直接写出答案）．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {5}{4}$(2) $y=\\frac {5}{4}x+\\frac {5}{4}$(3)① $x=\\frac {21}{11}$ ；② $\\frac {9}{7}<x<\\frac {9}{4}$",
+    "values": [
+     "(1) $\\frac {5}{4}$(2) $y=\\frac {5}{4}x+\\frac {5}{4}$(3)① $x=\\frac {21}{11}$ ；② $\\frac {9}{7}<x<\\frac {9}{4}$"
+    ],
+    "expected": "(1) $\\frac {5}{4}$(2) $y=\\frac {5}{4}x+\\frac {5}{4}$(3)① $x=\\frac {21}{11}$ ；② $\\frac {9}{7}<x<\\frac {9}{4}$",
+    "reference": "(1) $\\frac {5}{4}$(2) $y=\\frac {5}{4}x+\\frac {5}{4}$(3)① $x=\\frac {21}{11}$ ；② $\\frac {9}{7}<x<\\frac {9}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because \\angle C=90{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore AB=\\sqrt {AC{^{2}}+BC{^{2}}}=\\sqrt {4{^{2}}+3{^{2}}}=5$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $AD=AB-BD=5-\\frac {15}{4}=\\frac {5}{4}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）∵由P，Q两点同时出发，同时到达终点，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\frac {DP}{BQ}=\\frac {BD}{BC}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\frac {DP}{x}=\\frac {\\frac {15}{4}}{3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore DP=\\frac {5}{4}x$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore AP=AD+DP=\\frac {5}{4}x+\\frac {5}{4}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore y=\\frac {5}{4}x+\\frac {5}{4}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "（3）①如图，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $PE\\bot AE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle AEP=\\angle CEP=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $PE=AP\\cdot \\sin A=AP\\cdot \\frac {3}{5}=\\frac {3}{5}\\left ({\\frac {5}{4}x+\\frac {5}{4}}\\right )=\\frac {3}{4}\\left ({x+1}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$AE=AP\\cdot {\\cos}A=\\frac {4}{5}AP=x+1$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore CE=AC-AE=4-\\left ({x+1}\\right )=3-x$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because CQ=BC-BQ=3-x$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $CE=CQ$ ，即 $\\vartriangle CEQ$ 是等腰直角三角形，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore EQ=\\sqrt {2}\\left ({3-x}\\right )$ ， $\\angle CEQ=45{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle PEQ=45{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $PQ=EQ$ ，即 $\\vartriangle PEQ$ 是等腰直角三角形，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $PE=\\sqrt {2}EQ=6-2x$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $6-2x=\\frac {3}{4}\\left ({x+1}\\right )$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $x=\\frac {21}{11}$ ；"
+    },
+    {
+     "step": 25,
+     "text": "②作 $QG\\bot AB$ 于G，"
+    },
+    {
+     "step": 27,
+     "text": "在 $RT\\vartriangle BQG$ 中，"
+    },
+    {
+     "step": 28,
+     "text": "$BG=BQ\\cdot {\\cos}B=\\frac {3}{5}x$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$QG=BQ\\cdot \\sin B=\\frac {4}{5}x$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore PG=AB-AP-BG=5-\\frac {5}{4}\\left ({x+1}\\right )-\\frac {3}{5}x=\\frac {15}{4}-\\frac {37}{20}x$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore PQ{^{2}}={\\left({\\frac {4}{5}x}\\right)^{2}}+{\\left({\\frac {15}{4}-\\frac {37}{20}x}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\because BF=BD\\cdot {\\cos}B=\\frac {15}{4}\\times \\frac {3}{5}=\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore x<\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 34,
+     "text": "由（2）得："
+    },
+    {
+     "step": 35,
+     "text": "$CE=CQ$"
+    },
+    {
+     "step": 36,
+     "text": "$\\because \\angle C=90{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "$\\therefore \\angle CQE=\\angle CEQ=45{}\\degree $ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore $ 当 $\\angle EQP>\\angle CQE$ ，且 $FQ<PQ$ 时，点 $F^{′}$ 在 $△EPQ$ 的内部，"
+    },
+    {
+     "step": 39,
+     "text": "此时 $\\angle PQB<90{}\\degree $ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore \\begin{cases}\\frac {5}{3}x>\\frac {15}{4}-\\frac {5}{4}x\\\\\\frac {9}{4}-x<\\sqrt {{\\left({\\frac {4}{5}x}\\right)^{2}}+{\\left({\\frac {15}{4}-\\frac {37}{20}x}\\right)^{2}}}\\end{cases}$ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore x>\\frac {9}{7}$ ，"
+    },
+    {
+     "step": 42,
+     "text": "又 $\\because x<\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore \\frac {9}{7}<x<\\frac {9}{4}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列一次函数解析式",
+    "knowledge_points": [
+     "列一次函数解析式",
+     "解直角三角形",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7863570e2c6041a1a48f6b7d2cdba3ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "Rt△ABC在直角坐标系内的位置如图所示，反比例函数 $y=\\frac {k}{x}(k\\ne 0)$ 在第一象限内的图象与BC边交于点D（4，m），与AB边交于点E（2，n），△BDE的面积为2．（1）求m与n的数量关系；​​​​​​​‌（2）当tan∠BAC＝ $\\frac {1}{2}$ 时，求反比例函数的解析式和直线AB的解析式；（3）设P是线段AB边上的点，在（2）的条件下，是否存在点P，以B，C，P为顶点的三角形与△EDB相似？若存在，求出此时点P的坐标；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）n＝2m；（2）当 $y=\\frac {4}{x}$ ， $y=\\frac {1}{2}x+1$ ；（3）存在，点P的坐标为 $(1,\\frac {3}{2})$ ； $(\\frac {8}{5},\\frac {9}{5})$ ．",
+    "values": [
+     "（1）n＝2m；（2）当 $y=\\frac {4}{x}$ ， $y=\\frac {1}{2}x+1$ ；（3）存在，点P的坐标为 $(1,\\frac {3}{2})$ ； $(\\frac {8}{5},\\frac {9}{5})$ ．"
+    ],
+    "expected": "（1）n＝2m；（2）当 $y=\\frac {4}{x}$ ， $y=\\frac {1}{2}x+1$ ；（3）存在，点P的坐标为 $(1,\\frac {3}{2})$ ； $(\\frac {8}{5},\\frac {9}{5})$ ．",
+    "reference": "（1）n＝2m；（2）当 $y=\\frac {4}{x}$ ， $y=\\frac {1}{2}x+1$ ；（3）存在，点P的坐标为 $(1,\\frac {3}{2})$ ； $(\\frac {8}{5},\\frac {9}{5})$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵D（4，m）、E（2，n）在反比例函数y＝ $\\frac {k}{x}$ 的图象上，"
+    },
+    {
+     "step": 2,
+     "text": "∴4m＝k，2n＝k，"
+    },
+    {
+     "step": 3,
+     "text": "整理，得n＝2m；"
+    },
+    {
+     "step": 4,
+     "text": "（2）如图1，过点E作EH⊥BC，垂足为H．"
+    },
+    {
+     "step": 6,
+     "text": "在Rt△BEH中，tan∠BEH＝tan∠A＝ $\\frac {1}{2}$ ，EH＝2，所以BH＝1．"
+    },
+    {
+     "step": 7,
+     "text": "因此D（4，m），E（2，2m），B（4，2m+1）．"
+    },
+    {
+     "step": 8,
+     "text": "已知 $\\vartriangle BDE$ 的面积为2，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {1}{2}$BD•EH＝ $\\frac {1}{2}$ （m+1）×2＝2，"
+    },
+    {
+     "step": 10,
+     "text": "所以解得m＝1．"
+    },
+    {
+     "step": 11,
+     "text": "因此D（4，1），E（2，2），B（4，3）．"
+    },
+    {
+     "step": 12,
+     "text": "因为点D（4，1）在反比例函数y＝ $\\frac {k}{x}$ 的图象上，"
+    },
+    {
+     "step": 13,
+     "text": "所以k＝4．"
+    },
+    {
+     "step": 14,
+     "text": "因此反比例函数的解析式为： $y=\\frac {4}{x}$ ．"
+    },
+    {
+     "step": 15,
+     "text": "设直线AB的解析式为y＝kx+b，代入B（4，3）、E（2，2），"
+    },
+    {
+     "step": 16,
+     "text": "得 $\\begin{cases}4k+b=3\\\\2k+b=2\\end{cases}$"
+    },
+    {
+     "step": 17,
+     "text": "解得： $\\begin{cases}k=\\frac {1}{2}\\\\b=1\\end{cases}$"
+    },
+    {
+     "step": 18,
+     "text": "因此直线AB的函数解析式为： $y=\\frac {1}{2}x+1$ ．"
+    },
+    {
+     "step": 19,
+     "text": "（3）如图2，作EH⊥BC于H，PF⊥BC于F，"
+    },
+    {
+     "step": 21,
+     "text": "当 $\\mathrm{△}BED∽\\mathrm{△}BPC$ 时， $\\frac {BE}{BP}$ ＝ $\\frac {BD}{BC}$ ＝ $\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\frac {BH}{BF}$ ＝ $\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵BH＝1，"
+    },
+    {
+     "step": 24,
+     "text": "∴BF=$\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴CF＝ $\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\frac {3}{2}$ ＝ $\\frac {1}{2}$x+1，x＝1，"
+    },
+    {
+     "step": 27,
+     "text": "点P的坐标为（1， $\\frac {3}{2}$ ）；"
+    },
+    {
+     "step": 28,
+     "text": "如图3，"
+    },
+    {
+     "step": 30,
+     "text": "当 $\\mathrm{△}BED∽\\mathrm{△}BCP$ 时， $\\frac {BE}{BC}$ ＝ $\\frac {BD}{BP}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "EH＝2，BH＝1，由勾股定理，BE＝ $\\sqrt {5}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\frac {\\sqrt {5}}{3}$ ＝ $\\frac {2}{BP}$ ，BP＝ $\\frac {6\\sqrt {5}}{5}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "同理可得： $\\frac {BH}{BF}$ ＝ $\\frac {BE}{BP}$ ，BH＝1，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore $BF＝ $\\frac {6}{5}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴CF＝ $\\frac {9}{5}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\frac {9}{5}$ ＝ $\\frac {1}{2}x+1$ ，x＝ $\\frac {8}{5}$ ，"
+    },
+    {
+     "step": 37,
+     "text": "点P的坐标为（ $\\frac {8}{5}$ ， $\\frac {9}{5}$ ）"
+    },
+    {
+     "step": 38,
+     "text": "点P的坐标为（1， $\\frac {3}{2}$ ）；（ $\\frac {8}{5}$ ， $\\frac {9}{5}$ ）"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列一次函数解析式",
+    "knowledge_points": [
+     "列一次函数解析式",
+     "反比例函数系数k的几何意义及应用",
+     "反比例函数综合",
+     "相似三角形的实际应用",
+     "正切"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6c8f18ef0bf845398cf9499b514bb35e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $Rt\\vartriangle ABC$ 中， $\\angle ACB=90{}^\\circ $ ， $AC=6$ ， $BC=8$ ，点 $D$ 为斜边 $AB$ 的中点， $ED\\bot AB$ ，交边 $BC$ 于点 $E$ ，点 $P$ 为射线 $AC$ 上的动点，点 $Q$ 为边 $BC$ 上的动点，且运动过程中始终保持 $PD\\bot QD$ ．（1）求证： $△ADP\\sim △EDQ$ ；​​​​​​​‌（2）设 $AP=x$ ， $BQ=y$ ，求 $y$ 关于 $x$ 的函数解析式，并写出该函数的定义域；（3）连接 $PQ$ ，交线段 $ED$ 于点 $F$ ，当 $\\vartriangle PDF$ 为等腰三角形时，求线段 $AP$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2） $y=\\frac {25}{4}-\\frac {3}{4}x\\left ({0\\leqslant x\\leqslant \\frac {25}{3}}\\right )$ ；（3） $\\frac {25}{6}$ 或 $\\frac {5}{3}$",
+    "values": [
+     "（1）证明见解析；（2） $y=\\frac {25}{4}-\\frac {3}{4}x\\left ({0\\leqslant x\\leqslant \\frac {25}{3}}\\right )$ ；（3） $\\frac {25}{6}$ 或 $\\frac {5}{3}$"
+    ],
+    "expected": "（1）证明见解析；（2） $y=\\frac {25}{4}-\\frac {3}{4}x\\left ({0\\leqslant x\\leqslant \\frac {25}{3}}\\right )$ ；（3） $\\frac {25}{6}$ 或 $\\frac {5}{3}$",
+    "reference": "（1）证明见解析；（2） $y=\\frac {25}{4}-\\frac {3}{4}x\\left ({0\\leqslant x\\leqslant \\frac {25}{3}}\\right )$ ；（3） $\\frac {25}{6}$ 或 $\\frac {5}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\because $   $PD\\bot QD$ ， $ED\\bot AB$"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle A=\\angle DEQ$ ， $\\angle ADP=\\angle EDQ$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $△ADP\\sim △EDQ$ ．"
+    },
+    {
+     "step": 4,
+     "text": "（2） $\\because $  $△ADP\\sim △EDQ$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\frac {EQ}{AP}=\\frac {ED}{AD}$"
+    },
+    {
+     "step": 6,
+     "text": "又 $\\because $ 点 $D$ 为斜边 $AB$ 的中点，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $AD=BD$  ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\frac {EQ}{AP}=\\frac {ED}{AD}=\\frac {ED}{BD}$"
+    },
+    {
+     "step": 9,
+     "text": "又 $\\because $  $ED\\bot AB$"
+    },
+    {
+     "step": 10,
+     "text": "在 $Rt\\vartriangle BDE$  中"
+    },
+    {
+     "step": 11,
+     "text": "${\\tan}B{\\rm{=}}\\frac {ED}{BD}=\\frac {ED}{AD}=\\frac {EQ}{AP}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "又 $\\because $  ${\\tan}B{\\rm{=}}\\frac {AC}{BC}=\\frac {DE}{BD}=\\frac {6}{8}$ ，由勾股定理得：BC=10"
+    },
+    {
+     "step": 13,
+     "text": "$\\because $D为AB中点，"
+    },
+    {
+     "step": 14,
+     "text": "∴BD=5，DE= $\\frac {15}{4}$ ，由勾股定理得：BE= $\\frac {25}{4}$"
+    },
+    {
+     "step": 15,
+     "text": "$\\because $  $AP=x$ ，"
+    },
+    {
+     "step": 16,
+     "text": "可得 $EQ=\\frac {3}{4}x$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$BQ=BE-EQ$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$y=\\frac {25}{4}-\\frac {3}{4}x\\left ({0\\leqslant x\\leqslant \\frac {25}{3}}\\right )$ ．"
+    },
+    {
+     "step": 19,
+     "text": "（3） ${\\tan}\\angle FPD=\\frac {DQ}{DP}=\\frac {ED}{AD}=\\frac {ED}{BD}={\\tan}B$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $\\angle FPD=\\angle B$ ，"
+    },
+    {
+     "step": 21,
+     "text": "又∵ $\\angle PDF=\\angle BDQ$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $△PDF\\sim △BDQ$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\vartriangle PDF$ 为等腰三角形时， $\\mathrm{△}BDQ$ 亦为等腰三角形．"
+    },
+    {
+     "step": 24,
+     "text": "若 $DQ=BQ$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\frac {\\frac {1}{2}BD}{BQ}={\\cos}B$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\frac {\\frac {5}{2}}{\\frac {25}{4}-\\frac {3}{4}x}=\\frac {4}{5}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "解得 $x=\\frac {25}{6}$ ．"
+    },
+    {
+     "step": 28,
+     "text": "若 $BD=BQ$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\frac {25}{4}-\\frac {3}{4}x=5$ ，"
+    },
+    {
+     "step": 30,
+     "text": "解得 $x=\\frac {5}{3}$ ．"
+    },
+    {
+     "step": 31,
+     "text": "③若 $DQ=BD$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\angle B+\\angle DQB+\\angle BDQ=2\\angle B+\\angle BDQ<180{}^\\circ $ ，此种情况舍去．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "列一次函数解析式",
+    "knowledge_points": [
+     "列一次函数解析式",
+     "等腰三角形的判定与性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

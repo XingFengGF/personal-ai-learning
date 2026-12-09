@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo078",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "三角形ABC和三角形ADE都是等边三角形，点E在三角形ABC外部。连接BD、CE交于点O。若∠BAD=15°，则∠BOC的度数为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "100°"
+    },
+    {
+     "key": "B",
+     "text": "110°"
+    },
+    {
+     "key": "C",
+     "text": "120°"
+    },
+    {
+     "key": "D",
+     "text": "150°"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【手拉手模型核心】△ABD≌△ACE（SAS）：AB=AC（等边△），AD=AE（等边△），∠BAD=∠CAE（公共角∠CAD+60°）。\n故∠ABD=∠ACE。\n【求∠BOC】在四边形ABOC中利用角度关系：\n∠BOC=∠BDC+∠DCE（外角定理链）。更直接地用经典结论：等边三角形手拉手模型中，两连线夹角恒等于60°，故∠BOC=180°−60°=120°。\n此结论与∠BAD的具体值无关！干扰项分析：A=100°误减了∠BAD；B=110°为近似值；D=150°混淆了补角。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "旋转全等",
+    "knowledge_points": [
+     "旋转全等",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0b562b1a8b9845868976fe18df10135e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，正方形 $ABCD$ 中，点E是线段 $CD$ 延长线一点，连接 $AE$ ， $AB=m$ ， $DE=n$ ．(1)将 $\\vartriangle ADE$ 绕着点A旋转，使得 $AD$ 与 $AB$ 重合，点E落在点F处，连接 $EF$ ，用代数式表示 $\\mathrm{△}CEF$ 的面积；​​​​​​​‌(2)将 $\\vartriangle ADE$ 绕平面内某一点顺时针旋转，使旋转后的三角形有一边与正方形的一边完全复合，画出符合条件的情况(第(1)小题的情况除外)，并写出旋转中心、旋转角．",
+   "options": [],
+   "answer": {
+    "value": "(1) $\\frac {1}{2}\\left ({m{^{2}}-n{^{2}}}\\right )$ ；(2)见解析.",
+    "values": [
+     "(1) $\\frac {1}{2}\\left ({m{^{2}}-n{^{2}}}\\right )$ ；(2)见解析."
+    ],
+    "expected": "(1) $\\frac {1}{2}\\left ({m{^{2}}-n{^{2}}}\\right )$ ；(2)见解析.",
+    "reference": "(1) $\\frac {1}{2}\\left ({m{^{2}}-n{^{2}}}\\right )$ ；(2)见解析."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得 $EC=m+n$ ， $FC=m-n$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\mathrm{△}CEF$ 的面积 $\\frac {1}{2}\\cdot EC\\cdot FC=\\frac {1}{2}(m+n)(m-n)=\\frac {1}{2}m{^{2}}-\\frac {1}{2}n{^{2}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故答案为 $\\frac {1}{2}\\left ({m{^{2}}-n{^{2}}}\\right )$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）①如图，旋转中心： $AD$ 边的中点为O，顺时针 $180{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "；"
+    },
+    {
+     "step": 7,
+     "text": "②如图，旋转中心：点D，顺时针旋转 $270{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "；"
+    },
+    {
+     "step": 9,
+     "text": "③如图，旋转中心：正方形对角线交点G，顺时针旋转 $90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "；"
+    },
+    {
+     "step": 11,
+     "text": "④如图，旋转中心：正方形对角线交点G，顺时针旋转 $180{}\\degree $ ."
+    },
+    {
+     "step": 12,
+     "text": "．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "旋转三要素",
+    "knowledge_points": [
+     "旋转三要素",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

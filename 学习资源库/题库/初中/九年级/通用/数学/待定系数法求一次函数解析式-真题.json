@@ -1,0 +1,1109 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1e7aba5e5e71456ab23006bc4faed618",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某厂按用户需求生产一种产品，成本每件20万元，规定每件售价不低于成本，且不高于40万元。​​​​​​​‌经市场调查，每年的销售量y（件）与每件售价x（万元）满足一次函数关系，部分数据如下表：售价x（万元/件）253035销售量y（件）504030（1）求y与x之间的函数表达式；（2）设商品每年的总利润为W（万元），求W与x之间的函数表达式（利润=收入-成本）；（3）试说明（2）中总利润W随售价x的变化而变化的情况，并指出售价为多少万元时获得最大利润，最大利润是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=-2x+100$ ；（2） $W=-2x{^{2}}+140x-2000$ ；（3）见解析",
+    "values": [
+     "（1） $y=-2x+100$ ；（2） $W=-2x{^{2}}+140x-2000$ ；（3）见解析"
+    ],
+    "expected": "（1） $y=-2x+100$ ；（2） $W=-2x{^{2}}+140x-2000$ ；（3）见解析",
+    "reference": "（1） $y=-2x+100$ ；（2） $W=-2x{^{2}}+140x-2000$ ；（3）见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）设 $y=kx+b$ ，"
+    },
+    {
+     "step": 2,
+     "text": "则 $\\begin{cases}50=25k+b\\\\40=30k+b\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore {\\rm{k}}=-2,\\quad b=100$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore y=-2x+100(20\\leqslant x\\leqslant 40)$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2） $W=(-2x+100)(x-20)$  $=-2x{^{2}}+140x-2000$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（3） $W=-2\\left ({x{^{2}}-70x}\\right )-2000$"
+    },
+    {
+     "step": 7,
+     "text": "$=-2(x-35){^{2}}+2450-2000$"
+    },
+    {
+     "step": 8,
+     "text": "$=-2(x-35){^{2}}+450$"
+    },
+    {
+     "step": 9,
+     "text": "∴①当 $20\\mathrm{\\leqslant }x\\mathrm{\\leqslant }35$ 时，W随x增大而增大．"
+    },
+    {
+     "step": 10,
+     "text": "②当 $35<x\\leqslant 40$ 时，W随x增大而减小．"
+    },
+    {
+     "step": 11,
+     "text": "∴当 $x=35$ 时， $W{{}_{\\max }}=450$ ．"
+    },
+    {
+     "step": 12,
+     "text": "答：售价为35万元时获得最大利润，最大利润是450万元．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "待定系数法求一次函数解析式",
+    "knowledge_points": [
+     "待定系数法求一次函数解析式",
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a3260f3d99514779a422c6a948d81a95",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "超市销售一种水果，进价为20元/件，经过市场调查发现，该水果的日销售量 $y$ （件）与当天的销售单价 $x$ （元/件）是一次函数关系，其销售单价、日销售量的三组对应数值如表：销售单件（元/件）203040日销售量（件）400300200(1)求 $y$ 与 $x$ 的关系式；​​​​​​​‌(2)求该水果每天获得的利润 $w$ （元）的最大值；(3)春节前夕，批发商调整进货价格，该水果的进价变为 $m$ 元，该超市每天的销量与当天的销售单价的关系不变，该超市为了不亏本，至少需按25元/件销售，而物价部门规定，销售单价不超过41元/件，在实际销售过程中，发现该水果每天获得的利润随 $x$ 的增大而增大，求 $m$ 的最小值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-10x+600$(2)4000元(3)22元",
+    "values": [
+     "(1) $y=-10x+600$(2)4000元(3)22元"
+    ],
+    "expected": "(1) $y=-10x+600$(2)4000元(3)22元",
+    "reference": "(1) $y=-10x+600$(2)4000元(3)22元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设 $y$ 与 $x$ 的关系式为 $y=kx+b\\left ({k\\ne 0}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "根据题意，将点 $\\left ({20,400}\\right )$ 、 $\\left ({30,300}\\right )$ 代入，"
+    },
+    {
+     "step": 3,
+     "text": "可得 $\\begin{cases}400=20k+b\\\\300=30k+b\\end{cases}$ ，解得 $\\begin{cases}k=-10\\\\b=600\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $y$ 与 $x$ 的关系式为 $y=-10x+600$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）根据题意，该水果每天获得的利润"
+    },
+    {
+     "step": 6,
+     "text": "$w=\\left ({x-20}\\right )y=\\left ({x-20}\\right )\\left ({-10x+600}\\right )=-10{\\left({x-40}\\right)^{2}}+4000$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $a=-10<0$"
+    },
+    {
+     "step": 8,
+     "text": "∴当 $x=40$ 时，该水果每天获得的利润 $w$ 取最大值，最大值为4000元；"
+    },
+    {
+     "step": 9,
+     "text": "（3）由题意，可得 $w=\\left ({x-m}\\right )\\left ({-10x+600}\\right )=-10x{^{2}}+\\left ({600+10m}\\right )x-600m$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵ $a=-10<0$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴抛物线开口向下，对称轴为直线 $x=-\\frac {600+10m}{2\\times \\left ({-10}\\right )}=\\frac {m}{2}+30$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵在实际销售过程中，发现该商品每天获得的利润随的增大而增大，且 $25\\leqslant x\\leqslant 41$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\frac {m}{2}+30\\geqslant 41$ ，解得 $m\\geqslant 22$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $m$ 最小值为22．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "待定系数法求一次函数解析式",
+    "knowledge_points": [
+     "待定系数法求一次函数解析式",
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:62017f5066f44503b63ed7949c06e25d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，已知抛物线的顶点为M(2，-4)，且过点A(-1，5)，连接AM交x轴于点B．(1)求这条抛物线的解析式；​​​​​​​‌(2)求点B的坐标；(3)设点P(x，y)是抛物线在x轴下方、顶点左方一段上的动点，连接PO，过以P为顶角顶点、PO为腰的等腰三角形的另一顶点C作x轴的垂线交直线AM于点D，连结PD，设△PCD的面积为S，求S与x之间的函数关系式；(4)在上述动点P(x，y)中，是否存在使 $S{{}_{\\Delta PCD}}$ =2的点?若存在，求点P的坐标；若不存在，说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=x{^{2}}-4x$ ；（2） $B(\\frac {2}{3},0)$ ；（3） $S=\\begin{cases}-3x{^{2}}+x\\,(0<x<\\frac {1}{3})\\\\3x{^{2}}-x\\,(\\frac {1}{3}<x<2)\\end{cases}$ ；（4）存在动点P，使 $S=2$ ，此时P点坐标为（1，－3）．",
+    "values": [
+     "（1） $y=x{^{2}}-4x$ ；（2） $B(\\frac {2}{3},0)$ ；（3） $S=\\begin{cases}-3x{^{2}}+x\\,(0<x<\\frac {1}{3})\\\\3x{^{2}}-x\\,(\\frac {1}{3}<x<2)\\end{cases}$ ；（4）存在动点P，使 $S=2$ ，此时P点坐标为（1，－3）．"
+    ],
+    "expected": "（1） $y=x{^{2}}-4x$ ；（2） $B(\\frac {2}{3},0)$ ；（3） $S=\\begin{cases}-3x{^{2}}+x\\,(0<x<\\frac {1}{3})\\\\3x{^{2}}-x\\,(\\frac {1}{3}<x<2)\\end{cases}$ ；（4）存在动点P，使 $S=2$ ，此时P点坐标为（1，－3）．",
+    "reference": "（1） $y=x{^{2}}-4x$ ；（2） $B(\\frac {2}{3},0)$ ；（3） $S=\\begin{cases}-3x{^{2}}+x\\,(0<x<\\frac {1}{3})\\\\3x{^{2}}-x\\,(\\frac {1}{3}<x<2)\\end{cases}$ ；（4）存在动点P，使 $S=2$ ，此时P点坐标为（1，－3）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）设抛物线的解析式为y＝a(x﹣h)^{2}+k（a≠0），"
+    },
+    {
+     "step": 2,
+     "text": "∵顶点为M（2，﹣4），"
+    },
+    {
+     "step": 3,
+     "text": "∴y＝a(x﹣2)^{2}﹣4，"
+    },
+    {
+     "step": 4,
+     "text": "∵根据抛物线过点A（﹣1，5），"
+    },
+    {
+     "step": 5,
+     "text": "∴5＝a(﹣1﹣2)^{2}﹣4，"
+    },
+    {
+     "step": 6,
+     "text": "解得：a＝1，"
+    },
+    {
+     "step": 7,
+     "text": "∴y＝(x﹣2)^{2}﹣4＝x^{2}﹣4x，"
+    },
+    {
+     "step": 8,
+     "text": "∴这条抛物线的解析式为y＝x^{2}﹣4x；"
+    },
+    {
+     "step": 9,
+     "text": "（2）设直线AM的解析式为y＝kx+b（k≠0），"
+    },
+    {
+     "step": 10,
+     "text": "把M（2，﹣4），A（﹣1，5）两点代入，"
+    },
+    {
+     "step": 11,
+     "text": "得 $\\begin{cases}2k+b=-4\\\\-k+b=5\\end{cases}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "解得 $\\begin{cases}k=-3\\\\b=2\\end{cases}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "故直线AM的解析式为y＝﹣3x+2，"
+    },
+    {
+     "step": 14,
+     "text": "令y＝0，解得x＝ $\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "故B点坐标为（ $\\frac {2}{3}$ ，0）；"
+    },
+    {
+     "step": 16,
+     "text": "（3）点P（x，y）是抛物线在x轴下方、对称轴左侧部分上的点，"
+    },
+    {
+     "step": 17,
+     "text": "当0＜x＜ $\\frac {1}{3}$ 时，"
+    },
+    {
+     "step": 18,
+     "text": "设P（x，x^{2}﹣4x），"
+    },
+    {
+     "step": 19,
+     "text": "∵以PO、PC为腰的等腰三角形的另一顶点C在x轴上，"
+    },
+    {
+     "step": 20,
+     "text": "∴C的坐标是（2x，0），"
+    },
+    {
+     "step": 21,
+     "text": "∵CD⊥x轴，"
+    },
+    {
+     "step": 22,
+     "text": "∴D（2x，﹣6x+2），"
+    },
+    {
+     "step": 23,
+     "text": "∴CD＝|﹣6x+2|＝﹣6x+2，h＝2x﹣x＝x，"
+    },
+    {
+     "step": 24,
+     "text": "∴S_{△}_{PCD}＝ $\\frac {1}{2}$ ×（﹣6x+2）×x＝﹣3x^{2}+x．"
+    },
+    {
+     "step": 25,
+     "text": "当 $\\frac {1}{3}$ ＜x＜2时，"
+    },
+    {
+     "step": 26,
+     "text": "设P（x，x^{2}﹣4x），"
+    },
+    {
+     "step": 27,
+     "text": "∵以PO、PC为腰的等腰三角形的另一顶点C在x轴上，"
+    },
+    {
+     "step": 28,
+     "text": "∴C的坐标是（2x，0），"
+    },
+    {
+     "step": 29,
+     "text": "∵CD⊥x轴，"
+    },
+    {
+     "step": 30,
+     "text": "∴D（2x，﹣6x+2），"
+    },
+    {
+     "step": 31,
+     "text": "∴CD＝|﹣6x+2|＝6x﹣2，h＝2x﹣x＝x，"
+    },
+    {
+     "step": 32,
+     "text": "∴S_{△}_{PCD}＝ $\\frac {1}{2}$ ×（6x﹣2）×x＝3x^{2}﹣x．"
+    },
+    {
+     "step": 33,
+     "text": "∴S＝ $\\begin{cases}-3x{^{2}}+x\\left ({0<x<\\frac {1}{3}}\\right )\\\\3x{^{2}}-x\\left ({\\frac {1}{3}<x<2}\\right )\\end{cases}$ ；"
+    },
+    {
+     "step": 34,
+     "text": "（4）s＝2代入（3）中函数的解析式即可得"
+    },
+    {
+     "step": 35,
+     "text": "2＝﹣3x^{2}+x或2＝3x^{2}﹣x，"
+    },
+    {
+     "step": 36,
+     "text": "当2＝﹣3x^{2}+x，方程的△＜0，方程无解；"
+    },
+    {
+     "step": 37,
+     "text": "当2＝3x^{2}﹣x，解得：x_{1}＝1，x_{2}＝﹣ $\\frac {2}{3}$ ，"
+    },
+    {
+     "step": 38,
+     "text": "当x＝1时y＝x^{2}﹣4x＝﹣3，即抛物线上的P点坐标为（1，﹣3）时，s＝2成立；"
+    },
+    {
+     "step": 39,
+     "text": "当x＝﹣ $\\frac {2}{3}$ ＜0（舍去），"
+    },
+    {
+     "step": 40,
+     "text": "∴存在动点P，使S＝2，此时P点坐标为（1，﹣3）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "待定系数法求一次函数解析式",
+    "knowledge_points": [
+     "待定系数法求一次函数解析式",
+     "等腰三角形的性质",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6ef38e024c1f417a8ccdb2397f32e650",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，将矩形纸片 $OABC$ 放在平面直角坐标系中，O为坐标原点．点A在y轴上，点C在x轴上， $OA，OB$ 的长是 $x{^{2}}-16x+60=0$ 的两个根，P是边 $AB$ 上的一点，将 $\\mathrm{△}OAP$ 沿 $OP$ 折叠，使点A落在 $OB$ 上的点Q处．（1）求点B的坐标；​​​​​​​‌（2）求直线 $PQ$ 的解析式；（3）点M在直线 $OP$ 上，点N在直线 $PQ$ 上，是否存在点M，N，使以A，C．M，N为顶点的四边形是平行四边形？若存在，请直接写出点N的坐标；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $B\\left ({8，6}\\right )$ ；（2）直线 $PQ$ 解析式为 $y=-\\frac {4}{3}x+10$ ；（3）存在；N的坐标为 $\\left ({6，2}\\right )$ 或 $\\left ({-\\frac {18}{5}，\\frac {74}{5}}\\right )$ 或 $\\left ({\\frac {48}{5}，-\\frac {14}{5}}\\right )$",
+    "values": [
+     "（1） $B\\left ({8，6}\\right )$ ；（2）直线 $PQ$ 解析式为 $y=-\\frac {4}{3}x+10$ ；（3）存在；N的坐标为 $\\left ({6，2}\\right )$ 或 $\\left ({-\\frac {18}{5}，\\frac {74}{5}}\\right )$ 或 $\\left ({\\frac {48}{5}，-\\frac {14}{5}}\\right )$"
+    ],
+    "expected": "（1） $B\\left ({8，6}\\right )$ ；（2）直线 $PQ$ 解析式为 $y=-\\frac {4}{3}x+10$ ；（3）存在；N的坐标为 $\\left ({6，2}\\right )$ 或 $\\left ({-\\frac {18}{5}，\\frac {74}{5}}\\right )$ 或 $\\left ({\\frac {48}{5}，-\\frac {14}{5}}\\right )$",
+    "reference": "（1） $B\\left ({8，6}\\right )$ ；（2）直线 $PQ$ 解析式为 $y=-\\frac {4}{3}x+10$ ；（3）存在；N的坐标为 $\\left ({6，2}\\right )$ 或 $\\left ({-\\frac {18}{5}，\\frac {74}{5}}\\right )$ 或 $\\left ({\\frac {48}{5}，-\\frac {14}{5}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由 $x{^{2}}-16x+60=0$ ，解得 $x=6$ 或 $x=10$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∵ $OA<OB$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $OA=6，OB=10$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵四边形 $OABC$ 是矩形，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle OAB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}AOB$ 中，由勾股定理得 $AB=\\sqrt {OB{^{2}}-OA{^{2}}}=8$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $B\\left ({8，6}\\right )$ ；"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：由折叠的性质可得， $PQ=AP$ ， $OQ=OA=6$ ， $\\angle BQP=90{}^\\circ $ ， $BQ=4$ ，"
+    },
+    {
+     "step": 9,
+     "text": "设 $PQ=AP=x$ ，则 $BP=8-x$ ，"
+    },
+    {
+     "step": 10,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle BPQ$ 中，由勾股定理得 $BP{^{2}}-PQ{^{2}}=BQ{^{2}}$ ，即 ${\\left({8-x}\\right)^{2}}-x{^{2}}=4{^{2}}$ ，解得 $x=3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $P\\left ({3，6}\\right )$ ，"
+    },
+    {
+     "step": 12,
+     "text": "如图，过 $Q$ 作 $QH\\bot OC$ 于 $H$ ，则 $QH/\\mskip-4mu/BC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\vartriangle OHQ∽\\vartriangle OCB$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\frac {OH}{OC}=\\frac {QH}{BC}=\\frac {OQ}{OB}$ ，即 $\\frac {OH}{8}=\\frac {QH}{6}=\\frac {6}{10}$ ，解得 $OH=\\frac {24}{5}$ ， $QH=\\frac {18}{5}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $Q\\left ({\\frac {24}{5}，\\frac {18}{5}}\\right )$ ，"
+    },
+    {
+     "step": 17,
+     "text": "设直线 $PQ$ 的解析式为 $y=kx+b$ ，"
+    },
+    {
+     "step": 18,
+     "text": "将 $P\\left ({3，6}\\right )$ ， $Q\\left ({\\frac {24}{5}，\\frac {18}{5}}\\right )$ 代入得， $\\begin{cases}\\frac {18}{5}=\\frac {24}{5}k+b\\\\6=3k+b\\end{cases}$ ，解得 $\\begin{cases}k=-\\frac {4}{3}\\\\b=10\\end{cases}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $y=-\\frac {4}{3}x+10$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴直线 $PQ$ 的解析式为 $y=-\\frac {4}{3}x+10$ ；"
+    },
+    {
+     "step": 21,
+     "text": "（3）解：存在点M，N，使以A，C．M，N为顶点的四边形是平行四边形，理由如下："
+    },
+    {
+     "step": 22,
+     "text": "由（2）得 $P\\left ({3，6}\\right )$ ，直线 $PQ$ 的解析式为 $y=-\\frac {4}{3}x+10$ ，"
+    },
+    {
+     "step": 23,
+     "text": "设直线 $OP$ 解析式为 $y=kx$ ，"
+    },
+    {
+     "step": 24,
+     "text": "将 $P\\left ({3，6}\\right )$ 代入得 $6=3k$ ，解得 $k=2$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $y=2x$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴直线 $OP$ 解析式为 $y=2x$ ，"
+    },
+    {
+     "step": 27,
+     "text": "设 $M\\left ({m，2m}\\right )$ ， $N\\left ({n，-\\frac {4}{3}n+10}\\right )$ ，"
+    },
+    {
+     "step": 28,
+     "text": "当以A，C．M，N为顶点的四边形是平行四边形时， $A\\left ({0，6}\\right )、C\\left ({8，0}\\right )$ ，"
+    },
+    {
+     "step": 29,
+     "text": "①当 $MN，AC$ 为对角线，则 $MN，AC$ 的中点重合，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\begin{cases}m+n=0+8\\\\2m-\\frac {4}{3}n+10=6+0\\end{cases}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得 $\\begin{cases}m=2\\\\n=6\\end{cases}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $N\\left ({6，2}\\right )$ ；"
+    },
+    {
+     "step": 33,
+     "text": "②当 $MA，NC$ 为对角线，则 $MA，NC$ 的中点重合，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\begin{cases}m+0=n+8\\\\2m+6=-\\frac {4}{3}n+10+0\\end{cases}$ ，"
+    },
+    {
+     "step": 35,
+     "text": "解得 $\\begin{cases}m=\\frac {22}{5}\\\\n=-\\frac {18}{5}\\end{cases}$ ；"
+    },
+    {
+     "step": 36,
+     "text": "∴ $N\\left ({-\\frac {18}{5}，\\frac {74}{5}}\\right )$ ；"
+    },
+    {
+     "step": 37,
+     "text": "③当 $MC，NA$ 为对角线，则 $MC，NA$ 的中点重合，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\begin{cases}m+8=0+n\\\\2m+0=-\\frac {4}{3}n+10+6\\end{cases}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "解得 $\\begin{cases}m=\\frac {8}{5}\\\\n=\\frac {48}{5}\\end{cases}$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $N\\left ({\\frac {48}{5}，-\\frac {14}{5}}\\right )$ ．"
+    },
+    {
+     "step": 41,
+     "text": "综上所述，N的坐标为 $\\left ({6，2}\\right )$ 或 $\\left ({-\\frac {18}{5}，\\frac {74}{5}}\\right )$ 或 $\\left ({\\frac {48}{5}，-\\frac {14}{5}}\\right )$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "待定系数法求一次函数解析式",
+    "knowledge_points": [
+     "待定系数法求一次函数解析式",
+     "矩形的性质",
+     "相似三角形的判定与性质综合",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b7279165e0e84f2da89956c60d7ace36",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在直角坐标系中，点 $A\\left ({2,m}\\right )$ 在直线 $y=2x-\\frac {5}{2}$ 上，过点A的直线交y轴于点 $B\\left ({0,3}\\right )$ ．(1)求m的值和直线 $AB$ 的函数表达式．(2)若点 $P\\left ({t,y{{}_{1}}}\\right )$ 在线段 $AB$ 上，点 $Q\\left ({t-1,y{{}_{2}}}\\right )$ 在直线 $y=2x-\\frac {5}{2}$ 上，求 $y{{}_{1}}-y{{}_{2}}$ 的最大值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)→，；(2)",
+    "values": [
+     "(1)→，；(2)"
+    ],
+    "expected": "(1)→，；(2)",
+    "reference": "(1)→，；(2)"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：把点代入，得．设直线的函数表达式为，把点，代入得，解得，∴直线 $AB$ 的函数表达式为 $y=-\\frac {3}{4}x+3$ ．"
+    },
+    {
+     "step": 2,
+     "text": "（2）解：∵点 $P\\left ({t,y{{}_{1}}}\\right )$ 在线段 $AB$ 上，点 $Q\\left ({t-1,y{{}_{2}}}\\right )$ 在直线 $y=2x-\\frac {5}{2}$ 上，∴ $y{{}_{1}}=-\\frac {3}{4}t+3\\left ({0\\leqslant t\\leqslant 2}\\right )$ ， $y{{}_{2}}=2\\left ({t-1}\\right )-\\frac {5}{2}=2t-\\frac {9}{2}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $y{{}_{1}}-y{{}_{2}}=-\\frac {3}{4}t+3-\\left ({2t-\\frac {9}{2}}\\right )=-\\frac {11}{4}t+\\frac {15}{2}$ ．∵ $k=-\\frac {11}{4}<0$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $y{{}_{1}}-y{{}_{2}}$ 的值随 $x$ 的增大而减小，∴当 $t=0$ 时， $y{{}_{1}}-y{{}_{2}}$ 的最大值为 $\\frac {15}{2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "待定系数法求一次函数解析式",
+    "knowledge_points": [
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8d6b8f229a7149dbbac9d081cc5aa203",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "综合与实践某商家销售一批具有中国传统文化意义的水杯，已知每个水杯的成本为20元，当地物价部门规定，该水杯的单价最高不超过40元．在销售过程中发现，这种水杯的日销售量 $y$ （个）与销售单价 $x$ （元）满足如图所示的一次函数关系．(1)求 $y$ 与 $x$ 的函数关系式．(2)当水杯的销售单价为多少时，该商家获得的利润最大？最大利润是多少元？(3)因原材料价格发生变动．该种水杯的进价变为 $m$ 元，每天的销量与当天的销售单价的关系不变．在实际销售过程中，发现该种水杯每天获得的利润随 $x$ 的增大而增大，求 $m$ 的最小值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1) $y$ 与 $x$ 的关系式为 $y=-2x+100$ ；(2)该商品每天获得的利润 $w$ 的最大值为450元；(3) $m$ 最小值为30．",
+    "values": [
+     "(1) $y$ 与 $x$ 的关系式为 $y=-2x+100$ ；(2)该商品每天获得的利润 $w$ 的最大值为450元；(3) $m$ 最小值为30．"
+    ],
+    "expected": "(1) $y$ 与 $x$ 的关系式为 $y=-2x+100$ ；(2)该商品每天获得的利润 $w$ 的最大值为450元；(3) $m$ 最小值为30．",
+    "reference": "(1) $y$ 与 $x$ 的关系式为 $y=-2x+100$ ；(2)该商品每天获得的利润 $w$ 的最大值为450元；(3) $m$ 最小值为30．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设 $y$ 与 $x$ 的关系式为 $y=kx+b$ ，"
+    },
+    {
+     "step": 2,
+     "text": "将 $\\left ({25,50}\\right ),\\left ({35,30}\\right )$ 代入解析式得，"
+    },
+    {
+     "step": 3,
+     "text": "$\\begin{cases}25k+b=50\\\\35k+b=30\\end{cases}$ ，解得 $\\begin{cases}k=-2\\\\b=100\\end{cases}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore y$ 与 $x$ 的关系式为 $y=-2x+100$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：设商家获得的利润为 $w$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $w=\\left ({x-20}\\right )y$"
+    },
+    {
+     "step": 7,
+     "text": "$=\\left ({x-20}\\right )\\left ({-2x+100}\\right )$"
+    },
+    {
+     "step": 8,
+     "text": "$=-2x{^{2}}+140x-2000$"
+    },
+    {
+     "step": 9,
+     "text": "$=-2{\\left({x-35}\\right)^{2}}+450$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because -2<0$ ， $20\\leqslant x\\leqslant 40$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $ 当 $x=35$ 时， $w$ 有最大值，最大值为450，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 该商品每天获得的利润 $w$ 的最大值为450元；"
+    },
+    {
+     "step": 13,
+     "text": "（3）解：由题意得： $w=\\left ({x-m}\\right )\\left ({-2x+100}\\right )$"
+    },
+    {
+     "step": 14,
+     "text": "$=-2x{^{2}}+\\left ({100+2m}\\right )x-100m$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because -2<0$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore $ 抛物线开口向下，对称轴为直线 $x=25+\\frac {m}{2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because $ 水杯的单价最高不超过40元，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $x\\leqslant 40$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because $ 在实际销售过程中，发现该商品每天获得的利润随 $x$ 的增大而增大，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore 25+\\frac {m}{2}\\geqslant 40$ ，"
+    },
+    {
+     "step": 21,
+     "text": "解得： $m\\geqslant 30$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore m$ 最小值为30．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "待定系数法求一次函数解析式",
+    "knowledge_points": [
+     "待定系数法求一次函数解析式",
+     "销售问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5cb5d63c7b7047598b1ad6d25c60a472",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图  $1$ ，在平面直角坐标系中， $Rt\\Delta AOB$ 的直角顶点 $A$ 在第一象限， $OB$ 在 $x$ 轴上， 且 $OB=2\\sqrt {3}$ , $\\mathrm{∠}ABO=30{^{\\circ }}$ ， $OC$ 是 $ΔAOB$ 的角平分线．抛物线 $y=ax{^{2}}+bx$ 过点 $A$ ， $B$ ，点  $P$ 在直线 $AB$  上方的抛物线上，连接 $PA$ ， $PB$ ， $PC$ ．（1）填空：抛物线解析式为，直线 $AB$ 解析式为；​​​​​​​‌（2）当 $\\angle APC=\\angle ABP$ 时，求 $\\frac {PB}{PC}$ 的值；（3）如图 $2$ ，作 $CD\\mathrm{⊥}x$ 轴于点 $D$ ，连接 $PD$ ，若 $ΔACP$ 与 $\\Delta DCP$ 的面积相等，求点 $P$ 的坐标",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=-\\frac {2}{3}x{^{2}}+\\frac {4\\sqrt {3}}{3}x$ ， $y=-\\frac {\\sqrt {3}}{3}x+2$ ；（2） $\\sqrt {3}$ ；（3） $P\\left ({\\frac {3\\sqrt {3}}{2},\\frac {3}{2}}\\right )$",
+    "values": [
+     "（1） $y=-\\frac {2}{3}x{^{2}}+\\frac {4\\sqrt {3}}{3}x$ ， $y=-\\frac {\\sqrt {3}}{3}x+2$ ；（2） $\\sqrt {3}$ ；（3） $P\\left ({\\frac {3\\sqrt {3}}{2},\\frac {3}{2}}\\right )$"
+    ],
+    "expected": "（1） $y=-\\frac {2}{3}x{^{2}}+\\frac {4\\sqrt {3}}{3}x$ ， $y=-\\frac {\\sqrt {3}}{3}x+2$ ；（2） $\\sqrt {3}$ ；（3） $P\\left ({\\frac {3\\sqrt {3}}{2},\\frac {3}{2}}\\right )$",
+    "reference": "（1） $y=-\\frac {2}{3}x{^{2}}+\\frac {4\\sqrt {3}}{3}x$ ， $y=-\\frac {\\sqrt {3}}{3}x+2$ ；（2） $\\sqrt {3}$ ；（3） $P\\left ({\\frac {3\\sqrt {3}}{2},\\frac {3}{2}}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵ $Rt\\Delta AOB$ ， $OB=2\\sqrt {3}$ , $\\mathrm{∠}ABO=30{^{\\circ }}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴B( $2\\sqrt {3}$ ,0)，A $\\left ({\\frac {\\sqrt {3}}{2},\\frac {3}{2}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "将B( $2\\sqrt {3}$ ,0)，A $\\left ({\\frac {\\sqrt {3}}{2},\\frac {3}{2}}\\right )$ 代入 $y=ax{^{2}}+bx$ ，得"
+    },
+    {
+     "step": 4,
+     "text": "$\\begin{cases}a{\\left({2\\sqrt {3}}\\right)^{2}}+2\\sqrt {3}b=0\\\\a{\\left({\\frac {\\sqrt {3}}{2}}\\right)^{2}}+\\frac {\\sqrt {3}}{2}b=\\frac {3}{2}\\end{cases}$"
+    },
+    {
+     "step": 5,
+     "text": "解得 $\\begin{cases}a=-\\frac {2}{3}\\\\b=\\frac {4}{3}\\sqrt {3}\\end{cases}$"
+    },
+    {
+     "step": 6,
+     "text": "抛物线： $y=-\\frac {2}{3}x{^{2}}+\\frac {4\\sqrt {3}}{3}x$"
+    },
+    {
+     "step": 7,
+     "text": "设直线AB的解析式为：y=kx+c，"
+    },
+    {
+     "step": 8,
+     "text": "将B( $2\\sqrt {3}$ ,0)，A $\\left ({\\frac {\\sqrt {3}}{2},\\frac {3}{2}}\\right )$ 代入y=kx+c，"
+    },
+    {
+     "step": 9,
+     "text": "$\\begin{cases}2\\sqrt {3}k+c=0\\\\\\frac {\\sqrt {3}}{2}k+c=\\frac {3}{2}\\end{cases}$"
+    },
+    {
+     "step": 10,
+     "text": "解得 $\\begin{cases}k=-\\frac {\\sqrt {3}}{3}\\\\c=2\\end{cases}$"
+    },
+    {
+     "step": 11,
+     "text": "直线 $AB$ ： $y=-\\frac {\\sqrt {3}}{3}x+2$"
+    },
+    {
+     "step": 12,
+     "text": "（2）在 $Rt\\Delta AOB$ 中， $\\mathrm{∠}ABO=30{^{\\circ }}$ ， $OB=2\\sqrt {3}$"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore AO=\\sqrt {3}$ ， $AB=3$"
+    },
+    {
+     "step": 14,
+     "text": "$\\because OC$ 平分 $\\angle AOB$"
+    },
+    {
+     "step": 15,
+     "text": "即 $\\angle AOC=30{^{\\circ }}$"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore AC=1$"
+    },
+    {
+     "step": 17,
+     "text": "$\\because \\angle APC=\\angle ABP$ ， $\\angle PAC=\\angle PAB$"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore ΔAPC\\sim ΔABP$"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\frac {AP}{AB}=\\frac {AC}{AP}=\\frac {PC}{BP}$"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore AP{^{2}}=AB\\cdot AC$"
+    },
+    {
+     "step": 21,
+     "text": "即 $AP=\\sqrt {3}$"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore \\frac {BP}{PC}=\\frac {AB}{AP}=\\frac {3}{\\sqrt {3}}=\\sqrt {3}$"
+    },
+    {
+     "step": 23,
+     "text": "（3）作 $PF\\bot x$ 轴于 $F$ 交 $AB$ 于 $E$"
+    },
+    {
+     "step": 24,
+     "text": "作 $PM\\bot AB$ 于 $M$ ， $PN\\bot CD$ 于 $N$"
+    },
+    {
+     "step": 25,
+     "text": "$\\because OC$ 平分 $\\angle AOB$ ， $\\angle OAC=\\angle ODC=90{^{\\circ }}$"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore CA=CD$ ， $OA=OD=\\sqrt {3}$"
+    },
+    {
+     "step": 27,
+     "text": "$\\because S{{}_{ΔACP}}=S{{}_{ΔDCP}}$"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore \\frac {1}{2}AC\\cdot PM=\\frac {1}{2}DC\\cdot PN$"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore PM=PN$"
+    },
+    {
+     "step": 30,
+     "text": "设 $P(t,-\\frac {2}{3}t{^{2}}+\\frac {4\\sqrt {3}}{3})$ ，则 $E(t,-\\frac {\\sqrt {3}}{3}t+2)$"
+    },
+    {
+     "step": 32,
+     "text": "$PN=t-\\sqrt {3}$"
+    },
+    {
+     "step": 33,
+     "text": "$\\hspace{-0.5em}\\begin{array}{l}PM=PE\\cdot {\\sin}60{^{\\circ }}=\\frac {\\sqrt {3}}{2}\\times \\left [-\\frac {2}{3}t{^{2}}+\\frac {4\\sqrt {3}}{3}t-(-\\frac {\\sqrt {3}}{3}t+2)\\right ]\\\\=\\frac {\\sqrt {3}}{2}\\times (-\\frac {2}{3}t{^{2}}+\\frac {5\\sqrt {3}}{3}t-2)\\\\=-\\frac {\\sqrt {3}}{3}t{^{2}}+\\frac {5}{2}t-\\sqrt {3}\\end{array}\\hspace{-0.5em}$"
+    },
+    {
+     "step": 34,
+     "text": "由 $PM=PN$ ，代入解得 $t=0$ （舍去）， $t=\\frac {3\\sqrt {3}}{2}$"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore $ 点 $P\\left ({\\frac {3\\sqrt {3}}{2},\\frac {3}{2}}\\right )$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "待定系数法求一次函数解析式",
+    "knowledge_points": [
+     "待定系数法求一次函数解析式",
+     "相似三角形的判定与性质综合",
+     "正弦",
+     "待定系数法求二次函数解析式"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b17a39c9a2c24192b4940e05d05267cb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $\\odot O$ 的半径为 $4$ ， $\\overset ⌢{{AB}}$ 所对的圆心角 $\\angle AOB=60{}^\\circ $ ， $C$ 为 $\\overset ⌢{{AB}}$ 的中点， $D$ 为半径 $OB$ 上一动点（点 $D$ 不与点 $B$ 重合）． $\\mathrm{△}CDB$ 关于直线 $CD$ 对称的图形为 $\\vartriangle CDE$ ，若点 $E$ 落在半径 $OA$ ， $OB$ ， $\\overset ⌢{{AB}}$ 围成的封闭图形的边界上，则 $CD$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$2$ 或 $2\\sqrt {2}$",
+    "expected": "$2$ 或 $2\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：点 $E$ 落在半径 $OA$ ， $OB$ ， $\\overset ⌢{{AB}}$ 围成的封闭图形的边界上，"
+    },
+    {
+     "step": 2,
+     "text": "①如图所示，点 $E$ 在半径 $OB$ 上，连接 $OC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\mathrm{△}CDB$ 关于直线 $CD$ 对称的图形为 $\\vartriangle CDE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle BDC=\\angle EDC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\angle AOB=60{}^\\circ $ ， $C$ 为 $\\overset ⌢{{AB}}$ 的中点， $\\odot O$ 的半径为 $4$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle COB=30{}^\\circ $ ， $OA=OB=OC=4$ ，"
+    },
+    {
+     "step": 8,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle COD$ 中，"
+    },
+    {
+     "step": 9,
+     "text": "$CD=OC\\centerdot {\\sin}30{}^\\circ =\\frac {1}{2}OC=\\frac {1}{2}\\times 4=2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$OD=OC\\centerdot {\\cos}30{}^\\circ =\\frac {\\sqrt {3}}{2}OC=\\frac {\\sqrt {3}}{2}\\times 4=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$BD=OB-OD=4-2\\sqrt {3}$"
+    },
+    {
+     "step": 12,
+     "text": "∵ $DE=DB$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $OE=OD-DE=2\\sqrt {3}-(4-2\\sqrt {3})=4\\sqrt {3}-4$ ；"
+    },
+    {
+     "step": 14,
+     "text": "②如图所示，当点 $E$ 落在半径 $OA$ 上，以点 $O$ 为原点，以 $OB$ 所在直线为 $x$ 轴，建立平面直角坐标系，连接 $OC,BE,AC$ ，"
+    },
+    {
+     "step": 16,
+     "text": "已知 $OA=OB=OC=4$ ，"
+    },
+    {
+     "step": 17,
+     "text": "根据折叠的性质得， $CE=CB$ ，根据点 $C$ 是 $\\overset ⌢{{AB}}$ 的中点得， $CA=CB$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $CE=CA=CB$ ，过点 $C$ 作 $CF\\bot OA$ 于 $F$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $AF=EF$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∴ $OF=OC\\centerdot {\\cos}30{}^\\circ =4\\times \\frac {\\sqrt {3}}{2}=2\\sqrt {3}$ ，则 $AF=OA-OF=4-2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $OE=OD-DE=2\\sqrt {3}-(4-2\\sqrt {3})=4\\sqrt {3}-4$ ，"
+    },
+    {
+     "step": 22,
+     "text": "由①可知， $C\\left ({2\\sqrt {3},2}\\right )$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴点 $E$ 的横坐标为 $(4\\sqrt {3}-4)\\centerdot {\\cos}60{}^\\circ =(4\\sqrt {3}-4)\\times \\frac {1}{2}=2\\sqrt {3}-2$ ，"
+    },
+    {
+     "step": 24,
+     "text": "纵坐标为 $(4\\sqrt {3}-4)\\centerdot {\\sin}60{}^\\circ =(4\\sqrt {3}-4)\\times \\frac {\\sqrt {3}}{2}=6-2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $E(2\\sqrt {3}-2,6-2\\sqrt {3})$ ，且 $B(4,0)$ ，"
+    },
+    {
+     "step": 26,
+     "text": "设直线 $BE$ 所在直线解析式为 $y=kx+b$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\begin{cases}(2\\sqrt {3}-2)k+b=6-2\\sqrt {3}\\\\4k+b=0\\end{cases}$ ，解得 $\\begin{cases}k=-1\\\\b=4\\end{cases}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴直线 $BE$ 所在直线解析式为 $y=-x+4$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\angle EBD=45{}^\\circ $ ，"
+    },
+    {
+     "step": 30,
+     "text": "∵ $CD\\bot BE$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\angle BDE=2\\angle CDB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $E(2\\sqrt {3}-2,6-2\\sqrt {3})$ ， $C\\left ({2\\sqrt {3},2}\\right )$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $D(2\\sqrt {3}-2,0)$ ，"
+    },
+    {
+     "step": 34,
+     "text": "如图所示，过点 $C$ 作 $CH\\bot OB$ 于点 $H$ ，则 $H(2\\sqrt {3},0)$ ，"
+    },
+    {
+     "step": 36,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△CDH$ 中， $CH=2,DH=2$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $CD=\\sqrt {DH{^{2}}+CH{^{2}}}=\\sqrt {2{^{2}}+2{^{2}}}=2\\sqrt {2}$ ；"
+    },
+    {
+     "step": 38,
+     "text": "综上所述， $CD$ 的长为 $2$ 或 $2\\sqrt {2}$ ．"
+    },
+    {
+     "step": 39,
+     "text": "故此题答案为 $2$ 或 $2\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "待定系数法求一次函数解析式",
+    "knowledge_points": [
+     "待定系数法求一次函数解析式",
+     "解直角三角形",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

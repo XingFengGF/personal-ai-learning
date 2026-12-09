@@ -1,0 +1,111 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:ffc1cf2eec064f0db8feab3fff096881",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示，闭合开关，两只灯泡甲和乙能发光，则关于1、2、3三个学生实验电表（电流表或电压表），下列说法正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "1、2、3都是电流表"
+    },
+    {
+     "key": "B",
+     "text": "1、2、3都是电压表"
+    },
+    {
+     "key": "C",
+     "text": "1、2一定是同类型的表"
+    },
+    {
+     "key": "D",
+     "text": "1和3一定是同类型的表"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "第一种情况：如果把2去掉，这样我们就能看出电路中有两条支路： ${\\rm{L}}{{}_{乙}}$ 与 1串联在一条支路中，所以1就是电流表；  ${\\rm{L}}{{}_{甲}}$ 与3串联在一条支路中，所以3是电流表；2与两个灯泡并联，是电压表． 第二种情况：如果把1和3去掉，这样我们就能看出 ${\\rm{L}}{{}_{甲}}$ 、2、 ${\\rm{L}}{{}_{乙}}$ 在一条支路上，此时电路为串联电路，所以2就是电流表；1因为与灯 ${\\rm{L}}{{}_{甲}}$ 并联，所以是电压表；3与灯 ${\\rm{L}}{{}_{乙}}$ 并联，所以是电压表． 由此分析可知：1、2、3是电流表，还是电压表，取决于灯泡的连接方式，但1、3一定是同类型的表．故选D．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电压表的使用",
+    "knowledge_points": [
+     "电压表的使用",
+     "电流表的使用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:dcd019d079484bdb9ee09e8f63c8970e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "亲爱的同学们，请你用应用所学的物理知识尝试回答下列问题：(1)初中阶段学习了很多测量仪器，其中测量电压的仪器名称是：，测量液体体积的仪器名称是：。​​​​​​​‌(2)①如图所示，其中甲为数字显示电流表(单位为A)，乙为学生用电流表，相比而言数字显示电流表具有的优点是：；。②数字电流表表头需要进行组装才能使用，两根细导线(分别为电流流入红导线、电流从黑导线流出)外接一个9V电池给表头数显供电，为了方便使用和存放此部分还应安装控制通断的；两根粗导线(分别为电流流入红导线、电流从黑导线流出)连接到待测电路中，做好的数字电流表应与被测电器联。③请在图丙的虚线框中画出数显电流表供电电路图。",
+   "options": [],
+   "answer": {
+    "value": "电压表； 量筒（量杯）； 见解析； 见解析； 开关； 串；",
+    "values": [
+     "电压表； 量筒（量杯）； 见解析； 见解析； 开关； 串；"
+    ],
+    "expected": "电压表； 量筒（量杯）； 见解析； 见解析； 开关； 串；",
+    "reference": "电压表； 量筒（量杯）； 见解析； 见解析； 开关； 串；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)[1][2]电压表是测量电压的仪器，量筒(量杯)是测量液体体积的仪器。"
+    },
+    {
+     "step": 2,
+     "text": "(2)①[3][4]数字显示电流表的优点是测量准确和读数方便。"
+    },
+    {
+     "step": 3,
+     "text": "②[5][6]使用电流表时，为了方便使用和存放此部分还应安装开关。由电流表的使用方法可知，数字电流表应与被测电器串联，电流流入红导线、电流从黑导线流出。"
+    },
+    {
+     "step": 4,
+     "text": "③[7]数显电流表需要9V电池给表头数显供电，开关控制电路的通断，如图所示："
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "电压表的使用",
+    "knowledge_points": [
+     "电压表的使用",
+     "量筒(杯)的选择和使用",
+     "电流表的使用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

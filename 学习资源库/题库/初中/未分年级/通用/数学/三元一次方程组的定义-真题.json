@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d7978b9014d897647403530",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "三元方程$$x+y+z=1999$$的非负整数解的个数有（~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$20001999$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$19992000$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$2001000$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$2001999$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$x=0$$时，$$y+z=1999$$，$$y$$分别取$$0$$，$$1$$，$$2$$，\\ldots，$$1999$$时，$$z$$取$$1999$$，$$1998$$，\\ldots，$$0$$，有$$2000$$个整数解；  当$$x=1$$时，$$y+z=1998$$，有$$1999$$个整数解，  当$$x=2$$时，$$y+z=1997$$，有$$1998$$个整数解；  \\ldots 当$$x=1999$$时，$$y+z=1$$，只有$$1$$组整数解．故非负整数解共有$$2000+1999+1998+\\cdot \\cdot \\cdot +3+2+1=2001000$$（个）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "三元一次方程组的定义",
+    "knowledge_points": [
+     "三元一次方程组的定义"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,404 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:train:309",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在同一个实验中，经常需要进行多组数据的测量，以下哪一个实验的多组数据测量目的是与其他实验不同的？（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "通过伏安法测量定值电阻的阻值"
+    },
+    {
+     "key": "B",
+     "text": "测量串联电路中的电流规律"
+    },
+    {
+     "key": "C",
+     "text": "测量物理课本的长度"
+    },
+    {
+     "key": "D",
+     "text": "测定牛奶的密度"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查理解多组数据测量目的的不同。B项中，重复多次测量是为了探究电流的普遍规律，本质上是为了验证理论关系，而不是减小误差。A项中，伏安法测量电阻时，可能会由于仪器的精度限制导致测量存在误差，多次测量后取平均值可以减小这种误差。C项中，使用刻度尺测量物理课本长度时，由于用户的操作和读数的误差，重复多次测量取平均值可以减少误差。D项中，牛奶的密度需要通过质量和体积的测量来确定，这两个变量的测量都存在误差，多次测量后取平均值以减小测量误差。综合分析，选项B的测量目的与其他的确有不同，不在于减少误差，而是为了探究电路规律。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第六章 质量与密度 6.3",
+    "unit": "物质",
+    "knowledge_points": [
+     "刻度尺的使用",
+     "直接测量液体的密度",
+     "实验：探究串并联电路中各处电流的关系",
+     "伏安法测电阻的实验原理和电路图"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:495",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "学习了有关密度和质量的知识后，小明想利用天平、量筒和水完成下列实验，你认为哪项无法完成？（ ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "计算牛奶的密度"
+    },
+    {
+     "key": "B",
+     "text": "鉴定金戒指的真假"
+    },
+    {
+     "key": "C",
+     "text": "判断铜球是否为空心"
+    },
+    {
+     "key": "D",
+     "text": "测量铜导线的长度"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考察实验器材的适用性。A项，利用密度公式（密度=质量/体积），可以用天平测量牛奶的质量，再用量筒测量体积，从而计算密度，所以A项可行。B项，通过天平和量筒测量戒指的质量和体积后，计算其密度，与金的标准密度比较，可判断戒指真假，因此B项可行。C项，测量铜球的整体质量和体积后计算其密度，如果计算出的密度显著小于铜的密度，则铜球可能为空心，所以C项可行。D项，用天平和量筒无法测量铜导线的长度，需要使用刻度尺或卷尺等长度测量工具，因此D项不可行。综上，只有D项不能使用给定的实验设备完成，所以正确答案是D。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第六章 质量与密度 6.3",
+    "unit": "物质",
+    "knowledge_points": [
+     "刻度尺的使用",
+     "直接测量固体的密度",
+     "直接测量液体的密度"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:716",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在进行物理实验时，通常需要对某些物理量进行多次测量，有时是为了减少误差，有时是为了发现规律。以下四个实验中，通过多次测量来减少误差的是（　　）",
+   "options": [
+    {
+     "key": "A",
+     "text": "测量10个硬币的总体积V，并除以10得到单个硬币的体积"
+    },
+    {
+     "key": "B",
+     "text": "使用刻度尺测量物体长度时，进行多次测量"
+    },
+    {
+     "key": "C",
+     "text": "在测量某物质的密度时，测量多个质量和体积数据"
+    },
+    {
+     "key": "D",
+     "text": "在研究光的反射规律实验中，多次改变入射角"
+    }
+   ],
+   "answer": {
+    "value": "BC",
+    "values": [
+     "B",
+     "C"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查对物理实验中减少误差方法的理解。A项，通过测量10个硬币的总体积再求平均值，这种方法不是直接减少单次测量误差，而是通过累积法减少误差，因此A项不符合题意。B项，用刻度尺多次测量物体长度并取平均值，可以减少每次测量中的随机误差，符合题意。C项，通过测量多个质量和体积数据后求平均密度，这也是减少误差和提高准确度的有效方法，符合题意。D项，多次改变入射角的目的是研究光的反射规律，而不是减少测量误差，因此不符合题意。综上所述，正确答案为B和C。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第六章 质量与密度 6.3",
+    "unit": "物质",
+    "knowledge_points": [
+     "刻度尺的使用",
+     "直接测量固体的密度",
+     "探究光的反射定律实验装置和实验操作"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:889",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "进入实验室，我们会意识到：__是科学研究的关键工具；__是物理实验的核心要素。",
+   "options": [],
+   "answer": {
+    "value": "设备；实验",
+    "values": [
+     "设备",
+     "实验"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "物理学以实验为核心，其科学研究和发现都依赖于实验的进行。[1]设备作为实验的重要工具，是科学研究中不可或缺的组成部分。[2]此外，实验是获得物理知识和验证物理理论的基本途径。因此，设备是科学研究的关键工具；实验是物理实验的核心要素。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第六章 质量与密度 6.3",
+    "unit": "物质",
+    "knowledge_points": [
+     "刻度尺的使用",
+     "测量长度的特殊方法",
+     "质量的测量",
+     "直接测量固体的密度"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1533",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "以下哪组器材不能用于测量长方体金属块的密度？（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "天平和砝码"
+    },
+    {
+     "key": "B",
+     "text": "刻度尺、水、细线、烧杯"
+    },
+    {
+     "key": "C",
+     "text": "刻度尺、天平和砝码"
+    },
+    {
+     "key": "D",
+     "text": "天平和砝码、水、烧杯"
+    }
+   ],
+   "answer": {
+    "value": "AB",
+    "values": [
+     "A",
+     "B"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目考查通过不同器材组合来测量长方体金属块密度的能力。选项A中的天平和砝码只能测量物体的质量，无法测量体积，因此不能计算密度。选项B的刻度尺、水、细线、烧杯可以测量体积，但不能测量质量，因此也无法求出密度。选项C包含了测量体积和质量的工具，能够测出密度。选项D同样有测量体积和质量的工具，也能测出密度。综上所述，A和B选项中的器材组合无法测量金属块的密度，因此A和B是正确答案。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第六章 质量与密度 6.3",
+    "unit": "物质",
+    "knowledge_points": [
+     "直接测量固体的密度"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1786",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "在使用天平和量筒测量盐水密度实验中，甲、乙两位同学分别提出了自己的实验方法。甲的方法是：首先用天平称量烧杯和盐水的总质量，然后将部分盐水倒入量筒中，测量其体积，再称量烧杯与剩余盐水的质量。乙的方法是：先用天平称量空烧杯的质量，然后往烧杯中加入一些盐水，测量总质量，最后将盐水倒入量筒中测量体积。你认为哪个方法更好？请具体阐述理由。",
+   "options": [],
+   "answer": {
+    "value": "甲的方法更优。",
+    "values": [
+     "甲的方法更优。"
+    ],
+    "expected": "甲的方法更优。",
+    "reference": "甲的方法更优。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "通过比较甲和乙的实验方法，关键在于准确测量盐水的质量和体积。在甲的方法中，首先测得烧杯和盐水的总质量，然后倒出部分盐水到量筒中，测量其体积，再次称量剩余的盐水和烧杯的质量，从这两次测量的结果中可以得到倒入量筒中盐水的质量。由于体积可以直接从量筒中读取，这种方法操作简便，减少了误差。而在乙的方法中，尽管盐水的质量测量较为准确，但在倒入量筒时，盐水可能残留在烧杯壁上，导致实际测得体积小于真实体积，从而计算出的密度会偏高。因此，从减少实验误差的角度来看，甲的方法更为合适。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第六章 质量与密度 6.3",
+    "unit": "物质",
+    "knowledge_points": [
+     "直接测量液体的密度"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1858",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "周日，小米的妈妈去“新时代”超市买了一桶5升的“花生油”，小米问妈妈这桶油有多重，妈妈说，导购员告诉她有10斤。小米回忆起物理老师教的知识，觉得这个说法有问题，但家里没有秤，也不知道桶的重量。她决定利用学过的知识来解决这个问题。于是，她去学校找陈老师借来了天平（带砝码）、量筒和烧杯，回家后忙活了一阵，终于测出了花生油的密度是0.95g/cm³。接下来，她算出了这桶油的实际重量，并告诉妈妈真实的重量。请你用最优的方法测出花生油的密度，写出实验步骤并算出花生油的质量。",
+   "options": [],
+   "answer": {
+    "value": "4.75kg或9.5斤",
+    "values": [
+     "4.75kg或9.5斤"
+    ],
+    "expected": "4.75kg或9.5斤",
+    "reference": "4.75kg或9.5斤"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "为了得到花生油的密度，首先应该取一定量的花生油并测量其总质量（假设为m0）。然后，将部分花生油倒入量筒中，测量烧杯和剩余花生油的质量（假设为m1）。这时，量筒中花生油的质量可以通过m0 - m1得到（即m）。接着，读取量筒中花生油的体积V。根据密度公式ρ=$\\frac{m}{V}$，我们可以计算出花生油的密度。\\n\\n然后，计算花生油的总质量：首先将总容积5L换算为5dm³，进一步转换为立方米得到0.005m³。已知花生油的密度ρ=0.95g/cm³，将其单位转换为标准单位，即0.95×10³kg/m³。根据密度公式m总=ρV总，可以计算出花生油的总质量为m总=ρV总=0.95×10³kg/m³×0.005m³=4.75kg，转换为斤就是9.5斤。最后，我们告诉小米的妈妈，花生油的实际重量是9.5斤，而不是导购员所说的10斤。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第六章 质量与密度 6.3",
+    "unit": "物质",
+    "knowledge_points": [
+     "密度公式的应用",
+     "直接测量液体的密度"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1907",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "两个广口瓶中分别装有纯酒精和纯水。请采用两种方法来区别它们（只需列出区分的方法并明确说明结论，不需描述具体的实验步骤）。\n举例：用量筒测量出相同体积的纯酒精和纯水，分别倒入质量相同的烧杯中，放在已调试好的天平两端——下沉的一端是纯水。\n方法一：__\n方法二：__",
+   "options": [],
+   "answer": {
+    "value": "酒精有气味；；酒精涂在手臂上感觉较凉；；同质量下体积较大的为酒精。",
+    "values": [
+     "酒精有气味；",
+     "酒精涂在手臂上感觉较凉；",
+     "同质量下体积较大的为酒精。"
+    ],
+    "expected": "酒精有气味；；酒精涂在手臂上感觉较凉；；同质量下体积较大的为酒精。",
+    "reference": "酒精有气味；；酒精涂在手臂上感觉较凉；；同质量下体积较大的为酒精。"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "要辨别纯酒精和纯水，可以从它们的物理特性着手：\n1. 气味检测法：纯酒精有明显的气味，而纯水无气味。用鼻子嗅两种液体，气味较强的是酒精。\n2. 蒸发效应法：将少量的酒精和水分别涂抹在手臂上，酒精因易蒸发且蒸发时吸热，会带来较强的凉爽感觉，因此感觉更凉的是酒精。\n3. 密度比较法：用天平测量相同质量的酒精和水，分别倒入量筒中。由于酒精密度比水低，同质量条件下酒精的体积会更大，因此体积较大的液体即为酒精。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "人教版",
+    "chapter": "八上 第六章 质量与密度 6.3",
+    "unit": "物质",
+    "knowledge_points": [
+     "密度公式的应用",
+     "直接测量液体的密度",
+     "缓慢的汽化现象：蒸发"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

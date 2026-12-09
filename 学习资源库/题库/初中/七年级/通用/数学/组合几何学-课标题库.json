@@ -1,0 +1,616 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:2468",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2 分) 如图, $A B$ 是 $\\odot O$ 的直径, 弦 $A C, B D$ 相交于点 $P$, 则 $\\frac{C D}{A B}$ 等于 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\sin \\angle \\mathrm{BPC}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\cos \\angle \\mathrm{BPC}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\tan \\angle \\mathrm{BPC}$"
+    },
+    {
+     "key": "D",
+     "text": "以上都不对"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: 连接 $\\mathrm{BC}$.\n\n$\\because \\mathrm{AB}$ 是 $\\odot \\mathrm{O}$ 的直径,\n\n$\\therefore \\angle \\mathrm{BCP}=90^{\\circ}$.\n\n根据同弧所对的圆周角相等得:\n\n$\\angle \\mathrm{A}=\\angle \\mathrm{D}, \\angle \\mathrm{DCA}=\\angle \\mathrm{PBA}$\n\n$\\therefore \\triangle \\mathrm{PCD} \\sim \\triangle \\mathrm{PBA}$.\n\n$\\therefore \\frac{C D}{A B}=\\frac{P C}{P B}=\\cos \\angle \\mathrm{BPC}$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1528",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图 1 所示, 在一个边长为 $\\mathrm{a}$ 的正方形纸片上剪去两个小长方形, 得到一个如图 2 的图案所示,再将剪下的两个小长方形拼成一个新的长方形, 如图 3 所示, 则新长方形的周长可表示为 ( )\n\n\n\n图1\n\n\n\n图2\n\n\n\n图3",
+   "options": [
+    {
+     "key": "A",
+     "text": "$2 a-3 b$"
+    },
+    {
+     "key": "B",
+     "text": "$4 a-10 b$"
+    },
+    {
+     "key": "C",
+     "text": "$2 a-4 b$"
+    },
+    {
+     "key": "D",
+     "text": "$4 a-8 b$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题意得小长方形的长为: $\\mathrm{a}-\\mathrm{b}$, 宽为: $\\frac{a-3 b}{2}$,\n\n$\\therefore$ 新长方形的周长为: $\\left(\\frac{a-3 b}{2} \\times 2+a-b\\right) \\times 2=4 a-8 b$.\n\n故答案为: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1716",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果同一平面内有三条直线, 那么它们交点个数是（）个.",
+   "options": [
+    {
+     "key": "A",
+     "text": "3 个"
+    },
+    {
+     "key": "B",
+     "text": "1 或 3 个"
+    },
+    {
+     "key": "C",
+     "text": "1 或 2 或 3 个"
+    },
+    {
+     "key": "D",
+     "text": "0 或 1 或 2 或 3 个"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)如图, 三条直线全都平行, 此时交点个数为 0 个\n\n\n\n(2)如图, 三条直线中, 有两条直线平行, 第三条直线交这两条直线, 此时交点个数为 2 个\n\n\n\n(3)如图, 三条直线两两相交, 当组成一个三角形时, 此时交点个数为 3 个\n\n\n\n(4) 如图, 三条直线两两相交, 交点个数为 1 个\n\n\n\n故答案为: D"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1771",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将图 1 中周长为 36 的长方形纸片剪成 1 号、 2 号、 3 号、 4 号正方形和 5 号长方形, 并将它们按图 2 的方式放入周长为 55 的长方形中, 则没有覆盖的阴影部分的周长为 $(\\quad)$\n\n\n\n因1\n\n\n\n$\\mathbb{Z}_{2}$",
+   "options": [
+    {
+     "key": "A",
+     "text": "18"
+    },
+    {
+     "key": "B",
+     "text": "26"
+    },
+    {
+     "key": "C",
+     "text": "34"
+    },
+    {
+     "key": "D",
+     "text": "46"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1 号正方形的边长为 $\\mathrm{x}, 2$ 号正方形的边长为 $\\mathrm{y}$, 则 3 号正方形的边长为 $\\mathrm{x}+\\mathrm{y}, 4$ 号正方形的边长为 $2 \\mathrm{x}+\\mathrm{y}, 5$ 号长方形的长为 $3 \\mathrm{x}+\\mathrm{y}$, 宽为 $\\mathrm{y}-\\mathrm{x}$,\n\n由图 1 中长方形的周长为 36,\n\n则 $\\mathrm{y}+2(\\mathrm{x}+\\mathrm{y})+(2 \\mathrm{x}+\\mathrm{y})=18$,\n\n$\\therefore \\mathrm{x}+\\mathrm{y}=\\frac{9}{2}$,\n\n如图, 取点 A、B、C、D,\n\n\n\n$\\because$ 长方形的周长为 55,\n\n$\\therefore 2(A B+A D)=2\\left(\\frac{55}{2}-3 x-4 y+x+y+2 x+y+y-x\\right)$\n\n$=2\\left(\\frac{55}{2}-x-y\\right)$\n\n$=55-2(x+y)$\n\n$=55-9$\n\n$=46$.\n\n故答案为: 46 ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23447",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 下列说法中错误的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle 3$ 和 $\\angle 5$ 是同位角"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle 4$ 和 $\\angle 5$ 是同旁内角"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle 2$ 和 $\\angle 4$ 是对顶角"
+    },
+    {
+     "key": "D",
+     "text": "$\\angle 2$ 和 $\\angle 5$ 是内错角"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】D\n\n解: $A . \\angle 3$ 和 $\\angle 5$ 是同位角, 正确;\n\nB. $\\angle 4$ 和 $\\angle 5$ 是同旁内角, 正确;\n\nC. $\\angle 2$ 和 $\\angle 4$ 是对顶角, 正确;\n\nD. $\\angle 2$ 和 $\\angle 5$ 不是内错角, 错误.\n\n故选 $D$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23496",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "现有如图(1)的小长方形纸片若干块, 已知小长方形的长为 $a$, 宽为 $b$. 用 3 个如图(2)的图形和 8 个如图(1)的小长方形, 拼成如图(3)的大长方形, 若大长方形的宽为 $30 \\mathrm{~cm}$,则图(3)中阴影部分面积与整个图形的面积之比为( ).\n\n\n\n图(1)图(2)\n\n\n\n图(3)",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac{1}{5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac{1}{6}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac{1}{7}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac{1}{8}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $B$\n\n【解析】\n\n【分析】\n\n此题考查了图形的拼接、二元一次方程组的应用、长方形形和正方形的性质等知识, 解题的关键是：结合图形列出二元一次方程组.\n\n由图(3)大长方形的宽为 $30 \\mathrm{~cm}$, 可得一个 $a, b$ 的关系式; 再由图(3)可知小长方形的 4 个长等于小长方形的 3 个长和 3 个宽, 列出算式得出 $a, b$ 的另一个关系式; 联立两个关系式可求出 $a, b$ 的值, 进而可求出图(3)中阴影部分面积与整个图形的面积之比.\n\n【解答】\n\n解: 由图(3)大长方形的宽为 $30 \\mathrm{~cm}$, 可得 $a+3 b=30-----$ - (1),\n\n由图(3)可知小长方形的 4 个长等于小长方形的 3 个长和 3 个宽, 可得 $4 a=3 a+$\n$3 b-----(2)$,\n\n联立(1)(2)可得： $\\left\\{\\begin{array}{l}a+3 b=30---(1) \\\\ 4 a=3 a+3 b---(2)\\end{array}\\right.$\n\n解得 $\\left\\{\\begin{array}{l}a=15 \\\\ b=5\\end{array}\\right.$ ，\n\n图(3)中阴影部分的面积为: $3(a-b)^{2}=3 \\times(15-5)^{2}=300\\left(\\mathrm{~cm}^{2}\\right)$,\n\n图(3)整个图形的面积为: $30 \\times 4 a=30 \\times 4 \\times 15=1800\\left(\\mathrm{~cm}^{2}\\right)$,\n\n$\\therefore$ 图(3)中阴影部分面积与整个图形的面积之比 $\\frac{300}{1800}=\\frac{1}{6}$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23851",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "游泳池中有一群小朋友, 男孩戴蓝色游泳帽, 女孩戴红色游泳帽. 每位男孩看到蓝色与红色的游泳帽一样多, 而每位女孩看到蓝色的游泳帽是红色游泳帽的 2 倍, 设男孩有 $x$ 人, 女孩有 $y$\n\n\n人, 则下列方程组正确的是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\left\\{\\begin{array}{l}x-1=y \\\\ x=2 y\\end{array}\\right.$"
+    },
+    {
+     "key": "B",
+     "text": "$\\left\\{\\begin{array}{l}x=y \\\\ x=2(y-1)\\end{array}\\right.$"
+    },
+    {
+     "key": "C",
+     "text": "$\\left\\{\\begin{array}{l}x-1=y \\\\ x=2(y-1)\\end{array}\\right.$"
+    },
+    {
+     "key": "D",
+     "text": "$\\left\\{\\begin{array}{l}x+1=y \\\\ x=2(y-1)\\end{array}\\right.$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$【解析】解：设男孩 $x$ 人，女孩有 $y$ 人，根据题意得出:$\\left\\{\\begin{array}{l}x-1=y \\\\ 2(y-1)=x\\end{array}\\right.$,故选: $C$.利用每位男孩看到蓝色与红色的游泳帽一样多, 而每位女孩看到蓝色的游泳帽是红色游泳帽的2倍, 进而分别得出等式即可.此题主要考查了由实际问题抽象出二元一次方程组, 根据题意利用已知得出正确等量关系是解题关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23975",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "小明在拼图时, 发现 8 个一样大小的长方形, 恰好可以拼成一个大的长方形, 如图1 所示; 小红看见了, 说: “我也来试一试.” 结果小红七拼八凑, 拼成了如图2所示的正方形, 中间还留下了一个洞, 这个洞恰好是边长为 $3 \\mathrm{~mm}$ 的小正方形, 则每个小长方形的面积为( ).\n\n\n\n图1\n\n\n\nS2 2",
+   "options": [
+    {
+     "key": "A",
+     "text": "$120 \\mathrm{~mm}^{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$135 \\mathrm{~mm}^{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$108 \\mathrm{~mm}^{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$96 \\mathrm{~mm}^{2}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】B\n\n【解析】\n\n【分析】\n\n此题主要考查了二元一次方程组的应用, 关键是正确理解题意, 找出题目中的等量关系,列出方程组. 设每个小长方形的长为 $x m m$, 宽为 $y m m$, 根据图形给出的信息可知, 长方形的 5 个宽与其 3 个长相等, 两个宽一一个长 $=3$, 于是得方程组, 解出即可.\n\n【解答】\n\n解: 设每个长方形的长为 $x m m$, 宽为 $y m m$, 由题意,\n\n得 $\\left\\{\\begin{array}{l}3 x=5 y \\\\ 2 y-x=3\\end{array}\\right.$\n\n解得: $\\left\\{\\begin{array}{l}x=15 \\\\ y=9\\end{array}\\right.$\n\n所以每一个小长方形的面积为 $9 \\times 15=135\\left(\\mathrm{~mm}^{2}\\right)$.\n\n故选 $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2064",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, $A C \\perp B C, C D \\perp A B$, 下列结论中, 正确的结论有 ( )\n\n(1)线段 $C D$ 的长度是 $C$ 点到 $A B$ 的距离;\n\n(2) 线段 $A C$ 是 $A$ 点到 $B C$ 的距离;\n\n(3) $A B>A C>C D$.",
+   "options": [
+    {
+     "key": "A",
+     "text": "0 个"
+    },
+    {
+     "key": "B",
+     "text": "1 个"
+    },
+    {
+     "key": "C",
+     "text": "2 个"
+    },
+    {
+     "key": "D",
+     "text": "3 个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题考查的是点到直线的距离、垂直的定义和垂线段最短, 熟记定义并准确识图是解题的关键. 特别注意点到直线的距离指的是点到直线的垂线段的长度, 互相垂直指夹角为 $90^{\\circ}$; 根据垂直的定义,点到直线距离的定义和垂线段最短对各选项进行逐一分析即可.\n\n## 【解答】\n\n解: (1)线段 $C D$ 的长度是 $C$ 点到 $A B$ 的距离, 故说法正确;\n\n(2)线段 $A C$ 的长度是 $A$ 点到 $B C$ 的距离, 故说法错误;\n\n(3)由垂线段最短可知, $A B>A C$ 且 $A C>C D$, 所以 $A B>A C>C D$, 故说法正确.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2160",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "图1是长为 $a$, 宽为 $b(a>b)$ 的小长方形纸片, 将6张如图1的纸片按图2的方式不重叠地放在长方形 $A B C D$ 内, 已知 $C D$ 的长度固定不变, $B C$ 的长度可以变化, 图中阴影部分(即两个长方形)的面积分别表示为 $S_{1}, S_{2}$, 若 $S=S_{1}-S_{2}$, 且 $S$ 为定值, 则 $a, b$ 满足的关系是 ( )\n\n\n\n图 1\n\n\n\n图2",
+   "options": [
+    {
+     "key": "A",
+     "text": "$a=2 b$"
+    },
+    {
+     "key": "B",
+     "text": "$a=3 b$"
+    },
+    {
+     "key": "C",
+     "text": "$a=4 b$"
+    },
+    {
+     "key": "D",
+     "text": "$a=5 b$\n\n## 第 II 卷（非选择题）"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n设 $B C=n$, 先算求出阴影的面积分别为 $S_{1}=a(n-4 b), S_{2}=2 b(n-a)$, 即可得出面积的差为 $S=$ $S_{1}-S_{2}=(a-2 b) n-2 a b$, 因为 $S$ 的取值与 $n$ 无关, 即 $a-2 b=0$, 即可得出答案.\n\n本题主要考查了整式的加减运算, 读懂题意列出两块阴影部分面积的代数式是解决本题的关键.\n\n## 【解答】\n\n解：设 $B C=n$,\n\n则 $S_{1}=a(n-4 b), S_{2}=2 b(n-a)$,\n\n所以 $S=S_{1}-S_{2}=a(n-4 b)-2 b(n-a)=(a-2 b) n-2 a b$,\n\n因为当 $B C$ 的长度变化时, $S$ 的值不变,\n\n所以 $S$ 的取值与 $n$ 无关,\n\n所以 $a-2 b=0$,\n\n即 $a=2 b$.\n\n故选: $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2493",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021$\\cdot$四川八年级期末）如图, 在下列条件中，能判断 $\\mathrm{AB} / / \\mathrm{CD}$ 的是（）",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle 1=\\angle 2$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle \\mathrm{BAD}=\\angle \\mathrm{BCD}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle \\mathrm{BAD}+\\angle \\mathrm{ADC}=180^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\angle 3=\\angle 4$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\mathrm{C}$\n\n【分析】利用平行线的判定方法逐一判断即可.\n\n【详解】解: A. 由 $\\angle 1=\\angle 2$ 可判断 $\\mathrm{AD} / / \\mathrm{BC}$, 不符合题意;\n\nB. $\\angle \\mathrm{BAD}=\\angle \\mathrm{BCD}$ 不能判定图中直线平行, 不符合题意;\n\nC. 由 $\\angle \\mathrm{BAD}+\\angle \\mathrm{ADC}=180^{\\circ}$ 可判定 $\\mathrm{AB} / / \\mathrm{DC}$, 符合题意;\n\nD. 由 $\\angle 3=\\angle 4$ 可判定 $\\mathrm{AD} / / \\mathrm{BC}$, 不符合题意; 故选: C.\n\n\n\n【点睛】本题主要考查平行线的判定, 掌握平行线的判定方法是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2731",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 点 $E$ 在 $B C$ 的延长线上, 由下列条件不能得到 $A B / / C D$ 的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle 1=\\angle 2$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle 3=\\angle 4$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle B=\\angle D C E$"
+    },
+    {
+     "key": "D",
+     "text": "$\\angle D+\\angle D A B=180^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$\\angle 1=\\angle 2, \\therefore A B \\| C D$, 故 $A$ 能判定 $A B \\| C D$;\n\n$\\because \\angle 3=\\angle 4, \\therefore A D \\| B C$, 故 $B$ 不能判定;\n\n$\\because \\angle B=\\angle D C E, \\therefore A B \\| C D$, 故 $C$ 能判定;\n\n$\\because \\angle D+\\angle D A B=180^{\\circ}, \\therefore A B \\| C D$, 故 $D$ 能判定;\n\n此题主要考查了平行线的判定, 关键是掌握平行线的判定定理."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "组合几何学",
+    "knowledge_points": [
+     "组合几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

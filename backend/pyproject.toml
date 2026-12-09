@@ -25,6 +25,12 @@ dependencies = [
     "pypdf>=5.1,<6.0",
     # DOCX 结构解析（标题层级/表格/公式/图片的相对顺序），纯 Python，MIT。
     "python-docx>=1.1,<2.0",
+    # 共享判分内核的符号等价兜底（x^2-1 == (x-1)(x+1) 等），纯 Python，BSD-3-Clause。
+    # 仅在字符串/数值比较都判不出相等时启用，且只接受严格白名单内的数学文本。
+    "sympy>=1.13,<2",
+    # 可选异步通道（APP_ARQ_ENABLED，默认 false）：未开启时完全走 DB 轮询。
+    # arq 0.28 要求 redis<6，因此锁文件会解析到 redis 5.x（仍在上面 >=5,<7 区间）。
+    "arq>=0.28,<0.29",
 ]
 
 [dependency-groups]

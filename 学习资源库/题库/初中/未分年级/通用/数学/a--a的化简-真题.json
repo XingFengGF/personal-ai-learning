@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:4f19f2e6a7c343cd9dd0685f4acefa9a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a$$是非零实数，那么$$\\frac{a}{\\textbar a\\textbar}+\\frac{{{a}^{2}}}{\\textbar{{a}^{2}}\\textbar}+\\frac{{{a}^{3}}}{\\textbar{{a}^{3}}\\textbar}$$的值是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3$$或$$-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-3$$或$$1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$3$$或$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-3$$或$$-1$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当$$a\\textgreater0$$时，$$\\textbar a\\textbar=a$$，  ∴原式$$=1+1+1=3$$；  当$$a\\textless{}0$$时，$$\\textbar a\\textbar=-a$$，$$\\textbar{{a}^{3}}\\textbar=-{{a}^{3}}$$，  ∴原式$$=-1+1-1=-1$$．  故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "|a|/a的化简",
+    "knowledge_points": [
+     "|a|/a的化简"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b548f6fa5e6e4896ae9a553e0c2f1d91",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a$$，$$b$$，$$c$$是非零有理数，且$$a+b+c=0$$，则$$\\frac{a}{\\textbar a\\textbar}+\\frac{b}{\\textbar b\\textbar}+\\frac{c}{\\textbar c\\textbar}+\\frac{abc}{\\textbar abc\\textbar}$$所有可能的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$1$$或$$-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2$$或$$-2$$"
+    },
+    {
+     "key": "D",
+     "text": "$$0$$或$$-2$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$a+b+c=0$$且$$a$$、$$b$$、$$c$$均$$\\ne 0$$，  ∴$$a$$、$$b$$、$$c$$三数符号为两正一负或两负一正，  不妨设，  ①$$a$$，$$b$$为正，$$c$$为负，此时$$abc$$为负：  $$\\frac{a}{\\left\\textbar{} a \\right\\textbar}+\\frac{b}{\\left\\textbar{} b \\right\\textbar}+\\frac{c}{\\left\\textbar{} c \\right\\textbar}+\\frac{abc}{\\left\\textbar{} abc \\right\\textbar}$$  $$=1+1+(-1)+(-1)$$  $$=0$$．  ②$$a$$，$$b$$为负，$$c$$为正，此时$$abc$$为正，  $$\\frac{a}{\\left\\textbar{} a \\right\\textbar}+\\frac{b}{\\left\\textbar{} b \\right\\textbar}+\\frac{c}{\\left\\textbar{} c \\right\\textbar}+\\frac{abc}{\\left\\textbar{} abc \\right\\textbar}$$  $$=-1+(-1)+1+1$$  $$=0$$．  综上原式$$=0$$，故选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "|a|/a的化简",
+    "knowledge_points": [
+     "|a|/a的化简"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

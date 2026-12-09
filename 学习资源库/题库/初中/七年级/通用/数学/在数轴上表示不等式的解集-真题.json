@@ -1,0 +1,90 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1024646439f34473a493f6f31f6d7b43",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "解不等式（组），并把解集在数轴上表示出来：(1) $5x-13>2\\left ({x-2}\\right )$ ；​​​​​​​‌(2) $\\begin{cases}2\\left ({x-1}\\right )\\leqslant 4\\\\\\frac {2x-1}{5}<x+1\\end{cases}$",
+   "options": [],
+   "answer": {
+    "value": "(1) $x>3$(2) $-2<x\\leqslant 3$",
+    "values": [
+     "(1) $x>3$(2) $-2<x\\leqslant 3$"
+    ],
+    "expected": "(1) $x>3$(2) $-2<x\\leqslant 3$",
+    "reference": "(1) $x>3$(2) $-2<x\\leqslant 3$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $5x-13>2\\left ({x-2}\\right )$"
+    },
+    {
+     "step": 2,
+     "text": "去括号得， $5x-13>2x-4$"
+    },
+    {
+     "step": 3,
+     "text": "移项，合并同类项得， $3x>9$"
+    },
+    {
+     "step": 4,
+     "text": "系数化为1得， $x>3$ ；"
+    },
+    {
+     "step": 5,
+     "text": "（2） $\\begin{cases}2\\left ({x-1}\\right )\\leqslant 4①\\\\\\frac {2x-1}{5}<x+1②\\end{cases}$"
+    },
+    {
+     "step": 6,
+     "text": "解不等式①，去括号得， $2x-2\\leqslant 4$"
+    },
+    {
+     "step": 7,
+     "text": "移项，合并同类项得， $2x\\leqslant 6$"
+    },
+    {
+     "step": 8,
+     "text": "系数化为1得， $x\\leqslant 3$ ；"
+    },
+    {
+     "step": 9,
+     "text": "解不等式②，去分母得， $2x-1<5x+5$"
+    },
+    {
+     "step": 10,
+     "text": "移项，合并同类项得， $-3x<6$"
+    },
+    {
+     "step": 11,
+     "text": "系数化为1得， $x>-2$"
+    },
+    {
+     "step": 12,
+     "text": "故不等式组的解集为： $-2<x\\leqslant 3$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "在数轴上表示不等式的解集",
+    "knowledge_points": [
+     "在数轴上表示不等式的解集",
+     "解一元一次不等式",
+     "解一元一次不等式组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:fd0469990a634e099fb60b7bf6ee9cca",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有多少个三位数，其各个数位之积等于$$24$$？．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$12$$"
+    },
+    {
+     "key": "B",
+     "text": "$$15$$"
+    },
+    {
+     "key": "C",
+     "text": "$$18$$"
+    },
+    {
+     "key": "D",
+     "text": "$$21$$"
+    },
+    {
+     "key": "E",
+     "text": "$$24$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "有多少个三位数，其各个数位之积等于$$24$$？  从最小到最大列出的数字，三位整数位$$138$$，$$146$$，$$226$$，$$234$$，$$226$$可按$$\\frac{3！}{2！}=3$$方式排列，其他三种可按$$3！=6$$方式排列，有$$3+6(3)=\\text{D}21$$个三位数的正整数．  With the digits listed from least to greatest, the $$3$$-digit integers are $$138$$, $$146$$, $$226$$, $$234$$, $$226$$ can be arranged in $$\\frac{3!}{2!}=3$$ ways, and the other three can be arranged in $$3!= 6 $$ways. There are $$3+6(3)=21$$,$$3$$-digit positive integers."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数乘法运算",
+    "knowledge_points": [
+     "有理数乘法运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:20a5539f724b4d5785001a9b6c9cadf6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将不大于$$20$$的正偶数分成两组，使得第一组中数的乘积能被第二组中数的乘积整除，则商的最小值是~\\uline{~~~~~~~~~~}~．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$6$$"
+    },
+    {
+     "key": "B",
+     "text": "$$7$$"
+    },
+    {
+     "key": "C",
+     "text": "$$8$$"
+    },
+    {
+     "key": "D",
+     "text": "$$9$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "不大于$$20$$的正偶数的乘积是  $$2\\times 4\\times 6\\times 8\\times 10\\times 12\\times 14\\times 16\\times 18\\times 20$$  $$={{2}^{10}}\\times (1\\times 2\\times 3\\times 4\\times 5\\times 6\\times 7\\times 8\\times 9\\times 10)$$  $$={{2}^{10}}\\times (1\\times 2\\times 3\\times 4\\times 5\\times 6\\times 7\\times 8\\times 9\\times 10)$$  $$={{2}^{18}}\\times (3\\times 5\\times 3\\times 7\\times 9\\times 5)$$  $$={{2}^{18}}\\times {{3}^{4}}\\times {{5}^{2}}\\times 7$$．  设第一、二组中数的乘积分别是$$M$$，$$N$$，  则$$MN={{2}^{18}}\\times {{3}^{4}}\\times {{5}^{2}}\\times 7$$．  题意是要求最小的商，其实就是求最大的$$N$$，  易知$${{N}_{\\max }}={{2}^{9}}\\times {{3}^{2}}\\times 5$$，  故商为$$7$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数乘法运算",
+    "knowledge_points": [
+     "有理数乘法运算"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

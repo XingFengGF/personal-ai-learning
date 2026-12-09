@@ -1,0 +1,416 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:68e8346941114067853d1f27aa073798",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "现有5张卡片，分别写着数字1，2，3，4，5．若从中随机抽取1张卡片，则该卡片上的数字“恰好是奇数”的概率为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {1}{5}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {2}{5}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {3}{5}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {4}{5}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：数字1，2，3，4，5这5个数中“恰好是奇数”的数是1，3，5，"
+    },
+    {
+     "step": 2,
+     "text": "∴从中随机抽取1张卡片，则该卡片上的数字“恰好是奇数”的概率为 $\\frac {3}{5}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "简单的概率计算",
+    "knowledge_points": [
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5d15f58bc7ef4a369d1eda4e2dab2ac1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "一个不透明布袋里有3个红球，4个白球和m个黄球，这些球除颜色外其余都相同，若从中随机摸出1个球是红球的概率为 $\\frac {1}{3}$ ，则m的值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "B",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "5"
+    },
+    {
+     "key": "D",
+     "text": "7"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意可得，"
+    },
+    {
+     "step": 2,
+     "text": "m＝3÷ $\\frac {{\\rm{1}}}{{\\rm{3}}}$  ﹣3﹣4＝9﹣3﹣4＝2．"
+    },
+    {
+     "step": 3,
+     "text": "故选：A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "简单的概率计算",
+    "knowledge_points": [
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bc8c527d4d564491a41d94cc6b86a26a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "节假日期间，某超市开展有奖促销，凡在超市购物的顾客均有转动转盘的机会（如图，转盘被分为8个扇形），规定当转盘停下来时指针指向8就中一等奖，指向2或6就中二等奖，指向1或3或5就中三等奖；​​​​​​​‌指向其余数字不中奖．（1）转动转盘中一等奖、二等奖、三等奖的概率分别是多少？（2）顾客中奖的概率是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{8}$ ， $\\frac {1}{4}$ ， $\\frac {3}{8}$ ；（2） $\\frac {3}{4}$",
+    "values": [
+     "（1） $\\frac {1}{8}$ ， $\\frac {1}{4}$ ， $\\frac {3}{8}$ ；（2） $\\frac {3}{4}$"
+    ],
+    "expected": "（1） $\\frac {1}{8}$ ， $\\frac {1}{4}$ ， $\\frac {3}{8}$ ；（2） $\\frac {3}{4}$",
+    "reference": "（1） $\\frac {1}{8}$ ， $\\frac {1}{4}$ ， $\\frac {3}{8}$ ；（2） $\\frac {3}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由题意可知： $P{{}_{\\left ({一等奖}\\right )}}=\\frac {1}{8}$ ， $P{{}_{\\left ({二等奖}\\right )}}=\\frac {2}{8}=\\frac {1}{4}$ ， $P{{}_{\\left ({三等奖}\\right )}}=\\frac {3}{8}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "（2）8，2，6，1，3，5份数之和为6，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 转动圆盘中奖的概率为： $\\frac {6}{8}=\\frac {3}{4}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "简单的概率计算",
+    "knowledge_points": [
+     "简单的概率计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1d83b87ad34f414c90c2ca814f81105c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "从﹣3，﹣2，﹣1，0，1，2，3这7个数中任意选择一个数作为a的值，则使关于y的分式方程 $\\frac {\\bm{y}}{\\bm{y}-2}+\\frac {\\bm{a}}{2-\\bm{y}}=-1$ 有非负整数解的概率为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {2}{7}$",
+    "expected": "$\\frac {2}{7}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\frac {\\bm{y}}{\\bm{y}-2}+\\frac {\\bm{a}}{2-\\bm{y}}=-1$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $y=\\frac {a+2}{2}=\\frac {a}{2}+1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵y为非负整数，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $a\\geqslant -2$ 且a为偶数，即 $a=-2$ ，0，2，"
+    },
+    {
+     "step": 5,
+     "text": "但当a=2时，y=2，它是分式方程的增根，故a=2不符合题意，"
+    },
+    {
+     "step": 6,
+     "text": "所以a=-2和0，"
+    },
+    {
+     "step": 7,
+     "text": "∴使关于y的分式方程 $\\frac {\\bm{y}}{\\bm{y}-2}+\\frac {\\bm{a}}{2-\\bm{y}}=-1$ 有非负整数解的概率= $\\frac {2}{7}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故答案为： $\\frac {2}{7}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "简单的概率计算",
+    "knowledge_points": [
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e489dcc83b854d5693940da1e30948b5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在一个不透明的口袋中，装有1个红球若干个白球，它们除颜色外都相同，从中任意摸出一个球，摸到红球的概率为 $\\frac {1}{4}$ ，则此口袋中白球的个数为.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "3",
+    "expected": "3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵摸到红球的概率为 $\\frac {1}{4}$ ,且袋中只有1个红球,"
+    },
+    {
+     "step": 2,
+     "text": "∴袋中共有4个球,"
+    },
+    {
+     "step": 3,
+     "text": "∴白球个数=4-1=3，"
+    },
+    {
+     "step": 4,
+     "text": "故答案为3."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "简单的概率计算",
+    "knowledge_points": [
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5a30383e35644996aaa20dda163649fe",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "从一副扑克牌中随机抽取一张．（1）它是王牌的概率是多少？（2）它是Q的概率是多少？（3）它是梅花的概率是多少？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\frac {1}{27}$ ；（2） $\\frac {2}{27}$ ；（3） $\\frac {13}{54}$",
+    "values": [
+     "（1） $\\frac {1}{27}$ ；（2） $\\frac {2}{27}$ ；（3） $\\frac {13}{54}$"
+    ],
+    "expected": "（1） $\\frac {1}{27}$ ；（2） $\\frac {2}{27}$ ；（3） $\\frac {13}{54}$",
+    "reference": "（1） $\\frac {1}{27}$ ；（2） $\\frac {2}{27}$ ；（3） $\\frac {13}{54}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1) 一副扑克牌中共有54张牌，王牌有两张，所以，P(任意抽取一张是王牌) ＝ $\\frac {2}{54}$ ＝ $\\frac {1}{27}$ ．"
+    },
+    {
+     "step": 2,
+     "text": "(2) 一副扑克牌中共有54张牌，Q牌有4张，所以，P(任意抽取一张是Q)＝ $\\frac {4}{54}$ ＝ $\\frac {2}{27}$ ．"
+    },
+    {
+     "step": 3,
+     "text": "(3) 一副扑克牌中共有54张牌，梅花牌有13张，所以，P(任意抽取一张是梅花) ＝ $\\frac {13}{54}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "简单的概率计算",
+    "knowledge_points": [
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d3c34ac2ad314df293b474f135052be5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "小燕抛一枚硬币10次，有7次正面朝上，当她抛第11次时，正面向上的概率为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {1}{2}$",
+    "expected": "$\\frac {1}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵抛硬币正反出现的概率是相同的，不论抛多少次出现正面或反面的概率是一致的，"
+    },
+    {
+     "step": 2,
+     "text": "∴正面向上的概率为 $\\frac {1}{2}$ ．"
+    },
+    {
+     "step": 3,
+     "text": "故答案为 $\\frac {1}{2}$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "简单的概率计算",
+    "knowledge_points": [
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:536813ed160d46689a21fbe76db49bdb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "不透明袋子中装有9个球，其中有2个红球、3个绿球和4个蓝球，这些球除颜色外无其他差别.​​​​​​​‌从袋子中随机取出1个球，则它是蓝球的概率是．",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {4}{9}$",
+    "expected": "$\\frac {4}{9}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "共有9个小球，其中蓝球有4个，且每个球被取出的可能性相等，则一个蓝球被取出的概率p= $\\frac {4}{9}$ ."
+    },
+    {
+     "step": 2,
+     "text": "故填 $\\frac {4}{9}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "简单的概率计算",
+    "knowledge_points": [
+     "简单的概率计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

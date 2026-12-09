@@ -1,0 +1,322 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:544198730012447c9d406553e3b9e21d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图所示是可以在导轨AB上移动的天车。​​​​​​​‌天车上的卷扬机（其内部有电动机提供动力）通过滑轮组提升重物。导轨AB长15m。现用此天车匀速提升水下一质量为0.81t的货物。货物浸没在水中时受到的浮力为2700N，卷扬机对钢绳的拉力为2300N。不计钢绳重及摩擦，不考虑水对货物的阻力。（1）货物的密度是多少？（2）图中天车（含滑轮组）的重心所在位置距A端的水平距离为3m，物体浸没在水中时，支架对导轨A端的支持力为8000N，求天车和滑轮组的总重力是多少？（3）当卷扬机将货物提升离开水面后，天车中滑轮组的机械效率是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1） $3\\times 10{{}^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{{}^{3}}$ ；（2）4600N；（3）84.375%",
+    "values": [
+     "（1） $3\\times 10{{}^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{{}^{3}}$ ；（2）4600N；（3）84.375%"
+    ],
+    "expected": "（1） $3\\times 10{{}^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{{}^{3}}$ ；（2）4600N；（3）84.375%",
+    "reference": "（1） $3\\times 10{{}^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{{}^{3}}$ ；（2）4600N；（3）84.375%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由题意可知，货物的质量为"
+    },
+    {
+     "step": 2,
+     "text": "m_{货}=0.81t=810kg"
+    },
+    {
+     "step": 3,
+     "text": "货物浸没在水中时，货物排开水的体积等于货物的体积，根据阿基米德原理可得，货物的体积为"
+    },
+    {
+     "step": 4,
+     "text": "$V{{}_{货}}=V{{}_{排}}=\\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=\\frac {2700{\\rm{N}}}{1.0\\times 10{{}^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{{}^{3}}\\times 10{\\rm{N}}/{\\rm{k}}{\\rm{g}}}=0.27{\\rm{m}}{{}^{3}}$"
+    },
+    {
+     "step": 5,
+     "text": "所以货物的密度为"
+    },
+    {
+     "step": 6,
+     "text": "$ρ{{}_{货}}=\\frac {m{{}_{货}}}{V{{}_{货}}}=\\frac {{\\rm{8}}{\\rm{1}}{\\rm{0}}{\\rm{k}}{\\rm{g}}}{{\\rm{0}}{\\rm{.}}{\\rm{2}}{\\rm{7}}{\\rm{m}}{{}^{{\\rm{3}}}}}=3\\times 10{{}^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{{}^{3}}$"
+    },
+    {
+     "step": 7,
+     "text": "（2）不考虑水对货物的阻力，导轨AB相当于杠杆，当AB处于水平位置时，以B为支点，动力为A端受到的支持力F_{支}，动力臂为AB，阻力为天车和滑轮组对AB的压力F_{压}，阻力臂l_{阻}为B点到压力作用点的距离，为"
+    },
+    {
+     "step": 8,
+     "text": "l_{阻}=15m-3m=12m"
+    },
+    {
+     "step": 9,
+     "text": "且F_{压}=G_{总}+G_{货}-F_{浮}，货物的重力为"
+    },
+    {
+     "step": 10,
+     "text": "G_{货}=m_{货}g=810kg×10N/kg=8100N"
+    },
+    {
+     "step": 11,
+     "text": "由杠杆平衡条件：动力 $\\times $ 动力臂=阻力 $\\times $ 阻力臂可得，F_{支}×AB=F_{压}×l_{阻}，即"
+    },
+    {
+     "step": 12,
+     "text": "8000N×15m=（G_{总}+8100N-2700N）×12m"
+    },
+    {
+     "step": 13,
+     "text": "解得：G_{总}=4600N。"
+    },
+    {
+     "step": 14,
+     "text": "（3）由图可知，该滑轮组的承重段数n=3，所以货物浸没在水中时，由动滑轮和货物的受力关系G_{货}+G_{动}=nF_{拉}+F_{浮}可得"
+    },
+    {
+     "step": 15,
+     "text": "G_{货}=nF_{拉}+F_{浮}-G_{动}=3×2300N+2700N-8100N=1500N"
+    },
+    {
+     "step": 16,
+     "text": "货物离开水面后，不计钢绳重及摩擦，动滑轮和货物的受力关系为G_{货}+G_{动}=nF′_{拉}，所以滑轮组的机械效率为"
+    },
+    {
+     "step": 17,
+     "text": "$η=\\frac {W{{}_{有}}}{W{{}_{总}}}\\times 100\\%=\\frac {G{{}_{货}}}{nF{{}_{拉}^{\\prime }}}\\times 100\\%=\\frac {G{{}_{货}}}{G{{}_{货}}+G{{}_{动}}}\\times 100\\%=\\frac {8100{\\rm{N}}}{8100{\\rm{N}}+1500{\\rm{N}}}\\times 100\\%=84.375\\%$"
+    },
+    {
+     "step": 18,
+     "text": "答：（1）货物的密度是 $3\\times 10{{}^{3}}{\\rm{k}}{\\rm{g}}/{\\rm{m}}{{}^{3}}$ 。"
+    },
+    {
+     "step": 19,
+     "text": "（2）天车和滑轮组的总重力是4600N。"
+    },
+    {
+     "step": 20,
+     "text": "（3）天车中滑轮组的机械效率是84.375%。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "密度公式的应用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "阿基米德原理的应用",
+     "杠杆平衡条件的应用",
+     "滑轮（组）的机械效率及其计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:a0706db5d33a481e853c08a1c8c71525",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "车辆超载容易导致交通事故，现有一辆重型卡车自重为 $1.7\\times 10{^{5}}{\\rm{N}}$ ，车厢容积为 $12{\\rm{m}}{^{3}}$ 。​​​​​​​‌若该车装满沙子，行驶到一座大桥前，看到桥梁旁竖着一块标志牌（如图所示），（g=10N/kg，沙子密度 $ρ=1.5\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}$ ）。求：（1）这车沙子的质量为多少 ${\\rm{t}}$ ？（2）该车能否通过此桥？",
+   "options": [],
+   "answer": {
+    "value": "（1）18t；（2）不能",
+    "values": [
+     "（1）18t；（2）不能"
+    ],
+    "expected": "（1）18t；（2）不能",
+    "reference": "（1）18t；（2）不能"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)由 $ρ=\\frac {m}{V}$ 得，沙子的质量是"
+    },
+    {
+     "step": 2,
+     "text": "$m{{}_{沙}}=ρV=1.5\\times 10{^{{\\rm{3}}}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 12{\\rm{m}}{^{3}}=1.8\\times 10{^{4}}{\\rm{k}}{\\rm{g}}=1{\\rm{8}}{\\rm{t}}$"
+    },
+    {
+     "step": 3,
+     "text": "(2)由 $G=mg$ 得，车的质量"
+    },
+    {
+     "step": 4,
+     "text": "$m{{}_{车}}=\\frac {G}{g}=\\frac {1.7\\times 10{^{5}}{\\rm{N}}}{10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=1.7\\times 10{^{4}}{\\rm{k}}{\\rm{g}}==17{\\rm{t}}$"
+    },
+    {
+     "step": 5,
+     "text": "由图知，大桥能够承受的最大质量为 $30{\\rm{t}}$ ，卡车的总质量"
+    },
+    {
+     "step": 6,
+     "text": "$m{{}_{总}}=m{{}_{车}}+m{{}_{沙}}=17{\\rm{t}}+18{\\rm{t}}=35{\\rm{t}}$"
+    },
+    {
+     "step": 7,
+     "text": "由于 $35{\\rm{t}}>3{\\rm{0}}{\\rm{t}}$ ，所以该车不能通过此桥。"
+    },
+    {
+     "step": 8,
+     "text": "答：(1)这车沙子的质量为18t；"
+    },
+    {
+     "step": 9,
+     "text": "(2)该车不能通过此桥。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "密度公式的应用",
+    "knowledge_points": [
+     "密度公式的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:58f8ef3b19d64047b9324dc4ce59b43c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "物理学中把某种物质单位的质量称作密度。​​​​​​​‌水的密度为千克/米^{3}。若某冰块吸热后，有2×10^{-3}米^{3}的冰熔化成水，则水的质量为千克（已知ρ_{冰}=0.9×10^{3}千克/米^{3}）",
+   "options": [],
+   "answer": {
+    "value": "质量； $1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}$ ；1.8kg；",
+    "expected": "质量； $1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}$ ；1.8kg；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1]物理学中把某种物质单位体积的质量叫做这种物质的密度。"
+    },
+    {
+     "step": 2,
+     "text": "[2]体积是1m^{3}的水的质量是 $1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}$ 。"
+    },
+    {
+     "step": 3,
+     "text": "[3]根据 $ρ{~}=\\frac {m{~}}{V{~}}$ 可知，冰的质量为"
+    },
+    {
+     "step": 4,
+     "text": "$m{~}=ρ{~}v{~}{\\rm{=}}0.9\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}\\times 2\\times 10{^{-3}}{\\rm{m}}{^{3}}{\\rm{=}}1.8{\\rm{k}}{\\rm{g}}$"
+    },
+    {
+     "step": 5,
+     "text": "水结冰后，状态改变，质量不变，故水的质量也为1.8kg。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "密度公式的应用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "质量及其特性",
+     "常见物质的密度",
+     "密度定义及其特性"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fcd72dcc231f4d5d85bb97388becee3f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "将制备玻璃的多种原料放入窑炉内加热到很高的温度，原料熔化成玻璃液；玻璃液流入锡槽设备中，玻璃液浮在锡液表面，再用拉边机将玻璃液拉薄；最后进入退火窑，玻璃液凝固（此过程中温度逐渐降低）成0.03mm厚、密度约为：2.5×10^{3 }kg/m^{3}的耐超高温光学“超薄玻璃”。​​​​​​​‌下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "“超薄玻璃”是晶体"
+    },
+    {
+     "key": "B",
+     "text": "锡槽中玻璃液的密度小于锡液的密度"
+    },
+    {
+     "key": "C",
+     "text": "玻璃液凝固过程中，质量不变"
+    },
+    {
+     "key": "D",
+     "text": "面积为2m^{2}的“超薄玻璃”质量约为1.5×10^{5}mg"
+    }
+   ],
+   "answer": {
+    "value": "BCD",
+    "values": [
+     "B",
+     "C",
+     "D"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．“超薄玻璃”在凝固过程中温度逐渐降低，说明其没有固定的凝固点，故“超薄玻璃”不是晶体，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．因为玻璃液流入锡槽设备中，玻璃液浮在锡液表面，根据物体的浮沉条件可知，密度小的液体会漂浮在密度大的液体表面，所以玻璃液的密度小于锡液的密度，故B正确；"
+    },
+    {
+     "step": 3,
+     "text": "C．凝固过程中，“超薄玻璃”所含物质的多少没有发生改变，故此过程中物质质量不变，故C正确；"
+    },
+    {
+     "step": 4,
+     "text": "D．面积为2m^{2}的“超薄玻璃”的体积为 $V=0.03{\\rm{m}}{\\rm{m}}\\times 2{\\rm{m}}{^{2}}=6\\times 10{^{-5}}{\\rm{m}}{^{3}}$ ，其质量约为 $m=ρV=2.5\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{{{3}}}}\\times 6\\times 10{^{-5}}{\\rm{m}}{^{3}}=0.15{\\rm{k}}{\\rm{g}}{\\rm{=}}1.5\\times 10{^{5}}{\\rm{m}}{\\rm{g}}$ ，故D正确。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "密度公式的应用",
+    "knowledge_points": [
+     "密度公式的应用",
+     "物体的浮沉条件及其应用",
+     "晶体和非晶体的区别"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2a252c2309c64bef905ab48833a8d25c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "在超市里，顾客将选购的商品放在购物车里，推着购物车往前走，我们认为“购物车里的商品是静止的”，选择的参照物是​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "地面"
+    },
+    {
+     "key": "B",
+     "text": "购物车"
+    },
+    {
+     "key": "C",
+     "text": "超市里的货架"
+    },
+    {
+     "key": "D",
+     "text": "超市里的收银员"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "ACD．商品相对于地面、超市里的货架、超市里的收银员，位置不断发生着变化，所以以地面、超市里的货架、超市里的收银员为参照物，购物车是运动的，故ACD不符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．商品是静止的，说明商品和参照物之间的位置没有发生改变，因为商品和购物车之间的位置没有发生改变，所以选择的参照物是购物车，故B符合题意。"
+    },
+    {
+     "step": 3,
+     "text": "故选B。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "参照物及其选择",
+    "knowledge_points": [
+     "参照物及其选择"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:875af348288c4aa7a70fab1bbf5ebedc",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "某次军演，加油机为受油机的空中加油，如果以加油机为参照物，受油机的运动状态是，以为参照物，它们都是运动的。​​​​​​​‌从而说明了运动和静止是的。",
+   "options": [],
+   "answer": {
+    "value": "静止；地面；相对",
+    "expected": "静止；地面；相对"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "在军演中，加油机为受油机进行空中加油时，两者之间的相对位置是保持不变的。因此，如果以加油机为参照物，即观察受油机相对于加油机的位置变化，我们会发现受油机是静止的，也就是说，受油机的运动状态是静止的；如果换一个参照物，比如地面或者天空中的其他固定点，那么无论是加油机还是受油机，它们相对于这些参照物的位置都是在不断变化的。因此，以地面为参照物来看，加油机和受油机都是运动的；一个物体是运动还是静止，取决于我们选择的参照物。同一个物体，选择不同的参照物，其运动状态可能是不同的，说明了运动和静止是相对的。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "参照物及其选择",
+    "knowledge_points": [
+     "参照物及其选择",
+     "运动和静止的相对性"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

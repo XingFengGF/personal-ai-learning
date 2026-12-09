@@ -1,0 +1,94 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:9606d2d1b7d6494ea5195a4f585f143b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "已知关于x的一元二次方程 $x{^{2}}-mx+\\frac {1}{4}m{^{2}}-1=0$ ．(1)证明：该方程一定有两个不相等的实数根．(2)已知该方程的两根分别是一个直角三角形的两条直角边的长度，当这个直角三角形的斜边长为 $\\sqrt {10}$ 时，求m的值．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析；(2) $m=4$ .",
+    "values": [
+     "(1)见解析；(2) $m=4$ ."
+    ],
+    "expected": "(1)见解析；(2) $m=4$ .",
+    "reference": "(1)见解析；(2) $m=4$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $x{^{2}}-mx+\\frac {1}{4}m{^{2}}-1=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ ${\\rm{Δ}}={\\left({-m}\\right)^{2}}-4\\left ({\\frac {1}{4}m{^{2}}-1}\\right )\\times 1=m{^{2}}-m{^{2}}+4=4>0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴该方程一定有两个不相等的实数根；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：设方程的两个根为 $a，b$ ，"
+    },
+    {
+     "step": 5,
+     "text": "则 $a+b=m$ ， $ab=\\frac {1}{4}m{^{2}}-1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵该方程的两根是一个直角三角形的两直角边的长，且这个直角三角形的斜边长为 $\\sqrt {10}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $a{^{2}}+b{^{2}}=10$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ ${\\left({a+b}\\right)^{2}}-2ab=10$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $m{^{2}}-2\\left ({\\frac {1}{4}m{^{2}}-1}\\right )=10$ ，即 $m{^{2}}=16$ ，"
+    },
+    {
+     "step": 10,
+     "text": "解得 $m=4$ 或 $m=-4$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $a>0，b>0$ ，"
+    },
+    {
+     "step": 12,
+     "text": "当 $m=-4$ 时， $a+b=-4<0$ ，不合题意，舍去，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $m=4$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系",
+     "一元二次方程根的判别式",
+     "勾股定理"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

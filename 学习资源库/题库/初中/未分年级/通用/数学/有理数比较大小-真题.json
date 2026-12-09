@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:ff8080814d7978b9014d88b7a7372a25",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a$$，$$b$$为正整数$$(a\\textgreater b)$$．$$p$$是$$a$$，$$b$$的最大公约数，$$q$$是$$a$$，$$b$$的最小公倍数．则$$p$$，$$q$$，$$a$$，$$b$$的大小关系是（~ ~ ~）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$p\\geqslant q\\geqslant a\\textgreater b$$"
+    },
+    {
+     "key": "B",
+     "text": "$$q\\geqslant a\\textgreater b\\geqslant p$$"
+    },
+    {
+     "key": "C",
+     "text": "$$q\\geqslant p\\geqslant a\\textgreater b$$"
+    },
+    {
+     "key": "D",
+     "text": "$$p\\geqslant a\\textgreater b\\geqslant q$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "两个自然数的最小公倍数一定不小于两数中较大者．  两个自然数的最大公约数一定不大于两数中较小者．  所以$$q\\geqslant a\\textgreater b\\geqslant p$$．  选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小",
+    "knowledge_points": [
+     "有理数比较大小"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:8aac49074ff4b1620150268a7165710c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$x$$、$$y$$、$$a$$、$$b$$都是正数，且$$a\\textless{}b$$，$$\\frac{x}{y}=\\frac{a}{b}$$，如果$$x+y=c$$，则$$x$$与$$y$$中较大的一个的值是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{ab}{a+b}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{ab}{b+c}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{ac}{a+b}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{bc}{a+b}$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$x$$、$$y$$、$$a$$、$$b$$都是正数，且$$a\\textless{}b$$，  由$$\\frac{x}{y}=\\frac{a}{b}\\textless{}1$$，得$$x\\textless{}y$$．  ∴$$x$$，$$y$$中较大的数是$$y$$．  又$$x+y=c$$，$$x=\\frac{a}{b}y$$，  ∴$$\\frac{a}{b}y+y=c$$，  得$$\\frac{a+b}{c}y=c$$，  ∴$$y=\\frac{bc}{a+b}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "有理数比较大小",
+    "knowledge_points": [
+     "有理数比较大小"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

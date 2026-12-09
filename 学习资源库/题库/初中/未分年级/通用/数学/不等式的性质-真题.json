@@ -1,0 +1,365 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8f42f9e84ff44b629058d08ff53c8551",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "有理数$$a$$，$$b$$，$$c$$，$$d$$满足$$a\\textless{}b\\textless{}0\\textless{}c\\textless{}d$$，并且$$\\left\\textbar{} b \\right\\textbar\\textless{}c\\textless{}\\left\\textbar{} a \\right\\textbar\\textless{}d$$，则$$a+b+c+d$$的值．",
+   "options": [
+    {
+     "key": "A",
+     "text": "大于$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "等于$$0$$"
+    },
+    {
+     "key": "C",
+     "text": "小于$$0$$"
+    },
+    {
+     "key": "D",
+     "text": "与$$0$$的大小关系不确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "方法一：  ∵$$b\\textless{}0\\textless{}c$$，$$\\left\\textbar{} b \\right\\textbar\\textless{}c$$，  ∴$$-b\\textless{}c$$，  ∴$$b+c\\textgreater0$$．  ∵$$a\\textless{}0\\textless{}d$$，$$\\left\\textbar{} a \\right\\textbar\\textless{}d$$，  ∴$$-a\\textless{}d$$，  ∴$$a+d\\textgreater0$$．  ∴$$a+b+c+d\\textgreater0$$．  方法二：  取特殊值，依题设，可假定$$b=-2$$，$$c=3$$，$$a=-4$$，$$d=5$$，  则$$a+b+c+d=2\\textgreater0$$，  所以$$a+b+c+d$$的值大于$$0$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:81ae35c209914096a2b7303aab8e463f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在$$9$$个数中：$$-5$$，$$-4$$，$$-3$$，$$-2$$，$$-1$$，$$0$$，$$1$$，$$2$$，$$3$$中，能使不等式$$-3{{x}^{2}}\\textless{}-14$$成立的数的个数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "不等式$$-3{{x}^{2}}\\textless{}-14$$等价于$$3{{x}^{2}}\\textgreater14$$，逐一代入检验知：当$$x=-5$$，$$-4$$，$$-3$$，$$3$$时成立，即满足不等式$$-3{{x}^{2}}\\textless{}-14$$的数有$$4$$个．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:ff8080814d7978b9014d86d2d0e72570",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$a\\textgreater b$$，则（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{1}{a}\\textless\\frac{1}{b}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$-a\\textless-b$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\left\\textbar{} a \\right\\textbar\\textgreater\\left\\textbar{} b \\right\\textbar$$"
+    },
+    {
+     "key": "D",
+     "text": "$${{a}^{2}}\\textgreater{{b}^{2}}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$3\\textgreater-2$$，有$$\\frac{1}{3}\\textgreater-\\frac{1}{2}$$，排除$$\\text{A}$$；  因为$$2\\textgreater-3$$，有$$\\left\\textbar{} 2 \\right\\textbar\\textless\\left\\textbar{} -3 \\right\\textbar$$，排除$$\\text{C}$$；  因为$$2\\textgreater-3$$，有$${{2}^{2}}\\textless{{(-3)}^{2}}$$，排除$$\\text{D}$$；  事实上，$$a\\textgreater b$$必有$$-a\\textless-b$$．选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:bca8f824ea0c47dea1953dfca62fd670",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$a$$，$$b$$，$$c$$都是实数，并且$$a\\textgreater b\\textgreater c$$，那么下列式子中正确的是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$ab\\textgreater bc$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a+b\\textgreater b+c$$"
+    },
+    {
+     "key": "C",
+     "text": "$$a-b\\textgreater b-c$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{a}{c}\\textgreater\\frac{b}{c}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据不等式性质：  ∵$$a\\textgreater b\\textgreater c$$，  ∴$$a+b\\textgreater b+c$$，故$$\\text{B}$$正确，  ∵$$a$$、$$b$$、$$c$$的符号不确定，∴$$\\text{A}$$、$$\\text{C}$$、$$\\text{D}$$不成立，  故选$$\\text{B}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a5a4cbf96ce649b58abb2b961d2d5394",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知：$$-1 ~\\textless{} ~b ~\\textless{} ~a ~\\textless{} ~0$$，那么$$a+b$$，$$a-b$$，$$a+1$$，$$a-1$$的大小关系是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$a+b ~\\textless{} ~a-b ~\\textless{} ~a-1 ~\\textless{} ~a+1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$a+1\\textgreater a+b\\textgreater a-b\\textgreater a-1$$"
+    },
+    {
+     "key": "C",
+     "text": "$$a-1 ~\\textless{} ~a+b ~\\textless{} ~a-b ~\\textless{} ~a+1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$a+b\\textgreater a-b\\textgreater a+1\\textgreater a-1$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$-1 ~\\textless{} ~b ~\\textless{} ~a ~\\textless{} ~0$$，所以$$a+b ~\\textless{} ~a-b$$．  因为$$b\\textgreater-1$$，所以$$a-1 ~\\textless{} ~a+b$$．  又因为$$-b ~\\textless{} ~1$$，所以$$a-b ~\\textless{} ~a+1$$．  综上得$$a-1 ~\\textless{} ~a+b ~\\textless{} ~a-b ~\\textless{} ~a+1$$．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2fac29f13d514cd5903083fe6adb7b67",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$y$$是正数，且$$x+y\\textless{}0$$，则在下列结论中，错误的一个是．  If $$y$$ is a positive number and $$x+y\\textless{}0$$, then which of the following conclusions is wrong ？．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$${{x}^{3}}y\\textgreater0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$x+\\left\\textbar{} y \\right\\textbar\\textless{}0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\left\\textbar{} x \\right\\textbar+y\\textgreater0$$"
+    },
+    {
+     "key": "D",
+     "text": "$$x-{{y}^{2}}\\textless{}0$$"
+    },
+    {
+     "key": "E",
+     "text": "Both A and C"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$y\\textgreater0$$，若$$x\\geqslant 0$$则$$x+y\\textgreater0$$，与$$x+y\\textless{}0$$矛盾．  所以由$$y\\textgreater0$$，$$x+y\\textless{}0$$必有$$x\\textless{}0$$．  因此，$${{x}^{3}}\\textless{}0$$，$${{x}^{3}}y\\textless{}0$$，即$$\\text{A}$$是错误的．  事实上，$$y\\textgreater0$$，$$x+y\\textless{}0$$，即$$x+\\left\\textbar{} y \\right\\textbar\\textless{}0$$，$$\\text{B}$$成立．  $$\\left\\textbar{} x \\right\\textbar+y\\textgreater0$$，$$\\text{C}$$成立．$$x\\textless{}0$$，$${{y}^{2}}\\textgreater0$$，$$x-{{y}^{2}}\\textless{}0$$，$$\\text{D}$$成立．因此，选$$\\text{A}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:62fcd602ce57483ea29c6e8055b166c9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列命题中，正确的是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "若$$a\\textgreater0$$，则$$a\\textgreater\\frac{1}{a}$$"
+    },
+    {
+     "key": "B",
+     "text": "若$$a\\textgreater{{a}^{2}}$$，则$$a\\textgreater1$$．"
+    },
+    {
+     "key": "C",
+     "text": "若$$0\\textless{}a\\textless{}1$$，则$$a\\textgreater{{a}^{2}}$$"
+    },
+    {
+     "key": "D",
+     "text": "若$$\\left\\textbar{} a \\right\\textbar=a$$，则$$a\\textgreater0$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "取特殊值．  当$$a=\\frac{1}{2}$$时，$$a\\textless{}\\frac{1}{a}$$，可知$$\\text{A}$$错误；  当$$a=\\frac{1}{2}\\textless{}1$$时，$$\\frac{1}{2}\\textgreater{{\\left( \\frac{1}{2} \\right)}^{2}}=\\frac{1}{4}$$，可知$$\\text{B}$$错误；  当$$a=0$$时，$$\\left\\textbar{} 0 \\right\\textbar=0$$，可知$$\\text{D}$$错误．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "不等式的性质",
+    "knowledge_points": [
+     "不等式的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7b0f13c94b7f49d1bcefefd7774a997a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知：如图，在平面直角坐标系中， $△ACB$ 是直角三角形， $\\angle ACB\\mathrm{=}90{}\\degree $ ，点 $B$ 的坐标为 $\\left ({5,8}\\right )$ ， $AB$ 交 $x$ 轴于点 ${\\rm \\mathit{R}，}{\\rm{R}}{\\rm{t}}\\mathrm{△}ACB$ 的面积为 $25$ ．（1）如图1，求点 $A$ 坐标；​​​​​​​‌（2）如图2，点 $M$ 在 $OR$ 的延长线上，连接 $BM$ ，设点 $M$ 的横坐标为 $t$ ， $\\mathrm{△}RMB$ 的面积为 $\\mathrm{S}$ ，求 $\\mathrm{S}$ 与 $t$ 的函数关系式；（不要求写出自变量 $t$ 的取值范围）（3）如图3，在（2）的条件下，过点 $A$ 作 $BM$ 的垂线，垂足为 $D$ ，过点 $C$ 作 $BM$ 的垂线，垂足为 $E$ ，当 $AD=DE$ 时，求 $t$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $A\\left ({0,-2}\\right )$（2） $S=4t-4$（3） $t=9$",
+    "values": [
+     "（1） $A\\left ({0,-2}\\right )$（2） $S=4t-4$（3） $t=9$"
+    ],
+    "expected": "（1） $A\\left ({0,-2}\\right )$（2） $S=4t-4$（3） $t=9$",
+    "reference": "（1） $A\\left ({0,-2}\\right )$（2） $S=4t-4$（3） $t=9$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $ 点 $B$ 的坐标为 $\\left ({5,8}\\right )$ ， $\\angle ACB\\mathrm{=}90{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore BC=5,OC=8$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $S{{}_{\\vartriangle ABC}}=\\frac {1}{2}BC\\cdot AC=25$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AC=10$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $OA=AC-OC=10-8=2$"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore A\\left ({0,-2}\\right )$"
+    },
+    {
+     "step": 7,
+     "text": "（2） $\\because OR/\\mskip-4mu/BC$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\vartriangle AOR∽\\vartriangle ACB$"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\frac {OR}{BC}=\\frac {AO}{AC}$"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\frac {OR}{5}=\\frac {2}{10}$"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore OR=1$"
+    },
+    {
+     "step": 12,
+     "text": "$\\because $ 点 $M$ 的横坐标为 $t$"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore OM=t$"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore MR=OM-OR=t-1$"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore S=\\frac {1}{2}RM\\cdot OC=\\frac {1}{2}\\left ({t-1}\\right )\\cdot 8$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $S=4t-4$ ；"
+    },
+    {
+     "step": 17,
+     "text": "（3）过点 $A$ 向 $CE$ 作垂线，垂足为 $F$ ，连接 $AE$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because AD\\bot BM$ ， $AD=DE$"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle DAE=\\angle DEA=45{}\\degree $"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\angle BEC=90{^{\\circ }}$"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle FAE=\\angle AEF=45{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $AF=EF$"
+    },
+    {
+     "step": 24,
+     "text": "∵ $\\angle ACB\\mathrm{=}90{}\\degree $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\angle BCE=\\angle CAF$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\vartriangle AFC∽\\vartriangle CEB$"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore \\frac {BE}{CF}=\\frac {CE}{AF}=\\frac {BC}{AC}=\\frac {5}{10}=\\frac {1}{2}$"
+    },
+    {
+     "step": 28,
+     "text": "设 $BE=m$ ，则 $CF=2{\\rm{m}}$ ．"
+    },
+    {
+     "step": 29,
+     "text": "设 $CE=n$ ，则 $AF=2n$"
+    },
+    {
+     "step": 30,
+     "text": "$\\because EF=AF$"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore 2m+n=2n$"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore n=2{\\rm{m}}$"
+    },
+    {
+     "step": 33,
+     "text": "$\\therefore {\\rm{t}}{\\rm{a}}{\\rm{n}}∠CBE=\\frac {2{\\rm{m}}}{m}=2$"
+    },
+    {
+     "step": 34,
+     "text": "过点 $B$ 作 $BN\\bot OM$ 于 $N$ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore $ 四边形 $BCON$ 为矩形"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore BN=OC=8，ON=BC=5$"
+    },
+    {
+     "step": 37,
+     "text": "$\\because BC/\\mskip-4mu/OM$"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore \\angle BMN=\\angle CBE$"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore {\\rm{t}}{\\rm{a}}{\\rm{n}}∠BMN=2$"
+    },
+    {
+     "step": 40,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}BMN$ 中"
+    },
+    {
+     "step": 41,
+     "text": "${\\rm{t}}{\\rm{a}}{\\rm{n}}∠BMN=\\frac {BN}{MN}=\\frac {8}{MN}=2$"
+    },
+    {
+     "step": 42,
+     "text": "$\\therefore MN=4$"
+    },
+    {
+     "step": 43,
+     "text": "$\\therefore OM=ON+MN=5+4=9$"
+    },
+    {
+     "step": 44,
+     "text": "$\\therefore t=9$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "函数解析式",
+    "knowledge_points": [
+     "函数解析式",
+     "矩形的判定与性质综合",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:aa303d865b144fa1bbc2e95a162fc0f8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 ${\\rm{R}}{\\rm{t}}△ABC$ 中， $\\angle C=90{}^\\circ $ ， $AC=4$ ， ${\\sin}A=\\frac {3}{5}$ ．点P从点A出发，以每秒4个单位长度的速度向终点B匀速运动，过点P作 $PD\\bot AB$ 交折线 $AC$ 、 $CB$ 于点 $D$ ，连接 $BD$ ，将 $\\vartriangle DBP$ 绕点 $D$ 逆时针旋转 $90{}^\\circ $ 得到 $\\vartriangle DEF$ ．设点P的运动时间为t（秒）．(1)用含t的代数式表示线段 $PD$ 的长；​​​​​​​‌(2)当点E落在 $AB$ 边上时，求 $AD$ 的长；(3)当点F在 $\\vartriangle ABC$ 内部时，求t的取值范围．(4)当线段 $DP$ 将 $\\vartriangle ABC$ 的面积分成 $1:2$ 的两部分时，直接写出t的值为．",
+   "options": [],
+   "answer": {
+    "value": "(1) $PD=\\left\\{\\begin{array}{l}\\begin{array}{}3t&(0<t\\leqslant \\frac {4}{5})\\\\\\frac {4}{3}(5-4t)&(\\frac {4}{5}<t\\leqslant \\frac {5}{4})\\end{array}\\end{array}\\right.$(2) $\\frac {25}{7}$(3) $\\frac {35}{37}<t<1$(4) $\\frac {\\sqrt {3}}{3}$ 或 $\\frac {5+\\sqrt {3}}{4}$",
+    "values": [
+     "(1) $PD=\\left\\{\\begin{array}{l}\\begin{array}{}3t&(0<t\\leqslant \\frac {4}{5})\\\\\\frac {4}{3}(5-4t)&(\\frac {4}{5}<t\\leqslant \\frac {5}{4})\\end{array}\\end{array}\\right.$(2) $\\frac {25}{7}$(3) $\\frac {35}{37}<t<1$(4) $\\frac {\\sqrt {3}}{3}$ 或 $\\frac {5+\\sqrt {3}}{4}$"
+    ],
+    "expected": "(1) $PD=\\left\\{\\begin{array}{l}\\begin{array}{}3t&(0<t\\leqslant \\frac {4}{5})\\\\\\frac {4}{3}(5-4t)&(\\frac {4}{5}<t\\leqslant \\frac {5}{4})\\end{array}\\end{array}\\right.$(2) $\\frac {25}{7}$(3) $\\frac {35}{37}<t<1$(4) $\\frac {\\sqrt {3}}{3}$ 或 $\\frac {5+\\sqrt {3}}{4}$",
+    "reference": "(1) $PD=\\left\\{\\begin{array}{l}\\begin{array}{}3t&(0<t\\leqslant \\frac {4}{5})\\\\\\frac {4}{3}(5-4t)&(\\frac {4}{5}<t\\leqslant \\frac {5}{4})\\end{array}\\end{array}\\right.$(2) $\\frac {25}{7}$(3) $\\frac {35}{37}<t<1$(4) $\\frac {\\sqrt {3}}{3}$ 或 $\\frac {5+\\sqrt {3}}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图 $1-1$ 中，当点 $D$ 在线段 $AC$ 上时， $0<t\\leqslant \\frac {4}{5}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "在 $△ACB$ 中， $\\angle C=90{}^\\circ $ ， $AC=4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore {\\sin}A=\\frac {BC}{AB}=\\frac {3}{5}$ ，设 $BC=3x$ ， $AB=5x$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $4^{2}+\\left ({3x}\\right )^{2}=\\left ({5x}\\right )^{2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $x=1$ ，即 $BC=3$ ， $AB=5$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because AP=4t$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore {\\tan}A=\\frac {DP}{AP}=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore PD=3t$ ．"
+    },
+    {
+     "step": 10,
+     "text": "如图 $1-2$ 中，当点 $D$ 在线段 $BC$ 上时， $\\frac {4}{5}<t\\leqslant \\frac {5}{4}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "$\\because {\\tan}B=\\frac {DP}{PB}=\\frac {4}{3}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore PD=\\frac {4}{3}(5-4t)$ ，"
+    },
+    {
+     "step": 14,
+     "text": "综上所述， $PD=\\left\\{\\begin{array}{l}\\begin{array}{}3t&(0<t\\leqslant \\frac {4}{5})\\\\\\frac {4}{3}(5-4t)&(\\frac {4}{5}<t\\leqslant \\frac {5}{4})\\end{array}\\end{array}\\right.$ ；"
+    },
+    {
+     "step": 15,
+     "text": "（2）如图2中，当点 $E$ 落在 $AB$ 上时， $PD=PB=3t$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because AP+PB=5$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore 4t+3t=5$ ，"
+    },
+    {
+     "step": 19,
+     "text": "解得， $t=\\frac {5}{7}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore t=\\frac {5}{7}$ 时，点 $E$ 落在 $AB$ 上，此时 $AD=\\frac {25}{7}$ ；"
+    },
+    {
+     "step": 21,
+     "text": "（3）如图2中，当点 $F$ 落在 $AC$ 边上时， $CD+BD=3$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $  $\\frac {3}{5}\\times \\frac {4}{3}(5-4t)+\\frac {5}{3}(5-4t)=3$ ，"
+    },
+    {
+     "step": 24,
+     "text": "解得， $t=\\frac {35}{37}$ ．"
+    },
+    {
+     "step": 25,
+     "text": "观察图象可知当 $\\frac {35}{37}<t<\\frac {5}{4}$ 时，点 $F$ 落在 $\\vartriangle ABC$ 内部；"
+    },
+    {
+     "step": 26,
+     "text": "（4）如图 $1-1$ 中，当 $△APD$ 的面积 $=\\frac {1}{3}\\vartriangle ABC$ 的面积时，"
+    },
+    {
+     "step": 27,
+     "text": "则有， $\\frac {1}{2}\\times 4t\\times 3t=\\frac {1}{3}\\times \\frac {1}{2}\\times 3\\times 4$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore t=\\frac {\\sqrt {3}}{3}$ （负根已经舍去）．"
+    },
+    {
+     "step": 29,
+     "text": "当四边形 $PDBC$ 的面积 $=\\frac {1}{3}\\vartriangle ABC$ 的面积时， $△APD$ 的面积 $=\\frac {2}{3}△ABC$ 的面积，"
+    },
+    {
+     "step": 30,
+     "text": "则有 $6t^{2}=4$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore t=\\frac {\\sqrt {6}}{3}$ （舍去不合题意）（负根舍去），"
+    },
+    {
+     "step": 32,
+     "text": "如图3中，当 $△PBD$ 的面积 $=\\frac {1}{3}\\vartriangle ABC$ 的面积时，"
+    },
+    {
+     "step": 33,
+     "text": "则有， $\\frac {1}{2}\\times (5-4t)\\times \\frac {4}{3}(5-4t)=\\frac {1}{3}\\times \\frac {1}{2}\\times 3\\times 4$ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore t=\\frac {5+\\sqrt {3}}{4}$ 或 $\\frac {5-\\sqrt {3}}{4}$ （舍去），"
+    },
+    {
+     "step": 35,
+     "text": "综上所述，满足条件的 $t$ 的值为 $\\frac {\\sqrt {3}}{3}$ 或 $\\frac {5+\\sqrt {3}}{4}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "函数解析式",
+    "knowledge_points": [
+     "函数解析式",
+     "旋转的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

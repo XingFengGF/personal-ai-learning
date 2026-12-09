@@ -1,0 +1,377 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fdc01e70adff4c0581fef44a39caf60b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某学校开垦了两块园地当作学生劳动实践活动基地．两块园地中，一块是长方形，另一块是正方形．春季学生在这两块园地内种植同一种蔬菜，若长方形园地每排种植 $(3a+2b)$ 株，种植了 $(a+3b)$ 排，正方形园地每排种植 $(a+b)$ 株，种植了 $(a+b)$ 排（ $a>b>0$ ）．(1)请计算长方形园地种植的蔬菜比正方形园地种植的蔬菜多多少株．(2)当 $a=3$ ， $b=2$ 时，这两块园地一共种植了多少株蔬菜？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)多 $\\left ({2a{^{2}}+9ab+5b{^{2}}}\\right )$ 株；(2) $142$ 株．",
+    "values": [
+     "(1)多 $\\left ({2a{^{2}}+9ab+5b{^{2}}}\\right )$ 株；(2) $142$ 株．"
+    ],
+    "expected": "(1)多 $\\left ({2a{^{2}}+9ab+5b{^{2}}}\\right )$ 株；(2) $142$ 株．",
+    "reference": "(1)多 $\\left ({2a{^{2}}+9ab+5b{^{2}}}\\right )$ 株；(2) $142$ 株．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得 $\\left ({3a+2b}\\right )\\left ({a+3b}\\right )-{\\left({a+b}\\right)^{2}}$"
+    },
+    {
+     "step": 2,
+     "text": "$=3a{^{2}}+9ab+2ab+6b{^{2}}-\\left ({a{^{2}}+2ab+b{^{2}}}\\right )$"
+    },
+    {
+     "step": 3,
+     "text": "$=3a{^{2}}+9ab+2ab+6b{^{2}}-a{^{2}}-2ab-b{^{2}}$"
+    },
+    {
+     "step": 4,
+     "text": "$=2a{^{2}}+9ab+5b{^{2}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "答：长方形园地种植的蔬菜比正方形园地种植的蔬菜多 $\\left ({2a{^{2}}+9ab+5b{^{2}}}\\right )$ 株；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：由题意得 $\\left ({3a+2b}\\right )\\left ({a+3b}\\right )+{\\left({a+b}\\right)^{2}}$"
+    },
+    {
+     "step": 7,
+     "text": "$=3a{^{2}}+9ab+2ab+6b{^{2}}+\\left ({a{^{2}}+2ab+b{^{2}}}\\right )$"
+    },
+    {
+     "step": 8,
+     "text": "$=3a{^{2}}+9ab+2ab+6b{^{2}}+a{^{2}}+2ab+b{^{2}}$"
+    },
+    {
+     "step": 9,
+     "text": "$=4a{^{2}}+13ab+7b{^{2}}$ ；"
+    },
+    {
+     "step": 10,
+     "text": "当 $a=3$ ， $b=2$ 时，"
+    },
+    {
+     "step": 11,
+     "text": "原式 $=4\\times 3{^{2}}+13\\times 3\\times 2+7\\times 2{^{2}}$"
+    },
+    {
+     "step": 12,
+     "text": "$=4\\times 9+13\\times 3\\times 2+7\\times 4$"
+    },
+    {
+     "step": 13,
+     "text": "$=36+78+28$"
+    },
+    {
+     "step": 14,
+     "text": "$=142$ （株），"
+    },
+    {
+     "step": 15,
+     "text": "答：当 $a=3$ ， $b=2$ 时，这两块园地一共种植了 $142$ 株蔬菜．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "完全平方公式",
+    "knowledge_points": [
+     "完全平方公式",
+     "整式的混合运算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:3ebb436a35ab404f9c8109c939475fa3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "阅读与实践（1）【知识感知】：完全平方公式1 的几何背景：如图1，把一个边长为 $\\left ({a+b}\\right )$ 的正方形分割成四部分，则这四部分的面积分别为 $a{^{2}}$ ， $ab$ ， $ab$ ， $b{^{2}}$ ，由两种方法计算正方形的面积，可得到等式（请补全等式）： ${\\left({a+b}\\right)^{2}}=$  _；​​​​​​​‌（2）【类比迁移】：如图 2，将边长为a的正方形ABCD和边长为b的正方形DEFG以图 2 方式摆 放，使得点C，D，G在同一直线上． 若 $a+b=10$ ， $a{^{2}}+b{^{2}}=52$ ，求阴影部分的面积．在求解过程中，同学们应用数学转化思想、数形结合思想、整体思想把求不规则图形 的面积转化为求规则图形的面积的和差进行求解． 经过思考做了以下尝试解答，请你补 全求解过程：$S{{}_{阴影部分}}=S{{}_{正方形BIFH}}-S{{}_{正方形ABCD}}-S{{}_{\\vartriangle AHF}}-S{{}_{\\vartriangle CIF}}$$={\\left({a+b}\\right)^{2}}-$ _ $-\\frac {1}{2}\\cdot b\\cdot \\left ({a+b}\\right )-\\frac {1}{2}\\cdot b\\cdot \\left ({a+b}\\right )$$=ab$将等式  $a+b=10$  两边同时平方得： ${\\left({a+b}\\right)^{2}}=10{^{2}}$化简得：将 $a{^{2}}+b{^{2}}=52$ 代入①中得： $52+2ab=100$解得： $S{{}_{{\\rm{阴}}{\\rm{影}}{\\rm{部}}{\\rm{分}}}}=ab=$ _．（3）【拓展应用】：如图 3，将边长为a的正方形 $ABCD$ 和边长为b的正方形 $DEFG$ 以图 3 方式摆 放，使得点A，D，G在同一直线上． 若 $a-b=12$ ， $ab=158$ ，求阴影部分的面积．",
+   "options": [],
+   "answer": {
+    "value": "（1） $a{^{2}}+2ab+b{^{2}}$ ；（2） $a{^{2}}$  ，24；（2）阴影部分的面积是151",
+    "values": [
+     "（1） $a{^{2}}+2ab+b{^{2}}$ ；（2） $a{^{2}}$  ，24；（2）阴影部分的面积是151"
+    ],
+    "expected": "（1） $a{^{2}}+2ab+b{^{2}}$ ；（2） $a{^{2}}$  ，24；（2）阴影部分的面积是151",
+    "reference": "（1） $a{^{2}}+2ab+b{^{2}}$ ；（2） $a{^{2}}$  ，24；（2）阴影部分的面积是151"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据正方形面积的两种计算方法（整体法和部分法），边长为 $(a+b)$ 的正方形面积，整体计算为 $(a+b){^{2}}$ ；部分计算为四部分面积和 $a{^{2}}+ab+ab+b{^{2}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "所以 $(a+b){^{2}}=a{^{2}}+2ab+b{^{2}}$  ."
+    },
+    {
+     "step": 3,
+     "text": "（2） $S{{}_{{\\rm{阴}}{\\rm{影}}{\\rm{部}}{\\rm{分}}}} =S{{}_{{\\rm{正}}{\\rm{方}}{\\rm{形}}BIFH}}  -S{{}_{{\\rm{正}}{\\rm{方}}{\\rm{形}}ABCD}}  -S{{}_{\\vartriangle AHF}}  -S{{}_{\\vartriangle CIF}}$"
+    },
+    {
+     "step": 4,
+     "text": "$={\\left({a+b}\\right)^{2}}-a{^{2}}-\\frac {1}{2}\\cdot b\\cdot \\left ({a+b}\\right )-\\frac {1}{2}\\cdot b\\cdot \\left ({a+b}\\right )$"
+    },
+    {
+     "step": 5,
+     "text": "$=ab$ ；"
+    },
+    {
+     "step": 6,
+     "text": "将等式  $a+b=10$  两边同时平方得： ${\\left({a+b}\\right)^{2}} =10{^{2}}$"
+    },
+    {
+     "step": 7,
+     "text": "化简得："
+    },
+    {
+     "step": 8,
+     "text": "将 $a{^{2}}+b{^{2}}=52$ 代入①中得： $52+2ab=100$"
+    },
+    {
+     "step": 9,
+     "text": "解得： $S{{}_{{\\rm{阴}}{\\rm{影}}{\\rm{部}}{\\rm{分}}}}=ab=24$ ．"
+    },
+    {
+     "step": 10,
+     "text": "（3）阴影部分面积 $S=S{{}_{正方形ABCD}}+S{{}_{正方形DEFG}}-S{{}_{\\vartriangle ABC}}-S{{}_{\\vartriangle AEF}}$  ．"
+    },
+    {
+     "step": 11,
+     "text": "∵ $S{{}_{正方形ABCD}}=a{^{2}}$ ， $S{{}_{正方形DEFG}}=b{^{2}}$ ； $S{{}_{\\vartriangle ABC}}=\\frac {1}{2}a{^{2}}$ ， $S{{}_{\\vartriangle AEF}}=\\frac {1}{2}b(a+b)$  ．"
+    },
+    {
+     "step": 12,
+     "text": "∴ $S=a{^{2}}+b{^{2}}-\\frac {1}{2}a{^{2}}-\\frac {1}{2}b(a+b)=\\frac {1}{2}a{^{2}}+b{^{2}}-\\frac {1}{2}ab-\\frac {1}{2}b{^{2}}=\\frac {1}{2}(a{^{2}}+b{^{2}}-ab)$ ．"
+    },
+    {
+     "step": 13,
+     "text": "∵ $(a-b){^{2}}=a{^{2}}-2ab+b{^{2}}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $a{^{2}}+b{^{2}}=(a-b){^{2}}+2ab$ ．"
+    },
+    {
+     "step": 15,
+     "text": "∵ $a-b=12$ ， $ab=158$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $a{^{2}}+b{^{2}}=12{^{2}}+2\\times 158=144+316=460$ ．"
+    },
+    {
+     "step": 17,
+     "text": "∴ $S=\\frac {1}{2}(460-158)=\\frac {1}{2}\\times 302=151$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "完全平方公式",
+    "knowledge_points": [
+     "完全平方公式",
+     "完全平方公式与几何图形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5cc12ac1af0a4a3899ff1e5337b704b9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，用不同的方法表示阴影部分的面积，可以得到完全平方公式 $(a+b){^{2}}=a{^{2}}+2ab+b{^{2}}$ ．（1）如图2，用不同的方法表示阴影部分的面积，可得公式．（2）利用完全平方公式，解决下列问题：①若 $(x-2025){^{2}}+(x-2026){^{2}}=2031$ ，则 $(x-2025)(x-2026)$ 的值为；​​​​​​​‌②如图3，在线段 $CE$ 上取一点D，分别以 $CD,DE$ 为边作正方形 $ABCD,DEFG$ ，连接 $BG,CG,EG$ ．若图中两个阴影部分的面积之和为6，且 $\\vartriangle CDG$ 的面积为4，求 $CE$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1） $(a-b){^{2}}=a{^{2}}-2ab+b{^{2}}$（2）①1015；② $CE=6$",
+    "values": [
+     "（1） $(a-b){^{2}}=a{^{2}}-2ab+b{^{2}}$（2）①1015；② $CE=6$"
+    ],
+    "expected": "（1） $(a-b){^{2}}=a{^{2}}-2ab+b{^{2}}$（2）①1015；② $CE=6$",
+    "reference": "（1） $(a-b){^{2}}=a{^{2}}-2ab+b{^{2}}$（2）①1015；② $CE=6$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：一方面，阴影部分面积为 $(a-b){^{2}}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "另一方面，阴影部分面积为 $a{^{2}}-2ab+b{^{2}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $(a-b){^{2}}=a{^{2}}-2ab+b{^{2}}$ ."
+    },
+    {
+     "step": 4,
+     "text": "（2）解：①设 $x-2025=a，x-2026=b$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $(x-2025){^{2}}+(x-2026){^{2}}=2031$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $a{^{2}}+b{^{2}}=2031$ ；"
+    },
+    {
+     "step": 7,
+     "text": "由所设得 $a-b=x-2025-(x-2026)=1$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $(a-b){^{2}}=a{^{2}}-2ab+b{^{2}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $1=2031-2ab$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $ab=1015$ ."
+    },
+    {
+     "step": 11,
+     "text": "②设 $CD=x,DE=y$ ，"
+    },
+    {
+     "step": 12,
+     "text": "由题意，得 $S{{}_{\\vartriangle CDG}}=\\frac {1}{2}CD\\cdot GD=\\frac {1}{2}xy=4$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $xy=8$ ．"
+    },
+    {
+     "step": 14,
+     "text": "又 $S{{}_{\\vartriangle ABG}}=\\frac {1}{2}AB\\cdot AG=\\frac {1}{2}x(x-y)，S{{}_{\\vartriangle EFG}}=\\frac {1}{2}EF\\cdot GF=\\frac {1}{2}y{^{2}}$ ．"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore S{{}_{阴影}}=S{{}_{\\vartriangle ABG}}+S{{}_{\\vartriangle EFG}}=\\frac {1}{2}x(x-y)+\\frac {1}{2}y{^{2}}=\\frac {1}{2}x{^{2}}+\\frac {1}{2}y{^{2}}-\\frac {1}{2}xy=\\frac {1}{2}x{^{2}}+\\frac {1}{2}y{^{2}}-4=6$ ．"
+    },
+    {
+     "step": 16,
+     "text": "整理，得 $x{^{2}}+y{^{2}}=20$ ．"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore (x+y){^{2}}=x{^{2}}+y{^{2}}+2xy=20+2\\times 8=36$ ．"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore x+y=6$ 或 $-6$ （舍去）．"
+    },
+    {
+     "step": 19,
+     "text": "故 $CE=CD+DE=6$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "完全平方公式",
+    "knowledge_points": [
+     "完全平方公式",
+     "完全平方公式与几何图形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:62056aa0163e47e58942408454a5f8b9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "先化简，再求值： $\\left [\\left ({m+2n}\\right )\\left ({m-2n}\\right )-{\\left({m-2n}\\right)^{2}}\\right ]\\div 4n{\\rm ，}$ 其中 $m=1{\\rm ，}$  $n=-\\frac {1}{2}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-2n+m{\\rm ，}$  $2$",
+    "values": [
+     "$-2n+m{\\rm ，}$  $2$"
+    ],
+    "expected": "$-2n+m{\\rm ，}$  $2$",
+    "reference": "$-2n+m{\\rm ，}$  $2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\left [\\left ({m+2n}\\right )\\left ({m-2n}\\right )-{\\left({m-2n}\\right)^{2}}\\right ]\\div 4n$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\left ({m{^{2}}-4n{^{2}}-m{^{2}}+4mn-4n{^{2}}}\\right )\\div 4n$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\left ({-8n{^{2}}+4mn}\\right )\\div 4n$"
+    },
+    {
+     "step": 4,
+     "text": "$=-2n+m{\\rm ，}$"
+    },
+    {
+     "step": 5,
+     "text": "当 $m=1{\\rm ，}$  $n=-\\frac {1}{2}$ 时，原式 $=-2\\times \\left ({-\\frac {1}{2}}\\right )+1=1+1=2$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "完全平方公式",
+    "knowledge_points": [
+     "完全平方公式",
+     "平方差公式",
+     "整式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0e63874860af4b64bd6951da452b549b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小华家使用的是天然气热水器，他尝试估测该热水器的效率，以核对铭牌上的数值是否准确。​​​​​​​‌当只有该热水器使用天然气时。把50kg的水从20℃加热到54℃，天然气表的示数由1365.05m^{3}变为1365.17m^{3}，已知水的比热容c=4.2×10^{3}J/（kg·℃），天然气的热值q=7.0×10^{7}J/m^{3}。求：(1)水吸收的热量；(2)消耗的天然气完全燃烧故出的热量；(3)该热水器的效率。",
+   "options": [],
+   "answer": {
+    "value": "(1)7.14×10^{6}J；(2)8.4×10^{6}J；(3)85%",
+    "values": [
+     "(1)7.14×10^{6}J；(2)8.4×10^{6}J；(3)85%"
+    ],
+    "expected": "(1)7.14×10^{6}J；(2)8.4×10^{6}J；(3)85%",
+    "reference": "(1)7.14×10^{6}J；(2)8.4×10^{6}J；(3)85%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)水吸收的热量"
+    },
+    {
+     "step": 2,
+     "text": "${\\rm Q{{}_{吸}}=cm{{}_{水}}\\left ({t-t{{}_{0}}}\\right )=4.2\\times 10{^{3}}{\\rm{J}}/\\left ({{\\rm{k}}{\\rm{g}}\\cdot ℃}\\right )\\times 50{\\rm{k}}{\\rm{g}}\\times \\left ({54℃-20℃}\\right )=7.14\\times 10{^{6}}{\\rm{J}}}$"
+    },
+    {
+     "step": 3,
+     "text": "(2)消耗的天然气体积"
+    },
+    {
+     "step": 4,
+     "text": "V=1365.17m^{3}-1365.05m^{3}=0.12m^{3}"
+    },
+    {
+     "step": 5,
+     "text": "消耗的天然气完全燃烧放出的热量"
+    },
+    {
+     "step": 6,
+     "text": "${\\rm Q{{}_{放}}=qV=7.0\\times 10{^{7}}{\\rm{J}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 0.12{\\rm{m}}{^{3}}=8.4\\times 10{^{6}}{\\rm{J}}}$"
+    },
+    {
+     "step": 7,
+     "text": "(3)该热水器的效率"
+    },
+    {
+     "step": 8,
+     "text": "${\\rm η=\\frac {Q{{}_{吸}}}{Q{{}_{放}}}=\\frac {7.14\\times 10{^{6}}{\\rm{J}}}{8.4\\times 10{^{6}}{\\rm{J}}}=85\\%}$"
+    },
+    {
+     "step": 9,
+     "text": "答：(1)水吸收的热量是7.14×10^{6}J；"
+    },
+    {
+     "step": 10,
+     "text": "(2)消耗的天然气完全燃烧故出的热量是8.4×10^{6}J；"
+    },
+    {
+     "step": 11,
+     "text": "(3)该热水器的效率是85%。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "热量综合计算专题",
+    "knowledge_points": [
+     "热量综合计算专题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ad60e11de5654a86980bc1087c9ebca5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "天然气是（选填“可再生”或“不可再生”）能源，初温为 20℃、质量为1kg 的水在标准大气压下被烧开，需要吸收J 热量，若天然气完全燃烧放出热量的 80%被水吸收，则需完全燃烧m^{3}的天然气。​​​​​​​‌[q_{天然气}=3.0×10^{7}J/m^{3}，c_{水}=4.2×10^{3}J/（kg·℃）]",
+   "options": [],
+   "answer": {
+    "value": "不可再生；3.36×10^{5}；0.014",
+    "expected": "不可再生；3.36×10^{5}；0.014"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "天然气在地球上的存储量是有限的，而且短时间内不可能从自然界得到补充，故其是不可再生能源。"
+    },
+    {
+     "step": 2,
+     "text": "有"
+    },
+    {
+     "step": 3,
+     "text": "${\\rm Q=cm(t-t{{}_{0}})=}$ 4.2×10^{3}J/(kg·℃）×1kg×(100℃－20℃)= 3.36×10^{5}J"
+    },
+    {
+     "step": 4,
+     "text": "天然气放出的热量为"
+    },
+    {
+     "step": 5,
+     "text": "${\\rm Q{{}_{放}}=\\frac {Q}{η}=\\frac {3.36\\times 10{^{5}}{\\rm{J}}}{80\\%}=4.2\\times 10{^{5}}{\\rm{J}}}$"
+    },
+    {
+     "step": 6,
+     "text": "需要的天然气为"
+    },
+    {
+     "step": 7,
+     "text": "${\\rm m=\\frac {Q{{}_{放}}}{q{{}_{天然气}}}=\\frac {4.2\\times 10{^{5}}{\\rm{J}}}{3.0\\times 10{^{7}}{\\rm{J}}{\\rm{/}}{\\rm{m}}{^{{\\rm{3}}}}}=0.014{\\rm{m}}{^{{\\rm{3}}}}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "热量综合计算专题",
+    "knowledge_points": [
+     "热量综合计算专题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:114b3e89e62f442e861a0192d0335f6f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "鲁能巴蜀中学初2014级物理兴趣小组的同学在研究“沙子和水谁的吸热本领大”时，选用了两只完全相同的酒精灯分别给质量都是200g的沙子和水加热，他们绘制出沙子与水的温度随加热时间变化的图象如图所示。​​​​​​​‌已知酒精的热值是3×10^{7}J/kg，加热时酒精灯平均每分钟消耗1g酒精。那么请问：（1）经分析：图是沙子吸热升温的图象。（2）加热满2min时，水吸收了多少热量？（）（3）酒精完全燃烧过程中热量的利用率是多少？（）（4）试求出沙子的比热容。（）",
+   "options": [],
+   "answer": {
+    "value": "a；4.2×10^{4}J；70%；0.84×10^{3}J/(kg·℃)；",
+    "values": [
+     "a；4.2×10^{4}J；70%；0.84×10^{3}J/(kg·℃)；"
+    ],
+    "expected": "a；4.2×10^{4}J；70%；0.84×10^{3}J/(kg·℃)；",
+    "reference": "a；4.2×10^{4}J；70%；0.84×10^{3}J/(kg·℃)；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）因为沙子和水的质量相等，沙子的比热容比水小，吸收相同热量时（即加热相同的时间），由 $Δt=\\frac {Q{{}_{吸}}}{cm}$ 可知，沙子的温度升高得多，所以图a表示的是沙子吸热升温的过程。"
+    },
+    {
+     "step": 2,
+     "text": "（2）由图象知，水加热2分钟时的温度是70℃，则水吸收的热量"
+    },
+    {
+     "step": 3,
+     "text": "Q_{吸}=cmΔt=4.2×10^{3}J/(kg·℃)×0.2kg×(70℃-20℃)=4.2×10^{4}J"
+    },
+    {
+     "step": 4,
+     "text": "（3）2min消耗的酒精"
+    },
+    {
+     "step": 5,
+     "text": "m=2min×1g/min=2g"
+    },
+    {
+     "step": 6,
+     "text": "完全燃烧放出的热量"
+    },
+    {
+     "step": 7,
+     "text": "Q_{放}=m_{酒}q=2×10^{-3}kg×3×10^{7}J/kg=6×10^{4}J"
+    },
+    {
+     "step": 8,
+     "text": "热量的利用率"
+    },
+    {
+     "step": 9,
+     "text": "$η=\\frac {Q{{}_{吸}}}{Q{{}_{放}}}\\times 100\\%=\\frac {4.2\\times 10{^{4}}{\\rm{J}}}{6\\times 10{^{4}}{\\rm{J}}}\\times 100\\%=70\\%$"
+    },
+    {
+     "step": 10,
+     "text": "（4）水和沙子均加热2min，吸收相等的热量，则"
+    },
+    {
+     "step": 11,
+     "text": "Q_{沙吸}=Q_{水吸}"
+    },
+    {
+     "step": 12,
+     "text": "c_{沙}m_{水}Δt_{沙}=c_{水}m_{水}Δt_{水}"
+    },
+    {
+     "step": 13,
+     "text": "由图象可知"
+    },
+    {
+     "step": 14,
+     "text": "t_{0}=20℃，t_{水}=70℃，_{沙}=270℃"
+    },
+    {
+     "step": 15,
+     "text": "$c{{}_{沙}}=\\frac {m{{}_{水}}(t{{}_{水}}-t{{}_{0}})}{m{{}_{沙}}(t{{}_{沙}}-t{{}_{0}})}c{{}_{水}}=\\frac {0.2kg\\times (70℃-20℃)}{0.2kg\\times (270℃-20℃)}\\times 4.2\\times 10{^{3}}{\\rm{J}}{\\rm{/}}{\\rm{(}}{\\rm{k}}{\\rm{g}}\\cdot ℃{\\rm{)}}=0.84\\times 10{^{3}}{\\rm{J}}{\\rm{/}}{\\rm{(}}{\\rm{k}}{\\rm{g}}\\cdot ℃{\\rm{)}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "热量综合计算专题",
+    "knowledge_points": [
+     "热量综合计算专题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

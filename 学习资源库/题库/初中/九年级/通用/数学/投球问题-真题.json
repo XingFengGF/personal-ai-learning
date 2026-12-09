@@ -1,0 +1,564 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:467871fb4d4c49b4abd9dba86b5d8ec5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "综合与探究羽毛球是一项广受欢迎的运动．小明在网上查阅与这项运动相关的资料时，意外发现其中蕴含的数学原理．羽毛球在飞行过程中的运动轨迹可看作抛物线，因此运动员可以通过击球时的用力方向和大小控制球的落地点，这引起了小明的强烈兴趣．于是小明和同学小华来到附近的羽毛球场地，打算用所学二次函数的知识来描述羽毛球在飞行过程中的轨迹，并利用其解决相关的实际问题．小华从场地左侧点 $A$ 距地面 $1{\\rm{m}}$ 处发球，球飞行过程中在点 $C$ 处到达最高点，并落在了场地右侧的点 $B$ 处，如图1所示（ $A$ ， $B$ ， $C$ 三点共线）．通过测量得知， $A$ ， $B$ 两点距离为 $8{\\rm{m}}$ ， $A$ ， $C$ 两点距离为 $3{\\rm{m}}$ ．(1)小明根据测量数据建立了如图2所示的平面直角坐标系，并描绘了相应的抛物线轨迹，求出此抛物线的解析式；(2)小明和小华所在的羽毛球场地并未设置球网，查阅资料可知标准羽毛球网高度为1.​​​​​​​‌5m．小明又通过测量得到点 $A$ 和点 $B$ 距离球场中线 $l$ （球网所在位置）的距离分别为 $4{\\rm{m}}$ 和 $2.4{\\rm{m}}$ ，判断在球网存在的情况下小华此次击球是否能飞过球网，并说明理由；(3)小明通过测量得知场地内边线与场地中线的距离为 $6.7{\\rm{m}}$ ，假设小华站在点 $A$ 处发球，且击球时的用力方向和大小不变，为使球越过球网并且落在球场内边线内，求出小华发球时高度的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+\\frac {25}{16}$(2)小华此次击球不能飞过球网(3)小华击球高度取值范围大于 $\\frac {19}{16}$ m小于 $\\frac {1273}{1024}$ m",
+    "values": [
+     "(1) $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+\\frac {25}{16}$(2)小华此次击球不能飞过球网(3)小华击球高度取值范围大于 $\\frac {19}{16}$ m小于 $\\frac {1273}{1024}$ m"
+    ],
+    "expected": "(1) $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+\\frac {25}{16}$(2)小华此次击球不能飞过球网(3)小华击球高度取值范围大于 $\\frac {19}{16}$ m小于 $\\frac {1273}{1024}$ m",
+    "reference": "(1) $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+\\frac {25}{16}$(2)小华此次击球不能飞过球网(3)小华击球高度取值范围大于 $\\frac {19}{16}$ m小于 $\\frac {1273}{1024}$ m"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据题意，得 $D\\left ({0,1}\\right )$ ， $C\\left ({3,b}\\right )$ ， $B\\left ({8,0}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "设此抛物线的解析式为 $y=a{\\left({x-3}\\right)^{2}}+b$ ，"
+    },
+    {
+     "step": 3,
+     "text": "将点 $D\\left ({0,1}\\right )$ ， $B\\left ({8,0}\\right )$ 代入，得 $\\begin{cases}1=9a+b,\\\\0=25a+b,\\end{cases}$"
+    },
+    {
+     "step": 4,
+     "text": "解得 $\\begin{cases}a=-\\frac {1}{16},\\\\b=\\frac {25}{16}.\\end{cases}$"
+    },
+    {
+     "step": 5,
+     "text": "所以此抛物线的解析式为 $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+\\frac {25}{16}$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：连接 $AB$ ，交直线 $l$ 于点 $M$ ，分别过点 $A$ ， $B$ 向直线 $l$ 作垂线，垂足分别为 $N$ ， $P$ ，如图所示．"
+    },
+    {
+     "step": 8,
+     "text": "根据题意，得 $AB=8$ ， $AN=4$ ， $BP=2.4$ ．"
+    },
+    {
+     "step": 9,
+     "text": "∵ $BP\\bot l,AN\\bot l$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $BP\\parallel AN$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\mathrm{△}ANM\\mathrm{∽}\\mathrm{△}BPM$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\frac {AM}{BM}=\\frac {AN}{BP}=\\frac {4}{2.4}=\\frac {5}{3}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore AM=\\frac {5}{8}AB=5$ ，"
+    },
+    {
+     "step": 14,
+     "text": "即点 $M$ 的坐标为 $\\left ({5,0}\\right )$ ．"
+    },
+    {
+     "step": 15,
+     "text": "将点 $M\\left ({5,0}\\right )$ 代入 $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+\\frac {25}{16}$ ，得 $y=\\frac {21}{16}$ ．"
+    },
+    {
+     "step": 16,
+     "text": "$\\because \\frac {21}{16}<\\frac {24}{16}=1.5$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $ 小华此次击球不能飞过球网．"
+    },
+    {
+     "step": 18,
+     "text": "（3）解：∵小华仍从点 $A$ 处发球，且击球时的用力方向和大小不变，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $ 设此次小华击球的羽毛球飞行轨迹抛物线解析式为 $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+k$ ，直线 $AB$ 与场地右侧边线的交点为 $Q$ ．"
+    },
+    {
+     "step": 20,
+     "text": "$\\because $ 场地内边线距离场地中线的距离为 $6.7{\\rm{m}}$  ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $ 由（2）同理可得 $Q\\left ({\\frac {67}{8},0}\\right )$ ．"
+    },
+    {
+     "step": 22,
+     "text": "$\\because $ 要求球越过球网且落在球场内边线内，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $ 将 $\\left ({5,1.5}\\right )$ ， $\\left ({\\frac {67}{8},0}\\right )$ 分别代入 $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+k$ ，"
+    },
+    {
+     "step": 24,
+     "text": "得 $k{{}_{1}}=\\frac {7}{4}$ ， $k{{}_{2}}=\\frac {1849}{1024}$ ．"
+    },
+    {
+     "step": 25,
+     "text": "将 $x=0$ 分别代入 $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+k{{}_{1}}$ ， $y=-\\frac {1}{16}{\\left({x-3}\\right)^{2}}+k{{}_{2}}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "得 $y{{}_{1}}=\\frac {19}{16}$ ， $y{{}_{2}}=\\frac {1273}{1024}$ ．"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore $ 小华击球高度取值范围大于 $\\frac {19}{16}{\\rm{m}}$ 小于 $\\frac {1273}{1024}{\\rm{m}}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "投球问题",
+    "knowledge_points": [
+     "投球问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fd7b7c8078cb4c97a462169e9a3b76f0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "嘉淇为了研究抛出的乒乓球落在斜面上反弹后的运动情况，用绘图软件在如图15所示的平面直角坐标系中进行模拟演示．当乒乓球 $($ 看成点 $)$ 以某种特定的角度和初速度从y轴上的点P处抛出后，乒乓球的运动路线是抛物线 $C{{}_{1}}$ ： $y=-\\frac {1}{4}x{^{2}}+2x+1$ 的一部分．有一斜面 $MN$ ，乒乓球沿 $C{{}_{1}}$ 落到斜面 $MN$ 上经反弹后，继续沿抛物线 $C{{}_{2}}$ 运动．（1）求出点P及抛物线 $C{{}_{1}}$ 最高点的坐标；（2）若斜面 $MN$ 所在直线的解析式为 $y=x-7$ ，抛物线 $C{{}_{2}}$ 与 $C{{}_{1}}$ 的开口大小和方向均不变，但最大高度 $C{{}_{2}}$ 是 $C{{}_{1}}$ 的 $\\frac {2}{5}$ ，求：①乒乓球与斜面 $MN$ 接触点的坐标；②抛物线 $C{{}_{2}}$ 的解析式．（3）嘉淇发现：“（2）中的抛物线 $C{{}_{2}}$ 可以通过 $C{{}_{1}}$ 平移得到．”请求出平移的最短路程；（4）在x轴上的线段 $AB$ 处竖直向上摆放着若干个无盖的长方体回收箱，已知 $OA=3.​​​​​​​‌5$ ，且每个回收箱的宽、高分别是 $0.5$ ， $0.3$ ．当（2）中沿抛物线 $C{{}_{2}}$ 下落的乒乓球能落入回收箱内（不含边缘）时，直接写出可竖直摆放的回收箱的个数．",
+   "options": [],
+   "answer": {
+    "value": "（1）点P的坐标为 $\\left ({0,1}\\right )$ ，最高点的坐标为 $\\left ({4,5}\\right )$（2）① $\\left ({8,1}\\right )$ ；② $y=-\\frac {1}{4}(x-6){^{2}}+2$（3） $\\sqrt {13}$（4）2个或3个",
+    "values": [
+     "（1）点P的坐标为 $\\left ({0,1}\\right )$ ，最高点的坐标为 $\\left ({4,5}\\right )$（2）① $\\left ({8,1}\\right )$ ；② $y=-\\frac {1}{4}(x-6){^{2}}+2$（3） $\\sqrt {13}$（4）2个或3个"
+    ],
+    "expected": "（1）点P的坐标为 $\\left ({0,1}\\right )$ ，最高点的坐标为 $\\left ({4,5}\\right )$（2）① $\\left ({8,1}\\right )$ ；② $y=-\\frac {1}{4}(x-6){^{2}}+2$（3） $\\sqrt {13}$（4）2个或3个",
+    "reference": "（1）点P的坐标为 $\\left ({0,1}\\right )$ ，最高点的坐标为 $\\left ({4,5}\\right )$（2）① $\\left ({8,1}\\right )$ ；② $y=-\\frac {1}{4}(x-6){^{2}}+2$（3） $\\sqrt {13}$（4）2个或3个"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解： $\\because $ 点P在抛物线 $C{{}_{1}}$ 上，且在y轴上，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $ 当 $x=0$ 时， $y=1$ ，"
+    },
+    {
+     "step": 3,
+     "text": "即点P的坐标为 $\\left ({0,1}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $ 抛物线 $C{{}_{1}}$ 的解析式为： $y=-\\frac {1}{4}x{^{2}}+2x+1=-\\frac {1}{4}(x-4){^{2}}+5$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 抛物线 $C{{}_{1}}$ 最高点的坐标为 $\\left ({4,5}\\right )$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）①由题意，令 $x-7=-\\frac {1}{4}x{^{2}}+2x+1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "整理得 $x{^{2}}-4x-32=0$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $x{{}_{1}}=-4$ ， $x{{}_{2}}=8$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because x>7$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore x=8$ ，"
+    },
+    {
+     "step": 11,
+     "text": "当 $x=8$ 时， $y=x-7=1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 乒乓球与斜面 $MN$ 接触点的坐标为 $\\left ({8,1}\\right )$ ；"
+    },
+    {
+     "step": 13,
+     "text": "②由题意得，抛物线 $C{{}_{2}}$ 的最大高度为 $5\\times \\frac {2}{5}=2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "设抛物线 $C{{}_{2}}$ 的解析式为 $y=-\\frac {1}{4}(x-h){^{2}}+2$ ，"
+    },
+    {
+     "step": 15,
+     "text": "把 $x=8$ ， $y=1$ 代入得 $1=-\\frac {1}{4}(8-h){^{2}}+2$ ，"
+    },
+    {
+     "step": 16,
+     "text": "解得 $h{{}_{1}}=10$ ， $h{{}_{2}}=6$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because h<8$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore h=6$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $ 抛物线 $C{{}_{2}}$ 的解析式为 $y=-\\frac {1}{4}(x-6){^{2}}+2$ ；"
+    },
+    {
+     "step": 20,
+     "text": "（3） $\\because C{{}_{1}}$ 的顶点为 $\\left ({4,5}\\right )$ ， $C{{}_{2}}$ 的顶点为 $\\left ({6,2}\\right )$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $ 可将抛物线 $C{{}_{1}}$ 向下平移3个单位长度，再向右平移2个单位长度得到 $C{{}_{2}}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore $ 平移的最短路程为 $\\sqrt {3{^{2}}+2{^{2}}}=\\sqrt {13}$ ；"
+    },
+    {
+     "step": 23,
+     "text": "（4） $\\because OA=3.5$ ， $AB=0.5$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore OB=4$ ，"
+    },
+    {
+     "step": 25,
+     "text": "对于 $y=-\\frac {1}{4}(x-6){^{2}}+2$ ，"
+    },
+    {
+     "step": 26,
+     "text": "当 $x=3.5$ 时， $y=-\\frac {1}{4}\\times (3.5-6){^{2}}+2=0.4375$ ，"
+    },
+    {
+     "step": 27,
+     "text": "当 $x=4$ 时， $y=-\\frac {1}{4}\\times (4-6){^{2}}+2=1$ ，"
+    },
+    {
+     "step": 28,
+     "text": "设竖直摆放的回收箱有m个，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore 0.4375<0.3m<1$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore 1.5<m<3.3$ ，"
+    },
+    {
+     "step": 31,
+     "text": "答：竖直摆放的回收箱的个数为2个或3个．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "投球问题",
+    "knowledge_points": [
+     "投球问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:54484aa671914a2db06015f699664c3d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1，弹球从原点 $O$ 以一定的方向拋出，弹球抛出的路线是拋物线 $L$ 的一部分，若弹球到达最高点的坐标为 $\\left ({4,4}\\right )$ ，弹球遇挡板后会反弹，反弹后的弹球的运动轨迹仍是拋物线的一部分，且开口大小和方向均与 $L$ 相同．（1）求抛物线 $L$ 的解析式；​​​​​​​‌（2）如图1，弹球在 $x$ 轴的落点为A，在A处放置了一挡板，反弹后弹球运动的最大高度是 $\\frac {9}{4}$ ．①求点A的横坐标；②反弹后的小球是否经过点 $\\left ({13,2}\\right )$ ？请说明理由．（3）如图2，在第一象限内放置一挡板，挡板可以用一次函数 $y=\\frac {1}{4}x\\left ({x>0}\\right )$ 刻画，弹球落到挡板上的点 $D$ 处后反弹，反弹后弹球运动的最大高度是 $\\frac {11}{4}$ ．若第一次反弹后的弹球仍然落在挡板上，直接写出挡板端点 $E$ 横坐标 $x{{}_{E}}$ 的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=-\\frac {1}{4}{\\left({x-4}\\right)^{2}}+4$（2）①8；②不经过点 $\\left ({13,2}\\right )$ ，理由见详解（3） $x{{}_{E}}\\geqslant 10$",
+    "values": [
+     "（1） $y=-\\frac {1}{4}{\\left({x-4}\\right)^{2}}+4$（2）①8；②不经过点 $\\left ({13,2}\\right )$ ，理由见详解（3） $x{{}_{E}}\\geqslant 10$"
+    ],
+    "expected": "（1） $y=-\\frac {1}{4}{\\left({x-4}\\right)^{2}}+4$（2）①8；②不经过点 $\\left ({13,2}\\right )$ ，理由见详解（3） $x{{}_{E}}\\geqslant 10$",
+    "reference": "（1） $y=-\\frac {1}{4}{\\left({x-4}\\right)^{2}}+4$（2）①8；②不经过点 $\\left ({13,2}\\right )$ ，理由见详解（3） $x{{}_{E}}\\geqslant 10$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据题意，设抛物线L的解析式为 $y=a{\\left({x-4}\\right)^{2}}+4$ ，"
+    },
+    {
+     "step": 2,
+     "text": "将 $\\left ({0,0}\\right )$ 代入，得 $16a+4=0$ ，解得 $a=-\\frac {1}{4}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴抛物线L的解析式为 $y=-\\frac {1}{4}{\\left({x-4}\\right)^{2}}+4$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：①令 $y=0$ ，由 $0=-\\frac {1}{4}{\\left({x-4}\\right)^{2}}+4$ 得 $x{{}_{1}}=0$ ， $x{{}_{2}}=8$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴点A的横坐标为8；"
+    },
+    {
+     "step": 6,
+     "text": "②反弹后的小球不经过点 $\\left ({13,2}\\right )$ ，理由为："
+    },
+    {
+     "step": 7,
+     "text": "∵反弹后的弹球的运动轨迹仍是拋物线的一部分，且开口大小和方向均与 $L$ 相同，且最大高度是 $\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴反弹后的抛物线的解析式为 $y=-\\frac {1}{4}{\\left({x-h}\\right)^{2}}+\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "由①得 $A\\left ({8,0}\\right )$ ，代入解析式中，得 $0=-\\frac {1}{4}{\\left({8-h}\\right)^{2}}+\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "解得 $h=11$ 或 $h=5$ （舍去），"
+    },
+    {
+     "step": 11,
+     "text": "∴设反弹后的抛物线的解析式为 $y=-\\frac {1}{4}{\\left({x-11}\\right)^{2}}+\\frac {9}{4}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "当 $x=13$ 时， $y=-\\frac {1}{4}\\times {\\left({13-11}\\right)^{2}}+\\frac {9}{4}=\\frac {5}{4}\\ne 2$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴反弹后的小球不经过点 $\\left ({13,2}\\right )$ ；"
+    },
+    {
+     "step": 14,
+     "text": "（3）解：联立方程组 $\\begin{cases}y=-\\frac {1}{4}{\\left({x-4}\\right)^{2}}+4\\\\y=\\frac {1}{4}x\\end{cases}$ ，解得 $\\begin{cases}x{{}_{1}}=0\\\\y{{}_{1}}=0\\end{cases}$     （舍去）， $\\begin{cases}x{{}_{2}}=7\\\\y{{}_{2}}=\\frac {7}{4}\\end{cases}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴点D坐标为 $\\left ({7,\\frac {7}{4}}\\right )$ ，"
+    },
+    {
+     "step": 16,
+     "text": "由题意，设反弹后的抛物线解析式为 $y=-\\frac {1}{4}{\\left({x-m}\\right)^{2}}+\\frac {11}{4}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "将 $D\\left ({7,\\frac {7}{4}}\\right )$ 代入，得 $\\frac {7}{4}=-\\frac {1}{4}{\\left({7-m}\\right)^{2}}+\\frac {11}{4}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "解得 $m{{}_{1}}=9$ ， $m{{}_{2}}=5$ （不合题意，舍去），"
+    },
+    {
+     "step": 19,
+     "text": "∴反弹后的抛物线解析式为 $y=-\\frac {1}{4}{\\left({x-9}\\right)^{2}}+\\frac {11}{4}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "联立方程组 $\\begin{cases}y=-\\frac {1}{4}{\\left({x-9}\\right)^{2}}+\\frac {11}{4}\\\\y=\\frac {1}{4}x\\end{cases}$ ，解得 $\\begin{cases}x{{}_{1}}=7\\\\y{{}_{1}}=\\frac {7}{4}\\end{cases}$ （舍去）， $\\begin{cases}x{{}_{2}}=10\\\\y{{}_{2}}=\\frac {5}{2}\\end{cases}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴反弹后抛物线与挡板交点的横坐标为10，"
+    },
+    {
+     "step": 22,
+     "text": "∴挡板端点 $E$ 横坐标 $x{{}_{E}}$ 的取值范围为 $x{{}_{E}}\\geqslant 10$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "投球问题",
+    "knowledge_points": [
+     "投球问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:983de477b82747d2b8a291954d1f2400",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "发石车是古代远程攻击的武器，现有一发石车，发射出去的石块沿抛物线轨迹运行，距离发射点20米时达到最大高度10米，如图所示，现将发石车置于山坡底部O处，山坡上有一点A，距离O的水平距离为30米，垂直高度3米， $AB$ 是垂直高度为3米的防御墙．(1)求石块运行的函数关系式；​​​​​​​‌(2)计算说明石块能否飞跃防御墙 $AB$ ；(3)石块飞行时与坡面 $OA$ 之间的最大距离是多少？(4)如果发石车想恰好击中点B，那么发石车应向后平移多远？",
+   "options": [],
+   "answer": {
+    "value": "(1)y＝－ $\\frac {1}{40}$x^{2}＋x（0⩽x⩽40）(2)能，理由见解析(3)8.1米(4)（4 $\\sqrt {10}$ －10）米",
+    "values": [
+     "(1)y＝－ $\\frac {1}{40}$x^{2}＋x（0⩽x⩽40）(2)能，理由见解析(3)8.1米(4)（4 $\\sqrt {10}$ －10）米"
+    ],
+    "expected": "(1)y＝－ $\\frac {1}{40}$x^{2}＋x（0⩽x⩽40）(2)能，理由见解析(3)8.1米(4)（4 $\\sqrt {10}$ －10）米",
+    "reference": "(1)y＝－ $\\frac {1}{40}$x^{2}＋x（0⩽x⩽40）(2)能，理由见解析(3)8.1米(4)（4 $\\sqrt {10}$ －10）米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：设石块运行的函数关系式为y＝a（x－20）^{2}＋10，"
+    },
+    {
+     "step": 2,
+     "text": "把（0，0）代入解析式得：400a＋10＝0，解得：a＝－ $\\frac {1}{40}$"
+    },
+    {
+     "step": 3,
+     "text": "∴石块运行的函数解析式为：y＝－ $\\frac {1}{40}$ （x－20）^{2}＋10，"
+    },
+    {
+     "step": 4,
+     "text": "即y＝－ $\\frac {1}{40}$x^{2}＋x（0⩽x⩽40）；"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：石块能飞越防御墙AB，理由如下："
+    },
+    {
+     "step": 6,
+     "text": "把x＝30代入y＝－ $\\frac {1}{40}$x^{2}＋x得：y＝－ $\\frac {1}{40}$ ×900＋30＝7.5，"
+    },
+    {
+     "step": 7,
+     "text": "而点B的最大垂直高度为3＋3＝6，"
+    },
+    {
+     "step": 8,
+     "text": "由于7.5＞6，"
+    },
+    {
+     "step": 9,
+     "text": "∴石块能飞越防御墙AB；"
+    },
+    {
+     "step": 10,
+     "text": "（3）解：设OA的解析式为y＝kx，"
+    },
+    {
+     "step": 11,
+     "text": "由于A（30，3），"
+    },
+    {
+     "step": 12,
+     "text": "∴3＝30k，"
+    },
+    {
+     "step": 13,
+     "text": "∴k＝ $\\frac {1}{10}$ ．"
+    },
+    {
+     "step": 14,
+     "text": "∴OA的解析式为y＝ $\\frac {1}{10}x$ ；"
+    },
+    {
+     "step": 15,
+     "text": "如图，设抛物线上一点P（t，－ $\\frac {1}{40}t{{}^{2}}+t$ ），过点P作PQ⊥x轴，交OA于点Q，则Q（t， $\\frac {1}{10}t$ ）"
+    },
+    {
+     "step": 17,
+     "text": "∴PQ的长d＝－ $\\frac {1}{40}$t^{2}＋t－ $\\frac {1}{10}$t＝－ $\\frac {1}{40}$t^{2}＋ $\\frac {9}{10}$t"
+    },
+    {
+     "step": 18,
+     "text": "∵－ $\\frac {1}{40}$ ＜0，"
+    },
+    {
+     "step": 19,
+     "text": "∴函数图象的开口向下，d有最大值．"
+    },
+    {
+     "step": 20,
+     "text": "当t＝－ $\\frac {\\frac {9}{10}}{2\\times （-\\frac {1}{40}）}$ ＝18时，d＝－ $\\frac {1}{40}$ ×18^{2}＋ $\\frac {9}{10}$ ×18＝8.1"
+    },
+    {
+     "step": 21,
+     "text": "∴石块飞行时与坡面OA之间的最大距离时8.1米；"
+    },
+    {
+     "step": 22,
+     "text": "（4）解：设向后平移后的解析式为y＝－ $\\frac {1}{40}$ （x－h）^{2}＋10，"
+    },
+    {
+     "step": 23,
+     "text": "把（30，6）代入解析式，得：6＝－ $\\frac {1}{40}$ （30－h）^{2}＋10，"
+    },
+    {
+     "step": 24,
+     "text": "解得h_{1}＝30－4 $\\sqrt {10}$ ，h_{2}＝30＋4 $\\sqrt {10}$ （不合题意，舍去）"
+    },
+    {
+     "step": 25,
+     "text": "∴20－（30－4 $\\sqrt {10}$ ）＝4 $\\sqrt {10}$ －10．"
+    },
+    {
+     "step": 26,
+     "text": "∴如果发石车想恰好击中点B，那么发石车应向后平移（4 $\\sqrt {10}$ －10）米．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "投球问题",
+    "knowledge_points": [
+     "投球问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:1651703ed1424d9b8770e5484980f1e1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "设$$a$$，$$b$$是方程$${{x}^{2}}+20x+1=0$$的两个根，$$c$$，$$d$$是方程$${{x}^{2}}-17x+1=0$$的两个根，则代数式$$\\left( a+c \\right)\\left( b+c \\right)\\left( a-d \\right)\\left( b-d \\right)$$的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-2017$$"
+    },
+    {
+     "key": "B",
+     "text": "$$0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$340$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-111$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意可得$$a+b=-20$$，$$ab=1$$，$$c+d=17$$，$$cd=1$$  $$\\therefore \\left( a+c \\right)\\left( b+c \\right)\\left( a-d \\right)\\left( b-d \\right)$$  $$=\\left[ ab+\\left( a+b \\right)c+{{c}^{2}} \\right]\\left[ ab-\\left( a+b \\right)d+{{d}^{2}} \\right]$$  $$=\\left( 1-20c+{{c}^{2}} \\right)\\left( 1+20d+{{d}^{2}} \\right)$$  $$=1+20d+{{d}^{2}}-20c-400-20d+{{c}^{2}}+20c+1$$  $$={{d}^{2}}+{{c}^{2}}+2-400$$  $$={{\\left( c+d \\right)}^{2}}-400$$  $$={{17}^{2}}-400$$  $$=-111$$，  故选：$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程的根",
+    "knowledge_points": [
+     "一元二次方程的根"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

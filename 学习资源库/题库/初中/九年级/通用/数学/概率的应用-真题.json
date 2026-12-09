@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:f210113f131a4b57bdff63b3ebdacc40",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在如图所示的3×3方格纸中，点A、B、C、D、E、F均为小正方形的顶点．先从A、B、C中任意取两点，再从D、E、F中任取一点画三角形，则所画三角形是直角三角形的概率是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\frac {1}{3}$"
+    },
+    {
+     "key": "B",
+     "text": "$\\frac {1}{9}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\frac {2}{9}$"
+    },
+    {
+     "key": "D",
+     "text": "$\\frac {1}{4}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：先从A、B、C中任意取两点，再从D、E、F中任取一点画三角形共有 $3\\times 3=9$ 种等可能的结果，其中只有取B、C、D或B、C、E两种情况可以构成直角三角形，因此构成直角三角形的概率为 $\\frac {2}{9}$ ，故C正确．"
+    },
+    {
+     "step": 2,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "概率的应用",
+    "knowledge_points": [
+     "概率的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

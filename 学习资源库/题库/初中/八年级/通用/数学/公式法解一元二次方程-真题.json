@@ -1,0 +1,396 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0982bc8dddc34bf78da30c260a57909d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "正方形 $ABCD$ 中， $BD$ 为对角线，点 $E$ 为射线 $DB$ 上一点，点 $F$ 为直线 $CD$ 上一点，连接 $EF$ ，过点 $E$ 作 $EG\\bot EF$ 交直线 $AD$ 于点 $G$ ．（1）如图1，当点 $E$ 在线段 $BD$ 上，点 $F$ 在线段 $DC$ 延长线上时， $EG$ 与 $EF$ 的数量关系为；​​​​​​​‌（2）如图2，当点 $E$ 在线段 $BD$ 上，点 $F$ 在线段 $CD$ 延长线上时，请判断 $DE$ ， $DF$ ， $DG$ 之间的数量关系，并说明理由；（3）当 $DF=1$ ， $\\angle DEF=15{}\\degree $ 时，请直接写出 $\\mathrm{△}DEG$ 的面积．",
+   "options": [],
+   "answer": {
+    "value": "（1） $EG=EF$ ；（2） $DG=DF+\\sqrt {2}DE$ ，理由见详解；（3） $\\frac {3\\sqrt {3}+5}{4}$ 或 $\\frac {5\\sqrt {3}+9}{4}$ .",
+    "values": [
+     "（1） $EG=EF$ ；（2） $DG=DF+\\sqrt {2}DE$ ，理由见详解；（3） $\\frac {3\\sqrt {3}+5}{4}$ 或 $\\frac {5\\sqrt {3}+9}{4}$ ."
+    ],
+    "expected": "（1） $EG=EF$ ；（2） $DG=DF+\\sqrt {2}DE$ ，理由见详解；（3） $\\frac {3\\sqrt {3}+5}{4}$ 或 $\\frac {5\\sqrt {3}+9}{4}$ .",
+    "reference": "（1） $EG=EF$ ；（2） $DG=DF+\\sqrt {2}DE$ ，理由见详解；（3） $\\frac {3\\sqrt {3}+5}{4}$ 或 $\\frac {5\\sqrt {3}+9}{4}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，过 $E$ 作 $EH\\bot AD$ 于点 $H$ ，过点 $E$ 作 $EI\\bot CD$ 于点 $I$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle EHD=\\angle EID=\\angle EIF=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ADC=90{}\\degree $ ， $BD$ 平分 $\\angle ADC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle EHD=\\angle EID=\\angle ADC=90{}\\degree $ ， $EH=EI$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形 $EHDI$ 是矩形，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle HEI=90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $EG\\bot EF$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle FEG=\\angle HEI=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle HEG+\\angle GEI=\\angle IEF+\\angle GEI=90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle HEG=\\angle IEF$ ，"
+    },
+    {
+     "step": 13,
+     "text": "在 $△HEG$ 和 $\\mathrm{△}IEF$ 中，"
+    },
+    {
+     "step": 14,
+     "text": "$\\begin{cases}\\angle HEG=\\angle IEF\\\\EH=EI\\\\\\angle EHG=\\angle EIF\\end{cases}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $\\mathrm{△}HEG≌\\mathrm{△}IEF\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ."
+    },
+    {
+     "step": 16,
+     "text": "（2）解： $DG=DF+\\sqrt {2}DE$ ，理由如下，"
+    },
+    {
+     "step": 17,
+     "text": "如图，过点 $E$ 作 $EM\\bot AD$ 于点 $M$ ，过点 $E$ 作 $EN\\bot CD$ 于点 $N$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle EMD=\\angle END=\\angle ENF=90{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle ADC=90{}\\degree $ ， $BD$ 平分 $\\angle ADC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle EMD=\\angle END=\\angle ADC=90{}\\degree $ ， $EM=EN$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴四边形 $EMDN$ 是矩形，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle MEN=90{}\\degree $ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $EG\\bot EF$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle FEG=\\angle MEN=90{}\\degree $ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle MEG+\\angle MEF=\\angle NEF+\\angle MEF=90{}\\degree $ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $\\angle MEG=\\angle NEF$ ，"
+    },
+    {
+     "step": 29,
+     "text": "在 $\\mathrm{△}MEG$ 和 $\\mathrm{△}NEF$ 中，"
+    },
+    {
+     "step": 30,
+     "text": "$\\begin{cases}\\angle MEG=\\angle NEF\\\\EM=EN\\\\\\angle EMG=\\angle ENF\\end{cases}$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $\\mathrm{△}MEG≌\\mathrm{△}NEF\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $GM=FN$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵四边形 $EMDN$ 是矩形， $EM=EN$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴四边形 $EMDN$ 是正方形，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $ME=MD=DN=EN$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $DE=\\sqrt {2}DN$ ，即 $DN=\\frac {\\sqrt {2}}{2}DE$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $DN=MD=\\frac {\\sqrt {2}}{2}DE$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∵ $DG=GM+MD$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $DG=FN+MD=DF+DN+MD=DF+\\frac {\\sqrt {2}}{2}DE+\\frac {\\sqrt {2}}{2}DE=DF+\\sqrt {2}DE$ ，"
+    },
+    {
+     "step": 40,
+     "text": "即 $DG=DF+\\sqrt {2}DE$ ；"
+    },
+    {
+     "step": 41,
+     "text": "（3）解： $①$ 如图，当 $F$ 在 $CD$ 延长线上时，"
+    },
+    {
+     "step": 43,
+     "text": "由（ $2$ ）得四边形 $EMDN$ 是正方形，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $ME=MD=DN=EN$ ， $\\angle DEN=45{}\\degree $ ，"
+    },
+    {
+     "step": 45,
+     "text": "∵ $\\angle DEF=15{}\\degree $ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $\\angle FEN=60{}\\degree $ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\angle EFN=30{}\\degree $ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $EN=\\frac {1}{2}EF$ ，"
+    },
+    {
+     "step": 49,
+     "text": "设 $ME=MD=DN=EN=x$ ，则 $EF=2x$ ， $FN=1+x$ ，"
+    },
+    {
+     "step": 50,
+     "text": "由勾股定理得 $EN{^{2}}+FN{^{2}}=EF{^{2}}$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∴ $x{^{2}}+{\\left({1+x}\\right)^{2}}={\\left({2x}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 52,
+     "text": "解得 $x=\\frac {1+\\sqrt {3}}{2}$ 或 $x=\\frac {1-\\sqrt {3}}{2}$ （舍去），"
+    },
+    {
+     "step": 53,
+     "text": "∴ $ME=MD=DN=EN=\\frac {1+\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $DE=\\sqrt {2}DN=\\frac {\\sqrt {2}+\\sqrt {6}}{2}$ ，"
+    },
+    {
+     "step": 55,
+     "text": "由（ $2$ ）得 $DG=DF+\\sqrt {2}DE$ ，"
+    },
+    {
+     "step": 56,
+     "text": "∴ $DG=1+\\sqrt {2}\\times \\frac {\\sqrt {2}+\\sqrt {6}}{2}=2+\\sqrt {3}$ ，"
+    },
+    {
+     "step": 57,
+     "text": "∴ $\\mathrm{△}DEG$ 的面积为 $\\frac {1}{2}DG\\cdot ME=\\frac {1}{2}\\left ({2+\\sqrt {3}}\\right )\\times \\frac {1+\\sqrt {3}}{2}=\\frac {3\\sqrt {3}+5}{4}$ ；"
+    },
+    {
+     "step": 58,
+     "text": "$②$ 如图，当 $F$ 在 $CD$ 上时，"
+    },
+    {
+     "step": 60,
+     "text": "由（ $2$ ）得四边形 $EMDN$ 是正方形，"
+    },
+    {
+     "step": 61,
+     "text": "∴ $ME=MD=DN=EN$ ， $\\angle DEN=45{}\\degree $ ，"
+    },
+    {
+     "step": 62,
+     "text": "∵ $\\angle DEF=15{}\\degree $ ，"
+    },
+    {
+     "step": 63,
+     "text": "∴ $\\angle FEN=60{}\\degree $ ，"
+    },
+    {
+     "step": 64,
+     "text": "∴ $\\angle EFN=30{}\\degree $ ，"
+    },
+    {
+     "step": 65,
+     "text": "∴ $FN=\\frac {1}{2}EF$ ，"
+    },
+    {
+     "step": 66,
+     "text": "设 $ME=MD=DN=EN=x$ ，则 $FN=x-1$ ，"
+    },
+    {
+     "step": 67,
+     "text": "∴ $EF=2x-2$ ，"
+    },
+    {
+     "step": 68,
+     "text": "由勾股定理得 $EN{^{2}}+FN{^{2}}=EF{^{2}}$ ，"
+    },
+    {
+     "step": 69,
+     "text": "∴ $x{^{2}}+{\\left({x-1}\\right)^{2}}={\\left({2x-2}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 70,
+     "text": "解得 $x=\\frac {3+\\sqrt {3}}{2}$ 或 $x=\\frac {3-\\sqrt {3}}{2}$ （舍去），"
+    },
+    {
+     "step": 71,
+     "text": "∴ $ME=MD=DN=EN=\\frac {3+\\sqrt {3}}{2}$ ， $FN=\\frac {1+\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 72,
+     "text": "同（ $2$ ）得 $DG=FN+DN$ ，"
+    },
+    {
+     "step": 73,
+     "text": "∴ $DG=\\frac {1+\\sqrt {3}}{2}+\\frac {3+\\sqrt {3}}{2}=2+\\sqrt {3}$ ，"
+    },
+    {
+     "step": 74,
+     "text": "∴ $\\mathrm{△}DEG$ 的面积为 $\\frac {1}{2}DG\\cdot ME=\\frac {1}{2}\\left ({2+\\sqrt {3}}\\right )\\times \\frac {3+\\sqrt {3}}{2}=\\frac {5\\sqrt {3}+9}{4}$ ，"
+    },
+    {
+     "step": 75,
+     "text": "综上可知， $\\mathrm{△}DEG$ 的面积为 $\\frac {3\\sqrt {3}+5}{4}$ 或 $\\frac {5\\sqrt {3}+9}{4}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "公式法解一元二次方程",
+    "knowledge_points": [
+     "公式法解一元二次方程",
+     "勾股定理",
+     "矩形的判定与性质综合",
+     "正方形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:13006747e4a742b3b637766f6adff748",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "解方程：(1) $3x{^{2}}=9$ ；​​​​​​​‌(2) $2x{^{2}}+x-2=0$ ．",
+   "options": [],
+   "answer": {
+    "value": "(1) $x{{}_{1}}=\\sqrt {3}$ ， $x{{}_{2}}=-\\sqrt {3}$(2) $x{{}_{1}}=\\frac {-1+\\sqrt {17}}{4}$ ， $x{{}_{2}}=\\frac {-1-\\sqrt {17}}{4}$",
+    "values": [
+     "(1) $x{{}_{1}}=\\sqrt {3}$ ， $x{{}_{2}}=-\\sqrt {3}$(2) $x{{}_{1}}=\\frac {-1+\\sqrt {17}}{4}$ ， $x{{}_{2}}=\\frac {-1-\\sqrt {17}}{4}$"
+    ],
+    "expected": "(1) $x{{}_{1}}=\\sqrt {3}$ ， $x{{}_{2}}=-\\sqrt {3}$(2) $x{{}_{1}}=\\frac {-1+\\sqrt {17}}{4}$ ， $x{{}_{2}}=\\frac {-1-\\sqrt {17}}{4}$",
+    "reference": "(1) $x{{}_{1}}=\\sqrt {3}$ ， $x{{}_{2}}=-\\sqrt {3}$(2) $x{{}_{1}}=\\frac {-1+\\sqrt {17}}{4}$ ， $x{{}_{2}}=\\frac {-1-\\sqrt {17}}{4}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：  $3x{^{2}}=9$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$x{^{2}}=3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore x=\\pm \\sqrt {3}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore x{{}_{1}}=\\sqrt {3}$ ， $x{{}_{2}}=-\\sqrt {3}$ ．"
+    },
+    {
+     "step": 5,
+     "text": "（2）解： $2x{^{2}}+x-2=0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because \\Delta =1{^{2}}-4\\times 2\\times (-2)=17>0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore x=\\frac {-1\\pm \\sqrt {17}}{4}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore x{{}_{1}}=\\frac {-1+\\sqrt {17}}{4}$ ， $x{{}_{2}}=\\frac {-1-\\sqrt {17}}{4}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "公式法解一元二次方程",
+    "knowledge_points": [
+     "公式法解一元二次方程",
+     "直接开平方法解一元二次方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

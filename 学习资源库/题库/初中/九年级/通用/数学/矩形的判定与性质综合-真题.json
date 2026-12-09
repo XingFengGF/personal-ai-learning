@@ -1,0 +1,486 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:fb4f144cfdd34e6eac3a605c75ee5082",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "根据以下素材，探索完成任务．素材1图①是宁宁家安装的户外遮阳篷．图②是其侧面示意图，已知该遮阳篷安装在垂直于地面BC的墙面上，篷面安装点A离地面4米，篷面与墙面的夹角 $∠DAB=60{}\\degree $ ，篷面宽 $AD=3$ 米．除此之外，为了保障遮阳篷的稳定性，还加装了支架MN稳定篷面．支架MN的安装方式如下：点M固定在墙面上，位于点A的正下方，即点A，M，B共线；点N固定在篷面上离A点1米处（点A，N，D共线），即 $AN=1$ 米，支架MN与墙面的夹角 $\\angle AMN=45{}\\degree $ ．素材2宁宁所在地区某天下午不同时间的太阳高度角 $α$ （太阳光线与地面的夹角）的正切值参照表：时刻12点13点14点15点角 $α$ 的正切值432.​​​​​​​‌52素材3宁宁养了一株龙舌兰（图③），该植物喜阳，所以宁宁经常把龙舌兰搬到能被太阳光照射到的地方，以保证龙舌兰有充足的光照，如图②，这株龙舌兰摆放的位置记为点E．任务1确定安装点请求出支架 $MN$ 的固定点M与A点的距离 $AM$ 的长．任务2确定影子长请求出这天13点时遮阳篷落在地面上影子的长度．任务3判断能否照射到这天14点，宁宁将龙舌兰摆放到点E处，为了保证龙舌兰能被太阳光照射到，请求出此时摆放点离墙角距离的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "任务1： $AM=\\frac {1+\\sqrt {3}}{2}$ 米；任务2：  $\\frac {9\\sqrt {3}-5}{6}$ 米，任务3：大于 $\\frac {3\\sqrt {3}-2}{2}$ 米．",
+    "values": [
+     "任务1： $AM=\\frac {1+\\sqrt {3}}{2}$ 米；任务2：  $\\frac {9\\sqrt {3}-5}{6}$ 米，任务3：大于 $\\frac {3\\sqrt {3}-2}{2}$ 米．"
+    ],
+    "expected": "任务1： $AM=\\frac {1+\\sqrt {3}}{2}$ 米；任务2：  $\\frac {9\\sqrt {3}-5}{6}$ 米，任务3：大于 $\\frac {3\\sqrt {3}-2}{2}$ 米．",
+    "reference": "任务1： $AM=\\frac {1+\\sqrt {3}}{2}$ 米；任务2：  $\\frac {9\\sqrt {3}-5}{6}$ 米，任务3：大于 $\\frac {3\\sqrt {3}-2}{2}$ 米．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：任务1：如图，过 $N$ 作 $HN\\bot AM$ 于 $H$ ，"
+    },
+    {
+     "step": 2,
+     "text": "，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle NHA=\\angle NHM=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "又∵ $∠DAB=60{}\\degree $ ， $\\angle AMN=45{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $HN=AN\\sin \\angle DAB=1\\times \\frac {\\sqrt {3}}{2}=\\frac {\\sqrt {3}}{2}$ （米），"
+    },
+    {
+     "step": 6,
+     "text": "$AH=AN{\\cos}\\angle DAB=1\\times \\frac {1}{2}=\\frac {1}{2}$ （米），"
+    },
+    {
+     "step": 7,
+     "text": "$HM=\\frac {HN}{{\\tan}\\angle AMN}=\\frac {\\sqrt {3}}{2}\\div {\\tan}45{}\\degree =\\frac {\\sqrt {3}}{2}$ （米），"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AM=\\frac {1}{2}+\\frac {\\sqrt {3}}{2}=\\frac {1+\\sqrt {3}}{2}$ （米），"
+    },
+    {
+     "step": 9,
+     "text": "任务2：如解图2，过 $D$ 作 $DG\\bot AB$ 于 $G$ ，过 $B$ 作 $DK⊥BC$ 于 $K$ ，"
+    },
+    {
+     "step": 10,
+     "text": "，"
+    },
+    {
+     "step": 11,
+     "text": "则 $\\angle DGB=\\angle DKB=\\angle ABC=90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 四边形 $BKDG$ 为矩形，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore BG=DK$ ， $DG=BK$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $AD=3$ 米， $∠DAB=60{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $DG=AG\\sin \\angle DAB=3\\times \\frac {\\sqrt {3}}{2}=\\frac {3\\sqrt {3}}{2}$ （米），"
+    },
+    {
+     "step": 16,
+     "text": "$AG=AD{\\cos}\\angle DAB=3\\times \\frac {1}{2}=\\frac {3}{2}$ （米），"
+    },
+    {
+     "step": 17,
+     "text": "$HM=\\frac {HN}{{\\tan}\\angle AMN}=\\frac {\\sqrt {3}}{2}\\div {\\tan}45{}\\degree =\\frac {\\sqrt {3}}{2}$ （米），"
+    },
+    {
+     "step": 18,
+     "text": "∵由题意可知： $AB=4$ 米，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $BG=AB-AG=4-\\frac {3}{2}=\\frac {5}{2}$ （米）"
+    },
+    {
+     "step": 20,
+     "text": "∴ $BG=DK=\\frac {5}{2}$ （米）， $DG=BK=\\frac {3\\sqrt {3}}{2}$ （米），"
+    },
+    {
+     "step": 21,
+     "text": "∵13点时，太阳高度角 $α=\\angle DFK$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ ${\\tan}\\angle DFK={\\tan}α=3$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $FK=\\frac {DK}{{\\tan}\\angle DFK}=\\frac {5}{2}\\div 3=\\frac {5}{6}$ （米）"
+    },
+    {
+     "step": 24,
+     "text": "∴13点时遮阳篷落在地面上影子的长度 $=BK-FK=\\frac {3\\sqrt {3}}{2}-\\frac {5}{6}=\\frac {9\\sqrt {3}-5}{6}$ （米）"
+    },
+    {
+     "step": 25,
+     "text": "任务3： 由表格可知，在12时 $-15$ 时，角 $α$ 的正切值逐渐减小，即 $\\angle BEM$ 逐渐较小，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $ 当14时，此时 $BE$ 的长度就是绿萝摆放位置与墙壁的最大距离，"
+    },
+    {
+     "step": 28,
+     "text": "如解图3，在 ${\\rm{R}}{\\rm{t}}\\vartriangle DEK$ 中， ${\\rm{t}}{\\rm{a}}{\\rm{n}}\\angle DEK=\\frac {DK}{EK}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "即 $EK=\\frac {DK}{{\\tan}α}=\\frac {\\frac {5}{2}}{2.5}=1$ （米），"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore BE=BK-EK=\\frac {3\\sqrt {3}}{2}-1=\\frac {3\\sqrt {3}-2}{2}$ （米），"
+    },
+    {
+     "step": 31,
+     "text": "答：龙舌兰能被太阳光照射到，此时摆放点离墙角距离的大于 $\\frac {3\\sqrt {3}-2}{2}$ 米．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的判定与性质综合",
+    "knowledge_points": [
+     "矩形的判定与性质综合",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ff30e3519f0e4360b6493bdbf843384d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "综合与实践在线上教学中，教师和学生都学习到了新知识，掌握了许多新技能．例如教材八年级下册的数学活动﹣﹣折纸，就引起了许多同学的兴趣．在经历图形变换的过程中，进一步发展了同学们的空间观念，积累了数学活动经验．实践发现：对折矩形纸片ABCD，使AD与BC重合，得到折痕EF，把纸片展平；​​​​​​​‌再一次折叠纸片，使点A落在EF上的点N处，并使折痕经过点B，得到折痕BM，把纸片展平，连接AN，如图①．（1）折痕BM（填“是”或“不是”）线段AN的垂直平分线；请判断图中△ABN是什么特殊三角形？答：；进一步计算出∠MNE＝°；（2）继续折叠纸片，使点A落在BC边上的点H处，并使折痕经过点B，得到折痕BG，把纸片展平，如图②，则∠GBN＝°；拓展延伸：（3）如图③，折叠矩形纸片ABCD，使点A落在BC边上的点A'处，并且折痕交BC边于点T，交AD边于点S，把纸片展平，连接AA'交ST于点O，连接AT．求证：四边形SATA'是菱形．解决问题：（4）如图④，矩形纸片ABCD中，AB＝10，AD＝26，折叠纸片，使点A落在BC边上的点A'处，并且折痕交AB边于点T，交AD边于点S，把纸片展平．同学们小组讨论后，得出线段AT的长度有4，5，7，9．请写出以上4个数值中你认为正确的数值．",
+   "options": [],
+   "answer": {
+    "value": "（1）是；等边三角形；60°；（2）15°；（3）见解析；（4）7、9",
+    "values": [
+     "（1）是；等边三角形；60°；（2）15°；（3）见解析；（4）7、9"
+    ],
+    "expected": "（1）是；等边三角形；60°；（2）15°；（3）见解析；（4）7、9",
+    "reference": "（1）是；等边三角形；60°；（2）15°；（3）见解析；（4）7、9"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）如图①∵对折矩形纸片ABCD，使AD与BC重合，"
+    },
+    {
+     "step": 2,
+     "text": "∴EF垂直平分AB，"
+    },
+    {
+     "step": 3,
+     "text": "∴AN＝BN，AE＝BE，∠NEA＝90°，"
+    },
+    {
+     "step": 4,
+     "text": "∵再一次折叠纸片，使点A落在EF上的点N处，"
+    },
+    {
+     "step": 5,
+     "text": "∴BM垂直平分AN，∠BAM＝∠BNM＝90°，"
+    },
+    {
+     "step": 6,
+     "text": "∴AB＝BN，"
+    },
+    {
+     "step": 7,
+     "text": "∴AB＝AN＝BN，"
+    },
+    {
+     "step": 8,
+     "text": "∴△ABN是等边三角形，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠EBN＝60°，"
+    },
+    {
+     "step": 10,
+     "text": "∴∠ENB＝30°，"
+    },
+    {
+     "step": 11,
+     "text": "∴∠MNE＝60°，"
+    },
+    {
+     "step": 12,
+     "text": "故答案为：是，等边三角形，60；"
+    },
+    {
+     "step": 13,
+     "text": "（2）∵折叠纸片，使点A落在BC边上的点H处，"
+    },
+    {
+     "step": 14,
+     "text": "∴∠ABG＝∠HBG＝45°，"
+    },
+    {
+     "step": 15,
+     "text": "∴∠GBN＝∠ABN﹣∠ABG＝15°，"
+    },
+    {
+     "step": 16,
+     "text": "故答案为：15°；"
+    },
+    {
+     "step": 17,
+     "text": "（3）∵折叠矩形纸片ABCD，使点A落在BC边上的点A'处，"
+    },
+    {
+     "step": 18,
+     "text": "∴ST垂直平分AA'，"
+    },
+    {
+     "step": 19,
+     "text": "∴AO＝A'O，AA'⊥ST，"
+    },
+    {
+     "step": 20,
+     "text": "∵AD∥BC，"
+    },
+    {
+     "step": 21,
+     "text": "∴∠SAO＝∠TA'O，∠ASO＝∠A'TO，"
+    },
+    {
+     "step": 22,
+     "text": "∴△ASO≌△A'TO（AAS）"
+    },
+    {
+     "step": 23,
+     "text": "∴SO＝TO，"
+    },
+    {
+     "step": 24,
+     "text": "∴四边形ASA'T是平行四边形，"
+    },
+    {
+     "step": 25,
+     "text": "又∵AA'⊥ST，"
+    },
+    {
+     "step": 26,
+     "text": "∴边形SATA'是菱形；"
+    },
+    {
+     "step": 27,
+     "text": "（4）∵折叠纸片，使点A落在BC边上的点A'处，"
+    },
+    {
+     "step": 28,
+     "text": "∴AT＝A'T，"
+    },
+    {
+     "step": 29,
+     "text": "在Rt△A'TB中，A'T＞BT，"
+    },
+    {
+     "step": 30,
+     "text": "∴AT＞10﹣AT，"
+    },
+    {
+     "step": 31,
+     "text": "∴AT＞5，"
+    },
+    {
+     "step": 32,
+     "text": "∵点T在AB上，"
+    },
+    {
+     "step": 33,
+     "text": "∴当点T与点B重合时，AT有最大值为10，"
+    },
+    {
+     "step": 34,
+     "text": "∴5＜AT⩽10，"
+    },
+    {
+     "step": 35,
+     "text": "∴正确的数值为7，9，"
+    },
+    {
+     "step": 36,
+     "text": "故答案为：7，9．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的判定与性质综合",
+    "knowledge_points": [
+     "矩形的判定与性质综合",
+     "等边三角形的判定与性质",
+     "菱形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5d3e3cae9eef492dae742b82974fe71e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，左图是一辆小型踏板电动车，右图为其示意图，点A为座垫，AB⊥BC，AB高度可调节，其初始高度为34cm，CD为车前柱，CD＝120cm，∠C＝70°，根据该款车提供信息表明，当骑行者手臂DE与车前柱DC夹角为80°时，骑行者最舒适，若某人手臂长60cm，肩膀到座垫的高度AE＝42cm，则座垫应调高多少厘米才能使得骑行最舒适？（参考数据sin70°＝0.​​​​​​​‌94，cos70°≈0.34，tan70°≈2.75，精确到lcm）",
+   "options": [],
+   "answer": {
+    "value": "座垫应调高7厘米才能使得骑行最舒适．",
+    "values": [
+     "座垫应调高7厘米才能使得骑行最舒适．"
+    ],
+    "expected": "座垫应调高7厘米才能使得骑行最舒适．",
+    "reference": "座垫应调高7厘米才能使得骑行最舒适．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，作DF⊥BC、EG⊥DF、AH⊥DF，垂足分别为F、G、H，"
+    },
+    {
+     "step": 2,
+     "text": "在Rt△DCF中，CD＝120cm，∠C＝70°，"
+    },
+    {
+     "step": 3,
+     "text": "∴DF＝sin70°×120＝112.8cm，∠CDF＝20°．"
+    },
+    {
+     "step": 4,
+     "text": "∵∠CDE＝80°，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠GDE＝60°．"
+    },
+    {
+     "step": 6,
+     "text": "在Rt△DEG中，DE＝60cm，"
+    },
+    {
+     "step": 7,
+     "text": "∴DG＝cos60°×60＝30（cm）．"
+    },
+    {
+     "step": 8,
+     "text": "∵AB⊥BC，DF⊥BC，EG⊥DF，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠B＝90°，GFB＝90°，∠EGF＝90°，"
+    },
+    {
+     "step": 10,
+     "text": "∴四边形EGFB为矩形."
+    },
+    {
+     "step": 11,
+     "text": "∴EB＝GF＝112.8－30＝82.8（cm），"
+    },
+    {
+     "step": 12,
+     "text": "∴AB＝EB－EA＝82.8－42＝40.8（cm），40.8－34＝6.8≈7（cm）."
+    },
+    {
+     "step": 13,
+     "text": "∴座垫应调高7厘米才能使得骑行最舒适."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的判定与性质综合",
+    "knowledge_points": [
+     "矩形的判定与性质综合",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1642c301740f43deaae6b553723b9a45",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，菱形 $ABCD$ 中， $\\mathrm{\\angle }B={60}^{\\circ }$  ，点 $E$ 是 $AB$ 边上的点， $AE=4$ ， $BE=8$ ，点 $F$ 是 $BC$ 上的一点， $△EGF$ 是以点 $G$ 为直角顶点， $\\mathrm{\\angle }EFG$ 为 ${30}^{\\circ }$  角的直角三角形，连接 $AG$ .​​​​​​​‌当点 $F$ 在直线 $BC$ 上运动时，线段 $AG$ 的最小值是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "2"
+    },
+    {
+     "key": "C",
+     "text": "$2\\sqrt{3}$"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，过 $E$ 作 $EQ//BC$ ，过 $A$ 作 $AB$ 的垂线交 $EQ$ 于点 $Q$ ，则 $\\mathrm{\\angle }AEQ=\\mathrm{\\angle }B={60}^{\\circ }$  ， $\\therefore \\mathrm{\\angle }AQE=\\mathrm{\\angle }EFG={30}^{\\circ }.\\because \\mathrm{\\angle }EGF=\\mathrm{\\angle }EAQ={90}^{\\circ }$  ， $\\therefore △AEQ\\sim △GEF$ ， $\\therefore \\frac{AE}{EG}=\\frac{EQ}{EF}$ ， $\\therefore \\frac{AE}{EQ}=\\frac{EG}{EF}$ . $\\because \\mathrm{\\angle }AEG=\\mathrm{\\angle }QEF={60}^{\\circ }+\\mathrm{\\angle }QEG$ ， $\\therefore △AEG\\sim △QEF$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\frac{AG}{QF}=\\frac{AE}{QE}=\\sin {30}^{\\circ }=\\frac{1}{2}$ ， $\\therefore AG=\\frac{1}{2}QF$ .过 $E$ 作 $EH\\perp BC$ 于点 $H$ ，则 $EH=BE\\cdot \\sin {60}^{\\circ }=4\\sqrt{3}$ . $\\because $  点 $F$ 是 $BC$ 上的一点， $\\therefore QF\\perp BC$ 时 $QF$ 最小，此时 $QF=EH=4\\sqrt{3}$ ， $\\therefore AG$ 的最小值为 $\\frac{1}{2}QF=2\\sqrt{3}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "矩形的判定与性质综合",
+    "knowledge_points": [
+     "矩形的判定与性质综合",
+     "菱形的性质",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

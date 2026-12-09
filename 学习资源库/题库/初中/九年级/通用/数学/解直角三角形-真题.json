@@ -1,0 +1,1007 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:97e92e1bf12846298e8d7b12dd776f31",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某数学综合实践小组利用无人机测量建筑物 $AB$ 的高度，已知无人机在距离水平地面 $100{\\rm m}$ 空中水平飞行，无人机在 $P$ 、 $Q$ 两点分别测得建筑物顶端 $\\mathrm{A}$ 的俯角为 $22{}\\degree $ 、 $45{}\\degree $ ， $P$ 、 $Q$ 两点的水平距离为 $88$ m．（ $A,B,P,Q$ 在同一平面上）(1)求建筑物 $AB$ 的高度；(2)若建筑物 $AB$ 的左侧 $10{\\rm m}$ 处有一建筑物 $MN,MN$ 高为 $50{\\rm m}$ ，会不会影响本次测量？请说明理由．（结果精确到1m，参考数据： ${\\rm{s}}{\\rm{i}}{\\rm{n}}22{}\\degree \\approx 0.​​​​​​​‌4,{\\rm{c}}{\\rm{o}}{\\rm{s}}22{}\\degree \\approx 0.9,{\\rm{t}}{\\rm{a}}{\\rm{n}}22{}\\degree \\approx 0.4$ ）．",
+   "options": [],
+   "answer": {
+    "value": "(1)日塔 $AB$ 的高度约为 $41{\\rm m}$(2)会影响，理由见解析",
+    "values": [
+     "(1)日塔 $AB$ 的高度约为 $41{\\rm m}$(2)会影响，理由见解析"
+    ],
+    "expected": "(1)日塔 $AB$ 的高度约为 $41{\\rm m}$(2)会影响，理由见解析",
+    "reference": "(1)日塔 $AB$ 的高度约为 $41{\\rm m}$(2)会影响，理由见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，延长 $BA$ ，交 $PQ$ 的延长线于 $C$ ，则 $\\angle ACP=90{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because \\angle AQC=45{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle CAQ=45{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore AC=CQ$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\because PQ=88{\\rm m}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "在 $Rt\\vartriangle ACP$ 中，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore {\\rm{t}}{\\rm{a}}{\\rm{n}}22{}\\degree =\\frac {AC}{PC}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AC=88\\times 0.4+0.4AC$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore AC\\approx 58.7{\\rm m}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore AB=100-58.7=41.3\\approx 41{\\rm m}$ ．"
+    },
+    {
+     "step": 12,
+     "text": "答：日塔 $AB$ 的高度约为 $41{\\rm m}$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（2）解：会影响，理由：设建筑物 $MN$ 与 $AP$ 交与点 $M^{′}$ ，"
+    },
+    {
+     "step": 15,
+     "text": "由题意可知， $BN=10{\\rm m}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "过点 $\\mathrm{A}$ 作 $AF\\bot NM^{′}$ 与点 $F$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore ∠AFM^{′}=90{}\\degree $ ，"
+    },
+    {
+     "step": 18,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle AFM^{′}$ 中， $∠AFM^{′}=90{}\\degree ，∠PAF=22{}\\degree ，AF=BN=10{\\rm m}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore {\\rm{t}}{\\rm{a}}{\\rm{n}}∠PAF=\\frac {FM^{′}}{AF}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore FM^{′}={\\rm{t}}{\\rm{a}}{\\rm{n}}22{}\\degree \\cdot AF\\approx 0.4\\times 10=4{\\rm m}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore NM^{′}=NF+FM^{′}=41+4=45{\\rm m}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because MN=50>45$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore $ 会影响本次测量．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d320ab48875a4123ab585317491d2819",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "为了节约碳资源，国家开发了风电项目．某电力部门在一处坡度 $i=1:\\sqrt {3}$ 的坡地上安装了几架风力发电机，在风力发电机组中，“风电塔筒”的高度是一个重要的设计参数．某数学兴趣小组成员开展了“测量风电塔筒高度”的实践活动．如图，已知斜坡 $CD$ 长为20米，在地面点 $\\mathrm{A}$ 处测得风力发电机塔筒顶端 $P$ 点的仰角为 $45{}\\degree $ ，利用无人机在点 $\\mathrm{A}$ 的正上方62米的点 $B$ 处，测得 $P$ 点的俯角为 $26.​​​​​​​‌6{}\\degree $ ，求该风力发电机塔筒 $PD$ 的高度．（结果精确到0.1米，参考数据： $\\sin 26.6{}\\degree \\approx 0.45$ ， ${\\cos}26.6{}\\degree \\approx 0.89$ ， ${\\tan}26.6\\mathrm{°}\\approx 0.5$ ）",
+   "options": [],
+   "answer": {
+    "value": "该风力发电机塔杆 $PD$ 的高度约为31.3米",
+    "values": [
+     "该风力发电机塔杆 $PD$ 的高度约为31.3米"
+    ],
+    "expected": "该风力发电机塔杆 $PD$ 的高度约为31.3米",
+    "reference": "该风力发电机塔杆 $PD$ 的高度约为31.3米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：延长 $PD$ 交 $AC$ 于点 $F$ ，延长 $DP$ 交 $BG$ 于点 $E$ ，如图所示："
+    },
+    {
+     "step": 3,
+     "text": "由题意得 $PF\\bot AF$ ， $DE\\bot BG$ ， $AB\\bot AF$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 四边形 $ABEF$ 为矩形，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore AB=EF=62$ 米， $AF=BE$ ，"
+    },
+    {
+     "step": 6,
+     "text": "设 $AF=BE=x$ 米，"
+    },
+    {
+     "step": 7,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}CDF$ 中， $i=1:\\sqrt {3}$"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle DCF=30{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because CD=20$ 米，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore DF=\\frac {1}{2}CD=10$ 米，"
+    },
+    {
+     "step": 11,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△PAF$ 中， $\\angle PAF=45{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore PF=AF\\cdot {\\rm{t}}{\\rm{a}}{\\rm{n}}45{}\\degree =x$ 米，"
+    },
+    {
+     "step": 13,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}BPE$ 中， $\\angle EBP=26.6{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore EP=BE\\cdot {\\rm{t}}{\\rm{a}}{\\rm{n}}26.6{}\\degree \\approx 0.5x$ 米，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore EF=PF+PE=x+0.5x=1.5x$ 米，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore 1.5x=62$ ，解得 $x\\approx 41.3$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore PF=41.3$ 米，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore PD=PF-DF=41.3-10=31.3$ 米，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore $ 该风力发电机塔杆 $PD$ 的高度约为31.3米．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bb54cf46fd2740cfacc17c7d35fd60a5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "智能测量是一款非常有创意且使用性很高的手机测距软件，它可以利用手机上的摄像头和距离传感器来测量目标的距离、高度、宽度、角度和面积，测量过程非常简单、要测量一座雕像的高度，打开手机软件后将手机摄像头的屏幕准星对准雕像底部按键，再对准顶部按键即可测量出雕像的高度，其数学原理如图所示，测量者 $AB$ 与雕像 $CD$ 垂直于地面 $BE$ ，若手机显示 $AC=5{\\rm{m}}$ ， $AD=7{\\rm{m}}$ ， $\\angle CAD=37{}^\\circ $ ．(1)求雕像 $CD$ 的高度．(2)求测量者离雕像底部的距离 $BE$ 的长．（结果保留两位小数，参考数据： ${\\sin}37{}^\\circ \\approx 0.​​​​​​​‌60$ ， ${\\cos}37{}^\\circ \\approx 0.80$ ， ${\\tan}37{}^\\circ \\approx 0.75$ ， $\\sqrt {2}\\approx 1.414$ ）",
+   "options": [],
+   "answer": {
+    "value": "(1)雕像 $CD$ 的高度约为 $4.24{\\rm{m}}$(2)测量者离雕像底部的距离 $BE$ 的长约为 $4.95{\\rm{m}}$",
+    "values": [
+     "(1)雕像 $CD$ 的高度约为 $4.24{\\rm{m}}$(2)测量者离雕像底部的距离 $BE$ 的长约为 $4.95{\\rm{m}}$"
+    ],
+    "expected": "(1)雕像 $CD$ 的高度约为 $4.24{\\rm{m}}$(2)测量者离雕像底部的距离 $BE$ 的长约为 $4.95{\\rm{m}}$",
+    "reference": "(1)雕像 $CD$ 的高度约为 $4.24{\\rm{m}}$(2)测量者离雕像底部的距离 $BE$ 的长约为 $4.95{\\rm{m}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，过点C作 $CF\\bot AD$ 于点F．"
+    },
+    {
+     "step": 2,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ACF$ 中， ${\\rm{s}}{\\rm{i}}{\\rm{n}}∠CAF=\\frac {CF}{AC}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore CF=5\\cdot {\\rm{s}}{\\rm{i}}{\\rm{n}}37{}^\\circ \\approx 3\\left ({{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AF=\\sqrt {AC{^{2}}-CF{^{2}}}=\\sqrt {5{^{2}}-3{^{2}}}=4\\left ({{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore DF=AD-AF=3{\\rm{m}}$ ．"
+    },
+    {
+     "step": 6,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle CFD$ 中， $CD=\\sqrt {3{^{2}}+3{^{2}}}=3\\sqrt {2}\\approx 4.24\\left ({{\\rm{m}}}\\right )$ ．"
+    },
+    {
+     "step": 7,
+     "text": "答：雕像 $CD$ 的高度约为 $4.24{\\rm{m}}$ ．"
+    },
+    {
+     "step": 8,
+     "text": "（2）解：如图，过点A作 $AG\\bot DE$ 于点G，则四边形 $ABEG$ 为矩形，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore BE=AG$ ．"
+    },
+    {
+     "step": 10,
+     "text": "在 ${\\rm{R}}{\\rm{t}}△DFC$ 中，由于 ${\\rm{t}}{\\rm{a}}{\\rm{n}}D=\\frac {CF}{DF}=\\frac {3}{3}=1\\left ({{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle D=45{}^\\circ $ ．"
+    },
+    {
+     "step": 12,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ADG$ 中， ${\\rm{s}}{\\rm{i}}{\\rm{n}}D=\\frac {AG}{AD}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore AG=7\\cdot {\\rm{s}}{\\rm{i}}{\\rm{n}}45{}^\\circ =\\frac {7\\sqrt {2}}{2}\\approx 4.95\\left ({{\\rm{m}}}\\right )$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore BE\\approx 4.95{\\rm{m}}$ ．"
+    },
+    {
+     "step": 15,
+     "text": "答：测量者离雕像底部的距离 $BE$ 的长约为 $4.95{\\rm{m}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1710360d37f843c09510cedd26070e75",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知点 $A$ 坐标为 $\\left ({\\sqrt {3},1}\\right )$ ， $B$ 为 $x$ 轴正半轴上一动点，则 $\\angle AOB$ 度数为，在点 $B$ 运动的过程中 $AB+\\frac {1}{2}OB$ 的最小值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "30°； $\\sqrt {3}$",
+    "expected": "30°； $\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点A作A关于x轴的对称点C，交x轴于点D，过点C作CM⊥OA于点M，交x轴于点B，"
+    },
+    {
+     "step": 3,
+     "text": "∵点 $A$ 坐标为 $\\left ({\\sqrt {3},1}\\right )$ ，AD⊥x轴，"
+    },
+    {
+     "step": 4,
+     "text": "∴AD=1，OD= $\\sqrt {3}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴在Rt△AOD中，"
+    },
+    {
+     "step": 6,
+     "text": "${\\tan}∠{\\rm{A}}{\\rm{O}}{\\rm{B}}{\\rm{=}}\\frac {{\\rm{A}}{\\rm{D}}}{{\\rm{O}}{\\rm{D}}}{\\rm{=}}\\frac {\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠AOB=30°；"
+    },
+    {
+     "step": 8,
+     "text": "∵CM⊥OA，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠OMB=∠AMB=90°，"
+    },
+    {
+     "step": 10,
+     "text": "∴BM= $\\frac {1}{2}{\\rm{O}}{\\rm{B}}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵∠OBM=∠DBC，"
+    },
+    {
+     "step": 12,
+     "text": "∴∠ACM=30°，"
+    },
+    {
+     "step": 13,
+     "text": "∵A，C关于x轴对称，"
+    },
+    {
+     "step": 14,
+     "text": "∴AB=BC，AD=CD=1，"
+    },
+    {
+     "step": 15,
+     "text": "∴AC=2，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $AB+\\frac {1}{2}OB{\\rm{=}}{\\rm{B}}{\\rm{C}}{\\rm{+}}{\\rm{B}}{\\rm{M}}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴当C，B，M三点共线时， $AB+\\frac {1}{2}OB$ 有最小值，即CM长，"
+    },
+    {
+     "step": 18,
+     "text": "在Rt△ACM中，"
+    },
+    {
+     "step": 19,
+     "text": "CM= ${\\rm{A}}{\\rm{C}}\\times {\\cos}30{^{\\circ }}{\\rm{=}}2\\times \\frac {\\sqrt {3}}{2}{\\rm{=}}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "故答案为：30°； $\\sqrt {3}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:24128515d4ac4675838689d75c83ff09",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某数学兴趣小组测市政新增路灯高度的活动记录如下：活动记录表测量目标测量市政新增路灯高度测量工具测倾器，皮尺等测量示意图及测量方法说明：新增路灯款式为折线 $A-B-C$ ， $AB$ 为灯杆， $BC$ 为立柱，已知 $\\angle ABC=135{}\\degree $ ．测量方法：在点 $D$ 处架设测倾器，分别测量 $\\angle BDC$ 和 $∠ADC$ 的角度．备注：测倾器的高度忽略不计，点 $\\mathrm{A}$ 、 $B$ 、 $C$ 、 $D$ 在同一平面， $BC\\bot CD$ ．测量数据$\\angle BDC=30{}\\degree $ ， $\\angle ADC=37{}\\degree $ ， $CD=14$ 米．请根据上表中的测量数据，求出路灯的高度（点 $\\mathrm{A}$ 到地面 $CD$ 的距离）．（结果精确到 $0.​​​​​​​‌1$ 米，参考数据： $\\sqrt {3}=1.73$ ， $\\sin 37{}\\degree =\\frac {3}{5}$ ， ${\\cos}37{}\\degree =\\frac {4}{5}$ ， ${\\tan}37{}\\degree =\\frac {3}{4}$ ）",
+   "options": [],
+   "answer": {
+    "value": "约为 $9.5$ 米",
+    "values": [
+     "约为 $9.5$ 米"
+    ],
+    "expected": "约为 $9.5$ 米",
+    "reference": "约为 $9.5$ 米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，过点 $\\mathrm{A}$ 作 $AE\\bot CD$ 于点 $E$ ，过点 $B$ 作 $BF\\bot AE$ 于点 $F$ ．"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 在 ${\\rm{R}}{\\rm{t}}△BCD$ 中， $\\angle C=90{}\\degree $ ， $\\angle BDC=30{}\\degree $ ， $CD=14$ 米，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $  $BC=\\frac {\\sqrt {3}}{3}CD=\\frac {14\\sqrt {3}}{3}$ 米．"
+    },
+    {
+     "step": 5,
+     "text": "$\\because $  $\\angle C=90{}\\degree $ ， $AE\\bot CD$ 于点 $E$ ， $BF\\bot AE$ 于点 $F$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $  $\\angle C=\\angle FEC=\\angle BFE=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 四边形 $BCEF$ 是矩形，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore $  $EF=BC=\\frac {14\\sqrt {3}}{3}$ 米， $BF=CE$ ， $\\angle CBF=90{}\\degree $ ．"
+    },
+    {
+     "step": 9,
+     "text": "$\\because $  $\\angle ABC=135{}\\degree $"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle ABF=\\angle ABC-\\angle CBF=135{}\\degree -90{}\\degree =45{}\\degree $"
+    },
+    {
+     "step": 11,
+     "text": "$\\because \\angle AFB=90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle ABF=\\angle BAF=45{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore BF=AF$ ，"
+    },
+    {
+     "step": 14,
+     "text": "设 $AF=x$ ，则 $BF=AF=CE=x$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $  $AE=AF+EF=x+\\frac {14\\sqrt {3}}{3}$ ， $DE=CD-CE=14-x$ ．"
+    },
+    {
+     "step": 16,
+     "text": "$\\because $ 在 ${\\rm{R}}{\\rm{t}}△AED$ 中， $\\angle ADE=37{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $  ${\\tan}\\angle ADE={\\tan}37{}\\degree =\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore $  $\\frac {3}{4}=\\frac {x+\\frac {14\\sqrt {3}}{3}}{14-x}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "解得 $x=6-\\frac {8\\sqrt {3}}{3}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $  $AE=x+\\frac {14\\sqrt {3}}{3}=6+2\\sqrt {3}\\approx 9.5$ 米．"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $ 该路灯的高度约为 $9.5$ 米．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:8f884c9b317647d4ae6c79062951f7c5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某学习小组带着测角仪开展“测量高压电塔高度”的实践活动，绘制了如下示意图．在A处测得塔顶D的仰角为 $30{}\\degree $ ，向前行40米，在B处测得塔顶D的仰角为 $75{}\\degree {\\rm ，\\mathit{A}}$ 、B与电塔底部C在同一直线上．（1）求点B到 $AD$ 的距离；​​​​​​​‌（2）求高压电塔 $CD$ 的高度（结果保留根号）．",
+   "options": [],
+   "answer": {
+    "value": "（1）20m（2） $\\left ({10+10\\sqrt {3}}\\right ){\\rm{m}}$",
+    "values": [
+     "（1）20m（2） $\\left ({10+10\\sqrt {3}}\\right ){\\rm{m}}$"
+    ],
+    "expected": "（1）20m（2） $\\left ({10+10\\sqrt {3}}\\right ){\\rm{m}}$",
+    "reference": "（1）20m（2） $\\left ({10+10\\sqrt {3}}\\right ){\\rm{m}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：如图，作 $BE\\bot AD$ 于点 $E$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because \\angle A=30{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore BE=\\sin 30{}\\degree \\times AB=\\frac {1}{2}\\times AB=20{\\rm{m}}$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（2）解：由（1）得： $AE={\\cos}30{}\\degree \\times AB=\\frac {\\sqrt {3}}{2}\\times 40=20\\sqrt {3}\\left ({{\\rm{m}}}\\right )$"
+    },
+    {
+     "step": 5,
+     "text": "$\\because \\angle DBC=75{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle ADB=\\angle DBC-\\angle A=75{}\\degree -30{}\\degree =45{}\\degree $"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle EDB=90{}\\degree -45{}\\degree =45{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore DE=BE=20{\\rm{m}}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore AD=AE+DE=\\left ({20+20\\sqrt {3}}\\right ){\\rm{m}}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because \\angle C=90{}\\degree $ ， $\\angle A=30{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore CD=\\sin 30{}\\degree \\times AD=\\frac {1}{2}AD=\\left ({10+10\\sqrt {3}}\\right ){\\rm{m}}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:800397a2959c49c08dc4ef189f79cf0c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在一次综合实践活动中，某小组对一建筑物进行测量．如图，在山坡坡脚C处测得该建筑物顶端B的仰角为60°，沿山坡向上走20m到达D处，测得建筑物顶端B的仰角为30°．已知山坡坡度 $i=3:4$ ，即 ${\\tan}θ=\\frac {3}{4}$ ，请你帮助该小组计算建筑物的高度 $AB$ ．（结果精确到0.​​​​​​​‌1m，参考数据： $\\sqrt {3}\\approx 1.732$ ）",
+   "options": [],
+   "answer": {
+    "value": "该建筑物 $AB$ 的高度约为31.9m",
+    "values": [
+     "该建筑物 $AB$ 的高度约为31.9m"
+    ],
+    "expected": "该建筑物 $AB$ 的高度约为31.9m",
+    "reference": "该建筑物 $AB$ 的高度约为31.9m"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "作 $DE\\bot AC$ 交 $AC$ 于点E，作 $DF\\bot AB$ 交 $AB$ 于点F，"
+    },
+    {
+     "step": 2,
+     "text": "作 $CH\\bot DF$ 交 $DF$ 于点H，"
+    },
+    {
+     "step": 3,
+     "text": "则 $DE=AF$ ， $HF=AC$ ， $DH=CE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ ${\\tan}θ=\\frac {3}{4}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴设 $DE=3x$ ，则 $CE=4x$ ，"
+    },
+    {
+     "step": 7,
+     "text": "在 $\\mathrm{R}\\mathrm{t}\\mathrm{△}CDE$ 中， $\\angle E=90{}^\\circ $ ,"
+    },
+    {
+     "step": 8,
+     "text": "∴ $DE{^{2}}+CE{^{2}}=CD{^{2}}$ ,"
+    },
+    {
+     "step": 9,
+     "text": "∴ $(3x){^{2}}+(4x){^{2}}=20{^{2}}$ ,"
+    },
+    {
+     "step": 10,
+     "text": "∴ $x=4$ （负值舍去）,"
+    },
+    {
+     "step": 11,
+     "text": "∴ $DE=12$ ， $CE=16$ ,"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AF=DE=12$ ， $DH=CE=16$ ,"
+    },
+    {
+     "step": 13,
+     "text": "设 $BF=y$ ，则 $AB=(y+12)$ ,"
+    },
+    {
+     "step": 14,
+     "text": "在 $\\mathrm{R}\\mathrm{t}\\mathrm{△}BDF$ 中， $\\angle BDF=30{}^\\circ $ ,"
+    },
+    {
+     "step": 15,
+     "text": "∵ ${\\tan}\\angle BDF=\\frac {BF}{DF}$ ,"
+    },
+    {
+     "step": 16,
+     "text": "∴ $DF=\\sqrt {3}y$ ,"
+    },
+    {
+     "step": 17,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ABC$ 中， $\\angle ACB=60{}^\\circ $ ,"
+    },
+    {
+     "step": 18,
+     "text": "∵ ${\\tan}\\angle ACB=\\frac {AB}{AC}$ ,"
+    },
+    {
+     "step": 19,
+     "text": "∴ $AC=\\frac {\\sqrt {3}}{3}(y+12)$ ,"
+    },
+    {
+     "step": 20,
+     "text": "即 $HF=AC=\\frac {\\sqrt {3}}{3}(y+12)$ ,"
+    },
+    {
+     "step": 21,
+     "text": "∵ $DF-FH=DH$ ,"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\sqrt {3}y-\\frac {\\sqrt {3}}{3}(y+12)=16$ ,"
+    },
+    {
+     "step": 23,
+     "text": "∴ $y=(6+8\\sqrt {3})$ ,"
+    },
+    {
+     "step": 24,
+     "text": "∴ $AB=BF+FA=6+8\\sqrt {3}+12=18+8\\sqrt {3}\\approx 31.9({\\rm{m}})$ ."
+    },
+    {
+     "step": 25,
+     "text": "答：该建筑物 $AB$ 的高度约为31.9m．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7c04198b42e7400f883d880e61495ca6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "数学兴趣小组测量某楼房的高度．如图所示，楼房剖面和台阶的剖面在同一平面，在台阶底部点 $A$ 处测得楼顶端点 $E$ 的仰角 $\\angle GAE=50.​​​​​​​‌2{}^\\circ $ ，台阶 $AB$ 长39米，台阶坡面 $AB$ 的坡度 $i=5:12$ ，然后在点 $B$ 处测得楼顶端点 $E$ 的仰角 $\\angle EBF=63.4{}^\\circ $ ，则楼顶到地面的高度 $EF$ 约为多少米．（参考数据： ${\\tan}50.2{}^\\circ \\approx 1.20$ ， ${\\tan}63.4{}^\\circ \\approx 2.00$ ， ${\\sin}50.2{}^\\circ \\approx 0.77$ ， ${\\sin}63.4{}^\\circ \\approx 0.89$ ）",
+   "options": [],
+   "answer": {
+    "value": "70.5",
+    "values": [
+     "70.5"
+    ],
+    "expected": "70.5",
+    "reference": "70.5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，延长 $EF$ 交 $AG$ 于点 $H$ ，则 $EH\\bot AG$ ，作 $BP\\bot AG$ 于点 $P$ ，则四边形 $BFHP$ 是矩形，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore FB=PH$ ， $FH=PB$ ，"
+    },
+    {
+     "step": 4,
+     "text": "由 $i=5:12$ ，可以假设 $BP=5x$ ， $AP=12x$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because PB{{}^{2}}+PA{{}^{2}}=AB{{}^{2}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore (5x){{}^{2}}+(12x){{}^{2}}=39{{}^{2}}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore x=3$ 或 $-3$ （舍去），"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore PB=FH=15$ ， $AP=36$ ，"
+    },
+    {
+     "step": 9,
+     "text": "设 $EF=a$ 米， $BF=b$ 米，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because {\\tan}\\angle EBF=\\frac {EF}{BF}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $  $\\frac {a}{b}\\approx 2$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore a\\approx 2b$ ①，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because {\\tan}\\angle EAH=\\frac {EH}{AH}=\\frac {EF+HF}{AP+PH}=\\frac {EF+BP}{AP+BF}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore $  $\\frac {a+15}{36+b}\\approx 1.2$ ②，"
+    },
+    {
+     "step": 15,
+     "text": "由①②得 $a\\approx 70.5$ ， $b\\approx 35.25$ ，"
+    },
+    {
+     "step": 16,
+     "text": "答：塔顶到地面的高度 $EF$ 约为70.5米．"
+    },
+    {
+     "step": 17,
+     "text": "【点睛】本题考查解直角三角形的应用，解题的关键是学会添加常用辅助线，构造直角三角形解决问题，学会利用参数，构建方程组解决问题．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形",
+     "解直角三角形的实际应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6bb54cb5c3454019a806b5740d84729e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知，锐角 $α$ 的正切值是3，则它的余弦值是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {\\sqrt {10}}{10}$",
+    "expected": "$\\frac {\\sqrt {10}}{10}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设锐角 $α$ 的邻边为a，则对边为 $3a$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴斜边为 $\\sqrt {a{^{2}}+{\\left({3a}\\right)^{2}}}=\\sqrt {10}a$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\cos}α=\\frac {a}{\\sqrt {10}a}=\\frac {1}{\\sqrt {10}}=\\frac {\\sqrt {10}}{10}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故此题答案为： $\\frac {\\sqrt {10}}{10}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e8084e6593b54fe697c2cd1f478a8e72",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在 $Rt\\vartriangle ABC$ 中， $\\angle C=90{}^\\circ $ ．有一个锐角为 $60{}^\\circ $ ， $AB=4$ ．若点 $P$ 在直线 $AB$ 上（不与点 $A$ 、 $B$ 重合），且 $\\angle PCB=30{}^\\circ $ ，则 $CP$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\sqrt {3}$ 或 $2\\sqrt {3}$ 或2",
+    "expected": "$\\sqrt {3}$ 或 $2\\sqrt {3}$ 或2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：情形1： $\\angle A=60{}^\\circ $ ，则 $\\angle B=30{}^\\circ $ ，"
+    },
+    {
+     "step": 2,
+     "text": "，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle PCB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ACP=60{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\mathrm{△}ACP$ 是等边三角形，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $CP=AC=\\frac {1}{2}AB=2$ ；"
+    },
+    {
+     "step": 7,
+     "text": "情形2： $\\angle B=60{}^\\circ $ ，则 $\\angle A=30{}^\\circ $ ， $BC=2$ ， $AC=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $\\angle PCB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $CP\\bot AB$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {1}{2}AC\\cdot BC=\\frac {1}{2}AB\\cdot CP$ ，解得 $CP=\\sqrt {3}$ ；"
+    },
+    {
+     "step": 12,
+     "text": "情形3： $\\angle B=60{}^\\circ $ ，则 $\\angle A=30{}^\\circ $ ， $BC=2$ ， $AC=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $\\angle PCB=30{}^\\circ $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $CP=AC=2\\sqrt {3}$ ；"
+    },
+    {
+     "step": 16,
+     "text": "故答案为： $\\sqrt {3}$ 或 $2\\sqrt {3}$ 或2．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "解直角三角形",
+    "knowledge_points": [
+     "解直角三角形"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

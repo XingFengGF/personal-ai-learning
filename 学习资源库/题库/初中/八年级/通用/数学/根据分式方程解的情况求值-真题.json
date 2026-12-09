@@ -1,0 +1,239 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:997eb474c85644b4aad6128ea8809416",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若关于x的分式方程 $\\frac {3x-m}{x-2}=2$ 的解是正数，则m的取值范围是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$m>4$ 且 $m\\ne 6$",
+    "expected": "$m>4$ 且 $m\\ne 6$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\frac {3x-m}{x-2}=2$"
+    },
+    {
+     "step": 2,
+     "text": "去分母得： $3x-m=2x-4$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得： $x=m-4$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵分式方程 $\\frac {3x-m}{x-2}=2$ 的解是正数，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x>0$ 且 $x-2\\ne 0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $m-4>0$ ，且 $m-4-2\\ne 0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得： $m>4$ 且 $m\\ne 6$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "根据分式方程解的情况求值",
+    "knowledge_points": [
+     "根据分式方程解的情况求值",
+     "解分式方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d066fe9dfd0048c580c390d1f7873249",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若 $\\frac {m}{x-3}-\\frac {1-x}{3-x}=0$ 无解，则 $m$ 的值是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "C",
+     "text": "$-2$"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：方程两边同乘以 $x-3$ 可得 $m+1-x=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得， $x=1+m$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\frac {m}{x-3}-\\frac {1-x}{3-x}=0$ 无解，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $x=3$ ，"
+    },
+    {
+     "step": 5,
+     "text": "把 $x=3$ 代入得 $1+m=3$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得， $m=2$ ，"
+    },
+    {
+     "step": 7,
+     "text": "故选D．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "根据分式方程解的情况求值",
+    "knowledge_points": [
+     "根据分式方程解的情况求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:719141a277614c309e8f71d596fb3b09",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若关于 $x$ 的一元一次不等式组 $\\begin{cases}\\frac {2\\left ({x+2}\\right )}{3}7$ ，且关于 $y$ 的分式方程 $\\frac {2y-a}{y-1}-\\frac {3y-2}{1-y}=1$ 有非负整数解，则符合条件的所有整数 $a$ 的和为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "9"
+    },
+    {
+     "key": "B",
+     "text": "6"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "$-1$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\begin{cases}\\frac {2\\left ({x+2}\\right )}{3}<x-1①\\\\x\\leqslant 3x-2a②\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解不等式①得 $x>7$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解不等式②得 $x\\geqslant a$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵原不等式组的解集为 $x>7$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $a\\leqslant 7$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\frac {2y-a}{y-1}-\\frac {3y-2}{1-y}=1$ ，"
+    },
+    {
+     "step": 7,
+     "text": "解得 $y=\\frac {a+1}{4}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵分式方程有非负整数解，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $y\\geqslant 0{\\rm ，\\mathit{y}}$ 为整数且 $\\frac {a+1}{4}\\ne 1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $-1\\leqslant a\\leqslant 7$ ，且 $a\\ne 3$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴符合条件的所有整数a的值为 $-1{\\rm ，7}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴符合条件的所有整数a的和为6，"
+    },
+    {
+     "step": 13,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "根据分式方程解的情况求值",
+    "knowledge_points": [
+     "根据分式方程解的情况求值",
+     "解分式方程",
+     "解一元一次不等式组"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

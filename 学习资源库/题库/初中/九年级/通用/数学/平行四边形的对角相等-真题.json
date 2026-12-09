@@ -1,0 +1,226 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:db7c9b073cd2474cad4068dda3dc3aa2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "追本溯源题（1）是来自课本中的习题，请你完成解答，提炼方法并完成题（2）．（1）如图1，在 $\\vartriangle ABC$ 中， $AB=AC$ ， $BD$ 平分 $\\angle ABC$ ，交 $AC$ 于点 $D$ ．若 $BD=BC$ ，则 $\\angle A$ 等于多少度？方法应用（2）如图2，四边形 $ABCD$ 为平行四边形， $\\angle ABC$ 的平分线交 $AD$ 于点 $E$ ，连接 $CE$ ，若 $BC=BE$ ， $CE=CD$ ．①求 $\\angle D$ 的度数；​​​​​​​‌②已知 $DE=2$ ，求 $BC$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1） $36{}\\degree $ ；（2）① $72{}\\degree $ ；② $3+\\sqrt {5}$ .",
+    "values": [
+     "（1） $36{}\\degree $ ；（2）① $72{}\\degree $ ；② $3+\\sqrt {5}$ ."
+    ],
+    "expected": "（1） $36{}\\degree $ ；（2）① $72{}\\degree $ ；② $3+\\sqrt {5}$ .",
+    "reference": "（1） $36{}\\degree $ ；（2）① $72{}\\degree $ ；② $3+\\sqrt {5}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $BD=BC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle C=\\angle BDC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB=AC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ABC=\\angle C$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $BD$ 平分 $\\angle ABC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle ABD=\\angle CBD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle A+\\angle ABC+\\angle C=\\angle A+2\\angle C=180{}\\degree ，\\angle CBD+\\angle C+\\angle BDC=\\angle CBD+2\\angle C=180{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle CBD=\\angle A$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle CBD=\\angle A=\\angle ABD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "又∵ $\\angle BDC=\\angle A+\\angle ABD$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle C=\\angle BDC=2\\angle A$ ，"
+    },
+    {
+     "step": 12,
+     "text": "又∵ $\\angle A+\\angle ABC+\\angle C=180{}\\degree $ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle A+2\\angle C=180{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle A+2\\times 2\\angle A=180{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "解得 $\\angle A=36{}\\degree $ ；"
+    },
+    {
+     "step": 16,
+     "text": "（2）解：①设 $\\angle ABE=x$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵ $BE$ 平分 $\\angle ABC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle CBE=\\angle ABE=x$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle ABC=2x$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵四边形 $ABCD$ 为平行四边形，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $AB\\mathrm{/\\mskip-4mu/}CD，AD\\mathrm{/\\mskip-4mu/}BC$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle A+\\angle ABC=\\angle A+\\angle D=180{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle ABC=\\angle D$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\angle D=2x$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $CE=CD$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\angle CED=2x$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $\\angle BCE=\\angle CED=2x$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∵ $BC=BE$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $\\angle BCE=\\angle BEC=2x$ ，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle CBE+\\angle BCE+\\angle BEC=x+2x+2x=5x=180{}\\degree $ ，"
+    },
+    {
+     "step": 31,
+     "text": "解得 $x=36{}\\degree $ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle D=72{}\\degree $  ；"
+    },
+    {
+     "step": 33,
+     "text": "②由①可得 $\\angle CBE=\\angle DCE=36{}\\degree $ ， $\\angle BCE=\\angle D=72{}\\degree $ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\mathrm{△}BCE∽\\mathrm{△}CDE$ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $\\frac {DE}{CE}=\\frac {CD}{BC}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "设 $AB=a$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $CE=CD=AB=a$ ，"
+    },
+    {
+     "step": 38,
+     "text": "由①可得 $\\angle CBE=\\angle ABE$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∵ $AD\\mathrm{/\\mskip-4mu/}BC$ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle AEB=\\angle CBE$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $\\angle AEB=\\angle ABE$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $AE=AB=a$ ，"
+    },
+    {
+     "step": 43,
+     "text": "∴ $BC=AE+DE=a+2$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $\\frac {2}{a}=\\frac {a}{a+2}$ ，"
+    },
+    {
+     "step": 45,
+     "text": "解得 $a=1+\\sqrt {5}$ （负值舍去），"
+    },
+    {
+     "step": 46,
+     "text": "∴ $BC=3+\\sqrt {5}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行四边形的对角相等",
+    "knowledge_points": [
+     "平行四边形的对角相等",
+     "平行四边形的对边平行且相等",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

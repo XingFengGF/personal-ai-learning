@@ -1,0 +1,489 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c91c4697324f4e0ba7fc372e84528812",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在 $Rt\\vartriangle ABC$ 中， $\\angle ABC=90{}^\\circ $ ， $O$ 为 $BC$ 边上一点，以 $O$ 为圆心， $OB$ 长为半径的 $\\odot O$ 与 $AC$ 边相切于点 $D$ ，交 $BC$ 于点 $E$ ．（1）求证： $AB=AD$ ；​​​​​​​‌（2）连接 $DE$ ，若 ${\\tan}\\angle EDC=\\frac {1}{2}$ ， $DE=2$ ，求线段 $EC$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2） $\\frac {2\\sqrt {5}}{3}$",
+    "values": [
+     "（1）见解析；（2） $\\frac {2\\sqrt {5}}{3}$"
+    ],
+    "expected": "（1）见解析；（2） $\\frac {2\\sqrt {5}}{3}$",
+    "reference": "（1）见解析；（2） $\\frac {2\\sqrt {5}}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明："
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle ABC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB\\bot OB$ ，"
+    },
+    {
+     "step": 5,
+     "text": "又∵ $AB$ 经过半径 $\\odot O$ 的外端点 $B$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AB$ 切 $\\odot O$ 于点 $B$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because $  $\\odot O$ 与 $AC$ 边相切于点 $D$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AB=AD$ ．"
+    },
+    {
+     "step": 9,
+     "text": "（2）解：连接 $BD$ ，∵ $BE$ 为 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle BDE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\angle CDE+\\angle ADB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 12,
+     "text": "又∵ $AB=AD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\angle ADB=\\angle ABD$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\angle CDE+\\angle ABD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $\\angle ABC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle ABD+\\angle EBD=90{}^\\circ $ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\angle EBD=\\angle EDC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "又∵ ${\\tan}\\angle EDC=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ ${\\tan}\\angle EBD=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "即 $\\frac {DE}{BD}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $DE=2$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $BD=4$ ， $BE=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "又∵ $\\angle C=\\angle C$ ， $\\angle EBD=\\angle EDC$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $ΔCDE∽ΔCBD$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {CE}{DC}=\\frac {DC}{BC}=\\frac {DE}{BD}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "设 $CE=x$ ，则 $DC=2x$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ ${\\left({2x}\\right)^{2}}=x\\left ({x+2\\sqrt {5}}\\right )$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $x{{}_{1}}=0$ （舍去）， $x{{}_{2}}=\\frac {2\\sqrt {5}}{3}$ ．"
+    },
+    {
+     "step": 29,
+     "text": "即线段 $EC$ 的长为 $\\frac {2\\sqrt {5}}{3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线长定理",
+    "knowledge_points": [
+     "切线长定理",
+     "圆的综合问题",
+     "相似三角形的判定与性质综合",
+     "正切"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ed91d42ba55f4ac18ce19175198607d2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，梯形 $ABCD$ 中， $AD//BC$ , $AB=CD=10$ ， $\\odot O$ 与梯形 $ABCD$ 的各边都相切，且 $\\odot O$ 的面积为 $16\\mathrm{\\pi }$  ，则点 $B$ 到 $CD$ 的距离为.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac{64}{5}$",
+    "values": [
+     "$\\frac{64}{5}$"
+    ],
+    "expected": "$\\frac{64}{5}$",
+    "reference": "$\\frac{64}{5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，将边 $AD$ , $CD$ , $BC$ 与 $\\odot O$ 的切点分别记为点 $E$ , $F$ , $G$ ，连接 $OE$ , $OG$ , $OF$ ，过点 $D$ 作 $DH\\perp BC$ 于点 $H$ ，过点 $B$ 作 $BK\\perp CD$ 于点 $K$ ，过点 $A$ 作 $AM\\perp BC$ 于点 $M$ ， $\\therefore OE\\perp AD$ , $OF\\perp CD$ , $OG\\perp BC$ ， $DE=DF$ , $CF=CG$ ， $\\therefore \\mathrm{\\angle }OGC=\\mathrm{\\angle }OED=\\mathrm{\\angle }DHG=\\mathrm{\\angle }DHC=\\mathrm{\\angle }BKC={90}^{\\circ }.\\because AD//BC$ ， $\\therefore $  点 $E$ , $O$ , $G$ 共线， $\\therefore $  四边形 $EGHD$ 为矩形， $\\therefore EG=DH$ , $DE=HG.\\because \\odot O$ 的面积为 $16\\mathrm{\\pi }$  ， $\\therefore \\mathrm{\\pi }O{E}^{2}=16\\mathrm{\\pi }$  ， $\\therefore OE=4$ ， $\\therefore EG=2OE=8=DH$ .设 $DE=DF=HG=x.\\because CD=10$ ， $\\therefore CF=CG=10-x$ ， $\\therefore CH=CG-HG=10-2x.\\because $  在 $\\mathrm{R}\\mathrm{t}△DHC$ 中， $D{H}^{2}+H{C}^{2}=D{C}^{2}$ ， $\\therefore {8}^{2}+(10-2x)^{2}={10}^{2}$ ，解得 $x=2$ 或 $x=8$ （舍去）， $\\therefore CH=10-2×2=6$ .同理可得 $AE=MG=2$ ， $BM=6$ ， $\\therefore BC=BM+MG+GH+CH=6+2+2+6=16.\\because \\mathrm{\\angle }C=\\mathrm{\\angle }C$ , $\\mathrm{\\angle }BKC=\\mathrm{\\angle }DHC={90}^{\\circ }$  ， $\\therefore △BKC\\sim △DHC$ ， $\\therefore \\frac{BK}{DH}=\\frac{BC}{DC}$ ， $\\therefore \\frac{BK}{8}=\\frac{16}{10}$ ， $\\therefore BK=\\frac{64}{5}$ ， $\\therefore $  点 $B$ 到 $CD$ 的距离为 $\\frac{64}{5}$ ，故答案为 $\\frac{64}{5}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线长定理",
+    "knowledge_points": [
+     "切线长定理",
+     "矩形的判定与性质综合",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cafd8ae319264049a8ed6a688aad9a04",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $AB$ ， $AC$ 分别与 $\\odot O$ 相切于 $B$ ， $C$ 两点， $BO$ 的延长线交弦 $CD$ 于点 $E$ ， $CE=DE$ ，连接 $OD$ ．(1)求证： $\\angle A=\\angle DOE$ ；​​​​​​​‌(2)若 $OD\\mathrm{/\\mskip-4mu/}AC$ ， $\\odot O$ 的半径为 $2$ ，求 $AB$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2) $2+2\\sqrt {2}$",
+    "values": [
+     "(1)见解析(2) $2+2\\sqrt {2}$"
+    ],
+    "expected": "(1)见解析(2) $2+2\\sqrt {2}$",
+    "reference": "(1)见解析(2) $2+2\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：连接 $OC$ ，如图，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because BO$ 的延长线交弦 $CD$ 于点 $E$ ， $CE=DE$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore OE\\bot CE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because OC=OD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle DOE=\\angle COE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because AB$ ， $AC$ 分别与 $\\odot O$ 相切于 $B$ ， $C$ 两点，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle ABO=\\angle ACO=90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle A+\\angle BOC=180{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because \\angle BOC+\\angle COE=180{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle COE=\\angle A$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle DOE=\\angle A$ ；"
+    },
+    {
+     "step": 13,
+     "text": "（2）解：过 $C$ 作 $CH\\bot AB$ 于 $H$ ，如图，"
+    },
+    {
+     "step": 15,
+     "text": "则四边形 $BECH$ 是矩形，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore BH=CE$ ， $CH=BE$ ， $\\angle CHA=\\angle BHC=90{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\because $  $OD\\mathrm{/\\mskip-4mu/}AC$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\therefore \\angle DOC=\\angle ACO=90{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\because OC=OD=2$ ， $\\angle DOE=\\angle COE=45{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $ 由（1）可得 $\\angle A=\\angle DOE=45{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore $  $CD=\\sqrt {2}OC=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore CE=DE=OE=\\sqrt {2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore BE=OB+OE=2+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "$\\therefore AH=CH=BE=2+\\sqrt {2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore $  $AB=AH+BH=2+\\sqrt {2}+\\sqrt {2}=2+2\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线长定理",
+    "knowledge_points": [
+     "切线长定理",
+     "垂径定理及其推论",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:afbf3e6e4b8c4691ae9c3f0cdf7df396",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $\\vartriangle ABC$ 是 $\\mathrm{⊙}O$ 的内接三角形， $AC>BC$ ， $\\angle ACB=45{}\\degree $ ，将 $\\vartriangle ABC$ 绕点A逆时针旋转后得到 $\\vartriangle ADE$ （点B，C的对应点分别为D，E）．当 $AD$ 与 $\\mathrm{⊙}O$ 相切时，恰好 $DE$ 所在的直线也与 $\\mathrm{⊙}O$ 相切，若 $\\mathrm{⊙}O$ 的半径为3，则 $BC$ 的长为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$4-\\sqrt {2}$",
+    "expected": "$4-\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：设 $DE$ 所在的直线与 $\\mathrm{⊙}O$ 的切点为 $F$ ，连接 $FA$ ， $FC$ ， $OF$ ， $OB$ ，连接过 $A$ 的直径 $AN$ ，连接 $FN$ ，连接 $OD$ 交 $FA$ 于 $M$ ，过 $B$ 作 $BG\\bot AC$ 于 $G$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\angle ACB=45{}\\degree $ ， $\\mathrm{⊙}O$ 的半径为3，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OA=OB=OF=3$ ， $\\angle AOB=2\\angle ACB=90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $AB=\\sqrt {OA{^{2}}+OB{^{2}}}=3\\sqrt {2}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵将 $\\vartriangle ABC$ 绕点A逆时针旋转后得到 $\\vartriangle ADE$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\mathrm{△}ABC\\mathrm{≌}\\mathrm{△}ADE$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $AB=AD=3\\sqrt {2}$ ， $∠ADE=∠ABC$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $\\angle ADE+\\angle ADF=180{}\\degree $ ， $\\angle ABC+\\angle AFC=180{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle ADF=\\angle AFC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵当 $AD$ 与 $\\mathrm{⊙}O$ 相切时，恰好 $DE$ 所在的直线也与 $\\mathrm{⊙}O$ 相切，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $DF=DA=3\\sqrt {2}$ ， $\\angle DFO=\\angle DAO=90{}\\degree $ ， $AF=2FM$ ， $AF\\bot OD$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $OD=\\sqrt {DF{^{2}}+OF{^{2}}}=3\\sqrt {3}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $S{{}_{\\mathrm{△}ODF}}=\\frac {1}{2}OF\\cdot DF=\\frac {1}{2}OD\\cdot FM$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $FM=\\frac {OF\\cdot DF}{OD}=\\frac {3\\times 3\\sqrt {2}}{3\\sqrt {3}}=\\sqrt {6}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $AF=2FM=2\\sqrt {6}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∵直径 $AN$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $\\angle NFA=90{}\\degree $ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $\\angle N+\\angle FAN=90{}\\degree $ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $\\angle DAF+\\angle FAN=90{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle DAF=\\angle N=\\angle FCA$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\mathrm{△}ADF∽\\mathrm{△}CFA$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {AF}{AC}=\\frac {DF}{AF}$ ，即 $\\frac {2\\sqrt {6}}{AC}=\\frac {3\\sqrt {2}}{2\\sqrt {6}}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "解得 $AC=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∵ $\\angle ACB=45{}\\degree $ ， $BG\\bot AC$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $CG=BG$ ，"
+    },
+    {
+     "step": 27,
+     "text": "设 $CG=BG=x$ ，则 $BC=\\sqrt {2}x$ ， $AG=AC-CG=4\\sqrt {2}-x$ ，"
+    },
+    {
+     "step": 28,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ABG$ 中， $AG{^{2}}+BG{^{2}}=AB{^{2}}$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ ${\\left({4\\sqrt {2}-x}\\right)^{2}}+x{^{2}}={\\left({3\\sqrt {2}}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 30,
+     "text": "解得 $x=2\\sqrt {2}\\pm 1$ ，"
+    },
+    {
+     "step": 31,
+     "text": "由图可得 $BG<OB$ ，即 $x<3$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $x=2\\sqrt {2}-1$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $BC=\\sqrt {2}x=4-\\sqrt {2}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "切线长定理",
+    "knowledge_points": [
+     "切线长定理",
+     "旋转的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

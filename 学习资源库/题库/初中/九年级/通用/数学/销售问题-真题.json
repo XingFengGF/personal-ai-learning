@@ -1,0 +1,644 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:d49c6f2877d14c5c8b17a62c50898a5b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "经市场调查，某种商品的进价为每件6元，专卖商店的每日固定成本为150元，当销售价为每件10元时，日均销售量为100件，单价每降低1元，日均销售量增加40件，设单价为x元，日均毛利润为y元，则y关于x的函数表达式为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$y=-40x{^{2}}+740x-3150(6\\leqslant x\\leqslant 10$ ).",
+    "expected": "$y=-40x{^{2}}+740x-3150(6\\leqslant x\\leqslant 10$ )."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得：当单价为x元时，日均销量增加了 $40\\left ({10-x}\\right )$ 个，"
+    },
+    {
+     "step": 2,
+     "text": "即此时销售量为： $\\left ({10-x}\\right )\\times 40+100=\\left ({500-40x}\\right )$ 个，"
+    },
+    {
+     "step": 3,
+     "text": "∴日均毛利润y与单价x的函数表达式为： $y=\\left ({x-6}\\right )\\left ({500-40x}\\right )-150$ ，"
+    },
+    {
+     "step": 4,
+     "text": "即： $y=-40x{^{2}}+740x-3150(6\\leqslant x\\leqslant 10$ )，"
+    },
+    {
+     "step": 5,
+     "text": "故答案为： $y=-40x{^{2}}+740x-3150(6\\leqslant x\\leqslant 10$ )."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "销售问题",
+    "knowledge_points": [
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:45cdfe7049d24bd7b3e832e08285d8c7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某企业准备对A，B两个生产性项目进行投资，根据其生产成本、销售情况等因素进行分析得知：投资A项目一年后的收益 $y{{}_{A}}$ （万元）与投入资金x（万元）的函数表达式为： $y{{}_{A}}=\\frac {2}{5}x$ ，投资B项目一年后的收益 $y{{}_{B}}$ （万元）与投入资金x（万元）的函数表达式为： $y{{}_{B}}=-\\frac {1}{5}x{^{2}}+2x$ ．(1)若将10万元资金投入A项目，一年后获得的收益是多少？(2)若对A，B两个项目投入相同的资金m（ $m>0$ ）万元，一年后两者获得的收益相等，则m的值是多少？(3)2023年，我国对小微企业施行所得税优惠政策．该企业将根据此政策获得的减免税款及其他结余资金共计32万元，全部投入到A，B两个项目中，当A，B两个项目分别投入多少万元时，一年后获得的收益之和最大？最大值是多少万元？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "(1)4万元(2) $m=8$(3)当A，B两个项目分别投入28万，4万元时，一年后获得的收益之和最大，最大值是16万元．",
+    "values": [
+     "(1)4万元(2) $m=8$(3)当A，B两个项目分别投入28万，4万元时，一年后获得的收益之和最大，最大值是16万元．"
+    ],
+    "expected": "(1)4万元(2) $m=8$(3)当A，B两个项目分别投入28万，4万元时，一年后获得的收益之和最大，最大值是16万元．",
+    "reference": "(1)4万元(2) $m=8$(3)当A，B两个项目分别投入28万，4万元时，一年后获得的收益之和最大，最大值是16万元．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵投资A项目一年后的收益 $y{{}_{A}}$ （万元）与投入资金x（万元）的函数表达式为： $y{{}_{A}}=\\frac {2}{5}x$ ，"
+    },
+    {
+     "step": 2,
+     "text": "当 $x=10$ 时， $y{{}_{A}}=\\frac {2}{5}\\times 10=4$ （万元）；"
+    },
+    {
+     "step": 3,
+     "text": "（2）∵对A，B两个项目投入相同的资金m（ $m>0$ ）万元，一年后两者获得的收益相等，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\frac {2}{5}m=-\\frac {1}{5}m{^{2}}+2m$ ，"
+    },
+    {
+     "step": 5,
+     "text": "整理得： $m{^{2}}-8m=0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得： $m{{}_{1}}=8$ ， $m{{}_{2}}=0$ （不符合题意），"
+    },
+    {
+     "step": 7,
+     "text": "∴m的值为8．"
+    },
+    {
+     "step": 8,
+     "text": "（3） $y{{}_{B}}=-\\frac {1}{5}x{^{2}}+2x$"
+    },
+    {
+     "step": 9,
+     "text": "设投入到B项目的资金为 $x$ 万元，则投入到A项目的资金为 $\\left ({32-x}\\right )$ 万元，设总收益为y万元，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $y=y{{}_{A}}+y{{}_{B}}$"
+    },
+    {
+     "step": 11,
+     "text": "$=\\frac {2}{5}\\left ({32-x}\\right )-\\frac {1}{5}x{^{2}}+2x$"
+    },
+    {
+     "step": 12,
+     "text": "$=-\\frac {1}{5}x{^{2}}+\\frac {8}{5}x+\\frac {64}{5}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "而 $0\\leqslant x\\leqslant 32$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴当 $x=-\\frac {\\frac {8}{5}}{2\\times \\left ({-\\frac {1}{5}}\\right )}=4$ 时， $y{{}_{最大}}=-\\frac {1}{5}\\times 16+\\frac {32}{5}+\\frac {64}{5}=16$ （万元）；"
+    },
+    {
+     "step": 15,
+     "text": "∴当A，B两个项目分别投入28万，4万元时，一年后获得的收益之和最大，最大值是16万元．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "销售问题",
+    "knowledge_points": [
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0446df3c05854a3ebbeb9b7b9adeea24",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某厂生产某种零件，每个零件的成本为40元，出厂单价为60元，该厂为鼓励销售商订购，制定了促销条件：当一次订购量超过100个时，每多订购一个，订购的全部零件的出厂单价就降低0.​​​​​​​‌02元．（1）若销售商一次订购x（x＞100）个零件，直接写出零件的实际出厂单价y（元）？（2）设销售商一次订购x（x＞100）个零件时，工厂获得的利润为W元（W＞0）．①求出W（元）与x（个）之间的函数关系式及自变量x的取值范围；并算出销售商一次订购多少个零件时，厂家可获得利润6000元；②厂家为了达到既鼓励销售商订购又保证自己能获取最大利润的目的，重新制定新促销条件：在原有的基础上又增加了限制条件﹣﹣销售商订购的全部零件的实际出厂单价不能低于a（元）．请你利用函数及其图象的性质求出a的值；并写出实行新促销条件时W（元）与x（个）之间的函数关系式及自变量x的取值范围．（工厂出售一个零件利润=实际出厂单价﹣每个零件的成本）",
+   "options": [],
+   "answer": {
+    "value": "（1）实际出厂单价y=﹣0.02x+62；（2）①销售商一次订购500个或600个零件时，利润是6000元；②w=﹣0.02x^{2}+22x（100＜x＜550）．",
+    "values": [
+     "（1）实际出厂单价y=﹣0.02x+62；（2）①销售商一次订购500个或600个零件时，利润是6000元；②w=﹣0.02x^{2}+22x（100＜x＜550）．"
+    ],
+    "expected": "（1）实际出厂单价y=﹣0.02x+62；（2）①销售商一次订购500个或600个零件时，利润是6000元；②w=﹣0.02x^{2}+22x（100＜x＜550）．",
+    "reference": "（1）实际出厂单价y=﹣0.02x+62；（2）①销售商一次订购500个或600个零件时，利润是6000元；②w=﹣0.02x^{2}+22x（100＜x＜550）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）根据题意得："
+    },
+    {
+     "step": 2,
+     "text": "∵一次订购x（x＞100）个零件，超过的个数：x﹣100，每件降低的价格，0.02（x﹣100）元，"
+    },
+    {
+     "step": 3,
+     "text": "∴实际出厂单价y=60﹣0.02（x﹣100）=﹣0.02x+62；"
+    },
+    {
+     "step": 4,
+     "text": "（2）①∵设销售商一次订购x（x＞100）个零件时，工厂获得的利润为W元（W＞0），"
+    },
+    {
+     "step": 5,
+     "text": "∴w=x[（﹣0.02x+62）﹣40]=﹣0.02x^{2}+22x，"
+    },
+    {
+     "step": 6,
+     "text": "∵﹣0.02x+22＞0，"
+    },
+    {
+     "step": 7,
+     "text": "∴x＜1100，"
+    },
+    {
+     "step": 8,
+     "text": "∴100＜x＜1100；"
+    },
+    {
+     "step": 9,
+     "text": "要想获得利润6000元，"
+    },
+    {
+     "step": 10,
+     "text": "即：w=x（﹣0.02x+22）=﹣0.02x^{2}+22x=6000；"
+    },
+    {
+     "step": 11,
+     "text": "﹣0.02x^{2}+22x﹣6000=0；"
+    },
+    {
+     "step": 12,
+     "text": "解得：x_{1}=500，x_{2}=600；"
+    },
+    {
+     "step": 13,
+     "text": "答：销售商一次订购500个或600个零件时，利润是6000元．"
+    },
+    {
+     "step": 14,
+     "text": "②∵w=x（﹣0.02x+22）=﹣0.02x^{2}+22x"
+    },
+    {
+     "step": 15,
+     "text": "∴当x=﹣ $\\frac {b}{2a}$ =﹣ $\\frac {22}{2\\times （-0.02）}$  =550时，获得最大利润，"
+    },
+    {
+     "step": 16,
+     "text": "y=﹣0.02x+62=﹣0.02×550+62=51元；"
+    },
+    {
+     "step": 17,
+     "text": "∴当单价为51元时，将获最大利润，"
+    },
+    {
+     "step": 18,
+     "text": "∴a=51．"
+    },
+    {
+     "step": 19,
+     "text": "∴当x⩾550时，w=（51﹣40）x=11x；"
+    },
+    {
+     "step": 20,
+     "text": "∴w=x（﹣0.02x+22）=﹣0.02x^{2}+22x（100＜x＜550）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "销售问题",
+    "knowledge_points": [
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4f75a1b164884b5eb9df124c235f8437",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "江岸区某印刷厂经过市场调查，印刷的成本由制版费与印刷费两部分组成，其中当印刷数量x（单位：万件）低于4万件时，制版费 $y{{}_{1}}$ （单位：千元）与印刷数量x之间的关系式为 $y{{}_{1}}=-3x+12$ ．当印刷数量不低于4万件时，制版费全免．印刷费 $y{{}_{2}}$ （千元）与印刷数量x（万件）之间的关系式为 $y{{}_{2}}=ax{^{2}}+x\\left ({a>0}\\right )$（1）当印刷数量 $x=3$ 时，印刷成本为：（千元）；​​​​​​​‌当印刷数量 $x=5$ 时，印刷成本为：（千元）；（直接用含有a的式子表示）（2）若 $a=1$ ．求印刷数量x为多少万件时，印刷成本最少？最少是多少千元？（3）若当印刷数量低于3万件时，有且仅有唯一正整数x使得印刷成本低于12千元，直接写出a的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\left ({9a+6}\\right )$ ， $\\left ({25a+5}\\right )$（2）当印刷数量x为1万件时，印刷费最低为 $11$ 千元（3） $1\\leqslant a<2$",
+    "values": [
+     "（1） $\\left ({9a+6}\\right )$ ， $\\left ({25a+5}\\right )$（2）当印刷数量x为1万件时，印刷费最低为 $11$ 千元（3） $1\\leqslant a<2$"
+    ],
+    "expected": "（1） $\\left ({9a+6}\\right )$ ， $\\left ({25a+5}\\right )$（2）当印刷数量x为1万件时，印刷费最低为 $11$ 千元（3） $1\\leqslant a<2$",
+    "reference": "（1） $\\left ({9a+6}\\right )$ ， $\\left ({25a+5}\\right )$（2）当印刷数量x为1万件时，印刷费最低为 $11$ 千元（3） $1\\leqslant a<2$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：当 $x=3$ 时， $y{{}_{1}}=-3\\times 3+12=3$ ， $y{{}_{2}}=3{^{2}}a+3=9a+3$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴印刷成本为 $3+9a+3=\\left ({9a+6}\\right )$ （千元），"
+    },
+    {
+     "step": 3,
+     "text": "∵ $x=5$ 时， $y{{}_{2}}=5{^{2}}a+5=25a+5$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴印刷成本为 $\\left ({25a+5}\\right )$ （千元）."
+    },
+    {
+     "step": 5,
+     "text": "（2）解：当 $a=1$ 时， $y{{}_{2}}=x{^{2}}+x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "用 $y$ 表示印刷成本，则： $y=y{{}_{1}}+y{{}_{2}}$ ，由题意，得："
+    },
+    {
+     "step": 7,
+     "text": "$y=-3x+12+x{^{2}}+x=x{^{2}}-2x+12={\\left({x-1}\\right)^{2}}+11\\left ({x<4}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "此时，当 $x=1$ 时，印刷费最低为 $11$ 千元；"
+    },
+    {
+     "step": 9,
+     "text": "$y=x{^{2}}+x\\left ({x\\geqslant 4}\\right )$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵对称轴为直线 $x=-\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴当 $x\\mathrm{>}-\\frac {1}{2}$ 时， $y$ 随着 $x$ 的增大而增大，"
+    },
+    {
+     "step": 12,
+     "text": "∴当 $x\\geqslant 4$ 时， $x=4$ ，印刷费最低为 $4{^{2}}+4=20$ 千元；"
+    },
+    {
+     "step": 13,
+     "text": "∴当印刷数量x为1万件时，印刷费最低为 $11$ 千元；"
+    },
+    {
+     "step": 14,
+     "text": "（3）由（2）可知：当 $x<3$ 时， $y=ax{^{2}}+x-3x+12=ax{^{2}}-2x+12$ ；"
+    },
+    {
+     "step": 15,
+     "text": "∵当印刷数量低于3万件时，有且仅有唯一正整数x使得印刷成本低于12千元，"
+    },
+    {
+     "step": 16,
+     "text": "此时 $x$ 的正整数只有1和2，"
+    },
+    {
+     "step": 17,
+     "text": "∴当仅 $x=1$ 时，满足题意，则： $\\begin{cases}y\\left ({1}\\right )<12\\\\y\\left ({2}\\right )\\geqslant 12\\end{cases}$ ，即： $\\begin{cases}a-2+12<12\\\\4a-4+12\\geqslant 12\\end{cases}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "解得： $1\\leqslant a<2$ ；"
+    },
+    {
+     "step": 19,
+     "text": "当仅 $x=2$ 是，满足题意，则： $\\begin{cases}y\\left ({1}\\right )\\geqslant 12\\\\y\\left ({2}\\right )<12\\end{cases}$ ，即： $\\begin{cases}a-2+12\\geqslant 12\\\\4a-4+12<12\\end{cases}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "此不等式无解；"
+    },
+    {
+     "step": 21,
+     "text": "故 $1\\leqslant a<2$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "销售问题",
+    "knowledge_points": [
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:149305e930e94031bd51a9cc86cf82b3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "某商场秋季计划购进一批进价为每件40元的 $T$ 恤进行销售．（1）根据销售经验，应季销售时，若每件 $T$ 恤的售价为60元，可售出400件；​​​​​​​‌若每件 $T$ 恤的售价每提高1元，销售量相应减少10件．①假设每件 $T$ 恤的售价提高 $x$ 元，那么销售每件 $T$ 恤所获得的利润是元，销售量是件（用含 $x$ 的代数式表示）；②设应季销售利润为 $y$ 元，请写 $y$ 与 $x$ 的函数关系式；并求出应季销售利润为8000元时每件 $T$ 恤的售价．（2）根据销售经验，过季处理时，若每件 $T$ 恤的售价定为30元亏本销售，可售出50件；若每件 $T$ 恤的售价每降低1元，销售量相应增加5条．①若剩余100件 $T$ 恤需要处理，经过降价处理后还是无法销售的只能积压在仓库，损失本金；若使亏损金额最小，每件 $T$ 恤的售价应是多少元？②若过季需要处理的 $T$ 恤共 $m$ 件，且 $100\\leqslant m\\leqslant 300$ ，季亏损金额最小是元（用含 $m$ 的代数式表示）．",
+   "options": [],
+   "answer": {
+    "value": "解：（1）①（20+x），（400﹣10x）；②利润为8000元时，T恤的售价为60元或80元；（2）①亏损金额最小为2000元，此时售价为20元；②（40m﹣2000）．",
+    "values": [
+     "解：（1）①（20+x），（400﹣10x）；②利润为8000元时，T恤的售价为60元或80元；（2）①亏损金额最小为2000元，此时售价为20元；②（40m﹣2000）．"
+    ],
+    "expected": "解：（1）①（20+x），（400﹣10x）；②利润为8000元时，T恤的售价为60元或80元；（2）①亏损金额最小为2000元，此时售价为20元；②（40m﹣2000）．",
+    "reference": "解：（1）①（20+x），（400﹣10x）；②利润为8000元时，T恤的售价为60元或80元；（2）①亏损金额最小为2000元，此时售价为20元；②（40m﹣2000）．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）①每件T恤所获利润20+x元，这种T恤销售量400﹣10x个;"
+    },
+    {
+     "step": 2,
+     "text": "故答案为：（20+x），（400﹣10x）；"
+    },
+    {
+     "step": 3,
+     "text": "②设应季销售利润为y元;"
+    },
+    {
+     "step": 4,
+     "text": "由题意得：y＝（20+x）（400﹣10x）＝﹣10x^{2}+200x+8000;"
+    },
+    {
+     "step": 5,
+     "text": "把y＝8000代入，得﹣10x^{2}+200x+8000＝8000;"
+    },
+    {
+     "step": 6,
+     "text": "解得x_{1}＝0，x_{2}＝20;"
+    },
+    {
+     "step": 7,
+     "text": "应季销售利润为8000元时，T恤的售价为60元或80元；"
+    },
+    {
+     "step": 8,
+     "text": "（2）①设过季处理时亏损金额为y_{2}元，单价降低z元;"
+    },
+    {
+     "step": 9,
+     "text": "由题意得：y_{2}＝40×100﹣（30﹣z）（50+5z）＝5（z﹣10）^{2}+2000;"
+    },
+    {
+     "step": 10,
+     "text": "z＝10时亏损金额最小为2000元，此时售价为20元；"
+    },
+    {
+     "step": 11,
+     "text": "②y_{2}＝40m﹣（30﹣z）（50+5z）;"
+    },
+    {
+     "step": 12,
+     "text": "y_{2}＝5（z﹣10）^{2}+40m﹣2000；"
+    },
+    {
+     "step": 13,
+     "text": "过季亏损金额最小（40m﹣2000）元;"
+    },
+    {
+     "step": 14,
+     "text": "故答案为：（40m﹣2000）．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "销售问题",
+    "knowledge_points": [
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:edb5e845c964474b8830fee82b8c02b3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "红星公司生产的某种时令商品每件成本为20元，经过市场调研发现，这种商品在未来40天内的  日销售量(件)与时间(天)的关系如下表：时间(天)1361036…日销售量(件)9490847624…未来40天内，前20天每天的价格y_{1}(元/件)与t时间(天)的函数关系式为：y_{1}= $\\frac{1}{4}$ t+25(1⩽t⩽20且t为整数)；后20天每天的价格y_{2}(原/件)与t时间(天)的函数关系式为：y_{2}=— $\\frac{1}{2}$ t+40(21⩽t⩽40且t为整数).​​​​​​​‌下面我们来研究 这种商品的有关问题.(1)认真分析上表中的数量关系，利用学过的一次函数、二次函数 、反比例函数的知识确定一个满足这些数据之间的函数关系式；(2)请预测未来40天中那一天的销售利润最大，最大日销售利润是多少？(3)在实际销售的前20天中该公司决定每销售一件商品就捐赠a元利润(a＜4)给希望工程，公司通过销售记录发现，前20天中，每天扣除捐赠后的日销售利润随时间t的增大而增大，求a的取值范围.",
+   "options": [],
+   "answer": {
+    "value": "（1）y=﹣2t+96；（2）当t=14时，利润最大，最大利润是578元；（3）3⩽a＜4．",
+    "values": [
+     "（1）y=﹣2t+96；（2）当t=14时，利润最大，最大利润是578元；（3）3⩽a＜4．"
+    ],
+    "expected": "（1）y=﹣2t+96；（2）当t=14时，利润最大，最大利润是578元；（3）3⩽a＜4．",
+    "reference": "（1）y=﹣2t+96；（2）当t=14时，利润最大，最大利润是578元；（3）3⩽a＜4．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）设数m=kt+b，有 $\\begin{cases}k+b=94\\\\3k+b=90\\end{cases}$ ,解得 $\\begin{cases}k=-2\\\\b=96\\end{cases}$"
+    },
+    {
+     "step": 2,
+     "text": "∴m=-2t+96，经检验，其他点的坐标均适合以上"
+    },
+    {
+     "step": 3,
+     "text": "析式故所求函数的解析式为m=-2t+96．"
+    },
+    {
+     "step": 4,
+     "text": "（2）设日销售利润为P，"
+    },
+    {
+     "step": 5,
+     "text": "由P=（-2t+96） $(-\\frac{1}{2}t+20)$ =t^{2}-88t+1920=（t-44）^{2}-16，"
+    },
+    {
+     "step": 6,
+     "text": "∵21⩽t⩽40且对称轴为t=44，"
+    },
+    {
+     "step": 7,
+     "text": "∴函数P在21⩽t⩽40上随t的增大而减小，"
+    },
+    {
+     "step": 8,
+     "text": "∴当t=21时，P有最大值为（21-44）^{2}-16=529-16=513（元），"
+    },
+    {
+     "step": 9,
+     "text": "答：来40天中后20天，第2天的日销售利润最大，最大日销售利润是513元."
+    },
+    {
+     "step": 10,
+     "text": "（3）P_{1}=（-2t+96） $(-\\frac{1}{4}t+5-a)$"
+    },
+    {
+     "step": 11,
+     "text": "=- $\\frac{1}{2}{t}^{2}$ +（14+2a）t+480-96n，"
+    },
+    {
+     "step": 12,
+     "text": "∴对称轴为t=14+2a，"
+    },
+    {
+     "step": 13,
+     "text": "∵1⩽t⩽20，"
+    },
+    {
+     "step": 14,
+     "text": "∴14+2a⩾20得a⩾3时，P_{1}随t的增大而增大，"
+    },
+    {
+     "step": 15,
+     "text": "又∵a＜4，"
+    },
+    {
+     "step": 16,
+     "text": "∴3⩽a＜4．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "销售问题",
+    "knowledge_points": [
+     "销售问题"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d89fe7b1b2614cce8c9524a44380aa4f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "赣南脐橙果大形正，肉质脆嫩，风味浓甜芳香，深受大家的喜爱.​​​​​​​‌某脐橙生产基地生产的礼品盒包装的脐橙每箱的成本为30元，按定价50元出售，每天可销售200箱.为了增加销量，该生产基地决定采取降价措施，经市场调研，每降价1元，日销售量可增加20箱.（1）求出每天销售量y（箱）与销售单价x（元）之间的函数关系式；（2）若该生产基地每天要实现最大销售利润，每箱礼品盒包装的脐橙应定价多少元？每天可实现的最大利润是多少?",
+   "options": [],
+   "answer": {
+    "value": "（1） $y=-20x+1200$ ;（2）当每箱礼品盒包装的脐橙定价为45元时，每天可实现的最大利润为4500元.",
+    "values": [
+     "（1） $y=-20x+1200$ ;（2）当每箱礼品盒包装的脐橙定价为45元时，每天可实现的最大利润为4500元."
+    ],
+    "expected": "（1） $y=-20x+1200$ ;（2）当每箱礼品盒包装的脐橙定价为45元时，每天可实现的最大利润为4500元.",
+    "reference": "（1） $y=-20x+1200$ ;（2）当每箱礼品盒包装的脐橙定价为45元时，每天可实现的最大利润为4500元."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由题意得 $y=200+20\\left ({50-x}\\right )=-20x+1200$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore y$ 与x之间的函数关系式为 $y=-20x+1200$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（2）设每天销售利润为w元，"
+    },
+    {
+     "step": 4,
+     "text": "据题意，得 $w=\\left ({x-30}\\right )y=\\left ({x-30}\\right )\\left ({-20x+1200}\\right )$ ，"
+    },
+    {
+     "step": 5,
+     "text": "整理得 $w=-20x{^{2}}+1800x-36000=-20{\\left({x-45}\\right)^{2}}+4500$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴当 $x=45$ 时，销售利润最大，此时 $w=4500$ 元."
+    },
+    {
+     "step": 7,
+     "text": "答：当每箱礼品盒包装的脐橙定价为45元时，每天可实现的最大利润为4500元."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "销售问题",
+    "knowledge_points": [
+     "销售问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

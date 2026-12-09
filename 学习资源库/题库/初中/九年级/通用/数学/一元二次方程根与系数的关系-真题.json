@@ -1,0 +1,573 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:da50440db12447f1802ff76d2a158741",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若关于x的方程x^{2}+(m+1)x+m^{2}＝0的两个实数根互为倒数，则m的值是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "﹣1"
+    },
+    {
+     "key": "B",
+     "text": "1或﹣1"
+    },
+    {
+     "key": "C",
+     "text": "1"
+    },
+    {
+     "key": "D",
+     "text": "2"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意可知：△＝（m+1）^{2}﹣4m^{2}＝﹣3m^{2}+2m+1，"
+    },
+    {
+     "step": 2,
+     "text": "由题意可知：m^{2}＝1，"
+    },
+    {
+     "step": 3,
+     "text": "∴m＝±1，"
+    },
+    {
+     "step": 4,
+     "text": "当m＝1时，△＝﹣3+2+1＝0，"
+    },
+    {
+     "step": 5,
+     "text": "当m＝﹣1时，△＝﹣3﹣2+1＝﹣4＜0，不满足题意，"
+    },
+    {
+     "step": 6,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系",
+     "一元二次方程根的判别式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ad94f66518744096a5e5c168b68f54dd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "关于x的一元二次方程 $x{^{2}}-x+k=0$ 的两实根为 $x{{}_{1}}$ ， $x{{}_{2}}$ ，，且 $x{{}_{1}^{2}}+x{{}_{2}^{2}}=3k{^{2}}$ ，则 $k=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-1$ ．",
+    "expected": "$-1$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由根与系数的关系得： $x{{}_{1}}\\mathrm{+}x{{}_{2}}=1$ ， $x{{}_{1}}\\cdot x{{}_{2}}=k$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because $ 方程两实根满足 $x{{}_{1}^{2}}+x{{}_{2}^{2}}=3k{^{2}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore x{{}_{1}^{2}}+x{{}_{2}^{2}}=(x{{}_{1}}+x{{}_{2}}){^{2}}-2x{{}_{1}}\\cdot x{{}_{2}}=3k{^{2}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore 1{^{2}}-2k=3k{^{2}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得： $k=\\frac {1}{3}$ 或 $-1$ ，"
+    },
+    {
+     "step": 6,
+     "text": "当 $k=\\frac {1}{3}$ 时，方程为 $x{^{2}}-x+\\frac {1}{3}=0$ ，△ $=1{^{2}}-4\\times 1\\times \\frac {1}{3}=-\\frac {1}{3}<0$ ，此方程无解，"
+    },
+    {
+     "step": 7,
+     "text": "当 $k=-1$ 时，方程为 $x{^{2}}-x-1=0$ ，此方程有解，"
+    },
+    {
+     "step": 8,
+     "text": "故答案为： $-1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9a531bd07a9245ac9dc776b4ec11389b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知m，n是一元二次方程 $x{{}^{2}}-2x-5=0$ 的两根，则 $\\frac {m-n}{m}\\cdot \\frac {2m}{m-n}$ 的值是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-2$"
+    },
+    {
+     "key": "B",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "4"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "原式 $\\frac {m-n}{m}\\cdot \\frac {2m}{m-n}$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\frac {2m}{m}$"
+    },
+    {
+     "step": 3,
+     "text": "$=2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1c6e60c0c7e04cfd99f5abcba56eaed9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若x_{1}，x_{2}是一元二次方程x^{2}﹣2x﹣3＝0的两个根，则x_{1}x_{2}的值是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "﹣2"
+    },
+    {
+     "key": "B",
+     "text": "﹣3"
+    },
+    {
+     "key": "C",
+     "text": "2"
+    },
+    {
+     "key": "D",
+     "text": "3"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵x_{1}、x_{2}是一元二次方程x^{2}-2x-3=0的两个根，"
+    },
+    {
+     "step": 2,
+     "text": "∴x_{1}x_{2}=-3．"
+    },
+    {
+     "step": 3,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5420a7070d914c98a1b4793e60136011",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，抛物线 $y=x{^{2}}-3kx+6k-5$ 与 $x$ 轴相交于 $A、B$ 两点，当抛物线与 $x$ 轴围成的区域（阴影部分）面积最小时， $k$ 的值为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {4}{3}$ / $1\\frac {1}{3}$",
+    "expected": "$\\frac {4}{3}$ / $1\\frac {1}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：当 $y=0$ 时， $x{^{2}}-3kx+6k-5=0$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $x{{}_{1}}+x{{}_{2}}=3k$ ， $x{{}_{1}}x{{}_{2}}=6k-5$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ ${\\left({x{{}_{1}}-x{{}_{2}}}\\right)^{2}}={\\left({x{{}_{1}}+x{{}_{2}}}\\right)^{2}}-4x{{}_{1}}x{{}_{2}}={\\left({3k}\\right)^{2}}-4\\left ({6k-5}\\right )=9k{^{2}}-24k+20$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $AB=\\sqrt {9k{^{2}}-24k+20}=\\sqrt {{\\left({3k-4}\\right)^{2}}+4}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "当 $AB$ 取最小值时，抛物线的顶点到 $AB$ 的距离最小，此时阴影部分的面积最小，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $3k-4=0$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $k=\\frac {4}{3}$ ."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系",
+     "二次函数与一元二次方程",
+     "图形问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f6b44785e04942929c51ebb0bbf85985",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知m，n是方程 $x{^{2}}-3x-3=0$ 的两根，则代数式 $m{^{2}}-m+2n-mn$ 的值是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$-12$"
+    },
+    {
+     "key": "B",
+     "text": "12"
+    },
+    {
+     "key": "C",
+     "text": "3"
+    },
+    {
+     "key": "D",
+     "text": "0"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because m$ ， $n$ 是关于 $x$ 的方程 $x{^{2}}-3x-3=0$ 的两根，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore m{^{2}}-3m=3$ ， $m+n=3$ ， $mn=-3$ ．"
+    },
+    {
+     "step": 3,
+     "text": "$m{^{2}}-m+2n-mn$"
+    },
+    {
+     "step": 4,
+     "text": "$=m{^{2}}-3m+2(m+n)-mn$"
+    },
+    {
+     "step": 5,
+     "text": "$=3+2\\times 3-\\left ({-3}\\right )$"
+    },
+    {
+     "step": 6,
+     "text": "$=3+6+3$"
+    },
+    {
+     "step": 7,
+     "text": "$=12$ ．"
+    },
+    {
+     "step": 8,
+     "text": "故此题答案为B."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:22735934b919453bb8590b847b9b165d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在平面直角坐标系 $xOy$ 中，直线 $y=kx-3(k>0)$ 与反比例函数 $y=\\frac {k}{x}$ 的图象相交于A，B两点（点A在点B的右侧），与y轴相交于点C．(1)当 $k=2$ 时．（ⅰ）分别求A，B两点的坐标；​​​​​​​‌（ⅱ）P为x轴上一动点，当 $\\angle APC=\\angle ABP$ 时，求点P的坐标；(2)取点 $M(0,1)$ ，连接 $AM{\\rm{，}}BM$ ，当 $\\angle AMB=90{}^\\circ $ 时，求k的值．",
+   "options": [],
+   "answer": {
+    "value": "(1)（ⅰ） $A(2,1)，B\\left ({-\\frac {1}{2},-4}\\right )$ ；（ⅱ）点P的坐标为 $(2-2\\sqrt {6},0)$ 或 $(2+2\\sqrt {6},0)$(2) $k=\\sqrt {3}$",
+    "values": [
+     "(1)（ⅰ） $A(2,1)，B\\left ({-\\frac {1}{2},-4}\\right )$ ；（ⅱ）点P的坐标为 $(2-2\\sqrt {6},0)$ 或 $(2+2\\sqrt {6},0)$(2) $k=\\sqrt {3}$"
+    ],
+    "expected": "(1)（ⅰ） $A(2,1)，B\\left ({-\\frac {1}{2},-4}\\right )$ ；（ⅱ）点P的坐标为 $(2-2\\sqrt {6},0)$ 或 $(2+2\\sqrt {6},0)$(2) $k=\\sqrt {3}$",
+    "reference": "(1)（ⅰ） $A(2,1)，B\\left ({-\\frac {1}{2},-4}\\right )$ ；（ⅱ）点P的坐标为 $(2-2\\sqrt {6},0)$ 或 $(2+2\\sqrt {6},0)$(2) $k=\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：（ⅰ）当 $k=2$ 时，直线解析式为 $y=2x-3$ ，反比例函数解析式为 $y=\\frac {2}{x}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解方程组： $\\begin{cases}y=2x-3\\\\y=\\frac {2}{x}\\end{cases}$ ，解得 $\\begin{cases}x=-\\frac {1}{2}\\\\y=-4\\end{cases}$ 或 $\\begin{cases}x=2\\\\y=1\\end{cases}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $A(2,1)，B\\left ({-\\frac {1}{2},-4}\\right )$ ；"
+    },
+    {
+     "step": 4,
+     "text": "（ⅱ）如图，对于 $y=2x-3$ ，令 $x=0$ ，得 $y{\\rm{=}}-{\\rm{3}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $C(0,-3)$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $AC=\\sqrt {2{^{2}}+4{^{2}}}=2\\sqrt {5}$ ， $AB=\\sqrt {{\\left({\\frac {5}{2}}\\right)^{2}}+5{^{2}}}=\\frac {5\\sqrt {5}}{2}$ ；"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle APC=\\angle ABP$ ， $\\angle PAC=\\angle BAP$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\vartriangle APC∽\\vartriangle ABP$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\frac {PA}{AB}=\\frac {AC}{PA}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $PA{^{2}}=AB\\cdot AC$ ；"
+    },
+    {
+     "step": 11,
+     "text": "设点 $P(x,0)$ ，则 $PA{^{2}}=(x-2){^{2}}+1$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $(x-2){^{2}}+1=\\frac {5\\sqrt {5}}{2}\\times 2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "解得： $x=2\\pm 2\\sqrt {6}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴点P的坐标为 $(2-2\\sqrt {6},0)$ 或 $(2+2\\sqrt {6},0)$ ；"
+    },
+    {
+     "step": 16,
+     "text": "（2）解：联立方程组：  $\\begin{cases}y=kx-3\\\\y=\\frac {k}{x}\\end{cases}$ ，消去y得 $kx{^{2}}-3x-k=0$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $x{{}_{A}}+x{{}_{B}}=\\frac {3}{k}$ ， $x{{}_{A}}\\cdot x{{}_{B}}=-1$ ；"
+    },
+    {
+     "step": 18,
+     "text": "设 $A\\left ({a,\\frac {k}{a}}\\right )$ ，则 $B\\left ({-\\frac {1}{a},-ak}\\right )$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $a-\\frac {1}{a}=\\frac {3}{k}$ ；"
+    },
+    {
+     "step": 20,
+     "text": "如图，过A作 $AF\\bot y$ 轴于点F，过B作 $BE⊥y$ 轴于点E，"
+    },
+    {
+     "step": 21,
+     "text": "∵ $\\angle AFM=\\angle AMB=\\angle BEM=90{}^\\circ $ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $\\angle FAM+\\angle AMF=\\angle AMF+\\angle BME$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle FAM=\\angle BME$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $\\vartriangle AMF∽\\vartriangle MBE$ ，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {AF}{ME}=\\frac {MF}{BE}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "即 $AF\\cdot BE=ME\\cdot MF$ ,"
+    },
+    {
+     "step": 27,
+     "text": "∵ $AF=a，BE=\\frac {1}{a}，ME=1+ak，MF=1-\\frac {k}{a}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $a\\times \\frac {1}{a}=(1+ak)\\left ({1-\\frac {k}{a}}\\right )$ ，"
+    },
+    {
+     "step": 29,
+     "text": "∴ $k\\left ({k+\\frac {1}{a}-a}\\right )=0$ ；"
+    },
+    {
+     "step": 30,
+     "text": "∵ $k>0$ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $k+\\frac {1}{a}-a=0$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $a-\\frac {1}{a}=\\frac {3}{k}$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $\\frac {3}{k}=k$ ，"
+    },
+    {
+     "step": 34,
+     "text": "即 $k=\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "一元二次方程根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程根与系数的关系",
+     "反比例函数的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

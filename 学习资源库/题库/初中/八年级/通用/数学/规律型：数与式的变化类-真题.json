@@ -1,0 +1,44 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:b39f3e2288474e5c83aa0ce048d88482",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "观察下列各式： $(x-1)(x+1)=x{^{2}}-1$ ；​​​​​​​‌ $(x-1)\\left ({x{^{2}}-x+1}\\right )=x{^{3}}-1$ ； $(x-1)\\left ({x{^{3}}+x{^{2}}+x+1}\\right )=x{^{4}}-1$ ；……根据前面各式的规律可得到 $(x-1)\\left ({x{^{n}}+x{^{n-1}}+x{^{n-2}}+\\cdots +x+1}\\right )=$．",
+   "options": [],
+   "answer": {
+    "value": "$x{^{n{\\rm{+}}1}}$ -1",
+    "expected": "$x{^{n{\\rm{+}}1}}$ -1"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题目中的规律可以得出， $(x-1)\\left ({x{^{n}}+x{^{n-1}}+x{^{n-2}}+\\cdots +x+1}\\right )=$  $x{^{n{\\rm{+}}1}}$ -1，"
+    },
+    {
+     "step": 2,
+     "text": "故此题答案为： $x{^{n{\\rm{+}}1}}$ -1．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "规律型：数与式的变化类",
+    "knowledge_points": [
+     "规律型：数与式的变化类"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

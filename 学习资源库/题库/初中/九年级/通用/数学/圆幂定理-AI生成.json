@@ -1,0 +1,56 @@
+{
+ "items": [
+  {
+   "idempotency_key": "muzili:muz_questions_math_junior_geo:math_jgeo082",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "从⊙O外一点P引切线PT（T为切点）和割线PAB（A、B在⊙O上，顺序为P-A-B）。已知PA=4，AB=5，PT=6，PO=8。则⊙O的半径R为(　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "2√3"
+    },
+    {
+     "key": "B",
+     "text": "2√7"
+    },
+    {
+     "key": "C",
+     "text": "4√2"
+    },
+    {
+     "key": "D",
+     "text": "5"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【第一步-圆幂定理】PT²=PA·PB。PT=6→PT²=36。PA=4，PB=PA+AB=9。验证：4×9=36 ✓数据自洽。\n【第二步-求半径】切线性质：OT⊥PT（T为切点）。Rt△OTP中：OT²=OP²−PT²=8²−6²=64−36=28。\nR=OT=√28=2√7。\n干扰项分析：A=2√3对应OP=√(12+36)=√48的情况；C=4√2对应OP=√(32+36)=√68；D=5对应OP=√61。"
+    }
+   ],
+   "difficulty": 0.9,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "Muzili919/chinese-learn",
+    "source_type": "llm_generated",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆幂定理",
+    "knowledge_points": [
+     "圆幂定理",
+     "几何证明"
+    ],
+    "grade_inferred": false,
+    "homepage": "https://github.com/Muzili919/chinese-learn"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:4a83933cb8dd4a7c94a9d15a372e6a4b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知一组数据$$x_1$$，$$x_2$$，$$x_3$$，$$x_4$$，$$x_5$$的平方和为$$200$$，它们的平均数为$$6$$，则这组数据的方差是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2$$"
+    },
+    {
+     "key": "B",
+     "text": "$$3$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$5$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵这五个数的平方和为$$200$$，平均数为$$6$$，  ∴$$x_1+x_2+x_3+x_4+x_5=6\\times5=30$$，  $$x_1^{2}+x_2^{2}+x_3^{3}+x_4^{4}+x_5^{2}=200$$，  ∴这组数据的方差为：  $$\\frac15\\times\\left[(x_1-6)^{2}+(x_2-6)^{2}+(x_3-6)^{2}+(x_4-6)^{2}+(x_5-6)^{2}\\right]$$  $$=\\frac15\\times\\left[x_1^{2}+x_2^{2}+x_3^{3}+x_4^{4}+x_5^{2}+5\\times6^{2}-12(x_1+x_2+x_3+x_4+x_5)\\right]$$  $$=\\frac15\\times(200+5\\times36-12\\times30)$$  $$=\\frac15\\times(200+180-360)$$  $$=\\frac15\\times20$$  $$=4$$，  故选：$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "方差",
+    "knowledge_points": [
+     "方差"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

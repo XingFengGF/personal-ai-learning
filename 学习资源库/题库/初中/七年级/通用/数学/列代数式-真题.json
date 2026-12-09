@@ -1,0 +1,335 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:7f8129300e67455392a95c33f6183a9c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某企业今年3月份产值为 $a$ 万元，4月份比3月份减少了 $10\\%{\\rm ，5}$ 月份比4月份增加了 $15\\%$ ，则5月份的产值是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(a-10\\%)(a+15\\%)$ 万元"
+    },
+    {
+     "key": "C",
+     "text": "$a(1-10\\%)(1+15\\%)$ 万元"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意可得：4月份的产值为： $a(1-10\\%){\\rm ，5}$ 月份的产值为： $a(1-10\\%)(1+15\\%)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "故此题答案为 ${\\rm{C}}$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b42b9b6c27594776b3d20b4ffba0697d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知代数式 $\\frac {a{^{2}}}{b{^{2}}}-\\frac {a{^{4}}}{b{^{5}}}+\\frac {a{^{6}}}{b{^{8}}}-\\frac {a{^{8}}}{b{^{11}}}+\\frac {a{^{10}}}{b{^{14}}}\\cdots \\cdots $ ，（ $ab\\ne 0$ ），该代数式的第 $n$ 项用含字母a，b，n的式子表示为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "${\\left({-1}\\right)^{n+1}}\\frac {a{^{2n}}}{b{^{3n-1}}}$",
+    "expected": "${\\left({-1}\\right)^{n+1}}\\frac {a{^{2n}}}{b{^{3n-1}}}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：第一项为： ${\\left({-1}\\right)^{1+1}}\\frac {a{^{2\\times 1}}}{b{^{3\\times 1-1}}}=\\frac {a{^{2}}}{b{^{2}}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "第二项为： ${\\left({-1}\\right)^{2+1}}\\frac {a{^{2\\times 2}}}{b{^{3\\times 2-1}}}=-\\frac {a{^{4}}}{b{^{5}}}$"
+    },
+    {
+     "step": 3,
+     "text": "第三项为： ${\\left({-1}\\right)^{3+1}}\\frac {a{^{2\\times 3}}}{b{^{3\\times 3-1}}}=\\frac {a{^{6}}}{b{^{8}}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\vdots $"
+    },
+    {
+     "step": 5,
+     "text": "可知第 $n$ 项为： ${\\left({-1}\\right)^{n+1}}\\frac {a{^{2n}}}{b{^{3n-1}}}$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式",
+     "规律型：数与式的变化类"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c887bb5f69fc4d3999e15d64e9a6910c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "2020年7月，国务院颁布《网络预约出租汽车经营服务管理暂行办法》，明确了网约车的合法地位，如表是某市的“滴滴快车”和传统出租车的收费标准：起步价超出3公里后每公里单价传统出租车10元含3公里2元滴滴快车8元含3公里2.​​​​​​​‌2元此外，“滴滴快车”会有在高峰期由于打车需求旺盛而加价，以及在非高峰期送券的行为．(1)某天非高峰期间，小明要到20公里远的地方，此时快车推出了打车就送5元快车券（可以直接抵消当次车费）的活动，请你计算他乘坐“滴滴快车”的费用；(2)在打车高峰期，“滴滴快车”把本次车费总价上调为平时的1.5倍，请你计算此时乘坐滴滴快车与传统出租车到 $x(x>3)$ 公里远的地方分别需要费用多少元？（用含 $x$ 的式子表示）",
+   "options": [],
+   "answer": {
+    "value": "(1)40.4元(2)乘坐滴滴快车所需费用为 $(3.3x+2.1)$ 元，乘坐传统出租车所需费用为 $(2x+4)$ 元",
+    "values": [
+     "(1)40.4元(2)乘坐滴滴快车所需费用为 $(3.3x+2.1)$ 元，乘坐传统出租车所需费用为 $(2x+4)$ 元"
+    ],
+    "expected": "(1)40.4元(2)乘坐滴滴快车所需费用为 $(3.3x+2.1)$ 元，乘坐传统出租车所需费用为 $(2x+4)$ 元",
+    "reference": "(1)40.4元(2)乘坐滴滴快车所需费用为 $(3.3x+2.1)$ 元，乘坐传统出租车所需费用为 $(2x+4)$ 元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $8+2.2\\times (20-3)-5$"
+    },
+    {
+     "step": 2,
+     "text": "$=8+2.2\\times 17-5$"
+    },
+    {
+     "step": 3,
+     "text": "$=8+37.4-5$"
+    },
+    {
+     "step": 4,
+     "text": "$=40.4$ （元 $)$ ．"
+    },
+    {
+     "step": 5,
+     "text": "答：他乘坐“滴滴快车”的费用为40.4元．"
+    },
+    {
+     "step": 6,
+     "text": "（2）根据题意得："
+    },
+    {
+     "step": 7,
+     "text": "乘坐传统出租车所需费用为 $10+2(x-3)=(2x+4)$ （元）；"
+    },
+    {
+     "step": 8,
+     "text": "乘坐滴滴快车所需费用为 $1.5[8+2.2(x-3)]=(3.3x+2.1)$ （元）．"
+    },
+    {
+     "step": 9,
+     "text": "答：乘坐滴滴快车所需费用为 $(3.3x+2.1)$ 元，乘坐传统出租车所需费用为 $(2x+4)$ 元．"
+    },
+    {
+     "step": 10,
+     "text": "【点睛】本题考查了有理数的运算在实际中的应用以及列代数的知识，明确题意是解答本题的关键．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式",
+     "有理数混合运算的应用"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b4fc54bf1b9047d4978a3832d602d370",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "某商品原价是每件 $a$ 元，第一次降价打“九折”，第二次降价每件又减50元，则第二次降价后的售价为每件元．（用含 $a$ 的式子表示）​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\left ({0.9a-50}\\right )$",
+    "expected": "$\\left ({0.9a-50}\\right )$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because $ 某商品原价是每件 $a$ 元，第一次降价打“九折”，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore $ 第一次降价后的价格为 $0.9a$ 元，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because $ 第二次降价每件又减50元，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $ 第二次降价后的售价是 $\\left ({0.9a-50}\\right )$ 元."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1bb5ed134de64e6b8d8b23011c0279f0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【阅读理解】已知 $A=\\left ({a-4}\\right )x-1$ ；​​​​​​​‌若A值与字母 $x$ 的取值无关，则 $a-4=0$ ，解得 $a=4$ ．所以当 $a=4$ 时，A值与字母 $x$ 的取值无关．【知识应用】已知 $A=mx-x$ ，  $B=mx-3x+5m$ ．（1）用含 $m，x$ 的式子表示 $4A-B$ ；（2）若 $4A-B$ 的值与字母 $m$ 的取值无关，则 $x$ 的值为．【知识拓展】（3）春节快到了，某超市计划购进甲、乙两种羽绒服共30件进行销售，甲种羽绒服每件进价700元，每件售价1020元：乙种羽绒服每件进价500元，每件售价800元，购进羽绒服后，该超市决定：每售出一件甲种羽绒服，返还顾客现金 $a$ 元，乙种羽绒服售价不变．设购进甲种羽绒服 $x$ 件，当销售完这30件羽绒服的利润与 $x$ 的取值无关时，请求出此时的利润．",
+   "options": [],
+   "answer": {
+    "value": "（1） $\\left ({3m-1}\\right )x-5m$    （2） $\\frac {5}{3}$    （3）9000元",
+    "values": [
+     "（1） $\\left ({3m-1}\\right )x-5m$    （2） $\\frac {5}{3}$    （3）9000元"
+    ],
+    "expected": "（1） $\\left ({3m-1}\\right )x-5m$    （2） $\\frac {5}{3}$    （3）9000元",
+    "reference": "（1） $\\left ({3m-1}\\right )x-5m$    （2） $\\frac {5}{3}$    （3）9000元"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $4A-B=4\\left ({mx-x}\\right )-\\left ({mx-3x+5m}\\right )$"
+    },
+    {
+     "step": 2,
+     "text": "$=4{\\rm{m}}x-4x-mx+3x-5m$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\left ({4-1}\\right )mx+\\left ({-4+3}\\right )x-5m$"
+    },
+    {
+     "step": 4,
+     "text": "$=3mx-x-5m$ ．"
+    },
+    {
+     "step": 5,
+     "text": "$=\\left ({3m-1}\\right )x-5m$ ．"
+    },
+    {
+     "step": 6,
+     "text": "（2） $4A-B=\\left ({3mx-5m}\\right )-1=m\\left ({3x-5}\\right )-1$"
+    },
+    {
+     "step": 7,
+     "text": "∵ $4A-B$ 的值与字母 $m$ 的取值无关，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $3x-5=0$ ，"
+    },
+    {
+     "step": 9,
+     "text": "解得： $x=\\frac {5}{3}$ ."
+    },
+    {
+     "step": 10,
+     "text": "（3）由题意可知，这30件羽绒服的利润为 $\\left ({1020-700}\\right )x-ax+\\left ({800-500}\\right )\\left ({30-x}\\right )$"
+    },
+    {
+     "step": 11,
+     "text": "$=320x-ax+300\\left ({30-x}\\right )$"
+    },
+    {
+     "step": 12,
+     "text": "$=320x-ax+9000-300x$"
+    },
+    {
+     "step": 13,
+     "text": "$=20x-ax+9000$"
+    },
+    {
+     "step": 14,
+     "text": "$=\\left ({20-a}\\right )x+9000$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\because $ 销售完这30件羽绒服的利润与 $x$ 的取值无关，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore 20-a=0$ ，解得 $a=20$ ．"
+    },
+    {
+     "step": 17,
+     "text": "当 $a=20$ 时，利润为9000元．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "列代数式",
+    "knowledge_points": [
+     "列代数式",
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

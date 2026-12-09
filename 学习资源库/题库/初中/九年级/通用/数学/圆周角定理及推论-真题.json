@@ -1,0 +1,763 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:83049b155a284e1e873b9627237bdf81",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "【问题原型】小明在学习华师版教材九年级下册第二十七章时遇到这样一个问题：“求证：圆的内接四边形对角互补”，如图①，小明给出了如下证明方法：证明：连结 $OB$ ， $OD$ ．$\\because $  $\\angle A$ 所对的弧为 $\\overset{\\frown}{{BCD}}$ ， $\\angle C$ 所对的弧为 $\\overset{\\frown}{{BAD}}$ ，又 $\\overset{\\frown}{{BCD}}$ 和 $\\overset{\\frown}{{BAD}}$ 所对的圆心角的和是周角，$\\therefore $  $\\angle A+\\angle C=\\frac {360{}\\degree }{2}=180{}\\degree $ ，同理 $\\angle ABC+\\angle ADC=180{}\\degree $ ．这样，利用圆周角定理，我们得到了圆内接四边形的一个性质：圆的内接四边形对角互补．【应用】（1）如图②，四边形 $ABCD$ 内接于 $\\mathrm{⊙}O$ ， $E$ 为 $CB$ 延长线上一点，若 $\\angle D=110{}\\degree $ ，则 $\\angle ABE=$；​​​​​​​‌【探究】如图③，四边形 $ABCD$ 为 $\\mathrm{⊙}O$ 的内接四边形， $AC$ 为 $\\mathrm{⊙}O$ 的直径 ${\\rm ．}DB=DC$ ，延长 $BA$ ， $CD$ 相交于点 $E$ ；（2）求证： $\\angle EAD=\\angle CAD$ ；（3）若 $BC=24$ ， $\\sin \\angle BAC=\\frac {12}{13}$ ，则四边形 $ABCD$ 的面积为．",
+   "options": [],
+   "answer": {
+    "value": "（1） $110{}\\degree $ ；（2）见解析；（3）276．",
+    "values": [
+     "（1） $110{}\\degree $ ；（2）见解析；（3）276．"
+    ],
+    "expected": "（1） $110{}\\degree $ ；（2）见解析；（3）276．",
+    "reference": "（1） $110{}\\degree $ ；（2）见解析；（3）276．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵ $\\angle ABC+\\angle ADC=180{}\\degree $ ， $\\angle ABC+\\angle ABE=180{}\\degree $ ，且 $\\angle D=110{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ABE=\\angle D=110{}\\degree $ ．"
+    },
+    {
+     "step": 3,
+     "text": "故答案为 $110{}\\degree $ ．"
+    },
+    {
+     "step": 4,
+     "text": "（2）∵ $DB=DC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle CBD=\\angle BCD$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $\\angle CAD=\\angle CBD$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\angle CAD=\\angle BCD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $AC$ 为 $\\mathrm{⊙}O$ 的直径，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ADC=\\angle ABC=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\angle E+\\angle BCD=\\angle E+\\angle EAD=90{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "则 $\\angle BCD=\\angle EAD$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\angle EAD=\\angle CAD$ ．"
+    },
+    {
+     "step": 13,
+     "text": "（3） ∵ $BC=24$ ， $\\sin \\angle BAC=\\frac {BC}{AC}=\\frac {12}{13}$ ， $\\angle ABC=90{}\\degree $ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $AC=26$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $AB=\\sqrt {AC{^{2}}-BC{^{2}}}=10$ ，"
+    },
+    {
+     "step": 16,
+     "text": "由（1）知 $\\begin{cases}\\angle EAD=\\angle CAD\\\\AD=AD\\\\\\angle EDA=\\angle CDA\\end{cases}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\mathrm{△}EAD≌\\mathrm{△}CAD\\left ({\\mathrm{A}\\mathrm{S}\\mathrm{A}}\\right )$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $CD=ED=BD$ ， $AE=AC=26$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $BE=AB+AE=36$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵ $CE=\\sqrt {BE{^{2}}+BC{^{2}}}=12\\sqrt {13}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $CD=ED=6\\sqrt {13}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $AD=\\sqrt {AC{^{2}}-CD{^{2}}}=4\\sqrt {13}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $S{{}_{四边形ABCD}}=S{{}_{\\mathrm{△}ABC}}+S{{}_{\\mathrm{△}ACD}}$"
+    },
+    {
+     "step": 24,
+     "text": "$=\\frac {1}{2}AB\\cdot BC+\\frac {1}{2}AD\\cdot CD$"
+    },
+    {
+     "step": 25,
+     "text": "$=\\frac {1}{2}\\left ({10\\times 24+4\\sqrt {13}\\times 6\\sqrt {13}}\\right )$"
+    },
+    {
+     "step": 26,
+     "text": "$=276$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f37c7c79cd96458bac6c9cd65c9b3ce9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $\\vartriangle ABC$ 内接于 $\\odot O$ ， $AB$ 是 $\\odot O$ 的直径，点 $D$ 是 $\\odot O$ 上一点， $\\angle CDB=55{}^\\circ $ ，则 $\\angle ABC=$${}^\\circ $ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "35",
+    "expected": "35"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because \\angle A,\\angle CDB$ 是 $\\overset ⌢{{BC}}$ 所对的圆周角，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore \\angle A=\\angle CDB=55{}^\\circ ,$"
+    },
+    {
+     "step": 3,
+     "text": "$\\because AB$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because \\angle ACB=90{}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\mathrm{△}ACB$ 中， $\\angle ABC=90{}^\\circ -\\angle A=90{}^\\circ -55{}^\\circ =35{}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "故答案为:  $35$ ．"
+    },
+    {
+     "step": 7,
+     "text": "【点睛】本题考查了圆周角定理，以及直角三角形的性质，利用了转化的思想，熟练掌握圆周角定理是解本题的关键．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论",
+     "直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b677d513c4b5428fb5d8ed76df54079b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，已知 $\\odot O$ 的直径 $AE=10{\\rm{c}}{\\rm{m}}$ ， $\\angle B=\\angle EAC$ ，则 $AC$ 的长为$cm$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$5\\sqrt {2}$",
+    "expected": "$5\\sqrt {2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图所示，连接 $CE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\overset{\\frown}{{AC}}=\\overset{\\frown}{{AC}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle B=\\angle E$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∵ $\\angle B=\\angle EAC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle E=\\angle EAC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $CE=CA$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $AE=10cm$ 是直径，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $\\angle ACE=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\vartriangle ACE$ 是等腰直角三角形， $\\angle E=\\angle EAC=45{}\\degree $ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵ $\\sin \\angle E=\\sin 45{}\\degree =\\frac {AC}{AE}=\\frac {\\sqrt {2}}{2}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AC=\\frac {\\sqrt {2}}{2}AE=5\\sqrt {2}cm$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1d87cc7bba4e4e02b7133e9c82295eba",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "如图，在△ABC中，AB＝AC，以AB为直径的⊙O分别交AC、BC于点D、E，点F在AC的延长线上，且∠CBF＝ $\\frac {1}{2}$ ∠CAB．（1）求证：直线BF是⊙O的切线；​​​​​​​‌（2）若AB＝5，sin∠BAD＝ $\\frac {4}{5}$ ，求AD的长；（3）试探究FB、FD、FA之间的关系，并证明．",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2） $AD=3$ ；（3） $FB²=FD·FA$ ，见解析.",
+    "values": [
+     "（1）见解析；（2） $AD=3$ ；（3） $FB²=FD·FA$ ，见解析."
+    ],
+    "expected": "（1）见解析；（2） $AD=3$ ；（3） $FB²=FD·FA$ ，见解析.",
+    "reference": "（1）见解析；（2） $AD=3$ ；（3） $FB²=FD·FA$ ，见解析."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：(1)证明：连结 $AE$ ."
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB$ 是 $\\odot O$ 的直径"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle AEB=90{}^\\circ $"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle BAE+\\angle ABE=90{}^\\circ $"
+    },
+    {
+     "step": 6,
+     "text": "∵ $AB=AC$             ∴ $\\angle BAE=\\frac {1}{2}\\angle CAB$"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle CBF=\\frac {1}{2}\\angle CAB             $ ∴ $\\angle BAE=\\angle CBF$"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle CBF+\\angle ABE=90{}^\\circ ,$ ,即 $\\angle ABF=90{}^\\circ $"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AB\\bot BF$"
+    },
+    {
+     "step": 10,
+     "text": "∴直线 ${\\rm{B}}{\\rm{F}}$ 是 $\\odot O$ 的切线."
+    },
+    {
+     "step": 11,
+     "text": "（2）连接 $BD$ ，则 $\\vartriangle ABD$ 为直角三角形."
+    },
+    {
+     "step": 12,
+     "text": "∴ ${\\rm{s}}{\\rm{i}}{\\rm{n}}\\angle BAD=\\frac {BD}{AB}$    ∴ $BD=AB{\\rm{s}}{\\rm{i}}{\\rm{n}}\\angle BAD=5\\times \\frac {4}{5}=4$"
+    },
+    {
+     "step": 13,
+     "text": "由勾股定理可得 $AD=3$ ;"
+    },
+    {
+     "step": 14,
+     "text": "（3） $FB²=FD·FA$"
+    },
+    {
+     "step": 15,
+     "text": "证明：∵ $\\angle F=\\angle F，\\angle ABF=\\angle BDF$"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\vartriangle ABF∽\\vartriangle BDF$"
+    },
+    {
+     "step": 17,
+     "text": "∴ $\\frac {FB}{FA}=\\frac {FD}{FB}$"
+    },
+    {
+     "step": 18,
+     "text": "∴ $FB²=FD·FA$"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论",
+     "相似三角形的判定与性质综合",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d6bc18abac46492fa204c7770997895e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，已知⊙O的直径AE＝10cm，∠B＝∠EAC，则AC的长为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "5cm"
+    },
+    {
+     "key": "B",
+     "text": "（图片选项，见原题）"
+    },
+    {
+     "key": "C",
+     "text": "（图片选项，见原题）"
+    },
+    {
+     "key": "D",
+     "text": "6cm"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "连接EC，"
+    },
+    {
+     "step": 3,
+     "text": "∵∠E与∠B是对的圆周角，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠E=∠B，"
+    },
+    {
+     "step": 5,
+     "text": "∵∠B=∠EAC，"
+    },
+    {
+     "step": 6,
+     "text": "∴∠E=∠EAC，"
+    },
+    {
+     "step": 7,
+     "text": "∵AE是⊙O的直径，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠ACE=90°，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠E=∠EAC=45°，"
+    },
+    {
+     "step": 10,
+     "text": "∵AE=10cm，"
+    },
+    {
+     "step": 11,
+     "text": "∴AC=AE•sin45°=10×=5（cm）．"
+    },
+    {
+     "step": 12,
+     "text": "∴AC的长为5cm．"
+    },
+    {
+     "step": 13,
+     "text": "故选B."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论",
+     "等腰三角形的性质",
+     "直角三角形的性质",
+     "正弦"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7c8772433b4d4420af5d439a1fff5eb7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在⊙O中，半径OA与弦BD垂直，点C在⊙O上，∠AOB＝80°(1) 若点C在优弧BD上，求∠ACD的大小(2) 若点C在劣弧BD上，直接写出∠ACD的大小​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）∠ACD=40°；（2）∠ACD=40°或140°．",
+    "values": [
+     "（1）∠ACD=40°；（2）∠ACD=40°或140°．"
+    ],
+    "expected": "（1）∠ACD=40°；（2）∠ACD=40°或140°．",
+    "reference": "（1）∠ACD=40°；（2）∠ACD=40°或140°．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）∵AO⊥BD，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\overset ⌢{{AD}}=\\overset ⌢{{AB}}$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠AOB=2∠ACD，"
+    },
+    {
+     "step": 4,
+     "text": "∵∠AOB=80°，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠ACD=40°；"
+    },
+    {
+     "step": 6,
+     "text": "（2）如图，①当点C_{1}在 $\\overset ⌢{{AB}}$ 上时，∠AC_{1}D=∠ACD=40°；"
+    },
+    {
+     "step": 7,
+     "text": "②当点C_{2}在 $\\overset ⌢{{AD}}$ 上时，∵∠AC_{2}D+∠ACD=180°，∴∠AC_{2}D=140°."
+    },
+    {
+     "step": 8,
+     "text": "综上所述，∠ACD=40°或140°．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论",
+     "垂径定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:758671daac2a49789e276377feffdef9",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，以等腰三角形 $ABC$ 的底边 $AB$ 为直径的圆，与另两边 $AC、BC$ 分别交于点 $D、E$ ,请你仅用无刻度的直尺分别按下列要求画图(保留画图痕迹，不写画法)（1）在图1中，画一条直线与 $AB$ 平行．（2）在图2中，画一个以 $AB$ 为对角线的矩形．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）见解析；（2）见解析",
+    "values": [
+     "（1）见解析；（2）见解析"
+    ],
+    "expected": "（1）见解析；（2）见解析",
+    "reference": "（1）见解析；（2）见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）连接DE，DE即为所求；"
+    },
+    {
+     "step": 3,
+     "text": "（2）连接BD,AE相交于点M,连接CM并延长交AB于点O,连接DO并延长交圆于点N，连接AN,BN,四边形ADBN即为所求."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论",
+     "等腰三角形的性质",
+     "矩形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:1ea09d44f3644520a1dc61ac16ba8dc7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图， $\\vartriangle ABC$ 中， $AB=AC{\\rm \\mathit{．}}$ 以 $AB$ 为直径作 $\\odot O{\\rm \\mathit{，}}$ 交 $BC$ 边于点D，交 $CA$ 的延长线于点E，连接 $AD$ ， $DE$ ．（1）求证： $BD=CD$ ；​​​​​​​‌（2）若 $AB=5$ ， $DE=4$ ，求 $AD$ 的长．",
+   "options": [],
+   "answer": {
+    "value": "（1）见详解（2） $AD=3$",
+    "values": [
+     "（1）见详解（2） $AD=3$"
+    ],
+    "expected": "（1）见详解（2） $AD=3$",
+    "reference": "（1）见详解（2） $AD=3$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：∵ $AB$ 为 $\\odot O$ 直径，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle ADB=90{}\\degree $ ，即 $AD⊥BC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB=AC$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BD=CD$ ．"
+    },
+    {
+     "step": 5,
+     "text": "（2）解：∵ $AB=AC$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle B=\\angle C$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵ $\\angle B=\\angle E$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\angle E=\\angle C$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $DE=4$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $CD=DE=4$ ，"
+    },
+    {
+     "step": 11,
+     "text": "由（1）可得： $BD=CD=4$ ， $AD⊥BC$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∵ $AB=5$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $AD=\\sqrt {AB{^{2}}-BD{^{2}}}=\\sqrt {5{^{2}}-4{^{2}}}=3$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:aa94d8376ff04b0abc60671ed5c1b4af",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图， $\\vartriangle BCD$ 内接于 $\\odot O$ ，  $AB$ 是 $\\odot O$ 的直径， $\\angle CDB=42{}\\degree $ ，则 $∠ABC$ 的度数为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$42{}\\degree $"
+    },
+    {
+     "key": "B",
+     "text": "$48{}\\degree $"
+    },
+    {
+     "key": "C",
+     "text": "$60{}\\degree $"
+    },
+    {
+     "key": "D",
+     "text": "$84{}\\degree $"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\angle CDB=42{}\\degree $ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $\\angle CAB=\\angle CDB=42{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $AB$ 是 $\\odot O$ 的直径，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $\\angle ACB\\mathrm{=}90{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle ABC=90{}\\degree -42{}\\degree =48{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "故此题答案为B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆周角定理及推论",
+    "knowledge_points": [
+     "圆周角定理及推论"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

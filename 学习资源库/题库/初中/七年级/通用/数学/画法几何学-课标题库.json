@@ -1,0 +1,973 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cmmmath:1460",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "把如图 1 的两张大小相同的长方形卡片放置在图 2 与图 3 中的两个相同大长方形中, 已知这两个大长方形的长比宽长 $20 \\mathrm{~cm}$, 若记图 2 中阴影部分的周长为 $\\mathrm{C}_{1}$, 图 3 中阴影部分的周长为 $\\mathrm{C}_{2}$, 那 $么 \\mathrm{C}_{1}-\\mathrm{C}_{2}=(\\quad)$\n\n\n\n图।\n\n\n\n图2\n\n\n\n图3",
+   "options": [
+    {
+     "key": "A",
+     "text": "$10 \\mathrm{~cm}$"
+    },
+    {
+     "key": "B",
+     "text": "$20 \\mathrm{~cm}$"
+    },
+    {
+     "key": "C",
+     "text": "$30 \\mathrm{~cm}$"
+    },
+    {
+     "key": "D",
+     "text": "$40 \\mathrm{~cm}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设图 2 与图 3 中的大长方形的宽为 $\\mathrm{acm}$, 则长为 $(a+20) \\mathrm{cm}$,\n\n图 1 中的长方形长为 $\\mathrm{xcm}$, 宽为 $\\mathrm{ycm}$,\n\n由图 2 可知: $C_{1}=(a+a+20) \\times 2=4 a+40$;\n\n由图 3 可知: $x+y=a+20$,\n\n$C_{2}=2(a+20)+2(a-x)+2(a-y)$,\n$=2 a+40+4 a-2(x+y)$,\n\n$=6 a+40-2(a+20)$,\n\n$=4 a$,\n\n则 $C_{1}-C_{2}=4 a+40-4 a=40(\\mathrm{~cm})$,\n\n故答案为: D."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1484",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 将图 1 中的长方形纸片前成（1）号、(2) 号、(3) 号、(4) 号正方形和（5）号长方形, 并将它们按图 2 的方式无重叠地放入另一个大长方形中, 若需求出没有覆盖的阴影部分的周长, 则下列说法中错误的是 $(\\quad)$\n\n\n\n图 1\n\n\n\n图 2",
+   "options": [
+    {
+     "key": "A",
+     "text": "只需知道图 1 中大长方形的周长即可"
+    },
+    {
+     "key": "B",
+     "text": "只需知道图 2 中大长方形的周长即可"
+    },
+    {
+     "key": "C",
+     "text": "只需知道 $(3)$ 号正方形的周长即可"
+    },
+    {
+     "key": "D",
+     "text": "只需知道 $(5)$ 号长方形的周长即可"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)号正方形的边长为 $\\mathrm{a}$, (2)号正方形的边长为 $\\mathrm{b}$, 则 (3)号正方形的边长为 $\\mathrm{a}+\\mathrm{b}$, (4)号正方形的边长为 $2 a+b$, (5) 号长方形的长为 $3 a+b$, 宽为 $b-a$,\n\n$$\n\\text { 如图, } A D=b-a+b+a=2 b, \\quad A B=a+b+2 a+b-b=3 a+b\n$$\n\n\n\n$\\therefore$ 矩形 $\\mathrm{ABCD}$ 的周长为 $2(A B+A D)=2(3 a+b+b-a)=6(a+b)$\n\n图 1 中大长方形的周长为: $2(a+b+b+a+b+2 a+b)=8(a+b)$\n\n图 2 中大长方形的周长为 $2(b-a+b+2 a+b+3 a+2 b)=2(5 b+4 a)$\n\n(3) 号正方形周长为 $4(a+b)$\n\n(5)号正方形周长为 $2(2 a+b+b-a)=4(a+b)$\n\n所以, 只有 $2(5 b+4 a)$ 不能得出 $6(a+b)$ 的值,\n\n故答案为: B."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:1508",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 将长方形 $\\mathrm{ABCD}$ 分成 2 个长方形与 2 个正方形, 其中 (3)、(4)为正方形, 记长方形(1)的周长为 $C_{1}$, 长方形 (2)的周长为 $C_{2}$, 则 $C_{1}$ 与 $C_{2}$ 的大小为 ( $)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$C_{1}>C_{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$C_{1}=C_{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$C_{1}<C_{2}$"
+    },
+    {
+     "key": "D",
+     "text": "不确定"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": ":\n\n\n\n$\\because$ 将长方形 $\\mathrm{ABCD}$ 分成 2 个长方形与 2 个正方形, 其中(3)、(4)为正方形\n\n$\\therefore C G=B E, \\quad A E=D G, \\quad B C=A D, \\quad A B=C D$\n\n设正方形(3)的边长为 $\\mathrm{a}$, 正方形(4)的边长为 $\\mathrm{b}$\n\n$\\therefore C G=B E=a, \\quad C F=B C-B E=A D-a, \\quad A E=D G=b, \\quad A H=A D-D H=A D-b$\n\n$\\therefore$ 长方形(1)的周长为 $C_{1}=2 A H+2 A E=2 A D-2 b+2 b=2 A D$,\n\n长方形(2)的周长为 $C_{2}=2 C F+2 C G=2 A D-2 a+2 a=2 A D$\n\n$\\therefore C_{1}=C_{2}$\n\n故答案为:\nB."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2523",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021$\\cdot$浙江温州市$\\cdot$七年级期末）将图 1 中周长为 32 的长方形纸片剪成 1 号、 2 号、 3 号、 4 号正方形和 5 号长方形, 并将它们按图 2 的方式放入周长为 48 的长方形中, 则没有覆盖的阴影部分的周\n长为 $(\\quad)$\n\n\n\n(图 1)\n\n\n\n(图 2 )",
+   "options": [
+    {
+     "key": "A",
+     "text": "16"
+    },
+    {
+     "key": "B",
+     "text": "24"
+    },
+    {
+     "key": "C",
+     "text": "30"
+    },
+    {
+     "key": "D",
+     "text": "40"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设 1 号正方形的边长为 $\\mathrm{x}, 2$ 号正方形的边长为 $\\mathrm{y}$, 则 3 号正方形的边长为 $\\mathrm{x}+\\mathrm{y}, 4$ 号正方形的边长为 $2 \\mathrm{x}+\\mathrm{y}, 5$ 号长方形的长为 $3 \\mathrm{x}+\\mathrm{y}$, 宽为 $\\mathrm{y}-\\mathrm{x}$, 根据图 1 中长方形的周长为 32 , 求得 $\\mathrm{x}+\\mathrm{y}=4$, 根据图 2 中长方形的周长为 48 , 求得 $A B=24-3 x-4 y$, 根据平移得: 没有覆盖的阴影部分的周长为四边形 $A B C D$ 的周长 $=2(A B+A D)$, 计算即可得到答案.\n\n【详解】设 1 号正方形的边长为 $\\mathrm{x}, 2$ 号正方形的边长为 $\\mathrm{y}$, 则 3 号正方形的边长为 $\\mathrm{x}+\\mathrm{y}, 4$ 号正方形的边长为 $2 x+y, 5$ 号长方形的长为 $3 x+y$, 宽为 $y-x$,\n\n由图 1 中长方形的周长为 32 , 可得, $y+2(x+y)+(2 x+y)=16$, 解得: $x+y=4$,\n\n如图, $\\because$ 图 2 中长方形的周长为 $48, \\therefore A B+2(x+y)+2 x+y+y-x=24, \\quad \\therefore A B=24-3 x-4 y$,\n\n根据平移得：没有覆盖的阴影部分的周长为四边形 $\\mathrm{ABCD}$ 的周长,\n\n$\\therefore 2(A B+A D)=2(24-3 x-4 y+x+y+2 x+y+y-x)=2(24-x-y)=48-2(x+y)=48-8=40$, 故选: D.\n\n\n\n【点睛】此题考查整式加减的应用, 平移的性质, 利用平移的性质将不规则图形变化为规则图形进而求解, 解题的关键是设出未知数, 列代数式表示各线段进而解决问题."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2525",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2021 浙江七年级期中) 将一张边沿互相平行的纸条如图折叠后, 若边 $A D / / B C$, 则翻折角 $\\angle 1$与 $\\angle 2$ 一定满足的关系是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle 1=2 \\angle 2$"
+    },
+    {
+     "key": "B",
+     "text": "$\\angle 1+\\angle 2=90^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\angle 1-\\angle 2=30^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$2 \\angle 1-3 \\angle 2=30^{\\circ}$\n\n##"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据平行可得出 $\\angle D A B+\\angle C B A=180^{\\circ}$, 再根据折叠和平角定义可求出 $\\angle 1+\\angle 2=90^{\\circ}$.\n\n【详解】解：由翻折可知, $\\angle D A E=2 \\angle 1, \\angle C B F=2 \\angle 2$,\n\n$\\because A D / / B C, \\therefore \\angle D A B+\\angle C B A=180^{\\circ}, \\therefore \\angle D A E+\\angle C B F=180^{\\circ}$,\n\n即 $2 \\angle 1+2 \\angle 2=180^{\\circ}, \\therefore \\angle 1+\\angle 2=90^{\\circ}$ ，故选: $B$.\n\n\n\n【点睛】本题考查了平行线的性质和角平分线的性质, 解题关键是熟练运用平行线的性质进行推理计\n\n算.\n\n##"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23409",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图所示, $a / / b, \\angle 1=158^{\\circ}, \\angle 2=42^{\\circ}, \\angle 4=50^{\\circ}$.那么 $\\angle 3=($ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$50^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$60^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$70^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$80^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】 $C$\n\n【解析】\n\n【分析】\n\n本题主要考查了平行线的性质, 根据题意作出平行线, 利用平形线的性质求解是解答此题的关键. 作 $B C / / a, D E / / b$, 再由 $a / / b$ 可知 $a / / b / / B C / / D E$, 再根据平行线的性质即可得出结论.\n\n【解答】\n\n解: 作 $B C / / a, D E / / b$,\n\n\n\n因为 $a / / b$,\n\n所以 $a / / b / / B C / / D E$.\n\n因为 $\\angle 1=158^{\\circ}, \\angle 2=42^{\\circ}, \\angle 4=50^{\\circ}$,\n\n所以 $\\angle A B C=180^{\\circ}-158^{\\circ}=22^{\\circ}$,\n\n所以 $\\angle C B D=\\angle B D E=42^{\\circ}-22^{\\circ}=20^{\\circ}, \\angle E D F=\\angle 4=50^{\\circ}$,\n\n所以 $\\angle 3=\\angle B D E+\\angle E D F=20^{\\circ}+50^{\\circ}=70^{\\circ}$.\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:23446",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 射线 $A B, A C$ 被射线 $D E$ 所截, 图中的 $\\angle 1$ 与 $\\angle 2$ 是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "内错角"
+    },
+    {
+     "key": "B",
+     "text": "对顶角"
+    },
+    {
+     "key": "C",
+     "text": "同位角"
+    },
+    {
+     "key": "D",
+     "text": "同旁内角"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【答案】A\n\n【解析】解：射线 $A B 、 A C$ 被直线 $D E$ 所截, 则 $\\angle 1$ 与 $\\angle 2$ 是内错角,\n\n故选: $A$.\n\n根据同位角, 内错角, 同旁内角的定义判断即可.\n\n本题主要考查了内错角, 同位角的边构成 “ $F$ “形, 内错角的边构成 “ $Z$ “形, 同旁内角的边构成 “ $U$ ” 形."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2039",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图所示, 已知 $O N \\perp a, O M \\perp a$, 所以 $O M$ 与 $O N$ 重合的理由是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "过两点只有一条直线"
+    },
+    {
+     "key": "B",
+     "text": "在同一平面内, 经过一点有且只有一条直线垂直于已知直线"
+    },
+    {
+     "key": "C",
+     "text": "在同一平面内, 过一点只能作一条垂线"
+    },
+    {
+     "key": "D",
+     "text": "垂线段最短\n\n## 第 II 卷（非选择题）"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】略"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2074",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "下列数学语言, 不正确的是 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "画直线 $M N$, 在直线 $M N$ 上任取一点 $P$"
+    },
+    {
+     "key": "B",
+     "text": "以点 $M$ 为端点画射线 $M A$"
+    },
+    {
+     "key": "C",
+     "text": "直线 $a, b$ 相交于点 $m$"
+    },
+    {
+     "key": "D",
+     "text": "延长线段 $M N$ 到点 $P$, 使 $N P=M N$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题考查了直线, 射线, 线段, 熟记定义是解题的关键. 根据直线, 射线, 线段的定义, 逐一判断即可得到结论.\n\n## 【解答】\n\n解: $A$.画直线 $M N$, 在直线 $M N$ 上任取一点 $P$, 本选项正确;\n\nB. 以点 $M$ 为端点画射线 $M A$, 本选项正确;\n\n$C$.直线 $a, b$ 相交于点 $M$, 点应该用大写的英文字母表示, 本选项错误;\n\n$D$.延长线段 $M N$ 到点 $P$, 使 $N P=M N$, 本选项正确;\n\n故选 $C$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2079",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在上午9时到10时之间, 时钟的分针与时针会重合一次, 这次的重合时间是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$9: 48 \\sim 9: 49$"
+    },
+    {
+     "key": "B",
+     "text": "$9: 49 \\sim 9: 50$"
+    },
+    {
+     "key": "C",
+     "text": "$9: 50 \\sim 9: 51$"
+    },
+    {
+     "key": "D",
+     "text": "$9: 51 \\sim 9: 52$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "## 【分析】\n\n本题考查一元一次方程的应用, 钟面角. 因为钟表上的刻度是把一个圆平均分成了 12 等份, 每一份是 $30^{\\circ}$, 时钟的时针每小时转过的角是一份, 即 $30^{\\circ}$; 分针每分钟转过的角是 $\\frac{1}{5}$ 分, 即 $\\frac{1}{5} \\times 30^{\\circ}=6^{\\circ}$;九点钟, 时针和分针呈 $270^{\\circ}$, 时针 1 分钟走 $"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2085",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将一张正方形纸片 $A B C D$ 按如图所示的方式折叠, $A E 、 A F$ 为折痕, 点 $B 、 D$ 折叠后的对应点分别为 $B^{\\prime} 、 D^{\\prime}$, 若 $\\angle B^{\\prime} A D^{\\prime}=16^{\\circ}$,则 $\\angle E A F$ 的度数为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$40^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$45^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$56^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$37^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】解: 设 $\\angle E A D^{\\prime}=\\alpha, \\angle F A B^{\\prime}=\\beta$,根据折叠可知:\n\n$\\angle D A F=\\angle D^{\\prime} A F, \\angle B A E=\\angle B^{\\prime} A E$,\n\n$\\because \\angle B^{\\prime} A D^{\\prime}=16^{\\circ}$,\n\n$\\therefore \\angle D A F=16^{\\circ}+\\beta$,\n\n$\\angle B A E=16^{\\circ}+\\alpha$,\n\n$\\because$ 四边形 $A B C D$ 是正方形,\n\n$\\therefore \\angle D A B=90^{\\circ}$,\n\n$\\therefore 16^{\\circ}+\\beta+\\beta+16^{\\circ}+\\alpha+16^{\\circ}+\\alpha=90^{\\circ}$,\n$\\therefore \\alpha+\\beta=21^{\\circ}$,\n\n$$\n\\begin{aligned}\n& \\therefore \\angle E A F=\\angle B^{\\prime} A D^{\\prime}+\\angle D^{\\prime} A E+\\angle F A B^{\\prime} \\\\\n& =16^{\\circ}+\\alpha+\\beta \\\\\n& =16^{\\circ}+21^{\\circ}\n\\end{aligned}\n$$\n\n$=37^{\\circ}$.\n\n则 $\\angle E A F$ 的度数为 $37^{\\circ}$.\n\n故选: $D$.\n\n可以设 $\\angle E A D^{\\prime}=\\alpha, \\angle F A B^{\\prime}=\\beta$, 根据折叠可得 $\\angle D A F=\\angle D^{\\prime} A F, \\angle B A E=\\angle B^{\\prime} A E$, 进而可求解.本题考查了角的计算, 解决本题的关键是熟练运用折叠的性质."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2103",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知线段 $A B$, 以下作图不可能的是 （ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "在 $A B$ 上取一点 $C$, 使 $A C=B C$"
+    },
+    {
+     "key": "B",
+     "text": "在 $A B$ 的延长线上取一点 $C$, 使 $B C=A B$"
+    },
+    {
+     "key": "C",
+     "text": "在 $B A$ 的延长线上取一点 $C$, 使 $B C=A B$"
+    },
+    {
+     "key": "D",
+     "text": "在 $B A$ 的延长线上取一点 $C$, 使 $B C=2 A B$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "析】略"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2497",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "(2021 秋・兴庆区校级期末) 如图, 将矩形纸条 $A B C D$ 折叠, 折痕为 $E F$, 折叠后点 $C, D$ 分别落在点 $C^{\\prime}, D^{\\prime}$ 处, $D^{\\prime} E$ 与 $B F$ 交于点 $G$. 已知 $\\angle B G D^{\\prime}=26^{\\circ}$, 则 $\\angle \\alpha$ 的度数是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "$77^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$64^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$26^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$87^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "依据平行线的性质, 即可得到 $\\angle A E G$ 的度数, 再根据折叠的性质, 即可得出 $\\angle \\alpha$ 的度数.\n\n【答案】 解: $\\because$ 矩形纸条 $A B C D$ 中, $A D / / B C$,\n\n$\\therefore \\angle A E G=\\angle B G D^{\\prime}=26^{\\circ}, \\quad \\therefore \\angle D E G=180^{\\circ}-26^{\\circ}=154^{\\circ}$,\n\n由折叠可得, $\\angle \\alpha=\\frac{1}{2} \\angle D E G=\\frac{1}{2} \\times 154^{\\circ}=77^{\\circ}$, 故选: $A$.\n\n【点睛】本题主要考查了平行线的性质, 折叠问题, 折叠是一种对称变换, 它属于轴对称, 折叠前后图形的形状和大小不变，位置变化，对应边和对应角相等."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2734",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "将一副三角板按如图放置, 则下列结论: (1)如果 $\\angle 2=30^{\\circ}$, 则有 $A C / / D E$;\n\n(2) $\\angle B A E+\\angle C A D=180^{\\circ}$; (3) 如果 $B C / / A D$, 则有 $\\angle 2=30^{\\circ}$; (4)如果 $\\angle C A D=150^{\\circ}$, 必有 $\\angle 4=\\angle C$. 正确的有 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "(1)(2)"
+    },
+    {
+     "key": "B",
+     "text": "(1)(3) 4 )"
+    },
+    {
+     "key": "C",
+     "text": "(2)(3)"
+    },
+    {
+     "key": "D",
+     "text": "(1)(2)(3)"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $\\because \\angle 2=30^{\\circ}$,\n\n$\\therefore \\angle 1=60^{\\circ}$,\n\n$\\therefore \\angle 1=\\angle E$,\n\n(1) 正确;\n\n$\\because \\angle 1+\\angle 2=90^{\\circ}, \\angle 2+\\angle 3=90^{\\circ}$,\n\n\n\n又 $\\because \\angle E=60^{\\circ}$, $\\therefore A C \\| D E$, 故\n\n即\n\n$\\angle B A E+\\angle C A D=\\angle 1+\\angle 2+\\angle 2+\\angle 3=90^{\\circ}+90^{\\circ}=180^{\\circ}$, 故(2)正确;\n\n$\\because B C \\| A D$,\n\n$\\therefore \\angle 1+\\angle 2+\\angle 3+\\angle C=180^{\\circ}$,\n\n又 $\\because \\angle C=45^{\\circ}, \\angle 1+\\angle 2=90^{\\circ}$,\n\n$\\therefore \\angle 3=45^{\\circ}$,\n\n$\\therefore \\angle 2=90^{\\circ}-45^{\\circ}=45^{\\circ}$, 故(3)错误;\n\n$\\because \\angle D=30^{\\circ}, \\angle C A D=150^{\\circ}$,\n\n$\\therefore \\angle C A D+\\angle D=180^{\\circ}$,\n\n$\\therefore A C \\| D E$,\n\n$\\therefore \\angle 4=\\angle C$, 故(4)正确.\n\n故选 $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2735",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图 1, $\\angle D E F=20^{\\circ}$, 将长方形纸片 $A B C D$ 沿直线 $E F$ 折叠成图 2, 再沿折痕为 $B F$ 折叠成图 3 ,\n\n\n\n图1\n\n\n\n图2\n\n\n\n图3\n\n则图 3 中 $\\angle C F E$ 的度数为 $(\\quad)$",
+   "options": [
+    {
+     "key": "A",
+     "text": "$100^{\\circ}$"
+    },
+    {
+     "key": "B",
+     "text": "$120^{\\circ}$"
+    },
+    {
+     "key": "C",
+     "text": "$140^{\\circ}$"
+    },
+    {
+     "key": "D",
+     "text": "$160^{\\circ}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解: $\\because$ 矩形对边 $A D \\| B C$,\n\n\n\n图1\n\n\n\n图2\n\n\n\n图3\n\n$\\therefore C F \\| D E$,\n\n$\\therefore$ 图 1 中, $\\angle C F E=180^{\\circ}-\\angle D E F=180^{\\circ}-20^{\\circ}=160^{\\circ}$,\n\n$\\because$ 矩形对边 $A D \\| B C$,\n\n$\\therefore \\angle B F E=\\angle D E F=20^{\\circ}$,\n\n$\\therefore$ 图 2 中, $\\angle B F C=160^{\\circ}-20^{\\circ}=140^{\\circ}$,\n\n由翻折的性质得, 图 3 中 $\\angle C F E+\\angle B F E=\\angle B F C$,\n\n$\\therefore$ 图 3 中, $\\angle C F E+20^{\\circ}=140^{\\circ}$,\n\n$\\therefore$ 图 3 中, $\\angle C F E=120^{\\circ}$,\n\n故选: $B$.\n\n本题考查了平行线的性质, 翻折变换的性质, 熟记各性质并准确识图, 理清翻折前后重叠的角是解题的关键."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2848",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 将一张长方形纸对折两次, 产生的折痕与折痕之间的位置关系是 ( )",
+   "options": [
+    {
+     "key": "A",
+     "text": "平行"
+    },
+    {
+     "key": "B",
+     "text": "垂直"
+    },
+    {
+     "key": "C",
+     "text": "平行或垂直"
+    },
+    {
+     "key": "D",
+     "text": "无法确定"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "图形可知, 将一张长方形纸对折两次, 产生的折痕与折痕之间的位置关系是平行.\n\n故选: $A$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2850",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "同学们可仿照图用双手表示 “三线八角” 图形(两大拇指代表被截直线, 食指代表截线).下面三幅图依次表示( $\\quad$ )",
+   "options": [
+    {
+     "key": "A",
+     "text": "同位角、同旁内角、内错角"
+    },
+    {
+     "key": "B",
+     "text": "同位角、内错角、同旁内角"
+    },
+    {
+     "key": "C",
+     "text": "同位角、对顶角、同旁内角"
+    },
+    {
+     "key": "D",
+     "text": "同位角、内错角、对顶角"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：根据同位角、内错角、同旁内角的概念, 可知\n\n第一个图是同位角, 第二个图是内错角, 第三个图是同旁内角.\n\n故选: $B$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2602",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "（2021 春・恩施市期末）小明在拼图时, 发现 8 个一样大小的长方形, 恰好可以拼成一个大的长方形如图 (1) ; 小红看见了, 说: “我也来试一试. ”结果小红七拼八凑, 拼成了如图 (2) 那样的正方形, 中间还留下了一个洞, 恰好是边长为 $3 \\mathrm{~mm}$ 的小正方形, 则每个小长方形的面积为 ( )\n\n\n\n图 1\n\n\n\n图 2",
+   "options": [
+    {
+     "key": "A",
+     "text": "$120 \\mathrm{~mm}{ }^{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$135 \\mathrm{~mm}^{2}$"
+    },
+    {
+     "key": "C",
+     "text": "$108 \\mathrm{~mm}^{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$96 \\mathrm{~mm}^{2}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设每个小长方形的长为 $x m m$, 宽为 $y m m$, 根据图形给出的信息可知, 长方形的 5 个宽与其 3 个长相等, 两个宽 - 一个长 $=3$, 于是得方程组, 解出即可.\n\n【答案】解：设每个长方形的长为 $x m m$, 宽为 $y m m$, 由题意,\n\n得 $\\left\\{\\begin{array}{l}3 x=5 y \\\\ 2 y-x=3\\end{array}\\right.$, 解得: $\\left\\{\\begin{array}{l}x=15 \\\\ y=9\\end{array} .9 \\times 15=135\\left(\\mathrm{~mm}^{2}\\right)\\right.$. 故选: B.\n\n【点睛】此题主要考查了二元一次方程组的应用, 关键是正确理解题意, 找出题目中的等量关系, 列出方程组."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  },
+  {
+   "idempotency_key": "cmmmath:2803",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图, 把图 1 中的(1)部分剪下来, 恰好能拼在(2)的位置处, 构成图 2 中的图形, 形成一个从边长为 $a$ 的大正方形中剪掉一个边长为 $b$ 的小正方形. 根据图形的变化过程写出的一个正确的等式是\n\n\n\n图1\n\n\n\n图2",
+   "options": [
+    {
+     "key": "A",
+     "text": "$(a-b)=a^{2}-2 a b+b^{2}$"
+    },
+    {
+     "key": "B",
+     "text": "$a(a-b)=a^{2}-a b$"
+    },
+    {
+     "key": "C",
+     "text": "$(a-b)^{2}=a^{2}-b^{2}$"
+    },
+    {
+     "key": "D",
+     "text": "$(a+b)(a-b)=a^{2}-b^{2}$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意这两个图形的面积相等,\n\n则 $(a+b)(a-b)=a^{2}-b^{2}$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CMM-Math",
+    "source_type": "curriculum_bank",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "画法几何学",
+    "knowledge_points": [
+     "画法几何学"
+    ],
+    "license": "BSD-3-Clause",
+    "homepage": "https://huggingface.co/datasets/ecnu-icalk/cmm-math"
+   }
+  }
+ ]
+}

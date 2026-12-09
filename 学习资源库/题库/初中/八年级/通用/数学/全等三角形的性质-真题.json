@@ -1,0 +1,612 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:43238f1bf20f4f5a98addb6fc670edaf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $\\mathrm{△}ABC{\\rm{≌}}\\mathrm{△}DEF$ ， $AE=2$ ， $AD=3$ ，则 $AB=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "5",
+    "expected": "5"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\mathrm{△}ABC\\mathrm{≌}\\mathrm{△}DEF$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AB=DE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $AB-AD=DE-AD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "即 $BD=AE=2$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $AB=AD+DB=3+2=5$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的性质",
+    "knowledge_points": [
+     "全等三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:621e6f63ebfd47e7992e28e3c2f3c8b3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图， $CA\\bot BC$ ，垂足为 ${\\rm \\mathit{C}，}AC=2{\\rm{c}}{\\rm{m}}{\\rm{,}}BC=6{\\rm{c}}{\\rm{m}}$ ，射线 $BM\\bot BQ$ ，垂足为B，动点P从C点出发以1厘米每秒的速度沿射线 $CQ$ 运动，点N为射线 $BM$ 上一动点，满足 $PN=AB$ ，随着P点运动而运动，当点P运动秒时，三角形 $BCA$ 与点P、N、B为顶点的三角形全等（时间不等于0）．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "4或8或 $12$",
+    "expected": "4或8或 $12$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：①当P在线段 $BC$ 上， $AC=BP$ 时， $△ACB$ 与 $\\vartriangle PBN$ 全等，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because AC=2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore BP=2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore CP=6-2=4$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore $ 点P的运动时间为 $4\\div 1=4$ （秒）；"
+    },
+    {
+     "step": 6,
+     "text": "②当P在线段 $BC$ 上， $AC=BN$ 时， $△ACB$ 与 $\\vartriangle PBN$ 全等，"
+    },
+    {
+     "step": 7,
+     "text": "这时 $BC=PB=6,CP=0$ ，因此时间为0秒；（不符合题意，舍去）"
+    },
+    {
+     "step": 8,
+     "text": "③当P在 $BQ$ 上， $AC=BP$ 时， $△ACB$ 与 $\\vartriangle PBN$ 全等，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because AC=2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore BP=2$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore CP=2+6=8$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 点P的运动时间为 $8\\div 1=8$ （秒）；"
+    },
+    {
+     "step": 13,
+     "text": "④当P在BQ上， $AC=BN$ 时， $△ACB$ 与 $\\vartriangle PBN$ 全等，"
+    },
+    {
+     "step": 14,
+     "text": "$\\because BC=6$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore BP=6$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore CP=6+6=12$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore $ 点P的运动时间为 $12\\div 1=12$ （秒）."
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的性质",
+    "knowledge_points": [
+     "全等三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:40167fc8d25742acbb73444715e8ac60",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，点 $B$， $C$，$D$ 在同一直线上，若 $\\mathrm{△}ABC≌\\mathrm{△}DEC$ ， $AC=3$ ， $BD=10$ ，则 $CE$ 等于（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "3"
+    },
+    {
+     "key": "B",
+     "text": "7"
+    },
+    {
+     "key": "C",
+     "text": "10"
+    },
+    {
+     "key": "D",
+     "text": "13"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵ $\\mathrm{△}ABC≌\\mathrm{△}DEC$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $BC=EC$ ， $AC=CD=3$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $BD=10$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $BC=BD-CD=10-3=7$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $CE=BC=7$ ．"
+    },
+    {
+     "step": 6,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的性质",
+    "knowledge_points": [
+     "全等三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bada02bf46dc47219319b685a7afd5e0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "已知 $\\angle MAN=120{}^\\circ $ ， $AC$ 平分 $\\angle MAN$ ，点 $B,D$ 分别在 $AN,AM$ 上．（1）如图1，若 $CD\\bot AM$ 于点 $D$ ， $CB\\bot AN$ 于点 $B$ ．①利用等腰三角形“三线合一”，将 $ΔADC$ 补成一个等边三角形，可得 $AC,AD$ 的数量关系为．②请问： $AC$ 是否等于 $AB+AD$ 呢？如果是，请予以证明．（2）如图2，若 $\\angle ABC+\\angle ADC=180{}^\\circ $ ，则（1）中的结论是否仍然成立？若成立，请予以证明；​​​​​​​‌若不成立，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）① $AD=\\frac {1}{2}AC$ （或 $AC=2AD$ ），理由见解析；② $AD+AB=AC$ ，理由见解析；（2）仍成立，理由见解析",
+    "values": [
+     "（1）① $AD=\\frac {1}{2}AC$ （或 $AC=2AD$ ），理由见解析；② $AD+AB=AC$ ，理由见解析；（2）仍成立，理由见解析"
+    ],
+    "expected": "（1）① $AD=\\frac {1}{2}AC$ （或 $AC=2AD$ ），理由见解析；② $AD+AB=AC$ ，理由见解析；（2）仍成立，理由见解析",
+    "reference": "（1）① $AD=\\frac {1}{2}AC$ （或 $AC=2AD$ ），理由见解析；② $AD+AB=AC$ ，理由见解析；（2）仍成立，理由见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）① $AD=\\frac {1}{2}AC$ （或 $AC=2AD$ ）"
+    },
+    {
+     "step": 2,
+     "text": "$\\because AC$ 平分 $\\angle MAN,\\angle MAN=120{}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle CAD=60{}^\\circ $ ，又 $\\angle ADC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle ACD=30{}^\\circ $"
+    },
+    {
+     "step": 5,
+     "text": "利用等腰三角形“三线合一”，将 $ΔADC$ 补成一个等边三角形，可知"
+    },
+    {
+     "step": 6,
+     "text": "$AD=\\frac {1}{2}AC$"
+    },
+    {
+     "step": 7,
+     "text": "② $AD+AB=AC$"
+    },
+    {
+     "step": 8,
+     "text": "证明：由①知， $AD=\\frac {1}{2}AC$"
+    },
+    {
+     "step": 9,
+     "text": "同理， $\\because AC$ 平分 $\\angle MAN,\\angle MAN=120{}^\\circ $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle CAB=60{}^\\circ $ ，又 $\\angle ABC=90{}^\\circ $ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle ACB=30{}^\\circ $ , $AB=\\frac {1}{2}AC$"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore AD+AB=AC$"
+    },
+    {
+     "step": 13,
+     "text": "（2）仍成立"
+    },
+    {
+     "step": 14,
+     "text": "证明：过点 $C$ 分别作 $AM,AN$ 的垂线，垂足分别为 $E,F$"
+    },
+    {
+     "step": 16,
+     "text": "$\\because AC$ 平分 $\\angle MAN,$"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore CE=CF$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because \\angle ABC+\\angle ADC=180{}^\\circ ,\\angle ADC+\\angle CDE=180{}^\\circ $"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore \\angle CDE=\\angle ABC$"
+    },
+    {
+     "step": 20,
+     "text": "又 $\\angle CED=\\angle CFB=90{}^\\circ $"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore ΔCED\\cong ΔCFB\\left ({AAS}\\right )$"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore ED=FB$"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore AD+AB=AE-ED+AF+FB=AE+AF$"
+    },
+    {
+     "step": 24,
+     "text": "由（1）中②知 $AE+AF=AC$"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore AD+AB=AC$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的性质",
+    "knowledge_points": [
+     "全等三角形的性质",
+     "角角边(AAS)",
+     "含30度角的直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d98f56ae627d47da8314df9e07ab6e59",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "在平面直角坐标系中，点 $A(2,0)$ ， $B(0,3)$ ， $C(0,2)$ ，点 $D$ 在第二象限，且 ${\\rm △}AOB\\cong {\\rm △}$  $OCD$ ．（1）点 $D$ 的坐标为；​​​​​​​‌（2）点 $P$ 在坐标轴上，且 ${\\rm △}PAC$ 是等腰三角形，则 $P$ 点的个数为．",
+   "options": [],
+   "answer": {
+    "value": "（1） $(-3,2)$ ；（2）5个．",
+    "expected": "（1） $(-3,2)$ ；（2）5个．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1） $\\because $ 点 $A(2,0)$ ， $B(0,3)$ ， $C(0,2)$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore OA=2$ ， $OB=3$ ， $OC=2$ ， $\\angle AOB=90{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because {\\rm △}$  $AOB\\cong {\\rm △}$  $OCD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle AOB=\\angle OCD=90{}\\degree $ ， $OA=OC=2$ ， $OB=CA=3$ ， $AB=OD$ ，如图1所示,"
+    },
+    {
+     "step": 6,
+     "text": "$\\because $ 点 $D$ 在第二象限，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore $ 点 $D$ 的坐标为 $(-3,2)$ ，"
+    },
+    {
+     "step": 8,
+     "text": "故答案为 $(-3,2)$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）在 ${\\rm{R}}{\\rm{t}}{\\rm △}$  $OAC$ 中， $OA=OC=2$ ，"
+    },
+    {
+     "step": 10,
+     "text": "由勾股定理得 $AC=\\sqrt {OA{^{2}}+OC{^{2}}}=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\because $ 点 $P$ 在坐标轴上，且 ${\\rm △}PAC$ 是等腰三角形，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore $ 有以下三种情况："
+    },
+    {
+     "step": 13,
+     "text": "① $\\because OA=OC=2$ ，"
+    },
+    {
+     "step": 14,
+     "text": "当点 $P$ 于点 $O$ 重合时，则 $PA=PC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore $ 点 $O$ 为符合题意的点，如图2所示,"
+    },
+    {
+     "step": 17,
+     "text": "此时点 $P$ 的坐标为 $(0,0)$ ；"
+    },
+    {
+     "step": 18,
+     "text": "②以点 $A$ 为圆心，以 $AC$ 为 $BA$ 半径画弧交 $x$ 轴于点 $P$ ， $P^{′}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "则 $PA=AC$ ， $P^{′}A=AC$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore $ 点 $P$ ， $P^{′}$ 为符合题意的点，如图3所示,"
+    },
+    {
+     "step": 22,
+     "text": "此时点 $P(2+2\\sqrt {2}$ ， $0)$ ， $P^{′}(2-2\\sqrt {2}$ ， $0)$ ；"
+    },
+    {
+     "step": 23,
+     "text": "③以点 $C$ 为圆心，以 $CA$ 为半径画弧交 $y$ 轴于 $P$ ， $P^{′}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "则 $PC=AC$ ， $P^{′}C=AC$ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\therefore $ 点 $P$ ， $P^{′}$ 为符合题意的点，如图4所示,"
+    },
+    {
+     "step": 27,
+     "text": "此时点 $P(0,2+2\\sqrt {2})$ ， $P^{′}(0,2-2\\sqrt {2})$ ，"
+    },
+    {
+     "step": 28,
+     "text": "综上所述,符合题意的点 $P$ 共有5个．"
+    },
+    {
+     "step": 29,
+     "text": "故答案为 5个．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的性质",
+    "knowledge_points": [
+     "全等三角形的性质",
+     "坐标与图形性质",
+     "等腰三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9aa74068f90044278718b93ede7692ce",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，△ACF≌△DBE，∠E=∠F，若AD=11，BC=7，求线段AB的长．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "AB=2.",
+    "values": [
+     "AB=2."
+    ],
+    "expected": "AB=2.",
+    "reference": "AB=2."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵△ACF≌△DBE，∴AC=DB，"
+    },
+    {
+     "step": 2,
+     "text": "∴AC–BC=DB–BC，即AB=CD，"
+    },
+    {
+     "step": 3,
+     "text": "∵AD=11，BC=7，"
+    },
+    {
+     "step": 4,
+     "text": "∴AB= $\\frac {1}{2}$ （AD–BC）= $\\frac {1}{2}$ ×（11–7）=2，"
+    },
+    {
+     "step": 5,
+     "text": "即AB=2．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的性质",
+    "knowledge_points": [
+     "全等三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:95c17688fae14547bc39c40879e26899",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，△ACB≌△A′C B′，∠ACB＝70°，∠ACB′＝100°，则∠BCA′度数是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "40°"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵ $\\vartriangle $ ACB≌ $\\vartriangle $ A′CB′，"
+    },
+    {
+     "step": 2,
+     "text": "∴∠A′CB′=∠ACB=70 ${}^\\circ $ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵∠ACB′=100 ${}^\\circ $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴∠BCB′=∠ACB′-∠ACB=30 ${}^\\circ $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠BCA′=∠A′CB′-∠BCB′=40 ${}^\\circ $ ，"
+    },
+    {
+     "step": 6,
+     "text": "故选：A．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "全等三角形的性质",
+    "knowledge_points": [
+     "全等三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

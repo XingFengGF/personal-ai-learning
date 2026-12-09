@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8ec5611bfd964d6a8a14bfe0d4ae67ed",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "\\textbf{（难）}设$$a=\\sqrt{7}-1$$，则代数式$$3{{a}^{3}}+12{{a}^{2}}-6a-12$$的值为．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$24$$"
+    },
+    {
+     "key": "B",
+     "text": "$$25$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4\\sqrt{7}+10$$"
+    },
+    {
+     "key": "D",
+     "text": "$$4\\sqrt{7}+12$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由题意得$$a+1=\\sqrt{7}$$，即$${{a}^{2}}=6-2a$$，  所以$$3{{a}^{3}}+12{{a}^{2}}-6a-12=3a\\left( 6-2a \\right)+12\\left( 6-2a \\right)-6a-12$$  $$=-6{{a}^{2}}-12a+60$$  $$=-6\\left( 6-2a \\right)-12a+60$$  $$=24$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "代入法",
+    "knowledge_points": [
+     "代入法"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

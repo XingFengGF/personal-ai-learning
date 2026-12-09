@@ -1,0 +1,106 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:bfb174450c784ee2b39149f7386e6adb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$2001$$年$$7$$月$$13$$日，北京市获得了第$$29$$届奥运会的主办权，这一天是星期五，那么第$$29$$届奥运会在北京市举办的那一年的$$7$$月$$13$$日是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "星期四"
+    },
+    {
+     "key": "B",
+     "text": "星期五"
+    },
+    {
+     "key": "C",
+     "text": "星期六"
+    },
+    {
+     "key": "D",
+     "text": "星期日"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$2001$$年$$7$$月$$13$$日是星期五．又$$365\\div 7=52\\cdots 1$$，  $$2004$$年和$$2008$$年均为闰年，比其他几年的$$2$$月份多$$1$$天．  又$$2008$$年距$$2001$$年共$$7$$年时间．  所以，$$2008$$年的$$7$$月$$13$$日应是$$(5+7+2)\\div 7=2\\cdots 0=1\\cdots 7$$，  即$$2008$$年的$$7$$月$$13$$日是星期日．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "综合除法和余数定理",
+    "knowledge_points": [
+     "综合除法和余数定理"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2bf44f63fb964f26a3cb2f8bc5ae68c4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "正整数$$a$$被$$7$$除，得到余数$$4$$，则$${{a}^{3}}+5$$被$$7$$除，得到的余数是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2$$"
+    },
+    {
+     "key": "C",
+     "text": "$$4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$6$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$a=7k+4$$（$$k$$为正整数），则  $${{a}^{3}}+5={{\\left( 7k+4 \\right)}^{3}}+5$$  $$={{\\left( 7k \\right)}^{3}}+3\\times {{\\left( 7k \\right)}^{2}}\\times 4+3\\times \\left( 7k \\right)\\times {{4}^{2}}+{{4}^{3}}+5$$  $$=7\\left( {{7}^{2}}{{k}^{3}}+3\\times 7{{k}^{2}}\\times 4+3k\\times {{4}^{2}}+9 \\right)+6$$，  因此，$${{a}^{3}}+5$$被$$7$$除余$$6$$．  故选$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "综合除法和余数定理",
+    "knowledge_points": [
+     "综合除法和余数定理"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

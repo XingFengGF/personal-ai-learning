@@ -1,0 +1,485 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:34f339166a4146e7a9ea8324057ff10e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小刚一家利用元旦假期到南宁玩，汽车在公路上行驶了一段时间，他看到了如图所示标志牌和汽车的速度计。​​​​​​​‌（1）在不违反交通规则的前提下，汽车在公路上行驶的最快速度是多少？（2）若汽车以最快的速度行驶，求从图甲的标志牌到南宁需要的时间。（3）若以图乙所示的速度行驶2.5h，求汽车通过的路程。",
+   "options": [],
+   "answer": {
+    "value": "（1）100km/h　（2）1.2h　（3）200km",
+    "values": [
+     "（1）100km/h　（2）1.2h　（3）200km"
+    ],
+    "expected": "（1）100km/h　（2）1.2h　（3）200km",
+    "reference": "（1）100km/h　（2）1.2h　（3）200km"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）由图甲的限速标志牌可知，汽车在公路上行驶的最快速度为100km/h。"
+    },
+    {
+     "step": 2,
+     "text": "（2）图甲中“南宁120km”是指从此地到南宁的路程s=120km，从标志牌到南宁需要的时间为 $t=\\frac {s}{v}=\\frac {{\\rm{1}}{\\rm{2}}{\\rm{0}}{\\rm{k}}{\\rm{m}}}{{\\rm{1}}{\\rm{0}}{\\rm{0}}{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}}{\\rm{=}}{\\rm{1}}{\\rm{.}}{\\rm{2}}{\\rm{h}}$ 。"
+    },
+    {
+     "step": 3,
+     "text": "（3）图乙速度计所示的速度是80km/h，汽车行驶2.5h通过的路程为s′=v′t′=80km/h×2.5h=200km。"
+    },
+    {
+     "step": 4,
+     "text": "答：（1）在不违反交通规则的前提下，汽车在公路上行驶的最快速度是100km/h；"
+    },
+    {
+     "step": 5,
+     "text": "（2）若汽车以最快的速度行驶，从图甲的标志牌到南宁需要的时间是1.2h；"
+    },
+    {
+     "step": 6,
+     "text": "（3）以图乙所示的速度行驶2.5h，汽车通过的路程是200km。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "速度的综合计算",
+    "knowledge_points": [
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:24e9be87ed4640baae4497d51a673ce7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一架飞机由西向东作匀速直线运动，飞行的同时以相等的时间间隔向各个方向同时发出频率f=1000Hz的声波。​​​​​​​‌某一时刻的声波图像如图所示（图中每个正方格的边长相等），则该飞机的飞行速度为m/s，在飞机正后方的观测者所听到的声波频率为Hz。（声波速度为340米/秒）",
+   "options": [],
+   "answer": {
+    "value": "680；333",
+    "expected": "680；333"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设飞机每隔时间t向外发出一次声音，图中每个正方格的边长为a，由图知飞机第一次发出的声音通过的路程为5a，第三次发出的声音通过的路程为2a，说明在2t时间内，声音通过的路程为s=5a-2a=3a，则有3a=v_{声}×2t......①，由图知，第一次发声与第三次发声之间飞机通过的路程为6a，说明在2t时间内飞机通过的路程为6a，则有6a=v_{飞机}×2t......②，由①②知v_{飞机}=2v_{声}=2×340m/s=680m/s，由飞机发出的声波频率为1000Hz知，声波相邻两次波峰之间的时间间隔（即声波的周期）为 $T=\\frac {1}{f}=\\frac {1}{1000{\\rm{H}}{\\rm{z}}}=0.001{\\rm{s}}$ ，设飞机发出声音的第一个波峰时与正后方的观察者相距为s，则该波峰到达观察者的时间为 $t^{′}=\\frac {s}{v{{}_{声}}}$ ，飞机发出声音的第二个波峰时与正后方的观察者之间的距离为s+v_{飞机}×T=s+2v_{声}×T，该波峰到达观察者的时间为 $t^{′′}=\\frac {s+2v{{}_{声}}\\times T}{v{{}_{声}}}$ ，则声音到达观察者的时间间隔 $T^{′}=t^{′′}+T-t^{′}=\\frac {s+2v{{}_{声}}\\times T}{v{{}_{声}}}+T-\\frac {s}{v{{}_{声}}}=3T=3\\times 0.001{\\rm{s}}=0.003{\\rm{s}}$ ，则观测者所听到的声波频率为"
+    },
+    {
+     "step": 2,
+     "text": "$f^{′}=\\frac {1}{T^{′}}=\\frac {1}{0.003{\\rm{s}}}=333{\\rm{H}}{\\rm{z}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "速度的综合计算",
+    "knowledge_points": [
+     "速度的综合计算",
+     "音调与频率的关系"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:db17e134cb1a499abc04a2d38868c225",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "声波在海水中传播衰减程度远小于电磁波．声呐就是利用声波在水中的传播特点来对物体进行定位和测速的．如图 是一艘静止军舰上的声呐装置的显示器所显示出声波信号发出与接收的情况，图中P_{1}、P_{2}是声呐发出的信号，n_{1}、n_{2}分别是P_{1}、P_{2}、被不明物体反射回来的信号．如果P_{1}、P_{2}之间的时间间隔△t=1.​​​​​​​‌0s，声波在海水中的传播速度v=1500m/s，不明物体是沿直线正对着军舰匀速行驶．求（1）信号P_{1}遇到不明物体时，该物体到军舰的距离．（2）不明物体的速度．",
+   "options": [],
+   "answer": {
+    "value": "（1）18000m（2）78.9m/s",
+    "values": [
+     "（1）18000m（2）78.9m/s"
+    ],
+    "expected": "（1）18000m（2）78.9m/s",
+    "reference": "（1）18000m（2）78.9m/s"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）从图中可以看出,从信号P_{1}到接收到信号n_{1}经历的时间为24s, 信号P_{1}遇到不明物体时,该物体到军舰的距离为:  $s=vt=1500{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times \\frac {1}{2}\\times 24{\\rm{s}}=18000{\\rm{m}}$  ."
+    },
+    {
+     "step": 2,
+     "text": "（2）从图中可以看出,从发出信号P_{2}到接收到信号n_{2}经历的时间为23.9s,信号P_{2}遇到不明物体时,该物体到军舰的距离为: ${\\rm .}s{{}_{1}}=vt{{}_{1}}=1500{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times \\frac {1}{2}\\times 23.9{\\rm{s}}=17925{\\rm{m}}$  ."
+    },
+    {
+     "step": 3,
+     "text": "不明物体移动的距离为: $s{{}_{2}}=s-s{{}_{1}}=18000{\\rm{m}}-17925{\\rm{m}}=75{\\rm{m}}$  ."
+    },
+    {
+     "step": 4,
+     "text": "如图所示："
+    },
+    {
+     "step": 6,
+     "text": "第一列波单程运动的时间： $t{{}_{1}}=\\frac {24{\\rm{s}}}{2}=12{\\rm{s}}$"
+    },
+    {
+     "step": 7,
+     "text": "第二列波单程运动的时间： $t{{}_{2}}=\\frac {23.9{\\rm{s}}}{2}=11.95{\\rm{s}}$"
+    },
+    {
+     "step": 8,
+     "text": "当第一列波与不明物相遇时,第二列波的传播时间为：t_{1}-1s=11s（因为晚发出1s,此时该波在紫色竖线段位置）．"
+    },
+    {
+     "step": 9,
+     "text": "因为不明物体和第二列波相向运动,剩下的问题就是相遇问题,相遇过程它们运动时间相等．"
+    },
+    {
+     "step": 10,
+     "text": "因此不明物体移动这段距离的时间为:"
+    },
+    {
+     "step": 11,
+     "text": "$t{{}_{3}}=t{{}_{2}}-\\left ({t{{}_{1}}-1{\\rm{s}}}\\right )=11.95{\\rm{s}}-11{\\rm{s}}=0.95{\\rm{s}}$"
+    },
+    {
+     "step": 12,
+     "text": "所以不明物体移动的速度: $v{{}_{1}}=\\frac {s{{}_{2}}}{t{{}_{3}}}=\\frac {75{\\rm{m}}}{0.95s}\\approx 78.9{\\rm{m}}{\\rm{/}}{\\rm{s}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "速度的综合计算",
+    "knowledge_points": [
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:c08bc1b081d7411f949618907e650b9d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一学生以4m/s的速度用50s跑过一座桥，现在有一列60米长的队伍以2m/s的速度急行走过这座桥，问：（1）此桥的长度。​​​​​​​‌（2）这支队伍经过此桥需要多少秒。",
+   "options": [],
+   "answer": {
+    "value": "（1）200m；（2）130s",
+    "values": [
+     "（1）200m；（2）130s"
+    ],
+    "expected": "（1）200m；（2）130s",
+    "reference": "（1）200m；（2）130s"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）已知一学生以4m/s的速度用50s跑过一座桥，则桥长"
+    },
+    {
+     "step": 2,
+     "text": "s_{桥}=vt=4m/s×50s=200m（2）队伍过桥时的关系式为：所走的路程=桥长+队伍的长度，总路程为"
+    },
+    {
+     "step": 3,
+     "text": "$s{{}_{总}}=s{{}_{桥}}+s{{}_{队}}=200{\\rm{m}}+60{\\rm{m}}=260{\\rm{m}}$"
+    },
+    {
+     "step": 4,
+     "text": "则这支队伍经过此桥需要"
+    },
+    {
+     "step": 5,
+     "text": "$t=\\frac {s{{}_{总}}}{v}=\\frac {260{\\rm{m}}}{2{\\rm{m}}/{\\rm{s}}}=130{\\rm{s}}$"
+    },
+    {
+     "step": 6,
+     "text": "答：（1）此桥的长度200m；"
+    },
+    {
+     "step": 7,
+     "text": "（2）这支队伍经过此桥需要130s。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "速度的综合计算",
+    "knowledge_points": [
+     "速度的综合计算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0bce388af05640a88ab240f94085745b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "重庆轨道交通10号线直快列车只停靠11个站，如图所示，便民出行，全程可节约18min，大礼堂站不是快车停靠站。​​​​​​​‌张家花园校区初二的小莉同学放学后来到大礼堂站准备乘地铁回家，当她站在站台上等待列车时，一列长120m的快车正以72km/h的速度匀速直线驶过车站，则列车经过小莉所需要的时间为s。当列车在进站前离小莉同学68m时，发出一鸣笛声，若鸣笛声持续时间为5.1s，则小莉同学听到鸣笛声的持续时间为s。（声音在空气中的速度为340m/s）",
+   "options": [],
+   "answer": {
+    "value": "6；5.0",
+    "expected": "6；5.0"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "列车长度L=120m，速度v=72km/h=20m/s，列车经过小莉的时间为列车全长通过观察点的时间，即 $t=\\frac {L}{v}=\\frac {120{\\rm{m}}}{20{\\rm{m}}/{\\rm{s}}}=6{\\rm{s}}$ ；"
+    },
+    {
+     "step": 2,
+     "text": "初始距离s_{0}​=68m，列车速度v=20m/s，鸣笛持续时间t=5.1s。声音速度v_{声}​=340m/s。声音传播时间随列车位置变化，导致小莉听到的持续时间与实际不同。鸣笛开始时：列车距离小莉68m，声音传播时间 $t{{}_{1}}=\\frac {s{{}_{0}}}{v{{}_{声}}}=\\frac {68{\\rm{m}}}{340{\\rm{m}}/{\\rm{s}}}=0.2{\\rm{s}}$ ，小莉在开始鸣笛时的0.2s后听到鸣笛声。鸣笛结束时列车移动距离 $s{{}_{车}}=vt{{}_{声}}=20{\\rm{m}}/{\\rm{s}}\\times 5.1{\\rm{s}}=102{\\rm{m}}$ ，鸣笛停止时列车与小莉之间的距离 $s=s{{}_{0}}-s{{}_{车}}=68{\\rm{m}}-102{\\rm{m}}=-34{\\rm{m}}$ ，则列车已超过小莉的位置。声音从34m外反向传播回来，所用时间 $t{{}_{2}}=\\frac {s}{v{{}_{声}}}=\\frac {34{\\rm{m}}}{340{\\rm{m}}/{\\rm{s}}}=0.1{\\rm{s}}$ ，小莉同学听到鸣笛声的持续时间 $t{{}_{持续}}=t-t{{}_{1}}+t{{}_{2}}=5.1{\\rm{s}}-0.2{\\rm{s}}+0.1{\\rm{s}}=5.0{\\rm{s}}$ 。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "速度的综合计算",
+    "knowledge_points": [
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:4798407adc9a420383ecb955b7d2b92e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "某“闯关游戏”在笔直通道上每隔16m设有一个关卡，总共9个关卡（如图所示）各关卡同步放行和关闭，关卡放行时间为5s，关闭时间为2s，小海站在关卡1左侧18m远的A处，当关卡刚好放行时，他以4m/s的速度从A处匀速跑向关卡。​​​​​​​‌之后，他从关卡5开始以5m/s的速度匀速通过剩下关卡到达距关卡9有20m的终点B。下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小海从A到关卡5所用时间为20.5s"
+    },
+    {
+     "key": "B",
+     "text": "18s后小海与A处之间的距离为64m"
+    },
+    {
+     "key": "C",
+     "text": "小海总共会被关卡挡住3次"
+    },
+    {
+     "key": "D",
+     "text": "小海从A到达终点B所用的时间为39s"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "各关卡同步放行和关闭，关卡放行时间为5s，关闭时间为2s，因此第一个关闭时间为第6s、第7s，第二个关闭时间为第13s、第14s，第三个关闭时间为第20s、第21s，以此类推；第四个关闭时间为第27s、第28s，第五个关闭时间为第34s、第35s，第六个关闭时间为第41s、第42s；"
+    },
+    {
+     "step": 2,
+     "text": "AB．小海到达第一个关卡用的时间"
+    },
+    {
+     "step": 3,
+     "text": "$t{{}_{1}}=\\frac {s{{}_{1}}}{v}=\\frac {18{\\rm m}}{4{\\rm m}/{\\rm s}}=4.5{\\rm s}$"
+    },
+    {
+     "step": 4,
+     "text": "关卡放行时间为5s，因此第一个关卡能顺利通过，以后以4m/s的速度美走过16m所用的时间"
+    },
+    {
+     "step": 5,
+     "text": "$t=\\frac {s}{v}=\\frac {16{\\rm m}}{4{\\rm m}/{\\rm s}}=4s$"
+    },
+    {
+     "step": 6,
+     "text": "到达第二个关卡的时间为8.5s，由推理可知，能顺利通过，到达第三个关卡所用时间为12.5s，此时关卡闭合不能通过，需等待1.5s，到达第四个关卡的时间为18s，能顺利通过，到达第五个关卡的时间为22s，能顺利通过。18s时小海在关卡4，小海与A处之间的距离为"
+    },
+    {
+     "step": 7,
+     "text": "$s{{}_{4}}=18{\\rm m}+3\\times 16{\\rm m}=66{\\rm m}$"
+    },
+    {
+     "step": 8,
+     "text": "故AB错误；"
+    },
+    {
+     "step": 9,
+     "text": "CD．他从关卡5开始以5m/s的速度匀速通过剩下关卡，走完每个关卡所用的时间"
+    },
+    {
+     "step": 10,
+     "text": "$t^{′}=\\frac {s}{v^{′}}=\\frac {16{\\rm m}}{5{\\rm m}/{\\rm s}}=3.2{\\rm s}$"
+    },
+    {
+     "step": 11,
+     "text": "小海到达关卡6，所用的时间为"
+    },
+    {
+     "step": 12,
+     "text": "$t{{}_{6}}=22{\\rm s}+3.2{\\rm s}=25.2{\\rm s}$"
+    },
+    {
+     "step": 13,
+     "text": "不在关闭时间能顺利通过，小海到达关卡7，所用的时间为"
+    },
+    {
+     "step": 14,
+     "text": "$t{{}_{7}}=25.2{\\rm s}+3.2{\\rm s}=28.4{\\rm s}$"
+    },
+    {
+     "step": 15,
+     "text": "不在关闭时间能顺利通过，小海到达关卡8，所用的时间为"
+    },
+    {
+     "step": 16,
+     "text": "$t{{}_{7}}=28.4{\\rm s}+3.2{\\rm s}=31.6{\\rm s}$"
+    },
+    {
+     "step": 17,
+     "text": "不在关闭时间能顺利通过，小海到达关卡9，所用的时间为"
+    },
+    {
+     "step": 18,
+     "text": "$t{{}_{9}}=31.6{\\rm s}+3.2{\\rm s}=34.8{\\rm s}$"
+    },
+    {
+     "step": 19,
+     "text": "在关卡关闭时间，需等待0.2s，小海从A到达关卡9所用的时间为35s被挡住两次，小海从A到达终点B所用的时间为"
+    },
+    {
+     "step": 20,
+     "text": "$t{{}_{总}}=t{{}_{9}}+\\frac {s^{′}}{v^{′}}=35{\\rm s}+\\frac {20{\\rm m}}{5{\\rm m}/{\\rm s}}=39{\\rm s}$"
+    },
+    {
+     "step": 21,
+     "text": "由以上分析可知，C错误，D正确。"
+    },
+    {
+     "step": 22,
+     "text": "故选D。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "速度的综合计算",
+    "knowledge_points": [
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:d1e54af21fb344ed9094aae04141110d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "小亮爸爸开车送小亮和妈妈去西安北站乘坐高铁前往上海游玩，汽车行驶途中小亮看到路旁的交通标志牌如图甲所示，汽车的速度表如图乙所示，小亮和妈妈所坐列车的部分运行信息如下表。​​​​​​​‌求：车次发车时间到达时间路程G4918西安北（19︰25）上海虹桥（23︰55）892.4km（1）按汽车速度表的速度匀速行驶，汽车从标志牌到西安北站的行驶时间是多少min？（2）G4918次列车从西安北到上海虹桥运行的平均速度是多少km/h？（结果保留整数）（3）若在列车行驶途中，以全程的平均速度完全通过长为1220m的隧道，用时36s，则该列车的长度是多少？",
+   "options": [],
+   "answer": {
+    "value": "（1）24min　（2）198km/h　（3）760m",
+    "values": [
+     "（1）24min　（2）198km/h　（3）760m"
+    ],
+    "expected": "（1）24min　（2）198km/h　（3）760m",
+    "reference": "（1）24min　（2）198km/h　（3）760m"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）汽车速度表上标注的速度为50km/h，汽车从标志牌到西安北站的行驶时间 $v=\\frac {s}{t}{\\rm{=}}\\frac {20{\\rm{k}}{\\rm{m}}}{{{5}}{{0}}{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}}{\\rm{=}}0.4{\\rm{h}}{\\rm{=}}0.4\\times 60{\\rm \\min }{\\rm{=}}24{\\rm \\min }$ 。"
+    },
+    {
+     "step": 2,
+     "text": "（2）G4918次列车从西安北到上海虹桥运行的平均速度 $t{{}_{1}}{\\rm{=}}23︰55-19︰{{2}}5{\\rm{=}}4︰30{\\rm{=}}4.5{\\rm{h}}$ ， $v^{′}=\\frac {s^{′}}{t{{}_{1}}}{\\rm{=}}\\frac {892.4{\\rm{k}}{\\rm{m}}}{4.5{\\rm{h}}}\\approx 198{\\rm{k}}{\\rm{m}}{\\rm{/}}{\\rm{h}}$ 。"
+    },
+    {
+     "step": 3,
+     "text": "（3）该列车的长度 $s^{′′}=v^{′}t^{′′}-s{{}_{隧道}}{\\rm{=}}\\frac {198}{3.6}{\\rm{m}}{\\rm{/}}{\\rm{s}}\\times 36{\\rm{s}}-1220{\\rm{m}}{\\rm{=}}760{\\rm{m}}$ 。"
+    },
+    {
+     "step": 4,
+     "text": "答：（1）按汽车速度表的速度匀速行驶，汽车从标志牌到西安北站的行驶时间是24min；"
+    },
+    {
+     "step": 5,
+     "text": "（2）G4918次列车从西安北到上海虹桥运行的平均速度是198km/h；"
+    },
+    {
+     "step": 6,
+     "text": "（3）该列车的长度是760m。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "速度的综合计算",
+    "knowledge_points": [
+     "速度的综合计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

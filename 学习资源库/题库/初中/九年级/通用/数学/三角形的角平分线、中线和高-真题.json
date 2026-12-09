@@ -1,0 +1,143 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:81303a0c97324d3fbd63772758972a20",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在矩形ABCD中，AB=5，BC=8，在AB的右侧有一点E，且AE=AB，BE=BC，则CE=．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {16}{5}\\sqrt {5}$",
+    "expected": "$\\frac {16}{5}\\sqrt {5}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：过点E作EH⊥BC于点H，过点A作AG⊥BE于点G，"
+    },
+    {
+     "step": 3,
+     "text": "∴∠AGB=∠BHE=90°，"
+    },
+    {
+     "step": 4,
+     "text": "∵AE=AB，BE=BC=8，"
+    },
+    {
+     "step": 5,
+     "text": "∴BG= $\\frac {1}{2}$ BE= $\\frac {1}{2}$ ×8=4，"
+    },
+    {
+     "step": 6,
+     "text": "∴ ${\\rm{A}}{\\rm{G}}=\\sqrt {{\\rm{A}}{\\rm{B}}{^{2}}-{\\rm{B}}{\\rm{G}}{^{2}}}=\\sqrt {5{^{2}}-4{^{2}}}=3$ ，"
+    },
+    {
+     "step": 7,
+     "text": "∵矩形ABCD，"
+    },
+    {
+     "step": 8,
+     "text": "∴∠EBH+∠ABG=90°，∠ABG+∠BAG=90°，"
+    },
+    {
+     "step": 9,
+     "text": "∴∠EBH=∠BAG，"
+    },
+    {
+     "step": 10,
+     "text": "∴△ABG∽△BEH，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $\\frac {{\\rm{A}}{\\rm{B}}}{{\\rm{E}}{\\rm{B}}}=\\frac {{\\rm{B}}{\\rm{G}}}{{\\rm{E}}{\\rm{H}}}=\\frac {{\\rm{A}}{\\rm{G}}}{{\\rm{B}}{\\rm{H}}}$ 即 $\\frac {5}{8}=\\frac {4}{{\\rm{E}}{\\rm{H}}}=\\frac {3}{{\\rm{B}}{\\rm{H}}}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "解之： ${\\rm{E}}{\\rm{H}}=\\frac {32}{5}，{\\rm{B}}{\\rm{H}}=\\frac {24}{5}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴CH=BC-BH= $8-\\frac {24}{5}=\\frac {16}{5}$ ；"
+    },
+    {
+     "step": 14,
+     "text": "在Rt△CEH中，"
+    },
+    {
+     "step": 15,
+     "text": "${\\rm{C}}{\\rm{E}}=\\sqrt {{\\rm{E}}{\\rm{H}}{^{2}}+{\\rm{C}}{\\rm{H}}{^{2}}}=\\sqrt {{\\left({\\frac {32}{5}}\\right)^{2}}+{\\left({\\frac {16}{5}}\\right)^{2}}}=\\frac {16}{5}\\sqrt {5}$ ."
+    },
+    {
+     "step": 16,
+     "text": "故答案为： $\\frac {16}{5}\\sqrt {5}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的角平分线、中线和高",
+    "knowledge_points": [
+     "三角形的角平分线、中线和高",
+     "矩形的性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:326199435e8d43948814895e5be2b219",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在 $ΔABC$ 中， $AC=6$ ， $BC=10$ ， ${\\tan}C=\\frac {3}{4}$ ，点 $D$ 是 $AC$ 边上的动点（不与点 $C$ 重合），过 $D$ 作 $DE\\bot BC$ ，垂足为 $E$ ，点 $F$ 是 $BD$ 的中点，连接 $EF$ ，设 $CD=x$ ， $ΔDEF$ 的面积为 $S$ ，则 $S$ 与 $x$ 之间的函数关系式为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$y=-\\frac {3}{25}x{^{2}}+\\frac {3}{2}x$",
+    "expected": "$y=-\\frac {3}{25}x{^{2}}+\\frac {3}{2}x$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵DE⊥BC，垂足为E，∴tan∠C= $\\frac {DE}{CE}$ = $\\frac {3}{4}$ ，CD=x，∴DE= $\\frac {3}{5}x$ ，CE= $\\frac {4}{5}x$ ，则BE=10－ $\\frac {4}{5}x$ ，∴S= $\\frac {1}{2}$S_{△}_{BED}= $\\frac {1}{4}$ （10－ $\\frac {4}{5}x$ ）• $\\frac {3}{5}x$"
+    },
+    {
+     "step": 2,
+     "text": "化简得： $y=-\\frac {3}{25}x{^{2}}+\\frac {3}{2}x$ ．"
+    },
+    {
+     "step": 3,
+     "text": "故答案为 $y=-\\frac {3}{25}x{^{2}}+\\frac {3}{2}x$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "三角形的角平分线、中线和高",
+    "knowledge_points": [
+     "三角形的角平分线、中线和高",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

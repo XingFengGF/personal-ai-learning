@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:cfeef127272840c38fc4a56f37ef46d0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知非零实数$$a$$、$$b$$满足$$\\left\\textbar{} 2a-4 \\right\\textbar+\\left\\textbar{} b+2 \\right\\textbar+\\sqrt{\\left( a-3 \\right){{b}^{2}}}+4=2a$$，则$$a+b$$等于 ．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$-1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$0$$"
+    },
+    {
+     "key": "C",
+     "text": "$$1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "方法一：由条件得$$a\\geqslant 3$$，原等式为$$\\left\\textbar{} b+2 \\right\\textbar+\\sqrt{\\left( a-3 \\right){{b}^{2}}}=0$$，$$a+b=1$$．  方法二：由题意$$(a-3){{b}^{2}}\\geqslant 0$$，∵$${{b}^{2}}\\geqslant 0$$，∴$$a-3\\geqslant 0$$，∴$$2a-4\\textgreater0$$，  ∴原式可化简为$$2a-4+\\textbar b+2\\textbar+\\sqrt{(a-3){{b}^{2}}}+4=2a$$，$$\\textbar b+2\\textbar+\\sqrt{(a-3){{b}^{2}}}=0$$，  ∴$$b+2=(a-3){{b}^{2}}=0$$，∴$$a=3$$，$$b=-2$$，选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二次根式的性质",
+    "knowledge_points": [
+     "二次根式的性质"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:17e3b8bacfc54d8b9c4ad89044a995c0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，在四边形 $ABCD$ 中， $\\angle BAD=130{}\\degree $ ， $\\angle B=\\angle D=90{}\\degree $ ，点 $E$ ， $F$ 分别是线段 $BC，DC$ 上的动点．当 $\\mathrm{△}AEF$ 的周长最小时，则 $∠EAF$ 的度数为多少度？​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$80{}\\degree $",
+    "values": [
+     "$80{}\\degree $"
+    ],
+    "expected": "$80{}\\degree $",
+    "reference": "$80{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：作出 $A$ 关于 $BC$ 和 $CD$ 的对称点 $A^{′}，A^{′′}$ ，连接 $A^{′}A^{′′}$ ，交 $BC$ 于点 $E$ ，交 $CD$ 于点 $F$ ，则 $A^{′}A^{′′}$ 即为 $\\mathrm{△}AEF$ 的周长最小值，作 $DA$ 延长线 $AH$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\because \\angle DAB=130{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle HAA^{′}=50{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore $  $\\angle AA^{′}E+\\angle A^{′′}=\\angle HAA^{′}=50{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "由折叠可知, $AE=A^{′}E，AF=A{^{^{′′}}}F$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle EA^{′}A=\\angle EAA^{′}$ ， $\\angle FAD=\\angle A^{′′}$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore \\angle EAA^{′}+\\angle A^{′′}AF=50{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle EAF=130{}\\degree -50{}\\degree =80{}\\degree $ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "轴对称的性质",
+    "knowledge_points": [
+     "轴对称的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

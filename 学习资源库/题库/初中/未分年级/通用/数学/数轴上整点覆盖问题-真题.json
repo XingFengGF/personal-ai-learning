@@ -1,0 +1,110 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:a3e7019f6ac94de2bbe662a43b633835",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在数轴上，坐标是整数的点称为``整点''．设数轴的单位长度是$$1$$厘米，在这个数轴上随意画出一条长为$$2008$$厘米的线段$$AB$$，则线段$$AB$$盖住的整点至少有．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2006$$个"
+    },
+    {
+     "key": "B",
+     "text": "$$2007$$个"
+    },
+    {
+     "key": "C",
+     "text": "$$2008$$个"
+    },
+    {
+     "key": "D",
+     "text": "$$2009$$个"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "当画的线段的两个端点都在整点上时，线段$$AB$$盖住$$2009$$个整点；当画的线段的两个端点都不在整点上时，线段$$AB$$盖住$$2008$$个整点；所以长为$$2008$$厘米的线段$$AB$$，至少可盖住数轴上$$2008$$个整点．  故选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "数轴上整点覆盖问题",
+    "knowledge_points": [
+     "数轴上整点覆盖问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:a3900fad478e44afb4fe93c5551e0a15",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "$$1000$$到$$9999$$之间有多少个整数四个数位上各不相同？．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$3024$$"
+    },
+    {
+     "key": "B",
+     "text": "$$4536$$"
+    },
+    {
+     "key": "C",
+     "text": "$$5040$$"
+    },
+    {
+     "key": "D",
+     "text": "$$6480$$"
+    },
+    {
+     "key": "E",
+     "text": "$$6561$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "$$1000$$到$$9999$$之间有多少个整数四个数位上各不相同？  这个问题可以改为``\\,''有多少四位正整数有四个不同的数，因为数字是$$1000$$到$$9999$$之间的四位整数，对于第一个数有$$9$$中选择，因为它不能是$$0$$，第二个数只有$$9$$种选择，因为它不同于第一个数，第三个数有$$8$$种选择，因为它不同于前两个数，第四个数有$$7$$种选择，因为它不同于前三个数，则$$9\\times 9\\times 8\\times 7=4536$$．  故选$$\\text{B}$$．  The question can be rephrased to \\textquotesingle How many four-digit positive integers have four distinct digits?\\textquotesingle, since numbers between $$1000$$ and $$9999$$ are four-digit integers. There are $$9$$ choices for the first number, since it cannot be $$0$$, there are only $$9$$ choices left for the second number since it must differ from the first, $$8$$ choices for the third number, since it must differ from the first two, and $$7$$ choices for the fourth number, since it must differ from all three. This means there are $$9\\times9\\times8\\times7=\\boxed{(\\text{B})4536}$$ integers between $$1000$$ and $$9999$$ with four distinct digits."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "数轴上整点覆盖问题",
+    "knowledge_points": [
+     "数轴上整点覆盖问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

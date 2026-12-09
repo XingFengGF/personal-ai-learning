@@ -1,0 +1,685 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:0b8335c08c5b4458993ae14ed74f01b6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系中，已知 $A\\left ({x{{}_{1}},y{{}_{1}}}\\right )$ ， $B\\left ({x{{}_{2}},y{{}_{2}}}\\right )$ ， $C\\left ({x{{}_{3}},y{{}_{3}}}\\right )$ ，那么可以得到线段 $BC$ 的中点 $M\\left ({\\frac {x{{}_{2}}+x{{}_{3}}}{2},\\frac {y{{}_{2}}+y{{}_{3}}}{2}}\\right )$ 和 $\\vartriangle ABC$ 的重心 $G\\left ({\\frac {x{{}_{1}}+x{{}_{2}}+x{{}_{3}}}{3},\\frac {y{{}_{1}}+y{{}_{2}}+y{{}_{3}}}{3}}\\right )$ ．根据以上信息解决如下问题：如图所示， 等边 $\\vartriangle ABC$ 的边长为 $2$ ， $M$ 是 $BC$ 的中点， $G$ 是 $\\vartriangle ABC$ 的重心．顶点 $B$ 在射线 $l{{}_{1}}:y=\\sqrt {3}x$ （ $y\\geqslant 0$ ，射线与 $x$ 轴正方向所成夹角为 $60{}^\\circ $ ）上，顶点 $C$ 在射线 $l{{}_{1}}$ 关于 $y$ 轴的对称射线 $l{{}_{2}}$ 上，顶点 $A$ 在边 $BC$ 的上方．(1)若设 $M\\left ({x,y}\\right )$ ，则求其横纵坐标 $x$ ， $y$ 满足的等量关系（不用写出 $x$ ， $y$ 的取值范围）．(2)若点B，C的横坐标分别为a，b；​​​​​​​‌①求出 $\\left |{a-b}\\right |$ 的取值范围；②求点B从原点开始运动时，当点C回到原点时，点G运动路径的长度．",
+   "options": [],
+   "answer": {
+    "value": "(1) $9x{^{2}}+y{^{2}}=3$(2)① $1\\leqslant \\left |{a-b}\\right |\\leqslant 2$ ；② $\\frac {4\\sqrt {3}}{3}$",
+    "values": [
+     "(1) $9x{^{2}}+y{^{2}}=3$(2)① $1\\leqslant \\left |{a-b}\\right |\\leqslant 2$ ；② $\\frac {4\\sqrt {3}}{3}$"
+    ],
+    "expected": "(1) $9x{^{2}}+y{^{2}}=3$(2)① $1\\leqslant \\left |{a-b}\\right |\\leqslant 2$ ；② $\\frac {4\\sqrt {3}}{3}$",
+    "reference": "(1) $9x{^{2}}+y{^{2}}=3$(2)① $1\\leqslant \\left |{a-b}\\right |\\leqslant 2$ ；② $\\frac {4\\sqrt {3}}{3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $l{{}_{1}}:y=\\sqrt {3}x$ ， $l{{}_{1}}$ 与 $l{{}_{2}}$ 关于y轴对称，"
+    },
+    {
+     "step": 2,
+     "text": "∴设 $l{{}_{1}}$ 上任意一点为 $\\left ({m,\\sqrt {3}m}\\right )$ ，则 $\\left ({-m,\\sqrt {3}m}\\right )$ 在 $l{{}_{2}}$ 上，"
+    },
+    {
+     "step": 3,
+     "text": "设 $l{{}_{2}}:y=kx\\left ({k\\ne 0}\\right )$ ，代入 $\\left ({-m,\\sqrt {3}m}\\right )$ 得： $\\sqrt {3}m=-km$ ，"
+    },
+    {
+     "step": 4,
+     "text": "解得： $k=-\\sqrt {3}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $l{{}_{2}}:y=-\\sqrt {3}x$ ，"
+    },
+    {
+     "step": 6,
+     "text": "设 $B\\left ({b,\\sqrt {3}b}\\right )$ ， $C\\left ({c,-\\sqrt {3}c}\\right )$ ，"
+    },
+    {
+     "step": 7,
+     "text": "则 $M\\left ({\\frac {b+c}{2},\\frac {\\sqrt {3}b-\\sqrt {3}c}{2}}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∵ $BC=\\sqrt {{\\left({b-c}\\right)^{2}}+3{\\left({b+c}\\right)^{2}}}=2$ ，"
+    },
+    {
+     "step": 9,
+     "text": "化简得： ${\\left({b-c}\\right)^{2}}+3{\\left({b+c}\\right)^{2}}=4$ ，"
+    },
+    {
+     "step": 10,
+     "text": "而 $x{{}_{M}}=\\frac {b+c}{2},y{{}_{M}}=\\frac {\\sqrt {3}\\left ({b-c}\\right )}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∴代入得： $12x{{}_{M}}{^{2}}+\\frac {4}{3}y{{}_{M}}{^{2}}=4$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $9x{{}_{M}}{^{2}}+y{{}_{M}}{^{2}}=3$ ，"
+    },
+    {
+     "step": 13,
+     "text": "即： $9x{^{2}}+y{^{2}}=3$ ．"
+    },
+    {
+     "step": 14,
+     "text": "（2）解：由 $9x{{}_{M}}{^{2}}+y{{}_{M}}{^{2}}=3$ ，"
+    },
+    {
+     "step": 15,
+     "text": "得 $9x{{}_{M}}{^{2}}=3-y{{}_{M}}{^{2}}\\geqslant 0$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $0\\leqslant y{{}_{M}}\\leqslant \\sqrt {3}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "联立 $\\begin{cases}9x{^{2}}+y{^{2}}=3\\\\y=\\pm \\sqrt {3}x\\end{cases}$ ，解得： $x=\\pm \\frac {1}{2}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $-\\frac {1}{2}\\leqslant x{{}_{M}}\\leqslant \\frac {1}{2}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $x{{}_{M}}{^{2}}\\leqslant \\frac {1}{4}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "而 $y{{}_{M}}{^{2}}=3-9x{{}_{M}}{^{2}}$ ，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $y{{}_{M}}{^{2}}\\geqslant \\frac {3}{4}$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $y{{}_{M}}\\geqslant \\frac {\\sqrt {3}}{2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\frac {\\sqrt {3}}{2}\\leqslant y{{}_{M}}\\leqslant \\sqrt {3}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "即： $\\frac {\\sqrt {3}}{2}\\leqslant \\frac {\\sqrt {3}\\left ({a-b}\\right )}{2}\\leqslant \\sqrt {3}$"
+    },
+    {
+     "step": 25,
+     "text": "∵ $a\\mathrm{\\geqslant }0,b\\leqslant 0$"
+    },
+    {
+     "step": 26,
+     "text": "∴ $\\left |{a-b}\\right |=a-b$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $1\\leqslant a-b\\leqslant 2$ ，"
+    },
+    {
+     "step": 28,
+     "text": "即 $1\\leqslant \\left |{a-b}\\right |\\leqslant 2$ ；"
+    },
+    {
+     "step": 29,
+     "text": "②∵ $\\vartriangle ABC$ 为等边三角形，"
+    },
+    {
+     "step": 30,
+     "text": "∴ $\\angle BAC=60{}^\\circ $ ，"
+    },
+    {
+     "step": 31,
+     "text": "∵点G是等边 $\\vartriangle ABC$ 重心，"
+    },
+    {
+     "step": 32,
+     "text": "∴点G也是等边 $\\vartriangle ABC$ 外心，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $\\angle BGC=2\\angle BAC=120{}^\\circ $ ， $GC=GB$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle GBC=\\angle GCB=\\frac {180{}^\\circ -120{}^\\circ }{2}=30{}^\\circ $ ，"
+    },
+    {
+     "step": 35,
+     "text": "∵ $\\angle BOx=60{}^\\circ $ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\angle BOy=30{}^\\circ $ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle COB=60{}^\\circ $ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\angle BGC+\\angle BOC=180{}^\\circ $ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴G、C、O、B四点共圆，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\angle GCB=\\angle BOG=30{}^\\circ $ ，而 $\\angle BOy=30{}^\\circ $ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴点G在y轴上，"
+    },
+    {
+     "step": 42,
+     "text": "当点B在原点时，如图："
+    },
+    {
+     "step": 44,
+     "text": "过点G作 $GM\\bot OC$ ，由 $GC=GB$"
+    },
+    {
+     "step": 45,
+     "text": "得： $BM=1$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴ $OG=\\frac {BM}{{\\cos}30{}^\\circ }=\\frac {2}{3}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 47,
+     "text": "当点B运动到 $BC\\bot y$ 轴时，如图："
+    },
+    {
+     "step": 49,
+     "text": "此时 $\\angle OBG^{′}=30{}^\\circ +60{}^\\circ =90{}^\\circ $ ，"
+    },
+    {
+     "step": 50,
+     "text": "∵在点B运动中， $BG$ 长度不变，则 $BG^{′}=BG=\\frac {2}{3}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∴ $OG^{′}=\\frac {BG^{′}}{\\sin 30{}^\\circ }=\\frac {4}{3}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∴此时运动路径为 $\\frac {4}{3}\\sqrt {3}-\\frac {2}{3}\\sqrt {3}=\\frac {2}{3}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 53,
+     "text": "当点C回到点O时路径仍为 $\\frac {2}{3}\\sqrt {3}$ ，"
+    },
+    {
+     "step": 54,
+     "text": "故整个运动路径为 $\\frac {4}{3}\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两点间的距离公式",
+    "knowledge_points": [
+     "两点间的距离公式",
+     "圆周角定理及推论",
+     "解直角三角形"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:06f45f0ae3d44a8cb329465a73f41559",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "在平面直角坐标系xOy中，直线L：y=kx+2k(k>0)与x轴交于点A，与y轴交于点B，与函数 $y=\\frac {m}{x}$ (x>0)的图象的交点P位于第一象限．(1)若点P的坐标为(1，6)，①求m的值及点A的坐标；​​​​​​​‌② $\\frac {PB}{PA}$ =；(2)直线h：y=2kx-2与y轴交于点C，与直线L_{1}交于点Q，若点P的横坐标为1，①写出点P的坐标(用含k的式子表示)；②当PQ⩽PA时，求m的取值范围．",
+   "options": [],
+   "answer": {
+    "value": "（1）①6；（−2，0）② $\\frac {1}{3}$ ；（2）①P（1，3k）②m⩾3",
+    "values": [
+     "（1）①6；（−2，0）② $\\frac {1}{3}$ ；（2）①P（1，3k）②m⩾3"
+    ],
+    "expected": "（1）①6；（−2，0）② $\\frac {1}{3}$ ；（2）①P（1，3k）②m⩾3",
+    "reference": "（1）①6；（−2，0）② $\\frac {1}{3}$ ；（2）①P（1，3k）②m⩾3"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①令y＝0，则kx＋2k＝0，"
+    },
+    {
+     "step": 2,
+     "text": "∵k＞0，解得x＝−2，"
+    },
+    {
+     "step": 3,
+     "text": "∴点A的坐标为（−2，0），"
+    },
+    {
+     "step": 4,
+     "text": "∵点P的坐标为（1，6），"
+    },
+    {
+     "step": 5,
+     "text": "∴m＝1×6＝6；"
+    },
+    {
+     "step": 6,
+     "text": "②∵直线l_{1}：y＝kx＋2k（k＞0）函数 $y=\\frac {m}{x}$ （x＞0）的图象的交点P，且P（1，6），"
+    },
+    {
+     "step": 7,
+     "text": "∴6＝k＋2k，解得k＝2，"
+    },
+    {
+     "step": 8,
+     "text": "∴y＝2x＋4，"
+    },
+    {
+     "step": 9,
+     "text": "令x＝0，则y＝4，"
+    },
+    {
+     "step": 10,
+     "text": "∴B（0，4），"
+    },
+    {
+     "step": 11,
+     "text": "∵点A的坐标为（−2，0），"
+    },
+    {
+     "step": 12,
+     "text": "∴PA＝ $\\sqrt {(1+2){^{2}}+6{^{2}}}=3\\sqrt {5}$ ，PB＝ $\\sqrt {1{^{2}}+(6-4){^{2}}}=\\sqrt {5}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $\\frac {PB}{PA}$ = $\\frac {\\sqrt {5}}{3\\sqrt {5}}=\\frac {1}{3}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "故答案为 $\\frac {1}{3}$ ；"
+    },
+    {
+     "step": 15,
+     "text": "（2）①把x＝1代入y＝kx＋2k得y＝3k，"
+    },
+    {
+     "step": 16,
+     "text": "∴P（1，3k）；"
+    },
+    {
+     "step": 17,
+     "text": "②由题意得，kx＋2k＝2kx−2，"
+    },
+    {
+     "step": 18,
+     "text": "解得x＝2＋ $\\frac {2}{k}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴点Q的横坐标为2＋ $\\frac {2}{k}$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵2＋ $\\frac {2}{k}$ ＞1（k＞0），"
+    },
+    {
+     "step": 21,
+     "text": "∴点Q在点P的右侧，"
+    },
+    {
+     "step": 22,
+     "text": "如图，分别过点P、Q作PM⊥x轴于M，QN⊥x轴于N，则点M、点N的横坐标为1，2＋ $\\frac {2}{k}$ ，"
+    },
+    {
+     "step": 24,
+     "text": "若PQ＝PA，则 $\\frac {PQ}{PA}$ ＝1，"
+    },
+    {
+     "step": 25,
+     "text": "∴ $\\frac {PQ}{PA}$ ＝ $\\frac {MN}{MA}$ ＝1，"
+    },
+    {
+     "step": 26,
+     "text": "∴MN＝MA，"
+    },
+    {
+     "step": 27,
+     "text": "∴2＋ $\\frac {2}{k}$ −1＝3，解得k＝1，"
+    },
+    {
+     "step": 28,
+     "text": "∵MA＝3，"
+    },
+    {
+     "step": 29,
+     "text": "∴当 $\\frac {PQ}{PA}$ ＝ $\\frac {MN}{MA}$ ⩽1时，k⩾1，"
+    },
+    {
+     "step": 30,
+     "text": "∴m＝3k⩾3，"
+    },
+    {
+     "step": 31,
+     "text": "∴当PQ⩽PA时，m⩾3．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两点间的距离公式",
+    "knowledge_points": [
+     "两点间的距离公式",
+     "反比例函数综合",
+     "待定系数法求一次函数解析式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:670eca6d513f439db328f9ae3af5a449",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图，抛物线 $y{{}_{1}}=(x-a)(x-a-4)$ 与x轴交于A，B两点（点A在点B的左侧），平行于y轴的直线l过点 $Q(-2,0)$ ，与抛物线 $y{{}_{1}}$ 交于点P．（1）直接写出 $AB$ 的长，并求当 $a=1$ 时抛物线 $y{{}_{1}}$ 的对称轴．（2）将抛物线 $y{{}_{1}}$ 向右平移1个单位得到抛物线 $y{{}_{2}}$ ，向右平移2个单位得到抛物线 $y{{}_{3}}$ ，…，向右平移 $n-1$ （n为正整数）个单位得到抛物线 $y{{}_{n}}$ ，抛物线 $y{{}_{2}}$ 与直线l交于点Q．①直线l与所有抛物线的交点个数为，所有抛物线的顶点所在直线是；​​​​​​​‌②当 $a=-3$ 时，抛物线 $y{{}_{n}}$ 与直线l交于点R，若四边形 $PARB$ 的面积为70，求n的值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $AB=4$ ，对称轴 $x=3$ ；（2）①n， $y=-4$ ；②6．",
+    "values": [
+     "（1） $AB=4$ ，对称轴 $x=3$ ；（2）①n， $y=-4$ ；②6．"
+    ],
+    "expected": "（1） $AB=4$ ，对称轴 $x=3$ ；（2）①n， $y=-4$ ；②6．",
+    "reference": "（1） $AB=4$ ，对称轴 $x=3$ ；（2）①n， $y=-4$ ；②6．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1） $\\because $ 抛物线 $y{{}_{1}}=(x-a)(x-a-4)$ 与x轴交于A，B两点"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore A(a，{\\rm{0}})B(a+4，{\\rm{0}})$"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore AB=4$"
+    },
+    {
+     "step": 4,
+     "text": "当 $a=1$ 时 $A(1，{\\rm{0}})B(5，{\\rm{0}})$"
+    },
+    {
+     "step": 5,
+     "text": "抛物线 $y{{}_{1}}$ 的对称轴 $x=3$"
+    },
+    {
+     "step": 6,
+     "text": "（2）①因为抛物线图象开口向上，无限延申，故每个抛物线图象都与直线l有一个交点，"
+    },
+    {
+     "step": 7,
+     "text": "所以直线l与所有抛物线的交点个数为n个，"
+    },
+    {
+     "step": 8,
+     "text": "每个抛物线的顶点都由抛物线 $y{{}_{1}}$ 的顶点 $(a+2，-{\\rm{4}})$ 向右移动，故这些顶点都在直线 $y=-4$ 上，"
+    },
+    {
+     "step": 9,
+     "text": "故答案为：n， $y=-4$ ；"
+    },
+    {
+     "step": 10,
+     "text": "② $S{{}_{\\square PARB}}=S{{}_{\\vartriangle ABR}}+S{{}_{\\vartriangle ABP}}=\\frac {1}{2}\\cdot AB\\cdot OR+\\frac {1}{2}\\cdot AB\\cdot OP$"
+    },
+    {
+     "step": 11,
+     "text": "$=\\frac {1}{2}\\cdot AB\\cdot (OR+OP)$"
+    },
+    {
+     "step": 12,
+     "text": "$=70$"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\frac {1}{2}\\times 4\\times PR=70$"
+    },
+    {
+     "step": 14,
+     "text": "$PR=35$"
+    },
+    {
+     "step": 15,
+     "text": "当 $x{\\rm{=}}-{\\rm{2}}$ ， $a=-3$ 时，"
+    },
+    {
+     "step": 16,
+     "text": "$y{{}_{1}}=(-2-a)(-2-a-4)=(-2-a)(-6-a){\\rm{=}}a{^{2}}+8a+12$"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore P(-2，{\\rm{-}}{\\rm{3}})$"
+    },
+    {
+     "step": 18,
+     "text": "$y{{}_{{\\rm{1}}}}=(x-a-2){^{2}}-4$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$y{{}_{{\\rm{n}}}}=(x-a-2-n{\\rm{+}}{\\rm{1}}){^{2}}-4$"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore R(-2，n{^{{\\rm{2}}}}-4)$"
+    },
+    {
+     "step": 21,
+     "text": "$PR=n{^{{\\rm{2}}}}-4{\\rm{+}}{\\rm{3}}=35$"
+    },
+    {
+     "step": 22,
+     "text": "解得 $n{{}_{1}}={\\rm{6}}，n{{}_{2}}=-6$ （舍去）"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore n={\\rm{6}}$"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两点间的距离公式",
+    "knowledge_points": [
+     "两点间的距离公式",
+     "二次函数的综合",
+     "几何问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:9da11ba705654bc18b0f9f562bd51353",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "综合与探究：如图，在平面直角坐标系中，已知直线 $y=\\frac {1}{2}x-2$ 与 ${\\rm \\mathit{x}}$ 轴交于点 ${\\rm \\mathit{A}}$ ，与 ${\\rm \\mathit{y}}$ 轴交于点 ${\\rm \\mathit{C}}$ ，过 ${\\rm \\mathit{A}，\\mathit{C}}$ 两点的抛物线 $y=ax{^{2}}+bx+c\\left ({a\\ne 0}\\right )$ 与 ${\\rm \\mathit{x}}$ 轴的另一个交点为点 $B(-1{\\rm{，}}0)$ ，点 ${\\rm \\mathit{P}}$ 是抛物线位于第四象限图象上的动点，过点 ${\\rm \\mathit{P}}$ 分别作 ${\\rm \\mathit{x}}$ 轴和 ${\\rm \\mathit{y}}$ 轴的平行线，分别交直线 $AC$ 于点 ${\\rm \\mathit{E}}$ ，点 ${\\rm \\mathit{F}}$ ．(1)求抛物线的解析式；​​​​​​​‌(2)点 ${\\rm \\mathit{D}}$ 是 ${\\rm \\mathit{x}}$ 轴上的任意一点，若 $\\vartriangle ACD$ 是以 $AC$ 为腰的等腰三角形，请直接写出点 ${\\rm \\mathit{D}}$ 的坐标；(3)当 $EF=AC$ 时，求点 ${\\rm \\mathit{P}}$ 的坐标；(4)在（3）的条件下，若点 ${\\rm \\mathit{N}}$ 是 ${\\rm \\mathit{y}}$ 轴上的一个动点，过点 ${\\rm \\mathit{N}}$ 作抛物线对称轴的垂线，垂足为 ${\\rm \\mathit{M}}$ ，连接 $NA{\\rm{，}}MP$ ，则 $NA+MP$ 的最小值为．",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=\\frac {1}{2}x{^{2}}-\\frac {3}{2}x-2$(2) $D{{}_{1}}\\left ({-4{\\rm{,}}0}\\right ),D{{}_{2}}\\left ({4+2\\sqrt {5}{\\rm{,}}0}\\right ),D{{}_{3}}\\left ({4-2\\sqrt {5}{\\rm{,}}0}\\right )$(3) $P\\left ({2，-3}\\right )$(4) $\\frac {3\\sqrt {13}}{2}$",
+    "values": [
+     "(1) $y=\\frac {1}{2}x{^{2}}-\\frac {3}{2}x-2$(2) $D{{}_{1}}\\left ({-4{\\rm{,}}0}\\right ),D{{}_{2}}\\left ({4+2\\sqrt {5}{\\rm{,}}0}\\right ),D{{}_{3}}\\left ({4-2\\sqrt {5}{\\rm{,}}0}\\right )$(3) $P\\left ({2，-3}\\right )$(4) $\\frac {3\\sqrt {13}}{2}$"
+    ],
+    "expected": "(1) $y=\\frac {1}{2}x{^{2}}-\\frac {3}{2}x-2$(2) $D{{}_{1}}\\left ({-4{\\rm{,}}0}\\right ),D{{}_{2}}\\left ({4+2\\sqrt {5}{\\rm{,}}0}\\right ),D{{}_{3}}\\left ({4-2\\sqrt {5}{\\rm{,}}0}\\right )$(3) $P\\left ({2，-3}\\right )$(4) $\\frac {3\\sqrt {13}}{2}$",
+    "reference": "(1) $y=\\frac {1}{2}x{^{2}}-\\frac {3}{2}x-2$(2) $D{{}_{1}}\\left ({-4{\\rm{,}}0}\\right ),D{{}_{2}}\\left ({4+2\\sqrt {5}{\\rm{,}}0}\\right ),D{{}_{3}}\\left ({4-2\\sqrt {5}{\\rm{,}}0}\\right )$(3) $P\\left ({2，-3}\\right )$(4) $\\frac {3\\sqrt {13}}{2}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵直线 $y=\\frac {1}{2}x-2$ 与 ${\\rm \\mathit{x}}$ 轴交于点 ${\\rm \\mathit{A}}$ ，与 ${\\rm \\mathit{y}}$ 轴交于点 ${\\rm \\mathit{C}}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴当 $y=0$ 时， $x=4$ ，即 $A\\left ({4,0}\\right )$ ；当 $x=0$ 时， $y{\\rm{=}}-{{2}}$ ，即 $C\\left ({0,-2}\\right )$ ；"
+    },
+    {
+     "step": 3,
+     "text": "∵ $B(-1{\\rm{，}}0)$ ，∴设抛物线的解析式为 $y=a\\left ({x+1}\\right )\\left ({x-4}\\right )\\left ({a\\ne 0}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "把 $C\\left ({0,-2}\\right )$ 代入可得 $-2=a\\left ({0+1}\\right )\\left ({0-4}\\right )$ ，解得 $a=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $y=\\frac {1}{2}\\left ({x+1}\\right )\\left ({x-4}\\right )=\\frac {1}{2}x{^{2}}-\\frac {3}{2}x-2$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴抛物线的解析式为 $y=\\frac {1}{2}x{^{2}}-\\frac {3}{2}x-2$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解：∵ $A\\left ({4,0}\\right )$ ， $C\\left ({0,-2}\\right )$ ，∴ $OC=2,OA=4$ ,∴ $AC=\\sqrt {OC{^{2}}+AB{^{2}}}=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "如图：当 $CD{{}_{1}}=AC=2\\sqrt {5},OC\\bot AD{{}_{1}}$ ，∴ $OD{{}_{1}}=OA=4$ ,即 $D{{}_{1}}\\left ({-4{\\rm{,}}0}\\right )$ ；"
+    },
+    {
+     "step": 9,
+     "text": "如图：当 $AD{{}_{2}}=AC=2\\sqrt {5}$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $OD{{}_{2}}=AD{{}_{2}}-AC=2\\sqrt {5}-4$ ,即 $D{{}_{2}}\\left ({4-2\\sqrt {5}{\\rm{,}}0}\\right )$ ；"
+    },
+    {
+     "step": 11,
+     "text": "如图：当 $AD{{}_{3}}=AC=2\\sqrt {5}$ ，∴ $OD{{}_{3}}=AD{{}_{3}}+AC=2\\sqrt {5}+4$ ,即 $D{{}_{2}}\\left ({4-2\\sqrt {5}{\\rm{,}}0}\\right )$ ；"
+    },
+    {
+     "step": 12,
+     "text": "综上，点 ${\\rm \\mathit{D}}$ 的坐标为 $D{{}_{1}}\\left ({-4{\\rm{,}}0}\\right ),D{{}_{2}}\\left ({4+2\\sqrt {5}{\\rm{,}}0}\\right ),D{{}_{3}}\\left ({4-2\\sqrt {5}{\\rm{,}}0}\\right )$ ；"
+    },
+    {
+     "step": 14,
+     "text": "（3）解：如图：∵ $PE{\\rm{/\\mskip-4mu/}}x$ 轴，∴ $\\angle PEA=\\angle OAC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵ $PF\\mathrm{/\\mskip-4mu/}y$ 轴，∴ $\\angle PFE=\\angle OCA$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $EF=AC$ ，∴ $\\vartriangle AOC≌\\vartriangle EPF\\left ({{\\rm{A}}{\\rm{S}}{\\rm{A}}}\\right )$ ,∴ $PF=OC=2$ ,"
+    },
+    {
+     "step": 17,
+     "text": "∵设 $P\\left ({m,\\frac {1}{2}m{^{2}}-\\frac {3}{2}m-2}\\right )\\left ({0<m<4}\\right )$ ，则 $F\\left ({m,\\frac {1}{2}m-2}\\right )$ ,"
+    },
+    {
+     "step": 18,
+     "text": "∴ $PF=\\frac {1}{2}m-2-\\left ({\\frac {1}{2}m{^{2}}-\\frac {3}{2}m-2}\\right )=-\\frac {1}{2}m{^{2}}+2m$ ，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $-\\frac {1}{2}m{^{2}}+2m=2$ ，解得 $m=2$ （负值舍去），"
+    },
+    {
+     "step": 20,
+     "text": "当 $m=2$ 时， $\\frac {1}{2}\\times 2{^{2}}-\\frac {3}{2}\\times 3-2=-3$ ，∴ $P\\left ({2，-3}\\right )$ ；"
+    },
+    {
+     "step": 21,
+     "text": "（4）解： ∵抛物线的解析式为 $y=\\frac {1}{2}x{^{2}}-\\frac {3}{2}x-2$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴抛物线的对称轴为直线 $x=\\frac {3}{2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "如图：将线段 $NA$ 向右平移 $\\frac {3}{2}$ 单位得到 $MG$ ,"
+    },
+    {
+     "step": 24,
+     "text": "∴四边形 $MNAG$ 是平行四边形，∴ $NA=MG,AG=MN=\\frac {3}{2}$ ,即 $G\\left ({\\frac {11}{2}，0}\\right )$ ,"
+    },
+    {
+     "step": 25,
+     "text": "作 $P\\left ({2，-3}\\right )$ 关于对称轴 $x=\\frac {3}{2}$ 的点 $P{{}_{1}}\\left ({1,-3}\\right )$ ,则 $MP=MP{{}_{1}}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $P{{}_{1}}G=\\sqrt {{\\left({1-\\frac {11}{2}}\\right)^{2}}+{\\left({-3-0}\\right)^{2}}}=\\frac {3\\sqrt {13}}{2}$ ,"
+    },
+    {
+     "step": 27,
+     "text": "∵ $NA+MP=MG+MP{{}_{1}}\\mathrm{\\geqslant }P{{}_{1}}G=\\frac {3\\sqrt {13}}{2}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "∴ $NA+MP$ 的最小值为 $\\frac {3\\sqrt {13}}{2}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "两点间的距离公式",
+    "knowledge_points": [
+     "两点间的距离公式",
+     "二次函数的综合",
+     "全等三角形的判定与性质",
+     "二次函数的对称"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

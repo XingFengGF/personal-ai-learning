@@ -1,0 +1,571 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2bd53257ac2a48d4b3d984865a2499e8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "单项式 $5x{^{m}}y{^{5}}$ 与 $\\frac {1}{2}x{^{6}}y{^{2n+1}}$ 是同类项，则 $m-2n=$．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2",
+    "expected": "2"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解∶∵单项式 $5x{^{m}}y{^{5}}$ 与  $\\frac {1}{2}x{^{6}}y{^{2n+1}}$ 是同类项，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $m=6$ 且 $2n+1=5$ ，"
+    },
+    {
+     "step": 3,
+     "text": "解得 $m=6$ 且 $n\\mathrm{=}2$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $m-2n=6-2\\times 2=2$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值",
+     "同类项"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bd3a662224f14c0d9c9219e27f513d06",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知 $\\left ({x{^{2}}-2}\\right )\\left ({x{^{3}}+mx}\\right )$ 的结果中不含 $x{^{3}}$ 项，(1)求 $m$ 的值；​​​​​​​‌(2)在（1）的条件下，求 $\\left ({m+1}\\right )\\left ({m{^{2}}-m+1}\\right )$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $m=2$ ；(2) $9$ ．",
+    "values": [
+     "(1) $m=2$ ；(2) $9$ ．"
+    ],
+    "expected": "(1) $m=2$ ；(2) $9$ ．",
+    "reference": "(1) $m=2$ ；(2) $9$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：原式 $=x{^{2}}\\mathrm{•}x{^{3}}+x{^{2}}\\mathrm{•}mx-2\\mathrm{•}x{^{3}}-2\\mathrm{•}mx$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$=x{^{5}}+mx{^{3}}-2x{^{3}}-2mx$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$=x{^{5}}+(m-2)x{^{3}}-2mx$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because $  $\\left ({x{^{2}}-2}\\right )\\left ({x{^{3}}+mx}\\right )$ 的结果中不含 $x{^{3}}$ 项，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore m-2=0$ ，"
+    },
+    {
+     "step": 6,
+     "text": "解得， $m=2$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（2）解： $\\left ({m+1}\\right )\\left ({m{^{2}}-m+1}\\right )$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$=m\\mathrm{•}m{^{2}}-m\\mathrm{•}m+m+m{^{2}}-m+1$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$=m{^{3}}+1$ ，"
+    },
+    {
+     "step": 10,
+     "text": "当 $m=2$ 时，原式 $=2{^{3}}+1=9$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值",
+     "多项式乘多项式"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fb6c4cf5bb20478e935c8e565fbe4c9d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知 $|x|=5$ ， $|y|=2$ ，且 $|x+y|=-x-y$ ，则 $x-y$ 的值为（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$+3$ 和 $-3$"
+    },
+    {
+     "key": "B",
+     "text": "$\\pm 3$ 或 $\\pm 7$"
+    },
+    {
+     "key": "C",
+     "text": "$-3$ 或7"
+    },
+    {
+     "key": "D",
+     "text": "$-3$ 或 $-7$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵ $|x|=5$ ， $|y|=2$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $x=\\pm 5$ ， $y=\\pm 2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $|x+y|=-x-y=-\\left ({x+y}\\right )$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $x+y\\leqslant 0$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $x=-5$ ， $y=2$ 或 $x=-5$ ， $y{\\rm{=}}-{{2}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "当 $x=-5$ ， $y=2$ 时， $x-y=-5-2=-7$ ，"
+    },
+    {
+     "step": 7,
+     "text": "当 $x=-5$ ， $y{\\rm{=}}-{{2}}$ 时， $x-y=-5-\\left ({-2}\\right )=-3$ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $x-y$ 的值为 $-7$ 或 $-3$ ．"
+    },
+    {
+     "step": 9,
+     "text": "故此题答案为D."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值",
+     "化简绝对值",
+     "绝对值方程"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2a16c47d3d314f3ba0470e357da0169b",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "2024年10月30日，神舟十九号载人飞船发射取得成功，星辰大海，皆是征途．浩瀚宇宙又迎来了新鲜血脉．数学课上，张老师给出一个新定义：已知 $\\mathrm{A}$ ， $B$ 两个整式，如果 $2A+B=30$ ，那么 $\\mathrm{A}$ 叫作 $B$ 的“神舟式”．（1）若 $A=x+3$ ， $B=3x-1$ ，当 $x=5$ 时，求 $2A+B$ 的值，并判断此时 $\\mathrm{A}$ 是否为 $B$ 的“神舟式”；​​​​​​​‌（2）若 $A=-3x+3$ ， $B=6x+24$ ，小宁说“无论 $x$ 的值为多少， $\\mathrm{A}$ 都是 $B$ 的‘神舟式’”，小宁的说法正确吗？请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1） $30$ ， $\\mathrm{A}$ 是 $B$ 的“神舟式”；（2）说法正确，理由见详解．",
+    "values": [
+     "（1） $30$ ， $\\mathrm{A}$ 是 $B$ 的“神舟式”；（2）说法正确，理由见详解．"
+    ],
+    "expected": "（1） $30$ ， $\\mathrm{A}$ 是 $B$ 的“神舟式”；（2）说法正确，理由见详解．",
+    "reference": "（1） $30$ ， $\\mathrm{A}$ 是 $B$ 的“神舟式”；（2）说法正确，理由见详解．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：  $2A+B=2(x+3)+3x-1$"
+    },
+    {
+     "step": 2,
+     "text": "$=2x+6+3x-1$"
+    },
+    {
+     "step": 3,
+     "text": "$=5x+5$ ，"
+    },
+    {
+     "step": 4,
+     "text": "当 $x=5$ 时，原式 $=5\\times 5+5=30$ ，"
+    },
+    {
+     "step": 5,
+     "text": "所以此时 $\\mathrm{A}$ 是 $B$ 的“神舟式”；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解： $2A+B=2(-3x+3)+6x+24$"
+    },
+    {
+     "step": 7,
+     "text": "$=-6x+6+6x+24$"
+    },
+    {
+     "step": 8,
+     "text": "$=30$ ．"
+    },
+    {
+     "step": 9,
+     "text": "$2A+B$ 的值为30，和 $x$ 的取值无关，"
+    },
+    {
+     "step": 10,
+     "text": "所以小宁的说法正确．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值",
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:6fec44c37b5248a0bfcd522f74a66037",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知 $a-2b=2$ ，则 $2a-4b-5$ 的值是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-1$",
+    "expected": "$-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $a-2b=2$ ，"
+    },
+    {
+     "step": 2,
+     "text": "故 $2a-4b-5=2\\left ({a-2b}\\right )-5=4-5=-1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:b3c6c5f9cdc64f048c771a9bd60df768",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知 $\\left |{x}\\right |=3$ ， $y=-\\left ({-2}\\right )$ ，求 $x+y$ 的值.​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "5或 $-1$",
+    "values": [
+     "5或 $-1$"
+    ],
+    "expected": "5或 $-1$",
+    "reference": "5或 $-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\because |x|=3$ ， $y=-\\left ({-2}\\right )$ ，"
+    },
+    {
+     "step": 2,
+     "text": "$\\therefore x=\\pm 3$ ， $y=2$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore $ 当 $x=3$ ，  $y=2$ 时， $x+y=3+2=5$ ．"
+    },
+    {
+     "step": 4,
+     "text": "当 $x=-3$ ，  $y=2$ 时， $x+y=-3+2=-1$ ．"
+    },
+    {
+     "step": 5,
+     "text": "综上所述： $x+y$ 的值为5或 $-1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值",
+     "绝对值的定义及求一个数的绝对值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:89ca685a8c4f44aa990854ddae71d0fd",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "若m，n为相反数，则 $m+\\left ({-2023}\\right )+n$  为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$-2023$",
+    "expected": "$-2023$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：因为m，n为相反数，"
+    },
+    {
+     "step": 2,
+     "text": "所以 $m+n=0$ ，"
+    },
+    {
+     "step": 3,
+     "text": "所以 $m+\\left ({-2023}\\right )+n=m+n+\\left ({-2023}\\right )=0+\\left ({-2023}\\right )=-2023$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值",
+     "相反数的定义及求一个数的相反数"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:e922e023db344e23a27a1274e41470e4",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "已知a是 $-5$ 的相反数，b比最小的正整数大4．c是倒数等于它本身的数，则 $a+b+c$ 是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "9或 $11$",
+    "expected": "9或 $11$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意知， $a=-\\left ({-5}\\right )=5$ ， $b=1+4=5$ ， $c=\\pm 1$ ，"
+    },
+    {
+     "step": 2,
+     "text": "当 $a=5$ ， $b=5$ ， $c=1$ 时， $a+b+c=5+5+1=11$ ；"
+    },
+    {
+     "step": 3,
+     "text": "当 $a=5$ ， $b=5$ ， $c=-1$ 时， $a+b+c=5+5-1=9$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值",
+     "相反数的定义及求一个数的相反数",
+     "倒数"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:354f03b0dd6d47cf9d8acf8c09c25894",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知代数式 $A=3x{^{2}}-x+1$ ，马小虎同学在做整式加减运算时，误将“ $A-B$ ”看成“ $A+B$ ”了，计算的结果是 $2x{^{2}}-3x-2$ ．（1）请你帮马小虎同学求出正确的结果；​​​​​​​‌（2）x是最大的负整数，将x代入（1）问的结果求值．",
+   "options": [],
+   "answer": {
+    "value": "（1） $4x{^{2}}+x+4$（2）7",
+    "values": [
+     "（1） $4x{^{2}}+x+4$（2）7"
+    ],
+    "expected": "（1） $4x{^{2}}+x+4$（2）7",
+    "reference": "（1） $4x{^{2}}+x+4$（2）7"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：根据题意知： $A=3x{^{2}}-x+1$ ， $A+B=2x{^{2}}-3x-2$"
+    },
+    {
+     "step": 2,
+     "text": "$B=\\left ({A+B}\\right )-A$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\left ({2x{^{2}}-3x-2}\\right )-\\left ({3x{^{2}}-x+1}\\right )$"
+    },
+    {
+     "step": 4,
+     "text": "$=2x{^{2}}-3x-2-3x{^{2}}+x-1$"
+    },
+    {
+     "step": 5,
+     "text": "$=-x{^{2}}-2x-3$ ，"
+    },
+    {
+     "step": 6,
+     "text": "则 $A-B=\\left ({3x{^{2}}-x+1}\\right )-\\left ({-x{^{2}}-2x-3}\\right )$"
+    },
+    {
+     "step": 7,
+     "text": "$=3x{^{2}}-x+1+x{^{2}}+2x+3$"
+    },
+    {
+     "step": 8,
+     "text": "$=4x{^{2}}+x+4$ ；"
+    },
+    {
+     "step": 9,
+     "text": "（2）∵x是最大的负整数，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $x=-1$ ，"
+    },
+    {
+     "step": 11,
+     "text": "则原式 $=4\\times {\\left({-1}\\right)^{2}}+\\left ({-1}\\right )+4$"
+    },
+    {
+     "step": 12,
+     "text": "$=4-1+4$"
+    },
+    {
+     "step": 13,
+     "text": "$=7$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "代数式求值",
+    "knowledge_points": [
+     "代数式求值",
+     "对有理数概念的理解",
+     "整式的加减"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

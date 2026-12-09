@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:607f0eccb7594bba808621281385dccf",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "在一家水果店，小明买了$$1$$斤苹果，$$4$$斤西瓜，$$2$$斤橙子，$$1$$斤葡萄，共付$$27.6$$元；小惠买了$$2$$斤苹果，$$6$$斤西瓜，$$2$$斤橙子，$$2$$斤葡萄，共付$$32.2$$元，则买$$1$$斤西瓜和$$1$$斤橙子需付（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$16$$元"
+    },
+    {
+     "key": "B",
+     "text": "$$14.8$$元"
+    },
+    {
+     "key": "C",
+     "text": "$$11.5$$元"
+    },
+    {
+     "key": "D",
+     "text": "$$10.7$$元"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设$$1$$斤苹果$$x$$元，$$1$$斤西瓜$$y$$元，$$1$$斤橙子$$z$$元，$$1$$斤葡萄$$w$$元．  由题意，得$$\\left { \\begin{matrix}x+4y+2z+w=27.6\\&①    2x+6y+2z+2w=32.2 \\&②  \\end{matrix} \\right.\\begin{matrix}     \\end{matrix}$$，  $$2\\times $$①$$-$$②，得$$2y+2z=23$$，  ∴$$y+z=11.5$$．  答：买$$1$$斤西瓜和$$1$$斤橙子需付$$11.5$$元．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二元一次方程组的经济问题",
+    "knowledge_points": [
+     "二元一次方程组的经济问题"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

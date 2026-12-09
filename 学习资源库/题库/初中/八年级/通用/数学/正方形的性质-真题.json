@@ -1,0 +1,620 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:2e4f34b1c1f14863b4d67982a8ccab71",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "正方形 $ABCD$ ，点E是线段 $CD$ 上一点，作射线 $BE$ ，交 $AC$ 于点F， $\\angle CBE=α\\left ({0{}\\degree <α<45{}\\degree }\\right )$ ．点A关于射线 $BE$ 的对称点为点G，连接 $BG$ ， $CG$ ，线段 $AG$ 与 $BE$ ， $BC$ 分别交于点P，Q．（1）①补全图形；​​​​​​​‌②求 $\\angle AGC$ 的度数；（2）延长 $GC$ 交射线 $BF$ 于点H，连接 $AH$ ，若 $PF=CF$ ，用等式表示 $BQ$ ， $CH$ ， $AG$ 的数量关系，并证明．",
+   "options": [],
+   "answer": {
+    "value": "（1）①见详解；② $45{}\\degree $（2） $AG=2\\sqrt {2}BQ+\\sqrt {2}CH$ ，见详解",
+    "values": [
+     "（1）①见详解；② $45{}\\degree $（2） $AG=2\\sqrt {2}BQ+\\sqrt {2}CH$ ，见详解"
+    ],
+    "expected": "（1）①见详解；② $45{}\\degree $（2） $AG=2\\sqrt {2}BQ+\\sqrt {2}CH$ ，见详解",
+    "reference": "（1）①见详解；② $45{}\\degree $（2） $AG=2\\sqrt {2}BQ+\\sqrt {2}CH$ ，见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：①补全图形如下；"
+    },
+    {
+     "step": 3,
+     "text": "② $\\because $ 点 $\\mathrm{A}$ ， $G$ 关于射线 $BE$ 对称，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore AG\\bot BE$ ， $AP=GP$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore AB=BG$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle BAP=\\angle BGP$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because $ 四边形 $ABCD$ 为正方形，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle CBE+\\angle ABE=90{}\\degree $ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\because \\angle BAP+\\angle ABE=180{}\\degree -\\angle APB=90{}\\degree $ ，"
+    },
+    {
+     "step": 10,
+     "text": "$\\therefore \\angle BAP=\\angle CBE=α$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle BGP=\\angle BAP=α$ ，"
+    },
+    {
+     "step": 12,
+     "text": "$\\therefore \\angle CBG=180{}\\degree -\\angle BPG-\\angle BGP-\\angle CBE=90{}\\degree -2α$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\because BC=AB=BG$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle BGC=\\angle BCG=(180{}\\degree -\\angle CBG)\\div 2=α+45{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle AGC=\\angle BGC-\\angle BGP=45{}\\degree $ ；"
+    },
+    {
+     "step": 16,
+     "text": "（2）解： $AG=2\\sqrt {2}BQ+\\sqrt {2}CH$ ，"
+    },
+    {
+     "step": 17,
+     "text": "理由：如图，连接 $BD$ 交 $AC$ 于点 $O$ ，连接 $OP$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because AP=PG$ ， $AO=OC$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore PO\\mathrm{/\\mskip-4mu/}GC$ ， $GC=2PO$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore \\angle APO=\\angle AGC=45{}\\degree $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\angle OPF=90{}\\degree -\\angle APO=45{}\\degree $ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\because $  $∠ACD=\\frac {1}{2}∠BCD=45{}\\degree $ ，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle OPF=\\angle ACD$ ，"
+    },
+    {
+     "step": 24,
+     "text": "在 $\\mathrm{△}OFP$ 与 $\\vartriangle EFC$ 中，"
+    },
+    {
+     "step": 25,
+     "text": "$\\begin{cases}\\angle OPF=\\angle ACD\\\\PF=CF\\\\\\angle OFP=\\angle EFC\\end{cases}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore $  $△OFP≌△EFC({\\rm{A}}{\\rm{S}}{\\rm{A}})$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\therefore PO=EC$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because AB=BC$ ， $\\angle ABC=\\angle BCD=90{}\\degree $ ， $\\angle BAQ=\\angle CBE$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore $  $△BAQ≌△CBE({\\rm{A}}{\\rm{S}}{\\rm{A}})$ ，"
+    },
+    {
+     "step": 30,
+     "text": "$\\therefore BQ=CE$ ，"
+    },
+    {
+     "step": 31,
+     "text": "$\\therefore BQ=PO$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore GC=2BQ$ ，"
+    },
+    {
+     "step": 33,
+     "text": "$\\because AH=GH$ ， $\\mathrm{∠}AGC=45{}\\degree $ ，"
+    },
+    {
+     "step": 34,
+     "text": "$\\therefore \\angle GAH=\\angle AGC=45{}\\degree $ ， $\\angle AHG=90{}\\degree $ ，"
+    },
+    {
+     "step": 35,
+     "text": "$\\therefore $  $AG=\\sqrt {2}HG=\\sqrt {2}\\left ({GC+CH}\\right )=\\sqrt {2}\\left ({2QB+CH}\\right )$ ，"
+    },
+    {
+     "step": 36,
+     "text": "$\\therefore $  $AG=2\\sqrt {2}BQ+\\sqrt {2}CH$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "正方形的性质",
+    "knowledge_points": [
+     "正方形的性质",
+     "轴对称的性质",
+     "等腰直角三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:27f520c4920d46dfa9e41b7b0bf888c7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "【发现】如图①，已知四边形 $ABCD$ 是正方形，P是对角线 $AC$ 上的一点，求证， $PB=PD$ ；​​​​​​​‌【探究】①如图②，在正方形 $ABCD$ 中，P是对角线 $AC$ 上的一点， $PE\\bot AB，PF\\bot BC$ ，垂足分别为E、F，连接 $EF、DP$ ，猜想 $EF$ 与 $DP$ 的数量关系，并证明你的猜想；②如图③，在正方形 $ABCD$ 中，P是 $AC$ 上一点，过点P作 $PM\\bot AB$ 于点 ${\\rm \\mathit{M}，}PN\\bot BC$ 于点N，若 $AB=4$ ，则 $MN$ 的最小值为；【拓展应用】如图④，在正方形 $ABCD$ 中，P是对角线 $AC$ 上的一点，延长 $BP、CD$ 交于点 ${\\rm \\mathit{G}，}BG$ 与 $AD$ 交于点Q，H为 $GQ$ 的中点，连接 $HD、DP$ ，则 $\\vartriangle DHP$ 的形状为．",
+   "options": [],
+   "answer": {
+    "value": "【发现】见详解；【探究】① $PD=EF$ ，见详解；② $2\\sqrt {2}$ ；【拓展应用】 $\\vartriangle DHP$ 的形状为直角三角形；理由见详解．",
+    "values": [
+     "【发现】见详解；【探究】① $PD=EF$ ，见详解；② $2\\sqrt {2}$ ；【拓展应用】 $\\vartriangle DHP$ 的形状为直角三角形；理由见详解．"
+    ],
+    "expected": "【发现】见详解；【探究】① $PD=EF$ ，见详解；② $2\\sqrt {2}$ ；【拓展应用】 $\\vartriangle DHP$ 的形状为直角三角形；理由见详解．",
+    "reference": "【发现】见详解；【探究】① $PD=EF$ ，见详解；② $2\\sqrt {2}$ ；【拓展应用】 $\\vartriangle DHP$ 的形状为直角三角形；理由见详解．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "【发现】证明：∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AD=AB，\\angle BAP=\\angle DAP=45{}\\degree $ ，"
+    },
+    {
+     "step": 3,
+     "text": "在 $△APB$ 与 $\\mathrm{△}APD$ 中，"
+    },
+    {
+     "step": 4,
+     "text": "$\\begin{cases}AD=AB\\\\\\angle BAP=\\angle DAP=45{}\\degree \\\\AP=AP\\end{cases}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\vartriangle APB≌\\vartriangle APD\\left ({{\\rm{S}}{\\rm{A}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $PB=PD$ ."
+    },
+    {
+     "step": 7,
+     "text": "【探究】① $PD=EF$ ；如图，连接 $PB$ ，"
+    },
+    {
+     "step": 9,
+     "text": "证明：由【发现】可知， $PB=PD$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore \\angle ABC=90{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "又∵ $PE\\bot AB，PF\\bot BC$ ，垂足分别为E、F，"
+    },
+    {
+     "step": 13,
+     "text": "∴四边形 $PEBF$ 是矩形，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $PB=EF$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $DP=EF$ ；"
+    },
+    {
+     "step": 16,
+     "text": "②连接 $BD，PB$ ，如图，"
+    },
+    {
+     "step": 18,
+     "text": "∵四边形 $PMBN$ 是矩形，"
+    },
+    {
+     "step": 19,
+     "text": "∴ $PB=MN$ ，"
+    },
+    {
+     "step": 20,
+     "text": "∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 21,
+     "text": "∴ $\\angle DCB=\\angle B=90{}\\degree ，DC=BC=AD=AB=4$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∴ $BD=\\sqrt {2}AB=\\sqrt {2}\\times 4=4\\sqrt {2}$ ，"
+    },
+    {
+     "step": 23,
+     "text": "∵四边形 $ABCD$ 是正方形，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $BD\\bot AC$ ，"
+    },
+    {
+     "step": 25,
+     "text": "当 $PB\\bot AC$ 时， $PB$ 最小，"
+    },
+    {
+     "step": 26,
+     "text": "此时 $PB=\\frac {1}{2}BD=2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "∴ $MN$ 的最小值为 $2\\sqrt {2}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "故答案为： $2\\sqrt {2}$ ；"
+    },
+    {
+     "step": 29,
+     "text": "【拓展应用】 $\\vartriangle DHP$ 的形状为直角三角形；理由如下："
+    },
+    {
+     "step": 30,
+     "text": "∵H为 $GQ$ 的中点， $\\angle ADG=90{}\\degree $ ，"
+    },
+    {
+     "step": 31,
+     "text": "∴ $GH=DH，\\angle GDH+\\angle ADH=90{}\\degree $ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle G=\\angle GDH$ ，"
+    },
+    {
+     "step": 33,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle BCG$ 中， $\\angle G+\\angle CBG=90{}\\degree $ ，"
+    },
+    {
+     "step": 34,
+     "text": "在 $△CDP$ 与 $\\vartriangle CBP$ 中，"
+    },
+    {
+     "step": 35,
+     "text": "$\\begin{cases}PB=PD\\\\CD=CB\\\\CP=CP\\end{cases}$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $\\vartriangle CDP≌\\vartriangle CBP\\left ({{\\rm{S}}{\\rm{S}}{\\rm{S}}}\\right )$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $\\angle CDP=\\angle CBP$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\angle GDH+\\angle CDP=90{}\\degree $ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $\\angle HDP=90{}\\degree $ ，"
+    },
+    {
+     "step": 40,
+     "text": "∴ $\\vartriangle DHP$ 的形状为直角三角形，"
+    },
+    {
+     "step": 41,
+     "text": "故答案为：直角三角形．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "正方形的性质",
+    "knowledge_points": [
+     "正方形的性质",
+     "直角三角形斜边上的中线",
+     "矩形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2fd8f5e2ca524bf68ec76143cdaa64e2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "（1）如图①，在 $\\vartriangle ABC$ 中， $\\angle BAC=45{}\\degree $ ， $AM$ 是边 $BC$ 上的高．将 $\\vartriangle ABM$ ， $△ACM$ 分别沿 $AB$ ， $AC$ 翻折得到 $\\mathrm{△}ABD$ ， $△ACE$ ．延长 $DB$ ， $EC$ 交于点F．①求证：四边形 $ADFE$ 是正方形；​​​​​​​‌②若 $AM=6$ ，则 $\\vartriangle BCF$ 的周长为．（2）已知正方形 $ABCD$ ，直线 $l$ 与正方形相邻的两边都相交，且所截得的直角三角形的周长等于正方形 $ABCD$ 周长的一半．求作：经过点P的一条直线 $l$ ．①如图②，当点P在正方形 $ABCD$ 的 $BC$ 边上时；②如图③，当点P在正方形 $ABCD$ 的外部时．（要求：尺规作图，保留作图痕迹，写出必要的文字说明）",
+   "options": [],
+   "answer": {
+    "value": "（1）①见详解；②12．（2）①见详解②见详解",
+    "values": [
+     "（1）①见详解；②12．（2）①见详解②见详解"
+    ],
+    "expected": "（1）①见详解；②12．（2）①见详解②见详解",
+    "reference": "（1）①见详解；②12．（2）①见详解②见详解"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）①证明：根据折叠的性质，得 $\\vartriangle AMC≌\\vartriangle AEC,\\vartriangle AMB≌\\vartriangle ADB$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AM=AE=AD,\\angle MAC=\\angle EAC,\\angle MAB=\\angle DAB$ ， $\\angle ADE=\\angle GDE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "$\\angle AMB=\\angle ADB=\\angle AMC=\\angle AEC=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\angle BAC=45{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle MAB+\\angle MAC=45{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle MAC+\\angle EAC+\\angle MAB+\\angle DAB=2\\left ({\\angle MAC+\\angle MAB}\\right )=90{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $∠DAE{\\rm{=}}{{9}}{{0}}{}\\degree $ ，"
+    },
+    {
+     "step": 8,
+     "text": "∴四边形 $ADFE$ 是矩形，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $AD=AE$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴四边形 $ADFE$ 是正方形．"
+    },
+    {
+     "step": 11,
+     "text": "②解：根据折叠的性质，得 $\\vartriangle AMC≌\\vartriangle AEC,\\vartriangle AMB≌\\vartriangle ADB$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $DB=BM,EC=MC$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴ $BC=BM+MC=BD+EC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∵ $AM=6$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴正方形 $ADFE$ 的边长为6，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\vartriangle BCF$ 的周长为 $BF+BF+FC=BF+BD+FC+EC=FD+FE=12$ ."
+    },
+    {
+     "step": 17,
+     "text": "（2）①解：当点P在正方形 $ABCD$ 的 $BC$ 边上时"
+    },
+    {
+     "step": 18,
+     "text": "根据（1）的证明，得到 $\\vartriangle BCF$ 的周长为正方形周长的一半，"
+    },
+    {
+     "step": 20,
+     "text": "连接 $AP$ ，再作 $\\angle BAP=\\angle NAP$ ，最后作 $\\angle DAN$ 的平分线 $AM$ ，"
+    },
+    {
+     "step": 21,
+     "text": "作直线 $PM$ ，"
+    },
+    {
+     "step": 22,
+     "text": "则直线 $PM$ 即为所求的直线 $l$ ；"
+    },
+    {
+     "step": 23,
+     "text": "②解：当点P在正方形 $ABCD$ 的外部时"
+    },
+    {
+     "step": 25,
+     "text": "${\\rm （\\mathit{a}）}$ 以A为圆心，以 $AB$ 为半径作 $\\odot A$ ；"
+    },
+    {
+     "step": 26,
+     "text": "${\\rm （\\mathit{b}）}$ 连接 $AP$ ，作 $AP$ 的垂直平分线交 $AP$ 于点O；"
+    },
+    {
+     "step": 27,
+     "text": "${\\rm （\\mathit{c}）}$ 以O为圆心，以 $OA$ 为半径作 $\\odot O$ 与 $\\odot A$ 交于点Q；"
+    },
+    {
+     "step": 28,
+     "text": "作直线 $PQ$ ，"
+    },
+    {
+     "step": 29,
+     "text": "则直线 $PQ$ 即为所求直线 $l$ ．理由如下："
+    },
+    {
+     "step": 30,
+     "text": "设直线 $PQ$ 与 $BC$ 交于点G，交 $DC$ 于点H，"
+    },
+    {
+     "step": 31,
+     "text": "根据作图，得 $\\angle AQP=\\angle ABG=90{}\\degree $ ，"
+    },
+    {
+     "step": 32,
+     "text": "∵ $AB=AQ,AG=AG$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∴ $\\vartriangle ABG≌\\vartriangle AQG$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $\\angle BAG=\\angle QAG$ ，"
+    },
+    {
+     "step": 35,
+     "text": "同理可证， $\\angle DAH=\\angle QAH$ ，"
+    },
+    {
+     "step": 36,
+     "text": "于是可得 $\\angle GAH=45{}\\degree $ ，"
+    },
+    {
+     "step": 37,
+     "text": "符合了问题1的条件，结论自然成立，"
+    },
+    {
+     "step": 38,
+     "text": "则 $\\vartriangle HGC$ 即为所求．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "正方形的性质",
+    "knowledge_points": [
+     "正方形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:55e0a5474c114574addf6cfc37214e9e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，点E在正方形ABCD内，且CE=CB，则 $\\angle BED=$°．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "135",
+    "expected": "135"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵四边形ABCD是正方形，"
+    },
+    {
+     "step": 2,
+     "text": "∴CB=CD，∠BCD=90°，"
+    },
+    {
+     "step": 3,
+     "text": "∵CE=CB，"
+    },
+    {
+     "step": 4,
+     "text": "∴CB=CE=CD，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle BED=\\angle CEB+\\angle CED$"
+    },
+    {
+     "step": 6,
+     "text": "$=\\frac {1}{2}\\left ({180{}\\degree -\\angle ECB}\\right )+\\frac {1}{2}\\left ({180{}\\degree -\\angle ECD}\\right )$"
+    },
+    {
+     "step": 7,
+     "text": "$=180{}\\degree -\\frac {1}{2}\\left ({\\angle BCE+\\angle ECD}\\right )$"
+    },
+    {
+     "step": 8,
+     "text": "$=180{}\\degree -45{}\\degree =135{}\\degree ．$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "正方形的性质",
+    "knowledge_points": [
+     "正方形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

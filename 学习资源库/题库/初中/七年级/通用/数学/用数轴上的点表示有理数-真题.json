@@ -1,0 +1,113 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c646ba4812e84cc3b10866f2447fe9d2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "数轴上互不重合的三个点 $M$ ， $T$ ， $N$ 表示的数分别为 $m$ ， $t$ ， $n$ ，如果 $\\left |{t-n}\\right |$ 是 $\\left |{m-n}\\right |$ 的 $k$ 倍，那么就称点 $T$ 是点 $M$ 关于点 $N$ 的“ $k$ 倍关联点”．如图所示，点 $A$ ，点 $B$ 表示的数分别是 $-2{\\rm ，4}$ ．（1）点 $B$ 是点 $A$ 关于原点 $O$ 的“ $k$ 倍关联点”，则 $k=$；​​​​​​​‌（2）点 $C$ 是点 $A$ 关于点 $B$ 的“2倍关联点”，求点 $C$ 表示的数；（3）点 $E$ ， $F$ 表示的数分别是 $e$ ， $f$ ，点 $E$ ， $F$ 不与点 $A$ ， $B$ 重合，若点 $B$ 是点 $A$ 关于点 $E$ 的“ $k$ 倍关联点”，且 $e=2-f$ ，则点 $B$ 是点 $A$ 关于点 $F$ 的“倍关联点”（用含 $k$ 的代数式表示）．",
+   "options": [],
+   "answer": {
+    "value": "（1）2（2） $16$ 或 $-8$（3） $\\frac {1}{k}$",
+    "values": [
+     "（1）2（2） $16$ 或 $-8$（3） $\\frac {1}{k}$"
+    ],
+    "expected": "（1）2（2） $16$ 或 $-8$（3） $\\frac {1}{k}$",
+    "reference": "（1）2（2） $16$ 或 $-8$（3） $\\frac {1}{k}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：由题意得， $\\left |{4-0}\\right |=k\\left |{-2-0}\\right |$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $k=2$ ."
+    },
+    {
+     "step": 3,
+     "text": "（2）解：设 $C$ 表示的数为 $c$ ，"
+    },
+    {
+     "step": 4,
+     "text": "由题意得， $\\left |{c-4}\\right |=2\\left |{-2-4}\\right |$ ，"
+    },
+    {
+     "step": 5,
+     "text": "解得 $c=16$ 或 $c=-8$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴点 $C$ 表示的数为 $16$ 或 $-8$ ；"
+    },
+    {
+     "step": 7,
+     "text": "（3）解：∵点 $B$ 是点 $A$ 关于点 $E$ 的“ $k$ 倍关联点”，"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\left |{4-e}\\right |=k\\left |{-2-e}\\right |$ ，"
+    },
+    {
+     "step": 9,
+     "text": "设点 $B$ 是点 $A$ 关于点 $F$ 的“ $x$ 倍关联点”"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\left |{4-f}\\right |=x\\left |{-2-f}\\right |①$"
+    },
+    {
+     "step": 11,
+     "text": "∵ $e=2-f$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴将 $e=2-f$ 代入 $\\left |{4-e}\\right |=k\\left |{-2-e}\\right |$ ，则得到 $\\left |{2+f}\\right |=k\\left |{f-4}\\right |②$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $\\left |{4-f}\\right |=\\left |{f-4}\\right |$ ， $\\left |{-2-f}\\right |=\\left |{2+f}\\right |$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $\\left |{2+f}\\right |=kx\\left |{2+f}\\right |$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵点 $E$ ， $F$ 不与点 $A$ ， $B$ 重合，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $f\\ne -2$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $kx=1$ ，"
+    },
+    {
+     "step": 18,
+     "text": "∴ $x=\\frac {1}{k}$ ."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "用数轴上的点表示有理数",
+    "knowledge_points": [
+     "用数轴上的点表示有理数",
+     "绝对值方程"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

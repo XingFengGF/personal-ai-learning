@@ -1,0 +1,326 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:c74534c4a6be4d1aa52850078c7f867e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如果⊙O_{1}与⊙O_{2}相交，⊙O_{1}的半径是5，O_{1}O_{2}＝3，那么⊙O_{2}的半径r的取值范围是．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "2＜r＜8",
+    "expected": "2＜r＜8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：∵两圆相交，"
+    },
+    {
+     "step": 2,
+     "text": "∴圆心距的取值范围是|5﹣r|＜3＜5+r，"
+    },
+    {
+     "step": 3,
+     "text": "即2＜r＜8．"
+    },
+    {
+     "step": 4,
+     "text": "故答案为：2＜r＜8．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆和圆的位置关系",
+    "knowledge_points": [
+     "圆和圆的位置关系"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7a2c6a766fe5429eb7c4537e6d2de562",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "已知： $\\odot O$ 的直径 $AB=8，\\odot B$ 与 $\\odot O$ 相交于点C、D， $\\odot O$ 的直径 $CF$ 与 $\\odot B$ 相交于点E，设 $\\odot B$ 的半径为x，OE的长为y．(1)如图，当点E在线段 $OC$ 上时，求y关于x的函数解析式，并写出定义域；​​​​​​​‌(2)当点E在直径 $CF$ 上时，如果 $OE$ 的长为3，求公共弦 $CD$ 的长；(3)设 $\\odot B$ 与 $AB$ 相交于G，试问 $\\vartriangle OEG$ 能否为等腰三角形？如果能够，请直接写出 $BC$ 弧的长度（不必写过程）；如果不能，请简要说明理由",
+   "options": [],
+   "answer": {
+    "value": "(1) $y=4-\\frac {1}{4}x{^{2}}\\left ({0<x\\leqslant 4}\\right )$(2) $\\sqrt {15}$ 或 $3\\sqrt {7}$(3) $\\vartriangle OEG$ 能为等腰三角形， $\\overset{\\frown}{{BC}}$ 的长度为 $\\frac {4}{5}π$ 或 $\\frac {12}{7}π$",
+    "values": [
+     "(1) $y=4-\\frac {1}{4}x{^{2}}\\left ({0<x\\leqslant 4}\\right )$(2) $\\sqrt {15}$ 或 $3\\sqrt {7}$(3) $\\vartriangle OEG$ 能为等腰三角形， $\\overset{\\frown}{{BC}}$ 的长度为 $\\frac {4}{5}π$ 或 $\\frac {12}{7}π$"
+    ],
+    "expected": "(1) $y=4-\\frac {1}{4}x{^{2}}\\left ({0<x\\leqslant 4}\\right )$(2) $\\sqrt {15}$ 或 $3\\sqrt {7}$(3) $\\vartriangle OEG$ 能为等腰三角形， $\\overset{\\frown}{{BC}}$ 的长度为 $\\frac {4}{5}π$ 或 $\\frac {12}{7}π$",
+    "reference": "(1) $y=4-\\frac {1}{4}x{^{2}}\\left ({0<x\\leqslant 4}\\right )$(2) $\\sqrt {15}$ 或 $3\\sqrt {7}$(3) $\\vartriangle OEG$ 能为等腰三角形， $\\overset{\\frown}{{BC}}$ 的长度为 $\\frac {4}{5}π$ 或 $\\frac {12}{7}π$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：连接 $BE$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∵ $\\odot O$ 的直径 $AB=8$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $OC=OB=\\frac {1}{2}AB=4$ ．"
+    },
+    {
+     "step": 5,
+     "text": "∵ $BC=BE，OC=OB$ ，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle BEC=\\angle C=\\angle CBO$ ．"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\vartriangle BCE∽\\vartriangle OCB$ ．"
+    },
+    {
+     "step": 8,
+     "text": "∴ $\\frac {CE}{CB}=\\frac {BC}{OC}$ ．"
+    },
+    {
+     "step": 9,
+     "text": "∵ $CE=OC–OE=4-y$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {4-y}{x}=\\frac {x}{4}$ ．"
+    },
+    {
+     "step": 11,
+     "text": "∴y关于x的函数解析式为 $y=4-\\frac {1}{4}x{^{2}}\\left ({0<x\\leqslant 4}\\right )$ ；"
+    },
+    {
+     "step": 12,
+     "text": "（2）解：如图所所示，当点E在线段 $OC$ 上时，作 $BM\\bot CE$ ，垂足为M，"
+    },
+    {
+     "step": 13,
+     "text": "∵ $OC=4，OE=3$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴ $CE=1$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∴ $EM=\\frac {1}{2}CE=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $OM=\\frac {7}{2}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴ $BM=\\sqrt {OB{^{2}}-OM{^{2}}}=\\sqrt {4{^{2}}-{\\left({\\frac {7}{2}}\\right)^{2}}}=\\frac {\\sqrt {15}}{2}$ ；"
+    },
+    {
+     "step": 18,
+     "text": "设两圆的公共弦 $CD$ 与 $AB$ 相交于H，则 $AB$ 垂直平分 $CD$ ．"
+    },
+    {
+     "step": 19,
+     "text": "∴ $CH=OC\\cdot {\\sin}\\angle COB=OB\\cdot {\\sin}\\angle COB=BM$ ．"
+    },
+    {
+     "step": 21,
+     "text": "∴ $CD=2CH=2BM=\\sqrt {15}$ ．"
+    },
+    {
+     "step": 22,
+     "text": "当点E在线段 $OF$ 上时，作 $BM\\bot CE$ ，垂足为M，"
+    },
+    {
+     "step": 23,
+     "text": "∵ $OE=OC+OE=7$ ，"
+    },
+    {
+     "step": 24,
+     "text": "∴ $EM=\\frac {1}{2}CE=\\frac {7}{2}$"
+    },
+    {
+     "step": 25,
+     "text": "∴ $OM=EM–OE=\\frac {7}{2}-3=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "∴ $BM=\\sqrt {OB{^{2}}-OM{^{2}}}=\\sqrt {4{^{2}}-{\\left({\\frac {1}{2}}\\right)^{2}}}=\\frac {3\\sqrt {7}}{2}$ ．"
+    },
+    {
+     "step": 27,
+     "text": "同理可得 $CD=2CH=2BM=3\\sqrt {7}$"
+    },
+    {
+     "step": 29,
+     "text": "综上所述， $CD$ 的长为 $\\sqrt {15}$ 或 $3\\sqrt {7}$ ；"
+    },
+    {
+     "step": 30,
+     "text": "（3）解：如图所示，当点E在线段 $OC$ 上时，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $BG=BE$ ，"
+    },
+    {
+     "step": 32,
+     "text": "∴ $\\angle BEG=\\angle BGE$ ，"
+    },
+    {
+     "step": 33,
+     "text": "∵ $∠BEG+∠OEG\\ne 180{}^\\circ ，∠BGE+∠OGE=180{}^\\circ $ ，"
+    },
+    {
+     "step": 34,
+     "text": "∴ $∠OEG\\ne ∠OGE$ ，即 $OE\\ne OG$ ；"
+    },
+    {
+     "step": 35,
+     "text": "∵ $∠EOB+∠OEB+∠EBG=180{}^\\circ $ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $∠EOB+∠OEG+∠BEG+∠EBG=180{}^\\circ $ ，"
+    },
+    {
+     "step": 37,
+     "text": "又∵ $∠EGO+∠BGE=180{}^\\circ $ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $∠EGO=∠EOB+∠OEG+∠EBO$ ，"
+    },
+    {
+     "step": 39,
+     "text": "∴ $∠EOG\\ne ∠EGO$ ，即 $OE\\ne GE$ ；"
+    },
+    {
+     "step": 40,
+     "text": "当 $OG=EG$ 时，设 $∠OEG=∠EOG=2x$ ，"
+    },
+    {
+     "step": 41,
+     "text": "∴ $∠BEG=∠BGE=∠OEG+∠EOG=4x$ ，"
+    },
+    {
+     "step": 42,
+     "text": "∴ $∠OBE=180{}^\\circ -∠OEB-∠EOB=180{}^\\circ -8x$ ，"
+    },
+    {
+     "step": 43,
+     "text": "由（1）得 $\\angle BEC=\\angle OCB=\\angle CBO=\\frac {180{}^\\circ -∠BOC}{2}=90{}^\\circ -x$ ，"
+    },
+    {
+     "step": 44,
+     "text": "∴ $∠CBE=180{}^\\circ -∠BEC-∠BCE=2x$ ，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $180{}^\\circ -8x+2x=90{}^\\circ -x$ ，"
+    },
+    {
+     "step": 46,
+     "text": "解得 $x=18{}^\\circ $ ，"
+    },
+    {
+     "step": 47,
+     "text": "∴ $\\angle BOC=36{}^\\circ $ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $\\overset{\\frown}{{BC}}$ 的长为 $\\frac {36\\times π\\times 4}{180}=\\frac {4}{5}π$ ；"
+    },
+    {
+     "step": 50,
+     "text": "如图所示，当点E在线段 $OF$ 上时，同理可证明 $OG\\ne OE，OG\\ne GE$ ，"
+    },
+    {
+     "step": 51,
+     "text": "当 $OE=GE$ 时，设 $∠EOG=∠EGO=x$ ，则 $∠GEO=180{}^\\circ -2x$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∵ $BG=BE$ ，"
+    },
+    {
+     "step": 53,
+     "text": "∴ $∠BEG=∠BGE=x$ ，"
+    },
+    {
+     "step": 54,
+     "text": "∴ $∠GBE=180{}^\\circ -∠BGE-∠BEG=180{}^\\circ -2x$ ；"
+    },
+    {
+     "step": 55,
+     "text": "∵ $BC=BE$ ，"
+    },
+    {
+     "step": 56,
+     "text": "∴ $∠BCE=∠BEC=∠BEG-∠GEO=3x-180{}^\\circ $ ，"
+    },
+    {
+     "step": 57,
+     "text": "∴ $∠CBE=180{}^\\circ -∠BEC-∠BEC=540{}^\\circ -6x$ ，"
+    },
+    {
+     "step": 58,
+     "text": "∵ $OC=OB$ ，"
+    },
+    {
+     "step": 59,
+     "text": "∴ $∠OBC=∠OCB=3x-180{}^\\circ $ ，"
+    },
+    {
+     "step": 60,
+     "text": "∴ $3x-180{}^\\circ +180{}^\\circ -2x=540{}^\\circ -6x$ ，"
+    },
+    {
+     "step": 61,
+     "text": "解得 $x=\\left ({\\frac {540}{7}}\\right ){}^\\circ $ ，"
+    },
+    {
+     "step": 62,
+     "text": "∴ $\\overset{\\frown}{{BC}}$ 的长为 $\\frac {\\frac {540}{7}\\times π\\times 4}{180}=\\frac {12}{7}π$ ；"
+    },
+    {
+     "step": 64,
+     "text": "综上所述， $\\vartriangle OEG$ 能为等腰三角形， $\\overset{\\frown}{{BC}}$ 的长度为 $\\frac {4}{5}π$ 或 $\\frac {12}{7}π$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "圆和圆的位置关系",
+    "knowledge_points": [
+     "圆和圆的位置关系",
+     "弧长公式",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

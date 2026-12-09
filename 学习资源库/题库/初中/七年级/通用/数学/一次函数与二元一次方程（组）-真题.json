@@ -1,0 +1,114 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1702f90a300d4163b6a639237c49e37f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "关于 $x$ ， $y$ 的二元一次方程 $ax+by=c$ ，（ $a$ ， $b$ ， $c$ 是常数，且 $a\\ne 0$ ， $b\\ne 0$ ）有无数组解，如果我们把每组解 $x$ 和 $y$ 的值都分别作为点的横坐标和纵坐标，并描在平面直角坐标系中，会得到一个图形，我们把这个图形叫做这个二元一次方程的图象．例如：⋯ $\\begin{cases}x=-1\\\\y=-5\\end{cases}$ 、 $\\begin{cases}x=-\\frac {1}{2}\\\\y=-4\\end{cases}$ 、 $\\begin{cases}x=0\\\\y=-3\\end{cases}$ 、 $\\begin{cases}x=1\\\\y=-1\\end{cases}$ 、 $\\begin{cases}x=\\frac {3}{2}\\\\y=0\\end{cases}$ 、 $\\begin{cases}x=2\\\\y=1\\end{cases}$ ⋯都是方程 $2x-y=3$ 的解，对应可以得到点⋯ $\\left ({-1,-5}\\right )$ 、 $\\left ({-\\frac {1}{2},-4}\\right )$ 、 $\\left ({0,-3}\\right )$ 、 $\\left ({1,-1}\\right )$ 、 $\\left ({\\frac {3}{2},0}\\right )$ 、 $\\left ({2,1}\\right )$ ⋯，把所有的解对应的点都描在坐标系内，得到了方程 $2x-y=3$ 的图象．回答下列问题：(1) $\\left ({13,2}\\right )$ 和 $\\left ({\\frac {72}{5},1}\\right )$ 是二元一次方程 $ax+by=79$ 图象上的两个点，求 $a$ ， $b$ 的值；​​​​​​​‌(2)若 $P\\left ({\\sqrt {m},\\left |{n}\\right |}\\right )$ 是（1）所求二元一次方程图象上的一个点，且满足 $3\\sqrt {m}+2k{^{2}}+5\\left |{n}\\right |=57$ ， $m$ ， $n$ ， $k$ 都是实数，求 $\\sqrt {m}+5k{^{2}}+3\\left |{n}\\right |$ 的最小值．",
+   "options": [],
+   "answer": {
+    "value": "(1) $a=5$ ， $b=7$(2) $35\\frac {2}{7}$",
+    "values": [
+     "(1) $a=5$ ， $b=7$(2) $35\\frac {2}{7}$"
+    ],
+    "expected": "(1) $a=5$ ， $b=7$(2) $35\\frac {2}{7}$",
+    "reference": "(1) $a=5$ ， $b=7$(2) $35\\frac {2}{7}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：把 $\\left ({13,2}\\right )$ 和 $\\left ({\\frac {72}{5},1}\\right )$ 代入二元一次方程 $ax+by=79$ ，得 $\\begin{cases}13a+2b=79\\\\\\frac {72}{5}a+b=79\\end{cases}$ ，"
+    },
+    {
+     "step": 2,
+     "text": "解得 $\\begin{cases}a=5\\\\b=7\\end{cases}$ ；"
+    },
+    {
+     "step": 3,
+     "text": "（2）解：由（1）知：二元一次方程为 $5x+7y=79$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $P\\left ({\\sqrt {m},\\left |{n}\\right |}\\right )$ 是二元一次方程 $5x+7y=79$ 图象上的一个点，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $5\\sqrt {m}+7\\left |{n}\\right |=79$ ，"
+    },
+    {
+     "step": 6,
+     "text": "与 $3\\sqrt {m}+2k{^{2}}+5\\left |{n}\\right |=57$ 联立方程组，"
+    },
+    {
+     "step": 7,
+     "text": "得 $\\left \\{\\hspace{-0.5em}\\begin{array}{l}5\\sqrt {m}+7\\left |{n}\\right |=79\\\\3\\sqrt {m}+2k{^{2}}+5\\left |{n}\\right |=57\\end{array}\\hspace{-0.5em}\\right.$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $\\left \\{\\hspace{-0.5em}\\begin{array}{l}\\sqrt {m}=\\frac {7}{2}k{^{2}}-1\\\\\\left |{n}\\right |=12-\\frac {5}{2}k{^{2}}\\end{array}\\hspace{-0.5em}\\right.$ ，"
+    },
+    {
+     "step": 9,
+     "text": "∵ $\\sqrt {m}\\geqslant 0$ ， $\\left |{n}\\right |\\geqslant 0$ ，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\begin{cases}\\frac {7}{2}k{^{2}}-1\\geqslant 0\\\\12-\\frac {5}{2}k{^{2}}\\geqslant 0\\end{cases}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "解得 $\\frac {2}{7}\\leqslant k{^{2}}\\leqslant \\frac {24}{5}$ ，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\sqrt {m}+5k{^{2}}+3\\left |{n}\\right |$"
+    },
+    {
+     "step": 13,
+     "text": "$=\\frac {7}{2}k{^{2}}-1+5k{^{2}}+3\\left ({12-\\frac {5}{2}k{^{2}}}\\right )$"
+    },
+    {
+     "step": 14,
+     "text": "$=\\frac {7}{2}k{^{2}}-1+5k{^{2}}+36-\\frac {15}{2}k{^{2}}$"
+    },
+    {
+     "step": 15,
+     "text": "$=k{^{2}}+35$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∵ $\\frac {2}{7}\\leqslant k{^{2}}\\leqslant \\frac {24}{5}$ ，"
+    },
+    {
+     "step": 17,
+     "text": "∴当 $k{^{2}}=\\frac {2}{7}$ 时， $k{^{2}}+35$ 取最小值为 $\\frac {2}{7}+35=35\\frac {2}{7}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "即 $\\sqrt {m}+5k{^{2}}+3\\left |{n}\\right |$ 的最小值为 $35\\frac {2}{7}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "七年级",
+    "edition": "通用",
+    "chapter": "一次函数与二元一次方程（组）",
+    "knowledge_points": [
+     "一次函数与二元一次方程（组）",
+     "加减消元法解二元一次方程组",
+     "一次函数的图象和性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

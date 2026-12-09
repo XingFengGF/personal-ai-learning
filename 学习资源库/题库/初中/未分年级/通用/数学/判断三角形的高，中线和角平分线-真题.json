@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:794952a2416841128d80d9a479aec9b3",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，$$\\triangle ABC$$的面积是$$60$$，$$AD:DC=1:3$$，$$BE:ED=4:1$$，$$EF:FC=4:5$$，则$$\\triangle BEF$$的面积是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$15$$"
+    },
+    {
+     "key": "B",
+     "text": "$$16$$"
+    },
+    {
+     "key": "C",
+     "text": "$$20$$"
+    },
+    {
+     "key": "D",
+     "text": "$$36$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "因为$$AD:DC=1:3$$，且$${{S}_{\\triangle ABC}}=60$$，  所以$${{S}_{\\triangle BCD}}=\\frac{3}{4}{{S}_{\\triangle ABC}}=45$$．  因为$$BE:ED=4:1$$，  所以$${{S}_{\\triangle BCE}}=\\frac{4}{5}{{S}_{\\triangle BCD}}=\\frac{4}{5}\\times 45=36$$．  因为$$EF:FC=4:5$$，  所以$${{S}_{\\triangle BEF}}=\\frac{4}{9}{{S}_{\\triangle BCE}}=\\frac{4}{9}\\times 36=16$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "判断三角形的高，中线和角平分线",
+    "knowledge_points": [
+     "判断三角形的高，中线和角平分线"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

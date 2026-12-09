@@ -1,0 +1,263 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:1cc137c8047a49c1914e6d9cbf8ceab7",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "proof",
+   "stem": "综合与实践问题情境：数学活动课上，同学们以矩形为背景．以“探究图形的性质”为主题，开展数学活动．如图①，在矩形 $ABCD$ 中（ $AB<BC$ ），E是对角线 $AC$ 上的点，且 $DE=DC$ ，过点E作 $EF⊥BC$ 于点F，过点C作 $DE$ 的平行线，与 $EF$ 的延长线交于点 $G$ ．猜想证明：（1）判断四边形 $CDEG$ 的形状，并证明；​​​​​​​‌深入探究：（2）将图①中 $\\vartriangle ECG$ 沿射线 $EC$ 平移，得到 $\\vartriangle E^{′}C^{′}G^{′}$ ，点E，C，G分别对应点 $E^{′}$ ， $C^{′}$ ， $G^{′}$ ；①如图②．当点 $E^{′}$ 在线段 $CE$ 上的某一位置时，将 $\\vartriangle E^{′}C^{′}G^{′}$ 沿 $G^{′}E^{′}$ 所在直线翻折，得到 $\\mathrm{△}E^{′}HG^{′}$ ，线段 $G^{′}E^{′}$ ， $HE^{′}$ 分别与直线BC交于点 $F^{′}$ ，点M，猜想线段 $HM$ 与 $EE^{′}$ 之间的数量关系，并说明理由；②若 $AB=6$ ， $BC=8$ ，当点 $E^{′}$ 在射线 $EC$ 上某一位置时，重复①的操作，在此过程中平面内是否存在一点N，使得以 $G^{′}{\\rm ，\\mathit{H}，\\mathit{M}，\\mathit{N}}$ 为顶点的四边形是矩形？若存在，请直接写出该矩形的面积；若不存在，请说明理由．",
+   "options": [],
+   "answer": {
+    "value": "（1）四边形 $CDEG$ 是菱形，见详解；（2）① $HM=EE^{′}$ ，理由见详解；②48或 $\\frac {432}{25}$",
+    "values": [
+     "（1）四边形 $CDEG$ 是菱形，见详解；（2）① $HM=EE^{′}$ ，理由见详解；②48或 $\\frac {432}{25}$"
+    ],
+    "expected": "（1）四边形 $CDEG$ 是菱形，见详解；（2）① $HM=EE^{′}$ ，理由见详解；②48或 $\\frac {432}{25}$",
+    "reference": "（1）四边形 $CDEG$ 是菱形，见详解；（2）① $HM=EE^{′}$ ，理由见详解；②48或 $\\frac {432}{25}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）四边形 $CDEG$ 是菱形，"
+    },
+    {
+     "step": 2,
+     "text": "证明： $\\because $ 四边形 $ABCD$ 是矩形，"
+    },
+    {
+     "step": 3,
+     "text": "$\\therefore \\angle BCD=90{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\because EF\\bot BC$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore \\angle EFC=90{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle EFC+\\angle BCD=180{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\therefore EG\\mathrm{/\\mskip-4mu/}CD$ ，"
+    },
+    {
+     "step": 8,
+     "text": "又 $CG/\\mskip-4mu/DE$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore $ 四边形 $CDEG$ 是平行四边形，"
+    },
+    {
+     "step": 10,
+     "text": "$\\because DE=DC$ ，"
+    },
+    {
+     "step": 11,
+     "text": "$\\therefore $ 四边形 $CDEG$ 是菱形；"
+    },
+    {
+     "step": 12,
+     "text": "（2）① $HM=E{E}^{\\prime }$ ，理由如下："
+    },
+    {
+     "step": 13,
+     "text": "由平移可知， $E^{′}G^{′}/\\mskip-4mu/EG$ ， $EE^{′}=CC^{′}$ ，"
+    },
+    {
+     "step": 14,
+     "text": "$\\therefore \\angle E^{′}F^{′}C=\\angle EFC=90{}\\degree $ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle E^{′}F^{′}M=180{}\\degree -\\angle E^{′}F^{′}C=90{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore \\angle E^{′}F^{′}C=\\angle E^{′}F^{′}M$ ，"
+    },
+    {
+     "step": 17,
+     "text": "由翻折可知， $\\angle CE^{′}F^{′}=\\angle ME^{′}F^{′}$ ， $E^{′}C^{′}=E^{′}H$ ，"
+    },
+    {
+     "step": 18,
+     "text": "又 $\\because E^{′}F^{′}=E^{′}F^{′}$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore △C{E}^{\\prime }{F}^{\\prime }≌△M{E}^{\\prime }{F}^{\\prime }(ASA)$ ，"
+    },
+    {
+     "step": 20,
+     "text": "$\\therefore E^{′}C=E^{′}M$ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore E^{′}C^{′}-E^{′}C=E^{′}H-E^{′}M$ ，即 $C^{′}C=HM$ ，"
+    },
+    {
+     "step": 22,
+     "text": "$\\therefore HM=EE^{′}$ ；"
+    },
+    {
+     "step": 23,
+     "text": "②在矩形 $ABCD$ 中， $CD=AB=6$ ， $AD=BC=8$ ，根据勾股定理得到 $AC=10$ ，"
+    },
+    {
+     "step": 24,
+     "text": "如图，过点D作 $DP\\bot AC$ 于点 $P.$"
+    },
+    {
+     "step": 25,
+     "text": "$\\because S{{}_{\\vartriangle ADC}}=\\frac {1}{2}AC\\cdot DP=\\frac {1}{2}AD\\cdot DC$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore PD=\\frac {6\\times 8}{10}=\\frac {24}{5}$ ，"
+    },
+    {
+     "step": 27,
+     "text": "在 $Rt\\vartriangle CDP$ 中，由勾股定理，得 $CP=\\sqrt{C{D}^{2}-D{P}^{2}}=\\sqrt{{6}^{2}-{\\left(\\frac{24}{5}\\right)^{2}}}=\\frac{18}{5}$ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\because DE=DC$ ，"
+    },
+    {
+     "step": 29,
+     "text": "$\\therefore CE=2CP=\\frac {36}{5}$ ；"
+    },
+    {
+     "step": 30,
+     "text": "如图，当点 $E^{′}$ 在线段 $EC$ 上，且 $G^{′}M\\bot HE^{′}$ 时，四边形 $HMG^{′}N$ 为矩形，"
+    },
+    {
+     "step": 31,
+     "text": "此时 $HM=E^{′}M$ ， $S{{}_{\\vartriangle HG^{′}M}}=S{{}_{\\vartriangle E^{′}G^{′}M}}$ ，"
+    },
+    {
+     "step": 32,
+     "text": "$\\therefore S{{}_{四边形HMG^{′}N}}=2S{{}_{\\vartriangle HG^{′}M}}=S{{}_{\\vartriangle HG^{′}E^{′}}}=S{{}_{\\vartriangle CDE}}=\\frac {1}{2}CE\\cdot DP=\\frac {1}{2}\\times \\frac {36}{5}\\times \\frac {24}{5}=\\frac {432}{25}$ ；"
+    },
+    {
+     "step": 34,
+     "text": "如图，当点 $E^{′}$ 在线段 $EC$ 的延长线上，且 $G^{′}M\\bot HG^{′}$ 时，四边形 $HG^{′}MN$ 为矩形，"
+    },
+    {
+     "step": 36,
+     "text": "此时 $HG^{′}=C^{′}G^{′}=CG=CD$ ， $\\angle HG^{′}M=\\angle CDA=90{}\\degree $ ， $\\angle MHG^{′}=\\angle C^{′}=\\angle ECG=\\angle DCE$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∴ $△H{G}^{\\prime }M≌△CDA(ASA)$ ，"
+    },
+    {
+     "step": 38,
+     "text": "$\\therefore S{{}_{△HG^{′}M}}=S{{}_{△CDA}}$ ，"
+    },
+    {
+     "step": 39,
+     "text": "$\\therefore S{{}_{四边形HGMN}}=S{{}_{矩形ABCD}}=6\\times 8=48$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平移的性质",
+    "knowledge_points": [
+     "平移的性质",
+     "菱形的判定",
+     "折叠问题"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2ced1864410c46f2b1bbb66bef5dc9ba",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，已知四边形纸片 $ABCD{\\rm ，\\mathit{E}，\\mathit{F}，\\mathit{G}，\\mathit{H}}$ 是四条边上的中点，连结 $EG$ ，分别过点H，F作 $HI\\bot EG$ 于点 ${\\rm \\mathit{I}，}FJ\\bot EG$ 于点J，沿 $EG$ ， $HI$ ， $FJ$ 将四边形纸片 $ABCD$ 剪成四个小四边形纸片，记为①，②，③，④，将这四张纸片恰好可以无重叠、无缝隙地拼成一个新的四边形纸片 $ILMN$  (①沿 $BD$ 方向平移，④和②分别绕点H和点G旋转 $180{}\\degree $ )．若 $EJ=5{\\rm{c}}{\\rm{m}}$ ， $JG=2{\\rm{c}}{\\rm{m}}$ ， $FJ=3{\\rm{c}}{\\rm{m}}$ ，则四边形 $ILMN$ 的周长是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "${{2}}{{4}}{\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "key": "B",
+     "text": "${{2}}{{6}}{\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "key": "C",
+     "text": "$\\left ({22+2\\sqrt {5}}\\right ){\\rm{c}}{\\rm{m}}$"
+    },
+    {
+     "key": "D",
+     "text": "${{2}}{{8}}{\\rm{c}}{\\rm{m}}$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：如图，"
+    },
+    {
+     "step": 3,
+     "text": "由题可知 $FJ=PM=PL=3{\\rm{c}}{\\rm{m}}$ ， $JG=GL=2{\\rm{c}}{\\rm{m}}$ ， $MQ=EJ=5{\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 4,
+     "text": "设 $JI=x{\\rm{c}}{\\rm{m}}$ ，则 $NQ=EI=EJ-JI=\\left ({5-x}\\right ){\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\therefore NQ=EI=\\left ({5-x}\\right ){\\rm{c}}{\\rm{m}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore $ 矩形周长为 $=MN+ML+LI+NI=5-x+5+6+4+x+6=26{\\rm{c}}{\\rm{m}}$ ．"
+    },
+    {
+     "step": 7,
+     "text": "故选B．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "平移的性质",
+    "knowledge_points": [
+     "平移的性质",
+     "旋转的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

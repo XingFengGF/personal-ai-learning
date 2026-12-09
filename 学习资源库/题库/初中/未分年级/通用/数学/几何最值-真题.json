@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:787103a11ae14229884883745a5e798c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "给定平面上$$n$$个点，已知$$1$$，$$2$$，$$4$$，$$8$$，$$16$$，$$32$$都是其中两点之间的距离，那么点数$$n$$的最小可能值是（~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$4$$"
+    },
+    {
+     "key": "B",
+     "text": "$$5$$"
+    },
+    {
+     "key": "C",
+     "text": "$$6$$"
+    },
+    {
+     "key": "D",
+     "text": "$$7$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "观察出这些距离都是$$2$$的$$n$$次幂，而$$1+2\\textless{}4$$，$$1+2+4\\textless{}8$$，$$\\cdots $$，$$1+2+4+\\cdots +16\\textless{}32$$，即这些线段中的任几条都不能构成一个多边形，这六条线段也不能构成六边形，所以至少要$$7$$个点才能满足条件．  选择$$\\text{D}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "几何最值",
+    "knowledge_points": [
+     "几何最值"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

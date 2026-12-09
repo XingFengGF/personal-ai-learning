@@ -1,0 +1,234 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:725fabb9f59f488c946b18d1a507ab8d",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，点D是等边 $\\mathrm{△}ABC$ 边 $BC$ 上一点，且  $\\angle BAD=20{}\\degree $ ．将 $\\mathrm{△}ABD$ 绕点A顺时针旋转α（ $α\\ne 0$ ）得到 $\\mathrm{△}AB^{′}D^{′}$ ，其中点B，D的对应点分别为 $B{^{\\prime }}，D{^{\\prime }}$ ．当直线 $B^{′}D^{′}$ 经过 $\\mathrm{△}ABC$ 的顶点时， $\\mathrm{∠}CDD^{′}$ 的度数为．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$140{}\\degree $ 或 $0{}\\degree $ 或 $20{}\\degree $",
+    "expected": "$140{}\\degree $ 或 $0{}\\degree $ 或 $20{}\\degree $"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：由题意知，当直线 $B^{′}D^{′}$ 经过 $\\mathrm{△}ABC$ 的顶点时，分 $B^{′}D^{′}$ 经过顶点 $B$ ， $B^{′}D^{′}$ 经过顶点 $C$ ，两种情况求解："
+    },
+    {
+     "step": 2,
+     "text": "当 $B^{′}D^{′}$ 经过顶点 $B$ 时，如图1，"
+    },
+    {
+     "step": 4,
+     "text": "由旋转的性质可知， $\\angle AB^{′}D^{′}=\\angle ABD=60{}\\degree $ ， $\\angle B^{′}AD^{′}=\\angle BAD=20{}\\degree $ ， $AB^{′}=AB=AC$ ， $AD^{′}=AD$ ，∴ $△AB^{′}B$ 是等边三角形，∴ $\\angle B^{′}AB=60{}\\degree $ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $\\angle D^{′}AB=40{}\\degree $ ， $\\angle D^{′}AD=60{}\\degree $ ，∴ $\\mathrm{△}D{^{\\prime }}AD$ 是等边三角形，"
+    },
+    {
+     "step": 6,
+     "text": "∴ $\\angle ADD^{′}=60{}\\degree $ ，∴ $\\angle CDD^{′}=\\angle ADD^{′}+\\angle ADC=\\angle ADD^{′}+\\left ({\\angle ABC+\\angle BAD}\\right )=140{}\\degree $ ；"
+    },
+    {
+     "step": 7,
+     "text": "当 $α=360{}\\degree $ 时， $B^{′}，B$ 重合，  $B^{′}D^{′}$ 经过顶点 $B，C$ ，如图2，"
+    },
+    {
+     "step": 9,
+     "text": "此时 $\\angle CDD^{′}=0{}\\degree $ ；"
+    },
+    {
+     "step": 10,
+     "text": "当 $B^{′}D^{′}$ 经过顶点 $C$ 时，"
+    },
+    {
+     "step": 11,
+     "text": "当 $\\angle ACB^{′}=\\angle AB^{′}D^{′}=60{}\\degree $ ，此时 $B^{′}，B$ 重合， $\\angle CDD^{′}=0{}\\degree $ ，"
+    },
+    {
+     "step": 12,
+     "text": "当 $\\angle ACB^{′}=180{}\\degree -\\angle AB^{′}D^{′}=120{}\\degree $ ，此时不成立；"
+    },
+    {
+     "step": 13,
+     "text": "当 $B^{′}，C$ 重合，  $B^{′}D^{′}$ 经过顶点 $C$ ，如图3，"
+    },
+    {
+     "step": 15,
+     "text": "同理， $\\mathrm{△}D{^{\\prime }}AD$ 是等边三角形，∴ $\\angle ADD^{′}=60{}\\degree $ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $\\angle CDD^{′}=\\angle ADC-\\angle ADD^{′}=\\left ({\\angle B+\\angle BAD}\\right )-\\angle ADD^{′}=20{}\\degree $ ，"
+    },
+    {
+     "step": 17,
+     "text": "综上所述， $\\mathrm{∠}CDD^{′}$ 的度数为 $140{}\\degree $ 或 $0{}\\degree $ 或 $20{}\\degree $ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "等边三角形的判定与性质",
+    "knowledge_points": [
+     "等边三角形的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:59c16d7c940f4fb4831b3d9e6a94b682",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "【教材呈现】下图是华师版八年级下册数学教材第111页的部分内容．请结合图①，写出例1的完整解答过程．【问题探究】如图②，在菱形 $ABCD$ 中，对角线 $AC、BD$ 相交于点 ${\\rm \\mathit{O}，}AB=2$ ， $\\angle BAD=2\\angle ABC$ ．过点D作 $DE{\\rm{/\\mskip-4mu/}}AC$ 交 $BC$ 的延长线于点E．（1）四边形 $ACED$ 的周长为_；​​​​​​​‌（2）在（1）的条件下，若点P是对角线 $BD$ 上的一个动点，如图③，连结 $PC{\\rm{、}}PE$ ，则 $PC{{+}}PE$ 的最小值为_．",
+   "options": [],
+   "answer": {
+    "value": "教材呈现：见详解；（2）8；（3） $2\\sqrt {3}$",
+    "values": [
+     "教材呈现：见详解；（2）8；（3） $2\\sqrt {3}$"
+    ],
+    "expected": "教材呈现：见详解；（2）8；（3） $2\\sqrt {3}$",
+    "reference": "教材呈现：见详解；（2）8；（3） $2\\sqrt {3}$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：教材呈现：∵四边形 $ABCD$ 是菱形，"
+    },
+    {
+     "step": 2,
+     "text": "∴ $AD{\\rm{/\\mskip-4mu/}}BC{\\rm{，}}AB=BC$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\angle BAD+\\angle B=180{}\\degree $ ，"
+    },
+    {
+     "step": 4,
+     "text": "∵ $\\angle BAD=2\\angle B$ ，"
+    },
+    {
+     "step": 5,
+     "text": "∴ $∠B{\\rm{=}}{{6}}{{0}}{}\\degree $ ，"
+    },
+    {
+     "step": 6,
+     "text": "∵ $AB=BC{\\rm{，}}\\angle B=60{}\\degree $ ，"
+    },
+    {
+     "step": 7,
+     "text": "∴ $\\vartriangle ABC$ 为等边三角形；"
+    },
+    {
+     "step": 8,
+     "text": "（1）由教材呈现可知， $\\vartriangle ABC$ 为等边三角形，"
+    },
+    {
+     "step": 9,
+     "text": "∴ $AC=BC=AB=2$ ,"
+    },
+    {
+     "step": 10,
+     "text": "∵四边形 $ABCD$ 为菱形，"
+    },
+    {
+     "step": 11,
+     "text": "∴ $AD{\\rm{/\\mskip-4mu/}}BC{\\rm{，}}AD=BC$"
+    },
+    {
+     "step": 12,
+     "text": "∴ $AD=AC=2$"
+    },
+    {
+     "step": 13,
+     "text": "∵ $DE{\\rm{/\\mskip-4mu/}}AC$ ，"
+    },
+    {
+     "step": 14,
+     "text": "∴四边形 $ACED$ 为平行四边形，"
+    },
+    {
+     "step": 15,
+     "text": "∴四边形 $ACED$ 为菱形，"
+    },
+    {
+     "step": 16,
+     "text": "∴四边形 $ACED$ 的周长为 $4\\times 2=8$ ，"
+    },
+    {
+     "step": 17,
+     "text": "故答案为：8；"
+    },
+    {
+     "step": 18,
+     "text": "（2）∵四边形 $ABCD$ 为菱形，"
+    },
+    {
+     "step": 19,
+     "text": "∴点C与点A关于 $BD$ 对称，"
+    },
+    {
+     "step": 20,
+     "text": "连接 $AE$ 交 $BD$ 于P，则 $PC+PE$ 最小，且 $PC+PE=AE$ ，"
+    },
+    {
+     "step": 22,
+     "text": "∵ $△ADC$ 和 $\\mathrm{△}EDC$ 是等边三角形，四边形 $ACED$ 为菱形，"
+    },
+    {
+     "step": 23,
+     "text": "∴ $\\angle BAC+\\angle CAE=60{}\\degree +30{}\\degree =90{}\\degree $ ，"
+    },
+    {
+     "step": 24,
+     "text": "∵ $AB=2,BE=BC+CE=2+2=4$"
+    },
+    {
+     "step": 25,
+     "text": "∴ $AE=\\sqrt {BE{^{2}}-AB{^{2}}}=\\sqrt {4{^{2}}-2{^{2}}}=2\\sqrt {3}$ ，"
+    },
+    {
+     "step": 26,
+     "text": "所以， $PC{{+}}PE$ 的最小值为 $2\\sqrt {3}$ ．"
+    },
+    {
+     "step": 27,
+     "text": "故答案为： $2\\sqrt {3}$ ．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "等边三角形的判定与性质",
+    "knowledge_points": [
+     "等边三角形的判定与性质",
+     "菱形的判定与性质综合",
+     "轴对称的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

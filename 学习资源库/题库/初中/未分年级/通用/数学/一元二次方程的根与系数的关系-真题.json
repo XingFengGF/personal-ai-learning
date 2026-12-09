@@ -1,0 +1,157 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:d676b497a2d74d9ca6cfd7c757247e4c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如果方程$$\\left( x-1 \\right)\\left( {{x}^{2}}-2x+m \\right)=0$$的三根可以作为一个三角形的三边之长，那么实数$$m$$的取值范围是．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$0\\leqslant m\\leqslant 1$$"
+    },
+    {
+     "key": "B",
+     "text": "$$m\\geqslant \\frac{3}{4}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{3}{4}\\textless{}m\\leqslant 1$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{3}{4}\\leqslant m\\leqslant 1$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "显然，方程的一个根为$$1$$，另两根之和为$${{x}_{1}}+{{x}_{2}}=2\\textgreater1$$，三根能作为一个三角形的三边，须且只须$$\\left\\textbar{} {{x}_{1}}-{{x}_{2}} \\right\\textbar\\textless{}1$$，  又$$\\left\\textbar{} {{x}_{1}}-{{x}_{2}} \\right\\textbar=\\frac{\\sqrt{\\Delta }}{\\left\\textbar{} a \\right\\textbar}=\\sqrt{4-4m}\\textless{}1$$，  有$$0\\leqslant 4-4m\\textless{}1$$，  解得$$\\frac{3}{4}\\textless{}m\\leqslant 1$$，  但作为选择题，只须取$$m=\\frac{3}{4}$$代入，得方程的根为$$1$$、$$\\frac{3}{2}$$、$$\\frac{1}{2}$$，不能组成三角形，故包括$$\\frac{3}{4}$$的$$\\text{A}$$、$$\\text{B}$$、$$\\text{D}$$均可否定，选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程的根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程的根与系数的关系"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:48da6e491bc14283a5fa413bebc254e2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "实数$$a$$，$$b$$，$$c$$，$$d$$满足：一元二次方程$${{x}^{2}}+cx+d=0$$的两根为$$a$$，$$b$$，一元二次方程$${{x}^{2}}+ax+b=0$$的两根为$$c$$，$$d$$，则所有满足条件的数组$$\\left( a , b , c , d \\right)$$共~\\uline{~~~~~~~~~~}~组．",
+   "options": [
+    {
+     "key": "A",
+     "text": "1组"
+    },
+    {
+     "key": "B",
+     "text": "2组"
+    },
+    {
+     "key": "C",
+     "text": "3组"
+    },
+    {
+     "key": "D",
+     "text": "无数组"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由一元二次方程根与系数的关系得  $$\\begin{cases}a+b=-c    ab=d    c+d=-a    cd=b   \\end{cases}$$，  由上式，可知$$b=-a-c=d$$．  若$$b=d\\ne 0$$，则$$a=\\frac{d}{b}=1$$，$$c=\\frac{b}{d}=1$$，进而$$b=d=-a-c=-2$$．  若$$b=d=0$$，则$$c=-a$$，有$$\\left( a , b , c , d \\right)=\\left( t , 0 , -t , 0 \\right)$$（$$t$$为任意实数）．  经检验，数组$$\\left( 1 , -2 , 1 , -2 \\right)$$与$$\\left( t , 0 , -t , 0 \\right)$$（$$t$$为任意实数）满足条件．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程的根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程的根与系数的关系"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:b4c4608d742a4bd6ad77ef19e43b3420",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "若$$ab≠1$$，且有$$5{{a}^{2}}+2001a+9=0$$及$$9{{b}^{2}}+2001b+5=0$$，则$$\\frac{a}{b}$$的值是（~ ~ ）．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{9}{5}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{5}{9}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$-\\frac{2001}{5}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$-\\frac{2001}{9}$$"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "显然可以看出方程系数相同，可以利用根与系数关系来求解：  $$2{{a}^{2}}+2001a+9=0$$，  $$9{{b}^{2}}+2001b+5=0$$（显然$$b=0$$不是方程的解）．  ∴$$5\\frac{1}{{{b}^{2}}}+2001\\frac{1}{b}+9=0$$，  故$$a$$与$$\\frac{1}{b}$$都是方程$$5{{x}^{2}}+2001x+9=0$$的根，  但$$a\\ne \\frac{1}{b}$$，由$$\\Delta =0$$，  即$$a$$与$$\\frac{1}{b}$$是此方程的相异实根．  从而$$a\\cdot \\frac{1}{b}=\\frac{9}{5}$$．  故选 A．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "一元二次方程的根与系数的关系",
+    "knowledge_points": [
+     "一元二次方程的根与系数的关系"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

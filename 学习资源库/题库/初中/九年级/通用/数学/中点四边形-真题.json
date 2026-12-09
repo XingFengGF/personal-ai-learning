@@ -1,0 +1,69 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:5080141fe4a14072a29ae4d797b8342e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "如图，在四边形 $ABCD$ 中， $E$ 、 $F$ 、 $G$ 、 $H$ 分别是 $AB$ 、 $BC$ 、 $CD$ 、 $DA$ 的中点，且 $AC\\bot BD$ ．求证：四边形 $EFGH$ 是矩形．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "见解析",
+    "values": [
+     "见解析"
+    ],
+    "expected": "见解析",
+    "reference": "见解析"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明：∵点E、F、G、H分别是边AB、BC、CD、DA的中点，"
+    },
+    {
+     "step": 2,
+     "text": "∴EF= $\\frac {1}{2}$  AC，GH= $\\frac {1}{2}$ AC，"
+    },
+    {
+     "step": 3,
+     "text": "∴EF=GH，同理EH=FG"
+    },
+    {
+     "step": 4,
+     "text": "∴四边形EFGH是平行四边形；"
+    },
+    {
+     "step": 5,
+     "text": "又∵对角线AC、BD互相垂直，"
+    },
+    {
+     "step": 6,
+     "text": "∴EF与FG垂直．"
+    },
+    {
+     "step": 7,
+     "text": "∴四边形EFGH是矩形．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "中点四边形",
+    "knowledge_points": [
+     "中点四边形",
+     "矩形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

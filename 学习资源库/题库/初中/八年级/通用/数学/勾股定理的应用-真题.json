@@ -1,0 +1,129 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:760d3f5ef19f43919828996643af4e22",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "著名的赵爽弦图（如图①，其中四个直角三角形较大的直角边长都为a，较小的直角边长都为b，斜边长都为c），由此推导出直角三角形的三边关系：如果直角三角形两条直角边长为a，b，斜边长为c，则 $a{^{2}}+b{^{2}}=c{^{2}}$ ．(1)图②为美国第二十任总统伽菲尔德的“总统证法”，请你利用图②推导上面的关系式．利用以上所得的直角三角形的三边关系进行解答；​​​​​​​‌(2)如图③，在一条东西走向河流的一侧有一村庄C，河边原有两个取水点A，B，其中 $AB=AC$ ，由于某种原因，由C到A的路现在已经不通，该村为方便村民取水决定在河边新建一个取水点H（A、H、B条直线上），并新修一条路 $CH$ ，且 $CH\\bot AB$ ．测得 $CH=6$ 千米， $HB=4$ 千米，求原路 $CA$ 长多少千米？",
+   "options": [],
+   "answer": {
+    "value": "(1)见解析(2)原路 $CA$ 长6.5千米",
+    "values": [
+     "(1)见解析(2)原路 $CA$ 长6.5千米"
+    ],
+    "expected": "(1)见解析(2)原路 $CA$ 长6.5千米",
+    "reference": "(1)见解析(2)原路 $CA$ 长6.5千米"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）解：∵ $AB\\bot AD$ ， $BC\\bot AB$ ， $DE\\bot CE$ ，"
+    },
+    {
+     "step": 2,
+     "text": "∴梯形 $ABCD$ 的面积为 $\\frac {1}{2}\\left ({a+b}\\right )\\left ({a+b}\\right )$ 或 $\\frac {1}{2}c{^{2}}+ab$ ，"
+    },
+    {
+     "step": 3,
+     "text": "∴ $\\frac {1}{2}\\left ({a+b}\\right )\\left ({a+b}\\right )=\\frac {1}{2}c{^{2}}+ab$ ，"
+    },
+    {
+     "step": 4,
+     "text": "∴ $ab+\\frac {1}{2}c{^{2}}=\\frac {1}{2}a{^{2}}+ab+\\frac {1}{2}b{^{2}}$ ，"
+    },
+    {
+     "step": 5,
+     "text": "即 $a{^{2}}+b{^{2}}=c{^{2}}$ ；"
+    },
+    {
+     "step": 6,
+     "text": "（2）解：设 $CA=AB=x$ 千米，则 $AH=\\left ({x-4}\\right )$ 千米，"
+    },
+    {
+     "step": 7,
+     "text": "在 ${\\rm{R}}{\\rm{t}}\\vartriangle ACH$ 中， $CA{^{2}}=CH{^{2}}+AH{^{2}}$ ，即 $x{^{2}}=6{^{2}}+{\\left({x-4}\\right)^{2}}$ ，"
+    },
+    {
+     "step": 8,
+     "text": "解得 $x=6.5$ ，即 $CA=6.5$ ，"
+    },
+    {
+     "step": 9,
+     "text": "答：原路 $CA$ 长6.5千米．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "勾股定理的应用",
+    "knowledge_points": [
+     "勾股定理的应用",
+     "勾股定理的证明"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:7424bbf16a534e768997414a0e9ebca8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，这个图案是3世纪我国汉代的赵爽在注释《周髀算经》时给出的，人们称它为“赵爽弦图”．赵爽根据此图指出：四个全等的直角三角形（朱实）可以围成一个大正方形，中空的部分是一个小正方形（黄实），赵爽利用弦图证明的定理是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "勾股定理"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，设大正方形的边长为c，四个全等的直角三角形的两个直角边分别为a,b"
+    },
+    {
+     "step": 2,
+     "text": "故小正方形的边长为（b-a）"
+    },
+    {
+     "step": 3,
+     "text": "∴大正方形的面积为c^{2}=4× $\\frac {1}{2}ab+{\\left({b-a}\\right)^{2}}$"
+    },
+    {
+     "step": 4,
+     "text": "化简得 $c{^{2}}=a{^{2}}+b{^{2}}$"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "勾股定理的应用",
+    "knowledge_points": [
+     "勾股定理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

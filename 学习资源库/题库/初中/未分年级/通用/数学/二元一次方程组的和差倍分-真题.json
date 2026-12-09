@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8aac50a74e442d83014e4cd4134a1dc2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "某同学到集贸市场买苹果，买每公斤$$3$$元的苹果用去所带钱数的一半，而其余的钱都买了每公斤$$2$$元的苹果，则该同学所买的苹果的平均价格是每公斤（~ ）元．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$2.6$$"
+    },
+    {
+     "key": "B",
+     "text": "$$2.5$$"
+    },
+    {
+     "key": "C",
+     "text": "$$2.4$$"
+    },
+    {
+     "key": "D",
+     "text": "$$2.3$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "设该同学买了$$3$$元一公斤的苹果$$x$$公斤，$$2$$元一公斤的苹果$$y$$公斤，  所用的钱数都是所带钱数的一半，所以$$3x=2y$$，即$$y=\\frac{3}{2}x$$．  因此该同学共买了$$x+y$$公斤苹果，花去了$$3x+2y=6x$$元．  所以所买的苹果平均价格是每公斤$$\\frac{3x+2y}{x+y}=\\frac{6x}{\\frac{5}{2}x}=\\frac{12}{5}=2.4$$元．选$$\\text{C}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "二元一次方程组的和差倍分",
+    "knowledge_points": [
+     "二元一次方程组的和差倍分"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

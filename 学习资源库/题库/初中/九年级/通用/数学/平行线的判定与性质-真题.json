@@ -1,0 +1,402 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:dd55d6dea1a547f196f03544d59d70f0",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在平行四边形 $ABCD$ 中，M、N是 $BD$ 上两点， $BM=DN$ ，连接 $AM$ 、 $MC$ 、 $CN$ 、 $NA$ ，添加一个条件，使四边形 $AMCN$ 是矩形，这个条件是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "$\\angle AMB=\\angle CND$"
+    },
+    {
+     "key": "B",
+     "text": "$MB=MO$"
+    },
+    {
+     "key": "C",
+     "text": "$BD\\bot AC$"
+    },
+    {
+     "key": "D",
+     "text": "$AC=2OM$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "证明：∵四边形ABCD是平行四边形，"
+    },
+    {
+     "step": 2,
+     "text": "∴OA=OC，OB=OD"
+    },
+    {
+     "step": 3,
+     "text": "∵对角线BD上的两点M、N满足BM=DN，"
+    },
+    {
+     "step": 4,
+     "text": "∴OB-BM=OD-DN，即OM=ON，"
+    },
+    {
+     "step": 5,
+     "text": "∴四边形AMCN是平行四边形，"
+    },
+    {
+     "step": 6,
+     "text": "∵2OM=AC，"
+    },
+    {
+     "step": 7,
+     "text": "∴MN=AC，"
+    },
+    {
+     "step": 8,
+     "text": "∴四边形AMCN是矩形．"
+    },
+    {
+     "step": 9,
+     "text": "故选：D．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行线的判定与性质",
+    "knowledge_points": [
+     "平行线的判定与性质",
+     "矩形的判定"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:2257f13157cb47ad83dc3d15b0381567",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "essay",
+   "stem": "如图1， $AD,BD$ 分别是 $\\vartriangle ABC$ 的内角 $\\angle BAC,\\angle ABC$ 的平分线，过点 $A$ 作 $AE\\bot AD$ ，交 $BD$ 的延长线于点 $E$ ．（1）求证： $\\angle E=\\frac {1}{2}\\angle C$ ；​​​​​​​‌（2）如图2，如果 $AE=AB$ ，且 $BD:DE=2:3$ ，求 ${\\cos}\\angle ABC$ 的值；（3）如果 $\\angle ABC$ 是锐角，且 $\\vartriangle ABC$ 与 $\\vartriangle ADE$ 相似，求 $\\angle ABC$ 的度数，并直接写出 $\\frac {S{{}_{\\Delta ADE}}}{S{{}_{\\Delta ABC}}}$ 的值．",
+   "options": [],
+   "answer": {
+    "value": "（1）证明见解析；（2） $\\frac {2}{3}$ ；（3） $\\angle ABC=30{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {3}$ 或 $\\angle ABC=45{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {2}$ ．",
+    "values": [
+     "（1）证明见解析；（2） $\\frac {2}{3}$ ；（3） $\\angle ABC=30{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {3}$ 或 $\\angle ABC=45{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {2}$ ．"
+    ],
+    "expected": "（1）证明见解析；（2） $\\frac {2}{3}$ ；（3） $\\angle ABC=30{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {3}$ 或 $\\angle ABC=45{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {2}$ ．",
+    "reference": "（1）证明见解析；（2） $\\frac {2}{3}$ ；（3） $\\angle ABC=30{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {3}$ 或 $\\angle ABC=45{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {2}$ ．"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）证明：如图1中，"
+    },
+    {
+     "step": 3,
+     "text": "$\\because AE\\bot AD$ ，"
+    },
+    {
+     "step": 4,
+     "text": "$\\therefore \\angle DAE=90{}^\\circ $ ， $∠E=90{}^\\circ -∠ADE$ ，"
+    },
+    {
+     "step": 5,
+     "text": "$\\because AD$ 平分 $\\angle BAC$ ， $BD$ 平分 $\\angle ABC$ 的，"
+    },
+    {
+     "step": 6,
+     "text": "$\\therefore \\angle BAD=\\frac {1}{2}\\angle BAC$ ， $\\angle ABD=\\frac {1}{2}\\angle ABC$ ，"
+    },
+    {
+     "step": 7,
+     "text": "$\\because \\angle ADE=\\angle BAD+\\angle DBA$ ， $∠BAC+∠ABC=180{}^\\circ -∠C$ ，"
+    },
+    {
+     "step": 8,
+     "text": "$\\therefore \\angle ADE=\\frac {1}{2}(\\angle ABC+\\angle BAC)=90{}^\\circ -\\frac {1}{2}\\angle C$ ，"
+    },
+    {
+     "step": 9,
+     "text": "$\\therefore \\angle E=90{}^\\circ -(90{}^\\circ -\\frac {1}{2}\\angle C)=\\frac {1}{2}\\angle C$ ．"
+    },
+    {
+     "step": 10,
+     "text": "（2）解：延长 $AD$ 交 $BC$ 于点 $F$ ．"
+    },
+    {
+     "step": 12,
+     "text": "$\\because AB=AE$ ，"
+    },
+    {
+     "step": 13,
+     "text": "$\\therefore \\angle ABE=\\angle E$ ，"
+    },
+    {
+     "step": 14,
+     "text": "又∵ $\\angle ABE=\\angle EBC$ ，"
+    },
+    {
+     "step": 15,
+     "text": "$\\therefore \\angle E=\\angle CBE$ ，"
+    },
+    {
+     "step": 16,
+     "text": "$\\therefore AE//BC$ ，"
+    },
+    {
+     "step": 17,
+     "text": "$\\therefore \\angle AFB=\\angle EAD=90{}^\\circ $ ， $\\frac {BF}{AE}=\\frac {BD}{DE}$ ，"
+    },
+    {
+     "step": 18,
+     "text": "$\\because BD:DE=2:3$ ，"
+    },
+    {
+     "step": 19,
+     "text": "$\\therefore {\\cos}\\angle ABC=\\frac {BF}{AB}=\\frac {BF}{AE}=\\frac {2}{3}$ ．"
+    },
+    {
+     "step": 20,
+     "text": "（3） $\\because \\vartriangle ABC$ 与 $\\vartriangle ADE$ 相似， $\\angle DAE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 21,
+     "text": "$\\therefore \\angle ABC$ 中必有一个内角为 $90{}^\\circ $"
+    },
+    {
+     "step": 22,
+     "text": "$\\because \\angle ABC$ 是锐角，"
+    },
+    {
+     "step": 23,
+     "text": "$\\therefore \\angle ABC\\ne 90{}^\\circ $ ．"
+    },
+    {
+     "step": 24,
+     "text": "①当 $\\vartriangle ABC\\sim \\vartriangle AED$ 时， $\\angle BAC=\\angle DAE=90{}^\\circ $ ，"
+    },
+    {
+     "step": 25,
+     "text": "$\\because \\angle E=\\frac {1}{2}\\angle C$ ，"
+    },
+    {
+     "step": 26,
+     "text": "$\\therefore \\angle ABC=\\angle E=\\frac {1}{2}\\angle C$ ，"
+    },
+    {
+     "step": 27,
+     "text": "$\\because \\angle ABC+\\angle C=90{}^\\circ $ ，"
+    },
+    {
+     "step": 28,
+     "text": "$\\therefore \\angle ABC=30{}^\\circ $ ，"
+    },
+    {
+     "step": 29,
+     "text": "如图，过B点作BH⊥AE，"
+    },
+    {
+     "step": 31,
+     "text": "∵ $\\angle BAC=90{}^\\circ $ ，AD平分∠BAC，"
+    },
+    {
+     "step": 32,
+     "text": "∴∠BAH=45°，"
+    },
+    {
+     "step": 33,
+     "text": "∴AH=BH， $AB=\\sqrt {2}BH$ ，"
+    },
+    {
+     "step": 34,
+     "text": "∵ $\\angle {\\rm{E}}=30{}^\\circ $ ，"
+    },
+    {
+     "step": 35,
+     "text": "∴ $HE=\\frac {BH}{{\\tan}\\angle E}=\\sqrt {3}BH$ ，"
+    },
+    {
+     "step": 36,
+     "text": "∴ $AE=HE-AH=(\\sqrt {3}-1)BH$ ，"
+    },
+    {
+     "step": 37,
+     "text": "∵ $\\vartriangle ABC\\sim \\vartriangle AED$ ，"
+    },
+    {
+     "step": 38,
+     "text": "∴ $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}={\\left({\\frac {AE}{AB}}\\right)^{2}}={\\left({\\frac {\\sqrt {3}-1}{\\sqrt {2}}}\\right)^{2}}=2-\\sqrt {3}$ ．"
+    },
+    {
+     "step": 39,
+     "text": "②当 $\\vartriangle ABC\\sim \\vartriangle EDA$ 时，即 $∠C=∠DAE=90{}^\\circ $ 时， $∠E=\\frac {1}{2}∠C=45{}^\\circ $ ，"
+    },
+    {
+     "step": 40,
+     "text": "$\\therefore \\mathrm{∠}EDA=45{}^\\circ $ ，"
+    },
+    {
+     "step": 41,
+     "text": "$\\therefore \\angle ABC=\\angle EDA=45{}^\\circ $ ，"
+    },
+    {
+     "step": 42,
+     "text": "如解图（3）-2；过B点作BH⊥AE，"
+    },
+    {
+     "step": 44,
+     "text": "$\\because \\angle ABC=BAC=45{}^\\circ $ ， $AD,BD$ 分别是 $\\vartriangle ABC$ 的内角 $\\angle BAC,\\angle ABC$ 的平分线，"
+    },
+    {
+     "step": 45,
+     "text": "∴ $\\angle ABD=\\angle BAD$ ，"
+    },
+    {
+     "step": 46,
+     "text": "∴BD=AD，"
+    },
+    {
+     "step": 47,
+     "text": "又∵ $\\angle E=45{}^\\circ $ ，"
+    },
+    {
+     "step": 48,
+     "text": "∴ $DE=\\sqrt {2}AE$ ， $BE=\\sqrt {2}HE$ ，"
+    },
+    {
+     "step": 49,
+     "text": "∴ $BE=BD+BE=(1+\\sqrt {2})AE$ ，"
+    },
+    {
+     "step": 50,
+     "text": "∴ $HE=\\frac {2+\\sqrt {2}}{2}AE$ ，"
+    },
+    {
+     "step": 51,
+     "text": "∴ $AH=HE-AE=\\frac {\\sqrt {2}}{2}AE$ ，"
+    },
+    {
+     "step": 52,
+     "text": "∴在 $Rt\\vartriangle ABH$ 中， $AB{^{2}}=BH{^{2}}+AH{^{2}}={\\left({\\frac {2+\\sqrt {2}}{2}AE}\\right)^{2}}+{\\left({\\frac {\\sqrt {2}}{2}AE}\\right)^{2}}=\\left ({2+\\sqrt {2}}\\right )AE{^{2}}$"
+    },
+    {
+     "step": 53,
+     "text": "∴ $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}={\\left({\\frac {DE}{AB}}\\right)^{2}}=\\frac {{\\left({\\sqrt {2}AE}\\right)^{2}}}{\\left ({2+\\sqrt {2}}\\right )AE{^{2}}}=2-\\sqrt {2}$"
+    },
+    {
+     "step": 54,
+     "text": "综上所述， $\\angle ABC=30{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {3}$ 或 $\\angle ABC=45{}^\\circ $ ， $\\frac {S{{}_{ΔADE}}}{S{{}_{ΔABC}}}=2-\\sqrt {2}$ ．"
+    }
+   ],
+   "difficulty": 0.8,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行线的判定与性质",
+    "knowledge_points": [
+     "平行线的判定与性质",
+     "相似三角形的判定与性质综合"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:66e2cb57e522494fae8d2aed34aed98e",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，已知∠1+∠2＝180°，∠3＝55°，那么∠4的度数是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "35°"
+    },
+    {
+     "key": "B",
+     "text": "45°"
+    },
+    {
+     "key": "C",
+     "text": "55°"
+    },
+    {
+     "key": "D",
+     "text": "125°"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "如图，"
+    },
+    {
+     "step": 3,
+     "text": "∵∠1+∠2＝180°，"
+    },
+    {
+     "step": 4,
+     "text": "∴a∥b，"
+    },
+    {
+     "step": 5,
+     "text": "∴∠4＝∠5，"
+    },
+    {
+     "step": 6,
+     "text": "∵∠3＝∠5，∠3＝55°，"
+    },
+    {
+     "step": 7,
+     "text": "∴∠4＝∠3＝55°，"
+    },
+    {
+     "step": 8,
+     "text": "故选C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "平行线的判定与性质",
+    "knowledge_points": [
+     "平行线的判定与性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

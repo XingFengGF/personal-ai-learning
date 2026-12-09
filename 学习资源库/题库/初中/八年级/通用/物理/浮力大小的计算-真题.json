@@ -1,0 +1,460 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:61d5cbde4c4647eea48a4f468a1fe88f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "如图甲是小何设计的力学装置，他将不吸水的实心正方体A固定在竖直细杆B的上端，竖直细杆B的下端通过力传感器固定器在柱形容器底部，力传感器可以显示出细杆B的下端受到作用力的大小，不计细杆B及连接处的质量和体积。​​​​​​​‌现缓慢向容器中加水，当水深为14 cm时正方体A刚好浸没。力传感器的示数大小F随水深h变化的图像如图乙所示。求：（1）正方体A受到的重力。（2）正方体A刚好浸没时，A下表面受到水的压力。（3）当力传感器显示为2 N时，水对容器底部的压强。",
+   "options": [],
+   "answer": {
+    "value": "（1）6N　（2）10N　（3）800Pa或1200Pa",
+    "values": [
+     "（1）6N　（2）10N　（3）800Pa或1200Pa"
+    ],
+    "expected": "（1）6N　（2）10N　（3）800Pa或1200Pa",
+    "reference": "（1）6N　（2）10N　（3）800Pa或1200Pa"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由图乙可知，当水的深度为0~4cm时，此时A不受浮力，力传感器的示数等于A的重力，即为G_{A}=F=6N"
+    },
+    {
+     "step": 2,
+     "text": "（2）由图乙可知，当h_{1}=h_{杆}=4cm，时，物体A的下表面恰好与水面接触，当容器内水的深度h_{2}=14cm时，正方体A刚好浸没，则正方体A的边长为L=h_{浸}=14cm-4cm=10cm=0.1m，"
+    },
+    {
+     "step": 3,
+     "text": "A下表面受到的压强为p_{A}=ρ_{水}gh_{浸}=1.0×10^{3}kg/m^{3}×10N/kg×0.1m=1000Pa，A的底面积为S_{A}=L^{2}=（0.1m）^{2}=1×10^{-2}m^{2}^{，}A下表面受到水的压力为F_{A}=p_{A}S_{A}=1000Pa×1×10^{-2}m^{2}=10N"
+    },
+    {
+     "step": 4,
+     "text": "（3）①当F_{浮}G，力传感器的示数为F′=2N时，浮力大小为F_{浮}′=G+F′=6N+2N=8N，此时A排开水的体积为 $V{{}_{排}}\\mathrm{′}=\\frac {F{{}_{浮}}\\mathrm{′}}{ρ{{}_{水}}g}=\\frac {8{\\rm{N}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=8\\times 10{^{-4}}{\\rm{m}}{^{{{3}}}}$ ，则正方体A浸在水中的深度为 $h{{}_{排}}\\mathrm{′}=\\frac {V{{}_{排}}\\mathrm{′}}{S{{}_{{\\rm{A}}}}}=\\frac {8\\times 10{^{-4}}{\\rm{m}}{^{{{3}}}}}{1\\times 10{^{-2}}{\\rm{m}}{^{2}}}=0.08{\\rm{m}}{\\rm{=}}{{8}}{\\rm{c}}{\\rm{m}}$ ，所以此时容器中水的深度为h′=L_{杆}+h_{排}′=4cm+8cm=12cm=0.12m，则当力传感器的示数F′=2N，容器底部受到水的压强为p′=ρ_{水}gh′=1.0×10^{3}kg/m^{3}×10N/kg×0.12m=1200Pa"
+    },
+    {
+     "step": 5,
+     "text": "答：（1）正方体A受到的重力为6N；"
+    },
+    {
+     "step": 6,
+     "text": "（2）正方体A刚好浸没时，A下表面受到水的压力为10N；"
+    },
+    {
+     "step": 7,
+     "text": "（3）当力传感器显示为2 N时，水对容器底部的压强为800Pa或1200Pa。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算",
+     "液体压强计算公式的应用",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ab00e040dd8b49158a8429daa35664bb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "一圆柱体物体高 $25{\\rm{c}}{\\rm{m}}$ ，底面积为 $20{\\rm{c}}{\\rm{m}}{^{2}}$ ，图中烧杯底面积为 $50{\\rm{c}}{\\rm{m}}{^{2}}$ （g取 $10{\\rm{N}}/{\\rm{k}}{\\rm{g}}$ ）（1）（漂浮状态）如图甲所示将物块放入水中，物块所受浮力为N。​​​​​​​‌（2）（浸没状态）如图乙所示，用力F缓慢向下压物块使其恰好完全浸没在水中（水未溢出），施加的压力F为N。",
+   "options": [],
+   "answer": {
+    "value": "3；2；",
+    "expected": "3；2；"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）甲图中，物块放入水中排开水的体积"
+    },
+    {
+     "step": 2,
+     "text": "V_{排}=Sh=20cm^{2}$\\times $ 15cm=300cm^{3}=3 $\\times $ 10^{-4}m^{3}"
+    },
+    {
+     "step": 3,
+     "text": "物块受到的浮力"
+    },
+    {
+     "step": 4,
+     "text": "F_{浮}= $ρ$_{水}gV_{排}=1 $\\times $ 10^{3}kg/m^{3}$\\times $ 10N/kg $\\times $ 3 $\\times $ 10^{-4}m^{3}=3N"
+    },
+    {
+     "step": 5,
+     "text": "（2）甲图中物块漂浮，物块受到的浮力等于自身的重力，则物块的重力为"
+    },
+    {
+     "step": 6,
+     "text": "G=F_{浮}=3N"
+    },
+    {
+     "step": 7,
+     "text": "物块恰好完全浸没在水中时排开水的体积为"
+    },
+    {
+     "step": 8,
+     "text": "$V^{′}{{{}_{排}}}$_{'}=Sh'=20cm^{2}$\\times $ 25cm=500cm^{3}=5 $\\times $ 10^{-4}m^{3}"
+    },
+    {
+     "step": 9,
+     "text": "物块完全浸没水中时受到的浮力为"
+    },
+    {
+     "step": 10,
+     "text": "$F^{′}{{{}_{浮}}}=ρ{{}_{水}}gV^{′}{{{}_{排}}}$  =1.0 $\\times $ 10^{3}kg/m^{3}$\\times $ 10N/kg $\\times $ 5 $\\times $ 10^{-4}m^{3}=5N"
+    },
+    {
+     "step": 11,
+     "text": "使物块完全浸没水中，施加的压力为"
+    },
+    {
+     "step": 12,
+     "text": "F= $F^{′}{{}_{浮}}-G$ =5N-3N=2N"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:f6223df78d1c4197a77590da1d2fdf64",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "竹筏漂流是许多地区的旅游项目之一；现有一竹筏，质量为64kg，体积为0.8m^{3}；（g＝10N/kg，水的密度ρ=1.0×10^{3}kg/m^{3}）求：（1）竹筏的重力；（2）不载人时，竹筏漂浮于水中时受到的浮力；（3）为安全起见，竹筏最多能有一半体积浸入水中，若每名乘客的重力均为500N，求该竹筏最多能载的人数。​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "（1）640N；（2）640N；（3）6人",
+    "values": [
+     "（1）640N；（2）640N；（3）6人"
+    ],
+    "expected": "（1）640N；（2）640N；（3）6人",
+    "reference": "（1）640N；（2）640N；（3）6人"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）竹筏的重力为"
+    },
+    {
+     "step": 2,
+     "text": "G_{竹筏}=m_{竹筏}g＝64kg×10N/kg=640N"
+    },
+    {
+     "step": 3,
+     "text": "（2）竹筏漂浮于水面，受到的浮力等于其重力"
+    },
+    {
+     "step": 4,
+     "text": "F_{浮}=G_{竹筏}=640N"
+    },
+    {
+     "step": 5,
+     "text": "（3）竹筏一半的体积浸入水中时，排开水的体积"
+    },
+    {
+     "step": 6,
+     "text": "V_{排}′=0.5V_{总}=0.5×0.8m^{3}=0.4m^{3}"
+    },
+    {
+     "step": 7,
+     "text": "此时竹筏受到的浮力"
+    },
+    {
+     "step": 8,
+     "text": "F_{浮}′=ρ_{水}gV_{排}′=1×10^{3}kg/m^{3}×10N/kg×0.4 m^{3}=4×10^{3}N"
+    },
+    {
+     "step": 9,
+     "text": "竹筏仍然漂浮，则人的总重力"
+    },
+    {
+     "step": 10,
+     "text": "G_{总}=F_{浮}′-G_{竹筏}=4×10^{3}N-640N=3360N"
+    },
+    {
+     "step": 11,
+     "text": "所以，该竹筏最多能载的人数"
+    },
+    {
+     "step": 12,
+     "text": "$n=\\frac {G{{}_{总}}}{G{{}_{人}}}=\\frac {3360{\\rm{N}}}{500{\\rm{N}}}=6.72$"
+    },
+    {
+     "step": 13,
+     "text": "所以最多为6人。"
+    },
+    {
+     "step": 14,
+     "text": "答：（1）竹筏的重力是640N；"
+    },
+    {
+     "step": 15,
+     "text": "（2）不载人时，竹筏漂浮于水中时受到的浮力是640N；"
+    },
+    {
+     "step": 16,
+     "text": "（3）为安全起见，竹筏最多能有一半体积浸入水中，若每名乘客的重力均为500N，求该竹筏最多能载的人数是6人。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算",
+     "重力公式的应用",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0702405d7d6c4ed19a01b2652ac3ca35",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "essay",
+   "stem": "被誉为世界桥梁建设奇迹的港珠澳大桥于2018年10月24日正式通车运营，图甲是建设过程中用钢索拉着实心长方体建筑材料沿竖直方向、以0.4m/s的速度匀速下降的情景。​​​​​​​‌图乙是建筑材料下沉到水底之前钢索对它的拉力F随时间t变化的图像，t=0时开始投放，t=25s时投放结束。ρ_{水}=1.0×10^{3}kg/m^{3}，g取10N/kg，水的阻力可以忽略不计，求：（1）长方体建筑材料完全浸没在水中时所受的浮力；（2）长方体建筑材料的密度；（3）投放结束时长方体建筑材料顶部受到水的压强。",
+   "options": [],
+   "answer": {
+    "value": "（1）2×10^{4}N；（2）1.5×10^{3}kg/m^{3}；（3）4×10^{4}Pa",
+    "values": [
+     "（1）2×10^{4}N；（2）1.5×10^{3}kg/m^{3}；（3）4×10^{4}Pa"
+    ],
+    "expected": "（1）2×10^{4}N；（2）1.5×10^{3}kg/m^{3}；（3）4×10^{4}Pa",
+    "reference": "（1）2×10^{4}N；（2）1.5×10^{3}kg/m^{3}；（3）4×10^{4}Pa"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解：（1）由图乙可以看出，当时间为t=15s时，浮力大小不再改变，此时建筑材料完全浸没在水中，此时受的浮力"
+    },
+    {
+     "step": 2,
+     "text": "F_{浮}=G﹣F_{拉}_{1}=3×10^{4}N﹣1×10^{4}N=2×10^{4}N"
+    },
+    {
+     "step": 3,
+     "text": "（2）由F_{浮}=ρgV_{排}得建筑材料的体积"
+    },
+    {
+     "step": 4,
+     "text": "$V=V{{}_{排}}=\\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=\\frac {2\\times 10{^{4}}{\\rm{N}}}{1.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=2{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 5,
+     "text": "由图乙可知，建筑材料的重力G=3×10^{4}N，由"
+    },
+    {
+     "step": 6,
+     "text": "G=mg=ρVg"
+    },
+    {
+     "step": 7,
+     "text": "得建筑材料的密度"
+    },
+    {
+     "step": 8,
+     "text": "$ρ{{}_{件}}=\\frac {G}{gV}=\\frac {3\\times 10{^{4}}N}{10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}\\times 2{\\rm{m}}{^{3}}}=1.5\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 9,
+     "text": "（3）由图乙读出建筑材料完全在水中下落的时间"
+    },
+    {
+     "step": 10,
+     "text": "t_{2}=25s﹣15s=10s"
+    },
+    {
+     "step": 11,
+     "text": "由 $v=\\frac {s}{t}$ 得顶部到水面的深度"
+    },
+    {
+     "step": 12,
+     "text": "h=vt=0.4m/s×10s=4m"
+    },
+    {
+     "step": 13,
+     "text": "顶部受到水的压强"
+    },
+    {
+     "step": 14,
+     "text": "p=ρgh=1×10^{3}kg/m^{3}×10 N/kg×4m=4×10^{4}Pa"
+    },
+    {
+     "step": 15,
+     "text": "答：（1）长方体建筑材料完全浸没在水中时所受的浮力为2×10^{4}N；"
+    },
+    {
+     "step": 16,
+     "text": "（2）长方体建筑材料的密度为1.5×10^{3}kg/m^{3}；"
+    },
+    {
+     "step": 17,
+     "text": "（3）投放结束时长方体建筑材料顶部受到水的压强为4×10^{4}Pa。"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算",
+     "速度公式及其应用",
+     "液体压强计算公式的应用",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:ffd4f1fa2ba949ec824bf0587c57169c",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小华用如图甲所示进行实验“探究影响浮力大小的因素”，A是实心圆柱体，用弹簧测力计悬挂A缓慢浸入水中、他根据数据作出的弹簧测力计示数F与物体下表面浸入水中的深度h的关系图像如图乙，下列说法错误的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "当物体浸没在水中时受到的浮力为2N"
+    },
+    {
+     "key": "B",
+     "text": "圆柱体A的高为8cm"
+    },
+    {
+     "key": "C",
+     "text": "该物体的密度为 $4.0\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "key": "D",
+     "text": "当h在0∼8cm范围内，浸入液体的物体所受的浮力大小与深度成正比"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．由图示图像可知，物体没有浸入液体时测力计示数为4N，则物体重力为 $G=4{\\rm{N}}$ ，物体完全浸没在水中时受到的浮力为"
+    },
+    {
+     "step": 2,
+     "text": "$F{{}_{浮}}=G-F=4{\\rm{N}}-2{\\rm{N}}=2{\\rm{N}}$"
+    },
+    {
+     "step": 3,
+     "text": "故A正确，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "B．由图示图像可知，圆柱体A从接触水面到完全浸没的高度为8cm，即圆柱体A的高为8cm，故B正确，不符合题意；"
+    },
+    {
+     "step": 5,
+     "text": "C．完全浸没时，物体的体积和排开水的体积相同，由 $F{{}_{浮}}=ρ{{}_{液}}gV{{}_{排}}$ 可知，物体的体积为"
+    },
+    {
+     "step": 6,
+     "text": "$V=V{{}_{排}}=\\frac {F{{}_{浮}}}{ρ{{}_{水}}g}=\\frac {2{\\rm{N}}}{1\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}\\times 10{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=2\\times 10{^{-4}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 7,
+     "text": "由 $G=mg$ 可知，物体的质量为"
+    },
+    {
+     "step": 8,
+     "text": "$m=\\frac {G}{g}=\\frac {{\\rm{4}}{\\rm{N}}}{{\\rm{1}}{\\rm{0}}{\\rm{N}}{\\rm{/}}{\\rm{k}}{\\rm{g}}}=0.4{\\rm{k}}{\\rm{g}}$"
+    },
+    {
+     "step": 9,
+     "text": "物体的密度为"
+    },
+    {
+     "step": 10,
+     "text": "$ρ{{}_{物}}=\\frac {m}{V}=\\frac {0.4{\\rm{k}}{\\rm{g}}}{2\\times 10{^{-4}}{\\rm{m}}{^{3}}}=2\\times 10{^{3}}{\\rm{k}}{\\rm{g}}{\\rm{/}}{\\rm{m}}{^{3}}$"
+    },
+    {
+     "step": 11,
+     "text": "故C错误，符合题意；"
+    },
+    {
+     "step": 12,
+     "text": "D．由图示图像可知，物体没有完全浸没在液体中前受到的浮力与物体浸入液体的深度成正比，物体完全浸入液体后受到的浮力不变，故D正确，不符合题意。"
+    },
+    {
+     "step": 13,
+     "text": "故选C。"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "浮力大小的计算",
+    "knowledge_points": [
+     "浮力大小的计算",
+     "阿基米德原理的应用"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

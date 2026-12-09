@@ -1,0 +1,174 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:54db4413409e41ed86b9641a3b0cedab",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "先化简，再求值： $\\left ({1-\\frac {1}{x+2}}\\right )\\div \\frac {x{^{2}}+2x+1}{x+2}$ ，其中 $x=\\sqrt {3}-1$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$\\frac {\\sqrt {3}}{3}$ .",
+    "values": [
+     "$\\frac {\\sqrt {3}}{3}$ ."
+    ],
+    "expected": "$\\frac {\\sqrt {3}}{3}$ .",
+    "reference": "$\\frac {\\sqrt {3}}{3}$ ."
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "试题分析：先把括号的分式通分，化为最简后再算除法，除以一个数等于乘以这个数的倒数，最后把x的值代入即可."
+    },
+    {
+     "step": 2,
+     "text": "试题解析：原式= $\\frac {x+1}{x+2}\\times \\frac {x+2}{(x+1){^{2}}}$"
+    },
+    {
+     "step": 3,
+     "text": "= $\\frac {1}{x+1}$"
+    },
+    {
+     "step": 4,
+     "text": "当x= $\\sqrt {3}-1$ 时，原式= $\\frac {\\sqrt {3}}{3}$ ."
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值",
+     "分母有理化"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:144ef2b3e4744948b88a5f8df3f597ad",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "先化简，再求值： $\\left ({\\frac {a{^{2}}-1}{a{^{2}}-2a+1}+\\frac {1}{1-a}}\\right )\\div \\frac {1}{a{^{2}}-a}$ ，其中 $a=2$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$a{^{2}}$ ， $4$",
+    "values": [
+     "$a{^{2}}$ ， $4$"
+    ],
+    "expected": "$a{^{2}}$ ， $4$",
+    "reference": "$a{^{2}}$ ， $4$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\left ({\\frac {a{^{2}}-1}{a{^{2}}-2a+1}+\\frac {1}{1-a}}\\right )\\div \\frac {1}{a{^{2}}-a}$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\left [\\frac {\\left ({a+1}\\right )\\left ({a-1}\\right )}{{\\left({a-1}\\right)^{2}}}-\\frac {1}{a-1}\\right ]\\div \\frac {1}{a\\left ({a-1}\\right )}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\left ({\\frac {a+1}{a-1}-\\frac {1}{a-1}}\\right )\\div \\frac {1}{a\\left ({a-1}\\right )}$"
+    },
+    {
+     "step": 4,
+     "text": "$=\\frac {a}{a-1}\\cdot a\\left ({a-1}\\right )$"
+    },
+    {
+     "step": 5,
+     "text": "$=a{^{2}}$ ，"
+    },
+    {
+     "step": 6,
+     "text": "当 $a=2$ 时，原式 $=2{^{2}}=4$ ．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值",
+     "分式的混合运算"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:307dd3bb5407434d9b56aa0110284ed2",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "fill",
+   "stem": "先化简，再求值： $\\left ({x-2-\\frac {4}{x-2}}\\right )\\div \\frac {x-4}{x{^{2}}-4}{\\rm ，}$ 其中 $x{\\rm{=}}-{{1}}$ ．​​​​​​​‌",
+   "options": [],
+   "answer": {
+    "value": "$x{^{2}}+2x{\\rm ，}$  $-1$",
+    "values": [
+     "$x{^{2}}+2x{\\rm ，}$  $-1$"
+    ],
+    "expected": "$x{^{2}}+2x{\\rm ，}$  $-1$",
+    "reference": "$x{^{2}}+2x{\\rm ，}$  $-1$"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解： $\\left ({x-2-\\frac {4}{x-2}}\\right )\\div \\frac {x-4}{x{^{2}}-4}$"
+    },
+    {
+     "step": 2,
+     "text": "$=\\left ({\\frac {x{^{2}}-4x+4}{x-2}-\\frac {4}{x-2}}\\right )\\div \\frac {x-4}{x{^{2}}-4}$"
+    },
+    {
+     "step": 3,
+     "text": "$=\\frac {x\\left ({x-4}\\right )}{x-2}\\times \\frac {(x+2)(x-2)}{x-4}$"
+    },
+    {
+     "step": 4,
+     "text": "$=x{^{2}}+2x{\\rm ，}$"
+    },
+    {
+     "step": 5,
+     "text": "当 $x{\\rm{=}}-{{1}}$ 时，原式 $={\\left({-1}\\right)^{2}}+2\\times \\left ({-1}\\right )=1-2=-1$ ．"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "分式化简求值",
+    "knowledge_points": [
+     "分式化简求值"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

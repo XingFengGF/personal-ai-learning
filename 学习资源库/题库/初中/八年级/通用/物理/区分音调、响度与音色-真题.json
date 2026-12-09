@@ -1,0 +1,438 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:22bc925367954a8ab9effd48ff0e9c7f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "如图所示的现象中，下列分析不正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "甲图：弹奏古筝时，手在不同位置按弦，目的是为了改变声音的响度"
+    },
+    {
+     "key": "B",
+     "text": "乙图：对着瓶口吹气，发出的声音是由瓶中空气柱的振动产生的"
+    },
+    {
+     "key": "C",
+     "text": "丙图：抽掉玻璃罩中空气的过程中，听到闹钟铃声的音量会逐渐变小"
+    },
+    {
+     "key": "D",
+     "text": "丁图：摩托车上装有消声器，是为了在声源处阻断噪声的传播"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．弹奏古筝时，手在不同位置按弦，目的是为了改变发出声音的音调，故A错误，符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．声音是由物体振动产生的，对着瓶口吹气，发出的声音是由瓶中空气柱的振动产生的，故B正确，不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．声音的传播需要介质，抽掉玻璃罩中的空气，听到闹钟铃声的音量会逐渐变小，故C正确，不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．摩托车上装有消声器，是为了防止噪声产生，是在声源处阻断噪声的传播，故D正确，不符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "区分音调、响度与音色",
+    "knowledge_points": [
+     "区分音调、响度与音色",
+     "声音的产生和声源",
+     "防治噪声的途径",
+     "探究真空不能传声"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:0e7f948bba8e4a449f66b19b27179dd8",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "编钟是我国出土的春秋战国时代的乐器，声音悦耳动听。​​​​​​​‌现有四个编钟，如图所示，其中有一编钟上有一隐形的裂痕，为了查找出这口编钟，用锤子分别敲击它们，将所产生的声波输入示波器中，四幅图为示波器中显示的对应的波形图，则敲编钟用力最大，编钟有裂痕。人们利用软件对正常录制的编钟音频处理后，再以3倍的速度快速播放，此时声波的频率也为正常声音的3倍，则处理后声音的改变，传播速度。（填“变大”“变小”或“不变”）",
+   "options": [],
+   "answer": {
+    "value": "丙；丁；音调；不变",
+    "expected": "丙；丁；音调；不变"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "由右边的四个波形图知道，振动最快的是第2幅图，振动最慢的是第1幅图；振动由快到慢的顺序为第2幅图、第3幅图、第4幅图、第1幅图；编钟的质量越大，其振动越慢；编钟的质量越小，其振动越快；结合前面分析和编钟的大小知道，第2幅图与丁编钟对应，第3幅图与丙编钟对应，第4幅图与乙编钟对应，第1幅图与甲编钟对应；从波形图知道，振幅最大的是丙编钟，因此敲丙编钟用力最大。"
+    },
+    {
+     "step": 2,
+     "text": "当编钟上有一隐形的裂痕时，其音色会与其他编钟不同，其波形图也会有所不同；结合上面的波形图知道，丁编钟的波形图在形状上不同于其他编钟，因此丁编钟有裂痕。"
+    },
+    {
+     "step": 3,
+     "text": "播放速度变为原来的3倍时，播出声波的频率变为原来3倍，所以处理后声音的音调比正常声音的音调高。"
+    },
+    {
+     "step": 4,
+     "text": "声音的传播速度与介质的种类和温度有关，与声音的频率无关，所以处理后声音的传播速度不变。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "区分音调、响度与音色",
+    "knowledge_points": [
+     "区分音调、响度与音色",
+     "用波形比较频率"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:fc02b8df624549abb022b9eb647bc088",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图甲，把音叉发出的声音信号输入示波器，观察示波器屏幕上的图象。​​​​​​​‌小明发现，刚开始的时候，图象如图乙，过了几秒钟，图象变成如图丙。由图象可知，这段时间内，声音的和没有改变，声音的改变了（以上三空格选填“响度”“音调”或“音色”）。该音叉 $1{\\rm \\min }$ 内振动了1500次，则音叉发出的声音频率为${\\rm{H}}{\\rm{z}}$ ，从物理学角度分析，该音叉发出的声音为（选填“乐音”或“噪音”）。",
+   "options": [],
+   "answer": {
+    "value": "音色；音调；响度；25；乐音",
+    "expected": "音色；音调；响度；25；乐音"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "声波的形状没有变，发声材料不变，音色不变。"
+    },
+    {
+     "step": 2,
+     "text": "相同的时间内，波的个数相同，波的密集程度不变，振动频率不变，音调不变。"
+    },
+    {
+     "step": 3,
+     "text": "波的高度发生了变化，振动的幅度发生了变化，响度发生了变化。"
+    },
+    {
+     "step": 4,
+     "text": "该音叉 $1{\\rm \\min }$ 内振动了1500次，则音叉发出的声音频率为 $f=\\frac {1500次}{60{\\rm{s}}}{\\rm{=}}25{\\rm{H}}{\\rm{z}}$"
+    },
+    {
+     "step": 5,
+     "text": "从波的形状可以看出，是有规则的振动，故从物理学的角度来说，音叉的振动是乐音。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "区分音调、响度与音色",
+    "knowledge_points": [
+     "区分音调、响度与音色",
+     "噪声及其来源"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:30b4730614b44760b249f4a893d4e718",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小明利用电脑软件将一段正常的歌声快进播放，发现歌手声音变尖很多，这主要是声音的哪一特性发生改变（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "音调"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "小明利用电脑软件将一段正常的歌声快进播放，发现歌手声音变尖很多，是因为发声体振动的频率变快，发出声音的音调会变高，故A符合题意，BCD不符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "区分音调、响度与音色",
+    "knowledge_points": [
+     "区分音调、响度与音色"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:5ce01e1e64874753836ce84fc2c07846",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "如图所示，用一片树叶也能制作一个乐器，将树叶卷成圆筒，把其中一端稍稍捏扁，就能吹出美妙的音乐，吹奏时由于气流引起树叶的而发出声音。​​​​​​​‌生活中我们根据声音的来分辨出不同乐器发出的声音。",
+   "options": [],
+   "answer": {
+    "value": "振动；音色",
+    "expected": "振动；音色"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "声音是由物体振动产生的，吹奏时由于气流引起树叶的振动而发出声音。"
+    },
+    {
+     "step": 2,
+     "text": "不同乐器发出的声音的音色不同，所以生活中我们根据声音的音色来分辨出不同乐器发出的声音。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "区分音调、响度与音色",
+    "knowledge_points": [
+     "区分音调、响度与音色",
+     "声音的产生和声源"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:09ecbd7000d044e7b809f64c26045c5a",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "中国（长沙）国际智能制造装备博览会（简称“长沙智博会”）8月20号在长沙举行，多款智能机器人齐亮相，如焊接机器人、喷涂机器人等，下列有关说法正确的是（      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "机器人的声音在空气中传播速度是3×10^{8}m/s"
+    },
+    {
+     "key": "B",
+     "text": "机器人的声音可以在真空中传播"
+    },
+    {
+     "key": "C",
+     "text": "机器人的声音传播不需要介质"
+    },
+    {
+     "key": "D",
+     "text": "能区分机器人和工人的声音主要是因为他们的音色不同"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．智能机器人的声音在15℃的空气中的传播速度为340m/s，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．声音传播需要介质，无法在真空中传播，故B错误；"
+    },
+    {
+     "step": 3,
+     "text": "C．真空不能传声，机器人的声音传播需要介质，故C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．我们可以通过音色来区分声音的特点，能区分机器人和工人的声音主要是因为他们的音色不同，故D正确。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "区分音调、响度与音色",
+    "knowledge_points": [
+     "区分音调、响度与音色",
+     "声速",
+     "声音的传播条件"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:cc7823415de54148922ee07f684ed064",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "小红同学周末向爷爷奶奶问好时，经常利用微信进行语音聊天。​​​​​​​‌在这过程中，下列说法正确的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "小红能分辨出爷爷和奶奶的声音是根据声音的音调"
+    },
+    {
+     "key": "B",
+     "text": "爷爷和奶奶说话的声音是由声带的振动产生的"
+    },
+    {
+     "key": "C",
+     "text": "小红远离手机时，小红说话声音的传播速度将变小"
+    },
+    {
+     "key": "D",
+     "text": "调节手机的音量按键可以改变声音的音调"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．每个发声体的音色是不同的，小红能根据声音的音色分辨出爷爷和奶的声音，故A错误；"
+    },
+    {
+     "step": 2,
+     "text": "B．声音都是由物体振动产生的，小红从手机中听到的声音是由物体振动产生的，故B正确；"
+    },
+    {
+     "step": 3,
+     "text": "C．声音在空气中的传播速度是一定的，小红远离手机时，小红说话声音在空气中的传播速度不变，故C错误；"
+    },
+    {
+     "step": 4,
+     "text": "D．调节手机的音量按键可以改变声音的响度，故D错误。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "区分音调、响度与音色",
+    "knowledge_points": [
+     "区分音调、响度与音色",
+     "声音的产生和声源",
+     "声速"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  },
+  {
+   "idempotency_key": "stem:bc168a464a8f408b9e7c3af1459382e1",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "成语是汉语中的一种独特表达方式，不仅能传达具体的意思，还丰富了语言表达。​​​​​​​‌下列成语对声现象有着生动的描述，其中描述声音响度小的是（      ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "低声细语"
+    }
+   ],
+   "answer": {
+    "value": "A"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "A．低声细语形容声音特别小，描述声音的响度小。故A符合题意；"
+    },
+    {
+     "step": 2,
+     "text": "B．引吭高歌的意思是放开嗓子，大声歌唱，描述声音的响度大。故B不符合题意；"
+    },
+    {
+     "step": 3,
+     "text": "C．悦耳动听形容声音比较优美、能让人快乐，用来描述声音的音色好。故C不符合题意；"
+    },
+    {
+     "step": 4,
+     "text": "D．曲高和寡的意思是曲调高深，能跟着唱的人就少，指的是声音的音调高。故D不符合题意。"
+    }
+   ],
+   "difficulty": 0.3,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "八年级",
+    "edition": "通用",
+    "chapter": "区分音调、响度与音色",
+    "knowledge_points": [
+     "区分音调、响度与音色"
+    ],
+    "image_required": false,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

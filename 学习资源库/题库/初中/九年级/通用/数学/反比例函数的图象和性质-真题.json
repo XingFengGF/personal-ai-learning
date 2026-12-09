@@ -1,0 +1,121 @@
+{
+ "items": [
+  {
+   "idempotency_key": "stem:e7b57d5135eb4049bbbeef07c57911eb",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "如图，在 $x$ 轴上有一点 $A\\left ({3,0}\\right )$ ，点 $D$ 是点 $A$ 关于 $y$ 轴的对称点，点 $B$ 在反比例函数 $y=\\frac {k}{x}\\left ({x<0}\\right )$ 的图像上，连接 $BD$ ，交反比例函数图象于点 $C$ ，若 $OC//AB$ ， $S{{}_{△ABD}}=24$ ．则 $k=$ （      ）​​​​​​​‌",
+   "options": [
+    {
+     "key": "A",
+     "text": "－10"
+    },
+    {
+     "key": "B",
+     "text": "10"
+    },
+    {
+     "key": "C",
+     "text": "－8"
+    },
+    {
+     "key": "D",
+     "text": "8"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 2,
+     "text": "过B、C点作x轴的垂线，分别交于E、F，"
+    },
+    {
+     "step": 3,
+     "text": "∵D为A点关于y轴的对称点，"
+    },
+    {
+     "step": 4,
+     "text": "∴D为（-3,0），"
+    },
+    {
+     "step": 5,
+     "text": "∴AD=6"
+    },
+    {
+     "step": 6,
+     "text": "∵S_{△}_{ADB}=BE×AD÷2=24，"
+    },
+    {
+     "step": 7,
+     "text": "∴BE=8，"
+    },
+    {
+     "step": 8,
+     "text": "∵OC${\\rm{/}}{\\rm{/}}$AB，"
+    },
+    {
+     "step": 9,
+     "text": "∴△DCO∽△DBA，"
+    },
+    {
+     "step": 10,
+     "text": "∴ $\\frac {OC}{AB}=\\frac {DO}{AD}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 11,
+     "text": "∵△OCF∽△ABE，"
+    },
+    {
+     "step": 12,
+     "text": "∴ $\\frac {CF}{BE}=\\frac {OC}{AB}=\\frac {OF}{AE}=\\frac {1}{2}$ ，"
+    },
+    {
+     "step": 13,
+     "text": "∴CF=4，"
+    },
+    {
+     "step": 14,
+     "text": "∴B为 $\\left ({\\frac {k}{8}，8}\\right )$ ，C为 $\\left ({\\frac {k}{4}，4}\\right )$ ，"
+    },
+    {
+     "step": 15,
+     "text": "∵AE= $3-\\frac {k}{8}$ ，OF= $-\\frac {k}{4}$ ，"
+    },
+    {
+     "step": 16,
+     "text": "∴ $3-\\frac {k}{8}$ = $-\\frac {k}{4}$ ×2"
+    },
+    {
+     "step": 17,
+     "text": "解得k=-8，"
+    },
+    {
+     "step": 18,
+     "text": "故选：C．"
+    }
+   ],
+   "difficulty": 0.55,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "China-K12-STEM",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "通用",
+    "chapter": "反比例函数的图象和性质",
+    "knowledge_points": [
+     "反比例函数的图象和性质",
+     "相似三角形的性质"
+    ],
+    "image_required": true,
+    "license": "CC-BY-NC-SA-4.0",
+    "homepage": "https://huggingface.co/datasets/lfaviate/China-K12-STEM-10K-CoT-Reasoning"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:314565bad37c41a0a0d2254a9cefd32f",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "已知$$x+y+z=5$$，$$\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}=5$$，$$xyz=1$$，则$${{x}^{2}}+{{y}^{2}}+{{z}^{2}}=$$~\\uline{~~~~~~~~~~}~．",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$5$$"
+    },
+    {
+     "key": "B",
+     "text": "$$10$$"
+    },
+    {
+     "key": "C",
+     "text": "$$15$$"
+    },
+    {
+     "key": "D",
+     "text": "$$20$$"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "∵$$\\frac{1}{x}+\\frac{1}{y}+\\frac{1}{z}=5$$，$$xyz=1$$，  ∴$$\\frac{yz+xz+xy}{xyz}=5$$，即$$xy+yz+xz=5$$．  ∵$$x+y+z=5$$，  ∴$${{x}^{2}}+{{y}^{2}}+{{z}^{2}}={{\\left( x+y+z \\right)}^{2}}-2\\left( xy+yz+xz \\right)=15$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "分式的加减",
+    "knowledge_points": [
+     "分式的加减"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:physics:valid:48",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "随着全球汽车数量的快速增加，到2011年为止，全球的在用汽车数量已经超过10亿辆。每辆汽车每年消耗燃油1.8吨，汽车内燃机的平均效率为30%。该效率值__（填“高于”、“低于”或“等于”）普通的蒸气机效率。如果汽车内燃机的效率提高1个百分点，则全球每年可节省__吨燃油。（计算结果保留到1位有效数字）",
+   "options": [],
+   "answer": {
+    "value": "高于；6×10^7",
+    "values": [
+     "高于",
+     "6×10^7"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，从题目得知汽车内燃机的效率是30%，而普通蒸气机的效率约为20%，因此汽车内燃机的效率高于普通蒸气机。接下来，我们分析效率提高后的燃油节约量。已知每辆汽车每年消耗1.8吨燃油，内燃机效率提高1个百分点，意味着从30%提高到31%。在效率提高后，有用功保持不变，可以得到$\\eta_1m_1q=\\eta_2m_2q$，即$m_2=\\frac{\\eta_1m_1}{\\eta_2}$。节约的燃油量为$\\Delta m=m_1-m_2=m_1-\\frac{\\eta_1}{\\eta_2}m_1=\\left(1-\\frac{\\eta_1}{\\eta_2}\\right)m_1=\\left(1-\\frac{30\\%}{31\\%}\\right)\\times1.8t\\approx0.058t$。全球汽车数量为10亿辆，因此全球每年可以节省的燃油总量为$M=n\\Delta m=10^9\\times0.058t\\approx6\\times10^7t$。该计算结果保留了1位有效数字。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.3",
+    "unit": "能量",
+    "knowledge_points": [
+     "热值的公式及相关计算",
+     "热机的效率"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:49",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "太阳能发电技术是一种先进技术，一个太阳能板的面积为3×10^4平方米，年发电量为3×10^6千瓦时（1千瓦时=3.6×10^6焦耳）。如果这些电能由燃煤发电站来提供（煤的热值为3×10^7焦耳/千克，煤完全燃烧时产生的内能转化为电能的效率为30%），则每年可以节省煤炭的质量为__。",
+   "options": [],
+   "answer": {
+    "value": "1.2×10^6kg",
+    "expected": "1.2×10^6kg",
+    "values": [
+     "1.2×10^6kg"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，计算太阳能板一年发电产生的总能量：总能量=年发电量×电能转换系数=3×10^6千瓦时×3.6×10^6焦耳/千瓦时=1.08×10^13焦耳。接着，计算这些能量如果由燃煤发电站提供需要消耗的煤炭能量：煤炭能量=总能量/转化效率=1.08×10^13焦耳/30%=3.6×10^13焦耳。最后，通过煤的热值计算节约的煤炭质量：m=煤炭能量/煤的热值=3.6×10^13焦耳/(3×10^7焦耳/千克)=1.2×10^6千克。因此，采用太阳能发电每年可以节省1.2×10^6千克的煤炭。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.3",
+    "unit": "能量",
+    "knowledge_points": [
+     "热机的效率"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:valid:50",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "fill",
+   "stem": "使用煤气炉将1千克、初始温度为25℃的水加热至75℃，消耗了0.012千克的煤气。已知水的比热容为4.2×10^3J/(kg·℃)，煤气的热值为4.0×10^7J/kg。请计算水吸收的热量为__J，煤气完全燃烧释放的热量为__J，整个加热过程的热效率（吸收热量与释放热量的比值）为__%。",
+   "options": [],
+   "answer": {
+    "value": "2.1×10^5；4.8×10^5；43.75",
+    "values": [
+     "2.1×10^5",
+     "4.8×10^5",
+     "43.75"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "分析此题，需要按照步骤进行计算：首先，计算水吸收的热量，可以使用公式Q = Cm(t-t0)，将提供的值代入，得Q = 4.2×10^3 J/(kg·℃) × 1kg × (75℃ - 25℃) = 2.1×10^5 J。其次，计算煤气完全燃烧释放的热量，用热值乘以煤气质量得Q_放 = 4.0×10^7 J/kg × 0.012kg = 4.8×10^5 J。最后，确定热效率，即吸收热量与释放热量的比值，结果为η = Q吸 / Q放 = 2.1×10^5 J / 4.8×10^5 J ≈ 43.75%。通过这种步骤，我们可以得出这个题目的解答，其涉及的考点包括：比热容、热值和热效率。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.3",
+    "unit": "能量",
+    "knowledge_points": [
+     "比热容",
+     "热机的效率"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:physics:train:1031",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "physics",
+   "question_type": "choice",
+   "stem": "根据所学知识，你觉得以下哪些说法较为符合实际情况？",
+   "options": [
+    {
+     "key": "A",
+     "text": "一瓶矿泉水的重量为500克"
+    },
+    {
+     "key": "B",
+     "text": "某教学楼每层楼的高度大约为3.2米"
+    },
+    {
+     "key": "C",
+     "text": "教室的照明灯功率大约是40瓦"
+    },
+    {
+     "key": "D",
+     "text": "汽油发动机的效率大约为60%"
+    }
+   ],
+   "answer": {
+    "value": "AB",
+    "values": [
+     "A",
+     "B"
+    ],
+    "multiple": true
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查对物理常识的理解和认知。A选项中，一瓶矿泉水的重量通常在500克左右，因为1毫升水的重量大约是1克，因此500毫升水的重量大约为500克，符合实际。B选项中，教学楼每层楼的高度大约为3.2米，这个数值是准确的，符合实际。C选项说教室灯的功率大约是40瓦，这个估计与实际情况相符。D选项中，汽油发动机的效率大约为60%，这个数据显然过高，一般汽油发动机的效率在30%到40%之间，因此D选项不符合实际。综合分析，正确答案是ABC。需注意，解题时对单位的转换和常见数值的认知是关键点。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.3",
+    "unit": "能量",
+    "knowledge_points": [
+     "长度的单位及换算",
+     "常见物体的长度及长度的估测",
+     "质量",
+     "热机的效率"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}

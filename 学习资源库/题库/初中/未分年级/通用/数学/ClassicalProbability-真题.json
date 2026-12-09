@@ -1,0 +1,114 @@
+{
+ "items": [
+  {
+   "idempotency_key": "tal:8f6d876a816f4b76ac39bdd0ec63aae5",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "从写有$$A$$、$$B$$、$$C$$、$$D$$的四张红牌和$$A$$、$$B$$、$$C$$、$$D$$的四张绿牌中抽取两张．获胜对子为两张相同花色或相同数字的．则抽到获胜对子的概率是？",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac 27$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac 38$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac 12$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac 47$$"
+    },
+    {
+     "key": "E",
+     "text": "$$\\frac 58$$"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "从写有$$A$$、$$B$$、$$C$$、$$D$$的四张红牌和$$A$$、$$B$$、$$C$$、$$D$$的四张绿牌中抽取两张．获胜对子为两张相同花色或相同数字的．则抽到获胜对子的概率是？  有四种方法可以选择同一个字母的一对，并且$$2\\left( \\left( \\begin{matrix}4    2   \\end{matrix} \\right) \\right)=12$$方法去选择一对相同颜色．一共有$$\\left( \\begin{matrix}8    2   \\end{matrix} \\right)=28$$方法去选择一对，所以概率是$$\\frac{4+12}{28}=\\frac{4}{7}$$．  故选$$\\text{D}$$．  There are $$4$$ ways of choosing a winning pair of the same letter, and $$2\\left( \\left( \\begin{matrix}4    2   \\end{matrix} \\right) \\right)=12$$ ways to choose a pair of the same color.  There\\textquotesingle s a total of $$\\left( \\begin{matrix}8    2   \\end{matrix} \\right)=28$$ ways to choose a pair, so the probability is $$\\frac{4+12}{28}=\\frac{4}{7}$$."
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "Classical Probability",
+    "knowledge_points": [
+     "Classical Probability"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  },
+  {
+   "idempotency_key": "tal:2715996e9a84456a84f6ded26d8342df",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "math",
+   "question_type": "choice",
+   "stem": "海滩上有$$50$$人戴墨镜，有$$35$$人戴帽子．而有些人既戴墨镜又戴帽子．如果从戴帽子的人里随机选一个，选中戴墨镜的概率是$$\\frac{2}{5}$$．相反地，如果从戴墨镜的人里随机选一个，这个人戴帽子的概率是多大？",
+   "options": [
+    {
+     "key": "A",
+     "text": "$$\\frac{14}{85}$$"
+    },
+    {
+     "key": "B",
+     "text": "$$\\frac{7}{25}$$"
+    },
+    {
+     "key": "C",
+     "text": "$$\\frac{2}{5}$$"
+    },
+    {
+     "key": "D",
+     "text": "$$\\frac{4}{7}$$"
+    },
+    {
+     "key": "E",
+     "text": "$$\\frac{7}{10}$$"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "海滩上有$$50$$人戴墨镜，有$$35$$人戴帽子．而有些人既戴墨镜又戴帽子．如果从戴帽子的人里随机选一个，选中戴墨镜的概率是$$\\frac{2}{5}$$．相反地，如果从戴墨镜的人里随机选一个，这个人戴帽子的概率是多大？  This is a problem of conditional probability, a good application of Bayes formula.  $$P(G\\textbar C)=\\frac{2}{5}$$，  $$\\textbar G\\cap C\\textbar=\\textbar C\\textbar\\cdot P(G\\textbar C)=14$$，  $$P(C\\textbar G)=\\frac{\\textbar G\\cap C\\textbar}{\\textbar G\\textbar}=\\frac{7}{25}$$．"
+    }
+   ],
+   "difficulty": null,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "TAL-SCQ5K",
+    "source_type": "real_exam",
+    "grade": "未分年级",
+    "edition": "通用",
+    "chapter": "Classical Probability",
+    "knowledge_points": [
+     "Classical Probability"
+    ],
+    "license": "MIT",
+    "homepage": "https://huggingface.co/datasets/math-eval/TAL-SCQ5K"
+   }
+  }
+ ]
+}

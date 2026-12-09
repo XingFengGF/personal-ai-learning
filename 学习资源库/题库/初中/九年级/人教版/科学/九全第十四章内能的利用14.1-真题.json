@@ -1,0 +1,1430 @@
+{
+ "items": [
+  {
+   "idempotency_key": "cjeval:science:test:124",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "choice",
+   "stem": "小金同学在平坦的道路上以恒定速度骑自行车，自行车所受的阻力是总重的0.02倍，那么骑车人的功率最接近(　　)",
+   "options": [
+    {
+     "key": "A",
+     "text": "10 瓦"
+    },
+    {
+     "key": "B",
+     "text": "100 瓦"
+    },
+    {
+     "key": "C",
+     "text": "1 瓦"
+    },
+    {
+     "key": "D",
+     "text": "1000 瓦"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查的是物理学中关于功率的计算。假设骑车人及自行车的总重约为60kg，重力加速度为10m/s²，因此总重力G=60kg×10m/s²=600N。根据题目信息，自行车所受的摩擦阻力f为总重的0.02倍，即f=0.02G=0.02×600N=12N。假设骑自行车的速度v为6m/s。功率P的计算公式为功W除以时间t，也可以表示为力F乘以速度v，因此P=fv=12N×6m/s=72W。这个功率值最接近选项B的100瓦，所以正确答案是B。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:129",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "某款单缸四冲程汽油机，其气缸活塞面积为3×10-3m²，一个冲程中活塞在气缸内移动的距离为0.04m，满负荷工作时，做功冲程中燃气的平均压强为9.0×10^5Pa，飞轮1分钟内旋转1800圈。如果该汽油机在满负荷工作时（忽略摩擦），1分钟消耗汽油9克，汽油的热值为4.6×10^7J/kg。请计算：\n（1）在一个做功冲程中燃气对活塞做的功有多大？单位是__J；\n（2）该汽油机的效率是多少？保留一位小数。",
+   "options": [],
+   "answer": {
+    "value": "108；23.5%",
+    "values": [
+     "108",
+     "23.5%"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）首先计算燃气对活塞的平均压力：\nF = pS = 9.0×10^5 Pa × 3×10^-3 m^2 = 2700 N。\n然后根据功的定义，一个做功冲程中燃气对活塞做的功为：\nW = Fs = 2700 N × 0.04 m = 108 J。\n（2）根据四冲程发动机原理，飞轮每旋转两圈完成一个功冲程，因此飞轮1800圈旋转对应900个功冲程。据此计算燃气对活塞做的总功：\nW总 = W × 900 = 108 J × 900 = 97200 J。\n再计算1分钟内完全燃烧9克汽油所释放的热量：\nQ放 = m × q = 0.009 kg × 4.6×10^7 J/kg = 414000 J。\n最后根据效率的公式，计算汽油机的效率：\nη = W总 / Q放 = 97200 J / 414000 J ≈ 23.5%。\n因此该汽油机的效率为23.5%，保留一位小数。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:159",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "一款家用吸尘器的额定电压是220伏特，额定电流为3安培，则该吸尘器的额定功率是多少瓦特？使用该吸尘器正常工作30分钟后，标有“800次闪烁/（千瓦时）”的电能表指示灯共闪烁了多少次？如果吸尘器在正常工作时，电动机的发热功率为36瓦特，那么电动机线圈的电阻是多少欧姆？",
+   "options": [],
+   "answer": {
+    "value": "660；264；4",
+    "values": [
+     "660",
+     "264",
+     "4"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "首先，根据公式P=UI计算吸尘器的额定功率。已知电压U为220伏特，电流I为3安培，所以P=220V×3A=660W。然后，计算在30分钟内消耗的电能W。使用公式W=Pt，时间t=30分钟=1800秒。W=660W×1800s=1188000J。1千瓦时等于3600000焦耳，所以将消耗的电能转换为千瓦时为0.33kW·h。使用电能表的比率800次闪烁/（千瓦时），计算出指示灯闪烁次数为800×0.33=264次。最后，根据公式R=P热/I^2计算电动机线圈的电阻R。已知发热功率P热为36瓦特，电流I为3安培，所以R=36W/(3A)^2=4Ω。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:173",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "地铁是现代城市中常见的地下交通工具，采用电力驱动。运行时，电车上的裸露电刷沿着架空电线滑动接触。由于高速摩擦，接触点会产生高温，因此该材料应具有耐高温、不易氧化和良好导电性的特征。\n（1）因此，最适合用于接触点材料的是__\nA．石墨      B．铜      C．铝       D．金刚石\n（2）地铁的铁轨通常由含锰的钢制成，这种钢属于__\nA．单质       B．混合物       C．氧化物      D．盐\n（3）某轻轨列车的质量为40吨，沿平直轨道运行，载客量约为250人（每位乘客平均质量为60千克），所受阻力大约等于列车总重的2%。当列车以40千米/小时的速度作匀速直线运动时，若g取10N/kg，则牵引电动机的输出功率约为__千瓦；如果牵引电动机的额定功率为200kW，则其效率为__。",
+   "options": [],
+   "answer": {
+    "value": "A；B；108；54%",
+    "values": [
+     "A",
+     "B",
+     "108",
+     "54%"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）选择接触点材料时，应考虑以下特性：耐高温、抗氧化、良好的导电性。石墨虽然硬度较低，但具备优异的导电性和耐高温性能，不易氧化，因此是最佳选择，故选A。\n（2）含锰钢是一种合金，由多种元素组成，不属于单质，也不是化学反应的产物如氧化物或盐，而是多种物质的混合物，所以答案为B。\n（3）计算牵引电动机的输出功率步骤如下：先求出列车和乘客的总重，再计算出牵引力，使用功率公式计算功率，结果为108kW。电动机的效率是有用功与总功的比值乘以100%，计算结果为54%。\n本题考察了物质的特性及简单的力学和电学知识。解题的关键在于理解所需物质的特性以及如何运用物理公式进行计算。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "常见的物质",
+     "金属",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:179",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "小明使用“3D”打印机制作了一个与自己身材相同的模型，但这个模型的质量仅为他本人的$\\frac{1}{10}$。请问该模型的密度是小明密度的多少倍？假设小明的体重是50千克，每层楼高3米，小明将模型从一楼搬到三楼的过程中，克服重力所做的功是多少？",
+   "options": [],
+   "answer": {
+    "value": "$\\frac{1}{10}$；300J",
+    "values": [
+     "$\\frac{1}{10}$",
+     "300J"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "1. **密度分析**：我们使用密度公式 $\\rho = \\frac{m}{V}$ 来分析密度的变化。在体积不变的情况下，密度与质量成正比。由于模型的质量是小明的 $\\frac{1}{10}$，体积相同，因此模型的密度为小明密度的 $\\frac{1}{10}$。\n\n2. **做功计算**：为了计算模型被搬运时克服重力所做的功，我们需要先确定模型的重力。模型的重量是其质量乘以重力加速度，计算得：$G = mg = 50\\ \\text{kg} \\times \\frac{1}{10} \\times 10\\ \\text{N/kg} = 50\\ \\text{N}$。高度差为两层楼高，即 $h = 2 \\times 3\\ \\text{m} = 6\\ \\text{m}$。因此，克服重力所做的功为 $W = Gh = 50\\ \\text{N} \\times 6\\ \\text{m} = 300\\ \\text{J}$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:180",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "“绿色出行，节能减排。”某电动公交车以60km/h的速度在平坦的道路上匀速行驶。已知其电动机功率为180kW，则公交车行驶2小时，电动机做的功为__J，公交车行驶的路程为__m。",
+   "options": [],
+   "answer": {
+    "value": "1. 1.296×10^9；2. 120000",
+    "values": [
+     "1. 1.296×10^9",
+     "2. 120000"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "公交车行驶2小时，我们先将这个时间转换为秒：2h=7200s。然后使用功的计算公式，功W等于功率P乘以时间t，即W=Pt。已知公交车的功率P为180kW，即P=180×10^3W。代入公式得W=180×10^3W×7200s=1.296×10^9J。这就是公交车2小时内电动机做的功。\\n对于行驶的距离，公交车以60km/h即16.7m/s的速度匀速行驶，行程距离s可以用速度v乘以时间t来计算，即s=vt。代入速度和时间得s=16.7m/s×7200s=120000m。这就是公交车2小时内行驶的路程。所以答案正确。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:181",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "小明用一股300N的水平力在平坦的地面上推动重力为500N的箱子，10秒内箱子匀速移动了2米。在此过程中，小明对箱子所做的功是__焦耳，箱子与地面之间的滑动摩擦力是__牛。",
+   "options": [],
+   "answer": {
+    "value": "600；300",
+    "values": [
+     "600",
+     "300"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "解析：\n步骤1：计算小明对箱子做的功。功的计算公式是W=Fs，其中F是力，s是位移。\n步骤2：根据题意，小明的推力是300N，箱子在水平地面上匀速移动了2米。\n步骤3：代入公式得到小明对箱子做的功W=300N×2m=600J。\n步骤4：由于箱子匀速移动，说明推力和摩擦力大小相等且方向相反。\n步骤5：由于推力是300N，因此摩擦力等于推力，即f=F=300N。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:188",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "一个电器的铭牌标示为'230V50W'，当电器所接电压为60V时，它的额定功率是__W，实际功率是__W，其电阻是__Ω。",
+   "options": [],
+   "answer": {
+    "value": "50；3；1058",
+    "values": [
+     "50",
+     "3",
+     "1058"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "根据题干信息，电器的铭牌标示'230V 50W'，我们知道其额定电压是230V，额定功率是50W。1. 直接根据铭牌上的信息，额定功率为50W。2. 计算实际功率需要电阻值。利用电功率公式$P=\\frac{U^2}{R}$，代入额定值计算电阻$R=\\frac{U_{额定}^2}{P_{额定}}=\\frac{230^2}{50}=1058Ω$。3. 使用电阻值和实际电压60V计算实际功率$P_{实}=\\frac{U_{实}^2}{R}=\\frac{60^2}{1058}=3W$。由此可得，用电器的实际功率是3W，电阻是1058Ω。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:221",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "essay",
+   "stem": "由于节能环保的优势，新能源汽车受到了许多家庭的青睐。小明的爸爸驾驶一辆电动汽车在笔直的公路上匀速行驶了15公里，耗时12分钟。已知汽车的总质量为1.8×10^3千克，行驶过程中遇到的阻力为车重的0.05倍。求：\n(1)在此过程中，汽车牵引力所做的功是多少焦耳？\n(2)该车的功率是多少瓦？(g取10牛/千克)",
+   "options": [],
+   "answer": {
+    "value": "1.35×10^7 J；1.875×10^4 W",
+    "values": [
+     "1.35×10^7 J",
+     "1.875×10^4 W"
+    ],
+    "expected": "1.35×10^7 J；1.875×10^4 W",
+    "reference": "1.35×10^7 J；1.875×10^4 W"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "这道题目要求计算电动汽车在匀速直线运动时的功和功率。首先分析第(1)部分：\n- 由于汽车匀速行驶，牵引力与阻力相等，因此牵引力 F = f；\n- 阻力为车重的0.05倍，即 f = 0.05mg；\n- 代入总质量和重力加速度，得 f = 0.05 × 1.8 × 10^3 kg × 10 N/kg = 900 N；\n- 汽车牵引力所做的功 W = Fs，代入牵引力和行驶距离，计算得 W = 900 N × 15,000 m = 1.35 × 10^7 J。\n然后分析第(2)部分：\n- 功率 P 是单位时间内完成的功，计算公式为 P = W/t；\n- 代入已知的功和时间，注意时间转换为秒，得 P = 1.35 × 10^7 J / (12 min × 60 s/min) = 1.875 × 10^4 W。\n总结：\n(1) 电动汽车牵引力在行驶过程中做的功为 1.35 × 10^7 J；\n(2) 电动汽车的功率为 1.875 × 10^4 W。\n解析提示：掌握匀速直线运动中力的平衡关系，正确应用功和功率的计算公式，是解决此类问题的关键。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:225",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "essay",
+   "stem": "“送餐机器人”是一种集成了自动避障技术、全自主导航和人机交互设计的机器人，其防滑轮皮采用了凸凹结构制成。当电池剩余电量降至容量的20%时，机器人会在充电座的引导下自动寻找充电器进行充电。以下是该机器人的部分参数：\n送餐机器人部分参数\n电池类型: 锂电池\n电池容量: 12000mAh\n质量: 50kg\n输出电压: 48V\n结合以上信息回答下列问题：\n（1）机器人摄像头成像与人眼相似，当机器人靠近障碍物时，成像会__（填“变大”、“变小”或“不变”）。\n（2）机器人静止在水平地面上时，与地面的接触面积为0.02平方米，此时它对地面的压强是__帕（取g=10牛/千克）。\n（3）电池充满电后，如果机器人工作时的输出电流为1.2安培，此时机器人连续工作时间是__小时。",
+   "options": [],
+   "answer": {
+    "value": "变大；2.5×10^4 Pa；8",
+    "values": [
+     "变大",
+     "2.5×10^4 Pa",
+     "8"
+    ],
+    "expected": "变大；2.5×10^4 Pa；8",
+    "reference": "变大；2.5×10^4 Pa；8"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）机器人摄像头成像情况：摄像头的工作原理类似于人眼中的凸透镜。当机器人接近障碍物时，物体与摄像头之间的距离变小，根据凸透镜成像原理“物近像远，像变大”，故成像会变大。\n（2）机器人对地面的压强计算：机器人静止时，其重力（G=mg）直接作用于地面，因此重力大小等于机器人对地面的压力（F）。利用压强公式（p=F/S），将机器人质量50kg、重力加速度10N/kg和接触面积0.02平方米代入计算得：p = mg/S = 50kg × 10N/kg / 0.02m² = 2.5×10^4 Pa。\n（3）机器人连续工作时间计算：首先确定机器人电池充满电后的总电量Q1（12000mAh），以及剩余20%电量Q2（2400mAh）。机器人消耗的电量Q为Q1-Q2，即9600mAh。已知机器人工作时的输出电流为1.2A（1200mA），工作时间t为电量Q除以电流I，得出：t = Q/I = 9600mAh / 1200mA = 8小时。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "波",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:272",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "essay",
+   "stem": "使用燃气炉加热4.4公斤初始温度为20℃的水至100℃，燃烧了45克天然气（假设天然气完全燃烧）。已知天然气的热值为8.8×10^7焦耳/千克，水的比热容为4.2×10^3焦耳/(千克·℃)。\n（1）加热过程中，水的内能增加了多少？\n（2）燃烧这些天然气释放了多少化学能？\n（3）加热过程中燃气炉的能量转换效率是多少？",
+   "options": [],
+   "answer": {
+    "value": "7.392×10^5J；1.98×10^6J；37.3%",
+    "values": [
+     "7.392×10^5J",
+     "1.98×10^6J",
+     "37.3%"
+    ],
+    "expected": "7.392×10^5J；1.98×10^6J；37.3%",
+    "reference": "7.392×10^5J；1.98×10^6J；37.3%"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据水的比热容公式计算水吸收的热量：Q = cmΔT。代入数据计算，得到Q = 4.2×10^3×4.4×(100-20) = 7.392×10^5J。这就是水的内能增加量。\n（2）天然气燃烧释放的热量可用公式Q = mq计算。代入天然气的质量和热值，得到Q = 45×10^-3×8.8×10^7 = 1.98×10^6J，这是燃烧释放的化学能。\n（3）能量转换效率η可以通过水吸收的热量与天然气燃烧释放的总能量之比来计算：η = Q吸/Q放。代入数据，得到η = 7.392×10^5 / 1.98×10^6 ≈ 37.3%。这表明燃气炉在加热水时的能量转换效率为37.3%。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:test:276",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "一款汽车发动机的额定功率为7×10^4 W，在平坦的道路上匀速行驶时受到的阻力为2800N。在上述功率下，汽车保持匀速行驶，求: \n（1）发动机提供的牵引力大小；\n（2）行驶的速度是多少；\n（3）行驶6分钟牵引力做的功是多少。",
+   "options": [],
+   "answer": {
+    "value": "2800N；；25m/s；；2.52×10^7J",
+    "values": [
+     "2800N；",
+     "25m/s；",
+     "2.52×10^7J"
+    ],
+    "expected": "2800N；；25m/s；；2.52×10^7J",
+    "reference": "2800N；；25m/s；；2.52×10^7J"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）根据汽车在平坦路面上匀速行驶的情况，可以运用牛顿第一定律。由于外力相互抵消，发动机提供的牵引力与阻力大小相等但方向相反，因此牵引力为2800N。\\n（2）利用功率公式P=Fv（功率等于牵引力乘以速度），可以计算出车速。将已知的功率和牵引力代入公式，得出 v = P / F = 7×10^4 W / 2800N = 25m/s。\\n（3）牵引力做的功W是功率P和时间t的乘积。将已知功率和时间（6分钟转换为360秒）代入公式，得到 W = Pt = 7×10^4 W × 360s = 2.52×10^7J。\\n答：（1）发动机提供的牵引力大小为2800N；（2）行驶的速度为25m/s；（3）行驶6分钟牵引力做的功为2.52×10^7J。考点：牛顿第一定律、功率和功的计算。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:valid:20",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "choice",
+   "stem": "在没有风的情况下，雨滴下落的过程可以简化为两个阶段，首先是加速垂直下落，然后是匀速垂直下落。假设雨滴的质量不变，则在（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "加速下落过程中仅受重力作用"
+    },
+    {
+     "key": "B",
+     "text": "加速下落过程中机械能逐渐减少"
+    },
+    {
+     "key": "C",
+     "text": "匀速下落过程中减少的重力势能转化为内能"
+    },
+    {
+     "key": "D",
+     "text": "匀速下落过程中机械能保持不变"
+    }
+   ],
+   "answer": {
+    "value": "C"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "本题考查的是雨滴在无风环境中下落时的力学特征。选项A错误，因为雨滴在加速下落过程中除了受到重力的作用，还会受到空气阻力的作用。选项B认为加速下落过程中机械能逐渐减少，这是错误的，因为尽管空气阻力在做功，机械能实际上并不会简单地减少。选项C正确，因为在匀速下落时，雨滴的动能不变，重力势能减少的部分会转化为克服空气阻力所需的内能。选项D错误，因为在匀速下落过程中，机械能并非保持不变，而是因为重力势能转化为内能导致机械能变化。因此，C项是正确答案。"
+    }
+   ],
+   "difficulty": 0.65,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:valid:37",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "essay",
+   "stem": "一辆汽车以72km/h的速度匀速行驶在一段长为15km的直桥上，已知：汽车的总质量为1.5吨（包括车、车上的人和物品等），轮胎与地面的总接触面积为0.2平方米，行驶过程中受到的阻力为900牛（g取10N/kg）。求：\n（1）汽车静止在水平地面时对地面的压强；\n（2）在此过程中汽车牵引力所做的功；\n（3）在此过程中汽车牵引力做功的功率。",
+   "options": [],
+   "answer": {
+    "value": "75000Pa；1.35×10^7J；18000W",
+    "values": [
+     "75000Pa",
+     "1.35×10^7J",
+     "18000W"
+    ],
+    "expected": "75000Pa；1.35×10^7J；18000W",
+    "reference": "75000Pa；1.35×10^7J；18000W"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 首先计算汽车静止时的重力：汽车质量m=1.5吨=1500kg，其重力G=mg=1500kg×10N/kg=15000N。汽车静止时对地面的压强p=F/S=15000N/0.2m^2=75000Pa。因此，压强为75000Pa。\n(2) 牵引力做功的计算：由于汽车匀速行驶，牵引力F等于阻力f，即F=900N。汽车在直桥上行驶的距离s=15km=15000m。牵引力所做的功W=Fs=900N×15000m=13500000J，所以做功为1.35×10^7J。\n(3) 功率的计算：功率P=W/t，由于W=Fs，而t=s/v，则P=Fv。汽车的速度v=72km/h=20m/s。所以功率P=900N×20m/s=18000W，因此功率为18000W。\n点评：本题考查了静压强、做功和功率的计算，需要掌握压强的计算公式、牵引力所做功的表达式以及功率的定义和计算方法。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:valid:47",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "某大桥的全长为4千米，桥面设计为双向八车道，中间预留了轻轨线路，于2018年1月正式通车。一辆小汽车以50千米/小时的恒定速度通过全程，所受的阻力恒为60牛，穿过整座桥需要的时间是__分钟，这辆车受到的牵引力做功为__焦耳；如果穿越这段距离消耗了0.2千克的汽油，计算这辆汽车的燃油效率为__%。（已知汽油的热值为4.4×10⁷焦/千克）",
+   "options": [],
+   "answer": {
+    "value": "4.8；2.4×10^5；27.3%",
+    "values": [
+     "4.8",
+     "2.4×10^5",
+     "27.3%"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "[1] 依据速度公式 $v = \\frac{s}{t}$，我们可以求得时间 $t = \\frac{s}{v} = \\frac{4\\text{千米}}{50\\text{千米/小时}} = \\frac{2}{25}\\text{小时}$。需要将小时转换为分钟，因为 $1\\text{小时} = 60\\text{分钟}$，所以穿越全程需要的时间是 $t = 4.8\\text{分钟}$。[2] 在匀速直线运动中，牵引力等于阻力，为60牛。做功的公式是 $W = F \\times s$，代入数据计算得到 $W = 60\\text{牛} \\times 4000\\text{米} = 2.4 \\times 10^{5}\\text{焦}$。[3] 燃料的能量可以通过其热值和消耗的质量计算，即 $Q = q_{汽} \\times m = 4.4 \\times 10^{7}\\text{焦/千克} \\times 0.2\\text{千克} = 8.8 \\times 10^{6}\\text{焦}$。汽油机的效率为输出功与输入能量的比值，公式为 $\\eta = \\frac{W}{Q} \\times 100%$，通过计算得汽油机效率 $\\eta = 27.3%$。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:valid:51",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "电冰箱的结构和工作原理中蕴含着许多科学知识。\n(1)某电冰箱压缩机的额定功率为120瓦，一天正常运行时压缩机的耗电量为1.2千瓦时，求压缩机一天工作的时间为__小时；\n(2)电冰箱分为“含氟”和“无氟”两类。含氟冰箱是使用氟利昂作为制冷剂，无氟冰箱则使用环戊烷等替代物，尽管二者的构造和性能基本相同。以下哪几项支持推广无氟冰箱？__\nA. 环戊烷易得且成本低，主要来源于石油和天然气\nB. 环戊烷属于易燃易爆物，生产和使用时需严格遵守安全操作规程\nC. 无氟冰箱压缩机温度较高，需注意散热以保证正常运行和寿命\nD. 含氟冰箱废弃时会释放氟利昂，氟利昂会破坏大气臭氧层\nE. ODP值表示臭氧消耗潜能值，GWP值表示全球变暖潜能值，两者越低，对环境影响越小。环戊烷的ODP和GWP值均为零",
+   "options": [],
+   "answer": {
+    "value": "10；DE",
+    "values": [
+     "10",
+     "DE"
+    ],
+    "expected": "10；DE",
+    "reference": "10；DE"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 通过公式计算压缩机的工作时间：$t=\\frac{W}{P}$，其中$W$为耗电量，$P$为额定功率。将数据代入公式得：$t=\\frac{1.2\\text{kW}\\cdot\\text{h}}{0.12\\text{kW}}=10\\text{h}$，所以压缩机一天工作10小时。\n(2) 选择支持推广无氟冰箱的观点时，重点考虑环保和安全。氟利昂对臭氧层有破坏作用，因此无氟冰箱对臭氧层无威胁，有环保优势。同时，环戊烷的ODP和GWP值均为零，说明其对环境无害，因此推广无氟冰箱有利于环保。选项B和C涉及的是安全和使用性能问题，不直接支持无氟冰箱推广。故正确选项为D和E。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:valid:57",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "essay",
+   "stem": "'雪龙'号是一艘用于极地研究的中国破冰船，重量为10,000吨。在常规水域，它的最高航速是10米/秒；在厚度为1米的冰层区域，它的破冰最大航速是3.6千米/小时，所受阻力为1.5×10⁷牛顿。在这两种水域中航行时，牵引力的功率相等。请计算：\n（1）'雪龙'号在1米厚的冰层区域以最大航速匀速行驶20分钟，克服阻力做的功是多少？\n（2）'雪龙'号在普通水域以最大航速匀速行驶时，牵引力的大小是多少？\n（3）如果'雪龙'号补给了100吨的物资，吃水深度达到8米，计算船底受到的海水压强以及排开的海水体积增量是多少？（ρ海水=1.0×10³kg/m³， g=10N/kg）",
+   "options": [],
+   "answer": {
+    "value": "(1)1.8×10⁷J；(2)1.5×10⁶N；(3)8×10⁴Pa,100m³",
+    "values": [
+     "(1)1.8×10⁷J",
+     "(2)1.5×10⁶N",
+     "(3)8×10⁴Pa,100m³"
+    ],
+    "expected": "(1)1.8×10⁷J；(2)1.5×10⁶N；(3)8×10⁴Pa,100m³",
+    "reference": "(1)1.8×10⁷J；(2)1.5×10⁶N；(3)8×10⁴Pa,100m³"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 首先找到'雪龙'号在冰层水域行驶的时间：t=20分钟=1/3小时。接着计算行驶的距离：s=v×t=3.6千米/小时×1/3小时=1.2千米=1200米。因为'雪龙'号匀速行驶，牵引力等于所受的阻力：F牵引力=f=1.5×10⁷牛顿。最后，计算克服阻力做的功：W=F牵引力×s=1.5×10⁷牛顿×1200米=1.8×10⁷焦耳。\\n(2) 根据题意，'雪龙'号在冰层水域的航速：v破=3.6千米/小时=1米/秒。在普通水域和破冰情况下的功率相等，因此：P普=F牵引力×v破=1.5×10⁷瓦。接下来计算普通水域中的牵引力大小：F普=P/v普=(1.5×10⁷瓦)/(10米/秒)=1.5×10⁶牛顿。\\n(3) 计算补给物资后船底受到的海水压强：p=ρ海水×g×h=1.0×10³千克/立方米×10牛顿/千克×8米=8×10⁴帕斯卡。浮力等于排水体积、海水密度及重力加速度的乘积，增加的浮力由补给物资的重量决定：F浮增=G物增=100×10³千克×10牛顿/千克=10⁶牛顿。增大的排水体积：V排增=F浮增/(ρ海水×g)=10⁶牛顿/(1×10³千克/立方米×10牛顿/千克)=100立方米。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:valid:72",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "因为环保特性，氢能被看作未来的最佳清洁能源。科技进步使得从植物中提取氢的效率越来越高，如今从30公斤干燥植物中可以提取1公斤的氢。\n（1）目前节能型轿车每百公里的燃油消耗可以降至4升，这相当于多少公斤的汽油消耗？\n（2）假使汽车使用氢作为燃料，其发动机效率为55%。一辆氢能源轿车从北京行驶到上海约1200公里，所需的平均牵引力为7.5×102N，请问这辆车从北京到上海的路程上大约需要消耗多少公斤的氢？（ρ汽油=0.72×103kg/m3；q氢=1.3×108J/kg；1 L=1 dm3）",
+   "options": [],
+   "answer": {
+    "value": "2.88kg；14kg",
+    "values": [
+     "2.88kg",
+     "14kg"
+    ],
+    "expected": "2.88kg；14kg",
+    "reference": "2.88kg；14kg"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)首先计算每百公里汽油消耗的体积：V汽油 = 4L = 4 × 10^-3 m³；然后计算对应的汽油质量：m汽油 = ρ汽油 × V汽油 = 0.72 × 10^3 kg/m³ × 4 × 10^-3 m³ = 2.88 kg。因此，节能型轿车每百公里消耗汽油约为2.88 kg。\\n(2)计算汽车从北京到上海所需牵引力的做功：W = F × s = 7.5 × 10^2 N × 1200 × 10^3 m = 9 × 10^8 J；依据汽车发动机效率，得到总能量需求：Q = W/η = 9 × 10^8 J / 55% = 1.64 × 10^9 J；最终，计算消耗的氢的质量：m = Q / q氢 = 1.64 × 10^9 J / 1.3 × 10^8 J/kg = 12.6 kg。因此，氢能源轿车行驶1200公里大约消耗14kg的氢。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "常见的物质",
+     "物质的性质",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:6",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "choice",
+   "stem": "以下关于科学进步对世界产生影响的描述中，哪一项是不正确的？（   ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "蒸汽机的发明促进了第一次工业革命"
+    },
+    {
+     "key": "B",
+     "text": "电磁感应现象的发现开启了电气化时代"
+    },
+    {
+     "key": "C",
+     "text": "信息技术的应用正在深刻改变我们的生活、经济与科技"
+    },
+    {
+     "key": "D",
+     "text": "新能源属于不可再生能源，它推动了全球的可持续发展"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查科学进步对世界的影响。A项：蒸汽机的发明对第一次工业革命起到了至关重要的推动作用，符合历史事实。B项：电磁感应现象的发现是电气化时代的开端，与史实相符。C项：信息技术的应用在各个领域中改变了我们的生活、经济和科技发展，这是准确的描述。D项：新能源通常指的是太阳能、风能等可再生能源，并非不可再生，因此选项D的描述是错误的。综合以上分析，正确答案为D。"
+    }
+   ],
+   "difficulty": 0.2,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "科学探究",
+     "科学探究中应有的态度",
+     "物质的运动与相互作用",
+     "电和磁",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:353",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "choice",
+   "stem": "在炎热的夏季，气温不断上升，温度计内的水银柱逐渐升高，在此过程中，水银的(    )",
+   "options": [
+    {
+     "key": "A",
+     "text": "热能减少"
+    },
+    {
+     "key": "B",
+     "text": "密度降低"
+    },
+    {
+     "key": "C",
+     "text": "质量增加"
+    },
+    {
+     "key": "D",
+     "text": "比热容增加"
+    }
+   ],
+   "answer": {
+    "value": "B"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查物质温度升高过程中的性质变化。A项热能减少是错误的，因为在质量一定的情况下，温度上升意味着内能增加，反映为热能的增加。B项密度降低是正确的，因为温度升高时，水银的质量保持不变，但体积会因热胀冷缩而增大，根据密度的定义公式ρ=m/V，密度会随之减小。C项质量增加是错误的，因为质量由物质的多少决定，与温度无关。D项比热容增加是错误的，因为比热容是物质的固有物理特性，只与物质的类型和状态有关，与温度变化无直接关系。因此，正确答案是B。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "科学探究所需要的基本技能",
+     "观察技能",
+     "用心观察",
+     "常见的物质",
+     "物质的性质",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:377",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "最近，市场上推出了一款“自发热内衣”，小黄对这款内衣的广告宣传表示怀疑。他认为，能量不可能凭空产生，如果内衣会发热，那么它的热能一定是通过其他形式的能量转化而来的。在查阅资料后，小黄发现，这种自发热内衣的原材料是一种特殊的纤维，这种纤维在吸收人体散发的水分时，纤维分子中的亲水基团会与水分子结合，导致水分子的动能降低并转化为热能释放。为了验证这一点，小黄设计了一个实验：他将三块标有“发热”字样的相同内衣样品烘干后放置在室内，并在每块内衣的相同位置放置一个测温探头，室内温度保持在20℃不变。由于室内空气湿度较大，内衣开始吸湿。经过半小时的数据记录发现，三块内衣样品的升温幅度最高不超过4℃，半小时内的平均升温值小于3℃。请问：\n（1）小黄选用三块相同的内衣样品做实验，其目的是__ 。\n（2）样品内衣增加的内能是__ 能转化而来的。\n（3）为了进一步探究不同纤维吸湿发热性能的高低，本实验将如何改进？__",
+   "options": [],
+   "answer": {
+    "value": "得出普遍结论；水分子的动能；保持其他条件相同，选取不同的纤维样品进行探究",
+    "values": [
+     "得出普遍结论",
+     "水分子的动能",
+     "保持其他条件相同，选取不同的纤维样品进行探究"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1)通过使用三块相同的内衣样品在相同的实验条件下进行实验，小黄能够确保实验结果的可靠性，并通过三组数据的一致性来排除实验误差，从而得出更具普遍性的结论。\n(2)根据题目描述，纤维吸收人体散发的水分后，纤维分子中的亲水基团与水分子结合，导致水分子的动能降低并转化为热能释放，因此样品内衣增加的内能是水分子的动能转化而来的。\n(3)为了比较不同纤维的吸湿发热性能，可以在保持室内温度、湿度以及其他实验条件不变的前提下，更换不同种类的发热内衣样品进行实验，以观察不同材料对吸湿发热效果的影响。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "科学探究所需要的基本技能",
+     "收集、处理和发布信息的技能",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:405",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "choice",
+   "stem": "太阳是太阳系中唯一的恒星，不断向外辐射太阳能。以下关于太阳能的描述中，错误的是（  ）",
+   "options": [
+    {
+     "key": "A",
+     "text": "地球上的水循环是由太阳能驱动的"
+    },
+    {
+     "key": "B",
+     "text": "煤、石油、天然气等化石燃料中的能量最初来自于太阳能"
+    },
+    {
+     "key": "C",
+     "text": "生态系统的能量流动以生产者固定太阳能为起点"
+    },
+    {
+     "key": "D",
+     "text": "太阳能来源于太阳内部的核聚变"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题考查对太阳能的理解和认知。A选项正确，因为地球上的水循环由太阳能驱动，包括蒸发和降水等过程。B选项也正确，因为化石燃料中储存的化学能初源于太阳能，经过古生物遗骸长时间变化转化而成。C选项正确，生产者（如植物）通过光合作用将太阳能转换为化学能，是生态系统能量流动的起点。D选项错误，因为太阳内部的能量来源是核聚变反应，而非核裂变。核聚变是轻原子核聚合生成重原子核并释放巨大的能量，而裂变是重原子核分裂成较轻原子核的过程。因此，正确答案是D。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "生态系统的构成层次",
+     "生态系统",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:441",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "choice",
+   "stem": "请从以下选项中选择一个符合现实生活数据的说法（    ）。",
+   "options": [
+    {
+     "key": "A",
+     "text": "一瓶550ml的矿泉水重约5.5kg"
+    },
+    {
+     "key": "B",
+     "text": "一列复兴号高铁的最高时速可达到350m/s"
+    },
+    {
+     "key": "C",
+     "text": "一个标准大气压能产生约10米高的水银柱"
+    },
+    {
+     "key": "D",
+     "text": "一盏普通家用白炽灯运行时电流大约是0.4A"
+    }
+   ],
+   "answer": {
+    "value": "D"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "此题目主要测试对日常科学事实的数据估算。选项A中，一瓶550ml矿泉水的重量实际约为550g（0.55kg），远小于5.5kg，因此不正确；选项B中，复兴号高铁列车的最快运行速度为350km/h，换算为米每秒约为97m/s，而不是350m/s，所以错误；选项C中，一个标准大气压的压强对应约760mm或0.76米的水银柱，并非10米，因此也是错误的；选项D中，家用白炽灯的功率约为60W，在220V电压下，电流计算为 I=P/U=60W/220V≈0.27A，接近大约0.4A的估计值，因此符合实际情况。经过对比，只有D项是正确的。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "科学探究所需要的基本技能",
+     "实验技能",
+     "常见的物质",
+     "物质的性质",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:475",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "最近几年，每逢元旦，江山市都会隆重举办全民登高活动（登江郎山）。\n（1）今年组委会特别提醒：由于天气原因，部分路段可能会出现湿滑、积水和泥泞情况，建议参加者最好穿戴防滑徒步鞋。这种鞋子的设计是通过__的方式来增加摩擦力的。\n（2）甲、乙两人沿同一路线从山脚同时出发徒步至山顶，若要比较两人的徒步功率，至少需要测量的物理量是__。",
+   "options": [],
+   "answer": {
+    "value": "增加鞋底的粗糙度；体重（或质量）、时间",
+    "values": [
+     "增加鞋底的粗糙度",
+     "体重（或质量）、时间"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 防滑徒步鞋的设计通过增加鞋底的粗糙度来增大摩擦力，这样可以有效防止滑倒。在湿滑或泥泞的路段，粗糙的鞋底能够增加鞋与地面之间的摩擦力，从而提高稳定性。因此，防滑鞋是通过增加鞋底的粗糙度来增大摩擦力的。 (2) 为了比较两人登山的徒步功率，需要使用功率公式$P=\\frac{W}{t}=\\frac{Gh}{t}$。其中，G代表重力（与体重或质量相关），h是高度，t是时间。因此，至少需要测量体重（或质量）和时间，这些参数会影响功率的计算结果。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "科学探究所需要的基本技能",
+     "思想方法",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:498",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "在学习科学的过程中，掌握科学方法并理解实验原理是非常重要的，还要能够进行科学推理。\n（1）在科学实验中，为了减少误差或者探索普遍规律，经常需要进行重复多次实验。\n①测量物体的长度时，多次测量；\n②探究杠杆平衡时，通过改变力臂和负载，多次测量；\n③研究串联和并联电路的电流特性时，使用不同的定值电阻，多次测量；\n④使用电压表和电流表测量电阻时，多次测量电阻两端的电压和电流值;\n在上述实验中，能够帮助我们寻找普遍规律的是__；\n（2）我们常用一种思维方法，根据事物的某些相似性推测其他相似性，并预见相似情况，以下推测与实际不符的是__。\n①氧化物中有氧元素，因此含氧元素的化合物都是氧化物\n②饱和溶液不能继续溶解某种溶质，因此这份饱和溶液也不能继续溶解其他溶质\n③氢氧化钠溶液中有OH-，可与酸反应，因此氢氧化钾溶液中的OH-也能与酸反应\n④盐中含有金属离子和酸根离子，因此NH4NO3中没有金属离子，不属于盐",
+   "options": [],
+   "answer": {
+    "value": "二三；一二四",
+    "values": [
+     "二三",
+     "一二四"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 杠杆平衡实验和串联、并联电路的电流特性研究，都是为了寻找普遍规律。通过改变杠杆上的力臂和负载，多次实验可以总结出力臂与负载之间的关系；同样，通过更换不同的电阻并测量电流，可以得出并联电路中各支路电流的关系。①和④项仅为了减少误差，不是为了寻找普遍规律。因此答案是二和三。\n(2) 类推推理必须以正确的前提为基础。①项错误地将含氧元素的所有化合物都认为是氧化物，但事实上如氯酸钾不是氧化物；②项认为饱和溶液不能溶解其他溶质，但实际情况可能不同；④项错误地认为没有金属离子就不是盐，实际上铵盐（NH4NO3）属于盐类。因此答案是①、②和④。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "科学探究所需要的基本技能",
+     "思想方法",
+     "物质的运动与相互作用",
+     "电和磁",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:529",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "很久以来，人们知道太阳能的吸收效率与物体的颜色有关。小玲进行了实验以探讨“颜色对物体吸收太阳能的影响”。她在黑色和白色塑料袋中分别装入相同质量的水，插入温度计并密封后，将它们置于阳光下暴晒。小玲在固定时间间隔读取温度计示数，实验数据如下：\n(1) 小玲使用的科学实验方法是什么？__\n塑料袋\n水的质量m/kg\n初始温度t0/℃\n温度t1/℃\n温度t2/℃\n温度t3/℃\n…\n黑色\n1.0\n15.0\n22.3\n27.8\n31.5\n…\n白色透明\n1.0\n15.0\n16.5\n17.8\n19.0\n…\n(2) 根据上述实验可得，太阳能热水器的集热管外表颜色应选用什么颜色？__\n(3) 若水的比热为4.2×10^3J/(kg·℃)，某太阳能热水器满水时水重100kg，集热管的有效吸收面积为2m^2，每小时每平方米接收的有效太阳能为2.1×10^6J，计算该热水器每小时使水温升高多少℃？__",
+   "options": [],
+   "answer": {
+    "value": "控制变量法；黑色；10℃",
+    "values": [
+     "控制变量法",
+     "黑色",
+     "10℃"
+    ],
+    "expected": "控制变量法；黑色；10℃",
+    "reference": "控制变量法；黑色；10℃"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 在实验中，小玲保持了水的质量、初始温度和暴晒时间的恒定，唯一变化的因素是塑料袋的颜色。通过观察不同颜色塑料袋内水温的变化，研究颜色对吸收太阳能的影响，所用的是控制变量法。\n(2) 根据实验结果，黑色塑料袋内水温上升得更快，这表明黑色物体吸收太阳能的效率更高。因此，太阳能热水器的集热管表面应选择黑色，以提高吸收效率。\n(3) 已知每小时2m^2的集热面积接收的有效太阳能总量为4.2×10^6J（每小时每平方米为2.1×10^6J，面积为2m^2），水的质量为100kg，其比热为4.2×10^3J/(kg·℃)。根据公式△t = Q吸/(cm)，代入数据可得 △t = 4.2×10^6J / (4.2×10^3J/(kg·℃) × 100kg) = 10℃，即该热水器每小时使水温升高10℃。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "科学探究所需要的基本技能",
+     "思想方法",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:846",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "fill",
+   "stem": "2019年11月22日至24日，浙江常山举行了2019中国山地自行车公开赛的总决赛。这场赛事使小科同学对自行车产生了浓厚的兴趣，在研究中他发现了许多有趣的现象：自行车的车架通常会被喷漆；在骑自行车上坡时，采用'S'形线路比直线更加省力；而在下坡时，即使不踩脚踏板，车速也会逐渐加快；长时间骑车会导致大腿肌肉酸痛。 \n 请解释这些现象涉及的科学原理。",
+   "options": [],
+   "answer": {
+    "value": "隔绝空气防止金属氧化；根据做功的公式W=FS，路径越长，需要用力越小；势能转化为动能；无氧呼吸产生乳酸导致肌肉酸痛",
+    "values": [
+     "隔绝空气防止金属氧化",
+     "根据做功的公式W=FS，路径越长，需要用力越小",
+     "势能转化为动能",
+     "无氧呼吸产生乳酸导致肌肉酸痛"
+    ]
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "现象一：喷漆处理车架的主要目的是避免金属氧化，通过形成保护性涂层隔绝空气，使金属不易与水和氧气发生反应，从而防止生锈。\n现象二：按照做功公式W=FS，功是力和位移的乘积。在相同功的情况下，如果行进的距离增加，用力就会相应减少。因此采用'S'形上坡路线，虽然路径变长，但所需力气减少。\n现象三：下坡时，自行车的势能转化为动能，所以即使不踩踏板，车速也会增加，因为重力势能在下降过程中逐渐转为动能。\n现象四：长时间骑车过度会导致大腿肌肉缺氧，此时肌肉进行无氧呼吸产生乳酸，乳酸积累引起肌肉的酸痛感觉。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "生物的新陈代谢",
+     "人体的新陈代谢",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:965",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "essay",
+   "stem": "题目背景: 氢气被视作一种清洁能源，但其制备、储存和运输面临挑战。科学家们研发了一项通过糖类生成氢气的新技术，或许能解决这些问题。基于这项技术，未来的氢动力汽车可能会携带易储存的糖类，比如化学式为(C6H10O5)的淀粉。科学家们利用一种由多种特殊酶组成的混合物，将淀粉和水转化为二氧化碳(CO2)和氢气(H2)的混合物，在去除CO2后，H2进入燃料电池以产生电能并驱动汽车。根据上述描述，回答下列问题：\n（1）利用此技术，汽车的机械能最终来源于哪种能量形式的转化？\n（2）混合酶的特性包括高效性、多样性以及哪种特性？\n（3）在人体内，葡萄糖在有氧情况下进行有氧呼吸，暂时缺氧时则进行无氧呼吸。请写出葡萄糖在无氧呼吸中的化学变化文字表达式。\n（4）假设一辆氢动力汽车正常行驶时的功率为75千瓦，氢气的热值为1.4×108焦耳/千克，燃料电池的能量转换效率为50%。在保持相同阻力且忽略其他能量损失的情况下，车辆正常行驶一小时需要消耗多少千克氢气？",
+   "options": [],
+   "answer": {
+    "value": "太阳能；专一性；葡萄糖$\\xrightarrow{酶}$乳酸+少量能量；3.86kg",
+    "values": [
+     "太阳能",
+     "专一性",
+     "葡萄糖$\\xrightarrow{酶}$乳酸+少量能量",
+     "3.86kg"
+    ],
+    "expected": "太阳能；专一性；葡萄糖$\\xrightarrow{酶}$乳酸+少量能量；3.86kg",
+    "reference": "太阳能；专一性；葡萄糖$\\xrightarrow{酶}$乳酸+少量能量；3.86kg"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）氢动力汽车的机械能是由燃料电池产生的电能转化而来的，这电能通过燃料电池将氢气的化学能转化得来。氢气是由淀粉（植物中提取）经过特殊酶处理得到的，而淀粉形成过程依赖于植物的光合作用，光合作用最终的能量来源是太阳能。因此，汽车运动的机械能最终来源于太阳能。\n\n（2）酶作为生物催化剂具有三个主要特征：高效性，指其能显著加速化学反应；多样性，意味着存在多种酶对应不同的底物和反应；专一性，说明每种酶只针对特定反应类型。因此，酶的第三个特性是专一性。\n\n（3）在人类细胞中，葡萄糖在有氧条件下经历有氧呼吸，产生水、二氧化碳及大量能量；在缺氧时，葡萄糖通过无氧呼吸转变为乳酸，并释放少量能量。无氧呼吸的化学表达式为：葡萄糖$\\xrightarrow{酶}$乳酸+少量能量。\n\n（4）为了计算汽车在一小时内的氢气消耗量，我们首先将功率转换为每小时所需的能量，计算过程为：75千瓦 × 3600秒 = 75 × 3.6 × 10^7 焦耳。由于燃料电池的能量转换效率为50%，所以所需的化学能量是上述功率的两倍。给定氢气的热值为1.4 × 10^8 焦耳/千克，计算得到的氢气消耗量为$\\frac{75 \\times 3.6 \\times 10^7}{1.4 \\times 10^8 \\times 50\\%} \\approx 3.86$千克。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "生物的新陈代谢",
+     "人体的新陈代谢",
+     "常见的物质",
+     "常见的有机物",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:1104",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "essay",
+   "stem": "丽水以其茶叶闻名，这些茶叶中富含微量元素（如铁、锌）、蛋白质、维生素以及茶多酚等，具有降低血脂、预防动脉硬化和减少心血管疾病的功能，因此，常喝茶有助于延年益寿。\n（1）茶水中的蛋白质最终被消化成什么才能被小肠吸收？\n（2）取少量茶叶置于洁净的烧杯中，加入10毫升溶质质量分数为12%的盐酸，摇匀使茶叶充分浸泡，制得浅黄色的茶叶浸泡液。取少量该浸泡液于试管中，滴入几滴硫氰化钾溶液，溶液立刻由浅黄色变为何种颜色？说明茶叶中含有哪些元素？\n（3）某品牌电茶炉的规格为“220V  1200W”，使用该电茶炉加热水，在正常工作5分钟内消耗的电能是多少？",
+   "options": [],
+   "answer": {
+    "value": "氨基酸；红色；3.6×10^5J或0.1kW·h",
+    "values": [
+     "氨基酸",
+     "红色",
+     "3.6×10^5J或0.1kW·h"
+    ],
+    "expected": "氨基酸；红色；3.6×10^5J或0.1kW·h",
+    "reference": "氨基酸；红色；3.6×10^5J或0.1kW·h"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "（1）食物中的蛋白质首先在胃中初步消化，接着进入小肠。小肠内的胰液和肠液中含有能消化蛋白质的酶，这些酶将蛋白质最终分解成氨基酸，只有氨基酸才能被小肠吸收。\n（2）利用铁离子和硫氰化钾的反应来检测茶叶中是否含有铁元素。在实验中，取少量茶叶浸泡液于试管中，加入硫氰化钾溶液，如果溶液颜色变为红色，则表明茶叶中含有铁元素，这是因为铁离子和硫氰化钾会生成红色的复合物。\n（3）计算电茶炉正常工作时消耗的电能。公式为W=Pt，其中P为功率，t为时间。电茶炉的规格是1200W，工作时间为5分钟（300秒），所以电能消耗为W=1200W×300s=3.6×10^5J（或W=1.2kW×1/12h=0.1kW·h）。"
+    }
+   ],
+   "difficulty": 0.35,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "生物的新陈代谢",
+     "人体的新陈代谢",
+     "物质的运动与相互作用",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  },
+  {
+   "idempotency_key": "cjeval:science:train:1230",
+   "scope": "public",
+   "stage_tag": "middle",
+   "subject": "science",
+   "question_type": "essay",
+   "stem": "随着科技的进步，无人驾驶汽车逐渐进入我们的生活。无人驾驶汽车利用车载的激光雷达和摄像头等传感器实现自动驾驶。一辆质量为1.2吨的无人驾驶汽车，静止时四个轮子与地面的总接触面积为0.12平方米，在平坦的道路上以36公里每小时的速度匀速行驶，受到的牵引力大小为4000牛顿。某时刻，车头上的激光雷达向正前方的固定障碍物发射一束激光信号，并在3×10^-7秒内接收到反射回来的信号（在此时间内汽车行驶的距离忽略不计）。已知光速为3×10^8米每秒，g取10牛顿每千克。求该汽车：\n（1）静止时对水平地面的压强大小。\n（2）此刻车头到障碍物的距离。\n（3）以36公里每小时的速度匀速行驶时牵引力的功率。",
+   "options": [],
+   "answer": {
+    "value": "1.0×10^5 Pa；45 m；4×10^4 W",
+    "values": [
+     "1.0×10^5 Pa",
+     "45 m",
+     "4×10^4 W"
+    ],
+    "expected": "1.0×10^5 Pa；45 m；4×10^4 W",
+    "reference": "1.0×10^5 Pa；45 m；4×10^4 W"
+   },
+   "solution_steps": [
+    {
+     "step": 1,
+     "text": "(1) 首先计算汽车对水平地面的压力，用重力公式F=G=mg，其中m是汽车的质量，1.2吨即1.2×10^3千克，g是重力加速度，取10N/kg，所以F=1.2×10^3 kg×10 N/kg = 1.2×10^4 N。接着，使用压强公式p=F/S求得压强，其中S是接触面积0.12m^2，则p=1.2×10^4 N / 0.12m^2 = 1.0×10^5 Pa。\n(2) 计算车头到障碍物的距离，使用公式s=vt/2，其中v是光速3×10^8 m/s，t是往返时间3×10^-7 s，所以s=(3×10^8 m/s)×(3×10^-7 s)/2=45m。\n(3) 计算牵引力的功率，使用功率公式P=W/t=Fs/t，其中F是牵引力，4×10^3 N，v是汽车速度，36km/h需转换为10m/s，所以P=4×10^3 N×10 m/s=4×10^4 W。"
+    }
+   ],
+   "difficulty": 0.5,
+   "knowledge_point_ids": [],
+   "status": "pending",
+   "source": "import",
+   "source_ref": {
+    "dataset": "CJEval",
+    "source_type": "real_exam",
+    "grade": "九年级",
+    "edition": "人教版",
+    "chapter": "九全 第十四章 内能的利用 14.1",
+    "unit": "能量",
+    "knowledge_points": [
+     "初中科学综合库",
+     "物质的运动与相互作用",
+     "运动和力",
+     "能量转化与守恒"
+    ],
+    "grade_inferred": false,
+    "license": "public benchmark",
+    "homepage": "https://github.com/SmileWHC/CJEval"
+   }
+  }
+ ]
+}
