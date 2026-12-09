@@ -75,7 +75,7 @@ EVENT_PAUSED = "tutor.paused"
 #: Degraded replacement for a missing planning module (CONTRACTS §4 / 7.5).
 EVENT_ATTEMPT_E3 = "attempt.e3"
 
-L0_REPLY = "我在看你的思路，先自己往下走一步；需要提示时随时告诉我。"
+L0_REPLY = "我在看你的思路。需要提示请点“请求提示”，或直接回复“提示”。"
 L4_NOTICE = "本次为完整答案视图，仅此一次；查看后这次作答按 E3 计，并会安排一次变式/延迟复测。"
 
 DEFAULT_RUBRIC_THRESHOLD = 0.6
@@ -83,6 +83,38 @@ DEFAULT_RUBRIC_THRESHOLD = 0.6
 _LLM_UNAVAILABLE_CODES: frozenset[str] = frozenset(
     {"llm_unavailable", "budget_exceeded", "llm_disabled", "llm_bad_request"}
 )
+
+#: Narrow markers for "the learner explicitly asked for a hint". Pure-chat turns
+#: carry no error_type/step_records/duration, so the no-progress detector cannot
+#: escalate them; an explicit ask is consent and must not wait for it.
+_HINT_REQUEST_MARKERS: tuple[str, ...] = ("提示", "教教我", "hint", "help me")
+#: Refusals checked first: "不需要提示" contains "提示" but means the opposite.
+_HINT_REFUSAL_MARKERS: tuple[str, ...] = (
+    "不要提示",
+    "不用提示",
+    "不需要提示",
+    "别提示",
+    "不想提示",
+    "无需提示",
+    "no hint",
+    "don't hint",
+    "do not hint",
+)
+
+
+def _is_explicit_hint_request(message: str | None) -> bool:
+    """Whether this learner message explicitly asks for a hint.
+
+    Deliberately narrow: marking a refusal as a request would make "不要提示"
+    escalate the very ladder the learner just refused.
+    """
+
+    text = (message or "").strip().lower()
+    if not text:
+        return False
+    if any(marker in text for marker in _HINT_REFUSAL_MARKERS):
+        return False
+    return any(marker in text for marker in _HINT_REQUEST_MARKERS)
 
 
 class DefaultTutorService(TutorService):
@@ -569,6 +601,12 @@ class DefaultTutorService(TutorService):
         verdict = detector.detect(previous, current, streak=row.no_progress_streak)
 
         previous_level = row.current_hint_level
+        # An explicit "提示 / 我需要提示 / hint" is consent, not something the
+        # no-progress detector has to earn: pure-chat turns carry no error_type,
+        # step_records or duration, so the detector never fires and every session
+        # stayed pinned at L0. The ladder's own ``on_consent`` still decides the
+        # next rung and honours policy / max_hint_level / the L4 gate.
+        hint_request = _is_explicit_hint_request(turn.message)
         if row.paused:
             # Paused = automatic intervention off; still record the round.
             decision_level = previous_level
@@ -576,6 +614,21 @@ class DefaultTutorService(TutorService):
             requires_consent = False
             decision_force_e3 = False
             offered_level: str | None = None
+            downgraded = False
+        elif hint_request:
+            consent = self._ladder.on_consent(previous_level, config=cfg)
+            if consent.action is LadderAction.ESCALATE:
+                decision_level = consent.next_level
+                decision_action = LadderAction.ESCALATE
+                decision_force_e3 = consent.force_e3
+            else:
+                # Already at the top or capped by max_hint_level: answer at the
+                # current level instead of failing the whole turn.
+                decision_level = previous_level
+                decision_action = LadderAction.STAY
+                decision_force_e3 = False
+            requires_consent = False
+            offered_level = None
             downgraded = False
         else:
             decision = self._ladder.on_no_progress(
@@ -623,14 +676,20 @@ class DefaultTutorService(TutorService):
         )
 
         question = await self._question_info(ctx, row.question_id)
-        reply, source, degraded = await self._compose_reply(
-            ctx,
-            level=new_level,
-            message=turn.message,
-            history=history,
-            question=question,
-            error_type=turn.error_type,
-        )
+        if new_level == "L4":
+            # L4 is the question bank's own solution view, never a model answer
+            # (prompts.py hard rule). Reaching it through "提示" gets the same
+            # notice and single-use gate as the explicit L4 request.
+            reply, source, degraded = L4_NOTICE, "rule", False
+        else:
+            reply, source, degraded = await self._compose_reply(
+                ctx,
+                level=new_level,
+                message=turn.message,
+                history=history,
+                question=question,
+                error_type=turn.error_type,
+            )
 
         if degraded:
             # #11: the fallback text is not a hint. Advancing the level here would
@@ -669,13 +728,18 @@ class DefaultTutorService(TutorService):
             degraded=degraded,
         )
 
+        # An explicit hint request also clears a previous refusal, even when the
+        # model degraded: the learner *did* ask, so the ladder stays re-armed.
+        consent_request = hint_request and not row.paused
         updated = await self._merge(
             row,
             current_hint_level=new_level,
             no_progress_streak=new_streak,
             hint_offered=bool(offered_level),
+            hint_declined=False if consent_request else row.hint_declined,
             force_e3=force_e3_after,
             max_hint_level_used=max_used,
+            l4_consumed=bool(row.l4_consumed or (applied and new_level == "L4")),
             attempt_submitted=bool(row.attempt_submitted or submitted),
         )
         if offered_level is not None:

@@ -186,6 +186,7 @@ function SessionRunner({ sessionId }: { sessionId: string }): ReactElement {
   const [submitted, setSubmitted] = useState(false);
   const [offerBusy, setOfferBusy] = useState(false);
   const [pauseBusy, setPauseBusy] = useState(false);
+  const [hintBusy, setHintBusy] = useState(false);
   const [l4Busy, setL4Busy] = useState(false);
   const threadRef = useRef<HTMLDivElement | null>(null);
 
@@ -370,6 +371,38 @@ function SessionRunner({ sessionId }: { sessionId: string }): ReactElement {
       reportError(error, '拒绝提示失败');
     } finally {
       setOfferBusy(false);
+    }
+  };
+
+  // ------------------------------------------------------------- 主动请求提示
+  /**
+   * 学习者主动请求下一级提示（L0→L1、L1→L2、L2→L3）。L4 是完整答案视图，
+   * 仍走下面的独立按钮；这里不发 L4。后端也会在聊天里识别「提示」，两条入口互不重复。
+   */
+  const handleRequestHint = async (): Promise<void> => {
+    if (!session || hintBusy) return;
+    const nextLevel = HINT_LEVELS[hintLevelIndex(session.current_hint_level) + 1]?.value;
+    if (!nextLevel || hintLevelIndex(nextLevel) > 3) return;
+    setHintBusy(true);
+    try {
+      const turn = await acceptTutorHint(sessionId, nextLevel);
+      setMessages((previous) => [
+        ...previous,
+        tutorEntry(turn, `请求提示 · ${hintLevelLabel(turn.hint_level)}`),
+      ]);
+      applyTurn(turn, { clearDeclined: true });
+      setOffer(null);
+      bumpProgress();
+      toast.success(`已升级到 ${hintLevelLabel(turn.hint_level)}`);
+    } catch (error) {
+      if (error instanceof ApiError && error.code === 'hint_level_not_allowed') {
+        const copy = describeTutorError(error);
+        toast.error(`${copy.title}：${copy.hint}`);
+      } else {
+        reportError(error, '请求提示失败');
+      }
+    } finally {
+      setHintBusy(false);
     }
   };
 
@@ -607,26 +640,52 @@ function SessionRunner({ sessionId }: { sessionId: string }): ReactElement {
       <section className="card tutor-levels">
         <div className="card__header">
           <h2 className="card__title">提示等级</h2>
-          <button
-            type="button"
-            className="btn btn--ghost btn--sm"
-            disabled={
-              l4Busy ||
-              closed ||
-              session.max_hint_level < 4 ||
-              hintLevelIndex(session.current_hint_level) >= 4
-            }
-            title={
-              session.max_hint_level < 4
-                ? '该 space 未开放 L4（max_hint_level < 4）'
-                : hintLevelIndex(session.current_hint_level) >= 4
-                  ? '本会话已在 L4'
-                  : 'L4 是完整答案视图，单次有效并强制 E3'
-            }
-            onClick={() => void handleRequestL4()}
-          >
-            {l4Busy ? '请求中…' : '请求 L4 完整答案'}
-          </button>
+          <div className="row">
+            <button
+              type="button"
+              className="btn btn--ghost btn--sm"
+              disabled={
+                hintBusy ||
+                closed ||
+                session.paused ||
+                sending ||
+                hintLevelIndex(session.current_hint_level) >= 3 ||
+                hintLevelIndex(session.current_hint_level) >= session.max_hint_level
+              }
+              title={
+                session.paused
+                  ? '会话已暂停：先继续会话再请求提示'
+                  : hintLevelIndex(session.current_hint_level) >= 3
+                    ? '已到 L3；L4 请用右侧「请求 L4 完整答案」'
+                    : hintLevelIndex(session.current_hint_level) >= session.max_hint_level
+                      ? '该 space 的 max_hint_level 已到上限'
+                      : '主动升到下一级提示（也可直接在对话里回复「提示」）'
+              }
+              onClick={() => void handleRequestHint()}
+            >
+              {hintBusy ? '请求中…' : '请求提示'}
+            </button>
+            <button
+              type="button"
+              className="btn btn--ghost btn--sm"
+              disabled={
+                l4Busy ||
+                closed ||
+                session.max_hint_level < 4 ||
+                hintLevelIndex(session.current_hint_level) >= 4
+              }
+              title={
+                session.max_hint_level < 4
+                  ? '该 space 未开放 L4（max_hint_level < 4）'
+                  : hintLevelIndex(session.current_hint_level) >= 4
+                    ? '本会话已在 L4'
+                    : 'L4 是完整答案视图，单次有效并强制 E3'
+              }
+              onClick={() => void handleRequestL4()}
+            >
+              {l4Busy ? '请求中…' : '请求 L4 完整答案'}
+            </button>
+          </div>
         </div>
         <LevelLadder current={session.current_hint_level} max={session.max_hint_level} />
       </section>

@@ -57,7 +57,7 @@ from app.modules.tutor.llm_client import SqlLLMClient
 from app.modules.tutor.pii import ScrubOutcome, enforce_pii_policy
 from app.modules.tutor.progress import ProgressDetector, TurnSnapshot
 from app.modules.tutor.prompts import DEGRADED_REPLY, PROMPT_VERSION
-from app.modules.tutor.service import DefaultTutorService
+from app.modules.tutor.service import L0_REPLY, DefaultTutorService
 from app.modules.tutor.models import TutorSession, TutorTurn  # noqa: F401 - register tables
 
 # --------------------------------------------------------------------- helpers
@@ -1409,6 +1409,170 @@ class TestTutorService:
         reloaded = await service.get_session(ctx, view.session_id)
         assert reloaded.hint_declined is True
         assert reloaded.current_hint_level == "L0"
+
+    # ---------------------------------------------- 显式提示请求（回归修复）
+    async def test_explicit_hint_request_escalates_l0_to_l1(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """回归：纯聊天回合没有 error_type/step_records，说“提示”也必须升级。
+
+        修复前 ``respond`` 只走无进展检测：streak 恒为 0、等级永远停在 L0、
+        回复永远是 ``L0_REPLY``，学习者主动求助完全失效。
+        """
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        gateway = FakeGateway()
+        service = build_service(db, config, llm=build_client(db, config, gateway))
+        view = await service.create_session(ctx)
+
+        result = await service.respond(ctx, view.session_id, TurnInput(message="提示"))
+        assert result.reply_source == "llm"
+        assert result.degraded is False
+        assert result.hint_level == "L1"
+        assert result.previous_hint_level == "L0"
+        assert result.reply != L0_REPLY
+        assert len(gateway.calls) == 1, "L1+ 才调用模型，这条请求本身要拿到回复"
+
+        reloaded = await service.get_session(ctx, view.session_id)
+        assert reloaded.current_hint_level == "L1"
+        assert reloaded.no_progress_streak == 0
+
+        from sqlalchemy import select
+
+        async with db.session() as session:
+            user_turns = (
+                (
+                    await session.execute(
+                        select(TutorTurn).where(
+                            TutorTurn.session_id == view.session_id,
+                            TutorTurn.role == TurnRole.USER.value,
+                        )
+                    )
+                )
+                .scalars()
+                .all()
+            )
+        assert [turn.content for turn in user_turns] == ["提示"]
+
+    @pytest.mark.parametrize(
+        "message",
+        ["我需要提示", "给我提示", "提示一下", "教教我", "hint", "help me"],
+    )
+    async def test_explicit_hint_request_phrases(
+        self, db, config: ConfigRegistry, message: str
+    ) -> None:
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        view = await service.create_session(ctx)
+
+        result = await service.respond(ctx, view.session_id, TurnInput(message=message))
+        assert result.hint_level == "L1"
+        assert result.reply_source == "llm"
+
+    @pytest.mark.parametrize(
+        "message", ["不要提示", "不用提示", "不需要提示", "别提示", "不想提示"]
+    )
+    async def test_hint_refusal_does_not_escalate(
+        self, db, config: ConfigRegistry, message: str
+    ) -> None:
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        gateway = FakeGateway()
+        service = build_service(db, config, llm=build_client(db, config, gateway))
+        view = await service.create_session(ctx)
+
+        result = await service.respond(ctx, view.session_id, TurnInput(message=message))
+        assert result.hint_level == "L0"
+        assert result.reply_source == "rule"
+        assert result.reply == L0_REPLY
+        assert gateway.calls == []
+        assert (await service.get_session(ctx, view.session_id)).current_hint_level == "L0"
+
+    async def test_paused_session_ignores_explicit_hint_request(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        gateway = FakeGateway()
+        service = build_service(db, config, llm=build_client(db, config, gateway))
+        view = await service.create_session(ctx)
+        await service.pause(ctx, view.session_id)
+
+        result = await service.respond(ctx, view.session_id, TurnInput(message="提示"))
+        assert result.hint_level == "L0"
+        assert result.upgrade_offered is False
+        assert result.paused is True
+        assert gateway.calls == []
+
+    async def test_explicit_hint_request_does_not_advance_when_model_is_down(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """#11: 模型没答上来时，“主动要提示”也不能把等级记成已升级。"""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=2)
+        service = build_service(db, config)  # llm=None -> L1+ 全部降级
+
+        view = await service.create_session(ctx)
+        await service.decline_hint(ctx, view.session_id)
+        result = await service.respond(
+            ctx, view.session_id, TurnInput(message="我需要提示")
+        )
+        assert result.degraded is True
+        assert result.reply_source == "degraded"
+        assert result.reply == DEGRADED_REPLY
+        assert result.hint_level == "L0", "没送出去的提示不能算拿到"
+        assert result.previous_hint_level == "L0"
+
+        session = await service.get_session(ctx, view.session_id)
+        assert session.current_hint_level == "L0"
+        assert session.hint_declined is False, "主动要提示仍然算撤销了拒绝"
+
+    async def test_explicit_hint_request_respects_max_hint_level(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=1)
+        service = build_service(db, config, llm=build_client(db, config, FakeGateway()))
+        view = await service.create_session(ctx)
+
+        first = await service.respond(ctx, view.session_id, TurnInput(message="提示"))
+        assert first.hint_level == "L1", "max_hint_level=1 仍然允许 L0→L1"
+
+        second = await service.respond(ctx, view.session_id, TurnInput(message="提示"))
+        assert second.hint_level == "L1", "max_hint_level=1 不能越到 L2"
+        assert second.upgrade_offered is False
+        assert (await service.get_session(ctx, view.session_id)).current_hint_level == "L1"
+
+    async def test_explicit_hint_request_at_l3_reaches_l4_without_a_model_call(
+        self, db, config: ConfigRegistry
+    ) -> None:
+        """L4 是题库解析视图（prompts.py 硬规则），不能由模型生成。"""
+        ctx = make_ctx()
+        llm_override(config, ctx.space_id)
+        tutor_override(config, ctx.space_id, policy="adaptive_L0L3", max_hint_level=4)
+        gateway = FakeGateway()
+        service = build_service(db, config, llm=build_client(db, config, gateway))
+        view = await service.create_session(ctx)
+        await service.accept_hint(ctx, view.session_id, target_level="L1")
+        await service.accept_hint(ctx, view.session_id, target_level="L2")
+        await service.accept_hint(ctx, view.session_id, target_level="L3")
+        model_calls = len(gateway.calls)
+
+        result = await service.respond(ctx, view.session_id, TurnInput(message="提示"))
+        assert result.hint_level == "L4"
+        assert result.reply_source == "rule"
+        assert len(gateway.calls) == model_calls, "L4 不调用模型"
+        assert result.e3_required is True
+        session = await service.get_session(ctx, view.session_id)
+        assert session.max_hint_level_used == "L4"
+        assert session.current_hint_level == "L4"
 
     async def test_explicit_accept_lifts_a_previous_decline(
         self, db, config: ConfigRegistry
