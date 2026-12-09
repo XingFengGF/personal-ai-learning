@@ -20,6 +20,7 @@ from fastapi.testclient import TestClient
 from sqlalchemy import func, select
 
 from app.kernel.contracts.context import RequestContext
+from app.kernel.contracts.llm import LLMResponse
 from app.kernel.contracts.selector import QuestionCandidate, SelectionLimits
 from app.modules.curriculum.models import CurriculumOutline
 from app.modules.identity.models import Space, SpaceMembership, User
@@ -391,6 +392,21 @@ class _RetestSpy:
         self.calls.append(knowledge_point_id)
 
 
+class _StubLLM:
+    """最小 LLM 替身：合入后 accept_hint 只有真正交付讲解才触发 E3。"""
+
+    async def chat(self, ctx: RequestContext, messages: Any, **kwargs: Any) -> LLMResponse:
+        return LLMResponse(
+            content="我们先回顾一次函数 y=kx+b 中斜率 k 的含义。",
+            model="stub",
+            provider=None,
+            input_tokens=1,
+            output_tokens=1,
+            latency_ms=0,
+            finish_reason="stop",
+        )
+
+
 # ------------------------------------------------------------------------ test
 def test_learning_spine_import_map_attempt_calibrate_and_consume(
     app, client: TestClient
@@ -597,6 +613,7 @@ def test_learning_spine_import_map_attempt_calibrate_and_consume(
         config=app.state.config,
         question_service=bank,
         retest_trigger=spy,
+        llm=_StubLLM(),
     )
     session_view = _run(tutor.create_session(student_ctx, question_id=UUID(public_mapped_id)))
     assert session_view.question_id == UUID(public_mapped_id)

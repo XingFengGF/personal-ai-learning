@@ -485,16 +485,30 @@ def alembic_config(output_buffer: io.StringIO | None = None) -> Config:
 
 
 def _revision_chain(script: ScriptDirectory) -> list[str]:
-    """``head → … → base`` 的 revision 序列（不写死最新 head）。"""
+    """``head → … → base`` 的 revision 序列（不写死最新 head）。
+
+    合并 revision 的 ``down_revision`` 是元组，两条父链都要遍历；已访问的
+    revision 只记录一次，避免分支交汇处重复。
+    """
 
     head = script.get_current_head()
     assert head is not None
     chain: list[str] = []
-    revision: str | None = head
-    while revision is not None:
+    seen: set[str] = set()
+
+    def walk(revision: str) -> None:
+        if revision in seen:
+            return
+        seen.add(revision)
         chain.append(revision)
         down = script.get_revision(revision).down_revision
-        revision = down if isinstance(down, str) else None
+        if isinstance(down, str):
+            walk(down)
+        elif down:
+            for parent in down:
+                walk(parent)
+
+    walk(head)
     return chain
 
 

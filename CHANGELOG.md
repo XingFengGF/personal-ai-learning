@@ -15,11 +15,12 @@
 - **标定结果参与选题**：`statistical_difficulty` 仅在 `APP_CALIBRATION_ENABLED=true` 时参与选题难度区间与排序；IRT logit 经 `sigmoid(b)` 映射为 0..1 难度代理，`|b|>6` 视为异常回退人工难度。开关关闭时行为与之前完全一致。
 - **标定尺度隔离**：只有 `scale=irt_logit` 的模型允许写 `statistical_difficulty`；FSRS 等非 IRT 尺度只写 `calibration_params` 台账，不污染题目难度列。
 - **课程回退收紧**：按知识点回退的候选限定为 `public/space + published`，排除个人题、空间草稿与未发布公共题。
+- **迁移合并**：合并远程 `main` 后新增 `011_merge_calibration_tutor`，把 tutor 迁移线与标定迁移线合并为单头，避免 `alembic upgrade head` 多头失败。
 - **许可证登记**：登记 `edmine`（PyEdmine 的真实发行名，MIT）、arq（MIT）、torch（BSD-3-Clause）、py-irt（MIT）、fsrs-optimizer（BSD-3-Clause）；`PyEdmine` 标注为同源别名。
 
 ### 测试与门禁
 
-- 全量后端：`1440 passed, 8 skipped`（8 项均为未设置 `PG_TEST_URL` 的 PG 专项），`check_boundaries` 0 违规。
+- 合并后全量后端：`1459 passed, 8 skipped`（8 项均为未设置 `PG_TEST_URL` 的 PG 专项），`check_boundaries` 0 违规。
 - 许可证：`license_check` PASS（26 依赖），`--include-optional` PASS（35 依赖）。
 - 新增覆盖：标定契约、ARQ 降级、eval-worker 尺度门禁、学习脊柱端到端、课程发布边界、标定驱动选题。
 

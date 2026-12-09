@@ -25,7 +25,7 @@ from app.kernel.db.database import Database
 from app.modules.questions.models import CalibrationParam, Question
 
 BACKEND_ROOT = Path(__file__).resolve().parents[2]
-HEAD_REVISION = "010_calibration_params"
+HEAD_REVISION = "011_merge_calibration_tutor"
 PARENT_REVISION = "009_shadow_predictions"
 
 CALIBRATION_COLUMNS = {
