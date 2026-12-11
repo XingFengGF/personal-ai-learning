@@ -50,6 +50,17 @@
   line-height: 1.45;
 }
 
+/* 无数据（—）：数字降到次要色，避免和「真的 0」混淆。 */
+.report-stat--empty .stat__value {
+  color: var(--muted);
+}
+
+/* 请求失败：用 warn 色标出「这不是 0，是没查到」。 */
+.report-stat--error .stat__value {
+  color: var(--warn);
+  font-size: 1.15rem;
+}
+
 .report-card {
   display: flex;
   flex-direction: column;
@@ -72,7 +83,7 @@
   font-size: 0.82rem;
 }
 
-/* 空数据显示 0：不渲染空白卡片，也不隐藏整块。 */
+/* 空态：缺失画「—」、真空集合画 0；不再一律画 0。 */
 .report-zero {
   display: flex;
   align-items: baseline;

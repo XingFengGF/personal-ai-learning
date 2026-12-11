@@ -1,3 +1,18 @@
+/**
+ * 学习报告页（成长报告）。
+ *
+ * 数据来源（全部只读后端，前端不重算）：
+ * - ``GET /platform/growth/overview?period=week|month|day``
+ * - ``GET /platform/growth/report?period=…``（overview + ``suggestions``）
+ * - ``GET /platform/growth/snapshots?limit=12``
+ *
+ * 数字一律经 ``selectors.ts`` **直读后端字段**，并且严格区分三种情况：
+ * 请求中 → ``…``；请求失败 → 「加载失败」（绝不写 0）；字段缺失 → 「—」；
+ * 后端真的返回 0（例如本周期确实排了 0 个任务）→ 显示 ``0``。
+ *
+ * 为什么不用 ``labels.ts`` 的旧口径：那里曾用 ``countOf`` / ``percentOf``
+ * 「猜字段名 + 兜底 0」，把「没数据」「请求失败」和「真实的 0」画成同一个 0。
+ */
 import { useState } from 'react';
 import type { ReactElement } from 'react';
 
@@ -8,17 +23,26 @@ import { LoadingBlock } from '../../kernel/ui/Loading';
 import { getGrowthOverview, getGrowthReport, listGrowthSnapshots } from './api';
 import type { GrowthPeriod, GrowthSectionKey } from './api';
 import {
-  asItemArray,
-  countOf,
   formatMoment,
-  formatScalar,
   isBackendDisabled,
   isRecord,
   normalizeSection,
   PERIOD_OPTIONS,
-  percentOf,
 } from './labels';
 import type { SectionShape } from './labels';
+import {
+  formatCount,
+  formatPercent,
+  hasCompleteMetrics,
+  readEvidence,
+  readMastery,
+  readSnapshotItems,
+  readSnapshotPeriod,
+  readTasks,
+  readWeakPointCount,
+  statStateOf,
+  statText,
+} from './selectors';
 import './report.css';
 
 /** 报告六个分区：标题、口径说明与渲染顺序。 */
@@ -31,13 +55,13 @@ const SECTION_DEFS: ReadonlyArray<{
   {
     key: 'evidence',
     title: '证据',
-    subtitle: '本期新增的作答证据条数与独立样本。',
+    subtitle: '本期新增的作答证据：全部条数与其中的独立证据（E1/E4/E5）。',
     glyph: '🧾',
   },
   {
     key: 'mastery',
     title: '掌握度',
-    subtitle: '知识点的掌握概率、覆盖与复习状态。',
+    subtitle: '知识点个数、平均掌握概率（Beta 后验读时派生值）与五级分布。',
     glyph: '📈',
   },
   {
@@ -49,34 +73,23 @@ const SECTION_DEFS: ReadonlyArray<{
   {
     key: 'weak_points',
     title: '薄弱点',
-    subtitle: '正确率偏低、应优先补救的知识点。',
-    glyph: '🎯',
+    subtitle: '掌握概率偏低且独立样本足够的知识点；后端每期最多返回 5 条。',
+    glyph: '⚠️',
   },
   {
     key: 'top_gains',
-    title: '最大提升',
-    subtitle: '本期提升幅度最大的知识点。',
+    title: '进步',
+    subtitle: '与上一张同周期快照相比，掌握度提升最多的知识点。',
     glyph: '🚀',
   },
   {
     key: 'suggestions',
-    title: '下一步建议',
-    subtitle: '基于本期数据给出的行动项。',
+    title: '行动建议',
+    subtitle: '后端给出的确定性建议（只报告，不自动排任务）。',
     glyph: '💡',
   },
 ];
 
-/**
- * 学习报告页：``/report``。
- *
- * 数据源（见 api.ts）：
- * - ``GET /platform/growth/overview?period=`` —— 概览数字；
- * - ``GET /platform/growth/report?period=`` —— 六分区明细；
- * - ``GET /platform/growth/snapshots?limit=12`` —— 历史快照。
- *
- * 三件套：请求中 → LoadingBlock；404/403 → ErrorState + 「后端未启用」提示；
- * 空数据 → 统一画「0」。任一接口失败都不影响其余卡片，页面不会白屏。
- */
 export default function ReportPage(): ReactElement {
   const { currentSpaceId } = useAuth();
   const [period, setPeriod] = useState<GrowthPeriod>('week');
@@ -86,21 +99,41 @@ export default function ReportPage(): ReactElement {
   const report = useAsyncData(() => getGrowthReport(period), [currentSpaceId, period]);
   const snapshots = useAsyncData(() => listGrowthSnapshots(12), [currentSpaceId]);
 
-  // 概览挂了也能从 report 回退出数字；两处都缺 → 0。
-  const source = overview.data ?? report.data ?? null;
-  const evidenceCount = countOf(source?.evidence);
-  const masteryPercent = percentOf(source?.mastery);
-  const taskCount = countOf(source?.tasks);
-  const weakCount = countOf(source?.weak_points);
-
   const overviewDisabled = isBackendDisabled(overview.error);
   const reportDisabled = isBackendDisabled(report.error);
   const snapshotsDisabled = isBackendDisabled(snapshots.error);
   const anyDisabled = overviewDisabled || reportDisabled || snapshotsDisabled;
 
-  const snapshotList = asItemArray(snapshots.data).slice(0, 12);
-  const periodLabel =
-    PERIOD_OPTIONS.find((option) => option.value === period)?.label ?? period;
+  const loading = overview.loading || report.loading;
+  // 数字与分区**只取一个来源**，不做跨接口混用：混用会出现「卡片 0 / 分区 12」
+  // 的自相矛盾（overview 返回局部 ``evidence:{total:0}``、report 返回完整数据时）。
+  // 规则：overview 三个分区都读得出才用它；否则整体退到 report；两者都读不出才退回
+  // 「有数据但读不懂」的那个对象（显示「—」），一个都没有才算失败。
+  const source = hasCompleteMetrics(overview.data)
+    ? overview.data
+    : hasCompleteMetrics(report.data)
+      ? report.data
+      : (overview.data ?? report.data ?? null);
+  const sourceIsOverview = source !== null && source === overview.data;
+  const failed = !loading && source === null && (overview.error !== null || report.error !== null);
+  // 分区正文的「接口未返回该分区」在两种情况下是错的：报告接口失败（那是请求失败），
+  // 以及两个接口都失败（页面已经显示「加载失败」，正文不能再谎称「未返回」）。
+  const sectionHint =
+    sourceIsOverview && !report.loading && report.error !== null
+      ? '报告接口加载失败，暂时无法显示该分区（不代表 0）'
+      : source === null && (overview.error !== null || report.error !== null)
+        ? '指标接口请求失败，无法显示该分区（不代表 0）'
+        : null;
+
+  const evidence = readEvidence(source?.evidence);
+  const mastery = readMastery(source?.mastery);
+  const tasks = readTasks(source?.tasks);
+  // 角标与正文同源，否则会出现标题「5 个」配正文「—」的自相矛盾。
+  const weakCount = readWeakPointCount(source?.weak_points);
+
+  const snapshotItems = readSnapshotItems(snapshots.data);
+  const snapshotList = snapshotItems === null ? [] : snapshotItems.slice(0, 12);
+  const periodLabel = PERIOD_OPTIONS.find((option) => option.value === period)?.label ?? period;
 
   const reloadAll = (): void => {
     overview.reload();
@@ -115,7 +148,7 @@ export default function ReportPage(): ReactElement {
           <h1 className="page__title">学习报告</h1>
           <p className="page__subtitle">
             {periodLabel}的成长报告 · 数据来自 <code>/platform/growth</code>
-            ，前端只做聚合展示，指标口径由后端决定。
+            ，前端只做展示，指标口径由后端决定。
           </p>
         </div>
         <div className="row">
@@ -144,39 +177,56 @@ export default function ReportPage(): ReactElement {
           <strong>后端未启用：/platform/growth 接口暂不可用</strong>
           <span>
             overview / report / snapshots 至少一个返回 404 或 403（后端模块未挂载，或当前账号没有
-            platform 权限）。本页按 0 展示且不会白屏，接口上线后刷新即可看到数据。
+            platform 权限）。此时不会把「查不到」写成 0：哪个接口不可用，对应位置就显示「加载失败」
+            或「—」；仍可用的接口照常显示真实数字。接口上线后刷新即可看到完整数据。
           </span>
         </div>
       ) : null}
 
       <section className="report-stats" aria-label="本期概览">
         <StatCard
-          label="证据条数"
-          value={String(evidenceCount)}
-          hint="本周期新增的作答证据"
-          loading={overview.loading || report.loading}
+          label="证据条数（全部）"
+          value={evidence.total}
+          format={formatCount}
+          hint="本周期新增的作答证据总数，含看过解析的辅助证据。"
+          loading={loading}
+          failed={failed}
+        />
+        <StatCard
+          label="独立证据"
+          value={evidence.independent}
+          format={formatCount}
+          hint="只统计 E1/E4/E5：没有提示、没有看解析的独立作答。"
+          loading={loading}
+          failed={failed}
         />
         <StatCard
           label="掌握度"
-          value={`${Math.round(masteryPercent)}%`}
-          hint="纳入统计知识点的平均掌握概率"
-          loading={overview.loading || report.loading}
+          value={mastery.avgProb}
+          format={formatPercent}
+          hint={
+            mastery.pointCount === 0
+              ? '尚无知识点掌握状态，接口返回的 0.0 是兜底值，故显示「—」。'
+              : '纳入统计知识点的平均掌握概率，不是考试分数。'
+          }
+          loading={loading}
+          failed={failed}
         />
         <StatCard
-          label="任务数"
-          value={String(taskCount)}
-          hint="调度器本周期分配的任务"
-          loading={overview.loading || report.loading}
-        />
-        <StatCard
-          label="薄弱点"
-          value={String(weakCount)}
-          hint="建议优先复习的知识点"
-          loading={overview.loading || report.loading}
+          label="计划任务"
+          value={tasks.planned}
+          format={formatCount}
+          hint={
+            tasks.planned === 0
+              ? '本周期确实没有排任务（这是真实的 0，不是缺数据）。'
+              : '调度器本周期分配的任务数。'
+          }
+          loading={loading}
+          failed={failed}
         />
       </section>
 
-      {!overview.loading && overview.error && !overviewDisabled ? (
+      {!overview.loading && overview.error && !overviewDisabled && source === report.data ? (
         <p className="report-inline-warn">
           概览接口暂不可用（{overview.error.message}），数字已回退到报告接口。
         </p>
@@ -195,8 +245,8 @@ export default function ReportPage(): ReactElement {
           onRetry={report.reload}
           hint={
             reportDisabled
-              ? '后端未启用：/platform/growth/report 返回 404/403。下方分区按 0 展示，接口挂载后会自动出现数据。'
-              : '可稍后重试；下方六个分区与概览数字不会因此白屏。'
+              ? '后端未启用：/platform/growth/report 返回 404/403。下方分区显示「—」，接口挂载后会自动出现数据。'
+              : '请求失败时不上报 0，避免把「没查到」误读成「这周 0 条」；可稍后重试。'
           }
         />
       ) : null}
@@ -211,12 +261,28 @@ export default function ReportPage(): ReactElement {
                 </span>
                 {section.title}
               </h2>
+              {section.key === 'weak_points' && weakCount !== null ? (
+                <span className="muted" title="后端每期最多返回 5 条薄弱点">
+                  {weakCount} 个{weakCount >= 5 ? '（上限 5）' : ''}
+                </span>
+              ) : null}
             </div>
             <p className="card__subtitle">{section.subtitle}</p>
             {report.loading ? (
               <p className="report-pending">正在汇总…</p>
             ) : (
-              <SectionBody section={report.data?.[section.key]} />
+              <SectionBody
+                sectionKey={section.key}
+                section={
+                  // 「行动建议」只存在于 GrowthReportResponse，overview 里没有；它也没有
+                  // 任何数字孪生（没有计数角标），所以可以安全地从 report 补一条，
+                  // 不会造成「卡片 12 / 分区 0」那种自相矛盾。其余分区严格同源。
+                  section.key === 'suggestions'
+                    ? (report.data?.suggestions ?? source?.suggestions)
+                    : source?.[section.key]
+                }
+                hint={sectionHint}
+              />
             )}
           </section>
         ))}
@@ -225,12 +291,13 @@ export default function ReportPage(): ReactElement {
       <section className="card">
         <div className="card__header">
           <h2 className="card__title">历史快照</h2>
-          {!snapshots.loading && !snapshots.error ? (
+          {!snapshots.loading && !snapshots.error && snapshotItems !== null ? (
             <span className="muted">最近 {snapshotList.length} 条 · 上限 12</span>
           ) : null}
         </div>
         <p className="card__subtitle">
-          每次快照是当时的指标切片（<code>/platform/growth/snapshots?limit=12</code>），用于对比周期间变化。
+          每次快照是当时的指标切片（<code>/platform/growth/snapshots?limit=12</code>），
+          标题直接取 <code>period_start</code>，用于对比周期间变化。
         </p>
 
         {snapshots.loading ? <LoadingBlock label="加载历史快照…" /> : null}
@@ -247,8 +314,15 @@ export default function ReportPage(): ReactElement {
           />
         ) : null}
         {!snapshots.loading && !snapshots.error ? (
-          snapshotList.length === 0 ? (
-            <SectionBody section={snapshotList} />
+          snapshotItems === null ? (
+            // 快照接口返回了、但信封形状读不懂（`{items:null}` / `{total:0}` / 换了字段名）：
+            // 这是「未知」，不是「0 条」。`{items: []}` 才是真的 0 条。
+            <EmptyBody emptiness="missing" />
+          ) : snapshotList.length === 0 ? (
+            <EmptyBody
+              emptiness="zero"
+              zeroText="还没有历史快照；后端生成第一张后会出现在这里。"
+            />
           ) : (
             <ul className="report-list">
               {snapshotList.map((item, index) => (
@@ -262,47 +336,115 @@ export default function ReportPage(): ReactElement {
       <section className="card report-tip">
         <h2 className="card__title">口径说明</h2>
         <p className="card__subtitle">
-          报告由后端按周期聚合：证据只统计独立作答（E1/E4/E5），掌握度是 Beta 后验的读时派生值而非考试分数；
-          前端不重算任何指标，接口字段缺失时一律按 0 展示。404/403 通常意味着{' '}
-          <code>/platform/growth</code> 尚未挂载，不是前端故障。
+          报告由后端按周期聚合：证据条数是六档（E1–E6）之和，其中「独立证据」单独按 E1/E4/E5
+          统计（看过提示/解析的作答不计入）；掌握度是 Beta 后验的读时派生值而非考试分数；
+          前端不重算任何指标，也不把「字段缺失」或「请求失败」写成 0——缺失显示「—」，失败显示「加载失败」。
+          404/403 通常意味着 <code>/platform/growth</code> 尚未挂载，不是前端故障。
         </p>
       </section>
     </div>
   );
 }
 
+/* -------------------------------------------------------------------------- */
+/* 统计卡                                                                      */
+/* -------------------------------------------------------------------------- */
+
 function StatCard({
   label,
   value,
+  format,
   hint,
   loading,
+  failed,
 }: {
   label: string;
-  value: string;
+  value: number | null;
+  format: (input: number | null) => string;
   hint: string;
   loading: boolean;
+  failed: boolean;
 }): ReactElement {
+  const state = statStateOf(loading, failed, value);
+  const text = statText(state, value, format);
+  const tone =
+    state === 'error' ? ' report-stat--error' : state === 'empty' ? ' report-stat--empty' : '';
   return (
-    <div className="card report-stat">
+    <div className={`card report-stat${tone}`}>
       <span className="stat__label">{label}</span>
-      <span className="stat__value">{loading ? '…' : value}</span>
+      <span className="stat__value" data-state={state}>
+        {text}
+      </span>
       <span className="report-stat__hint">{hint}</span>
     </div>
   );
 }
 
-/** 分区正文：空 → 0；标量 → 大数字；对象 → 键值表；数组 → 列表。 */
-function SectionBody({ section }: { section: unknown }): ReactElement {
-  const shape: SectionShape = normalizeSection(section);
+/* -------------------------------------------------------------------------- */
+/* 分区渲染                                                                    */
+/* -------------------------------------------------------------------------- */
 
-  if (shape.kind === 'empty') {
-    return (
-      <div className="report-zero">
-        <span className="report-zero__value">0</span>
-        <span className="report-zero__hint">该周期暂无数据</span>
-      </div>
-    );
+/**
+ * 分区的空态：「缺失」画「—」，「确实是空集合」画 0。
+ * 注意：对象存在但一个可读字段都没有（``{}`` / 形状漂移）也算「缺失」——
+ * 读不出数字时画 0 只是另一种假零。
+ */
+function sectionEmptiness(section: unknown): 'missing' | 'zero' {
+  if (section === null || section === undefined) return 'missing';
+  if (isRecord(section)) {
+    if (Object.keys(section).length === 0) return 'missing';
+    // ``{items: null}`` / ``{items: {}}``：字段在、但一条可读记录都没有 → 未知，不是「0 条」。
+    if ('items' in section && !Array.isArray(section.items)) return 'missing';
   }
+  return 'zero';
+}
+
+/**
+ * 分区正文：三个数字分区走字段直读（evidence / mastery / tasks），
+ * 其余（weak_points / top_gains / suggestions）走通用归一。
+ */
+function SectionBody({
+  sectionKey,
+  section,
+  hint = null,
+}: {
+  sectionKey: GrowthSectionKey | null;
+  section: unknown;
+  hint?: string | null;
+}): ReactElement {
+  if (sectionKey === 'evidence') return <EvidenceBody section={section} hint={hint} />;
+  if (sectionKey === 'mastery') return <MasteryBody section={section} hint={hint} />;
+  if (sectionKey === 'tasks') return <TasksBody section={section} hint={hint} />;
+
+  const shape: SectionShape = normalizeSection(section);
+  if (shape.kind === 'empty') return <EmptyBody emptiness={sectionEmptiness(section)} hint={hint} />;
+  return <ShapeBody shape={shape} />;
+}
+
+function EmptyBody({
+  emptiness,
+  hint = null,
+  zeroText = '该周期暂无数据',
+}: {
+  emptiness: 'missing' | 'zero';
+  hint?: string | null;
+  /** 「确实是 0 条」时的说明：快照不是周期数据，不能复用「该周期暂无数据」。 */
+  zeroText?: string;
+}): ReactElement {
+  const text =
+    emptiness === 'missing'
+      ? (hint ?? '接口未返回该分区，不代表 0')
+      : zeroText;
+  return (
+    <div className="report-zero">
+      <span className="report-zero__value">{emptiness === 'missing' ? '—' : '0'}</span>
+      <span className="report-zero__hint">{text}</span>
+    </div>
+  );
+}
+
+function ShapeBody({ shape }: { shape: SectionShape }): ReactElement {
+  if (shape.kind === 'empty') return <EmptyBody emptiness="missing" />;
 
   if (shape.kind === 'scalar') {
     return (
@@ -345,45 +487,112 @@ function SectionBody({ section }: { section: unknown }): ReactElement {
   );
 }
 
-/** 快照行：时间做标题，指标做摘要。 */
-function SnapshotRow({ item, index }: { item: unknown; index: number }): ReactElement {
-  if (!isRecord(item)) {
-    return (
-      <li className="report-item">
-        <span className="report-item__title">{formatScalar(item)}</span>
-      </li>
-    );
+/** 证据分区：全部 / 独立 / 按类型分桶。 */
+function EvidenceBody({ section, hint = null }: { section: unknown; hint?: string | null }): ReactElement {
+  const evidence = readEvidence(section);
+  if (evidence.total === null && evidence.independent === null) {
+    // 读不出任何数字时只能说「缺失」；画 0 会把形状漂移伪装成「这周 0 条证据」。
+    return <EmptyBody emptiness="missing" hint={hint} />;
   }
+  const buckets = Object.entries(evidence.byType);
+  return (
+    <>
+      <dl className="report-entries">
+        <div className="report-entry">
+          <dt>全部证据</dt>
+          <dd>{formatCount(evidence.total)}</dd>
+        </div>
+        <div className="report-entry">
+          <dt>独立证据（E1/E4/E5）</dt>
+          <dd>{formatCount(evidence.independent)}</dd>
+        </div>
+      </dl>
+      {buckets.length > 0 ? (
+        <p className="report-item__meta">
+          按类型：{buckets.map(([code, count]) => `${code} ${count}`).join(' · ')}
+        </p>
+      ) : null}
+    </>
+  );
+}
 
-  const moment =
-    item['captured_at'] ?? item['created_at'] ?? item['snapshot_date'] ?? item['date'] ?? item['period'];
-  const title = moment ? formatMoment(moment) : `快照 ${index + 1}`;
-  const metrics = item['metrics'] ?? item['payload'] ?? item;
-  const shape = normalizeSection(metrics);
+/** 掌握度分区：个数 / 平均概率 / 五级分布，全部直读。 */
+function MasteryBody({ section, hint = null }: { section: unknown; hint?: string | null }): ReactElement {
+  const mastery = readMastery(section);
+  if (mastery.pointCount === null && mastery.avgProb === null) {
+    return <EmptyBody emptiness="missing" hint={hint} />;
+  }
+  const levels = Object.entries(mastery.levelCounts);
+  return (
+    <>
+      <dl className="report-entries">
+        <div className="report-entry">
+          <dt>知识点个数</dt>
+          <dd>{formatCount(mastery.pointCount)}</dd>
+        </div>
+        <div className="report-entry">
+          <dt>平均掌握概率</dt>
+          <dd>{formatPercent(mastery.avgProb)}</dd>
+        </div>
+      </dl>
+      {levels.length > 0 ? (
+        <p className="report-item__meta">
+          五级分布：{levels.map(([level, count]) => `${level} ${count}`).join(' · ')}
+        </p>
+      ) : null}
+      {mastery.pointCount === 0 ? (
+        <p className="report-item__meta">
+          还没有任何知识点状态：后端把 <code>avg_mastery_prob</code> 兜底成 0.0，因此这里显示「—」而不是 0%。
+        </p>
+      ) : null}
+    </>
+  );
+}
 
-  const summary =
-    shape.kind === 'entries'
-      ? shape.entries
-          .slice(0, 4)
-          .map((entry) => `${entry.label} ${entry.value}`)
-          .join(' · ')
-      : shape.kind === 'list'
-        ? `${shape.items.length} 项指标`
-        : shape.kind === 'scalar'
-          ? `${shape.label} ${shape.value}`
-          : '无指标';
+/** 任务分区：计划 / 完成 / 已用时长；``0`` 在这里是真实值。 */
+function TasksBody({ section, hint = null }: { section: unknown; hint?: string | null }): ReactElement {
+  const tasks = readTasks(section);
+  if (tasks.planned === null && tasks.done === null) {
+    return <EmptyBody emptiness="missing" hint={hint} />;
+  }
+  return (
+    <dl className="report-entries">
+      <div className="report-entry">
+        <dt>计划任务</dt>
+        <dd>{formatCount(tasks.planned)}</dd>
+      </div>
+      <div className="report-entry">
+        <dt>已完成</dt>
+        <dd>{formatCount(tasks.done)}</dd>
+      </div>
+      <div className="report-entry">
+        <dt>累计已用时长</dt>
+        <dd>{tasks.usedMinutes === null ? '—' : `${tasks.usedMinutes} 分钟`}</dd>
+      </div>
+    </dl>
+  );
+}
 
-  const periodValue = item['period'];
-
+/** 快照行：标题只认 ``period_start``，不猜 ``created_at`` / ``snapshot_date``。 */
+function SnapshotRow({ item, index }: { item: unknown; index: number }): ReactElement {
+  const { periodStart, periodType } = readSnapshotPeriod(item);
+  const payload = isRecord(item) && isRecord(item.payload) ? item.payload : null;
+  const evidence = readEvidence(payload?.evidence);
+  const mastery = readMastery(payload?.mastery);
   return (
     <li className="report-item">
       <div className="row">
-        <span className="report-item__title">{title}</span>
-        {typeof periodValue === 'string' && periodValue ? (
-          <span className="badge badge--sm badge--outline">{periodValue}</span>
-        ) : null}
+        <span className="report-item__title">
+          {periodStart === null ? `第 ${index + 1} 条` : formatMoment(periodStart)}
+        </span>
+        {periodType === null ? null : (
+          <span className="badge badge--sm badge--outline">{periodType}</span>
+        )}
       </div>
-      <p className="report-item__meta">{summary}</p>
+      <p className="report-item__meta">
+        证据 {formatCount(evidence.total)} · 独立 {formatCount(evidence.independent)} · 掌握度{' '}
+        {formatPercent(mastery.avgProb)}
+      </p>
     </li>
   );
 }
