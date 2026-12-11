@@ -29,7 +29,7 @@ const PRIMARY_KEYS = [
   'correct',
 ] as const;
 /** 与后端 ``_CANDIDATE_KEYS`` 对齐：候选答案键。 */
-const VALUE_KEYS = ['value', 'expression', 'expr', 'answer', 'text', 'result'] as const;
+const VALUE_KEYS = ['value', 'values', 'expression', 'expr', 'answer', 'text', 'result'] as const;
 
 /** ``answer`` 只有是普通对象时才谈得上「有没有标准答案」。 */
 function isPlainRecord(value: unknown): value is Record<string, unknown> {

@@ -1,7 +1,7 @@
 """tutor_sessions.retest_pending — 把"复测没建成"从事件改成可补建的欠条
 
-Revision ID: 010_tutor_retest_pending
-Revises: 009_tutor_turn_index_unique
+Revision ID: 017_tutor_retest_pending
+Revises: 016_merge_memory_cognitive
 Create Date: 2026-12-08
 
 背景（N1）：达到 L3 或查看解析时应调用 ``planning.create_retest_task`` 建延迟
@@ -23,8 +23,8 @@ from collections.abc import Sequence
 import sqlalchemy as sa
 from alembic import op
 
-revision: str = "010_tutor_retest_pending"
-down_revision: str | None = "009_tutor_turn_index_unique"
+revision: str = "017_tutor_retest_pending"
+down_revision: str | None = "016_merge_memory_cognitive"
 branch_labels: str | Sequence[str] | None = None
 depends_on: str | Sequence[str] | None = None
 
