@@ -8,6 +8,8 @@
 import { api } from '../../kernel/api/client';
 import { createUuid } from '../../kernel/utils/uuid';
 import type {
+  AttemptAnswer,
+  AttemptAnswerPayload,
   AttemptCreatePayload,
   AttemptEvent,
   KnowledgeStateList,
@@ -15,14 +17,25 @@ import type {
   QuestionList,
 } from '../../kernel/api/types';
 
-/** ``GET /questions/``（练手选题用，取少量即可）。 */
+/**
+ * 学生视图：后端的 ``view=student`` 会把 ``answer`` / ``solution_steps`` 脱敏。
+ * 练习页一律用它取题——标准答案不能出现在取题响应里，否则「提交后再判分」的
+ * 证据口径形同虚设，用户也能在提交前逐键试错。
+ */
+const STUDENT_VIEW = { view: 'student' } as const;
+
+/** ``GET /questions/?view=student``（练手选题用，取少量即可）。 */
 export function listPracticeQuestions(limit = 10): Promise<QuestionList> {
-  return api.get<QuestionList>('/questions/', { query: { limit, offset: 0 } });
+  return api.get<QuestionList>('/questions/', {
+    query: { limit, offset: 0, ...STUDENT_VIEW },
+  });
 }
 
-/** ``GET /questions/{id}`` */
+/** ``GET /questions/{id}?view=student`` */
 export function getPracticeQuestion(questionId: string): Promise<Question> {
-  return api.get<Question>(`/questions/${encodeURIComponent(questionId)}`);
+  return api.get<Question>(`/questions/${encodeURIComponent(questionId)}`, {
+    query: STUDENT_VIEW,
+  });
 }
 
 /**
@@ -34,7 +47,7 @@ export function listQuestionsForKnowledgePoint(
   limit = 1,
 ): Promise<QuestionList> {
   return api.get<QuestionList>('/questions/', {
-    query: { knowledge_point_id: knowledgePointId, limit, offset: 0 },
+    query: { knowledge_point_id: knowledgePointId, limit, offset: 0, ...STUDENT_VIEW },
   });
 }
 
@@ -44,6 +57,14 @@ export function listQuestionsForKnowledgePoint(
  */
 export function submitAttempt(payload: AttemptCreatePayload): Promise<AttemptEvent> {
   return api.post<AttemptEvent>('/attempts', payload);
+}
+
+/**
+ * ``POST /attempts`` 的服务端判分路径：只提交 ``submitted_answer``，不提交
+ * ``is_correct``。判分、证据类型与独立与否都由后端决定，前端只展示返回值。
+ */
+export function submitGradedAttempt(payload: AttemptAnswerPayload): Promise<AttemptAnswer> {
+  return api.post<AttemptAnswer>('/attempts', payload);
 }
 
 /** ``GET /attempts/states/knowledge?knowledge_point_ids=a,b`` */

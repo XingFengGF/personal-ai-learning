@@ -215,9 +215,12 @@ export function getAssessmentReport(assessmentId: string): Promise<AssessmentRep
   );
 }
 
-/** ``GET /questions/{id}``——只读补齐题干与选项（详情接口不返回选项）。 */
+/** ``GET /questions/{id}?view=student``——只读补齐题干与选项（详情接口不返回选项）。 */
 export function getAssessmentQuestion(questionId: string): Promise<AssessmentQuestion> {
-  return api.get<AssessmentQuestion>(`/questions/${encodeURIComponent(questionId)}`);
+  // 学生视图：取题响应不能带标准答案，判分只发生在交卷后。
+  return api.get<AssessmentQuestion>(`/questions/${encodeURIComponent(questionId)}`, {
+    query: { view: 'student' },
+  });
 }
 
 /** 错误是否命中后端某个业务 code（用于 409 分支）。 */

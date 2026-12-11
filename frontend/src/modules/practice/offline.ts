@@ -2,8 +2,9 @@
  * practice 模块的离线和同步编排。
  *
  * 三件事：
- * 1. :func:`submitAttemptCompat` —— 作答提交，兼容「后端 ``AttemptCreate`` 还不接受
- *    ``expected_duration_ms``」的现状（422 字段级错误命中时剥离该字段重放一次）。
+ * 1. :func:`submitAttemptCompat` —— 作答提交。当前后端的 ``AttemptCreate`` **已经接受**
+ *    ``expected_duration_ms``（``attempts/schemas.py``，≤86400000），所以正常路径不会
+ *    触发回退；保留「字段级 422 命中该字段时剥离重放」只是为了兼容尚未升级的后端实例。
  *    线上提交与离线重放共用它，保证两条路径行为一致。
  * 2. :func:`useOfflineSync` —— 页面加载 / ``online`` 事件 / space 就绪时触发重放，
  *    并把「在线状态 / 待同步条数 / 同步中 / 最近同步时间」暴露给状态条。
@@ -16,39 +17,88 @@
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 
 import { ApiError } from '../../kernel/api/client';
-import type { AttemptEvent } from '../../kernel/api/types';
+import type { AttemptAnswer, AttemptAnswerPayload, AttemptEvent } from '../../kernel/api/types';
 import {
+  enqueueAttempt,
   flush,
   getQueueSnapshot,
   isOfflineError,
   refreshPendingCount,
   subscribeQueue,
 } from '../../kernel/offline/queue';
-import type { QueuedAttemptPayload } from '../../kernel/offline/queue';
-import { submitAttempt } from './api';
+import type { EnqueueOptions, QueuedAttemptPayload } from '../../kernel/offline/queue';
+import { submitAttempt, submitGradedAttempt } from './api';
 
 /**
- * ``POST /attempts``，兼容后端尚未接受 ``expected_duration_ms`` 的现状。
+ * 服务端判分路径的排队体：``expected_duration_ms`` 与旧路径一样可能被尚未升级的
+ * 后端按 ``extra="forbid"`` 拒绝，重放时做同样的字段级兼容。
+ */
+export type GradedQueuedPayload = AttemptAnswerPayload & { expected_duration_ms?: number };
+
+/** 离线队列里可能出现的两种提交体（旧路径带 ``is_correct``，新路径带 ``submitted_answer``）。 */
+export type ReplayableAttemptPayload = QueuedAttemptPayload | GradedQueuedPayload;
+
+/** 判分路径判别：新路径一定有 ``submitted_answer``（旧路径没有这个字段）。 */
+export function isGradedPayload(
+  payload: ReplayableAttemptPayload,
+): payload is GradedQueuedPayload {
+  return 'submitted_answer' in payload && typeof payload.self_report === 'boolean';
+}
+
+/** 服务端判分响应与旧 ``AttemptEvent`` 的判别（只有前者带 ``status``）。 */
+export function isAttemptAnswer(result: AttemptEvent | AttemptAnswer): result is AttemptAnswer {
+  return typeof (result as AttemptAnswer).status === 'string';
+}
+
+function rejectsExpectedDuration(error: unknown): boolean {
+  return (
+    error instanceof ApiError &&
+    error.status === 422 &&
+    error.fieldIssues.some((issue) => issue.loc.includes('expected_duration_ms'))
+  );
+}
+
+/**
+ * ``POST /attempts``：新路径交作答原文让服务端判分，旧路径（``is_correct``）保持原样。
  *
- * ``backend/app/modules/attempts/schemas.py`` 的 ``AttemptCreate`` 是 ``extra="forbid"``
- * 且没有这个字段，直接带上会被 422 拒绝（``extra_forbidden``）。这里只在 **字段级 422**
- * 命中该字段时去掉它重放一次（第一次没入账，幂等键也不受影响）；后端补齐契约后这条回退
- * 自然不再触发。离线重放走的也是这个函数，所以队列里可以放心保留完整 payload。
+ * 两件事在这里统一，线上提交与离线重放才不会分叉：
+ * 1. 按 payload 形状选端点分支，队列里无论存了哪种 payload 都能重放；
+ * 2. 旧后端还没有 ``expected_duration_ms`` 时按字段级 422 剥离后重放一次
+ *    （第一次没入账，幂等键不受影响）。
  */
 export async function submitAttemptCompat(
-  payload: QueuedAttemptPayload,
-): Promise<AttemptEvent> {
+  payload: ReplayableAttemptPayload,
+): Promise<AttemptEvent | AttemptAnswer> {
+  if (isGradedPayload(payload)) {
+    try {
+      return await submitGradedAttempt(payload);
+    } catch (error) {
+      if (!rejectsExpectedDuration(error)) throw error;
+      const { expected_duration_ms: _dropped, ...legacy } = payload;
+      return submitGradedAttempt(legacy);
+    }
+  }
+
   try {
     return await submitAttempt(payload);
   } catch (error) {
-    const rejectsField =
-      error instanceof ApiError &&
-      error.status === 422 &&
-      error.fieldIssues.some((issue) => issue.loc.includes('expected_duration_ms'));
-    if (!rejectsField) throw error;
+    if (!rejectsExpectedDuration(error)) throw error;
     const { expected_duration_ms: _dropped, ...legacy } = payload;
     return submitAttempt(legacy);
   }
+}
+
+/**
+ * 把任一形态的作答放进离线队列。
+ *
+ * kernel 的 ``QueuedAttemptPayload`` 类型早于服务端判分路径，但它只把 payload 当
+ * 不透明 JSON 存储、重放时原样交回，所以这里收窄类型而不改队列契约。
+ */
+export function enqueueReplayableAttempt(
+  payload: ReplayableAttemptPayload,
+  options: EnqueueOptions = {},
+): ReturnType<typeof enqueueAttempt> {
+  return enqueueAttempt(payload as unknown as QueuedAttemptPayload, options);
 }
 
 /** 队列错误的一句话文案（给 toast / 卡片用）。 */
