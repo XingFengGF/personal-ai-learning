@@ -204,6 +204,35 @@
   font-size: 0.76rem;
 }
 
+/* B2：提交后的判分回显。答完立刻换下一题会让用户完全看不到结果，
+   这里显式说明「答对/答错 + 计入哪一类证据」。 */
+.dx-answer-echo {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  color: var(--text-soft);
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.dx-answer-echo--ok {
+  border-left-color: var(--success);
+}
+
+.dx-answer-echo--bad {
+  border-left-color: var(--warn);
+}
+
+.dx-answer-echo code {
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 4px;
+  padding: 0 4px;
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
 @media (max-width: 720px) {
   .dx-question__stem {
     padding: 13px 14px;
