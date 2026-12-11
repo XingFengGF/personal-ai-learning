@@ -25,8 +25,20 @@ from app.kernel.db.database import Database
 from app.modules.questions.models import CalibrationParam, Question
 
 BACKEND_ROOT = Path(__file__).resolve().parents[2]
-HEAD_REVISION = "011_merge_calibration_tutor"
 PARENT_REVISION = "009_shadow_predictions"
+
+
+def _head_revision() -> str:
+    """当前迁移链 head（动态解析，避免每次加迁移都改测试常量）。"""
+
+    from alembic.config import Config
+    from alembic.script import ScriptDirectory
+
+    heads = ScriptDirectory.from_config(
+        Config(str(BACKEND_ROOT / "alembic.ini"))
+    ).get_heads()
+    assert len(heads) == 1, f"期望单 head，实际 {heads}"
+    return heads[0]
 
 CALIBRATION_COLUMNS = {
     "id",
@@ -212,7 +224,7 @@ def test_migration_upgrade_then_downgrade_preserves_legacy_rows(
         )
 
     _run_alembic(database_url, "upgrade", "head")
-    assert _alembic_version(db_path) == HEAD_REVISION
+    assert _alembic_version(db_path) == _head_revision()
 
     question_columns = _columns(db_path, "questions")
     assert "statistical_difficulty" in question_columns

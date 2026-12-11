@@ -63,6 +63,48 @@ class Settings(BaseSettings):
     dev_auth_enabled: bool = True
     cors_origins: list[str] = Field(default_factory=list)
 
+    # ------------------------------------------------------------------
+    # 认知模块（推断层）开关
+    #
+    # 任务书 14.5 要求「影子模式优先：先落台账、**不进入用户可见路径**；
+    # 评估达标并经用户确认后再经特性开关向上层开放」。
+    #
+    # 因此默认 ``True``（影子模式）：只写台账，**读接口一律 404**。
+    # 只有当项目负责人明确确认「评估达标」并显式置 ``APP_COGNITIVE_EXPOSED=1``
+    # 时，推断才会对上层可见。
+    #
+    # 为什么默认关闭而不是默认开启：
+    #   * 契约仍是 ``proposed-baseline``（无对方主 Agent 审核记录）；
+    #   * 收缩超参 M / 半衰期 H 未经本项目数据标定；
+    #   * 变更传播（MR-5/MR-6）未落地 → 证据被更正时推断不会失效，
+    #     对外展示会给用户看到**陈旧/悬空**的结论。
+    # ------------------------------------------------------------------
+    cognitive_shadow_mode: bool = True
+
+    # ------------------------------------------------------------------
+    # 认知模块「参数学习」总闸门 —— 对应授权等级 AL2
+    #
+    # 任务书 1.2：AL2（小规模离线拟合）**仅在阶段 3 门禁由项目负责人明确
+    # 确认后授权**；「未得到明确答复前，不得拟合任何模型……不得发起任何
+    # 训练作业」。
+    #
+    # 因此默认 **False**：
+    #   * ``learning/`` 下的调参 / 校准 / BKT 代码即使存在也不会被执行；
+    #   * 即使 ``learned_params.json`` 存在，``params.load()`` 也返回 ``None``，
+    #     行为与「没有任何学习产物」完全一致（全部用内置常量）；
+    #   * ``scripts/cognitive_daily.py`` 默认只跑 learn=False 的周期。
+    #
+    # 只有项目负责人**书面授权 AL2** 后，才可显式置
+    # ``APP_COGNITIVE_LEARNING_ENABLED=1`` 启用学习。
+    # ------------------------------------------------------------------
+    cognitive_learning_enabled: bool = False
+
+    @property
+    def cognitive_inference_exposed(self) -> bool:
+        """推断是否允许对上层可见（仅影子模式关闭时为真）。"""
+
+        return not self.cognitive_shadow_mode
+
     @model_validator(mode="after")
     def _disable_dev_auth_in_prod(self) -> "Settings":
         """Production never authenticates via development headers."""
