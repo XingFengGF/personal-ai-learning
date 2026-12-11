@@ -31,6 +31,11 @@ const PRIMARY_KEYS = [
 /** 与后端 ``_CANDIDATE_KEYS`` 对齐：候选答案键。 */
 const VALUE_KEYS = ['value', 'expression', 'expr', 'answer', 'text', 'result'] as const;
 
+/** ``answer`` 只有是普通对象时才谈得上「有没有标准答案」。 */
+function isPlainRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
 function normalize(value: string): string {
   // NFKC 折叠全/半角（后端 text_normalized 同款），再 casefold + 去空白。
   let folded: string;
@@ -91,7 +96,17 @@ function extractExpectedAnswers(answer: Record<string, unknown>): string[] {
   return Array.from(new Set(collected));
 }
 
-export function judgeAnswer(answer: Record<string, unknown>, response: string): JudgeResult {
+export function judgeAnswer(answer: unknown, response: string): JudgeResult {
+  // 取题响应里的 ``answer`` 可能缺失（A3 契约把标准答案从学生视图里摘掉后就是
+  // 这种情况）：此时**不能**假装判分，返回 ``gradable:false`` 交给用户自评。
+  if (!isPlainRecord(answer)) {
+    return { gradable: false, correct: false, expected: null };
+  }
+  // 带 rubric 的题（论述 / 简答）按「评分要点」判分，本地字符串相等比对一定会误判，
+  // 宁可交给用户自评，也不给一个看起来权威的错判。
+  if ('rubric' in answer) {
+    return { gradable: false, correct: false, expected: null };
+  }
   const candidates = extractExpectedAnswers(answer);
   if (candidates.length === 0) {
     return { gradable: false, correct: false, expected: null };

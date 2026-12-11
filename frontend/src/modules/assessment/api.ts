@@ -224,6 +224,7 @@ export function getAssessmentReport(assessmentId: string): Promise<AssessmentRep
  * ``GET /assessment/{id}`` / ``GET /assessment/{id}/report`` 提供。
  */
 export function getAssessmentQuestion(questionId: string): Promise<AssessmentQuestion> {
+  // 学生视图：取题响应不能带标准答案，判分只发生在交卷后。
   return api.get<AssessmentQuestion>(`/questions/${encodeURIComponent(questionId)}`, {
     query: { view: 'student' },
   });
