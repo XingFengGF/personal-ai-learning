@@ -77,6 +77,37 @@ def _first_json_object(text: str) -> str | None:
     return None
 
 
+_TRUE_TOKENS: frozenset[str] = frozenset({"true", "1", "yes", "y"})
+_FALSE_TOKENS: frozenset[str] = frozenset({"false", "0", "no", "n"})
+
+
+def _as_bool(value: Any) -> bool | None:
+    """Strict boolean coercion for one rubric flag (N2).
+
+    ``bool("false")`` is ``True`` in Python, so a model that answered with string
+    booleans used to turn "did not understand" into "understood" and drop the
+    learner to L0. Only explicit spellings are accepted; anything else is
+    *unknown* (``None``) and makes the whole payload unusable — the verdict then
+    degrades conservatively (keep asking) instead of guessing "yes".
+    """
+
+    if isinstance(value, bool):
+        return value
+    if isinstance(value, (int, float)):
+        if value == 1:
+            return True
+        if value == 0:
+            return False
+        return None
+    if isinstance(value, str):
+        token = value.strip().lower()
+        if token in _TRUE_TOKENS:
+            return True
+        if token in _FALSE_TOKENS:
+            return False
+    return None
+
+
 def verdict_from_payload(
     payload: dict[str, Any] | None,
     *,
@@ -90,8 +121,20 @@ def verdict_from_payload(
             satisfied=False,
             degraded=True,
         )
-    root_cause = bool(payload.get("root_cause_match", False))
-    path = bool(payload.get("path_coherent", False))
+    root_cause = _as_bool(payload.get("root_cause_match", False))
+    path = _as_bool(payload.get("path_coherent", False))
+    if root_cause is None or path is None:
+        # A flag arrived in a shape we cannot trust: the rubric as a whole is
+        # unusable. Do not read it as "yes" (the pre-N2 behaviour).
+        logger.warning("rubric 返回的布尔字段无法解析，按未满足处理：%r", dict(payload))
+        return RubricVerdict(
+            root_cause_match=False,
+            path_coherent=False,
+            confidence=0.0,
+            satisfied=False,
+            degraded=True,
+            raw=dict(payload),
+        )
     try:
         confidence = float(payload.get("confidence", 0.0))
     except (TypeError, ValueError):

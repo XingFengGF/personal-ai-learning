@@ -142,6 +142,64 @@ export interface AttemptCreatePayload {
   step_records?: Record<string, unknown> | null;
 }
 
+/**
+ * ``POST /attempts`` 服务端判分路径的请求体。
+ *
+ * 与 :interface:`AttemptCreatePayload` 的区别：**不提交 ``is_correct``**，改提交学生
+ * 原始作答 ``submitted_answer``，由后端拿标准答案判分（取题接口的 ``view=student``
+ * 已把 ``answer`` 脱敏，前端拿不到它，也不该拿）。
+ */
+export interface AttemptAnswerPayload {
+  question_id: string;
+  question_version: number;
+  evidence_type: EvidenceType;
+  hint_level_used: HintLevel;
+  client_attempt_id: string;
+  /** 学生的原始作答（选择题是选项字母，填空/数值题是文本）。 */
+  submitted_answer: unknown;
+  /**
+   * 是否由用户自评正确性。后端见到 ``true`` 只写低权重 E3、
+   * ``independent=false``；``false`` 才走服务端判分。
+   */
+  self_report: boolean;
+  viewed_solution_before_answer?: boolean;
+  is_retest?: boolean;
+  parent_attempt_id?: string | null;
+  duration_ms?: number | null;
+  expected_duration_ms?: number | null;
+  step_records?: Record<string, unknown> | null;
+  error_type?: string | null;
+  task_id?: string | null;
+  tutor_session_id?: string | null;
+}
+
+/**
+ * ``POST /attempts`` 服务端判分后的响应（后端 ``AttemptAnswerResponse``）。
+ *
+ * 三态由 ``status`` 区分：``recorded`` 已入账；``pending_review`` 无法自动判分，
+ * **不写证据**且 ``is_correct=null``（不能把「没判」伪造成「答错」）。
+ */
+export interface AttemptAnswer {
+  status: 'recorded' | 'pending_review';
+  grading_source: string;
+  question_id: string;
+  question_version: number;
+  /** ``pending_review`` 时恒为 ``null``。 */
+  is_correct: boolean | null;
+  /** 本次实际入账/拟入账的证据类型；未入账时可能为 ``null``。 */
+  evidence_type: EvidenceType | null;
+  evidence_weight: number | null;
+  /** 后端权威判定：这条证据是否计入独立掌握（看过解析一律 ``false``）。 */
+  independent: boolean;
+  task_id: string | null;
+  tutor_session_id: string | null;
+  /** 已入账的作答事件；``pending_review`` 时为 ``null``。 */
+  attempt: AttemptEvent | null;
+  /** 本次作答引起的知识点状态变化（结构由后端定义，前端只透传）。 */
+  knowledge_state_changes: unknown;
+  metadata: AttemptMetadata;
+}
+
 export interface AttemptMetadata {
   from_cache?: boolean;
   knowledge_point_ids?: string[];

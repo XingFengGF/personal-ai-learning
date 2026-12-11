@@ -283,6 +283,7 @@ def _session_response(view: TutorSessionView) -> SessionResponse:
         viewed_solution_before_answer=view.viewed_solution_before_answer,
         force_e3=view.force_e3,
         max_hint_level_used=view.max_hint_level_used,
+        retest_pending=view.retest_pending,
         created_at=view.created_at,
         updated_at=view.updated_at,
     )
@@ -409,6 +410,14 @@ async def view_solution(
     request: Request,
     ctx: RequestContext = Depends(require_user),
 ) -> SolutionResponse:
+    """Return the question bank's solution and mark the E3 obligation.
+
+    409 ``session_closed`` if the session is no longer active; 409
+    ``solution_unavailable`` when there is nothing to show (free-form session, or
+    the question has no solution on file). The latter deliberately writes nothing:
+    a solution the learner never saw must not count as "viewed before answering".
+    """
+
     service = get_tutor_service(request)
     result = await service.view_solution(ctx, session_id)
     return SolutionResponse(

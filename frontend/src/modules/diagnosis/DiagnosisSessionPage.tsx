@@ -19,6 +19,7 @@ import {
   getNextQuestion,
   stopDiagnosisSession,
 } from './api';
+import { AnswerVerdictEcho, verdictForSession } from './AnswerVerdictEcho';
 import type {
   DiagnosisQuestion,
   DiagnosisSession,
@@ -353,10 +354,13 @@ export default function DiagnosisSessionPage(): ReactElement {
   });
   const reloadSession = session.reload;
 
-  // 本地「作答后拿到的会话投影」优先于首次 GET 的结果；按 session_id 归属，
-  // 换会话时旧状态自动失效，不会串页。
   const [live, setLive] = useState<LiveSession | null>(null);
-  const current = live !== null && live.sessionId === sessionId ? live.session : session.data;
+  // 本地「作答后拿到的会话投影」优先于首次 GET 的结果；按 session_id 归属，
+  // 换会话时旧状态自动失效，不会串页。``session.data`` 也要校验 id：useAsyncData
+  // 在依赖变化时会短暂保留上一个会话的数据，不校验的话切会话首帧会闪出旧会话的面板。
+  const fetchedSession =
+    session.data !== null && session.data.session_id === sessionId ? session.data : null;
+  const current = live !== null && live.sessionId === sessionId ? live.session : fetchedSession;
 
   const [loaded, setLoaded] = useState<LoadedQuestion | null>(null);
   const question = loaded !== null && loaded.sessionId === sessionId ? loaded.question : null;
@@ -373,7 +377,19 @@ export default function DiagnosisSessionPage(): ReactElement {
   const [nonce, setNonce] = useState(0);
 
   const [submitting, setSubmitting] = useState(false);
-  const [answerError, setAnswerError] = useState<ApiError | null>(null);
+  // 提交错误也按 session 归属：否则 A 会话的「本题提交失败」会跟到 B 会话上。
+  const [answerError, setAnswerError] = useState<{ sessionId: string; error: ApiError } | null>(
+    null,
+  );
+  // B2：诊断作答也要有「提交后的判分回显」。此前答完一题页面直接换下一题，
+  // 用户拿不到任何「答对/答错」反馈，更不知道这条作答进了哪一类证据。
+  // 回显按 session **归属**（不是「切会话时用 effect 清空」）：同一路由下 A → B
+  // 复用同一个组件实例，effect 在 paint 之后才跑，会先闪一帧 A 的「答对」。带上
+  // sessionId 后，新旧会话天然互不可见。
+  const [lastVerdict, setLastVerdict] = useState<{ sessionId: string; correct: boolean } | null>(
+    null,
+  );
+  const echoedVerdict = verdictForSession(lastVerdict, sessionId);
   const [stopping, setStopping] = useState(false);
   const [restarting, setRestarting] = useState(false);
 
@@ -390,6 +406,11 @@ export default function DiagnosisSessionPage(): ReactElement {
   useEffect(() => {
     if (current !== null) rememberLastSessionId(current.session_id);
   }, [current]);
+
+  // 回显按 session 作用域清零：/diagnosis/A → /diagnosis/B 走的是同一条路由、
+  // 同一个组件实例（routes.tsx 没给 key），不清零就会把上一个会话的「答对」挂到新会话上。
+  // 这里用「状态里带 sessionId + 渲染时校验」实现，不用 effect：effect 在 paint 之后
+  // 才跑，切会话会先闪一帧旧会话的判分。
 
   // 出题：active 且未到预算、未确认「无题可出」时拉下一题。
   // 作答成功会让 asked_count 增长，从而自然触发下一题，无需命令式串行。
@@ -451,12 +472,13 @@ export default function DiagnosisSessionPage(): ReactElement {
       });
       setLoaded(null);
       setLive({ sessionId, session: result.session });
+      setLastVerdict({ sessionId, correct: result.is_correct });
       if (result.stopped) {
         toast.info(`诊断已结束：${stopReasonLabel(result.stop_reason)}`);
       }
     } catch (error) {
       const apiError = asApiError(error);
-      setAnswerError(apiError);
+      setAnswerError({ sessionId, error: apiError });
       toast.error(errorMessage(apiError));
       if (apiError.status === 409) {
         setLive(null);
@@ -528,6 +550,20 @@ export default function DiagnosisSessionPage(): ReactElement {
         <section className="card">
           <LoadingBlock label="正在打开诊断会话…" />
         </section>
+      </PageFrame>
+    );
+  }
+
+  // 切会话首帧：`useAsyncData` 在 deps 变化后会带着**旧 data**、loading 仍是 false 渲染一帧，
+// 此时 current 为 null。若不区分「还在加载」与「真的没有会话」，就会闪一句
+// 「没有可以显示的会话」——这是假信息。旧 data 存在且 session_id 不匹配 ⇒ 请求在路上。
+  const sessionPending =
+    session.loading || (session.data !== null && session.data.session_id !== sessionId);
+
+  if (sessionPending && current === null) {
+    return (
+      <PageFrame>
+        <LoadingBlock label="加载诊断会话…" />
       </PageFrame>
     );
   }
@@ -615,6 +651,13 @@ export default function DiagnosisSessionPage(): ReactElement {
         </div>
       </section>
 
+      {/*
+        B2：提交后的判分回显。放在 `active` 分支**外面**——诊断的最后一题会直接触发
+        停诊（后端 status → stopped），若挂在 active 里，最后一题的判分永远显示不出来。
+        措辞与「自评 / E1」的口径见 ``AnswerVerdictEcho``。
+      */}
+      <AnswerVerdictEcho verdict={echoedVerdict} />
+
       {active ? (
         <section className="card">
           <div className="card__header">
@@ -681,7 +724,7 @@ export default function DiagnosisSessionPage(): ReactElement {
               question={question}
               names={names}
               submitting={submitting}
-              answerError={answerError}
+              answerError={answerError !== null && answerError.sessionId === sessionId ? answerError.error : null}
               onAnswer={(isCorrect) => {
                 void handleAnswer(isCorrect);
               }}

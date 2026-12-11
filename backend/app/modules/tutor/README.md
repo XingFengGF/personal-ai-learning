@@ -104,6 +104,65 @@
   会清掉该标记并恢复自动升级——系统不再主动问，学生主动要仍然给。这条规则由
   `test_decline_blocks_further_offers_for_the_question` 和
   `test_explicit_accept_lifts_a_previous_decline` 两条测试钉住，不是口头约定。
+- **接受提示的讲解会回到下一轮提示词**（#5）：该回合在库里存为 `SYSTEM`
+  （"应允送达"而不是"回答学习者"），但回放历史时会**映射成 `assistant`** 消息
+  再交给模型——否则模型看不到自己刚讲过的内容，容易重复讲、自相矛盾。降级回合
+  （兜底文案）不进历史。真实情况是"一个映射点 + 一个透传点"：`service._compose_reply`
+  先做 `SYSTEM → assistant` 映射并排除降级回合，`prompts.trim_history` 再按
+  `user/assistant` 白名单 + 字数预算裁剪（它看到的已经是映射后的消息，白名单不会
+  再把 `SYSTEM` 丢掉）。钉住这条的测试是
+  `test_accepted_hint_reaches_the_next_prompt_as_assistant` 与
+  `test_degraded_turns_are_never_replayed`。
+- **E3 复测没建成 = 会话上的欠条，不是事件**（N1）：达到 L3 / 查看解析时应调
+  `planning.create_retest_task`；planning 缺失或调用失败时，旧实现只发
+  `attempt.e3` 事件，全仓没有订阅者，复测永远不会发生。现在失败会把
+  `tutor_sessions.retest_pending` 置真（**首次失败**记一条 ERROR，后续重试只记 debug，
+  与并发无关），下一次 `respond` / `accept_hint` 自动重试，成功即清零；会话视图暴露
+  `retest_pending` 便于观测。三条边界：① **只有"确定补不了"才不置位**——会话根本没有
+  题目、或题目确实没有知识点；读题失败（题库服务临时异常）仍算可重试，否则一次抖动
+  就会把欠条清掉；② 重试放在"请求通过全部校验之后"，被拒绝的请求不会顺手建任务——
+  `respond` 由 `test_rejected_turn_does_not_create_a_retest` 钉住，`accept_hint` 由
+  `test_rejected_hint_request_does_not_create_a_retest` 钉住；③ `attempt.e3` 仍发一次，
+  供外部集成用，重试不重发。
+  三条已知取舍：**题目被永久删除**（或 id 永久写错）时欠条会一直挂着、每轮重试但只记
+  debug——这是刻意的（自动过期会丢掉真实义务），`retest_pending` 在会话视图里可见，
+  按此字段查即可发现；**会话一旦 `closed`，欠条也无法再补建**——所有会写库的学习入口
+  （`respond` / `accept_hint` / `view_solution` / `decline_hint` / `pause` / 自述评分）
+  都会先校验 `status == ACTIVE` 并 409，分别由
+  `test_rejected_turn_does_not_create_a_retest`、`test_closed_session_cannot_accept_a_hint`、
+  `test_closed_session_cannot_view_the_solution`、`test_closed_session_rejects_every_learner_write`
+  钉住；同一回合内"补旧欠条 + 新建 L3 义务"可能调用两次
+  `create_retest_task`，planning 按 `(user, knowledge_point, due)` 幂等
+  （`planning/tasks.py`），没有数据库唯一约束兜底，也没有原子抢占。
+- **历史不保证严格交替**（reviewer P4 取舍）：历史回放只保留最近 12 条、排除降级回合，
+  过滤后可能出现"以 assistant 开头"或"连续两条 user"，主流模型 API 接受这种序列，
+  故不补占位消息（补了反而会造出假内容）。
+- **写库前先拿到模型答复**（N4）：`respond` 过去先把学习者回合落库再调模型，模型抛
+  非降级异常（如外发白名单拒绝）时会留下孤儿 `user` 回合、`turn_index` 空洞，等级却
+  没更新。现在顺序是"判定 → 取题 → 生成回复 → 写 user 回合 → 写 assistant 回合 →
+  合并状态"，模型失败时一条都不写。残留窗口：两次 `_add_turn` 仍是两次提交，若第二次
+  插入失败（并发撞索引），第一条已提交——此时会留一条 user 回合，但不会再出现
+  "学生什么都没看到却算完成一轮"的语义污染。另一条必须遵守的约定：`_add_turn` 撞号时
+  会**重新分配**序号，调用方必须用它的返回值（`turn_index = user_turn.turn_index`），
+  否则进度事件会挂到别人的回合、assistant 可能排到本轮 user 之前；由
+  `test_respond_uses_the_reallocated_turn_index` 钉住。注意"assistant 紧跟 user"只在
+  串行下成立：并发时另一个请求可能占掉 `turn_index + 1`，assistant 会被再分配成
+  `+2`（顺序仍正确，只是不再相邻）。
+- **没有解析就不算"看过解析"**（#9）：无题会话或题目本身没有解析时，`view_solution`
+  直接返回 409 `solution_unavailable`，不再置 `viewed_solution_before_answer` /
+  `force_e3`——否则系统会为一份根本看不到的解析记下 E3 义务，污染后续判定。
+  空解析（`answer=[]` / `{}` / 纯空白）同样按"没有解析"处理，不会 200 返回空文本。
+  题库**读失败**是另一回事：返回 503 `question_unavailable`（可重试），不能报成
+  "这道题没有解析"。因此 200 响应里的 `available` 现在恒为 `true`，前端不再依赖
+  `available=false` 分支。
+- **会话关闭后不能再交互**（reviewer P4 / 三轮）：`respond`、`accept_hint`、
+  `view_solution`、`decline_hint`、`pause`、`evaluate_self_explanation` 都先校验
+  `status == ACTIVE`，否则 409——其中 `accept_hint` 及后三个的守卫是本轮补的（此前
+  已关闭会话上仍能写回合、推进等级、清掉欠条）。
+- **rubric 的布尔字段严格解析**（N2）：`bool("false")` 为真，旧实现会把"没学会"
+  读成"学会了"。现在只接受 `true/false/1/0/yes/no/y/n`（不分大小写）与原生布尔；
+  出现无法识别的写法时整份评分按 `degraded=true`、`satisfied=false` 处理——
+  宁可继续追问，也不猜"是"。
 
 ## 扩展点
 
@@ -121,6 +180,12 @@
 
 ## 已知缺口（V1 有意为之）
 
+- **自报错因不作为可信证据**（N5，2026-12-08 决定暂不修）：`error_type` /
+  `step_records` 由客户端提交（前端是自由文本框），后端无法验证来源，所以
+  "同错两次才升级"既可被"每轮换标签"躲开，也可被"重复同一标签"强行触发。V1 保留
+  现状的理由：目前没有独立诊断/判题链路，去掉它会让自动提示明显变迟钝。真实证据应以
+  `attempts` 的评分结果为准；接入后需把 `progress.detect` 的输入从"客户端标签"改成
+  "服务端判定结果"，这条 README 同时要改。
 - 兜底脱敏只覆盖手机号/身份证/邮箱/银行卡；姓名与地址依赖 `platform`
   的映射表（启动时若 platform 未注册会 warning）。
 - 提示词版本通过 `config.llm.prompt_version`（默认 `PROMPT_VERSION`）注入；

@@ -2,8 +2,14 @@
  * report 模块的展示层工具：把后端可能未冻结的 ``evidence / mastery / tasks /
  * weak_points / top_gains / suggestions`` 归一成「空 / 单值 / 键值 / 列表」四种形态。
  *
- * 只做防御式读取与文案翻译，不做业务计算：数字缺失一律按 0 处理，避免出现
- * ``undefined`` / ``NaN`` / ``[object Object]``。
+ * 只做防御式读取与文案翻译，不做业务计算，避免出现 ``undefined`` / ``NaN`` /
+ * ``[object Object]``。
+ *
+ * 注意：这里**不再提供**「猜字段名」的 ``percentOf`` / ``countOf``。它们曾把
+ * 「字段缺失」「请求失败」和「真实的 0」一律折叠成 ``0``，导致报告页把「没数据」
+ * 画成「0% / 0 条」（B2 要修的假零）。数字分区请改用 ``selectors.ts`` 的
+ * ``readEvidence`` / ``readMastery`` / ``readTasks`` 直读后端契约字段，
+ * 缺失时返回 ``null`` 而不是 0。
  */
 import type { GrowthPeriod } from './api';
 
@@ -83,36 +89,6 @@ const FIELD_LABELS: Record<string, string> = {
 /** 用于给数字补 ``%`` 的字段名片段（后端可能返回 0.42 或 42）。 */
 const PERCENT_KEY_HINTS = ['prob', 'rate', 'accuracy', 'completion', 'coverage', 'percent', 'ratio'];
 
-/** ``countOf`` 依次尝试的计数字段。 */
-const COUNT_KEYS = [
-  'count',
-  'total',
-  'total_count',
-  'sample_count',
-  'independent_sample_count',
-  'evidence_count',
-  'task_count',
-  'value',
-  'n',
-  'score',
-];
-
-/** ``percentOf`` 依次尝试的比率字段。 */
-const PERCENT_KEYS = [
-  'mastery_prob',
-  'accuracy',
-  'rate',
-  'ratio',
-  'percent',
-  'percentage',
-  'completion',
-  'coverage',
-  'average',
-  'avg',
-  'mean',
-  'mastery',
-];
-
 /** 列表项里当标题用的字段。 */
 const TITLE_KEYS = [
   'title',
@@ -172,51 +148,6 @@ function clampPercent(value: number): number {
 /** 0~1 或 0~100 的比率 → ``42%``。 */
 export function percentText(value: number): string {
   return `${Math.round(clampPercent(value <= 1 ? value * 100 : value))}%`;
-}
-
-/** 分区里的计数：数组取长度、数字取整、对象取常见计数字段；缺失一律 0。 */
-export function countOf(value: unknown): number {
-  if (value === null || value === undefined) return 0;
-  if (Array.isArray(value)) return value.length;
-  const direct = asNumber(value);
-  if (direct !== null) return Math.max(0, Math.round(direct));
-  if (isRecord(value)) {
-    for (const key of COUNT_KEYS) {
-      const nested = asNumber(value[key]);
-      if (nested !== null) return Math.max(0, Math.round(nested));
-    }
-    for (const item of Object.values(value)) {
-      if (Array.isArray(item)) return item.length;
-    }
-  }
-  return 0;
-}
-
-/** 分区里的比率（0~100，带 ``%`` 时只取数值前先归一）；缺失一律 0。 */
-export function percentOf(value: unknown): number {
-  if (value === null || value === undefined) return 0;
-  if (typeof value === 'string' && value.trim().endsWith('%')) {
-    const parsed = asNumber(value.replace('%', ''));
-    return parsed === null ? 0 : clampPercent(parsed);
-  }
-  if (Array.isArray(value)) {
-    if (value.length === 0) return 0;
-    const values = value.map((item) => percentOf(item)).filter((item) => item > 0);
-    if (values.length === 0) return 0;
-    return clampPercent(values.reduce((sum, item) => sum + item, 0) / values.length);
-  }
-  if (isRecord(value)) {
-    for (const key of PERCENT_KEYS) {
-      const nested = value[key];
-      if (nested === null || nested === undefined) continue;
-      const result = percentOf(nested);
-      if (result > 0) return result;
-    }
-    return 0;
-  }
-  const numeric = asNumber(value);
-  if (numeric === null) return 0;
-  return clampPercent(numeric <= 1 ? numeric * 100 : numeric);
 }
 
 /** 404 / 403（或后端明确回 not_found）→ 视为「后端未启用」，页面给专门提示。 */
@@ -369,19 +300,12 @@ export function normalizeSection(value: unknown): SectionShape {
   return { kind: 'scalar', label: '合计', value: formatScalar(value) };
 }
 
-/** 兼容 ``[{...}]`` / ``{items:[...]}`` / ``{snapshots:[...]}`` 三种列表信封。 */
-export function asItemArray(value: unknown): unknown[] {
-  if (Array.isArray(value)) return value;
-  if (isRecord(value)) {
-    for (const key of ['items', 'snapshots', 'data', 'results', 'rows']) {
-      const nested = value[key];
-      if (Array.isArray(nested)) return nested;
-    }
-  }
-  return [];
-}
-
-/** ISO 时间 → ``月-日 时:分``；无效值原样返回，避免显示 Invalid Date。 */
+/**
+ * ISO 时间 → ``月-日 时:分``；无效值原样返回，避免显示 Invalid Date。
+ *
+ * 注意：这里按**浏览器本地时区**渲染。所以断言快照标题时不能写死「12/08」，
+ * 要用同一个函数算期望值（CI 的 runner 是 UTC，会差 8 小时）。
+ */
 export function formatMoment(value: unknown): string {
   if (typeof value !== 'string' || value.trim() === '') return '—';
   const date = new Date(value);

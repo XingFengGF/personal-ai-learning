@@ -234,6 +234,18 @@ export function describeTutorError(error: ApiError | null): ErrorCopy {
         hint: 'target_level 只能是 L1–L4。',
         retryable: false,
       };
+    case 'question_unavailable':
+      return {
+        title: '题库暂时不可用',
+        hint: '这次没有读到题目（可能是题库服务抖动），本次不计入「看过答案」；稍后重试即可。',
+        retryable: true,
+      };
+    case 'solution_unavailable':
+      return {
+        title: '这道题暂时没有可查看的解析',
+        hint: '无题会话或题库没有录入解析时，系统不会记成「看过答案」；可以继续用对话求助。',
+        retryable: false,
+      };
     case 'solution_not_available':
       return {
         title: '当前策略下还不能查看解析',

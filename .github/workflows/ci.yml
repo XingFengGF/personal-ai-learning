@@ -140,6 +140,13 @@ jobs:
         working-directory: frontend
         run: pnpm run typecheck
 
+      # B2 的 fixture 回归（selectors / verdict / judge）。纯 Node 执行，不启浏览器、
+      # 不连后端，所以放在 build 前面：一旦假零或答案泄漏回归，先在这里变红。
+      - name: Unit tests (fixtures)
+        if: steps.guard.outputs.ready == 'true'
+        working-directory: frontend
+        run: pnpm test
+
       - name: Build
         if: steps.guard.outputs.ready == 'true'
         working-directory: frontend
