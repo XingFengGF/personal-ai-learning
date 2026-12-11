@@ -3,27 +3,27 @@
 > 适用范围：单台 Linux 主机（树莓派 4/5、x86 小主机均可）用 systemd 跑后端 API
 > 与 ingestion 解析 worker。容器部署见根目录 `docker-compose.yml`，本文不重复。
 >
-> **状态（2026-12-05 16:2x 已升级上线）**：Wave2 版本（**176 modules** / head `005_wave2_modules` / 61 表 / 备份 timer）已在一台树莓派（`<PI_HOST>`）上完成增量部署并通过验收——
-> 前端 `<PI_HOST>:8084`、后端 `127.0.0.1:8000`、`personal-ai-worker`（`--with-services`）均为 active；
-> 11 个页面与关键 API 全部 200/201，备份指标 `kept=5` 且 `last_success>0`，前端产物 `index-CaI1XORl.js`（621.50 kB）md5 与本机一致。
+> **状态（2026-12-11 已升级上线）**：PR#1 合并版（commit `fbb971f`，**192 modules** / head `017_tutor_retest_pending` / 82 表 / 17 个后端模块）已在一台树莓派（`<PI_HOST>`）上完成增量部署并通过冒烟——
+> 前端 `<PI_HOST>:8084`（`index-CsHo2_o-.js` 675.01 kB）、后端 `127.0.0.1:8000`、`personal-ai-worker`（`--with-services`）均为 active；
+> `/health` 200 `status=ok`、`/api/v1/_meta/modules` 17 个模块全部 loaded+started、备份 timer active，`deploy/scripts/smoke.sh` **4/4 PASS**。
 > 回滚锚点见 §5/§6；核对该版本仍用 §0 的「五件套」。
 
-## 0. 当前部署状态（实测锚点，2026-12-05）
+## 0. 当前部署状态（实测锚点，2026-12-11）
 
 | 项 | 当前值 | 核对命令 |
 |---|---|---|
-| 前端静态站点 | `http://<PI_HOST>:8084`（**本版 `176 modules` 已上线**，JS 621.50 kB） | `curl -sI http://<PI_HOST>:8084` |
+| 前端静态站点 | `http://<PI_HOST>:8084`（**本版 `192 modules` 已上线**，JS 675.01 kB / CSS 91.43 kB） | `curl -sI http://<PI_HOST>:8084` |
 | 后端 API | `http://127.0.0.1:8000`（uvicorn + systemd，**只监听回环**，由 nginx 反代） | `ss -tlnp \| grep :8000` |
 | worker | `personal-ai-worker.service` **active**（`--interval 30 --with-services`） | `systemctl is-active personal-ai-worker` |
 | 备份 timer | `personal-ai-backup.timer`（每日 03:00 + 5min 抖动，保留 14 份；**已 active**，最近一次 SUCCESS） | `systemctl list-timers personal-ai-backup.timer --no-pager` |
-| 数据库 | 线上为 SQLite `backend/app.db`（**未切 PG**） | `ls -l <DEPLOY_DIR>/backend/app.db` |
-| 迁移 head | `005_wave2_modules`（唯一 head；**61 张表**） | `.venv/bin/python -m alembic heads` |
-| DB 备份锚点 | 上一版 `app.db.bak-202612050938`；本版升级前新建 `app.db.bak-<STAMP>` | `ls -l <DEPLOY_DIR>/backend/app.db.bak-* \| tail -4` |
-| 旧前端锚点 | 上一版 `dist.bak-202612050939`；本版升级前新建 `dist.bak-<STAMP>` | `ls -ld <DEPLOY_DIR>/frontend/dist.bak-*` |
+| 数据库 | 线上为 SQLite `data/app.db`（**未切 PG**） | `ls -l <DEPLOY_DIR>/data/app.db` |
+| 迁移 head | `017_tutor_retest_pending`（唯一 head；**82 张表**） | `.venv/bin/python -m alembic heads` |
+| DB 备份锚点 | 本版升级前 `data/app.db.bak-20261211105249`；上一版 `data/app.db.bak-20261211054521` | `ls -l <DEPLOY_DIR>/data/app.db.bak-* \| tail -4` |
+| 旧前端锚点 | 本版升级前 `frontend/dist.old-20261211105249`；上一版 `frontend/dist.old-20261209165500` | `ls -ld <DEPLOY_DIR>/frontend/dist.old-*` |
 
 **当前版本五件套**（判「线上是不是这一版」就看这五行）：后端 `8000` 可 `/health` →
-前端 `8084` 是 **`176 modules`** 构建产物 → worker `active` 且日志在推进 `parse_tasks` →
-迁移头 **`005_wave2_modules`** → 备份 timer 已 `active` 且 `/metrics` 有
+前端 `8084` 是 **`192 modules`** 构建产物（`index-CsHo2_o-.js`）→ worker `active` 且日志在推进 `parse_tasks` →
+迁移头 **`017_tutor_retest_pending`**（82 表）→ 备份 timer 已 `active` 且 `/metrics` 有
 `platform_backup_last_success_timestamp_seconds`。五项任一不符，说明线上不是本轮版本。
 
 > 口径提醒：「已上线」只代表进程在跑、接口能通、迁移已到 head；
@@ -42,7 +42,7 @@
 | 部署/回滚/冒烟 | `deploy/scripts/*.sh`（Pi 上 `chmod +x`） | `bash deploy/scripts/smoke.sh` |
 
 | 备份单元用户 | `User=<DEPLOY_USER>` / `Group=post`、`backups/` 为 `<DEPLOY_USER>:<DEPLOY_USER> 700`、unit `UMask=0077` | `systemctl cat personal-ai-backup.service \| grep User` |
-| 恢复演练 | 备份 `--no-dry-run` 恢复到临时路径：`integrity=ok`、61 表、约 0.2s | `python -m scripts.backup restore --from … --to /tmp/x.db --no-dry-run` |
+| 恢复演练 | 备份 `--no-dry-run` 恢复到临时路径：`integrity=ok`、82 表、约 0.2s | `python -m scripts.backup restore --from … --to /tmp/x.db --no-dry-run` |
 
 > **迁移必须显式指定库**：`.env` 在仓库根，而 alembic 默认读 CWD，直接在 `backend/` 下跑 `alembic upgrade head` 会新建 `backend/dev.db`。正确做法：
 > ```bash
@@ -79,7 +79,7 @@ sudo -u personal-ai .venv/bin/python -m pip install -e .
 
 # .env 由部署者提供（参考仓库根 .env.example，全部后端变量以 APP_ 开头）
 install -m 600 <DEPLOY_DIR>/.env.example <DEPLOY_DIR>/.env
-sudo -u personal-ai .venv/bin/python -m alembic upgrade head    # → 005_wave2_modules（61 表）
+sudo -u personal-ai .venv/bin/python -m alembic upgrade head    # → 017_tutor_retest_pending（82 表）
 
 # 部署前自检：架构边界（含迁移写作用域门禁 + 6 条附录 D 规则）+ 许可证门禁
 sudo -u personal-ai .venv/bin/python -m scripts.check_boundaries
@@ -97,9 +97,12 @@ APP_DEV_AUTH_ENABLED=false
 ```
 
 > 上面是 **PG 目标形态**的示例。树莓派这次上线实际用的是 SQLite
-> （`APP_DATABASE_URL=sqlite+aiosqlite:///./app.db`，库文件 `backend/app.db`，
-> 备份名 `app.db.bak-202612050938`）。切 PG 前不要删 SQLite 库；切换时按
+> （`APP_DATABASE_URL=sqlite+aiosqlite:////opt/personal-ai-learning/data/app.db`，库文件 `data/app.db`，
+> 备份名 `data/app.db.bak-20261211105249`）。切 PG 前不要删 SQLite 库；切换时按
 > [`VERIFICATION.md`](VERIFICATION.md) §6.3 的 PG 加固步骤另起一次验证。
+>
+> 注意库**不在** `backend/app.db`：`backend/app.db` 是 0 字节的历史残留，
+> 备份/迁移/回滚一律指向 `data/app.db`，否则操作的是空库。
 
 ### 2.1 备份 timer（Wave2 新增，P0-14）
 
@@ -199,49 +202,69 @@ journalctl -u personal-ai-backend.service -f
 
 ## 5. 升级流程（先留锚点，再升级）
 
-每次升级前留两个锚点：2026-12-05 Wave1 是 `app.db.bak-202612050938`（DB）与
-`dist.bak-202612050939`（旧前端）；**Wave2 升级时按下面命令新建 `<STAMP>` 锚点**，
-并把 STAMP 记到变更记录里（回滚要用它）：
+每次升级前留三个锚点（本版 2026-12-11 用的是 stamp `20261211105249`）：
+`data/app.db.bak-<STAMP>`（DB）、`frontend/dist.old-<STAMP>`（旧前端产物）、
+`backend.bak-<STAMP>.tar.gz`（旧后端代码）。把 STAMP 记到变更记录里，回滚要用它。
+
+> ⚠️ 实测：树莓派上的 `<DEPLOY_DIR>` **不是 git 工作区**（没有 `.git`），
+> 升级走「本机打包 → scp 上传 → 远端解压」，不要照搬 `git pull`。
+> 前端也**不在 Pi 上构建**（Pi 上没有 pnpm），在开发机 `pnpm run build` 后只上传 `dist`。
 
 ```bash
-cd <DEPLOY_DIR>
-STAMP=$(date +%Y%m%d%H%M)
-cp -a backend/app.db "backend/app.db.bak-$STAMP"     # 线上 SQLite 库
-cp -a frontend/dist  "frontend/dist.bak-$STAMP"      # 旧前端产物
-ls -l backend/app.db.bak-* frontend/dist.bak-* | tail -4
-echo "$STAMP" > /tmp/pal_upgrade_stamp               # 记下本次锚点
+# ① 在树莓派上留锚点
+cd /opt/personal-ai-learning
+STAMP=$(date -u +%Y%m%d%H%M%S)
+tar --exclude=backend/.venv --exclude=backend/backups --exclude=__pycache__ --exclude='*.pyc' \
+    -czf "backend.bak-$STAMP.tar.gz" backend
+cp -a frontend/dist "frontend/dist.old-$STAMP"
+backend/.venv/bin/python - "data/app.db" "data/app.db.bak-$STAMP" <<'PY'
+import sqlite3, sys
+c = sqlite3.connect(sys.argv[1]); c.execute("VACUUM INTO ?", (sys.argv[2],)); c.close()
+PY
+echo "$STAMP" > /tmp/pal_upgrade_stamp
 ```
 
-再升级（`<部署账号>` 线上为 `post`，仓库参考 unit 里是 `personal-ai`）：
+```bash
+# ② 在开发机打包并上传（backend 必须排除 .venv / app.db / backups / __pycache__）
+tar -czf backend.tar.gz -C <repo> --exclude 'backend/.venv' --exclude 'backend/app.db' \
+    --exclude 'backend/backups' --exclude '*/__pycache__' backend
+tar -czf dist.tar.gz -C <repo>/frontend/dist .
+scp backend.tar.gz dist.tar.gz post@<PI_HOST>:/opt/personal-ai-learning/
+```
 
 ```bash
-cd <DEPLOY_DIR>
-sudo -u <部署账号> git pull --ff-only
-sudo -u <部署账号> backend/.venv/bin/python -m pip install -e backend
-sudo -u <部署账号> backend/.venv/bin/python -m alembic -c backend/alembic.ini upgrade head   # → 005_wave2_modules
-cd frontend && sudo -u <部署账号> pnpm install && sudo -u <部署账号> pnpm run build          # → 176 modules
+# ③ 在树莓派上替换 + 迁移 + 重启 + 冒烟
+cd /opt/personal-ai-learning
+tar -xzf backend.tar.gz && rm -f backend.tar.gz
+rm -rf frontend/dist && mkdir frontend/dist && tar -xzf dist.tar.gz -C frontend/dist && rm -f dist.tar.gz
 
-# 备份 timer（首次升级到本版时执行一次）
-sudo cp deploy/systemd/personal-ai-backup.service deploy/systemd/personal-ai-backup.timer /etc/systemd/system/
-sudo systemctl daemon-reload && sudo systemctl enable --now personal-ai-backup.timer
+cd backend
+export APP_DATABASE_URL="sqlite+aiosqlite:////opt/personal-ai-learning/data/app.db"
+.venv/bin/python -m alembic current
+.venv/bin/python -m alembic upgrade head      # → 017_tutor_retest_pending（82 表）
+cd ..
 
-cd <DEPLOY_DIR>
 sudo systemctl restart personal-ai-backend.service personal-ai-worker.service
+bash deploy/scripts/smoke.sh                  # 期望 4/4 PASS
 ```
 
-> ⚠️ **迁移前置**：`005` 把 `strategy_experiments.space_id` 转 NOT NULL。若线上库是从 V3
-> 占位期一路升上来的、表里有 `space_id IS NULL` 的行，`upgrade head` 会失败；
-> 先 `UPDATE strategy_experiments SET space_id = ... WHERE space_id IS NULL`（或删空行）
-> 再升级。临时库/新库无此问题。
+> 替换后先确认 `frontend/dist/assets` 的哈希和开发机构建产物一致，
+> 再确认 `.venv` 没被覆盖（tar 已排除，`backend/.venv/bin/python` 仍是符号链接）。
+
+> ⚠️ **历史迁移前置**（`005` 时代）：`005` 把 `strategy_experiments.space_id` 转 NOT NULL。
+> 若线上库仍是 V3 占位期一路升上来的、表里有 `space_id IS NULL` 的行，那次 `upgrade head` 会失败，
+> 需先 `UPDATE strategy_experiments SET space_id = ... WHERE space_id IS NULL`。
+> 线上库已到 `017`，这条只在重放老库时才有意义。
 
 ### 5.1 升级后核对清单（五件套 + 新页面/API）
 
-先按 §0「五件套」逐条核对：`/health` → 8084 是 `176 modules` → worker `active` →
-`alembic heads` = `005_wave2_modules` → 备份 timer `active`。
+先按 §0「五件套」逐条核对：`/health` → 8084 是 `192 modules` → worker `active` →
+`alembic heads` = `017_tutor_retest_pending` → 备份 timer `active`。
 
 | 类型 | 验证项 | 命令 / 期望 |
 |---|---|---|
-| 迁移 | 表数与 head | `alembic heads` → `005_wave2_modules`；`sqlite3 app.db "select count(*) from sqlite_master where type='table'"` → 61 |
+| 迁移 | 表数与 head | `alembic heads` → `017_tutor_retest_pending`；`sqlite3 data/app.db "select count(*) from sqlite_master where type='table'"` → 82 |
+| 模块 | 17 个模块全加载 | `curl -s http://127.0.0.1:8000/api/v1/_meta/modules` → `loaded`/`started` 全 true |
 | 新页面 | assessment / graph / projects | 浏览器打开 `/assessment`、`/graph`、`/projects`；`curl -sI http://<PI_HOST>:8084` 返回 200 |
 | 空间策略 | `/settings` | 能读/存 space 策略（导师上限、解析策略），保存后刷新仍在 |
 | 测评 API | `/api/v1/assessment` | `GET` 列表 200；`POST /assessment` 建卷 → `/start` → `/answer` → `/submit` → `/report` 全链路无 5xx |
@@ -258,26 +281,26 @@ sudo systemctl restart personal-ai-backend.service personal-ai-worker.service
 
 ## 6. 回滚（代码 / 迁移 / 数据三层，别只回代码）
 
-| 层 | 锚点（Wave2 升级） |
+| 层 | 锚点（2026-12-11 升级，stamp `20261211105249`） |
 |---|---|
-| 数据（SQLite） | 升级前新建的 `backend/app.db.bak-<STAMP>`；上一版 `app.db.bak-202612050938` |
-| 前端产物 | 升级前新建的 `frontend/dist.bak-<STAMP>`；上一版 `dist.bak-202612050939` |
-| 迁移 | 从 `005_wave2_modules` 回退到 `004`（诊断与排程） |
+| 数据（SQLite） | 升级前新建的 `data/app.db.bak-<STAMP>`；上一版 `data/app.db.bak-20261211054521` |
+| 前端产物 | 升级前新建的 `frontend/dist.old-<STAMP>`；上一版 `frontend/dist.old-20261209165500`（`index-CLWH44Gj.js`） |
+| 代码 | 升级前新建的 `backend.bak-<STAMP>.tar.gz`；上一版 `backend.bak-20261211054521.tar.gz` |
+| 迁移 | 从 `017_tutor_retest_pending` 回退到 `016_merge_memory_cognitive`（会丢 `tutor_sessions.retest_pending` 列） |
 | 备份 timer | 若本版首次安装，回滚时 `systemctl disable --now personal-ai-backup.timer`（可选，不回滚也不影响旧版运行） |
 
 ```bash
 sudo systemctl stop personal-ai-backend.service personal-ai-worker.service
 cd <DEPLOY_DIR>
-sudo -u <部署账号> git checkout <上一个 tag/commit>
-sudo -u <部署账号> backend/.venv/bin/python -m alembic -c backend/alembic.ini downgrade -1
+tar -xzf "backend.bak-<STAMP>.tar.gz"                 # 代码回滚（Pi 无 git 工作区）
+backend/.venv/bin/python -m alembic -c backend/alembic.ini downgrade -1   # 可选：迁移回退一步
 sudo systemctl start personal-ai-backend.service personal-ai-worker.service
 ```
 
-> ⚠️ `005` 的 `downgrade()` 会**删掉 11 张新表、6 个新列，并把 `strategy_experiments`
-> 回退成占位形状**（含 4 个扩展列）：assessment / projects / memory / experiments 的业务数据、变式题、
-> 检索指标、问责事件、图谱链接都会丢。再往前一步，`004` 的 `downgrade()` 还会删
-> 诊断四表、`exam_dates` 与时间账本列。只是想回到升级前可运行版本时，
-> **优先「恢复 DB 备份 + 回前端产物」而不是跑 `downgrade`**：
+> ⚠️ 迁移 `downgrade()` 普遍有损失：`017` 会删 `tutor_sessions.retest_pending` 列；
+> `005` 会**删掉 11 张新表、6 个新列**并回退 `strategy_experiments`（assessment / projects / memory /
+> experiments 的业务数据、变式题、检索指标、问责事件、图谱链接都会丢）；`004` 还会删诊断四表与时间账本列。
+> 只是想回到升级前可运行版本时，**优先「恢复 DB 备份 + 回前端产物 + 回代码 tar」而不是跑 `downgrade`**：
 
 ```bash
 STAMP=$(cat /tmp/pal_upgrade_stamp)   # 升级时记下的锚点
@@ -285,17 +308,17 @@ sudo systemctl stop personal-ai-backend.service personal-ai-worker.service
 
 # 数据回滚（会覆盖线上库，先把当前坏库另存）
 cd <DEPLOY_DIR>
-cp -a backend/app.db "backend/app.db.rollback-$(date +%Y%m%d%H%M)"
-cp -a "backend/app.db.bak-$STAMP" backend/app.db
+tar -xzf "backend.bak-$STAMP.tar.gz"                  # 代码回滚（Pi 无 git 工作区）
+cp -a data/app.db "data/app.db.rollback-$(date +%Y%m%d%H%M)"
+cp -a "data/app.db.bak-$STAMP" data/app.db
+chmod 600 data/app.db
 
 # 前端产物回滚
 mv frontend/dist "frontend/dist.failed-$(date +%Y%m%d%H%M)"
-cp -a "frontend/dist.bak-$STAMP" frontend/dist
+cp -a "frontend/dist.old-$STAMP" frontend/dist
 
 sudo systemctl start personal-ai-backend.service personal-ai-worker.service
 ```
 
-> 迁移回滚前先确认该 revision 的 `downgrade()` 是否无损：`005` **有损失**（删 11 表 + 6 列并回退 4 个扩展列），
-> `004` **有损失**（删五表与账本列）；`003_pgvector_embedding_vec` 在非 PostgreSQL 方言下是 no-op。
-> 回滚后按 §0 把「五件套」核对回旧版（`dist.old-<STAMP>` 对应 `168 modules` / `index-Bu9THdlQ.js`），并确认 `/metrics` 不再报新表相关查询错误。
-> 更早的 `133 modules` / head `004` 锚点（`dist.bak-202612050939`）仅在本轮锚点也失效时使用。
+> 回滚后按 §0 把「五件套」核对回旧版：`dist.old-20261211105249` 对应 **192 modules** / `index-CsHo2_o-.js`，
+> 更早的 `dist.old-20261209165500` 是上一版产物；并确认 `/metrics` 不再报新表相关查询错误。
